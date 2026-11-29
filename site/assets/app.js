@@ -64,8 +64,9 @@
     if(view==='datos') {if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});renderTerritoryTable();mapDataRequest.then(()=>requestAnimationFrame(()=>{renderMap();if(map)map.invalidateSize();if(chart)chart.resize();}));}
     if(hash==='atlas'||hash==='agenda'||hash==='cobertura')requestAnimationFrame(()=>$(hash)?.scrollIntoView());else if(hash!=='main')window.scrollTo(0,0);
   }
-  let radarScope='official';
-  function isMedia(r){return r.source_id==='pisapapeles-rss';}
+  let radarScope='official', mediaFilter='';
+  function mediaGroup(r){const id=r.source_id||'';if(id.startsWith('guild-'))return 'guild';if(id==='pisapapeles-rss'||id.startsWith('press-special-'))return 'special';if(id.startsWith('press-'))return 'general';return '';}
+  function isMedia(r){return !!mediaGroup(r);}
   function sourceKind(r){
     const id=r.source_id||'';
     if(isMedia(r))return 'media';
@@ -74,7 +75,7 @@
     if(id.includes('camara')||id.includes('senado')||r.record_type==='proyecto')return 'legislative';
     return 'sector';
   }
-  function sourceLabel(r){return {media:'Prensa y mercado',norm:'Normativa',competition:'Competencia',legislative:'Congreso',sector:'Organismo sectorial'}[sourceKind(r)];}
+  function sourceLabel(r){if(isMedia(r))return {general:'Prensa económica y política',special:'Especializada TIC y Telco',guild:'Gremios y sociedad civil'}[mediaGroup(r)];return {media:'Prensa y mercado',norm:'Normativa',competition:'Competencia',legislative:'Congreso',sector:'Organismo sectorial'}[sourceKind(r)];}
   function renderExecutive(){
     const limit=Date.now()-7*86400000, now=Date.now();
     const official=records.filter(r=>!isMedia(r)&&r.record_type!=='evento');
@@ -188,7 +189,7 @@
     return records.filter(r => {
       const hay = normalize([r.title,r.summary,r.organization,(r.tags||[]).join(' '),r.bulletin,r.cve,r.procurement_code].join(' '));
       const date = (r.published_at || '').slice(0,10);
-      return (radarScope==='media'?isMedia(r):!isMedia(r)) && (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || (date && date >= from)) && (!to || (date && date <= to));
+      return (radarScope==='media'?(isMedia(r)&&(!mediaFilter||mediaGroup(r)===mediaFilter)):!isMedia(r)) && (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || (date && date >= from)) && (!to || (date && date <= to));
     }).sort((a,b) => String(b.published_at || '').localeCompare(String(a.published_at || '')));
   }
   function renderRecords() {
@@ -439,7 +440,8 @@
     $('record-type').addEventListener('change',()=>{radarPage=1;renderRecords();});$('date-from').addEventListener('change',()=>{radarPage=1;renderRecords();});$('date-to').addEventListener('change',()=>{radarPage=1;renderRecords();});
     $('clear-filters').addEventListener('click',()=>{radarPage=1;$('search').value='';$('category').value='';$('industry').value='';$('record-type').value='';$('date-from').value='';$('date-to').value='';selectedCategory='';selectedIndustry='';updateTopics();renderRecords();renderAgenda();renderPurchases();updateURL();});
     $('download-filtered').addEventListener('click',downloadFilteredRecords);
-    for(const [id,scope] of [['radar-official','official'],['radar-media','media']])$(id).addEventListener('click',()=>{radarScope=scope;radarPage=1;for(const [i,v] of [['radar-official','official'],['radar-media','media']])$(i).setAttribute('aria-pressed',String(v===scope));renderRecords();});
+    const mediaSelect=document.createElement('select');mediaSelect.setAttribute('aria-label','Tipo de fuente de prensa');mediaSelect.innerHTML='<option value="">Todas las fuentes no oficiales</option><option value="general">Prensa económica y política</option><option value="special">Especializada TIC y Telco</option><option value="guild">Gremios y sociedad civil</option>';mediaSelect.hidden=true;$('radar-media').after(mediaSelect);mediaSelect.addEventListener('change',()=>{mediaFilter=mediaSelect.value;radarPage=1;renderRecords();});
+    for(const [id,scope] of [['radar-official','official'],['radar-media','media']])$(id).addEventListener('click',()=>{radarScope=scope;mediaSelect.hidden=scope!=='media';radarPage=1;for(const [i,v] of [['radar-official','official'],['radar-media','media']])$(i).setAttribute('aria-pressed',String(v===scope));renderRecords();});
     $('radar-sort').addEventListener('change',()=>{radarPage=1;renderRecords();});
     $('download-json').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(matchingRecords(),null,2)],{type:'application/json'}));a.download='techscope-radar.json';a.click();URL.revokeObjectURL(a.href);});
     $('map-service').addEventListener('change',()=>{renderMap();renderRegions();});$('map-level').addEventListener('change',renderMap);$('territory-region').addEventListener('change',renderMap);
