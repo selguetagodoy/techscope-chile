@@ -5,10 +5,10 @@ from html import escape
 from .storage import SITE, atomic_text
 
 GROUPS = (
-    ("Regulación", (("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Regulación", (("Bolet?n Oficial", "boletin-oficial/"), ("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
     ("Observatorios", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
     ("Datos y territorio", (("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
-    ("Reportes y fuentes", (("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
+    ("Reportes y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
 )
 BASE = "https://selguetagodoy.github.io/techscope-chile/"
 TITLES = {path.rstrip("/"): label for _, links in GROUPS for label,path in links if "?" not in path}
@@ -39,7 +39,9 @@ def home_order(text):
     def rank(m):
         s=m[0]
         if 'class="hero"' in s: return 0
-        if 'id="destacados"' in s: return 1
+        if 'id="home-official-bulletin"' in s: return 1
+        if 'id="home-public-voices"' in s: return 3
+        if 'id="destacados"' in s: return 2
         if 'sector-entry' in s: return 2
         if 'id="radar-preview"' in s: return 3
         if 'id="pulso-sectorial"' in s: return 4

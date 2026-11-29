@@ -438,6 +438,8 @@ def build_site():
     build_sectors(records, stats_doc)
     from .regulatory import build_regulatory
     build_regulatory()
+    from .public_signals import build_public_signals
+    build_public_signals(records, status)
     from .navigation import normalize
     normalize()
     return SITE

@@ -151,8 +151,7 @@
       "items_new": 0,
       "items_updated": 0,
       "capture_environment": "github_actions",
-      "last_success_environment": null,
-      "error": "FetchError: GET https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes: 500 Server Error: Internal Server Error"
+      "last_success_environment": null
     },
     {
       "id": "chilecompra-licitaciones",
