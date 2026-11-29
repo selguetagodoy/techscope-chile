@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-11-29T01:31:09Z",
-  "period_start": "2026-11-22T01:31:09Z",
-  "period_end": "2026-11-29T01:31:09Z",
-  "coverage": "parcial · 4 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T01:32:24Z",
+  "period_start": "2026-11-22T01:32:24Z",
+  "period_end": "2026-11-29T01:32:24Z",
+  "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Senado · tramitación de proyectos",
     "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
-    "ChileCompra · licitaciones tecnológicas"
+    "ChileCompra · licitaciones tecnológicas",
+    "ANCI · catálogo de normativa"
   ],
   "item_count": 5,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
