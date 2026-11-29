@@ -72,6 +72,27 @@
     "censo-2024-internet": {
       "etag": "\"6931c15c-4f44e\"",
       "last_modified": "Thu, 04 Dec 2025 17:14:04 GMT"
+    },
+    "subtel-internet-statistics:index-v2": {},
+    "subtel-internet-statistics:fixed:v2:https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx": {
+      "etag": "\"17c165-65d6c274056b9\"",
+      "last_modified": "Fri, 09 Oct 2026 18:02:36 GMT"
+    },
+    "subtel-internet-statistics:mobile:v2:https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx": {
+      "etag": "\"7e87d-65d6c274d08ba\"",
+      "last_modified": "Fri, 09 Oct 2026 18:02:37 GMT"
+    },
+    "minciencia-news": {},
+    "minciencia-news:https://minctci.gob.cl/noticias/ministra-lincolao-y-sam-altman-ceo-de-openai-se-unenpara-capacitar-en-inteligencia-artificial-y-modernizar-losservicios-del-estado": {},
+    "minciencia-news:https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-y-elevenlabs-empresa-lider-mundial-en-investigacion-y-productos-de-ia-firman-mou-para-ampliar-el-acceso-a-la-ia-de-las-startups-chilenas": {},
+    "world-bank-digital-indicators:BX.GSR.CCIS.CD": {
+      "last_modified": "Sun, 29 Nov 2026 01:17:26 GMT"
+    },
+    "world-bank-digital-indicators:BX.GSR.CCIS.ZS": {
+      "last_modified": "Sun, 29 Nov 2026 01:18:10 GMT"
+    },
+    "world-bank-digital-indicators:TX.VAL.ICTG.ZS.UN": {
+      "last_modified": "Sun, 29 Nov 2026 01:18:36 GMT"
     }
   },
   "sources": {
@@ -175,10 +196,10 @@
       "error": "Requiere configurar el secreto CHILECOMPRA_API_TICKET en GitHub Actions."
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-29T01:07:00Z",
-      "last_success_at": "2026-11-29T01:07:00Z",
+      "last_attempt_at": "2026-11-29T01:16:06Z",
+      "last_success_at": "2026-11-29T01:16:06Z",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 5,
       "items_new": 0,
       "items_updated": 0,
       "error": null
@@ -193,10 +214,10 @@
       "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-29T01:07:00Z",
-      "last_success_at": "2026-11-29T01:07:00Z",
+      "last_attempt_at": "2026-11-29T01:16:54Z",
+      "last_success_at": "2026-11-29T01:16:54Z",
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 6,
       "items_new": 0,
       "items_updated": 0,
       "error": null
@@ -207,6 +228,15 @@
       "status": "ok",
       "items_seen": 345,
       "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "minciencia-news": {
+      "last_attempt_at": "2026-11-29T01:16:16Z",
+      "last_success_at": "2026-11-29T01:16:16Z",
+      "status": "ok",
+      "items_seen": 2,
+      "items_new": 2,
       "items_updated": 0,
       "error": null
     }

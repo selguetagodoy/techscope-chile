@@ -369,5 +369,7 @@ def build_site():
     from .operational import build_operational
     build_operational(records)
     build_pages(records, weekly_items, status, stats_doc)
+    from .sectors import build_sectors
+    build_sectors(records, stats_doc)
     return SITE
 

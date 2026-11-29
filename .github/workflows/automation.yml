@@ -65,6 +65,8 @@ jobs:
           else
             python -m techscope schedule --cron "$EVENT_CRON"
           fi
+      - name: Validate generated observatory
+        run: python -m unittest discover -s tests -p "test_*.py"
       - name: Commit changed data and reports
         run: |
           git config user.name "github-actions[bot]"

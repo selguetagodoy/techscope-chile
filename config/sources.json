@@ -240,6 +240,17 @@
       "frequency_hours": 168,
       "enabled": true,
       "priority": "A"
+    },
+    {
+      "id": "minciencia-news",
+      "name": "Ministerio de Ciencia · noticias digitales",
+      "connector": "science",
+      "url": "https://minctci.gob.cl/noticias/",
+      "frequency_hours": 6,
+      "enabled": true,
+      "record_types": [
+        "noticia"
+      ]
     }
   ]
 }

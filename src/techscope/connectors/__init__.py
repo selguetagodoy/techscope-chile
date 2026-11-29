@@ -1,9 +1,10 @@
 from . import (
     anci, bcn, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
-    mop_dpa, rss, senado, subtel_statistics, world_bank,
+    science, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
 CONNECTORS = {
+    "science": science.fetch,
     "anci": anci.fetch,
     "bcn": bcn.fetch,
     "camara": camara.fetch,

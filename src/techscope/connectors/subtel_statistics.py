@@ -112,8 +112,28 @@ def _extract_series(workbook_bytes: bytes, sheet_hint: str, require_5g: bool = F
     return result
 
 
+def _fiber_series(body, sheet_hint):
+    book=load_workbook(BytesIO(body),read_only=True,data_only=True)
+    ws=next((w for w in book.worksheets if _norm(sheet_hint) in _norm(w.title)),None)
+    if ws is None:raise FetchError("Hoja de fibra no disponible")
+    year=None;cols=None;out={}
+    for row in ws.iter_rows(values_only=True):
+        n=[_norm(v) for v in row]
+        if "ano" in n and "mes" in n and "conexiones fttx (fibra optica)" in n:
+            cols=(n.index("ano"),n.index("mes"),n.index("conexiones fttx (fibra optica)"));continue
+        if not cols:continue
+        y,m,v=(row[i] if i<len(row) else None for i in cols)
+        if isinstance(y,(int,float)) and 1990<=y<=2100:year=int(y)
+        month=MONTHS.get(_norm(m)) or (int(m) if isinstance(m,(int,float)) and 1<=m<=12 else None)
+        value=_number(v)
+        if year and month and value is not None:out[f"{year:04d}-{month:02d}"]=value
+    book.close()
+    if not out:raise FetchError("No se reconocieron conexiones de fibra")
+    return [{"period":k,"value":v} for k,v in sorted(out.items())]
+
+
 def fetch(source: dict, state: dict, now: datetime, previous: dict | None = None):
-    page_body, page_response = get_url(source["url"], state, f"{source['id']}:index")
+    page_body, page_response = get_url(source["url"], state, f"{source['id']}:index-v2")
     if page_body is None:
         return None
     links = _find_workbook_links(page_body, page_response.url)
@@ -123,10 +143,12 @@ def fetch(source: dict, state: dict, now: datetime, previous: dict | None = None
         ("fixed", "CO_TOT_FIJAS", "subtel-fixed-internet", "Conexiones de Internet fija", "conexiones"),
         ("mobile", "CO_TEC_MOVIL", "subtel-mobile-internet", "Conexiones de Internet móvil", "conexiones"),
     ):
-        body, _ = get_url(links[key], state, f"{source['id']}:{key}:{links[key]}")
+        body, _ = get_url(links[key], state, f"{source['id']}:{key}:v2:{links[key]}")
         if body is None:
             if identifier in previous_indicators:
                 indicators.append(previous_indicators[identifier])
+                if key == "fixed":
+                    indicators.extend(previous_indicators[k] for k in ("subtel-fiber","subtel-residential-fiber") if k in previous_indicators)
                 if key == "mobile" and "subtel-5g-connections" in previous_indicators:
                     indicators.append(previous_indicators["subtel-5g-connections"])
                 continue
@@ -140,6 +162,10 @@ def fetch(source: dict, state: dict, now: datetime, previous: dict | None = None
             "period_start": observations[0]["period"], "period_end": observations[-1]["period"],
             "observations": observations,
         })
+        if key == "fixed":
+            for sid,hint,name in (("subtel-fiber","CO_TEC_FIJAS","Conexiones fijas de fibra óptica FTTx"),("subtel-residential-fiber","CO_FIJAS_TCL_TECN","Conexiones residenciales de fibra óptica FTTx")):
+                obs=_fiber_series(body,hint)
+                indicators.append({"id":sid,"title":name,"unit":"conexiones","frequency":"mensual","territorial_level":"país","source":"SUBTEL","source_url":links[key],"source_page":source["url"],"period_start":obs[0]["period"],"period_end":obs[-1]["period"],"observations":obs})
         if key == "mobile":
             fiveg = [{"period": x["period"], "value": x["5g"]} for x in series if x.get("5g") is not None]
             indicators.append({

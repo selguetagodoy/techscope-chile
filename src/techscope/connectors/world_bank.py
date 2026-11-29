@@ -6,6 +6,9 @@ from datetime import datetime
 from .common import FetchError, get_url
 
 INDICATORS = [
+    ("BX.GSR.CCIS.CD", "Exportaciones de servicios TIC", "USD corrientes"),
+    ("BX.GSR.CCIS.ZS", "Servicios TIC en las exportaciones de servicios", "% de exportaciones de servicios"),
+    ("TX.VAL.ICTG.ZS.UN", "Bienes TIC en las exportaciones de bienes", "% de exportaciones de bienes"),
     ("IT.NET.USER.ZS", "Personas que usan Internet", "% de la población"),
     ("IT.NET.BBND.P2", "Suscripciones de banda ancha fija", "suscripciones por cada 100 personas"),
     ("IT.CEL.SETS.P2", "Suscripciones móviles celulares", "suscripciones por cada 100 personas"),
