@@ -87,7 +87,9 @@ def fetch(source, state, now, records):
         display = day.strftime("%d-%m-%Y")
         # Always inspect the selector for recent dates; additional editions can appear later.
         index_url = urljoin(source["url"],"index.php")
-        body, response = get_url(index_url,state,f"{source['id']}:v3:index:{display}",params={"date":display})
+        index_key=f"{source['id']}:v3:index:{display}"
+        state.setdefault("http",{}).pop(index_key,None)
+        body, response = get_url(index_url,state,index_key,params={"date":display})
         if body is None:
             continue
         if "select_edition.php" in urlsplit(response.url).path:
