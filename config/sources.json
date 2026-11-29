@@ -1148,6 +1148,43 @@
       "record_types": [
         "consulta"
       ]
+    },
+    {
+      "id": "sea-coeva-datacenters",
+      "name": "SEA · calificaciones ambientales de data centers",
+      "connector": "sea_coeva",
+      "url": "https://www.sea.gob.cl/noticias",
+      "kind": "dataset",
+      "frequency_hours": 24,
+      "enabled": true,
+      "priority": "A",
+      "seed_urls": [
+        "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-28-proyectos-durante-diciembre-nivel",
+        "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-16-proyectos-durante-febrero-nivel",
+        "https://www.sea.gob.cl/noticias/sea-informa-que-durante-octubre-se-aprobaron-ambientalmente-iniciativas-por-us2624"
+      ],
+      "max_reports": 6
+    },
+    {
+      "id": "cen-presentaciones",
+      "name": "Coordinador Eléctrico · publicaciones de infraestructura digital",
+      "organization": "Coordinador Eléctrico Nacional",
+      "connector": "official_dated",
+      "url": "https://www.coordinador.cl/presentaciones/",
+      "host": "coordinador.cl",
+      "link_pattern": "/presentaciones/[^/]+/?$",
+      "mode": "dated",
+      "frequency_hours": 24,
+      "enabled": true,
+      "priority": "B",
+      "record_type": "noticia",
+      "terms": [
+        "data center",
+        "centros de datos",
+        "infraestructura digital",
+        "ciberseguridad",
+        "seguridad de la información"
+      ]
     }
   ]
 }
