@@ -452,5 +452,15 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "cgr-dictamenes",
+    "name": "Contraloría General · dictámenes temáticos",
+    "url": "https://www.contraloria.cl/apibusca/search/dictamenes",
+    "frequency_hours": 12,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

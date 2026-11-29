@@ -1464,8 +1464,9 @@
         "firma electrónica",
         "gobierno digital"
       ],
-      "max_pages_per_query": 2,
-      "coverage_note": "Año en curso, hasta 40 resultados recientes por consulta temática; no es el universo de dictámenes."
+      "max_pages_per_query": 1,
+      "coverage_note": "Selección de primera página por tema desde 2024, coincidencias en materia o descriptores; no corpus completo.",
+      "min_year": 2024
     }
   ]
 }

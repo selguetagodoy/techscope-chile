@@ -849,15 +849,15 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual",
-      "last_success_at": "2026-11-29T16:05:57Z",
-      "status": "error",
-      "items_seen": 0,
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "status": "ok",
+      "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: Canales oficiales no disponibles: rss: GET https://anci.gob.cl/rss/noticias: HTTP 403; no se reintenta | anci: API ANCI: GET https://anci.gob.cl/api/v1/news/: HTTP 403; no se reintenta; índice HTML: GET https://anci.gob.cl/noticias/: HTTP 403; no se reintenta"
+      "items_updated": 10,
+      "error": null
     },
     "subtel-rss": {
       "last_attempt_at": "2026-11-29T19:40:09Z",
@@ -1122,15 +1122,15 @@
       "error": null
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual",
-      "last_success_at": "2026-11-29T16:06:17Z",
-      "status": "error",
-      "items_seen": 0,
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "status": "ok",
+      "items_seen": 4,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: Canales oficiales no disponibles: official_dated: GET https://www.sernac.cl/portal/604/w3-propertyvalue-66496.html: HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-propertyvalue-66496.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x78dfb9f6dc70>, 'Connection to www.sernac.cl timed out. (connect timeout=8)')) | official_dated: GET https://sernac.cl/portal/604/w3-propertyvalue-66496.html: HTTPSConnectionPo"
+      "items_updated": 4,
+      "error": null
     },
     "cne-prensa": {
       "last_attempt_at": "2026-11-29T19:40:09Z",
@@ -1144,14 +1144,14 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T19:40:09Z",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T19:45:22Z",
       "status": "ok",
-      "items_seen": 100,
+      "items_seen": 10,
       "items_new": 0,
-      "items_updated": 100,
+      "items_updated": 10,
       "error": null
     },
     "cplt-noticias": {
@@ -1177,10 +1177,10 @@
       "error": null
     },
     "press-special-observacom": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T19:40:09Z",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T19:45:22Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -1199,10 +1199,10 @@
       "error": null
     },
     "sec-protocol-consultations": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T19:40:09Z",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T19:45:22Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -1287,15 +1287,26 @@
       "error": null
     },
     "senado-agenda": {
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "capture_environment": "github_actions",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual",
-      "last_success_at": "2026-11-29T16:24:28Z",
-      "status": "error",
-      "items_seen": 0,
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "status": "ok",
+      "items_seen": 2,
       "items_new": 0,
+      "items_updated": 2,
+      "error": null
+    },
+    "cgr-dictamenes": {
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "status": "ok",
+      "items_seen": 22,
+      "items_new": 22,
       "items_updated": 0,
-      "error": "FetchError: Senado: no se reconocieron citaciones fechadas"
+      "error": null
     }
   },
   "report_cursors": {
@@ -1815,7 +1826,9 @@
   "official_channel_state": {
     "anci-news:https://anci.gob.cl/rss/noticias": {
       "http": {
-        "anci-news": {}
+        "anci-news": {
+          "last_modified": "Fri, 20 Nov 2026 11:58:11 GMT"
+        }
       }
     },
     "anci-news:https://anci.gob.cl/api/v1/news/": {
@@ -1826,7 +1839,10 @@
     },
     "sernac-noticias:https://www.sernac.cl/portal/604/w3-propertyvalue-66496.html": {
       "http": {
-        "sernac-noticias:2026": {}
+        "sernac-noticias:2026": {
+          "etag": "W/\"9ca26-6614778b58c00\"",
+          "last_modified": "Fri, 27 Nov 2026 19:57:36 GMT"
+        }
       }
     },
     "sernac-noticias:https://sernac.cl/portal/604/w3-propertyvalue-66496.html": {
@@ -1836,7 +1852,9 @@
     },
     "csirt-alerts:https://csirt.gob.cl/rss/alertas": {
       "http": {
-        "csirt-alerts": {}
+        "csirt-alerts": {
+          "last_modified": "Fri, 27 Nov 2026 15:39:37 GMT"
+        }
       }
     },
     "csirt-alerts:https://csirt.gob.cl/api/v1/alerts/": {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:40:09Z",
+  "generated_at": "2026-11-29T19:45:22Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -69,13 +69,13 @@
       "url": "https://anci.gob.cl/rss/noticias",
       "priority": "A",
       "frequency_hours": 3,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T16:05:57Z",
-      "items_seen": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0,
-      "capture_environment": "github_actions",
+      "items_updated": 10,
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual"
     },
     {
@@ -444,13 +444,13 @@
       "url": "https://www.sernac.cl/portal/604/w3-propertyvalue-66496.html",
       "priority": "B",
       "frequency_hours": 6,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T16:06:17Z",
-      "items_seen": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "items_seen": 4,
       "items_new": 0,
-      "items_updated": 0,
-      "capture_environment": "github_actions",
+      "items_updated": 4,
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual"
     },
     {
@@ -475,13 +475,13 @@
       "priority": "A",
       "frequency_hours": 6,
       "status": "ok",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T19:40:09Z",
-      "items_seen": 100,
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "items_seen": 10,
       "items_new": 0,
-      "items_updated": 100,
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "items_updated": 10,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "cplt-noticias",
@@ -520,13 +520,13 @@
       "priority": "A",
       "frequency_hours": 12,
       "status": "ok",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T19:40:09Z",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "guild-derechos-digitales",
@@ -550,13 +550,13 @@
       "priority": "A",
       "frequency_hours": 24,
       "status": "ok",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T19:40:09Z",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
       "items_seen": 1,
       "items_new": 0,
       "items_updated": 0,
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "sea-coeva-datacenters",
@@ -639,13 +639,28 @@
       "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
       "priority": "A",
       "frequency_hours": 3,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T19:40:09Z",
-      "last_success_at": "2026-11-29T16:24:28Z",
-      "items_seen": 0,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "items_seen": 2,
       "items_new": 0,
+      "items_updated": 2,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
+    },
+    {
+      "id": "cgr-dictamenes",
+      "name": "Contraloría General · dictámenes temáticos",
+      "url": "https://www.contraloria.cl/apibusca/search/dictamenes",
+      "priority": "A",
+      "frequency_hours": 12,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T19:45:22Z",
+      "last_success_at": "2026-11-29T19:45:22Z",
+      "items_seen": 22,
+      "items_new": 22,
       "items_updated": 0,
-      "capture_environment": "github_actions",
+      "capture_environment": "local_manual",
       "last_success_environment": "local_manual"
     }
   ]

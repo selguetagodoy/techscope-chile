@@ -5,7 +5,7 @@ from html import escape
 from .storage import SITE, atomic_text
 
 GROUPS = (
-    ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "https://www.contraloria.cl/web/cgr/buscar-jurisprudencia"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-query=consulta"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?type=dictamen"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-query=consulta"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
     ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
     ("Histórico y datos", (("Histórico consultable", "radar/"), ("Congreso", "radar/#agenda"), ("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
     ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
@@ -59,6 +59,8 @@ def normalize(site=SITE):
         text=page.read_text(encoding="utf-8")
         prefix="./" if not route or '<base href="../"' in text else "../"
         old=text
+        if '<option value="dictamen">' not in text:
+            text=text.replace('<option value="norma">Norma</option>','<option value="norma">Norma</option><option value="dictamen">Dictamen de Contraloría</option>')
         text=text.replace("Bolet?n Oficial","Boletín Oficial").replace("Ver bolet?n ?","Ver boletín →")
         if re.search(r'<header class="site-header">',text) and 'id="search"' in text:
             text=re.sub(r'<nav class="main-nav[^"]*"[^>]*>.*?</nav>',lambda _:nav(prefix,route),text,count=1,flags=re.S)

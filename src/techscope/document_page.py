@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 from .navigation import header
 
 VERSION="20261129-doc3"
-TYPES={"norma":"Normativa","proyecto":"Proyecto legislativo","consulta":"Consulta pública","noticia":"Noticia o comunicado","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Evento"}
+TYPES={"dictamen":"Dictamen de Contraloría","norma":"Normativa","proyecto":"Proyecto legislativo","consulta":"Consulta pública","noticia":"Noticia o comunicado","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Evento"}
 def e(v): return escape(str(v or ""),quote=True)
 def safe_url(v):
     if not isinstance(v,str): return ""
@@ -27,7 +27,7 @@ def render_record(r,key,base):
     pub=str(r.get("published_at") or "")[:10]
     seen=str(r.get("first_seen_at") or "")[:10]
     dates=row("Publicación",pub or "Sin fecha confirmada")+row("Primera detección",seen)+row("Última detección",str(r.get("last_seen_at") or "")[:10])
-    fields="".join(row(label,r.get(field)) for label,field in (("Boletín","bulletin"),("Identificador oficial","official_identifier"),("Tipo de instrumento","instrument_type"),("Número de norma","norm_number"),("Etapa informada","stage"),("Urgencia informada","urgency"),("Estado informado","status"),("Fecha de evento","event_date"),("Inicio de vigencia","validity_start"),("Cierre","closing_at"),("Base de fecha","date_basis"),("Método de captura","capture_method")))
+    fields="".join(row(label,r.get(field)) for label,field in (("Fecha de emisión","document_date"),("Boletín","bulletin"),("Identificador oficial","official_identifier"),("Tipo de instrumento","instrument_type"),("Número de norma","norm_number"),("Etapa informada","stage"),("Urgencia informada","urgency"),("Estado informado","status"),("Fecha de evento","event_date"),("Inicio de vigencia","validity_start"),("Cierre","closing_at"),("Base de fecha","date_basis"),("Método de captura","capture_method")))
     refs=[]; used={url}
     for field in ("attachments","related_documents","related_links"):
         for a in r.get(field) or []:

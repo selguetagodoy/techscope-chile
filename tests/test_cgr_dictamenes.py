@@ -10,7 +10,9 @@ class CGRTest(unittest.TestCase):
         self.assertEqual(len(rows),1)
         self.assertEqual(rows[0]["record_type"],"dictamen")
         self.assertEqual(rows[0]["url"],"https://www.contraloria.cl/buscadorpdf/dictamenes/OF123N26/html")
-        self.assertTrue(rows[0]["published_at"].startswith("2026-10-02"))
+        self.assertIsNone(rows[0]["published_at"])
+        self.assertEqual(rows[0]["document_date"],"2026-10-02")
+        self.assertTrue(rows[0]["attachments"][0]["url"].endswith("/pdf"))
     def test_bad_schema(self):
         with self.assertRaises(FetchError):
             parse_hits({"error":"unavailable"},{"id":"cgr-dictamenes"},"datos personales",datetime.now(timezone.utc))

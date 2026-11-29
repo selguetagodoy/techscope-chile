@@ -284,7 +284,7 @@ def build_site():
     from .static_pages import slug
     records = [{**r, "detail_url": f"registro/{slug(r)}/"} for r in records]
     atomic_json(SITE / "data/records.json", records)
-    search_fields = ("id", "title", "summary", "organization", "published_at", "source_id", "record_type", "bulletin", "tags", "url", "detail_url")
+    search_fields = ("id", "title", "summary", "organization", "published_at", "document_date", "source_id", "record_type", "bulletin", "tags", "url", "detail_url")
     atomic_json(SITE / "data/search-index.json", {"items": [{k: r.get(k) for k in search_fields} for r in records]})
     public_status = copy.deepcopy(status)
     for row in public_status.get("sources", []):
