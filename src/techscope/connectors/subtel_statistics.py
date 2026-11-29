@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from datetime import date, datetime
 from io import BytesIO
+import unicodedata
 from urllib.parse import urljoin
 
 from lxml import html
@@ -16,7 +17,7 @@ MONTHS = {"ene": 1, "enero": 1, "feb": 2, "febrero": 2, "mar": 3, "marzo": 3,
 
 
 def _norm(value):
-    return " ".join(str(value or "").casefold().replace("á", "a").replace("é", "e").replace("í", "i").replace("ó", "o").replace("ú", "u").split())
+    return " ".join("".join(c for c in unicodedata.normalize("NFKD", str(value or "").casefold()) if not unicodedata.combining(c)).split())
 
 
 def _find_workbook_links(body: bytes, base_url: str):
@@ -27,8 +28,8 @@ def _find_workbook_links(body: bytes, base_url: str):
         href = anchor.get("href", "")
         if ".xlsx" not in href.casefold():
             continue
-        if "conexion" not in label and "conexiones" not in label:
-            label = _norm(href)
+        if "conexion" not in label or "internet" not in label:
+            continue
         if "fija" in label or "fijas" in label:
             found["fixed"] = urljoin(base_url, href)
         elif "movil" in label or "moviles" in label:
@@ -66,19 +67,20 @@ def _extract_series(workbook_bytes: bytes, sheet_hint: str, require_5g: bool = F
     observations = {}
     year = None
     total_col = fiveg_col = None
-    month_col = None
+    month_col = year_col = None
     for row in rows:
         cells = list(row)
         normalized = [_norm(v) for v in cells]
-        if len(normalized) > 1 and normalized[0] in {"ano", "año"} and normalized[1] == "mes":
-            month_col = 1
-            total_col = next((i for i, v in enumerate(normalized) if "total" in v and "conexion" in v), None)
-            fiveg_col = next((i for i, v in enumerate(normalized) if v == "5g" or "5g" in v), None)
-            if total_col is not None:
-                continue
+        year_header = next((i for i, v in enumerate(normalized) if v == "ano" and i+1 < len(normalized) and normalized[i+1] == "mes"), None)
+        if year_header is not None:
+            year_col, month_col = year_header, year_header+1
+            exact = "total de conexiones moviles" if require_5g else "total de conexiones"
+            total_col = next((i for i, v in enumerate(normalized) if v == exact), None)
+            fiveg_col = next((i for i, v in enumerate(normalized) if v == "total de conexiones 5g"), None)
+            continue
         if total_col is None or month_col is None or len(cells) <= max(total_col, month_col):
             continue
-        year_value = _number(cells[0])
+        year_value = _number(cells[year_col])
         if isinstance(year_value, int) and 1900 <= year_value <= 2200:
             year = year_value
         month_value = cells[month_col]
