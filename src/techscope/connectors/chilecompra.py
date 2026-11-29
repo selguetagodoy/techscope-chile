@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import json
 import os
+from datetime import datetime, timezone
 from urllib.parse import quote, unquote, urlsplit
 
 from .common import FetchError, get_url, make_record
@@ -26,6 +27,47 @@ OCDS_STATES = {
     "unsuccessful": "Desierta",
     "withdrawn": "Retirada",
 }
+
+def _deadline_passed(value, now):
+    if not value:
+        return False
+    raw = str(value).strip()
+    try:
+        if len(raw) == 10:
+            end = datetime.fromisoformat(raw).replace(
+                hour=23, minute=59, second=59, microsecond=999999,
+                tzinfo=getattr(now, "tzinfo", timezone.utc),
+            )
+        else:
+            end = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            if end.tzinfo is None:
+                end = end.replace(tzinfo=timezone.utc)
+        return end.astimezone(timezone.utc) < now.astimezone(timezone.utc)
+    except (TypeError, ValueError, OverflowError):
+        return False
+
+
+def _effective_status(status, closing_at, now):
+    label = str(status or "Estado no informado")
+    if label in {"Publicada", "Planificada"} and _deadline_passed(closing_at, now):
+        return "Cierre transcurrido; verificar ficha"
+    return label
+
+
+def _deadline_note(summary):
+    note = "El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio."
+    base = str(summary or "").strip()
+    if not base:
+        return note
+    return (base[:max(0, 700 - len(note) - 1)].rstrip() + " " + note).strip()
+
+
+def _clean_buyer_name(value):
+    parts = [part.strip() for part in str(value or "").split(" | ") if part.strip()]
+    if parts and all(normalized(part) == normalized(parts[0]) for part in parts):
+        return parts[0]
+    return " | ".join(parts) if parts else "Mercado Público"
+
 
 
 def _matches_technology(terms, title, description, items=()):
@@ -113,9 +155,18 @@ def _ticketed_fetch(source, state, now, records, ticket):
 
         buyer = item.get("Comprador") or {}
         dates = item.get("Fechas") or {}
+        closing_at = dates.get("FechaCierre") or item.get("FechaCierre") or old.get("closing_at")
         status = V1_STATES.get(
             str(item.get("CodigoEstado")),
             str(item.get("Estado") or "Estado no informado"),
+        )
+        status = _effective_status(status, closing_at, now)
+        summary = str(item.get("Descripcion") or old.get("summary") or
+                      "Licitación publicada en Mercado Público.")
+        if status == "Cierre transcurrido; verificar ficha":
+            summary = _deadline_note(summary)
+        buyer_name = _clean_buyer_name(
+            buyer.get("NombreOrganismo") or old.get("buyer") or old.get("organization")
         )
         href = (
             "https://www.mercadopublico.cl/Procurement/Modules/RFB/"
@@ -127,21 +178,19 @@ def _ticketed_fetch(source, state, now, records, ticket):
             external_id=code,
             title=str(item.get("Nombre") or title),
             url=href,
-            summary=str(item.get("Descripcion") or old.get("summary") or
-                        "Licitación publicada en Mercado Público."),
+            summary=summary,
             published_at=dates.get("FechaPublicacion") or item.get("FechaPublicacion") or
                          old.get("published_at"),
-            organization=buyer.get("NombreOrganismo") or old.get("organization") or "Mercado Público",
+            organization=buyer_name,
             record_type="licitacion",
             status=status,
             extra={
                 "procurement_code": code,
-                "buyer": buyer.get("NombreOrganismo") or old.get("buyer"),
+                "buyer": buyer_name,
                 "amount": item.get("MontoEstimado") if item.get("MontoEstimado") is not None
                           else old.get("amount"),
                 "currency": item.get("Moneda") or old.get("currency"),
-                "closing_at": dates.get("FechaCierre") or item.get("FechaCierre") or
-                              old.get("closing_at"),
+                "closing_at": closing_at,
                 "awarded_at": dates.get("FechaAdjudicacion"),
                 "territory": buyer.get("RegionUnidad") or old.get("territory"),
                 "commune": buyer.get("ComunaUnidad"),
@@ -154,7 +203,9 @@ def _ticketed_fetch(source, state, now, records, ticket):
     return out
 
 
-def _detail_record(source, code, payload, terms, existing=None, force_relevance=False):
+def _detail_record(source, code, payload, terms, existing=None, force_relevance=False, now=None):
+    if now is None:
+        now = datetime.now(timezone.utc)
     releases = payload.get("releases") or []
     releases = [release for release in releases if isinstance(release, dict)]
     if not releases:
@@ -185,7 +236,7 @@ def _detail_record(source, code, payload, terms, existing=None, force_relevance=
         ),
         {},
     )
-    buyer = entity.get("name") or buyer_party.get("name") or "Mercado Público"
+    buyer = _clean_buyer_name(entity.get("name") or buyer_party.get("name"))
     buyer_address = entity.get("address") or buyer_party.get("address") or {}
     if not isinstance(buyer_address, dict):
         buyer_address = {}
@@ -209,12 +260,16 @@ def _detail_record(source, code, payload, terms, existing=None, force_relevance=
     old = existing or {}
     status_raw = str(tender.get("status") or "").strip().lower()
     status = OCDS_STATES.get(status_raw, status_raw.title() if status_raw else "Estado no informado")
+    closing_at = tender_period.get("endDate") or old.get("closing_at")
+    status = _effective_status(status, closing_at, now)
     item_summary = "; ".join(
         str(item.get("description") or "").strip()
         for item in items[:3]
         if isinstance(item, dict) and item.get("description")
     )
     summary = description or old.get("summary") or item_summary or "Licitación registrada en Mercado Público."
+    if status == "Cierre transcurrido; verificar ficha":
+        summary = _deadline_note(summary)
     return make_record(
         source=source,
         external_id=code,
@@ -228,11 +283,12 @@ def _detail_record(source, code, payload, terms, existing=None, force_relevance=
         extra={
             "procurement_code": code,
             "ocid": release.get("ocid") or old.get("ocid"),
+            "ocds_release_at": release.get("date") or old.get("ocds_release_at"),
             "buyer": buyer,
             "amount": tender_value.get("amount") if tender_value.get("amount") is not None
                       else old.get("amount"),
             "currency": tender_value.get("currency") or old.get("currency"),
-            "closing_at": tender_period.get("endDate") or old.get("closing_at"),
+            "closing_at": closing_at,
             "awarded_at": max(award_dates) if award_dates else old.get("awarded_at"),
             "territory": buyer_address.get("region") or old.get("territory"),
             "commune": buyer_address.get("locality") or old.get("commune"),
@@ -364,7 +420,8 @@ def _public_ocds_fetch(source, state, now, records):
                 detail = read_detail(code)
                 successful += 1
                 record = _detail_record(
-                    source, code, detail, terms, existing=existing.get(code), force_relevance=True
+                    source, code, detail, terms, existing=existing.get(code),
+                    force_relevance=True, now=now
                 )
                 if record:
                     out.append(record)
@@ -385,7 +442,7 @@ def _public_ocds_fetch(source, state, now, records):
             seen_order.append(code)
             record = _detail_record(
                 source, code, detail, terms, existing=existing.get(code),
-                force_relevance=code in existing,
+                force_relevance=code in existing, now=now,
             )
             if record:
                 out.append(record)
