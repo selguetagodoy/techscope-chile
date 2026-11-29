@@ -65,11 +65,10 @@ def build_pages(records, weekly, status, stats):
         page=page.replace("<body>","<body data-default-view=\x22"+view+"\x22>")
         page=re.sub(r'<section([^>]*data-view="([^"]+)"[^>]*)>',lambda m:'<section'+re.sub(r'\s+hidden\b','',m[1])+(' hidden' if m[2]!=view else '')+'>',page)
         atomic_text(SITE/path/"index.html",page)
+    from .document_page import render_record
     for r in records:
-        key=slug(r); title=e(r.get("title")); url=e(r.get("url"))
-        attachments = "".join('<li><a href="'+e(a.get("url"))+'">'+e(a.get("title"))+'</a></li>' for a in r.get("attachments",[]))
-        attachment_block = "<h2>Documentos asociados</h2><ul>"+attachments+"</ul>" if attachments else ""
-        atomic_text(SITE/"registro"/key/"index.html",f'<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · TechScope Chile</title><meta property="og:title" content="{title}"><meta property="og:url" content="{BASE}registro/{key}/"><link rel="canonical" href="{BASE}registro/{key}/"><link rel="stylesheet" href="../../assets/styles.css"></head><body><main class="wrap section"><a href="../../radar/">← Radar documental</a><h1>{title}</h1><p>{e(date_label(r))} · {e(r.get("organization"))}</p><p class="semantic-status">{e("Revisión editorial completada" if r.get("editorial_status")=="reviewed" else "Fuente oficial · validación automática" if r.get("editorial_status")=="source_validated" else "Pendiente de revisión editorial · clasificación automática")}</p><h2>Documento indexado</h2><p>{e(r.get("summary") or "Consulta el documento original.")}</p><p><a href="{url}" rel="noopener noreferrer">Fuente original ↗</a></p>{attachment_block}<p class="footnote">La validación automática no equivale a revisión editorial humana.</p></main></body></html>')
+        key=slug(r)
+        atomic_text(SITE/"registro"/key/"index.html",render_record(r,key,BASE))
     # Withdraw static pages for records excluded by the quality gate.
     valid={slug(r) for r in records}
     for file in (SITE/"registro").glob("*/index.html"):
