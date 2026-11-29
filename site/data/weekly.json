@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-11-29T20:38:23Z",
-  "period_start": "2026-11-22T20:38:23Z",
-  "period_end": "2026-11-29T20:38:23Z",
-  "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T20:43:06Z",
+  "period_start": "2026-11-22T20:43:06Z",
+  "period_end": "2026-11-29T20:43:06Z",
+  "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
+    "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
     "Cámara · sesiones de comisiones (OpenData XML)",
-    "Observacom · Chile"
+    "SERNAC · actuaciones sobre mercados digitales"
   ],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
@@ -13,11 +14,11 @@
     {
       "id": "diario-oficial:CVE-2909658",
       "title": "Extracto de Notificación Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución Nº 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
-      "summary": "Documento publicado en el Diario Oficial. Revisar el texto y vigencia en la fuente original.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/27/44610/01/2909658.pdf",
-      "organization": "Diario Oficial de la República de Chile",
+      "organization": "TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA",
       "published_at": "2026-11-27T12:00:00Z",
-      "last_change_at": "2026-11-29T00:10:23Z",
+      "last_change_at": "2026-11-29T20:39:31Z",
       "editorial_status": "source_validated",
       "record_type": "norma",
       "source_id": "diario-oficial",
@@ -78,11 +79,11 @@
     {
       "id": "diario-oficial:CVE-2907953",
       "title": "Ley número 21.855.- Modifica la ley N° 21.719, que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales, en el sentido que indica",
-      "summary": "Documento publicado en el Diario Oficial. Revisar el texto y vigencia en la fuente original.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
-      "organization": "Diario Oficial de la República de Chile",
+      "organization": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
       "published_at": "2026-11-23T12:00:00Z",
-      "last_change_at": "2026-11-29T02:59:35Z",
+      "last_change_at": "2026-11-29T20:39:31Z",
       "editorial_status": "source_validated",
       "record_type": "norma",
       "source_id": "diario-oficial",

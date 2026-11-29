@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:38:23Z",
+  "generated_at": "2026-11-29T20:43:06Z",
   "items": [
     {
       "id": "senado-agenda:f0120fc9105dbc41002d4965",
@@ -28,11 +28,12 @@
           "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15975-25"
         }
       ],
+      "agenda_active": true,
       "first_seen_at": "2026-11-29T20:05:21Z",
-      "updated_at": "2026-11-29T20:05:21Z",
-      "last_change_at": "2026-11-29T20:05:21Z",
-      "last_seen_at": "2026-11-29T20:05:21Z",
-      "content_hash": "9636e2ea0db252450e03bff0de47b083d54c6150011113fdb65098ce2f90563f",
+      "last_seen_at": "2026-11-29T20:39:31Z",
+      "updated_at": "2026-11-29T20:39:31Z",
+      "last_change_at": "2026-11-29T20:39:31Z",
+      "content_hash": "28eeb971ae1698db61ae3699b8c645eaef7289f538a370f1e79b9b533fcd8ef4",
       "editorial_status": "pending_review",
       "detail_url": "registro/2b7e69636cbc823020580c80/"
     },
@@ -63,84 +64,14 @@
           "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=14838-03"
         }
       ],
+      "agenda_active": true,
       "first_seen_at": "2026-11-29T20:05:21Z",
-      "updated_at": "2026-11-29T20:05:21Z",
-      "last_change_at": "2026-11-29T20:05:21Z",
-      "last_seen_at": "2026-11-29T20:05:21Z",
-      "content_hash": "376f63eea2cab63354efed9590189d09155be6a59d857921a15e083ac6a7c9d2",
+      "last_seen_at": "2026-11-29T20:39:31Z",
+      "updated_at": "2026-11-29T20:39:31Z",
+      "last_change_at": "2026-11-29T20:39:31Z",
+      "content_hash": "fcfce1a1710388b6843d6ed1de4831830024d694239c02407b0083124809c7e8",
       "editorial_status": "pending_review",
       "detail_url": "registro/d51f6a661c692134212e7e67/"
-    },
-    {
-      "id": "senado-agenda:94a6979d1ed47b85716b9f91",
-      "source_id": "senado-agenda",
-      "external_id": "94a6979d1ed47b85716b9f91",
-      "record_type": "evento",
-      "title": "Sesión de comisión del Senado · de Obras Públicas",
-      "summary": "1.- ( Bol.N° 8654-15) Continuar el estudio del proyecto de ley, en segundo trámite constitucional, que modifica normas relativas al autocontrol en materia de pesaje respecto a empresas generadoras de carga. A esta sesión se ha invitado el Ministro de Obras Públicas y de Transportes y Telecomunicaciones.",
-      "published_at": null,
-      "organization": "Senado de la República",
-      "category_ids": [
-        "c01"
-      ],
-      "tags": [
-        "telecom"
-      ],
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
-      "status": "citada; sujeta a cambios",
-      "source_state": "ok",
-      "event_date": "2026-12-02",
-      "start_time": "12:30",
-      "commission": "de Obras Públicas",
-      "event_type": "sesión de comisión del Senado",
-      "venue": "Sala N° 4 de Comisiones, tercer piso, Valparaíso.",
-      "date_basis": "Fecha de sesión declarada en citación oficial",
-      "first_seen_at": "2026-11-29T16:24:28Z",
-      "last_seen_at": "2026-11-29T19:45:22Z",
-      "updated_at": "2026-11-29T19:45:22Z",
-      "last_change_at": "2026-11-29T19:45:22Z",
-      "content_hash": "f58df8cdcbc2b874c7bcd85d88bb90ca1319eae9ee9931ffd2419df12b46d67f",
-      "editorial_status": "pending_review",
-      "detail_url": "registro/dd0b3013dceb56ffc7bd8a53/"
-    },
-    {
-      "id": "senado-agenda:89f3c35f57d9830a227ffcfa",
-      "source_id": "senado-agenda",
-      "external_id": "89f3c35f57d9830a227ffcfa",
-      "record_type": "evento",
-      "title": "Sesión de comisión del Senado · de Transportes y Telecomunicaciones",
-      "summary": "1.- ( Bol.N° 17702-15) Iniciar el estudio de las indicaciones presentadas al proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 18.290, de Tránsito, para tipificar y sancionar la conducción temeraria de vehículos.",
-      "published_at": null,
-      "organization": "Senado de la República",
-      "category_ids": [
-        "c01"
-      ],
-      "tags": [
-        "telecom"
-      ],
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
-      "status": "citada; sujeta a cambios",
-      "source_state": "ok",
-      "event_date": "2026-12-02",
-      "start_time": "09:00",
-      "commission": "de Transportes y Telecomunicaciones",
-      "event_type": "sesión de comisión del Senado",
-      "venue": "Sala 5",
-      "date_basis": "Fecha de sesión declarada en citación oficial",
-      "bulletin": "17702-15",
-      "related_bulletins": [
-        {
-          "id": "17702-15",
-          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17702-15"
-        }
-      ],
-      "first_seen_at": "2026-11-29T16:24:28Z",
-      "last_seen_at": "2026-11-29T20:05:21Z",
-      "updated_at": "2026-11-29T20:05:21Z",
-      "last_change_at": "2026-11-29T20:05:21Z",
-      "content_hash": "6ee5242703043ea6cf9cb3c8ed21c81d93cd2bc931e9a6730b8f2db58df90b1a",
-      "editorial_status": "pending_review",
-      "detail_url": "registro/972bac3690616ed6b47359f0/"
     }
   ]
 }
