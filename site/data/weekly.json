@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-11-29T14:43:19Z",
-  "period_start": "2026-11-22T14:43:19Z",
-  "period_end": "2026-11-29T14:43:19Z",
-  "coverage": "parcial · 6 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T14:50:57Z",
+  "period_start": "2026-11-22T14:50:57Z",
+  "period_end": "2026-11-29T14:50:57Z",
+  "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
   "coverage_errors": [
-    "Agencia Nacional de Ciberseguridad · noticias institucionales (RSS)",
     "Cámara · citaciones de comisiones",
-    "ChileCompra · licitaciones tecnológicas",
-    "SERNAC · actuaciones sobre mercados digitales",
-    "CSIRT Nacional · alertas públicas (RSS)",
-    "Observacom · Chile"
+    "ChileCompra · licitaciones tecnológicas"
   ],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",

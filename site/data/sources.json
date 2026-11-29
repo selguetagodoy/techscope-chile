@@ -414,6 +414,16 @@
     "alternative_sources": null
   },
   {
+    "id": "sea-e-seia-datacenters",
+    "name": "SEA · expedientes e-SEIA de data centers (servicio ArcGIS público)",
+    "url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
+    "frequency_hours": 24,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
     "id": "cmf-open-consultations",
     "name": "CMF · Normativa en Consulta abierta",
     "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
