@@ -181,9 +181,9 @@
     },
     {
       "id": "anci-news",
-      "name": "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
+      "name": "Agencia Nacional de Ciberseguridad · noticias",
       "connector": "browser_snapshot",
-      "url": "https://anci.gob.cl/rss/noticias",
+      "url": "https://anci.gob.cl/noticias/",
       "frequency_hours": 3,
       "enabled": true,
       "api_docs_url": "https://anci.gob.cl/api/v1/docs/",
@@ -282,9 +282,9 @@
     },
     {
       "id": "camara-agenda",
-      "name": "Cámara · sesiones de comisiones (OpenData XML)",
+      "name": "Cámara · citaciones de comisiones",
       "connector": "browser_snapshot",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
       "frequency_hours": 3,
       "enabled": true,
       "record_types": [
@@ -327,7 +327,8 @@
         "camara.cl"
       ],
       "browser_capture_max_age_hours": 168,
-      "browser_fallback_connector": "camara_sessions"
+      "browser_fallback_connector": "camara_sessions",
+      "live_fallback_url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx"
     },
     {
       "id": "chilecompra-licitaciones",

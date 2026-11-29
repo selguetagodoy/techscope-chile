@@ -1,6 +1,6 @@
 # Capturas de navegador para TechScope
 
-TechScope puede importar texto visible de páginas oficiales cuando una fuente bloquea la lectura directa desde GitHub Actions.
+TechScope importa texto visible de las páginas oficiales cuando una fuente bloquea la lectura directa desde GitHub Actions. Los enlaces principales de ANCI y Cámara apuntan a esas páginas; el conector conserva sus endpoints de API como alternativa.
 
 ## Flujo
 

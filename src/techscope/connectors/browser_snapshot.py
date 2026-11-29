@@ -147,7 +147,10 @@ def fetch(source, state, now, records):
                 from .camara_sessions import fetch as live_fetch
             else:
                 raise FetchError("El conector alternativo configurado no está permitido.")
-            return live_fetch(source, state, now, records)
+            fallback_source = dict(source)
+            if source.get("live_fallback_url"):
+                fallback_source["url"] = source["live_fallback_url"]
+            return live_fetch(fallback_source, state, now, records)
         except FetchError as live_error:
             raise FetchError(
                 f"Captura de navegador no utilizable ({capture_error}); "
