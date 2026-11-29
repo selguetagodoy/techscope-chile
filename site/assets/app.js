@@ -22,10 +22,16 @@
   // Resolve from the app script, not the current page or its base element.
   const appScript=document.currentScript;
   const appRoot=appScript?.src?new URL('../',appScript.src):new URL('./',document.baseURI);
-  async function getJSON(path, fallback) {
-    try { const r = await fetch(new URL(path,appRoot), { cache:'no-store' }); if (!r.ok) throw new Error(String(r.status)); return await r.json(); }
-    catch (_) { return fallback; }
-  }
+  // Share in-flight and completed requests within this page only. A reload always checks the published snapshot.
+  const snapshotRequests=new Map();
+  window.TechScopeReadJSON=path=>{
+    const key=new URL(path,appRoot).href;
+    if(!snapshotRequests.has(key))snapshotRequests.set(key,fetch(key,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).catch(err=>{snapshotRequests.delete(key);throw err}));
+    return snapshotRequests.get(key);
+  };
+  async function getJSON(path,fallback){try{return await window.TechScopeReadJSON(path)}catch{return fallback}}
+  let inclusionRequest=null;
+  function loadInclusion(){if(!inclusionRequest&&window.TechScopeInclusion)inclusionRequest=window.TechScopeInclusion.init().then(()=>{if(!document.querySelector('#atlas')?.hidden)renderMap()});return inclusionRequest}
   function updateURL() {
     const p = new URLSearchParams(location.search);
     const values = {q:$('search').value.trim(),category:$('category').value,industry:$('industry').value,org:$('record-org')?.value,from:$('date-from').value,to:$('date-to').value,type:$('record-type').value};
@@ -61,7 +67,7 @@
     document.querySelectorAll('[data-view]').forEach(el=>el.hidden=el.dataset.view!==view);
     document.querySelectorAll('[data-nav]').forEach(el=>{const active=el.dataset.nav===view;el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
     if(view==='buscar') renderGlobalSearch();
-    if(view==='datos') {if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});renderTerritoryTable();mapDataRequest.then(()=>requestAnimationFrame(()=>{renderMap();if(map)map.invalidateSize();if(chart)chart.resize();}));}
+    if(view==='datos') {loadInclusion();if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});renderTerritoryTable();mapDataRequest.then(()=>requestAnimationFrame(()=>{renderMap();if(map)map.invalidateSize();if(chart)chart.resize();}));}
     if(hash==='atlas'||hash==='agenda'||hash==='cobertura')requestAnimationFrame(()=>$(hash)?.scrollIntoView());else if(hash!=='main')window.scrollTo(0,0);
   }
   let radarScope='official', mediaFilter='';
@@ -94,7 +100,7 @@
     const recent=official.filter(r=>r.published_at&&Date.parse(r.published_at)>=limit&&Date.parse(r.published_at)<=now);
     const rows=status.sources||[];
     const cut=status.generated_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(status.generated_at)):'—';
-    const cards=[['Últimos 7 días',fmtNum(recent.length),'Publicación institucional fechada'],['Actos y normas',fmtNum(official.filter(r=>r.record_type==='norma').length),'Documentos normativos indexados'],['Fuentes monitoreadas',fmtNum(rows.length),rows.filter(r=>r.status==='ok').length+' consultadas correctamente'],['Último corte',cut,status.generated_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(status.generated_at))+' · hora Chile':'Sin fecha disponible']];
+    const cards=[['Últimos 7 días',fmtNum(recent.length),'Publicaciones institucionales con fecha'],['Actos y normas',fmtNum(official.filter(r=>r.record_type==='norma').length),'Normas registradas en el archivo'],['Fuentes monitoreadas',fmtNum(rows.length),rows.filter(r=>r.status==='ok').length+' con captura correcta'],['Último corte',cut,status.generated_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(status.generated_at))+' · hora Chile':'Sin fecha disponible']];
     $('executive-metrics').innerHTML=cards.map(([label,value,note])=>'<div class="executive-metric"><span>'+esc(label)+'</span><strong>'+esc(value)+'</strong><small>'+esc(note)+'</small></div>').join('');
     const items=official.filter(r=>r.published_at&&!featuredIds.has(r.id)).sort((a,b)=>String(b.published_at).localeCompare(String(a.published_at))).slice(0,3);
     $('radar-preview').innerHTML=items.length?items.map(r=>'<article class="weekly-card source-'+sourceKind(r)+'"><div class="weekly-meta"><span class="source-badge">'+sourceLabel(r)+'</span> '+fmtDate(r.published_at)+' · '+esc(r.organization||'')+'</div><a href="'+esc(r.detail_url||r.url)+'">'+esc(r.title)+'</a></article>').join(''):'<p class="empty-state">No hay documentos institucionales disponibles.</p>';
@@ -465,7 +471,7 @@
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
-    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);window.TechScopeInclusion?.init().then(()=>{if(document.querySelector('#atlas:not([hidden])'))renderMap();});
+    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{radarPage=1;selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
