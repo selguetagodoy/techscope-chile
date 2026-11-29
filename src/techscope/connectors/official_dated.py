@@ -25,8 +25,19 @@ def dates_in(text):
 
 def txt(n):return " ".join(" ".join(n.itertext()).split())
 
-def parse_index(body,base,source,now):
-    doc=html.fromstring(body)
+def parse_index(body,base,source,now,encoding=None):
+    # Official indexes are UTF-8 unless the response or HTML declares another charset.
+    # lxml otherwise guesses Latin-1 for undeclared byte streams and corrupts accents.
+    if not encoding and isinstance(body,(bytes,bytearray)):
+        declared=re.search(rb"<meta[^>]+charset\\s*=\\s*['\\\"]?\\s*([\\w.-]+)",body[:4096],re.I)
+        if declared:
+            encoding=declared.group(1).decode("ascii",errors="ignore")
+        elif body.startswith((b"\\xff\\xfe",b"\\xfe\\xff")):
+            encoding="utf-16"
+        else:
+            encoding="utf-8"
+    parser=html.HTMLParser(encoding=encoding or "utf-8") if isinstance(body,(bytes,bytearray)) else html.HTMLParser()
+    doc=html.fromstring(body,parser=parser)
     out={}
     recognized=0
     for a in doc.xpath("//a[@href]"):
@@ -84,4 +95,8 @@ def parse_index(body,base,source,now):
 def fetch(source,state,now,records):
     url=source["url"].format(year=now.year)
     body,response=get_url(url,state,source["id"]+":"+str(now.year))
-    return [] if body is None else parse_index(body,response.url,source,now)
+    if body is None:return []
+    content_type=response.headers.get("Content-Type","")
+    charset=re.search(r"(?i)\\bcharset\\s*=\\s*[\"']?([\\w.-]+)",content_type)
+    encoding=charset.group(1) if charset else None
+    return parse_index(body,response.url,source,now,encoding)
