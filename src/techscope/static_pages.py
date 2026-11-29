@@ -42,7 +42,7 @@ def build_pages(records, weekly, status, stats):
     if items:
         template=re.sub(r'(<tbody id="source-catalog-list">).*?(</tbody>)',lambda m:m[1]+catalog_rows(items)+m[2],template,count=1,flags=re.S)
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
-    official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and r.get("record_type")!="evento"]
+    official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and not str(r.get("source_id") or "").startswith(("press-", "guild-")) and r.get("record_type")!="evento"]
     featured={r["id"] for r in weekly[:8]}
     recent=[r for r in official if r.get("published_at") and r["id"] not in featured][:3]
     from datetime import datetime, timezone, timedelta
