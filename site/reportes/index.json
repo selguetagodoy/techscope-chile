@@ -1,5 +1,28 @@
 [
   {
+    "report_id": "20261129-2004-daily",
+    "kind": "daily",
+    "title": "Reporte diario",
+    "generated_at": "2026-11-29T23:04:43Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-11-29T22:59:33Z",
+    "period_end": "2026-11-29T23:04:43Z",
+    "coverage": "parcial · 1 fuentes con error, sin captura o desactualizadas",
+    "coverage_errors": [
+      "Observacom · Chile (no disponible temporalmente)"
+    ],
+    "record_ids": [],
+    "regulatory_item_ids": [],
+    "record_item_count": 0,
+    "regulatory_item_count": 0,
+    "item_count": 0,
+    "markdown_url": "reportes/2026/11/20261129-2004-daily.md",
+    "text_url": "reportes/2026/11/20261129-2004-daily.txt",
+    "html_url": "reportes/2026/11/20261129-2004-daily.html",
+    "csv_url": "reportes/2026/11/20261129-2004-daily.csv",
+    "pdf_url": "reportes/2026/11/20261129-2004-daily.pdf"
+  },
+  {
     "report_id": "20261129-1959-daily",
     "kind": "daily",
     "title": "Reporte diario",
