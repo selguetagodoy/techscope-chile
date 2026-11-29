@@ -120,3 +120,7 @@ This is an independent public-source research project. Researchers, policy analy
 ## Recuperación selectiva de fuentes
 
 En GitHub Actions, ejecutar «TechScope · captura y reportes» manualmente con el campo `source` (ID exacto de fuente activa). En un entorno local autorizado, con las dependencias instaladas, usar `python -m techscope collect --force --source anci-news --source sernac-noticias` con `PYTHONPATH=src`. La ejecución local se identifica como `local_manual`; no certifica disponibilidad desde GitHub Actions. No se deben sortear restricciones de acceso ni publicar credenciales. La Cámara conserva su enlace institucional y un estado de cobertura parcial cuando las citaciones no están disponibles.
+
+## Verificación de integridad y actualización manual
+
+La captura y el despliegue verifican los destinos locales de todas las páginas HTML antes de publicar. Ejecutar localmente con PYTHONPATH=src python -m techscope.link_audit --site site. La comprobación excluye enlaces externos y fragmentos dinámicos: no sustituye el monitoreo de fuentes. El botón público Actualizar comprueba si existe un nuevo corte; la captura forzada está reservada a administradores mediante [GitHub Actions](https://github.com/selguetagodoy/techscope-chile/actions/workflows/automation.yml). No se requiere exponer un token de GitHub en el navegador.

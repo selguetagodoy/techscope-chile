@@ -12,7 +12,7 @@
   };
   const fmtNum = (v, digits=0) => v == null || Number.isNaN(Number(v)) ? '—' : new Intl.NumberFormat('es-CL', { maximumFractionDigits:digits }).format(Number(v));
   const csvCell = (value) => { const text=String(value??'');const safe=/^[=+\-@]/.test(text.trimStart())?`'${text}`:text;return `"${safe.replaceAll('"','""')}"`; };
-  const labelType = (v) => ({ norma:'Norma', proyecto:'Proyecto legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
+  const labelType = (v) => ({ norma:'Norma', dictamen:'Dictamen de Contraloría', proyecto:'Proyecto legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
   let records = [], sources = [], sourceCatalog = [], taxonomy = { categories:[], industry_presets:[] }, status = {};
   let statistics = { indicators:[], territories:{regions:[],communes:[]} }, purchases = [], events = [];
   let regulatoryLibrary={items:[]}, cyberObligations={items:[]}, oivRegistry={items:[]}, regulatoryCalendar={items:[]};
@@ -45,6 +45,7 @@
     const rows=status.sources||[], ok=rows.filter(x=>x.status==='ok').length;
     $('header-update').textContent=status.generated_at ? 'Actualizado: '+chileDateTime(status.generated_at)+' · '+ok+'/'+rows.length+' fuentes' : 'Información y fuentes';
     $('header-update').title='Consulta cobertura y fechas de actualización';
+    $('header-update').dataset.tsCut=status.generated_at||'';
   }
   function decodeTopology(t){
     if(t?.type!=='Topology'||!Array.isArray(t.arcs))throw new Error('Invalid topology');
