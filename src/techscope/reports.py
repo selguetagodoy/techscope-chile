@@ -4,6 +4,7 @@ import html
 import json
 import csv
 import io
+from xml.sax.saxutils import escape as xml_escape
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -153,6 +154,7 @@ def generate(kind: str = "daily"):
     txt_path = root / f"{report_id}.txt"
     html_path = root / f"{report_id}.html"
     csv_path = root / f"{report_id}.csv"
+    pdf_path = root / f"{report_id}.pdf"
     summary = {
         "report_id": report_id, "kind": kind, "title": titles[kind],
         "generated_at": iso(now), "timezone": timezone_name,
@@ -168,6 +170,7 @@ def generate(kind: str = "daily"):
         "text_url": str(txt_path.relative_to(SITE)).replace("\\", "/"),
         "html_url": str(html_path.relative_to(SITE)).replace("\\", "/"),
         "csv_url": str(csv_path.relative_to(SITE)).replace("\\", "/"),
+        "pdf_url": str(pdf_path.relative_to(SITE)).replace("\\", "/"),
     }
     atomic_text(md_path, markdown)
     atomic_text(txt_path, plain)
@@ -178,6 +181,24 @@ def generate(kind: str = "daily"):
         return safe
     html_body = "\n".join(f"<p>{html_line(line)}</p>" for line in md if line.strip())
     atomic_text(html_path, f"<!doctype html><html lang=\"es\"><meta charset=\"utf-8\"><title>{html.escape(titles[kind])}</title><main><h1>{html.escape(titles[kind])}</h1>{html_body}</main></html>\n")
+    # Generate a printable, text-searchable PDF from the same verified report.
+    from reportlab.lib import colors
+    from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle
+    from reportlab.lib.pagesizes import A4
+    from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer
+    from reportlab.lib.enums import TA_LEFT
+    styles = getSampleStyleSheet()
+    styles.add(ParagraphStyle(name="ScopeBody", fontName="Helvetica", fontSize=9, leading=13, textColor=colors.HexColor("#334155"), spaceAfter=6, alignment=TA_LEFT))
+    styles.add(ParagraphStyle(name="ScopeHeading", fontName="Helvetica-Bold", fontSize=16, leading=20, textColor=colors.HexColor("#0F4C81"), spaceAfter=10))
+    story = [Paragraph("TECHSCOPE CHILE", styles["ScopeHeading"])]
+    for line in md:
+        if not line.strip():
+            continue
+        clean = xml_escape(line.replace("**", "").replace("# ", "").replace("## ", ""))
+        clean = __import__("re").sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" color="#0F4C81">\1</a>', clean)
+        story.append(Paragraph(clean, styles["ScopeHeading"] if line.startswith("#") else styles["ScopeBody"]))
+    root.mkdir(parents=True, exist_ok=True)
+    SimpleDocTemplate(str(pdf_path), pagesize=A4, title=titles[kind], author="TechScope Chile", rightMargin=42, leftMargin=42, topMargin=42, bottomMargin=42).build(story)
     csv_buffer = io.StringIO(newline="")
     fields = ("source_class", "id", "published_at", "record_type", "title", "organization", "bulletin", "status", "summary", "related_instruments", "date_basis", "url")
     writer = csv.DictWriter(csv_buffer, fieldnames=fields, extrasaction="ignore")

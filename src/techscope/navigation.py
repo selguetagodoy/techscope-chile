@@ -68,8 +68,10 @@ def normalize(site=SITE):
         text=re.sub(r'<span class="brand-mark" aria-hidden="true">.*?</span>',lambda _:f'<span class="brand-mark" aria-hidden="true"><img src="{prefix}assets/brand.svg" alt="" width="44" height="44"></span>',text,count=1,flags=re.S)
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
-        if 'assets/navigation.js' not in text:
-            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=master1" defer></script></body>',1)
+        if 'assets/navigation.js' in text:
+            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=master2',text)
+        else:
+            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=master2" defer></script></body>',1)
         footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto independiente creado por Sebastián Elgueta Godoy. Información pública con trazabilidad documental.</p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://selguetagodoy.github.io/contacto.html" target="_blank" rel="noopener noreferrer">Contacto profesional ↗</a><a href="https://selguetagodoy.github.io/sobre-mi.html" target="_blank" rel="noopener noreferrer">Perfil del creador ↗</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="https://github.com/selguetagodoy/techscope-chile">Repositorio</a><a href="{prefix}reportes/">Reportes</a></nav></footer>')
         if re.search(r'<footer class="page-footer[^"]*"',text):
             text=re.sub(r'<footer class="page-footer[^"]*"[^>]*>.*?</footer>',lambda _:footer,text,count=1,flags=re.S)
@@ -80,6 +82,7 @@ def normalize(site=SITE):
             tile_html="".join(f'<a href="{path}"><strong>{escape(title)}</strong><span>{escape(desc)}</span></a>' for title,desc,path in tiles)
             text=re.sub(r'(<section data-view="resumen" class="section sector-entry">.*?<div class="sector-tiles">).*?(</div>)',lambda m:m[1]+tile_html+m[2],text,count=1,flags=re.S)
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)
+        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=master2',text)
         if not route:
             text=home_order(text)
         if route in VIEW_ROUTES:

@@ -67,6 +67,7 @@ def run_schedule(cron: str | None):
     """Run the operation associated with the scheduled GitHub Actions cron string."""
     if not cron:
         collect(force=True)
+        generate("daily")
         build_site()
         return
     cron = cron.strip().strip("'").strip('"')
