@@ -141,9 +141,11 @@
     $('drawer-copy').onclick=async()=>{const r=drawerRecord;if(!r)return;const date=r.published_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'long',day:'numeric'}).format(new Date(r.published_at)):'s. f.';const citation=(r.organization||'Fuente institucional')+'. ('+date+'). '+r.title+'. '+r.url;try{await navigator.clipboard.writeText(citation);$('drawer-feedback').textContent='Cita copiada.';}catch{const field=document.createElement('textarea');field.value=citation;$('drawer-feedback').replaceChildren(field);field.select();}};
     $('record-list').addEventListener('click',e=>{const link=e.target.closest('[data-doc]');if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openDocument(link.dataset.doc,link);});
   }
+  let oivSearchPromise=null, oivSearchReady=false;
   function renderGlobalSearch(){
     const q=searchTerm(), target=$('global-results');if(!target)return;
     if(!q){target.innerHTML='<p class="empty-state">Escribe una ley, resolución, obligación, entidad, materia o palabra clave.</p>';return;}
+    if(!oivSearchReady&&!oivSearchPromise){oivSearchPromise=getJSON('data/oiv-register.json',null).then(data=>{if(data){oivRegistry=data;oivSearchReady=true}oivSearchPromise=null;if(data&&searchTerm())renderGlobalSearch()});}
     const matches=(items,fields)=>items.filter(r=>normalize(fields.map(f=>Array.isArray(r[f])?r[f].join(' '):(r[f]||'')).join(' ')).includes(q));
     const queryId=q.replace(/^ley\s*/,'').replace(/[^a-z0-9]/g,'');
     const regRows=matches(regulatoryLibrary.items||[],['id','instrument_id','instrument_number','title','authority','sector','status','summary','subjects','related_instruments']).sort((a,b)=>{
@@ -156,7 +158,7 @@
     const groups=[
       ['Biblioteca normativa',regRows],
       ['Obligaciones de ciberseguridad',obligationRows],
-      ['Operadores de importancia vital',oivRows],
+      [oivSearchReady?'Operadores de importancia vital':'Operadores de importancia vital · consultando índice',oivRows],
       ['Calendario regulatorio',calendarRows],
       ['Radar documental',matches(records,['title','summary','organization','bulletin']).map(r=>[r.title,r.detail_url||r.url])],
       ['Series estadísticas',matches(statistics.indicators||[],['title','source']).map(r=>[r.title,'datos/'])],
@@ -460,7 +462,7 @@
   }
   async function init() {
     const [r,s,t,st,reports,weekly,stats,geo,purchaseData,eventData,catalog,deadlines,pipeline,regDocs,obligationData,oivData,calendarData] = await Promise.all([
-      getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),getJSON('data/regulatory-library.json',{items:[]}),getJSON('data/cyber-obligations.json',{items:[]}),getJSON('data/oiv-register.json',{items:[]}),getJSON('data/regulatory-calendar.json',{items:[]})
+      getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),getJSON('data/regulatory-library.json',{items:[]}),getJSON('data/cyber-obligations.json',{items:[]}),Promise.resolve({items:[]}),getJSON('data/regulatory-calendar.json',{items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
     setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);window.TechScopeInclusion?.init().then(()=>{if(document.querySelector('#atlas:not([hidden])'))renderMap();});
