@@ -3,16 +3,16 @@
     "camara-open-data:retornarMensajesXAnno:2026": {},
     "camara-open-data:retornarMocionesXAnno:2026": {},
     "diario-oficial:28-11-2026": {
-      "last_modified": "Sat, 28 Nov 2026 21:45:26 -03"
+      "last_modified": "Sat, 28 Nov 2026 21:48:52 -03"
     },
     "diario-oficial:27-11-2026": {
-      "last_modified": "Sat, 28 Nov 2026 21:45:28 -03"
+      "last_modified": "Sat, 28 Nov 2026 21:48:54 -03"
     },
     "diario-oficial:26-11-2026": {
-      "last_modified": "Sat, 28 Nov 2026 21:45:30 -03"
+      "last_modified": "Sat, 28 Nov 2026 21:48:57 -03"
     },
     "diario-oficial:25-11-2026": {
-      "last_modified": "Sat, 28 Nov 2026 21:45:32 -03"
+      "last_modified": "Sat, 28 Nov 2026 21:48:59 -03"
     },
     "bcn-leychile:1209272": {
       "etag": "W/\"15f38-89fb3J9WpUSCdcbd1rSgdsdHzqc\""
@@ -68,12 +68,16 @@
     "subtel-consultations:grouped-v2": {},
     "mop-dpa:dpa2020": {
       "etag": "\"1634357576\""
+    },
+    "censo-2024-internet": {
+      "etag": "\"6931c15c-4f44e\"",
+      "last_modified": "Thu, 04 Dec 2025 17:14:04 GMT"
     }
   },
   "sources": {
     "camara-open-data": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 42,
       "items_new": 0,
@@ -81,8 +85,8 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -90,8 +94,8 @@
       "error": null
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -99,26 +103,26 @@
       "error": null
     },
     "bcn-leychile": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
       "last_success_at": "2026-11-29T00:45:19Z",
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": null
+      "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1209272: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
       "last_success_at": "2026-11-29T00:45:19Z",
-      "status": "ok",
-      "items_seen": 9,
-      "items_new": 9,
+      "status": "error",
+      "items_seen": 0,
+      "items_new": 0,
       "items_updated": 0,
-      "error": null
+      "error": "FetchError: GET https://anci.gob.cl/noticias/: HTTP 403; no se reintenta"
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -126,17 +130,17 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 36,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -144,8 +148,8 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -153,7 +157,7 @@
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
       "last_success_at": null,
       "status": "error",
       "items_seen": 0,
@@ -162,7 +166,7 @@
       "error": "FetchError: GET https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: HTTP 403; no se reintenta"
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
       "last_success_at": null,
       "status": "unconfigured",
       "items_seen": 0,
@@ -171,8 +175,8 @@
       "error": "Requiere configurar el secreto CHILECOMPRA_API_TICKET en GitHub Actions."
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -180,17 +184,17 @@
       "error": null
     },
     "censo-2024-internet": {
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
-      "last_success_at": "2026-11-29T00:47:05Z",
-      "last_attempt_at": "2026-11-29T00:47:05Z",
-      "error": null,
       "items_seen": 346,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -198,8 +202,8 @@
       "error": null
     },
     "mop-dpa": {
-      "last_attempt_at": "2026-11-29T00:45:19Z",
-      "last_success_at": "2026-11-29T00:45:19Z",
+      "last_attempt_at": "2026-11-29T00:48:33Z",
+      "last_success_at": "2026-11-29T00:48:33Z",
       "status": "ok",
       "items_seen": 345,
       "items_new": 0,
