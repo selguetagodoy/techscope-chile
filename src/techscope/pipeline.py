@@ -46,11 +46,11 @@ def _content_hash(record: dict) -> str:
 
 def _migrated_identity(record):
     source = record.get("source_id")
-    if source not in {"anci-news", "csirt-alerts"}:
+    if source not in {"anci-news", "csirt-alerts", "sernac-noticias"}:
         return None
     url = urlsplit(record.get("url") or "")
     host = (url.hostname or "").lower().removeprefix("www.")
-    if host not in {"anci.gob.cl", "csirt.gob.cl"} or not url.path:
+    if host not in {"anci.gob.cl", "csirt.gob.cl", "sernac.cl"} or not url.path:
         return None
     return source, host, url.path.rstrip("/").lower()
 

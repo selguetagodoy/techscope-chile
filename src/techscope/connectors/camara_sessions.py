@@ -161,24 +161,28 @@ def parse_citation_page(body,source,now,url,week_key):
     return out
 
 def fetch_official_agenda(source,state,now):
-    index_url="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
-    index_key=source["id"]+":official-html-index"
-    cache=state.get("http",{}).get(index_key,{})
-    cache.pop("etag",None);cache.pop("last_modified",None)
-    body,_=get_url(index_url,state,index_key)
-    if not body:raise FetchError("Cámara: índice HTML de citaciones vacío")
-    try:doc=lxml_html.fromstring(body)
-    except (ValueError,TypeError) as exc:raise FetchError("Cámara: índice HTML inválido") from exc
     today=now.date();end=today+timedelta(days=source.get("window_days",30))
-    weeks={}
-    for href in doc.xpath("//a[@href]/@href"):
-        match=re.search(r"citaciones_semana\.aspx\?prmSemana=(\d{4})-(\d{1,2})",href,re.I)
-        if not match:continue
-        year,week=int(match.group(1)),int(match.group(2))
-        try:start=date.fromisocalendar(year,week,1)
-        except ValueError:continue
-        if start+timedelta(days=6)<today or start>end:continue
-        weeks[(year,week)]=urljoin(index_url,href)
+    weeks={};errors=[]
+    for index_url in source.get("official_index_urls",["https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"]):
+        index_key=source["id"]+":official-html-index:"+index_url.rsplit("/",1)[-1]
+        cache=state.get("http",{}).get(index_key,{})
+        cache.pop("etag",None);cache.pop("last_modified",None)
+        try:
+            body,_=get_url(index_url,state,index_key)
+            if not body:raise FetchError("Índice vacío")
+            doc=lxml_html.fromstring(body)
+        except (FetchError,ValueError,TypeError) as exc:
+            errors.append(str(exc));continue
+        for href in doc.xpath("//a[@href]/@href"):
+            match=re.search(r"citaciones_semana\.aspx\?prmSemana=(\d{4})-(\d{1,2})",href,re.I)
+            if not match:continue
+            year,week=int(match.group(1)),int(match.group(2))
+            try:start=date.fromisocalendar(year,week,1)
+            except ValueError:continue
+            if start+timedelta(days=6)<today or start>end:continue
+            weeks[(year,week)]=urljoin(index_url,href)
+        if weeks:break
+    if not weeks and errors:raise FetchError("Cámara: índices oficiales sin semanas verificables; "+" | ".join(errors))
     if not weeks:raise FetchError("Cámara: el índice no lista semanas dentro del horizonte")
     output=[]
     for year,week in sorted(weeks,key=lambda key:(key[0],key[1])):
