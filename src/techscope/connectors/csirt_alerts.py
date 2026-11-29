@@ -61,7 +61,6 @@ def parse_items(payload: dict, source: dict) -> list[dict]:
             extra={
                 "regulatory_sector": "ciberseguridad",
                 "document_kind": "alerta técnica; no es norma",
-                "api_source_url": source["url"],
             },
         )
         if record:
