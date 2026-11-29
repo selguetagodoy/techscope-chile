@@ -1,0 +1,495 @@
+{
+  "source_id": "world-bank-digital-indicators",
+  "source": "Banco Mundial",
+  "source_url": "https://api.worldbank.org/v2/country/CHL/indicator",
+  "captured_at": "2026-11-28T21:10:23-03:00",
+  "indicators": [
+    {
+      "id": "IT.NET.USER.ZS",
+      "title": "Personas que usan Internet",
+      "unit": "% de la población",
+      "frequency": "anual",
+      "territorial_level": "país",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=100",
+      "observations": [
+        {
+          "period": "1990",
+          "value": 0
+        },
+        {
+          "period": "1992",
+          "value": 0.0365
+        },
+        {
+          "period": "1993",
+          "value": 0.0718
+        },
+        {
+          "period": "1994",
+          "value": 0.141
+        },
+        {
+          "period": "1995",
+          "value": 0.347
+        },
+        {
+          "period": "1996",
+          "value": 0.683
+        },
+        {
+          "period": "1997",
+          "value": 1.06
+        },
+        {
+          "period": "1998",
+          "value": 1.66
+        },
+        {
+          "period": "1999",
+          "value": 4.1
+        },
+        {
+          "period": "2000",
+          "value": 16.6
+        },
+        {
+          "period": "2001",
+          "value": 19.1
+        },
+        {
+          "period": "2002",
+          "value": 22.1
+        },
+        {
+          "period": "2003",
+          "value": 25.4737788864723
+        },
+        {
+          "period": "2004",
+          "value": 28.1779101232438
+        },
+        {
+          "period": "2005",
+          "value": 31.1753006
+        },
+        {
+          "period": "2006",
+          "value": 34.4977511736017
+        },
+        {
+          "period": "2007",
+          "value": 35.90000153
+        },
+        {
+          "period": "2008",
+          "value": 37.29999924
+        },
+        {
+          "period": "2009",
+          "value": 41.56
+        },
+        {
+          "period": "2010",
+          "value": 45
+        },
+        {
+          "period": "2011",
+          "value": 52.2496072877744
+        },
+        {
+          "period": "2012",
+          "value": 55.04999924
+        },
+        {
+          "period": "2013",
+          "value": 58
+        },
+        {
+          "period": "2014",
+          "value": 61.11000061
+        },
+        {
+          "period": "2015",
+          "value": 76.6295919508796
+        },
+        {
+          "period": "2016",
+          "value": 83.5585860244169
+        },
+        {
+          "period": "2017",
+          "value": 82.3274869338464
+        },
+        {
+          "period": "2018",
+          "value": 84.90000153
+        },
+        {
+          "period": "2019",
+          "value": 85.01760101
+        },
+        {
+          "period": "2020",
+          "value": 87.45929718
+        },
+        {
+          "period": "2021",
+          "value": 90.23280334
+        },
+        {
+          "period": "2022",
+          "value": 92.31819916
+        },
+        {
+          "period": "2023",
+          "value": 94.45742345
+        },
+        {
+          "period": "2024",
+          "value": 95.590243
+        }
+      ],
+      "period_start": "1990",
+      "period_end": "2024"
+    },
+    {
+      "id": "IT.NET.BBND.P2",
+      "title": "Suscripciones de banda ancha fija",
+      "unit": "suscripciones por cada 100 personas",
+      "frequency": "anual",
+      "territorial_level": "país",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.BBND.P2?format=json&per_page=100",
+      "observations": [
+        {
+          "period": "2000",
+          "value": 0.0495367699252466
+        },
+        {
+          "period": "2001",
+          "value": 0.425424906858004
+        },
+        {
+          "period": "2002",
+          "value": 1.18839003211328
+        },
+        {
+          "period": "2003",
+          "value": 2.1980620979345
+        },
+        {
+          "period": "2004",
+          "value": 2.95838310994246
+        },
+        {
+          "period": "2005",
+          "value": 4.33404869770695
+        },
+        {
+          "period": "2006",
+          "value": 6.12777303799489
+        },
+        {
+          "period": "2007",
+          "value": 7.81155668439604
+        },
+        {
+          "period": "2008",
+          "value": 8.47543807264427
+        },
+        {
+          "period": "2009",
+          "value": 9.72781991672884
+        },
+        {
+          "period": "2010",
+          "value": 10.4144501306757
+        },
+        {
+          "period": "2011",
+          "value": 11.5909712274496
+        },
+        {
+          "period": "2012",
+          "value": 12.3655190651996
+        },
+        {
+          "period": "2013",
+          "value": 12.9765829219485
+        },
+        {
+          "period": "2014",
+          "value": 13.9369112350151
+        },
+        {
+          "period": "2015",
+          "value": 15.0681266925704
+        },
+        {
+          "period": "2016",
+          "value": 15.9005028734256
+        },
+        {
+          "period": "2017",
+          "value": 16.5009633130641
+        },
+        {
+          "period": "2018",
+          "value": 17.2066645597348
+        },
+        {
+          "period": "2019",
+          "value": 17.8649532986793
+        },
+        {
+          "period": "2020",
+          "value": 19.4305872645094
+        },
+        {
+          "period": "2021",
+          "value": 22.0140443723879
+        },
+        {
+          "period": "2022",
+          "value": 22.7901897178525
+        },
+        {
+          "period": "2023",
+          "value": 22.9954165646133
+        },
+        {
+          "period": "2024",
+          "value": 23.731405742065
+        }
+      ],
+      "period_start": "2000",
+      "period_end": "2024"
+    },
+    {
+      "id": "IT.CEL.SETS.P2",
+      "title": "Suscripciones móviles celulares",
+      "unit": "suscripciones por cada 100 personas",
+      "frequency": "anual",
+      "territorial_level": "país",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.CEL.SETS.P2?format=json&per_page=100",
+      "observations": [
+        {
+          "period": "1960",
+          "value": 0
+        },
+        {
+          "period": "1965",
+          "value": 0
+        },
+        {
+          "period": "1970",
+          "value": 0
+        },
+        {
+          "period": "1975",
+          "value": 0
+        },
+        {
+          "period": "1976",
+          "value": 0
+        },
+        {
+          "period": "1977",
+          "value": 0
+        },
+        {
+          "period": "1978",
+          "value": 0
+        },
+        {
+          "period": "1979",
+          "value": 0
+        },
+        {
+          "period": "1980",
+          "value": 0
+        },
+        {
+          "period": "1981",
+          "value": 0
+        },
+        {
+          "period": "1982",
+          "value": 0
+        },
+        {
+          "period": "1983",
+          "value": 0
+        },
+        {
+          "period": "1984",
+          "value": 0
+        },
+        {
+          "period": "1985",
+          "value": 0
+        },
+        {
+          "period": "1986",
+          "value": 0
+        },
+        {
+          "period": "1987",
+          "value": 0
+        },
+        {
+          "period": "1988",
+          "value": 0
+        },
+        {
+          "period": "1989",
+          "value": 0.037216408
+        },
+        {
+          "period": "1990",
+          "value": 0.104332892
+        },
+        {
+          "period": "1991",
+          "value": 0.266451437
+        },
+        {
+          "period": "1992",
+          "value": 0.467541804
+        },
+        {
+          "period": "1993",
+          "value": 0.608541585
+        },
+        {
+          "period": "1994",
+          "value": 0.814113391
+        },
+        {
+          "period": "1995",
+          "value": 1.368639745
+        },
+        {
+          "period": "1996",
+          "value": 2.185860172
+        },
+        {
+          "period": "1997",
+          "value": 2.766776987
+        },
+        {
+          "period": "1998",
+          "value": 6.429716534
+        },
+        {
+          "period": "1999",
+          "value": 14.89605908
+        },
+        {
+          "period": "2000",
+          "value": 21.940177255205
+        },
+        {
+          "period": "2001",
+          "value": 32.5225204603793
+        },
+        {
+          "period": "2002",
+          "value": 39.3765893078697
+        },
+        {
+          "period": "2003",
+          "value": 45.3565896058797
+        },
+        {
+          "period": "2004",
+          "value": 57.2138183202879
+        },
+        {
+          "period": "2005",
+          "value": 64.650532290548
+        },
+        {
+          "period": "2006",
+          "value": 75.4173719554466
+        },
+        {
+          "period": "2007",
+          "value": 83.706530292478
+        },
+        {
+          "period": "2008",
+          "value": 87.8710347676476
+        },
+        {
+          "period": "2009",
+          "value": 96.7106593278871
+        },
+        {
+          "period": "2010",
+          "value": 115.54453101319
+        },
+        {
+          "period": "2011",
+          "value": 128.604683221629
+        },
+        {
+          "period": "2012",
+          "value": 136.656261082535
+        },
+        {
+          "period": "2013",
+          "value": 133.778091102587
+        },
+        {
+          "period": "2014",
+          "value": 132.559670334991
+        },
+        {
+          "period": "2015",
+          "value": 128.583971575207
+        },
+        {
+          "period": "2016",
+          "value": 127.565123343064
+        },
+        {
+          "period": "2017",
+          "value": 124.000811902967
+        },
+        {
+          "period": "2018",
+          "value": 133.270134198082
+        },
+        {
+          "period": "2019",
+          "value": 130.492770400522
+        },
+        {
+          "period": "2020",
+          "value": 129.413740104604
+        },
+        {
+          "period": "2021",
+          "value": 136.571581265001
+        },
+        {
+          "period": "2022",
+          "value": 135.114280974065
+        },
+        {
+          "period": "2023",
+          "value": 135.871118507277
+        },
+        {
+          "period": "2024",
+          "value": 132.660408764665
+        }
+      ],
+      "period_start": "1960",
+      "period_end": "2024"
+    }
+  ]
+}
