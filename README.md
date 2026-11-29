@@ -1,5 +1,9 @@
 # TechScope Chile
 
+> Independent technology policy and regulatory intelligence observatory for Chile. Public-source monitoring, digital economy statistics, territorial data, ICT procurement and automated reports.
+
+[![Live platform](https://img.shields.io/badge/Live_platform-Explore-174B5B?style=flat-square)](https://selguetagodoy.github.io/techscope-chile/) [![Stars](https://img.shields.io/github/stars/selguetagodoy/techscope-chile?style=flat-square&logo=github)](https://github.com/selguetagodoy/techscope-chile/stargazers) [![Research portfolio](https://img.shields.io/badge/Research-Portfolio-17354A?style=flat-square)](https://github.com/selguetagodoy)
+
 Observatorio estático de información pública sobre tecnología, regulación y economía digital en Chile. Proyecto independiente desarrollado por Sebastián Elgueta Godoy y publicado mediante GitHub Pages.
 
 **Sitio público:** https://selguetagodoy.github.io/techscope-chile/ · [Portafolio profesional](https://selguetagodoy.github.io/) · [HealthScope Chile](https://selguetagodoy.github.io/healthscope/)
@@ -101,3 +105,14 @@ src/techscope/          CLI, conectores, pipeline y reportes
 ```
 
 Las dependencias están limitadas a Python y librerías web abiertas cargadas por CDN (Chart.js y Leaflet). No se utiliza una base de datos externa, chatbot, API de IA de pago, servidor permanente ni cuenta de usuario.
+
+## Community and collaboration / Comunidad y colaboración
+
+This is an independent public-source research project. Researchers, policy analysts and developers are welcome to suggest sources, report incorrect data, improve documentation and propose reproducible connectors.
+
+- [Report an issue or propose a source](https://github.com/selguetagodoy/techscope-chile/issues/new).
+- Include the source URL, date, affected record or module, and steps to reproduce when relevant. Do not include personal, patient or confidential client information.
+- For code contributions, open a focused pull request explaining the change and its validation. Preserve source provenance, data limitations and the existing editorial distinction between verified and pending records.
+- If this project is useful, consider starring the repository and [following the research portfolio](https://github.com/selguetagodoy).
+
+**Español:** Se reciben propuestas de nuevas fuentes públicas, correcciones de datos y mejoras de documentación o código mediante Issues y Pull Requests. No se deben compartir datos personales ni información confidencial.
