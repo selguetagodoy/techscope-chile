@@ -59,6 +59,8 @@ def normalize(site=SITE):
         text=page.read_text(encoding="utf-8")
         prefix="./" if not route or '<base href="../"' in text else "../"
         old=text
+        text=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com/css2\?[^"]+">','',text)
+        text=text.replace("</head>",'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"></head>',1)
         if '<option value="dictamen">' not in text:
             text=text.replace('<option value="norma">Norma</option>','<option value="norma">Norma</option><option value="dictamen">Dictamen de Contraloría</option>')
         text=text.replace("Bolet?n Oficial","Boletín Oficial").replace("Ver bolet?n ?","Ver boletín →")

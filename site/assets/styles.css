@@ -390,3 +390,106 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 .ts-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(35px,28%) auto;gap:.4rem;align-items:center;width:100%;border:0;background:white;text-align:left;padding:.45rem .1rem;cursor:pointer;font-size:.73rem;color:#334155}.ts-bar:hover{background:#eff6ff}.ts-bar-track{height:8px;background:#e2e8f0;border-radius:4px;overflow:hidden}.ts-bar-track i{display:block;height:100%;background:#0f766e}.ts-bar strong{font-size:.77rem;color:#0f4c81}.ts-dashboard{margin:1.5rem 0}.ts-dashboard .ts-module p{font-size:.85rem}
 
 .ts-source-alert{border:1px solid var(--border,#a3a3a3);border-radius:8px;padding:12px;margin:10px 0 18px;font-size:.9rem}.ts-source-alert summary{cursor:pointer;font-weight:650}.ts-source-alert ul{padding-left:20px}.ts-source-alert li{margin:5px 0}
+
+/* Visual QA: compact editorial layout and small-screen navigation. */
+:root{--font-sans:Inter,"IBM Plex Sans",system-ui,sans-serif;--font-display:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+body{font-family:var(--font-sans);font-size:15px;line-height:1.55}
+h1,h2,h3,.section-heading h2,.regulatory-hero h1,.sector-intro h1{font-family:var(--font-display)}
+.site-header .header-row{min-height:68px;gap:12px}
+.site-header .brand{flex:0 1 auto;margin-right:auto}
+.site-header .unified-nav{min-height:43px;gap:8px}
+.ts-search-button{min-width:0;display:inline-flex;align-items:center;gap:8px}
+.ts-search-button kbd{font-size:10px;color:#53677c;font-family:inherit;background:#f1f5f9;padding:2px 4px;border-radius:3px}
+.ts-mobile-utility{position:relative}
+.ts-mobile-utility[hidden]{display:none!important}
+.ts-mobile-utility summary{cursor:pointer;list-style:none;border:1px solid #CBD5E1;border-radius:5px;padding:4px 10px;font-size:24px;line-height:1}
+.ts-mobile-utility summary::-webkit-details-marker{display:none}
+.ts-utility-menu{position:absolute;right:0;top:100%;background:white;padding:8px;border:1px solid #CBD5E1;box-shadow:0 8px 18px #0F172A22;z-index:1100;min-width:145px;display:grid;gap:8px}
+.ts-utility-menu a,.ts-utility-menu button{display:block;text-align:center}
+.hero{min-height:unset;gap:24px;padding:25px 30px;margin-top:16px}
+.hero h1{font-size:clamp(28px,3.2vw,44px);line-height:1.12;margin:.35em 0;letter-spacing:-.035em}
+.hero-copy{margin-bottom:14px}
+.hero .executive-metric{min-height:86px;padding:10px 12px}
+.hero .executive-metric strong{font-size:24px}
+.hero .button,.hero .quiet-button{margin-top:0;min-height:38px;padding:9px 12px}
+.ts-portal{margin:16px 0 24px;padding-top:8px}
+.ts-toolbar{margin:14px 0;gap:8px}
+.ts-feature,.ts-grid,.ts-operational{align-items:start}
+.ts-feature .ts-module:first-child{border-left:3px solid #0F766E}
+.ts-module header{align-items:flex-start;flex-wrap:wrap;gap:5px}
+.ts-module header a{white-space:normal}
+.ts-module .ts-list a,.ts-item h3 a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.ts-feature .ts-item h3 a{-webkit-line-clamp:5;font-size:1.2rem}
+.ts-list li{padding:.5rem 0}
+.ts-empty{margin:0;padding:.25rem 0}
+.ts-portal .sector-entry{margin:22px 0 18px;padding:0;border:0}
+.ts-portal .sector-entry .sector-tiles a{min-height:78px}
+.ts-dashboard-disclosure{border:1px solid #CBD5E1;background:white;border-radius:8px;margin:14px 0;padding:12px}
+.ts-dashboard-disclosure>summary{cursor:pointer;font-weight:650;color:#0F4C81}
+.ts-dashboard-disclosure .ts-dashboard{margin:6px 0}
+.ts-source-alert{margin:8px 0 12px;padding:9px 12px}
+main.wrap,main.wrap>section,.chart-panel,.table-scroll,.data-panel,.map-panel,.stats-panel{min-width:0;max-width:100%}
+.table-scroll{overflow-x:auto}
+#inclusion-digital,#estadisticas,#atlas,#comparacion-comunal,#velocidades-historicas{min-width:0;max-width:100%;overflow-x:hidden}
+#inclusion-digital .table-scroll,#estadisticas .table-scroll,#atlas .table-scroll,#comparacion-comunal .table-scroll,#velocidades-historicas .table-scroll{overflow-x:auto}
+@media(max-width:650px){
+.site-header .header-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;min-height:0;padding-top:9px;padding-bottom:7px}
+.site-header .brand{min-width:0;gap:8px;margin-right:0}
+.site-header .brand-mark{width:33px;height:33px}
+.site-header .brand strong{font-size:11px;letter-spacing:.04em}
+.site-header .brand small{font-size:7px;letter-spacing:.035em}
+.site-header .ts-search-button{padding:7px 9px;font-size:12px;min-height:34px;white-space:nowrap}
+.ts-search-button kbd{display:none}
+.site-header .source-link{grid-column:1/-1;grid-row:2;font-size:10px;line-height:1.3;text-align:left;margin:0;padding:0}
+.site-header .unified-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 4px;min-height:0;padding:4px 0}
+.site-header .unified-nav>a{grid-column:1/-1;padding:5px 7px;line-height:1.2}
+.site-header .unified-nav summary{padding:7px;line-height:1.2;font-size:12px}
+.site-header .unified-nav .nav-menu{position:static;max-width:100%}
+.hero{padding:16px 15px;gap:13px;margin-top:10px}
+.hero h1{font-size:27px;line-height:1.12;margin:4px 0 8px}
+.hero .eyebrow{font-size:10px;margin:0 0 5px}
+.hero-copy{font-size:13px;line-height:1.45;margin-bottom:9px}
+.hero .button,.hero .quiet-button{font-size:11px;padding:7px 8px;min-height:32px;line-height:1.2;margin:2px 0}
+.hero .executive-metric{min-height:66px;padding:7px 9px}
+.hero .executive-metric strong{font-size:20px;line-height:1.1}
+.hero .executive-metric span,.hero .executive-metric small{font-size:10px;line-height:1.25}
+.ts-toolbar h2{font-size:20px}
+.ts-portal .sector-entry .sector-tiles a{min-height:75px;padding:10px}
+.ts-portal .sector-entry .sector-tiles strong{font-size:13px}
+.ts-portal .sector-entry .sector-tiles span{font-size:11px}
+.ts-module{padding:12px}
+.ts-module header h2{font-size:16px}
+.ts-module .ts-list a,.ts-item h3 a{font-size:14px}
+.ts-feature .ts-item h3 a{font-size:17px}
+.ts-data{gap:6px}
+.ts-data>a{padding:10px}
+.ts-data strong{font-size:19px}
+.ts-data span{font-size:12px}
+.regulatory-hero,.document-hero,.sector-intro{padding:16px!important}
+.regulatory-hero h1,.document-hero h1,.sector-intro h1{font-size:25px!important;line-height:1.15}
+.section-heading{gap:8px}
+}
+
+.ts-hero-metrics{min-width:0;align-self:center}
+.ts-hero-metrics>summary{display:none}
+.ts-radar-filter>summary{display:none}
+.record-card .record-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+#novedades .record-card{padding:14px;min-height:0}
+#novedades .record-title{font-size:17px;line-height:1.35;margin:4px 0}
+#inclusion-digital .sector-tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#inclusion-digital .weekly-card{min-height:0}
+@media(max-width:650px){
+.ts-hero-metrics{width:100%;border-top:1px solid #ffffff40;padding-top:8px}
+.ts-hero-metrics>summary{display:block;color:#E3EDF4;cursor:pointer;font-size:12px;font-weight:600}
+.ts-hero-metrics[open]>summary{margin-bottom:8px}
+.ts-radar-filter{background:white;border:1px solid #CBD5E1;border-radius:7px;margin:10px 0;padding:10px}
+.ts-radar-filter>summary{display:list-item;cursor:pointer;font-weight:600;font-size:13px;color:#0F4C81}
+.ts-radar-filter .filters{border:0;padding:8px 0 0;margin:0;min-width:0}
+#novedades .record-card{padding:12px}
+#novedades .record-title{font-size:15px}
+#novedades .classification-note{font-size:12px}
+#inclusion-digital .sector-tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#inclusion-digital .weekly-card{padding:12px}
+#inclusion-digital .weekly-card strong{font-size:18px;color:#0F4C81}
+#inclusion-digital .weekly-card p{font-size:12px;margin:5px 0 0;line-height:1.35}
+}
