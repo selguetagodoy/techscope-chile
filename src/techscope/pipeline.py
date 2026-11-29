@@ -276,7 +276,7 @@ def build_site():
     seed = read_json(DATA / "techscope_estadisticas.json", {})
     facts = seed.get("facts", {}) if isinstance(seed, dict) else {}
     live_indicators = []
-    for key in ("subtel-internet-statistics", "subtel-traffic", "world-bank-digital-indicators", "bcch-online", "gobierno-digital-products"):
+    for key in ("subtel-internet-statistics", "subtel-traffic", "world-bank-digital-indicators", "bcch-online", "gobierno-digital-products", "nic-cl-domains"):
         doc = dataset_docs.get(key) or {}
         live_indicators.extend({**item, "captured_at": doc.get("captured_at")} for item in doc.get("indicators", []))
     live_indicators.extend(read_json(DATA / "curated/portabilidad.json", []))

@@ -573,6 +573,16 @@
       "record_types": [
         "noticia"
       ]
+    },
+    {
+      "id": "nic-cl-domains",
+      "name": "NIC Chile · dominios .CL asignados",
+      "kind": "dataset",
+      "connector": "nic_domains",
+      "url": "https://www.nic.cl/estadisticas/numDominios.json",
+      "frequency_hours": 168,
+      "enabled": true,
+      "priority": "A"
     }
   ]
 }
