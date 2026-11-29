@@ -625,3 +625,5 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
 [data-theme="dark"] .sector-history{border-color:#395267}
 
 .search-group p{display:flex;flex-wrap:wrap;align-items:baseline;gap:.12rem .65rem}.search-group p a{min-width:0}.search-reference-note{display:inline-block;color:var(--muted);font-size:.78em;white-space:nowrap}
+
+.ts-visual-pulse .pulse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:850px){.ts-visual-pulse .pulse-grid{grid-template-columns:1fr}}
