@@ -1,10 +1,10 @@
 """Official commission session XML. This does not recover the meeting agenda."""
-from datetime import datetime,timedelta
-from urllib.parse import urlencode
+from datetime import datetime,timedelta,date
+from urllib.parse import urlencode,urljoin
 from xml.sax.saxutils import escape
 import re
 from requests import RequestException
-from lxml import etree
+from lxml import etree,html as lxml_html
 from .common import SESSION,get_url,FetchError,local_name,make_record
 from ..editorial import normalized
 
@@ -104,7 +104,7 @@ def get_or_soap(url,state,cache_key,endpoint,method,params=None):
             except FetchError as post_error:
                 raise FetchError(f"Cámara OpenData: GET falló ({exc}); SOAP 1.1 falló ({soap_error}); HTTP POST falló ({post_error})") from post_error
 
-def fetch(source,state,now,records):
+def fetch_opendata(source,state,now):
     base=source["url"].rstrip("/")
     key=source["id"]+":xml-index"
     # The official parameterless HTTP GET example ends with a query delimiter.
@@ -123,3 +123,80 @@ def fetch(source,state,now,records):
             body=get_or_soap(url,state,source["id"]+f":xml:{cid}:{year}",base,"retornarSesionesXComisionYAnno",params)
             if body is not None:output.extend(sessions(body,source,cid,name,now,url))
     return output
+
+def spanish_day_before(node):
+    previous=" ".join(" ".join(node.xpath("preceding::text()")).split())
+    pattern=r"(?:LUNES|MARTES|MIERCOLES|MIÉRCOLES|JUEVES|VIERNES|SABADO|SÁBADO|DOMINGO)\\s*,?\\s*(\\d{1,2})\\s+DE\\s+([A-ZÁÉÍÓÚ]+)\\s+DE\\s+(\\d{4})"
+    matches=list(re.finditer(pattern,previous,re.I))
+    if not matches:return None
+    match=matches[-1]
+    months={m:i+1 for i,m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
+    try:return date(int(match.group(3)),months[normalized(match.group(2))],int(match.group(1)))
+    except (ValueError,KeyError):return None
+
+def parse_citation_page(body,source,now,url,week_key):
+    try:doc=lxml_html.fromstring(body)
+    except (ValueError,TypeError) as exc:raise FetchError("Cámara: HTML de citaciones inválido") from exc
+    terms=[normalized(t) for t in (source.get("commission_terms",[])+source.get("terms",[])) if normalized(t)]
+    end=now.date()+timedelta(days=source.get("window_days",30))
+    out=[]
+    for row in doc.xpath("//tr[td]"):
+        cells=row.xpath("./th|./td")
+        values=[" ".join(" ".join(cell.itertext()).split()) for cell in cells]
+        if len(values)<3:continue
+        normalized_row=normalized(" ".join(values))
+        if not terms or not any(term in normalized_row for term in terms):continue
+        day=spanish_day_before(row)
+        if day is None or not now.date()<=day<=end:continue
+        if any(term in normalized(values[1]) for term in ("suspend","cancel","anulad")):continue
+        commission=values[0]
+        if not commission or normalized(commission) in {"comision","comisiones"}:continue
+        time_match=re.search(r"\\b([01]?\\d|2[0-3]):([0-5]\\d)\\b"," ".join(values[1:3]))
+        start_time=f"{int(time_match.group(1)):02d}:{time_match.group(2)}" if time_match else None
+        details=" · ".join(value for value in values[3:] if value)[:1800]
+        if not details:details="Citación publicada en el calendario oficial de la Cámara."
+        external_id=f"html:{week_key}:{day.isoformat()}:{normalized(commission)[:90]}:{start_time or 'hora-no-informada'}"
+        record=make_record(source=source,external_id=external_id,title="Citación de comisión · "+commission,url=url,organization="Cámara de Diputadas y Diputados",record_type="evento",status="Citada",summary=details+" · Respaldo HTML oficial; OpenData no disponible.",extra={"event_date":day.isoformat(),"start_time":start_time,"commission":commission,"event_type":"citación de comisión","citation_source":"HTML oficial Cámara"})
+        if record:out.append(record)
+    return out
+
+def fetch_official_agenda(source,state,now):
+    index_url="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
+    index_key=source["id"]+":official-html-index"
+    cache=state.get("http",{}).get(index_key,{})
+    cache.pop("etag",None);cache.pop("last_modified",None)
+    body,_=get_url(index_url,state,index_key)
+    if not body:raise FetchError("Cámara: índice HTML de citaciones vacío")
+    try:doc=lxml_html.fromstring(body)
+    except (ValueError,TypeError) as exc:raise FetchError("Cámara: índice HTML inválido") from exc
+    today=now.date();end=today+timedelta(days=source.get("window_days",30))
+    weeks={}
+    for href in doc.xpath("//a[@href]/@href"):
+        match=re.search(r"citaciones_semana\\.aspx\\?prmSemana=(\\d{4})-(\\d{1,2})",href,re.I)
+        if not match:continue
+        year,week=int(match.group(1)),int(match.group(2))
+        try:start=date.fromisocalendar(year,week,1)
+        except ValueError:continue
+        if start+timedelta(days=6)<today or start>end:continue
+        weeks[(year,week)]=urljoin(index_url,href)
+    if not weeks:raise FetchError("Cámara: el índice no lista semanas dentro del horizonte")
+    output=[]
+    for year,week in sorted(weeks,key=lambda key:(key[0],key[1])):
+        week_key=f"{year}-{week:02d}"
+        url=weeks[(year,week)]
+        cache_key=source["id"]+":official-html:"+week_key
+        cache=state.get("http",{}).get(cache_key,{})
+        cache.pop("etag",None);cache.pop("last_modified",None)
+        page,_=get_url(url,state,cache_key)
+        if page:output.extend(parse_citation_page(page,source,now,url,week_key))
+    if not output:raise FetchError("Cámara: la agenda HTML no contiene citaciones digitales próximas reconocibles")
+    return output
+
+def fetch(source,state,now,records):
+    try:
+        return fetch_opendata(source,state,now)
+    except FetchError as api_error:
+        try:
+            return fetch_official_agenda(source,state,now)
+        except FetchError as html_error:
+            raise FetchError(f"Cámara: OpenData falló ({api_error}); agenda oficial HTML falló ({html_error})") from html_error
