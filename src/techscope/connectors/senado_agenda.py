@@ -2,6 +2,7 @@
 import re
 from datetime import date,timedelta
 from hashlib import sha256
+from urllib.parse import urljoin
 from lxml import html
 from .common import FetchError,get_url,make_record
 from ..editorial import normalized
@@ -15,6 +16,9 @@ def parse_day(value):
     except (ValueError,KeyError):return None
 
 def parse(body,source,now):
+    # Senate sends UTF-8 but declares UTF-16 in its legacy meta tag.
+    if isinstance(body,bytes):
+        body=body.decode('utf-8-sig',errors='strict')
     doc=html.fromstring(body)
     output={}; recognized=0
     for table in doc.xpath("//table"):
@@ -24,8 +28,8 @@ def parse(body,source,now):
             content=row.xpath("./td")
             if label and content:cells[normalized(label[0].text_content())]=content[0]
         if not all(k in cells for k in ("comision","horario","materia")):continue
-        headings=table.xpath("preceding::h1")
-        day=parse_day(headings[-1].text_content()) if headings else None
+        headings=table.xpath("preceding::h1|preceding::h2|preceding::h3|preceding::h4")
+        day=next((d for heading in reversed(headings) if (d:=parse_day(heading.text_content()))),None)
         if not day:continue
         recognized+=1
         if not now.date()<=day<=now.date()+timedelta(days=source.get("window_days",30)):continue
@@ -35,16 +39,24 @@ def parse(body,source,now):
         timing=" ".join(cells["horario"].text_content().split())
         full=" ".join(table.text_content().split())
         if any(t in normalized(full) for t in ("sesion suspendida","sesion cancelada","se suspende la sesion")):continue
-        if not any(normalized(t) in normalized(name+" "+subject) for t in source["terms"]):continue
+        subject_norm=normalized(subject)
+        subject_norm=subject_norm.replace("ministerio de transportes y telecomunicaciones","").replace("ministro de obras publicas y de transportes y telecomunicaciones","").replace("ministro de transportes y telecomunicaciones","")
+        dedicated=any(normalized(t) in normalized(name) for t in ("ciencia y tecnologia","desafios del futuro","transportes y telecomunicaciones"))
+        if not dedicated and not any(normalized(t) in subject_norm for t in source["terms"]):continue
         time=re.search(r"\b([01]?\d|2[0-3]):[0-5]\d\b",timing)
         if not time or not subject:continue
+        bulletins=[]
+        for anchor in cells["materia"].xpath(".//a[@href]"):
+            m=re.search(r"boletin_ini=(\d+-\d+)",anchor.get("href",""))
+            if m and m[1] not in [b["id"] for b in bulletins]:
+                bulletins.append({"id":m[1],"url":urljoin(source["url"],anchor.get("href"))})
         key=sha256(f"{day}|{name}|{timing}".encode()).hexdigest()[:24]
-        record=make_record(source=source,external_id=key,title="Sesión de comisión del Senado · "+name,url=source["url"],summary=subject,organization="Senado de la República",record_type="evento",status="citada; sujeta a cambios",published_at=None,extra={"event_date":day.isoformat(),"start_time":time.group(0),"commission":name,"event_type":"sesión de comisión del Senado","venue":" ".join(cells["lugar"].text_content().split()) if "lugar" in cells else None,"date_basis":"Fecha de sesión declarada en citación oficial"})
+        record=make_record(source=source,external_id=key,title="Sesión de comisión del Senado · "+name,url=source["url"],summary=subject,organization="Senado de la República",record_type="evento",status="citada; sujeta a cambios",published_at=None,extra={"event_date":day.isoformat(),"start_time":time.group(0),"commission":name,"event_type":"sesión de comisión del Senado","venue":" ".join(cells["lugar"].text_content().split()) if "lugar" in cells else None,"date_basis":"Fecha de sesión declarada en citación oficial","bulletin":bulletins[0]["id"] if bulletins else None,"related_bulletins":bulletins})
         if record:output[key]=record
     if not recognized:raise FetchError("Senado: no se reconocieron citaciones fechadas")
     return list(output.values())
 
 def fetch(source,state,now,records):
-    body,_=get_url(source["url"],state,source["id"]+":citaciones-v1")
+    body,_=get_url(source["url"],state,source["id"]+":citaciones-v2")
     if body is None:return []
     return parse(body,source,now)
