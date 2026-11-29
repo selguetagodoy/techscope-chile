@@ -93,6 +93,15 @@
     },
     "world-bank-digital-indicators:TX.VAL.ICTG.ZS.UN": {
       "last_modified": "Sun, 29 Nov 2026 01:18:36 GMT"
+    },
+    "subtel-traffic:index": {},
+    "subtel-traffic:fixed:https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx": {
+      "etag": "\"2e649-65a072e2175f5\"",
+      "last_modified": "Thu, 27 Aug 2026 13:19:05 GMT"
+    },
+    "subtel-traffic:mobile:https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx": {
+      "etag": "\"2c311-65a072c47a454\"",
+      "last_modified": "Thu, 27 Aug 2026 13:18:34 GMT"
     }
   },
   "sources": {
@@ -234,6 +243,15 @@
     "minciencia-news": {
       "last_attempt_at": "2026-11-29T01:20:45Z",
       "last_success_at": "2026-11-29T01:20:45Z",
+      "status": "ok",
+      "items_seen": 2,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "subtel-traffic": {
+      "last_attempt_at": "2026-11-29T01:22:35Z",
+      "last_success_at": "2026-11-29T01:22:35Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,

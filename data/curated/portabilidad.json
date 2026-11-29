@@ -1,0 +1,92 @@
+[
+  {
+    "id": "subtel-portability-total",
+    "title": "Portaciones trimestrales fijas y móviles",
+    "unit": "portaciones",
+    "frequency": "trimestral",
+    "territorial_level": "país",
+    "source": "SUBTEL · informes trimestrales",
+    "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+    "period_start": "2026-T1",
+    "period_end": "2026-T3",
+    "observations": [
+      {
+        "period": "2026-T1",
+        "value": 844415,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+      },
+      {
+        "period": "2026-T2",
+        "value": 753930,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+      },
+      {
+        "period": "2026-T3",
+        "value": 759921,
+        "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+      }
+    ],
+    "snapshot": true,
+    "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+  },
+  {
+    "id": "subtel-portability-mobile",
+    "title": "Portaciones móviles trimestrales",
+    "unit": "portaciones",
+    "frequency": "trimestral",
+    "territorial_level": "país",
+    "source": "SUBTEL · informes trimestrales",
+    "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+    "period_start": "2026-T1",
+    "period_end": "2026-T3",
+    "observations": [
+      {
+        "period": "2026-T1",
+        "value": 835994,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+      },
+      {
+        "period": "2026-T2",
+        "value": 742719,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+      },
+      {
+        "period": "2026-T3",
+        "value": 730770,
+        "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+      }
+    ],
+    "snapshot": true,
+    "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+  },
+  {
+    "id": "subtel-portability-fixed",
+    "title": "Portaciones fijas trimestrales",
+    "unit": "portaciones",
+    "frequency": "trimestral",
+    "territorial_level": "país",
+    "source": "SUBTEL · informes trimestrales",
+    "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+    "period_start": "2026-T1",
+    "period_end": "2026-T3",
+    "observations": [
+      {
+        "period": "2026-T1",
+        "value": 8421,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+      },
+      {
+        "period": "2026-T2",
+        "value": 11211,
+        "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+      },
+      {
+        "period": "2026-T3",
+        "value": 29151,
+        "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+      }
+    ],
+    "snapshot": true,
+    "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+  }
+]

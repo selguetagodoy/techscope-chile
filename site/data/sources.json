@@ -126,5 +126,13 @@
     "frequency_hours": 6,
     "priority": null,
     "enabled": true
+  },
+  {
+    "id": "subtel-traffic",
+    "name": "SUBTEL · tráfico de datos",
+    "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+    "frequency_hours": 168,
+    "priority": null,
+    "enabled": true
   }
 ]

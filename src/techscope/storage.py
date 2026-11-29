@@ -23,7 +23,7 @@ def atomic_json(path: Path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as f:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
             json.dump(value, f, ensure_ascii=False, indent=2, sort_keys=False)
             f.write("\n")
             f.flush()
@@ -38,7 +38,7 @@ def atomic_text(path: Path, value: str):
     path.parent.mkdir(parents=True, exist_ok=True)
     fd, temp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
     try:
-        with os.fdopen(fd, "w", encoding="utf-8") as f:
+        with os.fdopen(fd, "w", encoding="utf-8", newline="") as f:
             f.write(value)
             f.flush()
             os.fsync(f.fileno())

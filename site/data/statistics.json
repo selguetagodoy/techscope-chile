@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:21:29Z",
+  "generated_at": "2026-11-29T01:25:37Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -3510,6 +3510,832 @@
       "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
+      "id": "subtel-traffic-fixed",
+      "title": "Tráfico mensual de Internet fija",
+      "unit": "TB",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
+      "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "period_start": "2019-01",
+      "period_end": "2026-06",
+      "observations": [
+        {
+          "period": "2019-01",
+          "value": 724594.59
+        },
+        {
+          "period": "2019-02",
+          "value": 667794.85
+        },
+        {
+          "period": "2019-03",
+          "value": 664016.59
+        },
+        {
+          "period": "2019-04",
+          "value": 707812.04
+        },
+        {
+          "period": "2019-05",
+          "value": 755253.99
+        },
+        {
+          "period": "2019-06",
+          "value": 783563.06
+        },
+        {
+          "period": "2019-07",
+          "value": 878244.54
+        },
+        {
+          "period": "2019-08",
+          "value": 841185.25
+        },
+        {
+          "period": "2019-09",
+          "value": 837105.68
+        },
+        {
+          "period": "2019-10",
+          "value": 925908.79
+        },
+        {
+          "period": "2019-11",
+          "value": 877550.45
+        },
+        {
+          "period": "2019-12",
+          "value": 916657.96
+        },
+        {
+          "period": "2020-01",
+          "value": 919275.67
+        },
+        {
+          "period": "2020-02",
+          "value": 864315.14
+        },
+        {
+          "period": "2020-03",
+          "value": 1133979.11
+        },
+        {
+          "period": "2020-04",
+          "value": 1230972.99
+        },
+        {
+          "period": "2020-05",
+          "value": 1302758.91
+        },
+        {
+          "period": "2020-06",
+          "value": 1324946.55
+        },
+        {
+          "period": "2020-07",
+          "value": 1380527.18
+        },
+        {
+          "period": "2020-08",
+          "value": 1427439.36
+        },
+        {
+          "period": "2020-09",
+          "value": 1351725.71
+        },
+        {
+          "period": "2020-10",
+          "value": 1385806.03
+        },
+        {
+          "period": "2020-11",
+          "value": 1392408.13
+        },
+        {
+          "period": "2020-12",
+          "value": 1478307.33
+        },
+        {
+          "period": "2021-01",
+          "value": 1493912.11
+        },
+        {
+          "period": "2021-02",
+          "value": 1341477.35
+        },
+        {
+          "period": "2021-03",
+          "value": 1650772.33
+        },
+        {
+          "period": "2021-04",
+          "value": 1722864.81
+        },
+        {
+          "period": "2021-05",
+          "value": 1724027.64
+        },
+        {
+          "period": "2021-06",
+          "value": 1761957.21
+        },
+        {
+          "period": "2021-07",
+          "value": 1801063.03
+        },
+        {
+          "period": "2021-08",
+          "value": 1814891.72
+        },
+        {
+          "period": "2021-09",
+          "value": 1743017.04
+        },
+        {
+          "period": "2021-10",
+          "value": 1863443.61
+        },
+        {
+          "period": "2021-11",
+          "value": 1811895.02
+        },
+        {
+          "period": "2021-12",
+          "value": 1889311.85
+        },
+        {
+          "period": "2022-01",
+          "value": 1919833.38
+        },
+        {
+          "period": "2022-02",
+          "value": 1727728.6
+        },
+        {
+          "period": "2022-03",
+          "value": 1940004.08
+        },
+        {
+          "period": "2022-04",
+          "value": 1956419.24
+        },
+        {
+          "period": "2022-05",
+          "value": 2053840.82
+        },
+        {
+          "period": "2022-06",
+          "value": 2128659.75
+        },
+        {
+          "period": "2022-07",
+          "value": 2205401.77
+        },
+        {
+          "period": "2022-08",
+          "value": 2182241.37
+        },
+        {
+          "period": "2022-09",
+          "value": 2108599.93
+        },
+        {
+          "period": "2022-10",
+          "value": 2218197.31
+        },
+        {
+          "period": "2022-11",
+          "value": 2232306.11
+        },
+        {
+          "period": "2022-12",
+          "value": 2295742.93
+        },
+        {
+          "period": "2023-01",
+          "value": 2431086.95
+        },
+        {
+          "period": "2023-02",
+          "value": 2161442.36
+        },
+        {
+          "period": "2023-03",
+          "value": 2410582.94
+        },
+        {
+          "period": "2023-04",
+          "value": 2359941.27
+        },
+        {
+          "period": "2023-05",
+          "value": 2495752.8
+        },
+        {
+          "period": "2023-06",
+          "value": 2553172.57
+        },
+        {
+          "period": "2023-07",
+          "value": 2635357.74
+        },
+        {
+          "period": "2023-08",
+          "value": 2618186.55
+        },
+        {
+          "period": "2023-09",
+          "value": 2573274.29
+        },
+        {
+          "period": "2023-10",
+          "value": 2591619.57
+        },
+        {
+          "period": "2023-11",
+          "value": 2534196.49
+        },
+        {
+          "period": "2023-12",
+          "value": 2648585.16
+        },
+        {
+          "period": "2024-01",
+          "value": 2649907.37
+        },
+        {
+          "period": "2024-02",
+          "value": 2543702.99
+        },
+        {
+          "period": "2024-03",
+          "value": 2665247.6
+        },
+        {
+          "period": "2024-04",
+          "value": 2648593.1
+        },
+        {
+          "period": "2024-05",
+          "value": 2854415.1
+        },
+        {
+          "period": "2024-06",
+          "value": 2904419.92
+        },
+        {
+          "period": "2024-07",
+          "value": 2879862.39
+        },
+        {
+          "period": "2024-08",
+          "value": 2799957.36
+        },
+        {
+          "period": "2024-09",
+          "value": 2743812.89
+        },
+        {
+          "period": "2024-10",
+          "value": 2828902.0
+        },
+        {
+          "period": "2024-11",
+          "value": 2799853.03
+        },
+        {
+          "period": "2024-12",
+          "value": 2877713.6
+        },
+        {
+          "period": "2025-01",
+          "value": 2902308.7
+        },
+        {
+          "period": "2025-02",
+          "value": 2795515.57
+        },
+        {
+          "period": "2025-03",
+          "value": 3034502.13
+        },
+        {
+          "period": "2025-04",
+          "value": 3050181.49
+        },
+        {
+          "period": "2025-05",
+          "value": 3179890.34
+        },
+        {
+          "period": "2025-06",
+          "value": 2915698.4
+        },
+        {
+          "period": "2025-07",
+          "value": 3073805.28
+        },
+        {
+          "period": "2025-08",
+          "value": 3113447.58
+        },
+        {
+          "period": "2025-09",
+          "value": 2981645.29
+        },
+        {
+          "period": "2025-10",
+          "value": 3024096.08
+        },
+        {
+          "period": "2025-11",
+          "value": 3044747.44
+        },
+        {
+          "period": "2025-12",
+          "value": 3240609.64
+        },
+        {
+          "period": "2026-01",
+          "value": 3163637.13
+        },
+        {
+          "period": "2026-02",
+          "value": 2868703.7
+        },
+        {
+          "period": "2026-03",
+          "value": 3017621.32
+        },
+        {
+          "period": "2026-04",
+          "value": 2911756.74
+        },
+        {
+          "period": "2026-05",
+          "value": 3253711.95
+        },
+        {
+          "period": "2026-06",
+          "value": 3427290.45
+        }
+      ],
+      "captured_at": "2026-11-28T22:22:35-03:00"
+    },
+    {
+      "id": "subtel-traffic-mobile",
+      "title": "Tráfico mensual de Internet móvil",
+      "unit": "TB",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",
+      "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "period_start": "2017-06",
+      "period_end": "2026-06",
+      "observations": [
+        {
+          "period": "2017-06",
+          "value": 53141.13
+        },
+        {
+          "period": "2017-07",
+          "value": 58721.0
+        },
+        {
+          "period": "2017-08",
+          "value": 63980.47
+        },
+        {
+          "period": "2017-09",
+          "value": 65689.46
+        },
+        {
+          "period": "2017-10",
+          "value": 68154.23
+        },
+        {
+          "period": "2017-11",
+          "value": 70547.43
+        },
+        {
+          "period": "2017-12",
+          "value": 79065.21
+        },
+        {
+          "period": "2018-01",
+          "value": 88921.02
+        },
+        {
+          "period": "2018-02",
+          "value": 86537.83
+        },
+        {
+          "period": "2018-03",
+          "value": 97004.16
+        },
+        {
+          "period": "2018-04",
+          "value": 95818.28
+        },
+        {
+          "period": "2018-05",
+          "value": 105134.57
+        },
+        {
+          "period": "2018-06",
+          "value": 105671.64
+        },
+        {
+          "period": "2018-07",
+          "value": 115633.54
+        },
+        {
+          "period": "2018-08",
+          "value": 118105.13
+        },
+        {
+          "period": "2018-09",
+          "value": 123422.22
+        },
+        {
+          "period": "2018-10",
+          "value": 132463.46
+        },
+        {
+          "period": "2018-11",
+          "value": 132627.88
+        },
+        {
+          "period": "2018-12",
+          "value": 145180.41
+        },
+        {
+          "period": "2019-01",
+          "value": 146105.94
+        },
+        {
+          "period": "2019-02",
+          "value": 154355.76
+        },
+        {
+          "period": "2019-03",
+          "value": 159924.7
+        },
+        {
+          "period": "2019-04",
+          "value": 161940.3
+        },
+        {
+          "period": "2019-05",
+          "value": 177439.37
+        },
+        {
+          "period": "2019-06",
+          "value": 177218.22
+        },
+        {
+          "period": "2019-07",
+          "value": 172035.94
+        },
+        {
+          "period": "2019-08",
+          "value": 193814.18
+        },
+        {
+          "period": "2019-09",
+          "value": 192498.71
+        },
+        {
+          "period": "2019-10",
+          "value": 208785.34
+        },
+        {
+          "period": "2019-11",
+          "value": 187157.47
+        },
+        {
+          "period": "2019-12",
+          "value": 196207.87
+        },
+        {
+          "period": "2020-01",
+          "value": 206241.37
+        },
+        {
+          "period": "2020-02",
+          "value": 203529.89
+        },
+        {
+          "period": "2020-03",
+          "value": 237840.21
+        },
+        {
+          "period": "2020-04",
+          "value": 244870.32
+        },
+        {
+          "period": "2020-05",
+          "value": 242890.2
+        },
+        {
+          "period": "2020-06",
+          "value": 240292.2
+        },
+        {
+          "period": "2020-07",
+          "value": 248494.19
+        },
+        {
+          "period": "2020-08",
+          "value": 252217.52
+        },
+        {
+          "period": "2020-09",
+          "value": 251189.73
+        },
+        {
+          "period": "2020-10",
+          "value": 262205.12
+        },
+        {
+          "period": "2020-11",
+          "value": 263045.14
+        },
+        {
+          "period": "2020-12",
+          "value": 274894.71
+        },
+        {
+          "period": "2021-01",
+          "value": 279259.23
+        },
+        {
+          "period": "2021-02",
+          "value": 262595.2
+        },
+        {
+          "period": "2021-03",
+          "value": 301521.46
+        },
+        {
+          "period": "2021-04",
+          "value": 312357.77
+        },
+        {
+          "period": "2021-05",
+          "value": 316931.27
+        },
+        {
+          "period": "2021-06",
+          "value": 315837.08
+        },
+        {
+          "period": "2021-07",
+          "value": 330763.41
+        },
+        {
+          "period": "2021-08",
+          "value": 330974.82
+        },
+        {
+          "period": "2021-09",
+          "value": 332315.68
+        },
+        {
+          "period": "2021-10",
+          "value": 352736.6
+        },
+        {
+          "period": "2021-11",
+          "value": 344721.82
+        },
+        {
+          "period": "2021-12",
+          "value": 359263.9
+        },
+        {
+          "period": "2022-01",
+          "value": 369056.24
+        },
+        {
+          "period": "2022-02",
+          "value": 352365.55
+        },
+        {
+          "period": "2022-03",
+          "value": 383547.38
+        },
+        {
+          "period": "2022-04",
+          "value": 370848.64
+        },
+        {
+          "period": "2022-05",
+          "value": 404878.29
+        },
+        {
+          "period": "2022-06",
+          "value": 407307.01
+        },
+        {
+          "period": "2022-07",
+          "value": 436859.77
+        },
+        {
+          "period": "2022-08",
+          "value": 434204.53
+        },
+        {
+          "period": "2022-09",
+          "value": 427481.24
+        },
+        {
+          "period": "2022-10",
+          "value": 453755.43
+        },
+        {
+          "period": "2022-11",
+          "value": 446461.75
+        },
+        {
+          "period": "2022-12",
+          "value": 464818.78
+        },
+        {
+          "period": "2023-01",
+          "value": 500253.13
+        },
+        {
+          "period": "2023-02",
+          "value": 459286.31
+        },
+        {
+          "period": "2023-03",
+          "value": 491779.91
+        },
+        {
+          "period": "2023-04",
+          "value": 473814.52
+        },
+        {
+          "period": "2023-05",
+          "value": 496563.66
+        },
+        {
+          "period": "2023-06",
+          "value": 492468.85
+        },
+        {
+          "period": "2023-07",
+          "value": 519743.03
+        },
+        {
+          "period": "2023-08",
+          "value": 515842.88
+        },
+        {
+          "period": "2023-09",
+          "value": 499944.11
+        },
+        {
+          "period": "2023-10",
+          "value": 512886.16
+        },
+        {
+          "period": "2023-11",
+          "value": 497387.01
+        },
+        {
+          "period": "2023-12",
+          "value": 520567.48
+        },
+        {
+          "period": "2024-01",
+          "value": 545490.63
+        },
+        {
+          "period": "2024-02",
+          "value": 527260.76
+        },
+        {
+          "period": "2024-03",
+          "value": 552367.49
+        },
+        {
+          "period": "2024-04",
+          "value": 505552.33
+        },
+        {
+          "period": "2024-05",
+          "value": 557158.49
+        },
+        {
+          "period": "2024-06",
+          "value": 539498.39
+        },
+        {
+          "period": "2024-07",
+          "value": 552533.72
+        },
+        {
+          "period": "2024-08",
+          "value": 539918.83
+        },
+        {
+          "period": "2024-09",
+          "value": 538697.01
+        },
+        {
+          "period": "2024-10",
+          "value": 561784.32
+        },
+        {
+          "period": "2024-11",
+          "value": 528793.43
+        },
+        {
+          "period": "2024-12",
+          "value": 540588.17
+        },
+        {
+          "period": "2025-01",
+          "value": 560207.23
+        },
+        {
+          "period": "2025-02",
+          "value": 522494.65
+        },
+        {
+          "period": "2025-03",
+          "value": 562980.05
+        },
+        {
+          "period": "2025-04",
+          "value": 556765.24
+        },
+        {
+          "period": "2025-05",
+          "value": 615605.65
+        },
+        {
+          "period": "2025-06",
+          "value": 604945.81
+        },
+        {
+          "period": "2025-07",
+          "value": 623220.03
+        },
+        {
+          "period": "2025-08",
+          "value": 621150.09
+        },
+        {
+          "period": "2025-09",
+          "value": 602139.49
+        },
+        {
+          "period": "2025-10",
+          "value": 626718.76
+        },
+        {
+          "period": "2025-11",
+          "value": 631028.44
+        },
+        {
+          "period": "2025-12",
+          "value": 651753.92
+        },
+        {
+          "period": "2026-01",
+          "value": 677788.94
+        },
+        {
+          "period": "2026-02",
+          "value": 631610.71
+        },
+        {
+          "period": "2026-03",
+          "value": 666348.78
+        },
+        {
+          "period": "2026-04",
+          "value": 650349.54
+        },
+        {
+          "period": "2026-05",
+          "value": 681063.19
+        },
+        {
+          "period": "2026-06",
+          "value": 696164.21
+        }
+      ],
+      "captured_at": "2026-11-28T22:22:35-03:00"
+    },
+    {
       "id": "BX.GSR.CCIS.CD",
       "title": "Exportaciones de servicios TIC",
       "unit": "USD corrientes",
@@ -4540,6 +5366,96 @@
       "period_start": "1960",
       "period_end": "2024",
       "captured_at": "2026-11-28T22:20:45-03:00"
+    },
+    {
+      "id": "subtel-portability-total",
+      "title": "Portaciones trimestrales fijas y móviles",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "territorial_level": "país",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "observations": [
+        {
+          "period": "2026-T1",
+          "value": 844415,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+        },
+        {
+          "period": "2026-T2",
+          "value": 753930,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+        },
+        {
+          "period": "2026-T3",
+          "value": 759921,
+          "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+        }
+      ],
+      "snapshot": true,
+      "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+    },
+    {
+      "id": "subtel-portability-mobile",
+      "title": "Portaciones móviles trimestrales",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "territorial_level": "país",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "observations": [
+        {
+          "period": "2026-T1",
+          "value": 835994,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+        },
+        {
+          "period": "2026-T2",
+          "value": 742719,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+        },
+        {
+          "period": "2026-T3",
+          "value": 730770,
+          "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+        }
+      ],
+      "snapshot": true,
+      "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+    },
+    {
+      "id": "subtel-portability-fixed",
+      "title": "Portaciones fijas trimestrales",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "territorial_level": "país",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "observations": [
+        {
+          "period": "2026-T1",
+          "value": 8421,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-844-mil-numeros-fijos-y-moviles-cambiaron-de-compania-durante-el-primer-trimestre-de-este-ano/"
+        },
+        {
+          "period": "2026-T2",
+          "value": 11211,
+          "source_url": "https://www.subtel.gob.cl/informe-de-portabilidad-de-subtel-mas-de-753-mil-numeros-moviles-y-fijos-cambiaron-de-compania-durante-el-segundo-trimestre-de-2026/"
+        },
+        {
+          "period": "2026-T3",
+          "value": 29151,
+          "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+        }
+      ],
+      "snapshot": true,
+      "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
     }
   ],
   "territories": {

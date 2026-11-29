@@ -251,6 +251,15 @@
       "record_types": [
         "noticia"
       ]
+    },
+    {
+      "id": "subtel-traffic",
+      "name": "SUBTEL · tráfico de datos",
+      "connector": "subtel_traffic",
+      "kind": "dataset",
+      "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "frequency_hours": 168,
+      "enabled": true
     }
   ]
 }

@@ -210,6 +210,19 @@
       "items_seen": 2,
       "items_new": 0,
       "items_updated": 0
+    },
+    {
+      "id": "subtel-traffic",
+      "name": "SUBTEL · tráfico de datos",
+      "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "priority": "A",
+      "frequency_hours": 168,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T01:22:35Z",
+      "last_success_at": "2026-11-29T01:22:35Z",
+      "items_seen": 2,
+      "items_new": 0,
+      "items_updated": 0
     }
   ]
 }
