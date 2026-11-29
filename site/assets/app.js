@@ -446,8 +446,11 @@
     const q=searchTerm(), rows=events.filter(r=>!q||normalize([r.title,r.summary,r.organization].join(' ')).includes(q)).sort((a,b)=>String(a.event_date||'').localeCompare(String(b.event_date||'')));
     $('agenda-meta').textContent=`${rows.length} próximos eventos registrados`;
     const target=$('agenda-list');target.replaceChildren();
-    if(!rows.length){const unavailable=(status.sources||[]).some(x=>x.id==='camara-agenda'&&x.status!=='ok');target.innerHTML=unavailable?'<p class="empty-state">No pudimos consultar la agenda de comisiones de la Cámara en el último corte. <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Ver citaciones oficiales</a>.</p>':'<p class="empty-state">No hay eventos registrados en las fuentes consultadas.</p>';return;}
+    const unavailable=(status.sources||[]).some(x=>x.id==='camara-agenda'&&x.status!=='ok');
+    const chamberNote='<p class="empty-state">La captura de la agenda de comisiones de la Cámara no estuvo disponible en el último corte. <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx" target="_blank" rel="noopener noreferrer">Consultar citaciones oficiales</a>. Como respaldo histórico, <a href="https://www.votovisible.cl/comisiones" target="_blank" rel="noopener noreferrer">Voto Visible</a> muestra sesiones registradas; sus datos son incompletos y no confirman próximas sesiones.</p>';
+    if(!rows.length){target.innerHTML=unavailable?chamberNote:'<p class="empty-state">No hay eventos registrados en las fuentes consultadas.</p>';return;}
     for(const event of rows.slice(0,12)){const card=document.createElement('article');card.className='agenda-card';card.innerHTML=`<time>${fmtDate(event.event_date)}${event.start_time?`<small>${esc(event.start_time)}</small>`:''}</time><div><span class="record-type">${esc(event.event_type|| (event.record_type==='consulta'?'Consulta pública':'Sesión institucional'))}</span><strong>${esc(event.title)}</strong><p>${esc(event.summary||'Acontecimiento institucional programado.')}</p><small>${esc(event.organization||'Cámara')} · ${esc(event.commission||'')}</small></div><a href="${esc(event.url)}" target="_blank" rel="noopener noreferrer">Fuente ↗</a>`;target.appendChild(card);}
+    if(unavailable){const note=document.createElement('div');note.innerHTML=chamberNote;target.appendChild(note.firstElementChild);}
   }
   function renderSearchMeta() {
     const q=searchTerm();
