@@ -1,0 +1,99 @@
+# TechScope Chile
+
+Observatorio estático de información pública sobre tecnología, regulación y economía digital en Chile. La versión local queda preparada para migrarse a un repositorio GitHub y publicarse desde GitHub Pages; **en este momento no crea repositorios ni despliega el sitio**.
+
+## Qué incluye
+
+- Portada editorial con destaques semanales, buscador, taxonomía y filtros reutilizables por industria.
+- Radar regulatorio, proyectos legislativos, comunicados y prensa con enlace a la publicación original.
+- Estadísticas de SUBTEL y Banco Mundial; capa territorial de hogares del Censo 2024.
+- Atlas Leaflet con polígonos comunales del servicio DPA del MOP, tabla territorial y atribución visible.
+- Licitaciones TIC de Mercado Público y agenda de comisiones de la Cámara como conectores independientes.
+- Reportes diarios, semanales y mensuales en Markdown, HTML, texto y CSV; feed RSS en `site/feed.xml`.
+- Catastro de fuentes con clasificación A (incorporación inmediata), B (extracción adicional) y C (incorporación futura) en `config/research_sources.json`.
+- Conservación del último snapshot válido: una extracción fallida marca cobertura parcial y no elimina datos previos.
+
+La portada tiene un conjunto inicial de estadísticas identificadas como instantánea. Las demás series se alimentan después de la primera captura programada. Los registros y series siempre muestran su fecha y fuente; no se interpretan los datos en forma estratégica.
+
+## Arquitectura
+
+GitHub Actions ejecuta conectores Python con `requests`, `lxml` y `openpyxl`. La salida se normaliza en JSON; `site/` consume esos archivos sin servidor ni base de datos externa. Los informes y capturas quedan versionados junto al código. No se almacenan copias completas de normas ni noticias.
+
+```text
+Fuentes oficiales y públicas
+  → conectores independientes
+  → normalización, deduplicación y estado por fuente
+  → data/*.json y data/datasets/*.json
+  → generación de informes y archivos estáticos
+  → GitHub Pages (publicación manual)
+```
+
+## Captura local
+
+Requiere Python 3.11 o superior.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+PYTHONPATH=src python -m techscope collect --force
+PYTHONPATH=src python -m techscope build
+PYTHONPATH=src python -m techscope report --kind daily
+python -m http.server 8000 --directory site
+```
+
+En Windows, activa `.venv\\Scripts\\activate` y configura `PYTHONPATH=src` en CMD o PowerShell.
+
+## Fuentes activas y accesos
+
+La configuración de `config/sources.json` incluye Cámara, Senado, Diario Oficial, BCN LeyChile, ANCI, feeds RSS de SUBTEL y FNE, Pisapapeles, agenda de comisiones de la Cámara, series SUBTEL, Censo 2024, Banco Mundial y límites comunales DPA del MOP.
+
+ChileCompra requiere un ticket gratuito de API, obtenido según el procedimiento oficial de Mercado Público. Al migrar, se guarda en **Settings → Secrets and variables → Actions** con el nombre `CHILECOMPRA_API_TICKET`. Mientras no exista, TechScope conserva los datos previos y muestra “requiere clave”; no expone el valor en el sitio ni en los logs.
+
+`config/research_sources.json` mantiene el catastro investigado, formatos, frecuencia, cobertura histórica, granularidad, método, requisitos de acceso, restricciones y prioridad. Que una fuente figure en el catastro no significa que ya tenga un conector activo.
+
+## Actualizaciones programadas
+
+El workflow `automation.yml` captura cada tres horas, comprueba enlaces por lotes rotativos cada día y genera cortes de reporte a las 08:05, 12:05 y 16:35. También ejecuta reportes semanales y mensuales. Las tareas usan `America/Santiago`; GitHub puede iniciar una ejecución programada con retraso, por lo que los cortes tienen minutos de margen. Los reportes avanzan desde el cursor anterior y distinguen cobertura parcial de ausencia confirmada de novedades.
+
+La validación diaria recorre hasta 200 enlaces por ejecución y conserva un cursor, de modo que el control cubre progresivamente todo el registro sin revisar solo las publicaciones más recientes.
+
+## Pasar a GitHub
+
+1. Crear un repositorio y subir el contenido de esta carpeta a la rama principal.
+2. En **Settings → Actions → General**, permitir que los workflows escriban archivos en el repositorio.
+3. En **Settings → Pages**, seleccionar GitHub Actions como origen.
+4. Agregar el secreto `CHILECOMPRA_API_TICKET` cuando se quiera activar ese conector.
+5. Revisar la primera captura en la pestaña Actions. Las capturas actualizan los JSON y reportes, sin publicar automáticamente.
+6. Cuando se decida montar el sitio, ejecutar manualmente el workflow `TechScope · publicación manual en GitHub Pages`.
+
+## Reportes y filtros
+
+`PYTHONPATH=src python -m techscope report --kind daily|weekly|monthly` crea Markdown, HTML, texto plano y CSV con fuentes enlazadas. La interfaz permite copiar el texto, descargar una serie estadística y exportar como CSV el conjunto de registros filtrado. La URL conserva `q`, `category` e `industry`, por lo que los filtros sectoriales se pueden reutilizar y compartir.
+
+Los informes HTML son imprimibles desde el navegador; la exportación automática a PDF se deja fuera para no añadir un navegador headless al workflow gratuito.
+
+## Datos territoriales y límites
+
+- El Censo 2024 muestra hogares que declaran disponer de ciertos servicios. Sus porcentajes no representan cobertura, calidad o velocidad de red.
+- La geometría DPA es de referencia 2018. Su atribución y circulación deberán verificarse con DIFROL antes de distribuir derivados cartográficos.
+- Se dibujan límites administrativos y valores censales agregados. No se publican ubicaciones de infraestructura crítica ni se estiman datos territoriales.
+- Las teselas del mapa usan OpenStreetMap y conservan su atribución; el uso público debe respetar su política de teselas.
+- Las noticias se resumen en forma breve y se enlazan al contenido original; el sitio no redistribuye artículos completos.
+- Los datos estadísticos antiguos conservan explícitamente período, unidad y enlace de fuente.
+
+## Modelo de datos
+
+Los registros incorporan `id`, `source_id`, `external_id`, `record_type`, `title`, `summary`, `published_at`, fechas de captura/cambio/última detección, organismo, categorías, etiquetas, URL, estado y hash de contenido. Los indicadores usan `id`, `title`, `unit`, `frequency`, `territorial_level`, `source_url`, `period_start`, `period_end` y observaciones `{period, value}`. Las tablas territoriales guardan códigos CUT y valores publicados por la fuente.
+
+## Estructura del repositorio
+
+```text
+.github/workflows/      automatización y publicación manual
+config/                 fuentes activas, catastro y taxonomía
+data/                   registros, cursores y snapshots de conectores
+site/                   sitio estático y JSON públicos
+src/techscope/          CLI, conectores, pipeline y reportes
+```
+
+Las dependencias están limitadas a Python y librerías web abiertas cargadas por CDN (Chart.js y Leaflet). No se utiliza una base de datos externa, chatbot, API de IA de pago, servidor permanente ni cuenta de usuario.

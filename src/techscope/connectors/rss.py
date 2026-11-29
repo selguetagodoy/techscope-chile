@@ -1,0 +1,53 @@
+from __future__ import annotations
+
+from datetime import datetime
+
+from lxml import etree
+
+from .common import FetchError, canonical_url, clean_html, get_url, local_name, make_record, xml_text
+
+
+def _value(node, keys: set[str]) -> str | None:
+    for child in node.iter():
+        if local_name(child) in keys:
+            if local_name(child) == "link" and child.get("href"):
+                return child.get("href")
+            text = xml_text(child)
+            if text:
+                return text
+    return None
+
+
+def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list[dict]:
+    body, response = get_url(source["url"], state, source["id"])
+    if body is None:
+        return []
+    try:
+        root = etree.fromstring(body)
+    except etree.XMLSyntaxError as exc:
+        raise FetchError(f"Feed RSS/Atom inválido: {exc}") from exc
+    channel_title = _value(root, {"title"}) or source["name"]
+    entries = [n for n in root.iter() if local_name(n) in {"item", "entry"}]
+    output = []
+    for entry in entries:
+        title = _value(entry, {"title"})
+        url = _value(entry, {"link"})
+        if url and not url.startswith(("http://", "https://")):
+            url = canonical_url(url, response.url)
+        desc = _value(entry, {"description", "encoded", "summary", "content"}) or ""
+        guid = _value(entry, {"guid", "id"}) or url
+        published = _value(entry, {"pubdate", "published", "updated", "date"})
+        record = make_record(
+            source=source,
+            external_id=guid or url,
+            title=title,
+            url=url,
+            summary=clean_html(desc)[:650],
+            published_at=published,
+            organization=channel_title,
+            record_type="noticia",
+        )
+        if record:
+            output.append(record)
+    return output
+

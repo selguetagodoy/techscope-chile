@@ -1,0 +1,150 @@
+{
+  "timezone": "America/Santiago",
+  "sources": [
+    {
+      "id": "camara-open-data",
+      "name": "Cámara de Diputadas y Diputados · OpenData",
+      "connector": "camara",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
+      "frequency_hours": 24,
+      "enabled": true,
+      "record_types": ["proyecto"],
+      "terms": ["inteligencia artificial", "datos personales", "ciberseguridad", "digital", "telecomunicaciones", "internet", "plataforma", "fintech", "firma electrónica", "comercio electrónico", "centro de datos", "fibra óptica", "5g", "interoperabilidad", "identidad digital", "software", "nube", "cloud", "criptomoneda", "tecnología", "tecnológica", "tecnológico"]
+    },
+    {
+      "id": "senado-tramitacion",
+      "name": "Senado · tramitación de proyectos",
+      "connector": "senado",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
+      "frequency_hours": 3,
+      "enabled": true,
+      "watch_bulletins": ["16821-19"]
+    },
+    {
+      "id": "diario-oficial",
+      "name": "Diario Oficial · ediciones electrónicas",
+      "connector": "diario_oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
+      "frequency_hours": 3,
+      "enabled": true,
+      "lookback_days": 4,
+      "terms": ["datos personales", "inteligencia artificial", "ciberseguridad", "telecomunicaciones", "internet", "plataformas digitales", "firma electrónica", "comercio electrónico", "interoperabilidad", "servicios digitales", "tecnología", "centro de datos", "5g", "fibra óptica", "cloud", "nube"]
+    },
+    {
+      "id": "bcn-leychile",
+      "name": "BCN LeyChile · textos legales seguidos",
+      "connector": "bcn",
+      "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma={law_id}",
+      "frequency_hours": 24,
+      "enabled": true,
+      "watch_law_ids": ["1209272", "1230520"]
+    },
+    {
+      "id": "anci-news",
+      "name": "Agencia Nacional de Ciberseguridad · noticias",
+      "connector": "anci",
+      "url": "https://anci.gob.cl/api/v1/news/",
+      "frequency_hours": 3,
+      "enabled": true
+    },
+    {
+      "id": "subtel-rss",
+      "name": "SUBTEL · noticias RSS",
+      "connector": "rss",
+      "url": "https://www.subtel.gob.cl/feed/",
+      "frequency_hours": 3,
+      "enabled": true
+    },
+    {
+      "id": "subtel-consultations",
+      "name": "SUBTEL · consultas públicas y plazos publicados",
+      "connector": "subtel_consultations",
+      "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
+      "frequency_hours": 3,
+      "enabled": true,
+      "record_types": ["consulta"],
+      "terms": ["consulta pública", "participación ciudadana"]
+    },
+    {
+      "id": "fne-rss",
+      "name": "Fiscalía Nacional Económica · RSS",
+      "connector": "rss",
+      "url": "https://www.fne.gob.cl/feed/",
+      "frequency_hours": 3,
+      "enabled": true
+    },
+    {
+      "id": "pisapapeles-rss",
+      "name": "Pisapapeles · RSS",
+      "connector": "rss",
+      "url": "https://pisapapeles.net/feed/",
+      "frequency_hours": 3,
+      "enabled": true
+    },
+    {
+      "id": "camara-agenda",
+      "name": "Cámara · citaciones de comisiones",
+      "connector": "camara_agenda",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
+      "frequency_hours": 3,
+      "enabled": true,
+      "record_types": ["evento"],
+      "weeks_to_scan": 3,
+      "terms": ["tecnología", "inteligencia artificial", "digital", "internet", "telecom", "software", "ciberseguridad", "plataforma", "datos personales", "fintech", "comercio electrónico", "centro de datos", "gobierno digital"]
+    },
+    {
+      "id": "chilecompra-licitaciones",
+      "name": "ChileCompra · licitaciones tecnológicas",
+      "connector": "chilecompra",
+      "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
+      "frequency_hours": 6,
+      "enabled": true,
+      "requires_env": "CHILECOMPRA_API_TICKET",
+      "record_types": ["licitacion"],
+      "lookback_days": 2,
+      "terms": ["software", "licencia", "cloud", "nube", "inteligencia artificial", "ciberseguridad", "telecomunicaciones", "fibra óptica", "data center", "centro de datos", "transformación digital", "servicios digitales", "datos personales", "plataforma", "interoperabilidad", "conectividad", "equipamiento computacional"]
+    },
+    {
+      "id": "subtel-internet-statistics",
+      "name": "SUBTEL · series de Internet fija, móvil y 5G",
+      "kind": "dataset",
+      "connector": "subtel_statistics",
+      "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "frequency_hours": 168,
+      "enabled": true,
+      "priority": "A"
+    },
+    {
+      "id": "censo-2024-internet",
+      "name": "INE · Censo 2024, servicios de Internet por territorio",
+      "kind": "dataset",
+      "connector": "censo2024",
+      "url": "https://censo2024.ine.gob.cl/wp-content/uploads/2025/05/H1_Servicios-basicos-hogar-y-tenencia-vivienda.xlsx",
+      "frequency_hours": 720,
+      "enabled": true,
+      "priority": "A"
+    },
+    {
+      "id": "world-bank-digital-indicators",
+      "name": "Banco Mundial · indicadores digitales de Chile",
+      "kind": "dataset",
+      "connector": "world_bank",
+      "url": "https://api.worldbank.org/v2/country/CHL/indicator",
+      "frequency_hours": 168,
+      "enabled": true,
+      "priority": "A"
+    },
+    {
+      "id": "mop-dpa",
+      "name": "MOP · división político-administrativa comunal",
+      "kind": "dataset",
+      "connector": "mop_dpa",
+      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer",
+      "layer_id": 1,
+      "frequency_hours": 168,
+      "enabled": true,
+      "priority": "A"
+    }
+  ]
+}
+

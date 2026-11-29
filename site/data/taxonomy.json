@@ -1,0 +1,288 @@
+{
+  "categories": [
+    {
+      "id": "c01",
+      "name": "Conectividad e infraestructura",
+      "tags": [
+        "Internet fija y móvil",
+        "fibra óptica",
+        "5G",
+        "conectividad satelital",
+        "antenas",
+        "espectro",
+        "data centers",
+        "nube y cloud",
+        "infraestructura pública"
+      ]
+    },
+    {
+      "id": "c02",
+      "name": "Gobierno y servicios digitales",
+      "tags": [
+        "Transformación digital del Estado",
+        "interoperabilidad",
+        "identidad digital",
+        "ClaveÚnica",
+        "firma electrónica",
+        "trámites",
+        "datos abiertos",
+        "contratación TIC"
+      ]
+    },
+    {
+      "id": "c03",
+      "name": "Datos, confianza y ciberseguridad",
+      "tags": [
+        "Protección de datos",
+        "agencia y derechos",
+        "transferencias internacionales",
+        "ciberseguridad",
+        "ANCI",
+        "incidentes y estándares",
+        "soberanía digital"
+      ]
+    },
+    {
+      "id": "c04",
+      "name": "Inteligencia artificial y tecnologías emergentes",
+      "tags": [
+        "IA",
+        "uso público/empresarial",
+        "algoritmos y regulación",
+        "robótica",
+        "cuántica",
+        "IoT",
+        "blockchain",
+        "semiconductores"
+      ]
+    },
+    {
+      "id": "c05",
+      "name": "Plataformas, comercio y derechos digitales",
+      "tags": [
+        "Plataformas y mercados",
+        "redes sociales y contenidos",
+        "comercio electrónico",
+        "consumidores",
+        "propiedad intelectual y software",
+        "derechos digitales"
+      ]
+    },
+    {
+      "id": "c06",
+      "name": "Fintech y sistemas de pago",
+      "tags": [
+        "Fintech",
+        "open finance",
+        "iniciación de pagos",
+        "medios de pago",
+        "criptoactivos",
+        "tributación digital"
+      ]
+    },
+    {
+      "id": "c07",
+      "name": "Empresas, empleo e innovación",
+      "tags": [
+        "Software empresarial",
+        "adopción TIC",
+        "empleo digital",
+        "habilidades",
+        "I+D",
+        "innovación",
+        "patentes",
+        "CORFO y ANID"
+      ]
+    },
+    {
+      "id": "c08",
+      "name": "Economía y comercio digital",
+      "tags": [
+        "Tributación digital",
+        "comercio internacional de servicios",
+        "DEPA",
+        "economía digital",
+        "competencia",
+        "inversión en tecnología"
+      ]
+    }
+  ],
+  "industry_presets": [
+    {
+      "key": "software-empresarial",
+      "name": "Software empresarial",
+      "categories": [
+        "c02",
+        "c03",
+        "c01",
+        "c07",
+        "c04"
+      ],
+      "tags": [
+        "Interoperabilidad",
+        "Cloud",
+        "Identidad",
+        "Compra pública TIC",
+        "Protección de datos"
+      ],
+      "url_key": "software-empresarial"
+    },
+    {
+      "key": "inteligencia-artificial",
+      "name": "Inteligencia artificial",
+      "categories": [
+        "c04",
+        "c03",
+        "c02",
+        "c07"
+      ],
+      "tags": [
+        "Estrategia/ley IA",
+        "uso público",
+        "datos",
+        "compras",
+        "I+D"
+      ],
+      "url_key": "inteligencia-artificial"
+    },
+    {
+      "key": "servicios-cloud",
+      "name": "Servicios cloud",
+      "categories": [
+        "c01",
+        "c03",
+        "c02",
+        "c08"
+      ],
+      "tags": [
+        "Cloud",
+        "centros de datos",
+        "transferencias",
+        "compras cloud",
+        "infraestructura"
+      ],
+      "url_key": "servicios-cloud"
+    },
+    {
+      "key": "infraestructura-digital",
+      "name": "Infraestructura digital",
+      "categories": [
+        "c01",
+        "c08"
+      ],
+      "tags": [
+        "Centros de datos",
+        "espectro",
+        "fibra",
+        "inversión",
+        "SEIA",
+        "energía asociada declarada"
+      ],
+      "url_key": "infraestructura-digital"
+    },
+    {
+      "key": "telecomunicaciones",
+      "name": "Telecomunicaciones",
+      "categories": [
+        "c01",
+        "c05",
+        "c08"
+      ],
+      "tags": [
+        "Fibra",
+        "5G",
+        "conectividad",
+        "espectro",
+        "servicio universal",
+        "competencia"
+      ],
+      "url_key": "telecomunicaciones"
+    },
+    {
+      "key": "fintech",
+      "name": "Fintech",
+      "categories": [
+        "c06",
+        "c03",
+        "c05",
+        "c08"
+      ],
+      "tags": [
+        "Open finance",
+        "CMF",
+        "pagos",
+        "identidad",
+        "ciberseguridad"
+      ],
+      "url_key": "fintech"
+    },
+    {
+      "key": "ciberseguridad",
+      "name": "Ciberseguridad",
+      "categories": [
+        "c03",
+        "c02",
+        "c01"
+      ],
+      "tags": [
+        "ANCI",
+        "estándares",
+        "consultas",
+        "eventos/documentos",
+        "seguridad nube"
+      ],
+      "url_key": "ciberseguridad"
+    },
+    {
+      "key": "comercio-electronico",
+      "name": "Comercio electrónico",
+      "categories": [
+        "c05",
+        "c06",
+        "c03",
+        "c08"
+      ],
+      "tags": [
+        "Consumidor",
+        "pagos",
+        "tributación",
+        "transfronterizo",
+        "competencia"
+      ],
+      "url_key": "comercio-electronico"
+    },
+    {
+      "key": "gobierno-digital",
+      "name": "Gobierno digital",
+      "categories": [
+        "c02",
+        "c03",
+        "c07"
+      ],
+      "tags": [
+        "ClaveÚnica",
+        "interoperabilidad",
+        "datos.gob",
+        "compra pública",
+        "firma electrónica"
+      ],
+      "url_key": "gobierno-digital"
+    },
+    {
+      "key": "data-centers",
+      "name": "Data centers",
+      "categories": [
+        "c01",
+        "c08",
+        "c02"
+      ],
+      "tags": [
+        "Plan nacional",
+        "expedientes ambientales",
+        "conexión fibra",
+        "cloud; energía según registros oficiales"
+      ],
+      "url_key": "data-centers"
+    }
+  ]
+}

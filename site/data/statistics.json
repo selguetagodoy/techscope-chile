@@ -1,0 +1,1115 @@
+{
+  "generated_at": "2026-11-28T23:51:55Z",
+  "coverage": "parcial · instantánea estadística inicial",
+  "indicators": [
+    {
+      "id": "subtel-fixed-internet",
+      "title": "Conexiones de Internet fija",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "period_start": "2019-07",
+      "period_end": "2026-06",
+      "observations": [
+        {
+          "period": "2019-07",
+          "value": 3415766
+        },
+        {
+          "period": "2019-08",
+          "value": 3430922
+        },
+        {
+          "period": "2019-09",
+          "value": 3431956
+        },
+        {
+          "period": "2019-10",
+          "value": 3434149
+        },
+        {
+          "period": "2019-11",
+          "value": 3436431
+        },
+        {
+          "period": "2019-12",
+          "value": 3434767
+        },
+        {
+          "period": "2020-01",
+          "value": 3433006
+        },
+        {
+          "period": "2020-02",
+          "value": 3443368
+        },
+        {
+          "period": "2020-03",
+          "value": 3489047
+        },
+        {
+          "period": "2020-04",
+          "value": 3532510
+        },
+        {
+          "period": "2020-05",
+          "value": 3560720
+        },
+        {
+          "period": "2020-06",
+          "value": 3588261
+        },
+        {
+          "period": "2020-07",
+          "value": 3621266
+        },
+        {
+          "period": "2020-08",
+          "value": 3653873
+        },
+        {
+          "period": "2020-09",
+          "value": 3701448
+        },
+        {
+          "period": "2020-10",
+          "value": 3748396
+        },
+        {
+          "period": "2020-11",
+          "value": 3780650
+        },
+        {
+          "period": "2020-12",
+          "value": 3802033
+        },
+        {
+          "period": "2021-01",
+          "value": 3825784
+        },
+        {
+          "period": "2021-02",
+          "value": 3870939
+        },
+        {
+          "period": "2021-03",
+          "value": 3937603
+        },
+        {
+          "period": "2021-04",
+          "value": 4005642
+        },
+        {
+          "period": "2021-05",
+          "value": 4049237
+        },
+        {
+          "period": "2021-06",
+          "value": 4089600
+        },
+        {
+          "period": "2021-07",
+          "value": 4124393
+        },
+        {
+          "period": "2021-08",
+          "value": 4145814
+        },
+        {
+          "period": "2021-09",
+          "value": 4198448
+        },
+        {
+          "period": "2021-10",
+          "value": 4236061
+        },
+        {
+          "period": "2021-11",
+          "value": 4255772
+        },
+        {
+          "period": "2021-12",
+          "value": 4287491
+        },
+        {
+          "period": "2022-01",
+          "value": 4296164
+        },
+        {
+          "period": "2022-02",
+          "value": 4287018
+        },
+        {
+          "period": "2022-03",
+          "value": 4356296
+        },
+        {
+          "period": "2022-04",
+          "value": 4371861
+        },
+        {
+          "period": "2022-05",
+          "value": 4381149
+        },
+        {
+          "period": "2022-06",
+          "value": 4422625
+        },
+        {
+          "period": "2022-07",
+          "value": 4447097
+        },
+        {
+          "period": "2022-08",
+          "value": 4475886
+        },
+        {
+          "period": "2022-09",
+          "value": 4481174
+        },
+        {
+          "period": "2022-10",
+          "value": 4503877
+        },
+        {
+          "period": "2022-11",
+          "value": 4524032
+        },
+        {
+          "period": "2022-12",
+          "value": 4460212
+        },
+        {
+          "period": "2023-01",
+          "value": 4427977
+        },
+        {
+          "period": "2023-02",
+          "value": 4427833
+        },
+        {
+          "period": "2023-03",
+          "value": 4473646
+        },
+        {
+          "period": "2023-04",
+          "value": 4472943
+        },
+        {
+          "period": "2023-05",
+          "value": 4462838
+        },
+        {
+          "period": "2023-06",
+          "value": 4459842
+        },
+        {
+          "period": "2023-07",
+          "value": 4461831
+        },
+        {
+          "period": "2023-08",
+          "value": 4503701
+        },
+        {
+          "period": "2023-09",
+          "value": 4507269
+        },
+        {
+          "period": "2023-10",
+          "value": 4520961
+        },
+        {
+          "period": "2023-11",
+          "value": 4523527
+        },
+        {
+          "period": "2023-12",
+          "value": 4524579
+        },
+        {
+          "period": "2024-01",
+          "value": 4528321
+        },
+        {
+          "period": "2024-02",
+          "value": 4522722
+        },
+        {
+          "period": "2024-03",
+          "value": 4548059
+        },
+        {
+          "period": "2024-04",
+          "value": 4577737
+        },
+        {
+          "period": "2024-05",
+          "value": 4596289
+        },
+        {
+          "period": "2024-06",
+          "value": 4610840
+        },
+        {
+          "period": "2024-07",
+          "value": 4620060
+        },
+        {
+          "period": "2024-08",
+          "value": 4645779
+        },
+        {
+          "period": "2024-09",
+          "value": 4650991
+        },
+        {
+          "period": "2024-10",
+          "value": 4666122
+        },
+        {
+          "period": "2024-11",
+          "value": 4664951
+        },
+        {
+          "period": "2024-12",
+          "value": 4690891
+        },
+        {
+          "period": "2025-01",
+          "value": 4675968
+        },
+        {
+          "period": "2025-02",
+          "value": 4710455
+        },
+        {
+          "period": "2025-03",
+          "value": 4721217
+        },
+        {
+          "period": "2025-04",
+          "value": 4731649
+        },
+        {
+          "period": "2025-05",
+          "value": 4745897
+        },
+        {
+          "period": "2025-06",
+          "value": 4744176
+        },
+        {
+          "period": "2025-07",
+          "value": 4742729
+        },
+        {
+          "period": "2025-08",
+          "value": 4768968
+        },
+        {
+          "period": "2025-09",
+          "value": 4773941
+        },
+        {
+          "period": "2025-10",
+          "value": 4789605
+        },
+        {
+          "period": "2025-11",
+          "value": 4787099
+        },
+        {
+          "period": "2025-12",
+          "value": 4796680
+        },
+        {
+          "period": "2026-01",
+          "value": 4817306
+        },
+        {
+          "period": "2026-02",
+          "value": 4839433
+        },
+        {
+          "period": "2026-03",
+          "value": 4867802
+        },
+        {
+          "period": "2026-04",
+          "value": 4882109
+        },
+        {
+          "period": "2026-05",
+          "value": 4887554
+        },
+        {
+          "period": "2026-06",
+          "value": 4904397
+        }
+      ],
+      "as_of": "2026-11-28",
+      "snapshot": true
+    },
+    {
+      "id": "subtel-mobile-internet",
+      "title": "Conexiones de Internet móvil",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "period_start": "2023-01",
+      "period_end": "2026-06",
+      "observations": [
+        {
+          "period": "2023-01",
+          "value": 22565857
+        },
+        {
+          "period": "2023-02",
+          "value": 22397409
+        },
+        {
+          "period": "2023-03",
+          "value": 22616846
+        },
+        {
+          "period": "2023-04",
+          "value": 22439036
+        },
+        {
+          "period": "2023-05",
+          "value": 22369492
+        },
+        {
+          "period": "2023-06",
+          "value": 22465820
+        },
+        {
+          "period": "2023-07",
+          "value": 22711776
+        },
+        {
+          "period": "2023-08",
+          "value": 22704731
+        },
+        {
+          "period": "2023-09",
+          "value": 22747785
+        },
+        {
+          "period": "2023-10",
+          "value": 22841790
+        },
+        {
+          "period": "2023-11",
+          "value": 22755523
+        },
+        {
+          "period": "2023-12",
+          "value": 22656644
+        },
+        {
+          "period": "2024-01",
+          "value": 22801568
+        },
+        {
+          "period": "2024-02",
+          "value": 22794712
+        },
+        {
+          "period": "2024-03",
+          "value": 22968869
+        },
+        {
+          "period": "2024-04",
+          "value": 22890403
+        },
+        {
+          "period": "2024-05",
+          "value": 22775451
+        },
+        {
+          "period": "2024-06",
+          "value": 22797583
+        },
+        {
+          "period": "2024-07",
+          "value": 22920652
+        },
+        {
+          "period": "2024-08",
+          "value": 23138440
+        },
+        {
+          "period": "2024-09",
+          "value": 22928860
+        },
+        {
+          "period": "2024-10",
+          "value": 23150418
+        },
+        {
+          "period": "2024-11",
+          "value": 23150290
+        },
+        {
+          "period": "2024-12",
+          "value": 23220700
+        },
+        {
+          "period": "2025-01",
+          "value": 23286792
+        },
+        {
+          "period": "2025-02",
+          "value": 23109500
+        },
+        {
+          "period": "2025-03",
+          "value": 23114436
+        },
+        {
+          "period": "2025-04",
+          "value": 23064839
+        },
+        {
+          "period": "2025-05",
+          "value": 22877549
+        },
+        {
+          "period": "2025-06",
+          "value": 22736504
+        },
+        {
+          "period": "2025-07",
+          "value": 22892216
+        },
+        {
+          "period": "2025-08",
+          "value": 22644383
+        },
+        {
+          "period": "2025-09",
+          "value": 22417237
+        },
+        {
+          "period": "2025-10",
+          "value": 22633234
+        },
+        {
+          "period": "2025-11",
+          "value": 22669728
+        },
+        {
+          "period": "2025-12",
+          "value": 22770006
+        },
+        {
+          "period": "2026-01",
+          "value": 22798810
+        },
+        {
+          "period": "2026-02",
+          "value": 22619294
+        },
+        {
+          "period": "2026-03",
+          "value": 22791607
+        },
+        {
+          "period": "2026-04",
+          "value": 22651324
+        },
+        {
+          "period": "2026-05",
+          "value": 22574111
+        },
+        {
+          "period": "2026-06",
+          "value": 22620235
+        }
+      ],
+      "as_of": "2026-11-28",
+      "snapshot": true
+    },
+    {
+      "id": "subtel-5g-connections",
+      "title": "Conexiones móviles 5G",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
+      "period_start": "2023-01",
+      "period_end": "2026-06",
+      "observations": [
+        {
+          "period": "2023-01",
+          "value": 2143629
+        },
+        {
+          "period": "2023-02",
+          "value": 2266411
+        },
+        {
+          "period": "2023-03",
+          "value": 2437816
+        },
+        {
+          "period": "2023-04",
+          "value": 2542549
+        },
+        {
+          "period": "2023-05",
+          "value": 2659864
+        },
+        {
+          "period": "2023-06",
+          "value": 2802240
+        },
+        {
+          "period": "2023-07",
+          "value": 2930119
+        },
+        {
+          "period": "2023-08",
+          "value": 3052701
+        },
+        {
+          "period": "2023-09",
+          "value": 3144038
+        },
+        {
+          "period": "2023-10",
+          "value": 3286313
+        },
+        {
+          "period": "2023-11",
+          "value": 3439814
+        },
+        {
+          "period": "2023-12",
+          "value": 3844699
+        },
+        {
+          "period": "2024-01",
+          "value": 3936744
+        },
+        {
+          "period": "2024-02",
+          "value": 4074704
+        },
+        {
+          "period": "2024-03",
+          "value": 4251156
+        },
+        {
+          "period": "2024-04",
+          "value": 4458204
+        },
+        {
+          "period": "2024-05",
+          "value": 4663407
+        },
+        {
+          "period": "2024-06",
+          "value": 4834565
+        },
+        {
+          "period": "2024-07",
+          "value": 5023328
+        },
+        {
+          "period": "2024-08",
+          "value": 5230835
+        },
+        {
+          "period": "2024-09",
+          "value": 5353619
+        },
+        {
+          "period": "2024-10",
+          "value": 5614015
+        },
+        {
+          "period": "2024-11",
+          "value": 5778209
+        },
+        {
+          "period": "2024-12",
+          "value": 6106743
+        },
+        {
+          "period": "2025-01",
+          "value": 6262337
+        },
+        {
+          "period": "2025-02",
+          "value": 6388338
+        },
+        {
+          "period": "2025-03",
+          "value": 6519484
+        },
+        {
+          "period": "2025-04",
+          "value": 6621744
+        },
+        {
+          "period": "2025-05",
+          "value": 6943402
+        },
+        {
+          "period": "2025-06",
+          "value": 8206923
+        },
+        {
+          "period": "2025-07",
+          "value": 8344853
+        },
+        {
+          "period": "2025-08",
+          "value": 8645559
+        },
+        {
+          "period": "2025-09",
+          "value": 8793277
+        },
+        {
+          "period": "2025-10",
+          "value": 9070725
+        },
+        {
+          "period": "2025-11",
+          "value": 9228576
+        },
+        {
+          "period": "2025-12",
+          "value": 9698786
+        },
+        {
+          "period": "2026-01",
+          "value": 10161957
+        },
+        {
+          "period": "2026-02",
+          "value": 10239695
+        },
+        {
+          "period": "2026-03",
+          "value": 10443472
+        },
+        {
+          "period": "2026-04",
+          "value": 10486886
+        },
+        {
+          "period": "2026-05",
+          "value": 10605995
+        },
+        {
+          "period": "2026-06",
+          "value": 10818497
+        }
+      ],
+      "as_of": "2026-11-28",
+      "snapshot": true
+    }
+  ],
+  "territories": {
+    "reference_period": "2024",
+    "regions": [
+      {
+        "level": "region",
+        "territory_code": "15",
+        "region_code": "15",
+        "region": "Arica y Parinacota",
+        "services": {
+          "fixed": {
+            "yes": 55391,
+            "total": 80620,
+            "percent": 68.7
+          },
+          "mobile": {
+            "yes": 69366,
+            "total": 80620,
+            "percent": 86.0
+          },
+          "satellite": {
+            "yes": 3381,
+            "total": 80620,
+            "percent": 4.2
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "01",
+        "region_code": "01",
+        "region": "Tarapacá",
+        "services": {
+          "fixed": {
+            "yes": 82000,
+            "total": 121511,
+            "percent": 67.5
+          },
+          "mobile": {
+            "yes": 107093,
+            "total": 121511,
+            "percent": 88.1
+          },
+          "satellite": {
+            "yes": 6107,
+            "total": 121511,
+            "percent": 5.0
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "02",
+        "region_code": "02",
+        "region": "Antofagasta",
+        "services": {
+          "fixed": {
+            "yes": 157716,
+            "total": 213747,
+            "percent": 73.8
+          },
+          "mobile": {
+            "yes": 192538,
+            "total": 213747,
+            "percent": 90.1
+          },
+          "satellite": {
+            "yes": 10288,
+            "total": 213747,
+            "percent": 4.8
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "03",
+        "region_code": "03",
+        "region": "Atacama",
+        "services": {
+          "fixed": {
+            "yes": 55765,
+            "total": 103057,
+            "percent": 54.1
+          },
+          "mobile": {
+            "yes": 90179,
+            "total": 103057,
+            "percent": 87.5
+          },
+          "satellite": {
+            "yes": 5141,
+            "total": 103057,
+            "percent": 5.0
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "04",
+        "region_code": "04",
+        "region": "Coquimbo",
+        "services": {
+          "fixed": {
+            "yes": 166999,
+            "total": 292567,
+            "percent": 57.1
+          },
+          "mobile": {
+            "yes": 250490,
+            "total": 292567,
+            "percent": 85.6
+          },
+          "satellite": {
+            "yes": 17444,
+            "total": 292567,
+            "percent": 6.0
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "05",
+        "region_code": "05",
+        "region": "Valparaíso",
+        "services": {
+          "fixed": {
+            "yes": 452058,
+            "total": 701072,
+            "percent": 64.5
+          },
+          "mobile": {
+            "yes": 616980,
+            "total": 701072,
+            "percent": 88.0
+          },
+          "satellite": {
+            "yes": 33090,
+            "total": 701072,
+            "percent": 4.7
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "13",
+        "region_code": "13",
+        "region": "Metropolitana de Santiago",
+        "services": {
+          "fixed": {
+            "yes": 1951589,
+            "total": 2599621,
+            "percent": 75.1
+          },
+          "mobile": {
+            "yes": 2319817,
+            "total": 2599621,
+            "percent": 89.2
+          },
+          "satellite": {
+            "yes": 109140,
+            "total": 2599621,
+            "percent": 4.2
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "06",
+        "region_code": "06",
+        "region": "Libertador General Bernardo O'Higgins",
+        "services": {
+          "fixed": {
+            "yes": 192141,
+            "total": 350372,
+            "percent": 54.8
+          },
+          "mobile": {
+            "yes": 297355,
+            "total": 350372,
+            "percent": 84.9
+          },
+          "satellite": {
+            "yes": 17530,
+            "total": 350372,
+            "percent": 5.0
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "07",
+        "region_code": "07",
+        "region": "Maule",
+        "services": {
+          "fixed": {
+            "yes": 208814,
+            "total": 406964,
+            "percent": 51.3
+          },
+          "mobile": {
+            "yes": 339537,
+            "total": 406964,
+            "percent": 83.4
+          },
+          "satellite": {
+            "yes": 15194,
+            "total": 406964,
+            "percent": 3.7
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "16",
+        "region_code": "16",
+        "region": "Ñuble",
+        "services": {
+          "fixed": {
+            "yes": 84705,
+            "total": 190402,
+            "percent": 44.5
+          },
+          "mobile": {
+            "yes": 155864,
+            "total": 190402,
+            "percent": 81.9
+          },
+          "satellite": {
+            "yes": 8212,
+            "total": 190402,
+            "percent": 4.3
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "08",
+        "region_code": "08",
+        "region": "Biobío",
+        "services": {
+          "fixed": {
+            "yes": 373242,
+            "total": 579170,
+            "percent": 64.4
+          },
+          "mobile": {
+            "yes": 494218,
+            "total": 579170,
+            "percent": 85.3
+          },
+          "satellite": {
+            "yes": 19307,
+            "total": 579170,
+            "percent": 3.3
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "09",
+        "region_code": "09",
+        "region": "La Araucanía",
+        "services": {
+          "fixed": {
+            "yes": 169366,
+            "total": 373360,
+            "percent": 45.4
+          },
+          "mobile": {
+            "yes": 303797,
+            "total": 373360,
+            "percent": 81.4
+          },
+          "satellite": {
+            "yes": 15915,
+            "total": 373360,
+            "percent": 4.3
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "14",
+        "region_code": "14",
+        "region": "Los Ríos",
+        "services": {
+          "fixed": {
+            "yes": 74018,
+            "total": 148643,
+            "percent": 49.8
+          },
+          "mobile": {
+            "yes": 124383,
+            "total": 148643,
+            "percent": 83.7
+          },
+          "satellite": {
+            "yes": 7057,
+            "total": 148643,
+            "percent": 4.7
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "10",
+        "region_code": "10",
+        "region": "Los Lagos",
+        "services": {
+          "fixed": {
+            "yes": 160256,
+            "total": 332395,
+            "percent": 48.2
+          },
+          "mobile": {
+            "yes": 283395,
+            "total": 332395,
+            "percent": 85.3
+          },
+          "satellite": {
+            "yes": 15939,
+            "total": 332395,
+            "percent": 4.8
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "11",
+        "region_code": "11",
+        "region": "Aysén del General Carlos Ibáñez del Campo",
+        "services": {
+          "fixed": {
+            "yes": 19160,
+            "total": 39964,
+            "percent": 47.9
+          },
+          "mobile": {
+            "yes": 33522,
+            "total": 39964,
+            "percent": 83.9
+          },
+          "satellite": {
+            "yes": 2292,
+            "total": 39964,
+            "percent": 5.7
+          }
+        },
+        "snapshot": true
+      },
+      {
+        "level": "region",
+        "territory_code": "12",
+        "region_code": "12",
+        "region": "Magallanes y de la Antártica Chilena",
+        "services": {
+          "fixed": {
+            "yes": 46902,
+            "total": 63062,
+            "percent": 74.4
+          },
+          "mobile": {
+            "yes": 55584,
+            "total": 63062,
+            "percent": 88.1
+          },
+          "satellite": {
+            "yes": 2436,
+            "total": 63062,
+            "percent": 3.9
+          }
+        },
+        "snapshot": true
+      }
+    ],
+    "communes": [],
+    "source": "INE · Censo 2024",
+    "source_url": "https://censo2024.ine.gob.cl/"
+  }
+}

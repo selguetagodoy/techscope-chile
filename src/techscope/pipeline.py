@@ -1,0 +1,343 @@
+from __future__ import annotations
+
+import copy
+import hashlib
+import json
+import logging
+import shutil
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
+
+LOG = logging.getLogger("techscope")
+
+
+def now_utc() -> datetime:
+    return datetime.now(timezone.utc).replace(microsecond=0)
+
+
+def iso(dt: datetime) -> str:
+    return dt.astimezone(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def parse_instant(value: str | None):
+    if not value:
+        return None
+    try:
+        return datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+
+
+def _source_index(records):
+    return {r.get("id"): i for i, r in enumerate(records) if r.get("id")}
+
+
+def _content_hash(record: dict) -> str:
+    ignored = {"first_seen_at", "updated_at", "last_change_at", "last_seen_at", "content_hash", "link_check"}
+    content = {k: v for k, v in record.items() if k not in ignored}
+    blob = json.dumps(content, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(blob.encode("utf-8")).hexdigest()
+
+
+def _merge(records: list[dict], incoming: list[dict], captured_at: str):
+    ids = _source_index(records)
+    created = updated = 0
+    for item in incoming:
+        if not item or not item.get("id") or not item.get("url") or not item.get("title"):
+            continue
+        new = dict(item)
+        digest = _content_hash(new)
+        index = ids.get(new["id"])
+        if index is None:
+            new["first_seen_at"] = captured_at
+            new["updated_at"] = captured_at
+            new["last_change_at"] = captured_at
+            new["last_seen_at"] = captured_at
+            new["content_hash"] = digest
+            records.append(new)
+            ids[new["id"]] = len(records) - 1
+            created += 1
+            continue
+        old = records[index]
+        first_seen = old.get("first_seen_at", captured_at)
+        old_hash = old.get("content_hash") or _content_hash(old)
+        new["first_seen_at"] = first_seen
+        new["last_seen_at"] = captured_at
+        if digest != old_hash:
+            new["updated_at"] = captured_at
+            new["last_change_at"] = captured_at
+            new["content_hash"] = digest
+            # Keep the most recent link verification separately from content changes.
+            if old.get("link_check"):
+                new["link_check"] = old["link_check"]
+            records[index] = new
+            updated += 1
+        else:
+            # Refresh normalized fields only when content is semantically unchanged.
+            new["updated_at"] = old.get("updated_at", captured_at)
+            new["last_change_at"] = old.get("last_change_at", captured_at)
+            new["content_hash"] = old_hash
+            if old.get("link_check"):
+                new["link_check"] = old["link_check"]
+            records[index] = new
+    records.sort(key=lambda r: (r.get("published_at") or r.get("first_seen_at") or "", r.get("id", "")), reverse=True)
+    return created, updated
+
+
+def _is_due(source: dict, last_attempt: str | None, now: datetime, force: bool) -> bool:
+    if force or not last_attempt:
+        return True
+    previous = parse_instant(last_attempt)
+    if not previous:
+        return True
+    interval = max(1, int(source.get("frequency_hours", 24)))
+    return now - previous >= timedelta(hours=interval)
+
+
+def _status_template(source: dict, previous: dict | None = None):
+    prior = previous or {}
+    return {
+        "id": source["id"], "name": source["name"], "url": source["url"],
+        "priority": source.get("priority", "A"),
+        "frequency_hours": source.get("frequency_hours", 24),
+        "status": prior.get("status", "not_run"),
+        "last_attempt_at": prior.get("last_attempt_at"),
+        "last_success_at": prior.get("last_success_at"),
+        "items_seen": prior.get("items_seen", 0),
+        "items_new": prior.get("items_new", 0),
+        "items_updated": prior.get("items_updated", 0),
+        "error": prior.get("error"),
+    }
+
+
+def collect(force: bool = False):
+    now = now_utc()
+    captured_at = iso(now)
+    config = read_json(ROOT / "config/sources.json", {"timezone": "America/Santiago", "sources": []})
+    timezone_name = config.get("timezone", "America/Santiago")
+    local_now = now.astimezone(ZoneInfo(timezone_name))
+    records = read_json(DATA / "records.json", [])
+    state = read_json(DATA / "state.json", {"http": {}, "sources": {}, "report_cursors": {}})
+    state.setdefault("http", {})
+    state.setdefault("sources", {})
+    state.setdefault("report_cursors", {})
+    source_status = {x.get("id"): x for x in read_json(DATA / "source_status.json", {}).get("sources", [])}
+    runs_this_time = 0
+
+    for source in config.get("sources", []):
+        if not source.get("enabled", True):
+            continue
+        previous = state["sources"].get(source["id"], {})
+        row = _status_template(source, source_status.get(source["id"]))
+        if not _is_due(source, previous.get("last_attempt_at"), now, force):
+            source_status[source["id"]] = row
+            continue
+        runs_this_time += 1
+        LOG.info("Consultando %s", source["name"])
+        http_before = copy.deepcopy(state["http"])
+        try:
+            # Keep static-site builds independent of connector dependencies.
+            from .connectors import CONNECTORS, DATASET_CONNECTORS
+            if source.get("requires_env") and not __import__("os").environ.get(source["requires_env"], "").strip():
+                source_run = {
+                    "last_attempt_at": captured_at,
+                    "last_success_at": previous.get("last_success_at"),
+                    "status": "unconfigured",
+                    "items_seen": row.get("items_seen", 0),
+                    "items_new": 0,
+                    "items_updated": 0,
+                    "error": f"Requiere configurar el secreto {source['requires_env']} en GitHub Actions.",
+                }
+                state["sources"][source["id"]] = source_run
+                row.update(source_run)
+                source_status[source["id"]] = row
+                continue
+
+            kind = source.get("kind", "records")
+            if kind == "dataset":
+                connector = DATASET_CONNECTORS[source["connector"]]
+                dataset_path = DATA / "datasets" / f"{source['id']}.json"
+                previous_dataset = read_json(dataset_path, None)
+                result = connector(source, state, local_now, previous_dataset)
+                if result is not None:
+                    atomic_json(dataset_path, result)
+                elif previous_dataset is None:
+                    raise ValueError("La fuente respondió sin una copia previa; no hay conjunto válido que conservar.")
+                if isinstance(result, dict):
+                    if result.get("type") == "FeatureCollection":
+                        item_count = len(result.get("features", []))
+                    else:
+                        item_count = len(result.get("indicators", result.get("communes", result.get("items", []))))
+                else:
+                    item_count = row.get("items_seen", 0)
+                added = changed = 0
+                incoming_count = item_count
+            else:
+                connector = CONNECTORS[source["connector"]]
+                incoming = connector(source, state, local_now, records)
+                if not isinstance(incoming, list):
+                    raise ValueError("El conector no devolvió una lista de registros.")
+                added, changed = _merge(records, incoming, captured_at)
+                incoming_count = len(incoming)
+            source_run = {
+                "last_attempt_at": captured_at,
+                "last_success_at": captured_at,
+                "status": "ok",
+                "items_seen": incoming_count,
+                "items_new": added,
+                "items_updated": changed,
+                "error": None,
+            }
+            state["sources"][source["id"]] = source_run
+            row.update(source_run)
+            LOG.info("%s: %d nuevos, %d actualizados", source["id"], added, changed)
+        except Exception as exc:  # A source failure never invalidates other sources or the last good snapshot.
+            state["http"] = http_before
+            source_run = {
+                "last_attempt_at": captured_at,
+                "last_success_at": previous.get("last_success_at"),
+                "status": "error",
+                "items_seen": 0,
+                "items_new": 0,
+                "items_updated": 0,
+                "error": f"{type(exc).__name__}: {str(exc)[:500]}",
+            }
+            state["sources"][source["id"]] = source_run
+            row.update(source_run)
+            LOG.exception("Falló el conector %s; se conserva el snapshot previo", source["id"])
+        source_status[source["id"]] = row
+
+    configured = [s for s in config.get("sources", []) if s.get("enabled", True)]
+    status_rows = []
+    for source in configured:
+        row = source_status.get(source["id"]) or _status_template(source, state["sources"].get(source["id"]))
+        row["url"] = source["url"]
+        status_rows.append(row)
+    states = [r.get("status") for r in status_rows]
+    if not status_rows or all(s == "not_run" for s in states):
+        overall = "not_run"
+    elif any(s in {"error", "unconfigured"} for s in states):
+        overall = "partial"
+    elif any(s == "not_run" for s in states):
+        overall = "partial"
+    else:
+        overall = "ok"
+    status_doc = {"generated_at": captured_at, "timezone": timezone_name, "overall": overall, "sources": status_rows}
+    atomic_json(DATA / "records.json", records)
+    atomic_json(DATA / "state.json", state)
+    atomic_json(DATA / "source_status.json", status_doc)
+    build_site()
+    LOG.info("Captura terminada: %d fuentes programadas; estado %s", runs_this_time, overall)
+    return status_doc
+
+
+def build_site():
+    """Copy validated datasets and non-secret source metadata into the static site."""
+    config = read_json(ROOT / "config/sources.json", {"sources": []})
+    taxonomy = read_json(ROOT / "config/taxonomy.json", {"categories": [], "industry_presets": []})
+    research = read_json(ROOT / "config/research_sources.json", {"sources": []})
+    records = read_json(DATA / "records.json", [])
+    status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
+    public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled")} for s in config.get("sources", [])]
+    atomic_json(SITE / "data/records.json", records)
+    atomic_json(SITE / "data/source_status.json", status)
+    atomic_json(SITE / "data/sources.json", public_sources)
+    atomic_json(SITE / "data/taxonomy.json", taxonomy)
+    catalog = []
+    for item in research.get("sources", []):
+        public_item = dict(item)
+        priority = str(item.get("priority", "C"))
+        public_item["automation_class"] = priority[0] if priority[:1] in {"A", "B", "C"} else "C"
+        catalog.append(public_item)
+    atomic_json(SITE / "data/source-catalog.json", {"captured_design_date": research.get("captured_design_date"), "items": catalog})
+
+    datasets = DATA / "datasets"
+    dataset_docs = {}
+    for source in config.get("sources", []):
+        if source.get("kind") == "dataset":
+            dataset_docs[source["id"]] = read_json(datasets / f"{source['id']}.json", None)
+
+    # Keep the existing verified series as a visible initial snapshot until the
+    # official connectors have made their first successful capture.
+    seed = read_json(DATA / "techscope_estadisticas.json", {})
+    facts = seed.get("facts", {}) if isinstance(seed, dict) else {}
+    live_indicators = []
+    for key in ("subtel-internet-statistics", "world-bank-digital-indicators"):
+        doc = dataset_docs.get(key) or {}
+        live_indicators.extend(doc.get("indicators", []))
+    live_ids = {item.get("id") for item in live_indicators}
+    fixed_series = facts.get("fixed_series", [])
+    mobile_series = facts.get("mobile_series", [])
+    seed_indicators = []
+    if fixed_series:
+        obs = [{"period": x[0], "value": x[1]} for x in fixed_series if len(x) >= 2]
+        seed_indicators.append({"id": "subtel-fixed-internet", "title": "Conexiones de Internet fija", "unit": "conexiones", "frequency": "mensual", "territorial_level": "país", "source": "SUBTEL", "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/", "period_start": obs[0]["period"], "period_end": obs[-1]["period"], "observations": obs, "as_of": seed.get("as_of"), "snapshot": True})
+    if mobile_series:
+        mob_obs = [{"period": x[0], "value": x[1]} for x in mobile_series if len(x) >= 2]
+        fiveg_obs = [{"period": x[0], "value": x[2]} for x in mobile_series if len(x) >= 3 and x[2] is not None]
+        seed_indicators.append({"id": "subtel-mobile-internet", "title": "Conexiones de Internet móvil", "unit": "conexiones", "frequency": "mensual", "territorial_level": "país", "source": "SUBTEL", "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/", "period_start": mob_obs[0]["period"], "period_end": mob_obs[-1]["period"], "observations": mob_obs, "as_of": seed.get("as_of"), "snapshot": True})
+        if fiveg_obs:
+            seed_indicators.append({"id": "subtel-5g-connections", "title": "Conexiones móviles 5G", "unit": "conexiones", "frequency": "mensual", "territorial_level": "país", "source": "SUBTEL", "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/", "period_start": fiveg_obs[0]["period"], "period_end": fiveg_obs[-1]["period"], "observations": fiveg_obs, "as_of": seed.get("as_of"), "snapshot": True})
+    live_indicators.extend(item for item in seed_indicators if item["id"] not in live_ids)
+
+    census = dataset_docs.get("censo-2024-internet") or {}
+    census_regions = census.get("regions", [])
+    census_communes = census.get("communes", [])
+    if not census_regions:
+        regional_seed = []
+        for code, values in facts.get("region_fixed_share", {}).items():
+            regional_seed.append({
+                "level": "region", "territory_code": str(code).zfill(2),
+                "region_code": str(code).zfill(2), "region": values.get("name"),
+                "services": {
+                    "fixed": {"yes": values.get("fixed_yes"), "total": values.get("households"), "percent": values.get("fixed_pct")},
+                    "mobile": {"yes": values.get("mobile_yes"), "total": values.get("households"), "percent": round(100 * values.get("mobile_yes", 0) / values.get("households", 1), 1)},
+                    "satellite": {"yes": values.get("satellite_yes"), "total": values.get("households"), "percent": round(100 * values.get("satellite_yes", 0) / values.get("households", 1), 1)},
+                }, "snapshot": True,
+            })
+        census_regions = regional_seed
+    stats_doc = {
+        "generated_at": iso(now_utc()),
+        "coverage": "parcial · instantánea estadística inicial" if seed_indicators and not dataset_docs.get("subtel-internet-statistics") else "según estado por fuente",
+        "indicators": live_indicators,
+        "territories": {"reference_period": census.get("reference_period", facts.get("census_year", "2024")), "regions": census_regions, "communes": census_communes, "source": census.get("source", "INE · Censo 2024"), "source_url": census.get("source_url", "https://censo2024.ine.gob.cl/")},
+    }
+    atomic_json(SITE / "data/statistics.json", stats_doc)
+    geojson = dataset_docs.get("mop-dpa") or {"type": "FeatureCollection", "features": [], "metadata": {"source_url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer", "reference_year": 2018, "attribution": "DPA IDE Chile / SUBDERE 2018, MOP; la cartografía derivada requiere revisión de DIFROL."}}
+    atomic_json(SITE / "data/territories.geojson", geojson)
+    procurement_records = [r for r in records if r.get("record_type") == "licitacion"]
+    event_records = [r for r in records if r.get("record_type") in {"evento", "consulta"} and (r.get("event_date") or "") >= now_utc().astimezone(ZoneInfo("America/Santiago")).date().isoformat()]
+    atomic_json(SITE / "data/purchases.json", {"generated_at": iso(now_utc()), "items": procurement_records[:500]})
+    atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
+    now = now_utc()
+    week_start = now - timedelta(days=7)
+    weekly_items = [r for r in records if (changed_at := parse_instant(r.get("last_change_at") or r.get("first_seen_at"))) and week_start < changed_at <= now]
+    weekly_items.sort(key=lambda r: (r.get("last_change_at") or r.get("published_at") or "", r.get("title", "")), reverse=True)
+    status_rows = {row.get("id"): row for row in status.get("sources", [])}
+    coverage_errors = []
+    for source in config.get("sources", []):
+        if not source.get("enabled", True):
+            continue
+        row = status_rows.get(source["id"], {})
+        last_success = parse_instant(row.get("last_success_at"))
+        stale_after = timedelta(hours=max(2 * int(source.get("frequency_hours", 24)), 6))
+        if row.get("status") in {"error", "unconfigured"}:
+            coverage_errors.append(source["name"])
+        elif last_success is None or now - last_success > stale_after:
+            coverage_errors.append(source["name"])
+    coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {len(coverage_errors)} fuentes pendientes o desactualizadas" if coverage_errors else "correcta")
+    message = "Aún no se ha generado la primera captura." if status.get("overall") == "not_run" else ("No hay novedades; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not weekly_items and coverage_errors else ("No se detectaron novedades durante los últimos siete días." if not weekly_items else "Novedades registradas durante los últimos siete días."))
+    atomic_json(SITE / "data/weekly.json", {
+        "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
+        "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
+        "message": message,
+        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at")} for r in weekly_items[:8]],
+    })
+    if not (SITE / "reportes/index.json").exists():
+        atomic_json(SITE / "reportes/index.json", [])
+    if not (SITE / "feed.xml").exists():
+        atomic_text(SITE / "feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>TechScope Chile · Reportes</title><description>Reportes automáticos sobre tecnología, regulación y economía digital de Chile.</description><link>./</link></channel></rss>\n')
+    return SITE
+
