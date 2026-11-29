@@ -3,16 +3,16 @@
     "camara-open-data:retornarMensajesXAnno:2026": {},
     "camara-open-data:retornarMocionesXAnno:2026": {},
     "diario-oficial:28-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:36 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:39 -03"
     },
     "diario-oficial:27-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:38 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:43 -03"
     },
     "diario-oficial:26-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:40 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:46 -03"
     },
     "diario-oficial:25-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:42 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:48 -03"
     },
     "bcn-leychile:1209272": {
       "etag": "W/\"2b95b-TWfWr604yQUvtmdB4qPhLWCZZxw\""
@@ -108,16 +108,16 @@
     "anci-normativa:instrucciones": {},
     "bcch-online": {},
     "diario-oficial:24-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:44 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:51 -03"
     },
     "diario-oficial:23-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:46 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:53 -03"
     },
     "diario-oficial:22-11-2026": {
       "last_modified": "Sun, 29 Nov 2026 00:00:18 -03"
     },
     "diario-oficial:29-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 13:40:34 -03"
+      "last_modified": "Sun, 29 Nov 2026 13:45:37 -03"
     },
     "bcn-open-data:sparql": {},
     "gobierno-digital-products:package": {},
@@ -204,8 +204,8 @@
     },
     "sec-protocol-consultations:table-v1": {},
     "sea-coeva-datacenters:index": {
-      "etag": "\"1795969858-gzip\"",
-      "last_modified": "Sun, 29 Nov 2026 16:30:58 GMT"
+      "etag": "\"1795970802-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 16:46:42 GMT"
     },
     "sea-coeva-datacenters:https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-28-proyectos-durante-diciembre-nivel": {
       "etag": "\"1795962652-gzip\"",
@@ -216,8 +216,8 @@
       "last_modified": "Sun, 29 Nov 2026 14:30:52 GMT"
     },
     "sea-coeva-datacenters:https://www.sea.gob.cl/noticias/sea-informa-que-durante-octubre-se-aprobaron-ambientalmente-iniciativas-por-us2624": {
-      "etag": "\"1795969858-gzip\"",
-      "last_modified": "Sun, 29 Nov 2026 16:30:58 GMT"
+      "etag": "\"1795970869-gzip\"",
+      "last_modified": "Sun, 29 Nov 2026 16:47:49 GMT"
     },
     "cen-presentaciones:2026": {},
     "cmf-open-consultations": {
@@ -610,14 +610,135 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129134014:1052836-10-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129134014:1211-27-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129134014:2591-207-CO26": {},
-    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134014:2490-112-LR26": {}
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134014:2490-112-LR26": {},
+    "chilecompra-licitaciones:ocds-list:2026-11:20261129134519:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1425525-6-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1456837-9-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1461054-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2173-36-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2345-181-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4401-69-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:812261-85-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2483-303-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:527481-80-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057543-79-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5441-17-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3614-50-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1421-15-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2366-26-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1237849-16-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3391-37-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:229-126-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057379-29-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1462-33-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:817-63-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2771-75-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1217466-32-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1016414-24-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1538639-9-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057822-58-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:564162-161-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1523-151-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1180919-37-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2494-99-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1039043-8-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1515304-235-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:761391-161-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4290-81-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:564162-166-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3630-11-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1292-42-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:979-77-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057509-398-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3888-72-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1422035-44-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4907-1-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2008-14-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4050-52-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3933-80-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3730-114-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3016-57-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4144-21-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057503-164-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3241-25-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3890-241-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2852-70-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4328-41-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1292-40-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5482-119-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5416-50-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5251-103-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:847-61-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1341-10-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1515304-230-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2741-79-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3958-59-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:558869-69-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3799-30-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1110404-271-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1110404-270-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2963-40-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3933-77-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2735-176-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5560-5-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2401-127-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1305544-52-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3371-10-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3371-9-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2711-45-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1191688-82-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3447-167-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1254658-21-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4116-18-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2783-10-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4486-40-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:600644-15-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1075963-441-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1075963-439-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1111432-80-E226": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1075963-440-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3614-49-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1080089-49-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2760-136-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1895-41-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1075963-429-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5586-180-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2295-111-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4127-66-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2974-91-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4928-33-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:948355-93-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:4284-176-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057421-44-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1058095-37-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2827-105-R126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2827-105-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2279-89-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1099402-45-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3134-106-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057543-70-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1079445-55-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2157-173-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:740-35-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1057532-107-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2424-119-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3762-38-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5413-90-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2455-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3081-7-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:5051-79-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3594-22-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:3253-108-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2322-110-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:2263-76-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129134519:1561140-1-LE26": {}
   },
   "sources": {
     "camara-open-data": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 42,
       "items_new": 0,
@@ -625,10 +746,10 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 13,
       "items_new": 0,
@@ -636,10 +757,10 @@
       "error": null
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -656,7 +777,7 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-29T16:05:57Z",
@@ -667,10 +788,10 @@
       "error": "FetchError: GET https://anci.gob.cl/rss/noticias: HTTP 403; no se reintenta"
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -678,10 +799,10 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 36,
       "items_new": 0,
@@ -689,10 +810,10 @@
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -700,18 +821,18 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": null,
       "last_success_at": null,
@@ -719,13 +840,13 @@
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: Cámara OpenData: GET falló (GET https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes: 500 Server Error: Internal Server Error for url: https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes); SOAP 1.1 falló (Cámara OpenData SOAP retornarComisionesVigentes: HTTP 500); HTTP POST falló (Cámara OpenData POST retornarComisionesVigentes: HTTP 500 · Referencia a objeto no establecida como instancia de un objeto.)"
+      "error": "FetchError: Cámara OpenData: GET falló (GET https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes?: 500 Server Error: Internal Server Error for url: https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes); SOAP 1.1 falló (Cámara OpenData SOAP retornarComisionesVigentes: HTTP 500); HTTP POST falló (Cámara OpenData POST retornarComisionesVigentes: HTTP 500 · Referencia a objeto no establecida como instancia de un objeto.)"
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 5,
       "items_new": 0,
@@ -733,10 +854,10 @@
       "error": null
     },
     "censo-2024-internet": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 346,
       "items_new": 0,
@@ -744,10 +865,10 @@
       "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 6,
       "items_new": 0,
@@ -755,10 +876,10 @@
       "error": null
     },
     "mop-dpa": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 345,
       "items_new": 0,
@@ -766,10 +887,10 @@
       "error": null
     },
     "minciencia-news": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -777,10 +898,10 @@
       "error": null
     },
     "subtel-traffic": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -797,10 +918,10 @@
       "error": "FetchError: GET https://anci.gob.cl/normativa/decretos/: HTTP 403; no se reintenta"
     },
     "bcch-online": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -808,10 +929,10 @@
       "error": null
     },
     "bcn-open-data": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -819,10 +940,10 @@
       "error": null
     },
     "gobierno-digital-products": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -830,10 +951,10 @@
       "error": null
     },
     "tdlc-news": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -841,10 +962,10 @@
       "error": null
     },
     "press-general-ciper": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -852,10 +973,10 @@
       "error": null
     },
     "nic-cl-domains": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -863,10 +984,10 @@
       "error": null
     },
     "press-special-dpl": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -874,10 +995,10 @@
       "error": null
     },
     "press-special-telesemana": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -885,21 +1006,21 @@
       "error": null
     },
     "press-general-chocale": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "sii-circulares": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -907,10 +1028,10 @@
       "error": null
     },
     "sii-resoluciones": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -918,10 +1039,10 @@
       "error": null
     },
     "cmf-comunicados": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -929,7 +1050,7 @@
       "error": null
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-29T16:06:17Z",
@@ -937,13 +1058,13 @@
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: GET https://sernac.cl/portal/604/w3-propertyvalue-66496.html: HTTPSConnectionPool(host='sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-propertyvalue-66496.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='sernac.cl', port=443) at 0x7e0d12f92bd0>, 'Connection to sernac.cl timed out. (connect timeout=8)'))"
+      "error": "FetchError: GET https://sernac.cl/portal/604/w3-propertyvalue-66496.html: HTTPSConnectionPool(host='sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-propertyvalue-66496.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='sernac.cl', port=443) at 0x7d3dd8ea1df0>, 'Connection to sernac.cl timed out. (connect timeout=8)'))"
     },
     "cne-prensa": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -951,7 +1072,7 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-29T16:06:07Z",
@@ -962,10 +1083,10 @@
       "error": "FetchError: GET https://csirt.gob.cl/rss/alertas: HTTP 403; no se reintenta"
     },
     "cplt-noticias": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -973,10 +1094,10 @@
       "error": null
     },
     "press-general-df": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -984,10 +1105,10 @@
       "error": null
     },
     "press-special-observacom": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -995,10 +1116,10 @@
       "error": null
     },
     "guild-derechos-digitales": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -1006,10 +1127,10 @@
       "error": null
     },
     "sec-protocol-consultations": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -1017,10 +1138,10 @@
       "error": null
     },
     "sea-coeva-datacenters": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -1028,10 +1149,10 @@
       "error": null
     },
     "cen-presentaciones": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -1039,10 +1160,10 @@
       "error": null
     },
     "cmf-open-consultations": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -1050,10 +1171,10 @@
       "error": null
     },
     "cmf-recent-normative": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -1061,10 +1182,10 @@
       "error": null
     },
     "contraloria-noticias": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -1072,10 +1193,10 @@
       "error": null
     },
     "sea-e-seia-datacenters": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
       "items_seen": 26,
       "items_new": 0,
@@ -1083,18 +1204,18 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T16:40:14Z",
+      "last_success_at": "2026-11-29T16:45:19Z",
       "status": "ok",
-      "items_seen": 15,
-      "items_new": 11,
+      "items_seen": 17,
+      "items_new": 10,
       "items_updated": 0,
       "error": null
     },
     "senado-agenda": {
-      "last_attempt_at": "2026-11-29T16:40:14Z",
+      "last_attempt_at": "2026-11-29T16:45:19Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-29T16:24:28Z",
@@ -1107,7 +1228,7 @@
   },
   "report_cursors": {
     "weekly": "2026-11-29T01:06:34Z",
-    "daily": "2026-11-29T16:42:51Z",
+    "daily": "2026-11-29T16:47:57Z",
     "monthly": "2026-11-29T00:47:14Z"
   },
   "chilecompra_ocds": {
@@ -1460,9 +1581,7 @@
         "1052836-10-LE26",
         "1211-27-LE26",
         "2591-207-CO26",
-        "2490-112-LR26"
-      ],
-      "pending": [
+        "2490-112-LR26",
         "2483-303-LE26",
         "527481-80-LP26",
         "1057543-79-LE26",
@@ -1575,7 +1694,9 @@
         "3253-108-L126",
         "2322-110-LE26",
         "2263-76-LE26",
-        "1561140-1-LE26",
+        "1561140-1-LE26"
+      ],
+      "pending": [
         "2923-27-LE26",
         "4455-61-LE26",
         "858-95-LE26",

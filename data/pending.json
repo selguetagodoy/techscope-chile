@@ -2306,7 +2306,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "c685da6d9b34b737251a1c7c24c82d3efa93c7ceb21f96555e72eec259ae6ea5",
+    "content_hash": "a5d7f6f7fd2e45e78963200f8836e729144aa5a6ab1de5413c07a80a816fa5a1",
     "reason": "editorial_review_required"
   },
   {
@@ -2765,6 +2765,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:3391-37-L126",
+    "title": "SERVICIO DE EMISIÓN DE LICENCIAS MÉDICAS ELECTRÓNICAS Y NOTIFICACIÓN GES, POR EL PERIODO DE 24 MESES",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3391-37-L126",
+    "content_hash": "a9696cd28f4523ea0d67cd1ac80c49e539a1eece352b6845cde5fe1a52349822",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1180919-37-LE26",
+    "title": "EQUIPAMIENTO MEDICO PARA POSTA CASMA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1180919-37-LE26",
+    "content_hash": "5a1d5202f30aa6f5f639042777663475a3d6cc6418fabc9cbf327133759b5382",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:AIA26-00270",
     "title": "Alerta de ciberseguridad: ataques a sistemas de refrigeración industrial expuestos a Internet - Investigación de Amenazas",
     "url": "https://csirt.gob.cl/alertas/aia26-00270/",
@@ -2779,10 +2793,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:5416-50-L126",
+    "title": "Servidor privado virtual para proyecto FRPD 2025",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5416-50-L126",
+    "content_hash": "9c17f5bdfc99cb6b47c7eaccfabd694ff790cb4b9c0713bbd7e96e60c10294b2",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:AVC26-00747",
     "title": "OpenSSH / Alpine Linux - Vulnerabilidad Crítica",
     "url": "https://csirt.gob.cl/alertas/avc26-00747/",
     "content_hash": "4ef61763683cd9cdf9bcb06d5c8dd45568cbdc278e65c91da3f09d10a4c05596",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1305544-52-LE26",
+    "title": "ADQUISICION DE OFIMATICA PARA EL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA SANTA CORINA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1305544-52-LE26",
+    "content_hash": "4cd7832d3f9b97a3f68963e657d8ae2350a8178c8850ae806b822039a878bf3e",
     "reason": "editorial_review_required"
   },
   {
@@ -2807,10 +2835,52 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:1016414-24-LE26",
+    "title": "Adquisición de 45 Notebook o Laptop.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1016414-24-LE26",
+    "content_hash": "6f40f5ac56a77a575f12a131d326fa36b016254d076032b632c5b406ca20669e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "9a66db41f7f6e8e9811c9778e8caa7271254dfd151166b78e388f31fe4342ae1",
+    "content_hash": "f65b2aa16447a2c2cd99ad0706cfbc882f99923a4d1df32512dee3c499344cd1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2711-45-LE26",
+    "title": "INSTRUMENTOS MUSICALES Y ARTISTICOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2711-45-LE26",
+    "content_hash": "9435639dcec0ea8fb44b9df303ebcd9ad04e3389e204f2a470e45917dfd8a363",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1057503-164-LE26",
+    "title": "Contratación de Servicio de Conectividad Móvil de Datos y Telefonía Móvil Destinado a las Tablets de Hospitalización Domiciliaria del Hospital Padre Alberto Hurtado",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057503-164-LE26",
+    "content_hash": "9c5f232abb333120011664b9af86e1ddd2e2a233e939b094dd74fb55e1ff0864",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4928-33-LE26",
+    "title": "REPUESTOS MANTENCION Y REPARACION TELEVIGILANCIA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4928-33-LE26",
+    "content_hash": "f1cb3f27ebd40c9abdc29e03123be4febc6dc7d24e0186437250ab0807acc89f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1079445-55-LE26",
+    "title": "ADQ. SERV SUSCRIP. CELLEBRITE ONLINE UNLOCKS 40",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1079445-55-LE26",
+    "content_hash": "94e1695e1c577d7e1f7dbaa9ffaa26c5dfcc26128a42899d859b07f276602c09",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3134-106-LE26",
+    "title": "LICENCIA OFFICE LTSC STANDARD",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3134-106-LE26",
+    "content_hash": "52d4d0248c7d1c4febfe9bd166ea2526dafa5b580a27ac06f88f58ec5ac356a0",
     "reason": "editorial_review_required"
   },
   {

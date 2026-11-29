@@ -1,0 +1,27 @@
+{
+  "report_id": "20261129-1347-daily",
+  "kind": "daily",
+  "title": "Reporte diario",
+  "generated_at": "2026-11-29T16:47:57Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-11-29T16:42:51Z",
+  "period_end": "2026-11-29T16:47:57Z",
+  "coverage": "parcial · 5 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Agencia Nacional de Ciberseguridad · noticias (RSS oficial) (no disponible temporalmente)",
+    "Cámara · sesiones de comisiones (OpenData XML) (no disponible temporalmente)",
+    "SERNAC · actuaciones sobre mercados digitales (no disponible temporalmente)",
+    "CSIRT Nacional · alertas públicas (RSS oficial) (no disponible temporalmente)",
+    "Senado · citaciones de comisiones (no disponible temporalmente)"
+  ],
+  "record_ids": [],
+  "regulatory_item_ids": [],
+  "record_item_count": 0,
+  "regulatory_item_count": 0,
+  "item_count": 0,
+  "markdown_url": "reportes/2026/11/20261129-1347-daily.md",
+  "text_url": "reportes/2026/11/20261129-1347-daily.txt",
+  "html_url": "reportes/2026/11/20261129-1347-daily.html",
+  "csv_url": "reportes/2026/11/20261129-1347-daily.csv",
+  "pdf_url": "reportes/2026/11/20261129-1347-daily.pdf"
+}
