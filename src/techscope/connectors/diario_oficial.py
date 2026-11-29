@@ -10,7 +10,7 @@ from ..editorial import normalized
 
 
 def parse_edition(body, source, day, page_url, section):
-    doc = html.fromstring(body)
+    doc = html.fromstring(body.decode('utf-8-sig',errors='replace') if isinstance(body,bytes) else body)
     output = []
     terms = [normalized(t) for t in source.get("terms", [])]
     edition = (parse_qs(urlsplit(page_url).query).get("edition") or [None])[0]
@@ -66,16 +66,43 @@ def parse_edition(body, source, day, page_url, section):
     return output
 
 
+def edition_options(body, page_url, day):
+    doc = html.fromstring(body.decode("utf-8-sig",errors="replace") if isinstance(body,bytes) else body)
+    options = {}
+    for href in doc.xpath('//a[contains(@href,"edition=")]/@href'):
+        parsed = parse_qs(urlsplit(urljoin(page_url,href)).query)
+        edition = (parsed.get("edition") or [""])[0]
+        display = (parsed.get("date") or [""])[0]
+        if display == day.strftime("%d-%m-%Y") and re.fullmatch(r"\d+(?:-[A-Z]+)?",edition):
+            params = {"date":display,"edition":edition}
+            if parsed.get("v"):params["v"]=parsed["v"][0]
+            options[edition]=params
+    return list(options.values())
+
+
 def fetch(source, state, now, records):
     output = {}
     for offset in range(int(source.get("lookback_days", 7))):
         day = now.date() - timedelta(days=offset)
         display = day.strftime("%d-%m-%Y")
-        for section, route in (("Normas generales","index.php"),("Normas particulares","normas_particulares.php")):
-            url = urljoin(source["url"],route)
-            body, response = get_url(url,state,f"{source['id']}:v2:{route}:{display}",params={"date":display})
-            if body is None:
-                continue
-            for record in parse_edition(body,source,day,response.url,section):
-                output[record["id"]] = record
+        # Always inspect the selector for recent dates; additional editions can appear later.
+        index_url = urljoin(source["url"],"index.php")
+        body, response = get_url(index_url,state,f"{source['id']}:v3:index:{display}",params={"date":display})
+        if body is None:
+            continue
+        if "select_edition.php" in urlsplit(response.url).path:
+            editions = edition_options(body,response.url,day)
+            if not editions:raise FetchError("Diario Oficial: selector sin ediciones reconocibles")
+        else:
+            editions = [{"date":display}]
+            for record in parse_edition(body,source,day,response.url,"Normas generales"):
+                output[record["id"]]=record
+        for params in editions:
+            for section, route in (("Normas generales","index.php"),("Normas particulares","normas_particulares.php")):
+                if route=="index.php" and "edition" not in params:continue
+                url=urljoin(source["url"],route)
+                page,r=get_url(url,state,f"{source['id']}:v3:{route}:{display}:{params.get('edition','default')}",params=params)
+                if page is None:continue
+                for record in parse_edition(page,source,day,r.url,section):
+                    output[record["id"]]=record
     return list(output.values())

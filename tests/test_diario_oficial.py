@@ -1,6 +1,6 @@
 import unittest
 from datetime import date
-from techscope.connectors.diario_oficial import parse_edition
+from techscope.connectors.diario_oficial import parse_edition, edition_options
 from techscope.connectors.common import FetchError
 
 class DiarioOficialTest(unittest.TestCase):
@@ -19,3 +19,8 @@ class DiarioOficialTest(unittest.TestCase):
     def test_unknown_page(self):
         with self.assertRaises(FetchError):
             parse_edition('<p>Service unavailable</p>',{"id":"diario-oficial"},date(2026,11,29),"https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php","Normas generales")
+
+    def test_multiple_editions(self):
+        body='<a href="index.php?date=24-11-2026&amp;edition=44607&amp;v=1">Ver edición</a><a href="index.php?date=24-11-2026&amp;edition=44607-B&amp;v=2">Ver edición</a>'
+        result=edition_options(body,"https://www.diariooficial.interior.gob.cl/edicionelectronica/select_edition.php",date(2026,11,24))
+        self.assertEqual([x["edition"] for x in result],["44607","44607-B"])
