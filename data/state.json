@@ -224,15 +224,15 @@
       "last_modified": "Tue, 25 Aug 2026 20:32:23 GMT"
     },
     "cmf-recent-normative": {},
+    "sernac-noticias:2026": {
+      "etag": "W/\"1a2c4-66147677bc1c0\"",
+      "last_modified": "Fri, 27 Nov 2026 19:52:47 GMT"
+    },
     "anci-news": {
       "last_modified": "Fri, 20 Nov 2026 11:58:11 GMT"
     },
     "csirt-alerts": {
       "last_modified": "Fri, 27 Nov 2026 15:39:37 GMT"
-    },
-    "sernac-noticias:2026": {
-      "etag": "W/\"1a2c4-66147677bc1c0\"",
-      "last_modified": "Fri, 27 Nov 2026 19:52:47 GMT"
     }
   },
   "sources": {
@@ -273,12 +273,12 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T14:36:25Z",
-      "last_success_at": "2026-11-29T14:36:25Z",
+      "last_attempt_at": "2026-11-29T14:38:32Z",
+      "last_success_at": "2026-11-29T14:38:32Z",
       "status": "ok",
       "items_seen": 10,
-      "items_new": 10,
-      "items_updated": 0,
+      "items_new": 2,
+      "items_updated": 8,
       "error": null
     },
     "subtel-rss": {
@@ -525,12 +525,12 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-29T14:36:29Z",
-      "last_success_at": "2026-11-29T14:36:29Z",
+      "last_attempt_at": "2026-11-29T14:38:36Z",
+      "last_success_at": "2026-11-29T14:38:36Z",
       "status": "ok",
       "items_seen": 10,
-      "items_new": 10,
-      "items_updated": 0,
+      "items_new": 0,
+      "items_updated": 10,
       "error": null
     },
     "cplt-noticias": {

@@ -40,6 +40,16 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         if url and not url.startswith(("http://", "https://")):
             url = canonical_url(url, response.url)
         desc = _value(entry, {"description", "encoded", "summary", "content"}) or ""
+        # Some official Django RSS feeds contain escaped, malformed CDATA delimiters.
+        desc = desc.strip()
+        if desc.startswith("<![CDATA["):
+            desc = desc[len("<![CDATA["):].strip()
+            if desc.endswith("]]>"):
+                desc = desc[:-3].rstrip()
+            elif desc.endswith("]>"):
+                desc = desc[:-2].rstrip()
+        if source["id"] == "anci-news" and url and url.startswith("http://anci.gob.cl/"):
+            url = "https://" + url[len("http://"):]
         categories = " ".join(xml_text(n) for n in entry.iter() if local_name(n) == "category")
         text = _fold(f"{title or ''} {clean_html(desc)} {categories}")
         terms = source.get("terms", [])
@@ -49,6 +59,8 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         if country_terms and not any(_fold(t) in text for t in country_terms):
             continue
         guid = _value(entry, {"guid", "id"}) or url
+        if source["id"] == "anci-news" and guid and guid.startswith("http://anci.gob.cl/"):
+            guid = "https://" + guid[len("http://"):]
         published = _value(entry, {"pubdate", "published", "updated", "date"})
         record = make_record(
             source=source,
