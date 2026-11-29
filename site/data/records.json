@@ -7148,5 +7148,188 @@
     "content_hash": "9c5948aa399aa37d81cbbb0cd13902c4902741dd8ae0130d38928930b7cb0143",
     "editorial_status": "pending_review",
     "detail_url": "registro/5366dae110fbcd8859ec3d69/"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-dc",
+    "source_id": "press-special-itsitio",
+    "external_id": "itsitio-dc",
+    "record_type": "noticia",
+    "title": "Proyección de nuevos data centers y desafíos ambientales en Chile",
+    "summary": "ITSitio recoge estimaciones de inversión y capacidad de centros de datos hacia 2031, junto con criterios de eficiencia energética y consumo hídrico.",
+    "url": "https://www.itsitio.com/ch/sustentabilidad/chile-proyecta-367-mw-en-nuevos-data-centers-y-crece-el-desafio-ambiental/",
+    "organization": "ITSitio Chile",
+    "published_at": "2026-11-27T12:00:00Z",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "data center",
+      "infraestructura digital"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-privacidad",
+    "source_id": "press-special-itsitio",
+    "external_id": "itsitio-privacidad",
+    "record_type": "noticia",
+    "title": "Postergación de la ley de datos personales y preparación empresarial",
+    "summary": "El medio recoge antecedentes de preparación empresarial ante la nueva fecha de vigencia de la Ley 21.719 de protección de datos personales.",
+    "url": "https://www.itsitio.com/ch/seguridad/ley-de-proteccion-de-datos-se-posterga-a-octubre-de-2027-pero-el-72-de-las-empresas-no-esta-preparada/",
+    "organization": "ITSitio Chile",
+    "published_at": "2026-11-26T12:00:00Z",
+    "category_ids": [
+      "c03",
+      "c07"
+    ],
+    "tags": [
+      "datos personales"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-nube",
+    "source_id": "press-special-itsitio",
+    "external_id": "itsitio-nube",
+    "record_type": "noticia",
+    "title": "Nube inteligente y transformación de servicios públicos en Chile",
+    "summary": "El artículo analiza el papel de la nube en el gobierno digital y contextualiza la posición de Chile en el índice de la OCDE.",
+    "url": "https://www.itsitio.com/ch/cloud/chile-prioriza-la-nube-inteligente-como-plataforma-base-para-gobierno-digital-y-servicios-publicos/",
+    "organization": "ITSitio Chile",
+    "published_at": "2026-11-25T12:00:00Z",
+    "category_ids": [
+      "c01",
+      "c02"
+    ],
+    "tags": [
+      "gobierno digital",
+      "nube"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-pagos",
+    "source_id": "press-special-itsitio",
+    "external_id": "itsitio-pagos",
+    "record_type": "noticia",
+    "title": "Pagos instantáneos y adopción comercial en Chile",
+    "summary": "Análisis de iniciativas para incorporar transferencias electrónicas como medios de pago en el comercio chileno.",
+    "url": "https://www.itsitio.com/ch/fintech/un-pix-chileno-el-desafio-de-llevar-los-pagos-instantaneos-al-comercio/",
+    "organization": "ITSitio Chile",
+    "published_at": "2026-11-12T12:00:00Z",
+    "category_ids": [
+      "c06",
+      "c08"
+    ],
+    "tags": [
+      "medios de pago"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-special-dpl:curated:dpl-mesa-dc",
+    "source_id": "press-special-dpl",
+    "external_id": "dpl-mesa-dc",
+    "record_type": "noticia",
+    "title": "Mesa permanente de data centers en Chile",
+    "summary": "Según DPL News, MinCiencia y representantes de la Cámara impulsaron una instancia para reducir barreras a proyectos de data centers.",
+    "url": "https://dplnews.com/minciencia-diputados-mesa-data-centers-chile/",
+    "organization": "DPL News",
+    "published_at": "2026-11-11T12:00:00Z",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-general-pulso:curated:pulso-mesa-dc",
+    "source_id": "press-general-pulso",
+    "external_id": "pulso-mesa-dc",
+    "record_type": "noticia",
+    "title": "Coordinación estatal para facilitar proyectos de data centers",
+    "summary": "La Tercera informa sobre una mesa de trabajo destinada a simplificar trámites y facilitar inversiones de infraestructura digital.",
+    "url": "https://www.latercera.com/nacional/noticia/gobierno-crea-mesa-permanente-para-acelerar-instalacion-de-data-centers-y-reducir-trabas-burocraticas/",
+    "organization": "La Tercera",
+    "published_at": "2026-11-09T12:00:00Z",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
+  },
+  {
+    "id": "press-general-bio:curated:bio-incidentes",
+    "source_id": "press-general-bio",
+    "external_id": "bio-incidentes",
+    "record_type": "noticia",
+    "title": "Incidentes de ciberseguridad en prestadores de servicios esenciales",
+    "summary": "Investigación periodística basada en reportes de incidentes significativos recibidos por la ANCI durante 2026.",
+    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/07/ciberataques-a-servicios-esenciales-organismos-han-reportado-566-incidentes-significativos-en-2026.shtml",
+    "organization": "BioBioChile",
+    "published_at": "2026-11-07T12:00:00Z",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T04:18:00Z",
+    "last_seen_at": "2026-11-29T04:18:00Z",
+    "last_change_at": "2026-11-29T04:18:00Z",
+    "updated_at": "2026-11-29T04:18:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "pending_review"
   }
 ]
