@@ -113,7 +113,7 @@ def _status_template(source: dict, previous: dict | None = None):
     }
 
 
-def collect(force: bool = False):
+def collect(force: bool = False, only_source=None, exclude_sources=()):
     now = now_utc()
     captured_at = iso(now)
     config = read_json(ROOT / "config/sources.json", {"timezone": "America/Santiago", "sources": []})
@@ -132,7 +132,7 @@ def collect(force: bool = False):
             continue
         previous = state["sources"].get(source["id"], {})
         row = _status_template(source, source_status.get(source["id"]))
-        if not _is_due(source, previous.get("last_attempt_at"), now, force):
+        if (only_source and source["id"] != only_source) or source["id"] in exclude_sources or not _is_due(source, previous.get("last_attempt_at"), now, force):
             source_status[source["id"]] = row
             continue
         runs_this_time += 1
@@ -314,8 +314,26 @@ def build_site():
     }
     atomic_json(SITE / "data/statistics.json", stats_doc)
     geojson = dataset_docs.get("mop-dpa") or {"type": "FeatureCollection", "features": [], "metadata": {"source_url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer", "reference_year": 2018, "attribution": "DPA IDE Chile / SUBDERE 2018, MOP; la cartografía derivada requiere revisión de DIFROL."}}
-    atomic_json(SITE / "data/territories.geojson", geojson)
+    # Keep the original dataset for provenance. Use a versioned simplified reference for the web.
+    compact = read_json(DATA / "static/dpa-2020-simplified.geojson", {})
+    original_codes = {str(x.get("properties",{}).get("cut_com")) for x in geojson.get("features",[])}
+    simplified_codes = {str(x.get("properties",{}).get("cut_com")) for x in compact.get("features",[])}
+    if original_codes and original_codes == simplified_codes and all(x.get("geometry") for x in compact.get("features",[])):
+        geojson = {**compact, "metadata":{**geojson.get("metadata",{}),"simplification":"mapshaper 5%, keep-shapes, precision 0.0001; límites referenciales"}}
+    atomic_text(SITE / "data/territories.geojson",json.dumps(geojson,ensure_ascii=False,separators=(",",":")))
+    topology=read_json(DATA / "static/dpa-2020.topojson",{})
+    geometries=[g for obj in topology.get("objects",{}).values() for g in obj.get("geometries",[])]
+    topo_codes={str(g.get("properties",{}).get("cut_com")) for g in geometries}
+    if original_codes and original_codes==topo_codes and all(g.get("type") in {"Polygon","MultiPolygon"} for g in geometries):
+        topology["metadata"]=geojson.get("metadata",{})
+        atomic_text(SITE / "data/territories.topojson",json.dumps(topology,ensure_ascii=False,separators=(",",":")))
+    else:
+        (SITE / "data/territories.topojson").unlink(missing_ok=True)
     procurement_records = [r for r in records if r.get("record_type") == "licitacion"]
+    last_purchase_success = next((x.get("last_success_at") for x in status.get("sources",[]) if x.get("id")=="chilecompra-licitaciones"),None)
+    for r in procurement_records:
+        r["active_at_last_cut"] = bool(last_purchase_success and r.get("last_seen_at")==last_purchase_success and r.get("status")=="Publicada")
+        if r.get("status")=="Publicada" and not r["active_at_last_cut"]:r["status"]="Estado por actualizar"
     event_records = [r for r in records if r.get("record_type") in {"evento", "consulta"} and (r.get("event_date") or "") >= now_utc().astimezone(ZoneInfo("America/Santiago")).date().isoformat()]
     atomic_json(SITE / "data/purchases.json", {"generated_at": iso(now_utc()), "items": procurement_records[:500]})
     atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
@@ -348,6 +366,8 @@ def build_site():
     if not (SITE / "feed.xml").exists():
         atomic_text(SITE / "feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>TechScope Chile · Reportes</title><description>Reportes automáticos sobre tecnología, regulación y economía digital de Chile.</description><link>./</link></channel></rss>\n')
     from .static_pages import build_pages
+    from .operational import build_operational
+    build_operational(records)
     build_pages(records, weekly_items, status, stats_doc)
     return SITE
 

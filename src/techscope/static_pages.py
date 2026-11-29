@@ -28,7 +28,8 @@ def build_pages(records, weekly, status, stats):
     template=(SITE/"index.html").read_text(encoding="utf8")
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
     official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and r.get("record_type")!="evento"]
-    recent=[r for r in official if r.get("published_at")][:3]
+    featured={r["id"] for r in weekly[:8]}
+    recent=[r for r in official if r.get("published_at") and r["id"] not in featured][:3]
     from datetime import datetime, timezone, timedelta
     from .editorial import publication_time
     now=datetime.now(timezone.utc); recent_count=sum(1 for r in official if (t:=publication_time(r)) and now-timedelta(days=7)<=t<=now)
@@ -42,7 +43,7 @@ def build_pages(records, weekly, status, stats):
     template=replace_block(template,"weekly-list","".join(map(card,weekly[:8])) or '<p class="empty-state">No hay destacados con revisión editorial y fecha confirmada. Consulta el radar documental.</p>')
     template=replace_block(template,"record-list","".join(map(card,official[:25])))
     template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Observatorio de economía digital: documentos oficiales, radar, estadísticas y fuentes de Chile."><meta property="og:title" content="TechScope Chile · Observatorio de Economía Digital"><meta property="og:description" content="Documentos, datos y regulación digital de Chile.">',template,count=1) if 'property="og:title"' not in template else template
-    template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Última actualización: "+str(status.get("generated_at") or "pendiente")[:10])+"</a>",template,count=1)
+    template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Actualizado: "+local_cut.strftime("%d-%m-%Y %H:%M")+" · hora Chile" if local_cut else "Información y fuentes")+"</a>",template,count=1)
     atomic_text(SITE/"index.html",template)
     for path,view in VIEWS.items():
         page=template.replace("<head>","<head><base href=\x22../\x22>")

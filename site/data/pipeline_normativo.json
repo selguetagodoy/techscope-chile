@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "bulletin": "18820-19",
+      "title": "Ciberseguridad y agentes de inteligencia artificial",
+      "organization": "Cámara de Diputadas y Diputados",
+      "date": "2026-10-28T00:00:00Z",
+      "date_label": "Ingreso registrado",
+      "stage": 1,
+      "status": "Ingreso registrado; tramitación por completar",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18820-19",
+      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18820"
+    },
+    {
+      "bulletin": "18704-19",
+      "title": "Protección de menores en plataformas digitales",
+      "organization": "Cámara de Diputadas y Diputados",
+      "date": "2026-10-05T00:00:00Z",
+      "date_label": "Ingreso registrado",
+      "stage": 1,
+      "status": "Ingreso registrado; tramitación por completar",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18704-19",
+      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18704"
+    },
+    {
+      "bulletin": "18623-07",
+      "title": "Modificación de la Ley de Datos Personales",
+      "organization": "Cámara de Diputadas y Diputados",
+      "date": "2026-09-01T00:00:00Z",
+      "date_label": "Ingreso registrado",
+      "stage": 1,
+      "status": "Ingreso registrado; tramitación por completar",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18623-07",
+      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18623"
+    },
+    {
+      "bulletin": "18765-07",
+      "title": "Uso malicioso de IA en fraudes y estafas",
+      "organization": "Cámara de Diputadas y Diputados",
+      "date": "2026-10-05T16:40:06Z",
+      "date_label": "Ingreso registrado",
+      "stage": 1,
+      "status": "Ingreso registrado; tramitación por completar",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18765-07",
+      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18765"
+    },
+    {
+      "bulletin": "18582-07",
+      "title": "Soberanía digital y territorios especiales digitales",
+      "organization": "Cámara de Diputadas y Diputados",
+      "date": "2026-08-13T00:00:00Z",
+      "date_label": "Ingreso registrado",
+      "stage": 1,
+      "status": "Ingreso registrado; tramitación por completar",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18582-07",
+      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18582"
+    }
+  ],
+  "method": "Etapas documentadas, no estimación de avance. La fecha de ingreso no equivale a último movimiento; consultar expediente."
+}

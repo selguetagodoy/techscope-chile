@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T00:54:22Z",
-  "period_start": "2026-11-22T00:54:22Z",
-  "period_end": "2026-11-29T00:54:22Z",
+  "generated_at": "2026-11-29T01:06:35Z",
+  "period_start": "2026-11-22T01:06:35Z",
+  "period_end": "2026-11-29T01:06:35Z",
   "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
     "ChileCompra · licitaciones tecnológicas"
   ],
-  "item_count": 6,
+  "item_count": 5,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -48,16 +48,6 @@
       "url": "https://www.fne.gob.cl/fne-e-i-med-s-a-suscriben-acuerdo-extrajudicial-que-elimina-restricciones-a-la-competencia-e-incorpora-pago-de-us-4-millones-a-beneficio-fiscal/",
       "organization": "Fiscalía Nacional Económica",
       "published_at": "2026-11-25T21:21:01Z",
-      "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
-    },
-    {
-      "id": "camara-open-data:18917-15",
-      "title": "Modifica el decreto con fuerza de ley N° 1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor",
-      "summary": "Mensaje. Ingreso: 2026-11-25. Cámara de origen: Cámara de Diputados.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18917",
-      "organization": "Cámara de Diputadas y Diputados",
-      "published_at": "2026-11-25T00:00:00Z",
       "last_change_at": "2026-11-29T00:10:23Z",
       "editorial_status": "source_validated"
     },

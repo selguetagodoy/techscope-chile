@@ -14,7 +14,8 @@ CRON_DAILY_NOON = "5 12 * * *"
 CRON_DAILY_PM = "35 16 * * *"
 CRON_DAILY_REFRESH = "23 5 * * *"
 CRON_LINKS = "43 4 * * *"
-CRON_WEEKLY = "17 8 * * 1"
+CRON_WEEKLY = "0 20 * * 0"
+CRON_PURCHASES = "0 6 * * *"
 CRON_MONTHLY = "27 8 1 * *"
 
 
@@ -69,8 +70,10 @@ def run_schedule(cron: str | None):
         build_site()
         return
     cron = cron.strip().strip("'").strip('"')
-    if cron in {CRON_COLLECT, CRON_DAILY_REFRESH}:
-        collect(force=False)
+    if cron == CRON_PURCHASES:
+        collect(force=True, only_source="chilecompra-licitaciones")
+    elif cron in {CRON_COLLECT, CRON_DAILY_REFRESH}:
+        collect(force=False, exclude_sources=("chilecompra-licitaciones",))
     elif cron in {CRON_DAILY_AM, CRON_DAILY_NOON, CRON_DAILY_PM}:
         generate("daily")
         build_site()

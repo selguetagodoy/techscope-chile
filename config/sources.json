@@ -165,16 +165,15 @@
       "name": "ChileCompra · licitaciones tecnológicas",
       "connector": "chilecompra",
       "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
-      "frequency_hours": 6,
+      "frequency_hours": 24,
       "enabled": true,
       "requires_env": "CHILECOMPRA_API_TICKET",
       "record_types": [
         "licitacion"
       ],
-      "lookback_days": 2,
+      "lookback_days": 1,
       "terms": [
         "software",
-        "licencia",
         "cloud",
         "nube",
         "inteligencia artificial",
@@ -186,11 +185,20 @@
         "transformación digital",
         "servicios digitales",
         "datos personales",
-        "plataforma",
         "interoperabilidad",
         "conectividad",
-        "equipamiento computacional"
-      ]
+        "equipamiento computacional",
+        "licencia de software",
+        "plataforma digital",
+        "servicio informático",
+        "hardware",
+        "computador",
+        "servidor",
+        "redes informáticas",
+        "equipos computacionales",
+        "tecnologías de información"
+      ],
+      "detail_limit": 80
     },
     {
       "id": "subtel-internet-statistics",

@@ -83,7 +83,7 @@
     "id": "chilecompra-licitaciones",
     "name": "ChileCompra · licitaciones tecnológicas",
     "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
-    "frequency_hours": 6,
+    "frequency_hours": 24,
     "priority": null,
     "enabled": true
   },

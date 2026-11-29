@@ -1,0 +1,27 @@
+{
+  "report_id": "20261128-2206-weekly",
+  "kind": "weekly",
+  "title": "Destaques semanales",
+  "generated_at": "2026-11-29T01:06:34Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-11-22T01:06:34Z",
+  "period_end": "2026-11-29T01:06:34Z",
+  "coverage": "parcial · 3 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Agencia Nacional de Ciberseguridad · noticias (no disponible temporalmente)",
+    "Cámara · citaciones de comisiones (no disponible temporalmente)",
+    "ChileCompra · licitaciones tecnológicas (integración en preparación)"
+  ],
+  "record_ids": [
+    "subtel-rss:https://www.subtel.gob.cl/?p=49960",
+    "fne-rss:https://www.fne.gob.cl/?p=106644",
+    "subtel-rss:https://www.subtel.gob.cl/?p=49967",
+    "fne-rss:https://www.fne.gob.cl/?p=106652",
+    "diario-oficial:CVE-2909658"
+  ],
+  "item_count": 5,
+  "markdown_url": "reportes/2026/11/20261128-2206-weekly.md",
+  "text_url": "reportes/2026/11/20261128-2206-weekly.txt",
+  "html_url": "reportes/2026/11/20261128-2206-weekly.html",
+  "csv_url": "reportes/2026/11/20261128-2206-weekly.csv"
+}

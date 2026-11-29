@@ -11,6 +11,8 @@ from zoneinfo import ZoneInfo
 from .editorial import partition, publication_time
 from .pipeline import iso, now_utc, parse_instant
 from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
+from email.utils import format_datetime
+from urllib.parse import urljoin
 
 
 def _range_for(kind: str, now: datetime, previous_cursor: str | None, timezone_name: str):
@@ -168,16 +170,17 @@ def generate(kind: str = "daily"):
     channel = ET.SubElement(rss, "channel")
     ET.SubElement(channel, "title").text = "TechScope Chile · Reportes"
     ET.SubElement(channel, "description").text = "Reportes automáticos sobre tecnología, regulación y economía digital de Chile."
-    ET.SubElement(channel, "link").text = "./"
-    ET.SubElement(channel, "lastBuildDate").text = generated_local.strftime("%a, %d %b %Y %H:%M:%S %z")
+    base_url="https://selguetagodoy.github.io/techscope-chile/"
+    ET.SubElement(channel, "link").text = base_url
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(generated_local)
     for item in index[:30]:
         entry = ET.SubElement(channel, "item")
         ET.SubElement(entry, "title").text = f"{item.get('title', 'Reporte')} · {item.get('generated_at', '')}"
-        ET.SubElement(entry, "link").text = item.get("markdown_url", "")
+        ET.SubElement(entry, "link").text = urljoin(base_url,item.get("html_url") or item.get("markdown_url") or "")
         ET.SubElement(entry, "guid", isPermaLink="false").text = item.get("report_id", "")
         ET.SubElement(entry, "description").text = f"{item.get('item_count', 0)} novedades · cobertura {item.get('coverage', 'no declarada')}"
         item_time = parse_instant(item.get("generated_at"))
-        ET.SubElement(entry, "pubDate").text = item_time.astimezone(ZoneInfo(timezone_name)).strftime("%a, %d %b %Y %H:%M:%S %z") if item_time else ""
+        ET.SubElement(entry, "pubDate").text = format_datetime(item_time.astimezone(ZoneInfo(timezone_name))) if item_time else ""
     atomic_text(SITE / "feed.xml", ET.tostring(rss, encoding="unicode", xml_declaration=True))
     state["report_cursors"][cursor_key] = iso(now)
     atomic_json(DATA / "state.json", state)

@@ -2097,14 +2097,21 @@
     "title": "FNE analizó los 10 años de los Estudios de Mercado en su 23° Día de la Competencia",
     "url": "https://www.fne.gob.cl/fne-analizo-los-10-anos-de-los-estudios-de-mercado-en-su-23-dia-de-la-competencia/",
     "content_hash": "1651da0da43dcf2190250a78579eadcfafc38ae54cdc9c919b4c7c2eaaf7d59b",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "camara-open-data:18917-15",
+    "title": "Modifica el decreto con fuerza de ley N° 1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18917",
+    "content_hash": "c8cae34165bee79f775d41822dd9b294245cc0851435170a32b04ffeabe8fe60",
+    "reason": "out_of_scope"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106619",
     "title": "FNE realizará este jueves Día de la Competencia sobre los 10 años de los Estudios de Mercado",
     "url": "https://www.fne.gob.cl/fne-realizara-este-jueves-dia-de-la-competencia-sobre-los-10-anos-de-los-estudios-de-mercado/",
     "content_hash": "7a0c720533bd4c2c4aac4fd58f1f4c91297be1fe794c82f411aef51e2a5b2226",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
@@ -2132,14 +2139,14 @@
     "title": "FNE se reunió con el nuevo Consejo Directivo del Coordinador Eléctrico Nacional",
     "url": "https://www.fne.gob.cl/fne-se-reunio-con-el-nuevo-consejo-directivo-del-coordinador-electrico-nacional/",
     "content_hash": "4ec442dee29f4bbd9aa80e11da2bb5bf082bbfbebe1b329c6832a1f1b000f2e4",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106597",
     "title": "Resolución de inicio de investigación por adquisición de control en Logisfashion Chile SpA por parte de Logística Industrial SpA",
     "url": "https://www.fne.gob.cl/resolucion-de-inicio-de-investigacion-por-adquisicion-de-control-en-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/",
     "content_hash": "02f6d6f6dd13d54ac1d13df036011e6bcfaf4cc51eae071a47dbb631c9167571",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106593",
@@ -2153,21 +2160,28 @@
     "title": "Resolución de archivo de investigación sobre conductas anticompetitivas en el sector forestal",
     "url": "https://www.fne.gob.cl/resolucion-de-archivo-de-investigacion-sobre-conductas-anticompetitivas-en-el-sector-forestal/",
     "content_hash": "7ee5e17318743cd698b0f55968490fa6286bbdf32bd415be358857d5710e20e9",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106576",
     "title": "Informe de archivo de investigación sobre conductas anticompetitivas en el sector forestal",
     "url": "https://www.fne.gob.cl/informe-de-archivo-sobre-investigacion-sobre-conductas-anticompetitivas-en-el-sector-forestal/",
     "content_hash": "9466f70e915a17e0c3977c8af0d5657dc9e9d25fc1a8aee09ef5b4a552196dfe",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106563",
     "title": "Resolución de inicio de investigación por adquisición de control en Fiordo Austral SpA por parte de Saria Spain and South América Holding, S.L.",
     "url": "https://www.fne.gob.cl/adquisicion-de-control-en-fiordo-austral-spa-por-parte-de-saria-spain-and-south-america-holding-s-l/",
     "content_hash": "667dff8d355dedc4e45d445b6c8315e6e937084bab0089fc221e62ff80be2272",
-    "reason": "editorial_review_required"
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "camara-open-data:18829-15",
+    "title": "Modifica la ley del Tránsito con el objeto de regular el uso de ciclos eléctricos, establecer exigencias a comercializadoras y plataformas de arriendos, crear una nueva categoría de ciclos eléctricos de alta velocidad y establece y un seguro especial",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18829",
+    "content_hash": "97a194694a4db86f47d959e0d866225c58d54008db569411d31fbc5a3719924e",
+    "reason": "out_of_scope"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
@@ -2175,6 +2189,13 @@
     "url": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
     "content_hash": "b651173e5e9914162e952928999e463e32bdfb48beb5bfed40dfe06cedb5c3e0",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "camara-open-data:18758-15",
+    "title": "Modifica la ley N° 18.290, de Tránsito, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, para crear los delitos de homicidio vial y lesiones viales gravísimas",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18758",
+    "content_hash": "ca2d3c2cb3d46799b1b8ba98b35ff90ff23313da4f4018c64c2e749eb1764e15",
+    "reason": "out_of_scope"
   },
   {
     "id": "camara-open-data:18696-07",
@@ -2189,5 +2210,12 @@
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18286",
     "content_hash": "e5ac300588e811fb1e35a4e10842e8e7cb7d623012d8c9e0ad97d314ed86da1a",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "camara-open-data:18284-29",
+    "title": "Establece medidas de control, prohibición y resguardo de la integridad deportiva respecto de plataformas de apuestas en línea no autorizadas",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18284",
+    "content_hash": "b0105e63b850636f07220c2556f3384ed0486ef15862c05d219fc5aba4ab60a4",
+    "reason": "out_of_scope"
   }
 ]

@@ -62,11 +62,15 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
     for bulletin in discovered[:12]:
         if bulletin not in watched:
             watched.append(bulletin)
-    output = []
+    output = []; consulted=0; unavailable=0
     for bulletin in watched:
         url = source["url"].format(bulletin=quote(bulletin, safe="-"))
         body, response = get_url(url, state, f"{source['id']}:{bulletin}")
         if body is None:
+            continue
+        consulted+=1
+        if b"No existe el n" in body:
+            unavailable+=1
             continue
         try:
             if b"<html" in body[:1000].lower() or b"<!doctype" in body[:1000].lower():
@@ -96,5 +100,7 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         )
         if record:
             output.append(record)
+    if consulted and unavailable==consulted:
+        raise FetchError("El servicio del Senado no devolvió expedientes para los boletines consultados.")
     return output
 

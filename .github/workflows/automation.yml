@@ -22,7 +22,9 @@ on:
       timezone: America/Santiago
     - cron: '43 4 * * *'
       timezone: America/Santiago
-    - cron: '17 8 * * 1'
+    - cron: '0 6 * * *'
+      timezone: America/Santiago
+    - cron: '0 20 * * 0'
       timezone: America/Santiago
     - cron: '27 8 1 * *'
       timezone: America/Santiago
