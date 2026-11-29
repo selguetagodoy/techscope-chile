@@ -1,12 +1,11 @@
 {
-  "generated_at": "2026-11-29T21:55:58Z",
-  "period_start": "2026-11-22T21:55:58Z",
-  "period_end": "2026-11-29T21:55:58Z",
-  "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T22:02:23Z",
+  "period_start": "2026-11-22T22:02:23Z",
+  "period_end": "2026-11-29T22:02:23Z",
+  "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
-    "Cámara · sesiones de comisiones (OpenData XML)",
-    "SERNAC · actuaciones sobre mercados digitales"
+    "Cámara · sesiones de comisiones (OpenData XML)"
   ],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
