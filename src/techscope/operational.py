@@ -36,6 +36,9 @@ def build_operational(records):
     rows=[]
     for item in read_json(DATA/"curated/pipeline_normativo.json",[]):
         r=candidates.get(item["bulletin"])
+        if item.get("verified_stage"):
+            rows.append({**item,"organization":"Congreso Nacional","date":item["verified_date"],"date_label":"Último hito verificado","stage":item["verified_stage"],"status":item["verified_status"],"url":item["verified_url"]})
+            continue
         if not r:continue
         status=str(r.get("status") or "")
         # Only the ingestion of the legislative initiative is established. Do not infer an active stage.

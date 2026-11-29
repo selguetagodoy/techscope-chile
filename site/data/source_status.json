@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:25:54Z",
+  "generated_at": "2026-11-29T01:30:31Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -221,6 +221,32 @@
       "last_attempt_at": "2026-11-29T01:25:54Z",
       "last_success_at": "2026-11-29T01:25:54Z",
       "items_seen": 2,
+      "items_new": 0,
+      "items_updated": 0
+    },
+    {
+      "id": "anci-normativa",
+      "name": "ANCI · catálogo de normativa",
+      "url": "https://anci.gob.cl/normativa/",
+      "priority": "A",
+      "frequency_hours": 24,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T01:29:44Z",
+      "last_success_at": "2026-11-29T01:29:44Z",
+      "items_seen": 27,
+      "items_new": 27,
+      "items_updated": 0
+    },
+    {
+      "id": "bcch-online",
+      "name": "Banco Central · IVOCM anual",
+      "url": "https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_ESTADIST_EXPERIM/MN_EXPERIM01/EST_EXP_008/",
+      "priority": "A",
+      "frequency_hours": 168,
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T01:30:31Z",
+      "last_success_at": "2026-11-29T01:30:31Z",
+      "items_seen": 1,
       "items_new": 0,
       "items_updated": 0
     }

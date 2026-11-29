@@ -1,0 +1,53 @@
+{
+  "source_id": "bcch-online",
+  "captured_at": "2026-11-28T22:30:31-03:00",
+  "indicators": [
+    {
+      "id": "bcch-online-share",
+      "title": "Participación de ventas online en comercio minorista formal",
+      "unit": "%",
+      "frequency": "anual",
+      "territorial_level": "país",
+      "source": "Banco Central · estadísticas experimentales IVOCM",
+      "source_url": "https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_ESTADIST_EXPERIM/MN_EXPERIM01/EST_EXP_008/",
+      "source_page": "https://www.bcentral.cl/web/banco-central/areas/estadisticas/estadisticas-experimentales/ivocm",
+      "period_start": "2018",
+      "period_end": "2025",
+      "observations": [
+        {
+          "period": "2018",
+          "value": 5.4
+        },
+        {
+          "period": "2019",
+          "value": 6.2
+        },
+        {
+          "period": "2020",
+          "value": 13.6
+        },
+        {
+          "period": "2021",
+          "value": 14.6
+        },
+        {
+          "period": "2022",
+          "value": 12.4
+        },
+        {
+          "period": "2023",
+          "value": 12
+        },
+        {
+          "period": "2024",
+          "value": 12.1
+        },
+        {
+          "period": "2025",
+          "value": 12.6
+        }
+      ],
+      "note": "Estadística experimental, sujeta a revisiones; ventas nominales."
+    }
+  ]
+}

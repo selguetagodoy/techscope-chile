@@ -1,5 +1,61 @@
 [
   {
+    "id": "anci-normativa:https://www.leychile.cl/Navegar?idNorma=1059778",
+    "title": "Decreto Supremo N°14, de 2014: Modifica decreto n°181, de 2002, que aprueba reglamento de la ley 19.799 sobre documentos electrónicos, firma electrónica y la certificación de dicha firma, y deroga los decretos que indica.",
+    "url": "https://www.leychile.cl/Navegar?idNorma=1059778",
+    "content_hash": "6aa40cec55fcdda1f07f1dadc45e87268b16cd16ea77d6257e3b9a47a558eac1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1198702;;;",
+    "title": "Decreto N°164, de 2023, del Ministerio del Interior y Seguridad Pública: Aprueba Política Nacional de Ciberseguridad 2023-2028.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1198702%3B%3B%3B",
+    "content_hash": "03d8cec2faa75fe69423f72dddc5ffd77fae1e8747fa4fa5d5eb5a6421ce1182",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1185563",
+    "title": "Decreto N°273 de 2022: Establece obligación de reportar incidentes de ciberseguridad.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1185563",
+    "content_hash": "ab0237b057b46d13de9e157b057ce12317d3833505a87a54fcb624008eb79dc6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1169585",
+    "title": "Decreto N°4 de 2020: Regula la forma en que los procedimientos administrativos deberán expresarse a través de medios electrónicos.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1169585",
+    "content_hash": "de3706b014627a4cd3cc1c2f94c2a999e13e16e3b33cae36bed898efc1209a2c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1106936",
+    "title": "Decreto N°83 de 2017: Convenio sobre la ciberdelincuencia.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1106936",
+    "content_hash": "62d3e9084a55855af78f654251efcb206ce6366a70e9dab5058d83c26f5cf677",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://anci.gob.cl/documents/4811/DD_3849250_251128_P.pdf",
+    "title": "Resolución N° 76 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que modifica la resolución N° 24 exenta, de 2025, de esta agencia, que inicia primer procedimiento de calificación de operadores de importancia vital a que se refiere la ley N° 21.663 Marco de ciberseguridad y aprueba su calendarización.",
+    "url": "https://anci.gob.cl/documents/4811/DD_3849250_251128_P.pdf",
+    "content_hash": "9d18aec73433ca06ca02b9dd8653d29e7d13c3947dccdfe16107d27ff1972f03",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://anci.gob.cl/documents/4734/PLAN_DE_ACCI%C3%93N_DE_LA_POL%C3%8DTICA_NACIONAL_DE_CIBERSEGURIDAD.pdf",
+    "title": "Resolución N° 28 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que implementa el acuerdo del Comité Interministerial sobre Ciberseguridad, que aprueba el Plan de Acción de la Política Nacional de Ciberseguridad 2023-2029.",
+    "url": "https://anci.gob.cl/documents/4734/PLAN_DE_ACCI%C3%93N_DE_LA_POL%C3%8DTICA_NACIONAL_DE_CIBERSEGURIDAD.pdf",
+    "content_hash": "79481c1d1767338c0d504faa12e4c8721d88d9026bfac4b014a7b5bbfb628736",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://anci.gob.cl/documents/4712/DD_2777819_250603_P.pdf",
+    "title": "Resolución Nº 24 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que da inicio al primer procedimiento de calificación de Operadores de Importancia Vital.",
+    "url": "https://anci.gob.cl/documents/4712/DD_2777819_250603_P.pdf",
+    "content_hash": "159ca7c60bc9649d59c6980160ea56c29097d012bbf816839e6b6beb84d51486",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "subtel-consultations:consulta-f517796a7a8ef174ccbecb4e",
     "title": "Norma que fija procedimiento y plazo para la suspensión y reposición de interconexiones entre concesionarios de servicio público y/o de servicio intermedio de telecomunicaciones (08 de julio 2026)",
     "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/07/NT_Suspension_v_final.pdf",
@@ -2205,6 +2261,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf",
+    "title": "Resolución N° 187 exenta, de 2026, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina de operadores de importancia vital correspondiente a la segunda etapa del primer proceso de calificación.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf",
+    "content_hash": "eb3623f8da7d76fdfa180031fdf85ef3efc348127e9503fa121c0a215dfcd33f",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18286-03",
     "title": "Modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18286",
@@ -2217,5 +2280,131 @@
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18284",
     "content_hash": "b0105e63b850636f07220c2556f3384ed0486ef15862c05d219fc5aba4ab60a4",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
+    "title": "Resolución Nº 85 exenta, de 2026, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de operadores de importancia vital correspondiente a la segunda etapa del primer proceso de calificación y da inicio a la consulta pública respectiva.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
+    "content_hash": "d7d9bbf6203476542232c190b1493046828af4c30c9354dc588a8fe13e88b479",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747332.pdf",
+    "title": "Instrucción General número 4, de 2025.- Imparte instrucciones sobre las medidas necesarias para reducir el impacto y la propagación de un incidente de ciberseguridad, conforme al artículo 8 literal e) de la ley N° 21.663",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747332.pdf",
+    "content_hash": "b42ddc4957ab47c7af531fa6f856cd2705b6279004340d28707b5d630d95625f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747331.pdf",
+    "title": "Instrucción General número 3, de 2025.- Imparte instrucciones sobre la designación del Delegado de Ciberseguridad, conforme al literal i) del artículo 8° de la ley N° 21.663",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747331.pdf",
+    "content_hash": "736e78fec41807651eceb81d9ed7add7f6ee29b4e2f30d9655c032819687ced8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747330.pdf",
+    "title": "Instrucción General número 2, de 2025.- Imparte instrucciones complementarias sobre inscripción en la plataforma de reporte de incidentes de la Agencia Nacional de Ciberseguridad",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747330.pdf",
+    "content_hash": "a748686dc172434a9a1e469a26445392c4b5719682f98ce4c12b1d19f28838a2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/17/44326-B/01/2743431.pdf",
+    "title": "Resolución N° 87 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina de operadores de importancia vital correspondiente al primer proceso de calificación.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/17/44326-B/01/2743431.pdf",
+    "content_hash": "086c3b349c248c8886f96bd86101e4ea83f2267711935361a8ebbbc86608182d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
+    "title": "Resolución N° 50 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de Operadores de Importancia Vital correspondiente al primer proceso de calificación y da inicio a la consulta pública.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
+    "content_hash": "b37ad8acf498de6b4133100387b5d92f0a5ec5891210f6f283e3a6bd3126e5ad",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/04/44165/01/2653447.pdf",
+    "title": "Instrucción General número 1, de 2025.- Imparte instrucciones sobre inscripción de las instituciones calificadas como prestadores de servicios esenciales en la plataforma de reporte de incidentes de la Agencia Nacional de Ciberseguridad, conforme a la ley 21.663",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/04/44165/01/2653447.pdf",
+    "content_hash": "5f6ffef7e82db5a61e95aa910c62d401dcdbde148315224e6c243864f346439e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
+    "title": "Decreto N° 293, de 2024, del Ministerio del Interior: Aprueba Reglamento para el funcionamiento de la Red de Conectividad Segura del Estado y las obligaciones especiales de los organismos de la administración del Estado.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
+    "content_hash": "4e17975a3250d4db3c060e01b3236a77e3c2dceb15e1bc6842c046f81495e745",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/13/44098/01/2620188.pdf",
+    "title": "Decreto N° 285, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba Reglamento del Procedimiento de Calificación de los Operadores de Importancia Vital de la ley N° 21.663.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/13/44098/01/2620188.pdf",
+    "content_hash": "747ec5923c194b0cf8300c83b4fdef170e54e13eec6b688a97dd3d8c52da3f83",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/11/44096/01/2619332.pdf",
+    "title": "Decreto N° 479, de 2024, del Ministerio del Interior y Seguridad Pública: Nombra a Daniel Álvarez Valenzuela como Director Nacional de la Agencia Nacional de Ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/11/44096/01/2619332.pdf",
+    "content_hash": "aef3b438242f436cbfa4693ee0816405df8378834f63ccad928997e1a5e5aee3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617388.pdf",
+    "title": "Resolución N° 7 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que aprueba la taxonomía de incidentes de ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617388.pdf",
+    "content_hash": "cb6792d94157c2d7201078f4efbd694a8f7bf8c58608e825809f0fbba5e0bf16",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617387.pdf",
+    "title": "Decreto N° 295, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba reglamento de reporte de incidentes de ciberseguridad de la ley N° 21.663.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617387.pdf",
+    "content_hash": "40cf849f1ebe2c87d5b02a181c8e0a8af18cd505363d23668576abd987d43228",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf",
+    "title": "Decreto N°483, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba Reglamento que determina la estructura interna de la Agencia Nacional de Ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf",
+    "content_hash": "0f0aee9c0ce450353576ddfe888a4571028308dbbc942432fef2a2eb92d3b144",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608697.pdf",
+    "title": "Decreto N° 276, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba reglamento que establece normas para el funcionamiento del Consejo Multisectorial sobre ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608697.pdf",
+    "content_hash": "009e724cbc73195e820ea23208eb0ddf2ef3eedeb198f600bd3b335c2d8cbf6c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608696.pdf",
+    "title": "Decreto N° 275, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba reglamento sobre funcionamiento del Comité Interministerial sobre ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608696.pdf",
+    "content_hash": "6827e4ae81642fb6ab42d2874166139c7faee0760699b34c58ae5f945fdb89ca",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608380.pdf",
+    "title": "Resolución N° 2 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que autoriza la publicidad de alertas tempranas, avisos e información sobre riesgos e incidentes de ciberseguridad.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608380.pdf",
+    "content_hash": "639cfc6201c87294c6cffa62126dced615a89e40bc4d4b3217244f52a676c6be",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
+    "title": "DFL N° 1-21.663, del Ministerio del Interior y Seguridad Pública: Fija planta del personal de directivos de la Agencia Nacional de Ciberseguridad y regula otras materias a que se refiere el Artículo primero de la Ley Nº 21.663.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
+    "content_hash": "071ba946de59188463ae0181d981a295509855cc12e227f23e54797c952bb2c2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2023/08/17/43629/01/2361371.pdf",
+    "title": "Decreto N° 7, de 2023, del Ministerio Secretaría General de la Presidencia: Establece Norma Técnica de Seguridad de la Información y Ciberseguridad conforme a la ley N°21.180.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/08/17/43629/01/2361371.pdf",
+    "content_hash": "9c5948aa399aa37d81cbbb0cd13902c4902741dd8ae0130d38928930b7cb0143",
+    "reason": "editorial_review_required"
   }
 ]

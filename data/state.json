@@ -102,7 +102,11 @@
     "subtel-traffic:mobile:https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx": {
       "etag": "\"2c311-65a072c47a454\"",
       "last_modified": "Thu, 27 Aug 2026 13:18:34 GMT"
-    }
+    },
+    "anci-normativa:decretos": {},
+    "anci-normativa:resoluciones": {},
+    "anci-normativa:instrucciones": {},
+    "bcch-online": {}
   },
   "sources": {
     "camara-open-data": {
@@ -254,6 +258,24 @@
       "last_success_at": "2026-11-29T01:25:54Z",
       "status": "ok",
       "items_seen": 2,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "anci-normativa": {
+      "last_attempt_at": "2026-11-29T01:29:44Z",
+      "last_success_at": "2026-11-29T01:29:44Z",
+      "status": "ok",
+      "items_seen": 27,
+      "items_new": 27,
+      "items_updated": 0,
+      "error": null
+    },
+    "bcch-online": {
+      "last_attempt_at": "2026-11-29T01:30:31Z",
+      "last_success_at": "2026-11-29T01:30:31Z",
+      "status": "ok",
+      "items_seen": 1,
       "items_new": 0,
       "items_updated": 0,
       "error": null
