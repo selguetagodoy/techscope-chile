@@ -186,10 +186,10 @@
     "frequency_hours": 24,
     "priority": null,
     "enabled": false,
-    "disabled_reason": "El índice HTML de normativa respondió HTTP 403 al conector. Se conserva el último snapshot y se usa la API oficial ANCI para noticias, junto con BCN LeyChile y Diario Oficial para textos normativos.",
+    "disabled_reason": "El índice HTML de normativa respondió HTTP 403 al conector. Se conserva el último snapshot y se usa la API oficial ANCI para noticias, junto con BCN Datos Abiertos y Diario Oficial para textos normativos.",
     "alternative_sources": [
       "anci-news",
-      "bcn-leychile",
+      "https://datos.bcn.cl/es/",
       "diario-oficial"
     ]
   },

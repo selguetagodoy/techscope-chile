@@ -1,8 +1,11 @@
 """Official commission session XML. This does not recover the meeting agenda."""
 from datetime import datetime,timedelta
 from urllib.parse import urlencode
+from xml.sax.saxutils import escape
+import re
+from requests import RequestException
 from lxml import etree
-from .common import get_url,FetchError,local_name,make_record
+from .common import SESSION,get_url,FetchError,local_name,make_record
 from ..editorial import normalized
 
 def direct(node,key):
@@ -53,10 +56,38 @@ def sessions(body,source,commission,name,now,url):
         if record:out.append(record)
     return out
 
+def soap_call(endpoint,method,params=None):
+    values="".join(f"<v1:{key}>{escape(str(value))}</v1:{key}>" for key,value in (params or {}).items())
+    envelope=("<?xml version=\"1.0\" encoding=\"utf-8\"?>"
+              "<soap:Envelope xmlns:soap=\"http://schemas.xmlsoap.org/soap/envelope/\" "
+              "xmlns:v1=\"http://opendata.camara.cl/camaradiputados/v1\">"
+              f"<soap:Body><v1:{method}>{values}</v1:{method}></soap:Body></soap:Envelope>")
+    headers={"Content-Type":"text/xml; charset=utf-8",
+             "SOAPAction":f"\"http://opendata.camara.cl/camaradiputados/v1/{method}\""}
+    try:
+        response=SESSION.post(endpoint,data=envelope.encode("utf-8"),headers=headers,timeout=(8,25))
+        response.raise_for_status()
+        return response.content
+    except RequestException as exc:
+        status=getattr(getattr(exc,"response",None),"status_code",None)
+        detail=f"HTTP {status}" if status else str(exc).splitlines()[0][:180]
+        raise FetchError(f"Cámara OpenData SOAP {method}: {detail}") from exc
+
+def get_or_soap(url,state,cache_key,endpoint,method,params=None):
+    try:
+        body,_=get_url(url,state,cache_key,params=params)
+        return body
+    except FetchError as exc:
+        match=re.search(r"\b([45]\d{2})\b",str(exc))
+        status=int(match.group(1)) if match else None
+        if status not in {403,404,405,500,502,503,504}:
+            raise
+        return soap_call(endpoint,method,params)
+
 def fetch(source,state,now,records):
     base=source["url"].rstrip("/")
     key=source["id"]+":xml-index"
-    body,_=get_url(base+"/retornarComisionesVigentes",state,key)
+    body=get_or_soap(base+"/retornarComisionesVigentes",state,key,base,"retornarComisionesVigentes")
     if body is not None:
         selected=commissions(body,source["commission_terms"])
         state.setdefault("commission_index",{})[source["id"]]=selected
@@ -67,6 +98,7 @@ def fetch(source,state,now,records):
     for cid,name in list(selected.items())[:source.get("max_commissions",8)]:
         for year in sorted({now.year,(now.date()+timedelta(days=source.get("window_days",30))).year}):
             url=base+"/retornarSesionesXComisionYAnno?"+urlencode({"prmComisionId":cid,"prmAnno":year})
-            body,_=get_url(url,state,source["id"]+f":xml:{cid}:{year}")
+            params={"prmComisionId":cid,"prmAnno":year}
+            body=get_or_soap(url,state,source["id"]+f":xml:{cid}:{year}",base,"retornarSesionesXComisionYAnno",params)
             if body is not None:output.extend(sessions(body,source,cid,name,now,url))
     return output

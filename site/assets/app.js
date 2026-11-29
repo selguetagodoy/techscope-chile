@@ -254,7 +254,7 @@
     }
     for (const source of sources.filter(item => item.enabled === false)) {
       const row=document.createElement('div');row.className='source-row source-disabled';
-      const alternatives=(source.alternative_sources||[]).map(url=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Alternativa oficial ↗</a>').join(' · ');
+      const alternatives=(source.alternative_sources||[]).map(ref=>{const alternative=sources.find(item=>item.id===ref);const url=alternative?.url||(typeof ref==='string'&&/^https?:\/\//i.test(ref)?ref:'');if(!url||url.includes('{'))return '';const hostname=new URL(url).hostname.replace(/^www\./,'');const label=alternative?.name||(hostname==='datos.bcn.cl'?'BCN Datos Abiertos':hostname);return '<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' ↗</a>';}).filter(Boolean).join(' · ');
       row.innerHTML='<span class="source-dot"></span><span>'+esc(source.name)+'<small>'+esc(source.disabled_reason||'Automatización suspendida')+(alternatives?' · '+alternatives:'')+'</small></span><span class="source-status">suspendida</span>';
       target.appendChild(row);
     }

@@ -3,8 +3,23 @@ from .storage import DATA,SITE,read_json,atomic_json
 from .editorial import normalized
 from datetime import date, timedelta
 import re
+from difflib import SequenceMatcher
 from .editorial import publication_time
 from zoneinfo import ZoneInfo
+def _same_deadline(a,b):
+    if str(a.get("closing_date") or "") != str(b.get("closing_date") or ""):
+        return False
+    def url_key(value):
+        return str(value or "").split("#",1)[0].rstrip("/").lower()
+    if not url_key(a.get("url")) or url_key(a.get("url")) != url_key(b.get("url")):
+        return False
+    org_a,org_b=normalized(a.get("organization") or ""),normalized(b.get("organization") or "")
+    if org_a and org_b and org_a != org_b:
+        return False
+    title_a=normalized(re.sub(r"\([^)]*\)"," ",str(a.get("title") or "")))
+    title_b=normalized(re.sub(r"\([^)]*\)"," ",str(b.get("title") or "")))
+    return bool(title_a and title_b and (title_a==title_b or title_a in title_b or title_b in title_a or SequenceMatcher(None,title_a,title_b).ratio()>=0.82))
+
 def build_operational(records):
     curated=read_json(DATA/"curated/plazos.json",[])
     deadlines={r["id"]:r for r in curated}
@@ -62,7 +77,12 @@ def build_operational(records):
             if not 0<=(day-local).days<=180:continue
         except (ValueError,KeyError):continue
         deadlines[r["id"]]={"id":r["id"],"organization":r.get("organization"),"title":r.get("title"),"kind":"Consulta o convocatoria","closing_date":day.isoformat(),"date_basis":"extracted","url":r["url"],"evidence":m[0]+" · año según fecha del aviso; confirmar hora."}
-    atomic_json(SITE/"data/deadlines.json",{"items":sorted(deadlines.values(),key=lambda r:r["closing_date"])})
+    unique_deadlines=[]
+    for candidate in deadlines.values():
+        if any(_same_deadline(candidate,existing) for existing in unique_deadlines):
+            continue
+        unique_deadlines.append(candidate)
+    atomic_json(SITE/"data/deadlines.json",{"items":sorted(unique_deadlines,key=lambda r:r["closing_date"])})
     candidates={r.get("bulletin"):r for r in records if r.get("record_type")=="proyecto" and r.get("bulletin")}
     rows=[]
     for item in read_json(DATA/"curated/pipeline_normativo.json",[]):
