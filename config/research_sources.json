@@ -408,10 +408,12 @@
       "access": "Público por producto. Licencia particular por recurso.",
       "restrictions": "No inferir cobertura 2026 con un dataset que termina en 2010.",
       "priority": "B · catálogo y CSV operativos; actualidad por conjunto",
-      "verification": "Portal abrió HTTP 200; encontró recursos CSV históricos y enlace a jurisprudencia.",
+      "verification": "Portal abrió HTTP 200; encontró recursos CSV históricos y enlace a jurisprudencia. Se añadió un canal institucional de novedades; no constituye extracción de jurisprudencia.",
       "checked": "2026-11-28",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática"
+      "connector_ids": [
+        "cplt-noticias"
+      ],
+      "integration_status": "Configurada · primera captura pendiente"
     },
     {
       "id": "dt",

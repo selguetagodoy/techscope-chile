@@ -62,10 +62,21 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
     for bulletin in discovered[:12]:
         if bulletin not in watched:
             watched.append(bulletin)
-    output = []; consulted=0; unavailable=0
+    output = []; consulted=0; unavailable=0; unchanged=0
     for bulletin in watched:
-        url = source["url"].format(bulletin=quote(bulletin, safe="-"))
-        body, response = get_url(url, state, f"{source['id']}:{bulletin}")
+        # The official service also accepts the numeric part of a bulletin.
+        # Preserve the full bulletin in all public identifiers.
+        variants = [str(bulletin).split("-")[0], str(bulletin)]
+        body = None
+        response = None
+        for variant in dict.fromkeys(variants):
+            url = source["url"].format(bulletin=quote(variant, safe="-"))
+            body, response = get_url(url, state, f"{source['id']}:{bulletin}:{variant}")
+            if body is None:
+                unchanged += 1
+                break
+            if b"No existe el n" not in body:
+                break
         if body is None:
             continue
         consulted+=1
@@ -79,6 +90,9 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
                 title, date, status, urgency, action = _from_xml(body, bulletin, response.url)
         except (etree.XMLSyntaxError, ValueError) as exc:
             raise FetchError(f"Respuesta de tramitación inválida para {bulletin}: {exc}") from exc
+        if not title or title.startswith("Proyecto de ley · boletín"):
+            unavailable += 1
+            continue
         extra = {
             "bulletin": bulletin,
             "stage": status,
@@ -100,7 +114,7 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         )
         if record:
             output.append(record)
-    if consulted and unavailable==consulted:
+    if consulted and unavailable==consulted and not unchanged:
         raise FetchError("El servicio del Senado no devolvió expedientes para los boletines consultados.")
     return output
 

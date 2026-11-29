@@ -982,6 +982,28 @@
         "cartografía digital",
         "clave tributaria"
       ]
+    },
+    {
+      "id": "cplt-noticias",
+      "name": "CPLT · transparencia algorítmica y protección de datos",
+      "organization": "Consejo para la Transparencia",
+      "connector": "official_dated",
+      "url": "https://www.consejotransparencia.cl/category/sin-categoria/",
+      "host": "consejotransparencia.cl",
+      "link_pattern": "/(?:cplt-|consejo-para-la-transparencia-|organismos-publicos-|inedita-evaluacion-|el-consejo-para-la-transparencia-)[^/]+/?$",
+      "mode": "dated",
+      "frequency_hours": 12,
+      "record_type": "noticia",
+      "enabled": true,
+      "priority": "B",
+      "terms": [
+        "transparencia algorítmica",
+        "inteligencia artificial",
+        "datos personales",
+        "decisiones automatizadas",
+        "violencia digital",
+        "algoritmos"
+      ]
     }
   ]
 }
