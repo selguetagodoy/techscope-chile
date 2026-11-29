@@ -6231,32 +6231,6 @@
     "detail_url": "registro/e977d373b9e853fdf9e129f2/"
   },
   {
-    "id": "anci-news:http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
-    "source_id": "anci-news",
-    "external_id": "http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
-    "record_type": "noticia",
-    "title": "ANCI realizará el primer Ejercicio Nacional de Ciberseguridad, clave para mejorar la preparación país ante incidentes",
-    "summary": "]>",
-    "published_at": "2026-10-07T14:38:00Z",
-    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
-    "category_ids": [
-      "c03"
-    ],
-    "tags": [
-      "ciberseguridad"
-    ],
-    "url": "http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
-    "status": null,
-    "source_state": "ok",
-    "first_seen_at": "2026-11-29T14:36:25Z",
-    "updated_at": "2026-11-29T14:36:25Z",
-    "last_change_at": "2026-11-29T14:36:25Z",
-    "last_seen_at": "2026-11-29T14:36:25Z",
-    "content_hash": "adb4b075dc0281d9cf1c21c9b847d9d39f2b6b8f5971fa29b4b13122e5925eeb",
-    "editorial_status": "source_validated",
-    "detail_url": "registro/ae4cde75010ebaf43400f0f1/"
-  },
-  {
     "id": "camara-open-data:18765-07",
     "source_id": "camara-open-data",
     "external_id": "18765-07",
@@ -6337,32 +6311,6 @@
     "content_hash": "88b363086ec1fa451d425e46f5d75a3313dec8d28cc279436e57845f5b9a78a0",
     "editorial_status": "source_validated",
     "detail_url": "registro/4ecc4cdd07cfc231078dd18c/"
-  },
-  {
-    "id": "anci-news:http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
-    "source_id": "anci-news",
-    "external_id": "http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
-    "record_type": "noticia",
-    "title": "ANCI da inicio al Mes de la Ciberseguridad 2026",
-    "summary": "]>",
-    "published_at": "2026-10-02T12:28:00Z",
-    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
-    "category_ids": [
-      "c03"
-    ],
-    "tags": [
-      "ciberseguridad"
-    ],
-    "url": "http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
-    "status": null,
-    "source_state": "ok",
-    "first_seen_at": "2026-11-29T14:36:25Z",
-    "updated_at": "2026-11-29T14:36:25Z",
-    "last_change_at": "2026-11-29T14:36:25Z",
-    "last_seen_at": "2026-11-29T14:36:25Z",
-    "content_hash": "5c00357c3df1404e3760e99e774ad1ce7d627dbd6179f41ae2e84c2839cd9200",
-    "editorial_status": "source_validated",
-    "detail_url": "registro/0d87fba67ff27447fa2cf4d5/"
   },
   {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
