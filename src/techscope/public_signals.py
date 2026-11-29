@@ -23,8 +23,8 @@ def page(title,description,body):
 def build_public_signals(records,status):
     official=bulletin_records(records)
     src=next((r for r in status.get("sources",[]) if r.get("id")=="diario-oficial"),{})
-    info=f'?ltima consulta exitosa: {str(src.get("last_success_at") or "sin confirmación")} ? {len(official)} documentos indexados. Cobertura selectiva, no exhaustiva.'
-    source_links='<p><a href="https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php">Edición oficial</a> ? <a href="https://www.bcn.cl/leychile/">LeyChile</a> ? <a href="https://www.senado.cl/actividad-legislativa/comisiones/citaciones">Citaciones del Senado</a> ? <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Citaciones de la Cámara (acceso automatizado restringido)</a> ? <a href="../calendario/">Calendario regulatorio</a></p>'
+    info=f'Última consulta exitosa: {str(src.get("last_success_at") or "sin confirmación")} · {len(official)} documentos indexados. Cobertura selectiva, no exhaustiva.'
+    source_links='<p><a href="https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php">Edición oficial</a> · <a href="https://www.bcn.cl/leychile/">LeyChile</a> · <a href="https://www.senado.cl/actividad-legislativa/comisiones/citaciones">Citaciones del Senado</a> · <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Citaciones de la Cámara (acceso automatizado restringido)</a> · <a href="../calendario/">Calendario regulatorio</a></p>'
     atomic_text(SITE/"boletin-oficial"/"index.html",page("Boletín Oficial y novedades regulatorias","Publicaciones indexadas del Diario Oficial. Verifique vigencia, modificaciones y texto en el documento original.",f'<p>{e(info)}</p>{source_links}<div class="weekly-list">'+("".join(map(bulletin_card,official)) or "<p>No hay publicaciones indexadas.</p>")+"</div>"))
     doc=read_json(DATA/"curated/public_signals.json",{})
     signals=[r for r in doc.get("items",[]) if valid_url(r.get("url"))]

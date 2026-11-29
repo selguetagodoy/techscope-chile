@@ -615,3 +615,5 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
 [data-theme="dark"] #compare-chart>p span:last-child{color:#82DDD0!important}
 .sector-filter>label,.sector-filter select,#compare-chart{min-width:0;max-width:100%}
 @media(max-width:650px){.sector-filter:has(#mode){display:grid;grid-template-columns:minmax(0,1fr);width:100%}.sector-filter:has(#mode) select{width:100%;max-width:100%;text-overflow:ellipsis}#compare-chart svg{max-width:100%}#compare-chart>p{overflow-wrap:anywhere}}
+
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}.hero-actions .button,.hero-actions .quiet-button{margin-top:0;min-height:36px;white-space:nowrap}.hero-actions .quiet-button{display:inline-flex;align-items:center;padding:10px 14px;font-size:12px}.main-nav>a[aria-current="page"]{color:var(--teal);border-bottom-color:var(--teal)}@media(max-width:650px){.hero-actions .button,.hero-actions .quiet-button{font-size:11px;padding:9px 11px;min-height:34px}}
