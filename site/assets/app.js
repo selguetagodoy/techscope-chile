@@ -256,8 +256,22 @@
       return (radarScope==='media'?(isMedia(r)&&(!mediaFilter||mediaGroup(r)===mediaFilter)):!isMedia(r)) && (!organization || r.organization===organization) && (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || (date && date >= from)) && (!to || (date && date <= to));
     }).sort((a,b) => String(b.published_at || b.document_date || '').localeCompare(String(a.published_at || a.document_date || '')));
   }
+  // Group only matching legislative projects, never individual alerts, sessions or laws.
+  function groupLegislative(rows){
+    const groups=new Map(),out=[];
+    for(const r of rows){
+      const bulletin=String(r.bulletin||'').replace(/[.\s]/g,'');
+      const key=r.record_type==='proyecto'&&/^\d+-\d+$/.test(bulletin)&&['camara-open-data','senado-tramitacion'].includes(r.source_id)?bulletin+'|'+normalize(r.title||'').replace(/[^a-z0-9]+/g,' ').trim():null;
+      if(!key){out.push(r);continue}
+      const entry=groups.get(key);
+      if(!entry){const copy={...r,relatedRecords:[]};groups.set(key,copy);out.push(copy)}
+      else if(entry.source_id!==r.source_id&&!entry.relatedRecords.some(x=>x.source_id===r.source_id)){entry.relatedRecords.push(r)}
+      else out.push(r);
+    }
+    return out;
+  }
   function renderRecords() {
-    const matches = matchingRecords(); renderChips();
+    const rawMatches = matchingRecords(); const matches=groupLegislative(rawMatches); renderChips();
     const sort=$('radar-sort').value;
     if(sort==='oldest')matches.sort((a,b)=>String(a.published_at||a.document_date||'9999').localeCompare(String(b.published_at||b.document_date||'9999')));
     if(sort==='title')matches.sort((a,b)=>String(a.title).localeCompare(String(b.title),'es'));
@@ -267,7 +281,7 @@
     for(const [label,delta,disabled] of [['Anterior',-1,radarPage===1],['Siguiente',1,radarPage===pages]]){const b=document.createElement('button');b.className='quiet-button';b.textContent=label;b.disabled=disabled;b.onclick=()=>{radarPage+=delta;renderRecords();$('result-count').scrollIntoView({block:'start'});};pager.appendChild(b);}
     const pageLabel=document.createElement('span');pageLabel.textContent='Página '+radarPage+' de '+pages;pager.insertBefore(pageLabel,pager.lastChild);
     pager.hidden=pages===1;
-    $('result-count').textContent = 'Mostrando '+(matches.length?start+1:0)+'–'+(start+visible.length)+' de '+fmtNum(matches.length)+' coincidencias · '+fmtNum(records.length)+' documentos indexados.';
+    $('result-count').textContent = 'Mostrando '+(matches.length?start+1:0)+'–'+(start+visible.length)+' de '+fmtNum(matches.length)+' resultados · '+fmtNum(rawMatches.length)+' documentos coincidentes · '+fmtNum(records.length)+' documentos indexados.';
     const list = $('record-list'); list.replaceChildren();
     if (!matches.length) {
       const p = document.createElement('p'); p.className='empty-state';
@@ -278,6 +292,7 @@
       const card = document.createElement('article'); card.className='record-card source-'+sourceKind(r);
       const tags = (r.tags||[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
       card.innerHTML = `<div class="record-date">${r.published_at?fmtDate(r.published_at):r.document_date?'Emisión: '+esc(r.document_date):'Sin fecha de publicación · detectado '+fmtDate(r.first_seen_at)}</div><div><span class="source-badge">${esc(sourceLabel(r))}</span><h3 class="record-title"><a data-doc="${esc(r.id)}" href="${esc(r.detail_url||r.url)}">${esc(r.title)}</a></h3><p class="record-summary">${esc(r.summary || 'Sin descripción breve en la fuente.')}</p><div class="record-meta"><span>${esc(r.organization || 'Organismo no identificado')}</span>${r.bulletin ? `<span>Boletín ${esc(r.bulletin)}</span>`:''}${r.status ? `<span class="semantic-status">${esc(r.status)}</span>`:''}${r.event_date ? `<span>Sesión ${fmtDate(r.event_date)}${r.start_time ? ` · ${esc(r.start_time)}` : ''}</span>`:''}${tags}${r.editorial_status==='reviewed'?'<span class="editorial-badge">Destacado editorial</span>':''}</div></div><a class="record-source" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>`;
+      if(r.relatedRecords?.length){const more=document.createElement('details');more.className='related-legislative';const heading=document.createElement('summary');heading.textContent='Otras referencias del mismo proyecto ('+r.relatedRecords.length+')';more.append(heading);for(const ref of r.relatedRecords){const line=document.createElement('p');const link=document.createElement('a');link.href=ref.detail_url||ref.url;link.textContent=ref.organization||ref.source_id;line.append(link,document.createTextNode(ref.stage?' · '+ref.stage:''));more.append(line)}card.querySelector('.record-meta').after(more);}
       list.appendChild(card);
     }
   }
