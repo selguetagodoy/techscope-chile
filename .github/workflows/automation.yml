@@ -6,6 +6,9 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/automation.yml'
+      - 'src/**'
+      - 'config/**'
+      - 'requirements.txt'
   schedule:
     - cron: '13 0,3,6,9,12,15,18,21 * * *'
       timezone: America/Santiago

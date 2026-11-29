@@ -59,7 +59,7 @@ def _extract_series(workbook_bytes: bytes, sheet_hint: str, require_5g: bool = F
         book = load_workbook(BytesIO(workbook_bytes), read_only=True, data_only=True)
     except Exception as exc:
         raise FetchError(f"No se pudo leer el XLSX SUBTEL: {exc}") from exc
-    sheet = next((ws for ws in book.worksheets if sheet_hint in _norm(ws.title)), None)
+    sheet = next((ws for ws in book.worksheets if _norm(sheet_hint) in _norm(ws.title)), None)
     if sheet is None:
         raise FetchError(f"El XLSX SUBTEL no contiene la hoja esperada: {sheet_hint}.")
     rows = sheet.iter_rows(values_only=True)

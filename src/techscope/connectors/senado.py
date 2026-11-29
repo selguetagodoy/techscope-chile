@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+from html.entities import name2codepoint
 from datetime import datetime
 from urllib.parse import quote
 
@@ -10,6 +11,12 @@ from .common import FetchError, get_url, local_name, make_record, parse_date, xm
 
 
 def _from_xml(body: bytes, bulletin: str, url: str):
+    def replace_entity(match):
+        name = match.group(1).decode('ascii')
+        if name in {'amp', 'lt', 'gt', 'quot', 'apos'} or name not in name2codepoint:
+            return match.group(0)
+        return ('&#%d;' % name2codepoint[name]).encode('ascii')
+    body = re.sub(rb'&([A-Za-z][A-Za-z0-9]+);', replace_entity, body)
     root = etree.fromstring(body)
     vals = {}
     for node in root.iter():
