@@ -76,6 +76,18 @@
     return 'sector';
   }
   function sourceLabel(r){if(isMedia(r))return {general:'Prensa económica y política',special:'Especializada TIC y Telco',guild:'Gremios y sociedad civil'}[mediaGroup(r)];return {media:'Prensa y mercado',norm:'Normativa',competition:'Competencia',legislative:'Congreso',sector:'Organismo sectorial'}[sourceKind(r)];}
+  function renderHomeCoverage(){
+    const mediaList=$('home-media-list'), techList=$('home-tech-list'), label=$('home-media-status');
+    if(!mediaList||!techList||!label)return;
+    const chronological=(a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||''));
+    const valid=r=>/^https?:\/\//i.test(r.url||'');
+    const card=r=>'<article class="weekly-card"><div class="weekly-meta">'+esc(r.organization||sourceLabel(r))+' · '+fmtDate(r.published_at)+'</div><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><p>'+esc((r.summary||'').slice(0,180))+'</p></article>';
+    const media=records.filter(r=>isMedia(r)&&valid(r)&&r.published_at).sort(chronological).slice(0,6);
+    label.textContent=media.length?'Últimas publicaciones indexadas, diferenciadas de la normativa oficial.':'Sin noticias sectoriales indexadas en el snapshot disponible; los nuevos conectores aún no registran publicaciones.';
+    mediaList.innerHTML=media.map(card).join('');
+    const technical=records.filter(r=>!isMedia(r)&&valid(r)&&/alcance reducido|multibanda|homologaci[oó]n de equipos|certificaci[oó]n de equipos|servicios? limitados? de telecomunicaciones|protocolo.*certificaci[oó]n/i.test(r.title||'')).sort(chronological).slice(0,4);
+    if(technical.length)techList.innerHTML=technical.map(card).join('');
+  }
   function renderExecutive(){
     const limit=Date.now()-7*86400000, now=Date.now();
     const official=records.filter(r=>!isMedia(r)&&r.record_type!=='evento');
@@ -433,7 +445,7 @@
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),getJSON('data/regulatory-library.json',{items:[]}),getJSON('data/cyber-obligations.json',{items:[]}),getJSON('data/oiv-register.json',{items:[]}),getJSON('data/regulatory-calendar.json',{items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
-    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);window.TechScopeInclusion?.init().then(()=>{if(document.querySelector('#atlas:not([hidden])'))renderMap();});
+    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);window.TechScopeInclusion?.init().then(()=>{if(document.querySelector('#atlas:not([hidden])'))renderMap();});
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{radarPage=1;selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
@@ -448,6 +460,7 @@
     $('purchase-search').addEventListener('input',renderPurchases);$('purchase-status').addEventListener('change',renderPurchases);$('purchase-region').addEventListener('change',renderPurchases);
     $('source-catalog-search').addEventListener('input',renderSourceCatalog);$('source-catalog-class').addEventListener('change',renderSourceCatalog);
     const params=new URLSearchParams(location.search);
+    if(params.get('scope')==='media'){radarScope='media';mediaSelect.hidden=false;mediaFilter=['general','special','guild'].includes(params.get('group'))?params.get('group'):'';mediaSelect.value=mediaFilter;$('radar-official').setAttribute('aria-pressed','false');$('radar-media').setAttribute('aria-pressed','true');}
     if(params.has('q'))$('search').value=params.get('q');
     if(params.has('category')){$('category').value=params.get('category');selectedCategory=params.get('category');updateTopics();}
     if(params.has('industry')){$('industry').value=params.get('industry');selectedIndustry=params.get('industry');}
