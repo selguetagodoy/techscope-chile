@@ -182,7 +182,7 @@
     {
       "id": "anci-news",
       "name": "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
-      "connector": "official_channels",
+      "connector": "browser_snapshot",
       "url": "https://anci.gob.cl/rss/noticias",
       "frequency_hours": 3,
       "enabled": true,
@@ -201,7 +201,13 @@
           "fallback_url": "https://anci.gob.cl/noticias/",
           "fallback_pages": 1
         }
-      ]
+      ],
+      "browser_capture_path": "data/browser-captures/anci-news.json",
+      "browser_allowed_hosts": [
+        "anci.gob.cl"
+      ],
+      "browser_capture_max_age_hours": 24,
+      "browser_fallback_connector": "official_channels"
     },
     {
       "id": "subtel-rss",
@@ -277,7 +283,7 @@
     {
       "id": "camara-agenda",
       "name": "Cámara · sesiones de comisiones (OpenData XML)",
-      "connector": "camara_sessions",
+      "connector": "browser_snapshot",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
       "frequency_hours": 3,
       "enabled": true,
@@ -315,7 +321,13 @@
       "official_index_urls": [
         "https://www.camara.cl/legislacion/comisiones/comisiones_permanentes.aspx",
         "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx"
-      ]
+      ],
+      "browser_capture_path": "data/browser-captures/camara-agenda.json",
+      "browser_allowed_hosts": [
+        "camara.cl"
+      ],
+      "browser_capture_max_age_hours": 168,
+      "browser_fallback_connector": "camara_sessions"
     },
     {
       "id": "chilecompra-licitaciones",

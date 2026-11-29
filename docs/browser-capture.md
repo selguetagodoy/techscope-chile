@@ -1,0 +1,39 @@
+# Capturas de navegador para TechScope
+
+TechScope puede importar texto visible de páginas oficiales cuando una fuente bloquea la lectura directa desde GitHub Actions.
+
+## Flujo
+
+1. Abrir la página oficial en un navegador.
+2. Extraer solo títulos, fechas, resúmenes y datos visibles de cada registro; no cookies, sesión, datos ocultos ni respuestas de red.
+3. Guardar el resultado como JSON en `data/browser-captures/<source_id>.json`.
+4. Subir el JSON a la rama `main). El cambio activa la automatización, que valida la fuente, convierte los elementos al formato interno y reconstruye el sitio.
+5. Si el JSON no existe o venció, el conector intenta la vía automática oficial existente y conserva el último snapshot válido si esa vía falla.
+
+## Formato
+
+```json
+{
+  "schema_version": 1,
+  "source_id": "anci-news",
+  "source_url": "https://anci.gob.cl/noticias/",
+  "captured_at": "2026-11-29T22:16:13Z",
+  "timezone": "America/Santiago",
+  "extraction": "visible_text",
+  "records": [
+    {
+      "external_id": "https://anci.gob.cl/noticias/ejemplo/",
+      "title": "Título visible",
+      "url": "https://anci.gob.cl/noticias/ejemplo/",
+      "published_at": "2026-11-29T16:00:00-03:00",
+      "published_at_text": "29 de noviembre de 2026 a las 16:00",
+      "summary": "Resumen visible en la página oficial.",
+      "record_type": "noticia"
+    }
+  ]
+}
+```
+
+Para eventos, se agregan `event_date`, `start_time`, `end_time`, `commission`, `venue`, `citation` e `invited`. Todas las URL se validan contra los dominios HTTPS permitidos para cada fuente. La vigencia del JSON depende del valor `browser_capture_max_age_hours` de esa fuente.
+
+Las capturas actuales se guardan en `data/browser-captures/anci-news.json` y `data/browser-captures/camara-agenda.json`.

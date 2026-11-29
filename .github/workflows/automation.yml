@@ -14,6 +14,7 @@ on:
       - 'src/**'
       - 'config/**'
       - 'data/curated/**'
+      - 'data/browser-captures/**'
       - 'tests/**'
       - 'requirements.txt'
   schedule:

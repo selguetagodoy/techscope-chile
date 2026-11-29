@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "source_id": "anci-news",
+  "source_url": "https://anci.gob.cl/noticias/",
+  "captured_at": "2026-11-29T22:16:13.272Z",
+  "timezone": "America/Santiago",
+  "extraction": "visible_text",
+  "records": [
+    {
+      "external_id": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+      "title": "Comienza consulta pública sobre MFA",
+      "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+      "published_at": "2026-11-19T16:33:00-03:00",
+      "published_at_text": "19 de noviembre de 2026 a las 16:33",
+      "summary": "ANCI convoca a consulta pública el Estándar obligatorio de autenticación multifactor y otras medidas de prevención de incidentes de ciberseguridad.",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+      "title": "Recomendaciones ANCI ante el uso de herramientas de IA en ciberataques",
+      "url": "https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+      "published_at": "2026-11-19T12:30:00-03:00",
+      "published_at_text": "19 de noviembre de 2026 a las 12:30",
+      "summary": "Llamamos a las organizaciones enfocarse en reducir su superficie de exposición y fortalecer la detección de comportamientos maliciosos, en lugar de concentrar sus esfuerzos únicamente en detectar ARTEX u otras herramientas similares.",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
+      "title": "ANCI realiza en Coquimbo el Séptimo Taller de Fortalecimiento de Capacidades Regulatorias en Ciberseguridad",
+      "url": "https://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
+      "published_at": "2026-11-13T14:48:00-03:00",
+      "published_at_text": "13 de noviembre de 2026 a las 14:48",
+      "summary": "",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
+      "title": "Contraloría y ANCI firman convenio para fortalecer la ciberseguridad en el sector público",
+      "url": "https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
+      "published_at": "2026-11-06T10:54:00-03:00",
+      "published_at_text": "6 de noviembre de 2026 a las 10:54",
+      "summary": "El acuerdo contempla fiscalizaciones en materia de ciberseguridad, intercambio de información sobre hallazgos, capacitación a funcionarios, y mecanismos de reporte y gestión de incidentes.",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
+      "title": "Más de 600 personas de todo Chile compitieron en el primer Ejercicio Nacional de Ciberseguridad de la ANCI",
+      "url": "https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
+      "published_at": "2026-10-30T16:36:00-03:00",
+      "published_at_text": "30 de octubre de 2026 a las 16:36",
+      "summary": "La actividad se encuentra entre las obligaciones de la Ley Marco de Ciberseguridad, y debe realizarse de manera anual. Solo pudieron competir quienes se conectaron desde Chile.",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+      "title": "Conexiones más seguras dentro del Estado: RCSE incorpora ASPA",
+      "url": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+      "published_at": "2026-10-16T09:41:00-03:00",
+      "published_at_text": "16 de octubre de 2026 a las 09:41",
+      "summary": "",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+      "title": "Cápsula 4: Deberes y obligaciones de la Ley Marco de Ciberseguridad",
+      "url": "https://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+      "published_at": "2026-10-15T16:34:00-03:00",
+      "published_at_text": "15 de octubre de 2026 a las 16:34",
+      "summary": "",
+      "record_type": "noticia"
+    },
+    {
+      "external_id": "https://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+      "title": "ANCI participó del noveno Seminario de Ciberseguridad de la PDI",
+      "url": "https://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+      "published_at": "2026-10-08T11:59:00-03:00",
+      "published_at_text": "8 de octubre de 2026 a las 11:59",
+      "summary": "",
+      "record_type": "noticia"
+    }
+  ]
+}
