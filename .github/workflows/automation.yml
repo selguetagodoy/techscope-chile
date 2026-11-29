@@ -61,6 +61,15 @@ jobs:
           cache-dependency-path: requirements.txt
       - name: Install connector dependencies
         run: pip install -r requirements.txt
+      - name: Refresh ANCI browser snapshot
+        if: ${{ (github.event_name != 'schedule' && (inputs.source == '' || inputs.source == 'anci-news')) || github.event.schedule == '13 0,3,6,9,12,15,18,21 * * *' || github.event.schedule == '23 5 * * *' }}
+        continue-on-error: true
+        env:
+          PYTHONPATH: src
+        run: |
+          pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          python -m techscope.browser_capture
       - name: Run scheduled operation
         env:
           PYTHONPATH: src

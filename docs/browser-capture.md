@@ -41,3 +41,11 @@ Las capturas actuales se guardan en `data/browser-captures/anci-news.json` y `da
 ## Trazabilidad temporal
 
 La importación de una captura existente no renueva la fecha de consulta institucional. El estado público conserva la hora original de captura, el método browser_snapshot y el entorno que procesó el JSON. Para sesiones, event_date identifica la fecha de la reunión; published_at solo se registra si la fuente acredita la fecha de publicación. Una captura no sustituye el seguimiento continuo de la fuente.
+
+## Renovación programada
+
+El workflow automation.yml instala Chromium y ejecuta el extractor ANCI en los cortes de captura (cada tres horas y refuerzo diario), y en ejecuciones manuales aplicables. No requiere una sesión personal de Chrome, cookies ni credenciales. Si la página no responde correctamente o cambia su estructura, el extractor falla sin reemplazar el último JSON válido; el conector conserva la fecha real de captura y usa sus alternativas oficiales.
+
+Cámara: el HTML devolvió HTTP 403 en una prueba de Playwright. No se intenta eludir ese bloqueo. Se mantiene el JSON validado y el conector OpenData institucional; se informa la antigüedad de la captura original. Para una renovación manual autorizada, consultar la página oficial y seguir el formato de este documento.
+
+Prueba local (con Chrome instalado): python -m techscope.browser_capture --channel chrome, con PYTHONPATH=src y playwright instalado.

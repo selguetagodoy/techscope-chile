@@ -1004,16 +1004,16 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T22:44:14Z",
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-29T22:16:13Z",
+      "last_attempt_at": "2026-11-29T22:55:46Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T22:55:45Z",
       "last_success_method": "browser_snapshot",
-      "last_browser_capture_at": "2026-11-29T22:16:13Z",
+      "last_browser_capture_at": "2026-11-29T22:55:45Z",
       "status": "ok",
-      "items_seen": 8,
+      "items_seen": 9,
       "items_new": 0,
-      "items_updated": 0,
+      "items_updated": 1,
       "error": null
     },
     "subtel-rss": {
