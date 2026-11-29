@@ -51,8 +51,8 @@
   },
   {
     "id": "anci-news",
-    "name": "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
-    "url": "https://anci.gob.cl/rss/noticias",
+    "name": "Agencia Nacional de Ciberseguridad · noticias",
+    "url": "https://anci.gob.cl/noticias/",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,
@@ -101,8 +101,8 @@
   },
   {
     "id": "camara-agenda",
-    "name": "Cámara · sesiones de comisiones (OpenData XML)",
-    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
+    "name": "Cámara · citaciones de comisiones",
+    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,

@@ -39,7 +39,7 @@ def _source_index(records):
 
 
 def _content_hash(record: dict) -> str:
-    ignored = {"first_seen_at", "updated_at", "last_change_at", "last_seen_at", "content_hash", "link_check"}
+    ignored = {"first_seen_at", "updated_at", "last_change_at", "last_seen_at", "content_hash", "link_check", "browser_capture_at"}
     content = {k: v for k, v in record.items() if k not in ignored}
     blob = json.dumps(content, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
@@ -154,6 +154,8 @@ def _status_template(source: dict, previous: dict | None = None):
         "error": prior.get("error"),
         "capture_environment": prior.get("capture_environment"),
         "last_success_environment": prior.get("last_success_environment"),
+        "last_success_method": prior.get("last_success_method"),
+        "last_browser_capture_at": prior.get("last_browser_capture_at"),
     }
 
 
@@ -192,6 +194,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                     "capture_environment": environment,
                     "last_success_environment": previous.get("last_success_environment") or row.get("last_success_environment"),
                     "last_success_at": previous.get("last_success_at"),
+                    "last_success_method": previous.get("last_success_method") or row.get("last_success_method"),
+                    "last_browser_capture_at": previous.get("last_browser_capture_at") or row.get("last_browser_capture_at"),
                     "status": "unconfigured",
                     "items_seen": row.get("items_seen", 0),
                     "items_new": 0,
@@ -203,6 +207,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                 source_status[source["id"]] = row
                 continue
 
+            method = "institutional_connector"
+            browser_at = None
             kind = source.get("kind", "records")
             if kind == "dataset":
                 connector = DATASET_CONNECTORS[source["connector"]]
@@ -232,13 +238,19 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                         event["agenda_active"] = True
                     retired = reconcile_agenda(records, incoming, source["id"], local_now.date().isoformat(), captured_at)
                     LOG.info("Senado: %d citas retiradas del calendario vigente", retired)
+                browser_times = [r.get("browser_capture_at") for r in incoming if r.get("capture_method") == "browser_visible_text" and r.get("browser_capture_at")]
+                if incoming and len(browser_times) == len(incoming):
+                    method = "browser_snapshot"
+                    browser_at = min(browser_times)
                 added, changed = _merge(records, incoming, captured_at)
                 incoming_count = len(incoming)
             source_run = {
                 "last_attempt_at": captured_at,
                 "capture_environment": environment,
                 "last_success_environment": environment,
-                "last_success_at": captured_at,
+                "last_success_at": browser_at or captured_at,
+                "last_success_method": method,
+                "last_browser_capture_at": browser_at,
                 "status": "ok",
                 "items_seen": incoming_count,
                 "items_new": added,
@@ -255,6 +267,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                 "capture_environment": environment,
                 "last_success_environment": previous.get("last_success_environment") or row.get("last_success_environment"),
                 "last_success_at": previous.get("last_success_at"),
+                "last_success_method": previous.get("last_success_method") or row.get("last_success_method"),
+                "last_browser_capture_at": previous.get("last_browser_capture_at") or row.get("last_browser_capture_at"),
                 "status": "error",
                 "items_seen": 0,
                 "items_new": 0,

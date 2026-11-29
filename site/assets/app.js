@@ -313,14 +313,15 @@
       const label = s.status === 'error' ? 'no disponible' : (s.status === 'unconfigured' ? 'pendiente de acceso' : (!s.last_success_at ? 'sin actualización' : (isStale ? 'desactualizada' : 'correcta')));
       const stateClass = label === 'correcta' ? 'ok' : (label === 'no disponible' ? 'error' : '');
       const snapshot=s.id==='censo-2024-internet'&&statistics.territories?.snapshot?statistics.territories:(s.id==='subtel-internet-statistics'?(statistics.indicators||[]).find(i=>i.snapshot&&i.id?.startsWith('subtel-')):null);
-      const provenance=s.last_success_environment==='local_manual'?' · Captura local':s.last_success_environment==='github_actions'?' · GitHub Actions':'';
-      const last=s.last_success_at?'Última consulta exitosa: '+fmtDate(s.last_success_at):'Sin consulta automática exitosa';
+      const provenance=s.last_success_method==='browser_snapshot'?' · Captura de texto visible en navegador; importada por '+(s.last_success_environment==='github_actions'?'GitHub Actions':'proceso local'):s.last_success_environment==='local_manual'?' · Captura local':s.last_success_environment==='github_actions'?' · GitHub Actions':'';
+      const last=s.last_success_at?(s.last_success_method==='browser_snapshot'?'Fecha de captura original: ':'Última consulta exitosa: ')+fmtDate(s.last_success_at):'Sin consulta automática exitosa';
       const version=snapshot?' · Instantánea '+(snapshot.as_of?fmtDate(snapshot.as_of):'con período de referencia declarado'):'';
       const diagnostics={access_restricted:'Acceso restringido por la fuente',timeout:'La fuente no respondió dentro del plazo',upstream_error:'Error del servicio institucional',rate_limited:'Límite de solicitudes',capture_failed:'No se pudo completar la captura',access_required:'Requiere acceso configurado'};
       const diagnostic=diagnostics[s.diagnostic_code]||'';
       const attempted=s.last_attempt_at?'Último intento: '+fmtDate(s.last_attempt_at):'';
+      const browserNote=s.last_success_method==='browser_snapshot'?'<small>Instantánea importada; requiere nuevas capturas para mantenerse al día.</small>':'';
       const sourceLink=/^https?:\/\//i.test(s.url||'')&&!s.url.includes('{')?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>':'';
-      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version+provenance)+'</small>'+(diagnostic?'<small class="source-diagnostic">'+esc(diagnostic)+' · '+esc(attempted)+'</small>':'')+'<small>'+sourceLink+'</small></span><span class="source-status">'+esc(label)+'</span>';
+      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version+provenance)+'</small>'+browserNote+(diagnostic?'<small class="source-diagnostic">'+esc(diagnostic)+' · '+esc(attempted)+'</small>':'')+'<small>'+sourceLink+'</small></span><span class="source-status">'+esc(label)+'</span>';
       target.appendChild(row);
     }
     for (const source of sources.filter(item => item.enabled === false)) {

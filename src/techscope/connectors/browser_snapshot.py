@@ -28,7 +28,7 @@ def _official_url(value, allowed_hosts, field_name):
     parts = urlsplit(value.strip())
     host = (parts.hostname or "").lower()
     allowed = [str(x).lower().lstrip(".") for x in allowed_hosts]
-    if parts.scheme != "https" or not host or not any(host == item or host.endswith("." + item) for item in allowed):
+    if parts.scheme != "https" or parts.username or parts.password or not host or not any(host == item or host.endswith("." + item) for item in allowed):
         raise FetchError(f"{field_name} debe ser HTTPS y pertenecer a un dominio oficial permitido.")
     return value.strip()
 
@@ -72,6 +72,20 @@ def _read_snapshot(source, now):
     return snapshot, source_url, captured_at, records, allowed_hosts
 
 
+def _publication_after_capture(value, captured_at):
+    from zoneinfo import ZoneInfo
+    from .common import parse_date
+    if len(str(value)) == 10:
+        try:
+            return date.fromisoformat(value) > captured_at.astimezone(ZoneInfo("America/Santiago")).date()
+        except ValueError as exc:
+            raise FetchError("Fecha de publicación inválida.") from exc
+    normalized = parse_date(value)
+    if not normalized:
+        raise FetchError("Fecha de publicación inválida.")
+    return _instant(normalized) > captured_at + timedelta(minutes=5)
+
+
 def _records(source, now):
     snapshot, source_url, captured_at, items, allowed_hosts = _read_snapshot(source, now)
     captured_iso = captured_at.isoformat(timespec="seconds").replace("+00:00", "Z")
@@ -99,7 +113,11 @@ def _records(source, now):
                 raise FetchError(f"Evento sin event_date válido: {title[:100]}.") from exc
             if parsed_day < today or parsed_day > last_day:
                 continue
-            published_at = published_at or parsed_day.isoformat()
+            # A meeting date is not the date the citation was published.
+            if not item.get("published_at_text"):
+                published_at = None
+        if published_at and _publication_after_capture(published_at, captured_at):
+            raise FetchError("La fecha de publicación es posterior a la captura.")
         summary = " ".join(str(item.get("summary") or "").split())
         extra = {
             key: item[key]

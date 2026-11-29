@@ -7,7 +7,7 @@ TechScope importa texto visible de las páginas oficiales cuando una fuente bloq
 1. Abrir la página oficial en un navegador.
 2. Extraer solo títulos, fechas, resúmenes y datos visibles de cada registro; no cookies, sesión, datos ocultos ni respuestas de red.
 3. Guardar el resultado como JSON en `data/browser-captures/<source_id>.json`.
-4. Subir el JSON a la rama `main). El cambio activa la automatización, que valida la fuente, convierte los elementos al formato interno y reconstruye el sitio.
+4. Subir el JSON a la rama `main`. El cambio activa la automatización, que valida la fuente, convierte los elementos al formato interno y reconstruye el sitio.
 5. Si el JSON no existe o venció, el conector intenta la vía automática oficial existente y conserva el último snapshot válido si esa vía falla.
 
 ## Formato
@@ -37,3 +37,7 @@ TechScope importa texto visible de las páginas oficiales cuando una fuente bloq
 Para eventos, se agregan `event_date`, `start_time`, `end_time`, `commission`, `venue`, `citation` e `invited`. Todas las URL se validan contra los dominios HTTPS permitidos para cada fuente. La vigencia del JSON depende del valor `browser_capture_max_age_hours` de esa fuente.
 
 Las capturas actuales se guardan en `data/browser-captures/anci-news.json` y `data/browser-captures/camara-agenda.json`.
+
+## Trazabilidad temporal
+
+La importación de una captura existente no renueva la fecha de consulta institucional. El estado público conserva la hora original de captura, el método browser_snapshot y el entorno que procesó el JSON. Para sesiones, event_date identifica la fecha de la reunión; published_at solo se registra si la fuente acredita la fecha de publicación. Una captura no sustituye el seguimiento continuo de la fuente.

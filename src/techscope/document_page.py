@@ -27,7 +27,7 @@ def render_record(r,key,base):
     pub=str(r.get("published_at") or "")[:10]
     seen=str(r.get("first_seen_at") or "")[:10]
     dates=row("Publicación",pub or "Sin fecha confirmada")+row("Primera detección",seen)+row("Última detección",str(r.get("last_seen_at") or "")[:10])
-    fields="".join(row(label,r.get(field)) for label,field in (("Fecha de emisión","document_date"),("Boletín","bulletin"),("Identificador oficial","official_identifier"),("Tipo de instrumento","instrument_type"),("Número de norma","norm_number"),("Etapa informada","stage"),("Urgencia informada","urgency"),("Estado informado","status"),("Fecha de evento","event_date"),("Inicio de vigencia","validity_start"),("Cierre","closing_at"),("Base de fecha","date_basis"),("Método de captura","capture_method")))
+    fields="".join(row(label,r.get(field)) for label,field in (("Fecha de emisión","document_date"),("Boletín","bulletin"),("Identificador oficial","official_identifier"),("Tipo de instrumento","instrument_type"),("Número de norma","norm_number"),("Etapa informada","stage"),("Urgencia informada","urgency"),("Estado informado","status"),("Fecha de evento","event_date"),("Inicio de vigencia","validity_start"),("Cierre","closing_at"),("Base de fecha","date_basis"),("Método de captura","capture_method"),("Fecha y hora de captura original (UTC)","browser_capture_at")))
     refs=[]; used={url}
     for field in ("attachments","related_documents","related_links"):
         for a in r.get(field) or []:
@@ -38,7 +38,7 @@ def render_record(r,key,base):
             label=a.get("title") or "Documento asociado"
             if label==link: label="Documento asociado"
             refs.append(f'<li><a href="{e(link)}" target="_blank" rel="noopener noreferrer">{e(label)} ↗</a></li>')
-    for label,field in (("Índice oficial","official_index_url"),("Tramitación oficial","official_tramitacion_url"),("Versión del documento","version_url")):
+    for label,field in (("Página consultada","retrieved_from"),("Índice oficial","official_index_url"),("Tramitación oficial","official_tramitacion_url"),("Versión del documento","version_url")):
         link=safe_url(r.get(field))
         if link and link not in used:
             used.add(link);refs.append(f'<li><a href="{e(link)}" target="_blank" rel="noopener noreferrer">{label} ↗</a></li>')

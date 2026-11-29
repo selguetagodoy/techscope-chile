@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:29:11Z",
+  "generated_at": "2026-11-29T22:43:07Z",
   "timezone": "America/Santiago",
   "overall": "ok",
   "sources": [
@@ -17,7 +17,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "senado-tramitacion",
@@ -33,7 +35,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "diario-oficial",
@@ -49,7 +53,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "bcn-open-data",
@@ -65,23 +71,27 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "anci-news",
-      "name": "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
-      "url": "https://anci.gob.cl/rss/noticias",
+      "name": "Agencia Nacional de Ciberseguridad · noticias",
+      "url": "https://anci.gob.cl/noticias/",
       "priority": "A",
       "frequency_hours": 3,
       "status": "ok",
-      "last_attempt_at": "2026-11-29T22:29:11Z",
-      "last_success_at": "2026-11-29T22:29:11Z",
+      "last_attempt_at": "2026-11-29T22:43:07Z",
+      "last_success_at": "2026-11-29T22:16:13Z",
       "items_seen": 8,
       "items_new": 0,
       "items_updated": 8,
       "error": null,
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_method": "browser_snapshot",
+      "last_browser_capture_at": "2026-11-29T22:16:13Z"
     },
     {
       "id": "subtel-rss",
@@ -97,7 +107,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "subtel-consultations",
@@ -113,7 +125,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "fne-rss",
@@ -129,7 +143,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "pisapapeles-rss",
@@ -145,23 +161,27 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "camara-agenda",
-      "name": "Cámara · sesiones de comisiones (OpenData XML)",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
+      "name": "Cámara · citaciones de comisiones",
+      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
       "priority": "A",
       "frequency_hours": 3,
       "status": "ok",
-      "last_attempt_at": "2026-11-29T22:29:11Z",
-      "last_success_at": "2026-11-29T22:29:11Z",
+      "last_attempt_at": "2026-11-29T22:43:07Z",
+      "last_success_at": "2026-11-29T22:17:55Z",
       "items_seen": 4,
-      "items_new": 4,
-      "items_updated": 0,
+      "items_new": 0,
+      "items_updated": 4,
       "error": null,
-      "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_method": "browser_snapshot",
+      "last_browser_capture_at": "2026-11-29T22:17:55Z"
     },
     {
       "id": "chilecompra-licitaciones",
@@ -177,7 +197,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "subtel-internet-statistics",
@@ -193,7 +215,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "censo-2024-internet",
@@ -209,7 +233,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "world-bank-digital-indicators",
@@ -225,7 +251,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "mop-dpa",
@@ -241,7 +269,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "minciencia-news",
@@ -257,7 +287,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "subtel-traffic",
@@ -273,7 +305,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "bcch-online",
@@ -289,7 +323,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "gobierno-digital-products",
@@ -305,7 +341,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "tdlc-news",
@@ -321,7 +359,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-general-ciper",
@@ -337,7 +377,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "nic-cl-domains",
@@ -353,7 +395,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-special-dpl",
@@ -369,7 +413,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-special-telesemana",
@@ -385,7 +431,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-general-chocale",
@@ -401,7 +449,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sii-circulares",
@@ -417,7 +467,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sii-resoluciones",
@@ -433,7 +485,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cmf-comunicados",
@@ -449,7 +503,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "contraloria-noticias",
@@ -465,7 +521,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sernac-noticias",
@@ -481,7 +539,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cne-prensa",
@@ -497,7 +557,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "csirt-alerts",
@@ -513,7 +575,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cplt-noticias",
@@ -529,7 +593,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-general-df",
@@ -545,7 +611,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "press-special-observacom",
@@ -561,7 +629,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "guild-derechos-digitales",
@@ -577,7 +647,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sec-protocol-consultations",
@@ -593,7 +665,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sea-coeva-datacenters",
@@ -609,7 +683,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cen-presentaciones",
@@ -625,7 +701,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "sea-e-seia-datacenters",
@@ -641,7 +719,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cmf-open-consultations",
@@ -657,7 +737,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cmf-recent-normative",
@@ -673,7 +755,9 @@
       "items_updated": 2,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "senado-agenda",
@@ -689,7 +773,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     },
     {
       "id": "cgr-dictamenes",
@@ -705,7 +791,9 @@
       "items_updated": 0,
       "error": null,
       "capture_environment": "github_actions",
-      "last_success_environment": "github_actions"
+      "last_success_environment": "github_actions",
+      "last_success_method": null,
+      "last_browser_capture_at": null
     }
   ]
 }
