@@ -266,12 +266,11 @@
     },
     {
       "id": "chilecompra-licitaciones",
-      "name": "ChileCompra · licitaciones tecnológicas",
+      "name": "ChileCompra · licitaciones tecnológicas (OCDS público)",
       "connector": "chilecompra",
-      "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
-      "frequency_hours": 24,
+      "url": "https://api.mercadopublico.cl/APISOCDS/OCDS/listaOCDSAgnoMes",
+      "frequency_hours": 6,
       "enabled": true,
-      "requires_env": "CHILECOMPRA_API_TICKET",
       "record_types": [
         "licitacion"
       ],
@@ -302,7 +301,13 @@
         "equipos computacionales",
         "tecnologías de información"
       ],
-      "detail_limit": 80
+      "detail_limit": 120,
+      "api_docs_url": "https://datos-abiertos.chilecompra.cl/descargas/procesos-ocds",
+      "ticketed_url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
+      "detail_url_template": "https://api.mercadopublico.cl/APISOCDS/OCDS/tender/{code}",
+      "scan_window": 500,
+      "refresh_limit": 20,
+      "ticketed_detail_limit": 80
     },
     {
       "id": "subtel-internet-statistics",
