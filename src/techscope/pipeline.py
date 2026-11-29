@@ -483,5 +483,7 @@ def build_site():
     build_public_signals(records, status)
     from .navigation import normalize
     normalize()
+    from .home_snapshot import build_home
+    build_home(SITE, records, now, timezone_name)
     return SITE
 

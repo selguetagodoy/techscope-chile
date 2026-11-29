@@ -597,5 +597,18 @@
     if(params.has('industry')){$('industry').value=params.get('industry');selectedIndustry=params.get('industry');}
     renderRecords();renderAgenda();renderPurchases();renderSearchMeta();renderGlobalSearch();
   }
-  init();
+  // Root is a statically rendered landing page. Load the archive only in its own views.
+  const legacyHash=()=>!['','#main','#destacados','#resumen'].includes(location.hash);
+  const filters=new URLSearchParams(location.search);
+  const homeOnly=!document.body.dataset.defaultView&&!legacyHash()&&!['q','org','from','to','type','category','industry','scope'].some(k=>filters.has(k));
+  if(!homeOnly){init();}else{
+    let started=false;
+    const start=()=>{if(!started){started=true;init();}};
+    window.TechScopeReadJSON('data/home.json').then(h=>{
+      if(h?.schema!==1||!Array.isArray(h.records)){start();return;}
+      status=h.status||{};setStatus();
+    }).catch(start);
+    window.addEventListener('hashchange',()=>{if(legacyHash())start();});
+    $('search')?.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&!started&&$('search').value.trim())location.href=new URL('buscar/?q='+encodeURIComponent($('search').value.trim()),appRoot).href;});
+  }
 })();
