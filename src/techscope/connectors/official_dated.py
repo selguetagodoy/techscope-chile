@@ -29,10 +29,10 @@ def parse_index(body,base,source,now,encoding=None):
     # Official indexes are UTF-8 unless the response or HTML declares another charset.
     # lxml otherwise guesses Latin-1 for undeclared byte streams and corrupts accents.
     if not encoding and isinstance(body,(bytes,bytearray)):
-        declared=re.search(rb"<meta[^>]+charset\\s*=\\s*['\\\"]?\\s*([\\w.-]+)",body[:4096],re.I)
+        declared=re.search(rb"""<meta[^>]+charset\s*=\s*['"]?\s*([\w.-]+)""",body[:4096],re.I)
         if declared:
             encoding=declared.group(1).decode("ascii",errors="ignore")
-        elif body.startswith((b"\\xff\\xfe",b"\\xfe\\xff")):
+        elif body.startswith((b"\xff\xfe",b"\xfe\xff")):
             encoding="utf-16"
         else:
             encoding="utf-8"
@@ -97,6 +97,6 @@ def fetch(source,state,now,records):
     body,response=get_url(url,state,source["id"]+":"+str(now.year))
     if body is None:return []
     content_type=response.headers.get("Content-Type","")
-    charset=re.search(r"(?i)\\bcharset\\s*=\\s*[\"']?([\\w.-]+)",content_type)
+    charset=re.search(r"""(?i)\bcharset\s*=\s*['"]?([\w.-]+)""",content_type)
     encoding=charset.group(1) if charset else None
     return parse_index(body,response.url,source,now,encoding)
