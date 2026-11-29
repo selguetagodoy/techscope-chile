@@ -516,20 +516,23 @@
     "scope": "Prestadores regulados de servicios financieros",
     "summary": "Marco de servicios financieros tecnológicos y finanzas abiertas.",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1187323",
-    "date": null,
+    "date": "2023-01-04",
     "deadline": null,
-    "verified_on": "2026-11-28",
-    "publication_date": null,
+    "verified_on": "2026-11-29",
+    "publication_date": "2023-01-04",
     "effective_date": null,
     "instrument_number": "Ley 21.521",
-    "instrument_type": "Finanzas digitales",
+    "instrument_type": "Ley",
     "subjects": [
       "Prestadores regulados de servicios financieros"
     ],
-    "related_instruments": [],
+    "related_instruments": [
+      "NCG 514",
+      "NCG 569"
+    ],
     "related_urls": [],
     "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
-    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
+    "source_date_basis": "Publicación en Diario Oficial"
   },
   {
     "sector": "economia-digital",
@@ -539,22 +542,27 @@
     "authority": "CMF",
     "status": "Norma publicada; revisar modificaciones",
     "scope": "Participantes del Sistema de Finanzas Abiertas",
-    "summary": "Regula implementación del SFA; modificación publicada el 1 de junio de 2026.",
-    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
-    "date": "2026-06-01",
+    "summary": "Norma original del Sistema de Finanzas Abiertas; modificada por NCG 569 del 1 de junio de 2026.",
+    "url": "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
+    "date": "2024-07-02",
     "deadline": null,
-    "verified_on": "2026-11-28",
-    "publication_date": "2026-06-01",
+    "verified_on": "2026-11-29",
+    "publication_date": null,
     "effective_date": null,
     "instrument_number": "NCG 514",
-    "instrument_type": "Finanzas digitales",
+    "instrument_type": "Norma de Carácter General",
     "subjects": [
       "Participantes del Sistema de Finanzas Abiertas"
     ],
-    "related_instruments": [],
-    "related_urls": [],
+    "related_instruments": [
+      "Ley 21.521",
+      "NCG 569"
+    ],
+    "related_urls": [
+      "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+    ],
     "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
-    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
+    "source_date_basis": "Fecha de emisión informada por CMF"
   },
   {
     "sector": "economia-digital",
@@ -580,5 +588,55 @@
     "related_urls": [],
     "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
     "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
+  },
+  {
+    "id": "NCG 569",
+    "title": "Modificación de la normativa del Sistema de Finanzas Abiertas",
+    "sector": "economia-digital",
+    "kind": "Finanzas digitales",
+    "instrument_number": "569",
+    "instrument_type": "Norma de Carácter General",
+    "authority": "CMF",
+    "status": "Modificación publicada",
+    "scope": "Participantes del Sistema de Finanzas Abiertas",
+    "subjects": [
+      "Participantes del SFA"
+    ],
+    "summary": "Incorpora especificaciones técnicas y ajustes de implementación. CMF informa entrada en vigor en julio de 2027; consultar calendario oficial.",
+    "date": "2026-06-01",
+    "source_date_basis": "Fecha de emisión y anuncio oficial CMF",
+    "url": "https://www.cmfchile.cl/normativa/ncg_569_2026.pdf",
+    "related_urls": [
+      "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html"
+    ],
+    "related_instruments": [
+      "NCG 514",
+      "Ley 21.521"
+    ],
+    "verified_on": "2026-11-29"
+  },
+  {
+    "id": "SEA-Criterio-Data-Center-2026",
+    "title": "Criterio de Evaluación en el SEIA: introducción a proyectos de data center",
+    "sector": "data-centers",
+    "kind": "Criterio técnico ambiental",
+    "instrument_number": "Criterio SEA 2026",
+    "instrument_type": "Criterio de evaluación",
+    "authority": "SEA",
+    "status": "En vigencia según aviso SEA",
+    "scope": "Proyectos de data center que ingresen a evaluación ambiental",
+    "subjects": [
+      "Titulares de proyectos sujetos al SEIA"
+    ],
+    "summary": "Referencia para identificar partes, obras, equipamiento e impactos asociados a proyectos de centros de datos sometidos al SEIA.",
+    "date": "2026-02-25",
+    "publication_date": "2026-02-25",
+    "effective_date": "2026-02-25",
+    "source_date_basis": "Publicación en Diario Oficial informada por SEA",
+    "url": "https://www.sea.gob.cl/documentacion/guias-y-criterios/criterio-de-evaluacion-en-el-seia-introduccion-proyectos-de-data",
+    "related_urls": [
+      "https://www.sea.gob.cl/noticias/entra-en-vigencia-el-criterio-de-evaluacion-en-el-seia-introduccion-proyectos-de-data"
+    ],
+    "verified_on": "2026-11-29"
   }
 ]
