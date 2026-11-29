@@ -3,9 +3,10 @@ from . import (
     nic_domains, tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
-from . import official_dated, csirt_alerts
+from . import official_dated, csirt_alerts, sec_protocols
 
 CONNECTORS = {
+    "sec_protocols": sec_protocols.fetch,
     "official_dated": official_dated.fetch,
     "csirt_alerts": csirt_alerts.fetch,
     "tdlc_news": tdlc_news.fetch,
