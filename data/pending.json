@@ -1,5 +1,19 @@
 [
   {
+    "id": "senado-agenda:f0120fc9105dbc41002d4965",
+    "title": "Sesión de comisión del Senado · Comisión Mixta para Boletín Nº 15975-25",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "content_hash": "9636e2ea0db252450e03bff0de47b083d54c6150011113fdb65098ce2f90563f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-agenda:2d651127e070f3e1dc4f2470",
+    "title": "Sesión de comisión del Senado · de Economía",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "content_hash": "376f63eea2cab63354efed9590189d09155be6a59d857921a15e083ac6a7c9d2",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cgr-dictamenes:OF219223N26",
     "title": "Dictamen OF219223N26 · Cursa con alcance la resolución N° 47, de 2026, del Ministerio de Transportes y Telecomunicaciones",
     "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF219223N26/html",
@@ -164,7 +178,7 @@
     "id": "senado-agenda:89f3c35f57d9830a227ffcfa",
     "title": "Sesión de comisión del Senado · de Transportes y Telecomunicaciones",
     "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
-    "content_hash": "1766ca368edceff4047dceb3654a2e1cccbd18644bd809ed7ea5bde3a358a6c5",
+    "content_hash": "6ee5242703043ea6cf9cb3c8ed21c81d93cd2bc931e9a6730b8f2db58df90b1a",
     "reason": "editorial_review_required"
   },
   {
@@ -2460,7 +2474,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "6984cb43c7123e8a7a24343ee7a9ed292072fe34cafe23d90dd89fd3b4269bec",
+    "content_hash": "dc37d7b6d3efbdf1fa14f09b762d30567e87c0b2060b240b5951a6f80ee5eb26",
     "reason": "editorial_review_required"
   },
   {
@@ -3027,7 +3041,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "c87899972ff702b5f9a8c551951f8d8c2315d36069a758ec882b22a8bedab9f7",
+    "content_hash": "f803af924be449d4d1f975efcef6b5b78fa3f6ff8a0099d3bf5fb1424d827a0b",
     "reason": "editorial_review_required"
   },
   {

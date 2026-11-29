@@ -1,6 +1,76 @@
 {
-  "generated_at": "2026-11-29T19:52:36Z",
+  "generated_at": "2026-11-29T20:08:28Z",
   "items": [
+    {
+      "id": "senado-agenda:f0120fc9105dbc41002d4965",
+      "source_id": "senado-agenda",
+      "external_id": "f0120fc9105dbc41002d4965",
+      "record_type": "evento",
+      "title": "Sesión de comisión del Senado · Comisión Mixta para Boletín Nº 15975-25",
+      "summary": "1.- ( Bol.N° 15975-25) Votar las proposiciones formuladas ante la Comisión Mixta encargada de proponer la forma y modo de resolver las divergencias suscitadas entre ambas Cámaras durante la tramitación del proyecto de ley que crea el Subsistema de Inteligencia Económica y establece otras medidas para la prevención y alerta de actividades que digan relación con el crimen organizado, correspondiente al Boletín N° 15.975-25. A esta sesión serán invitados el Ministro de Seguridad Pública, señor Martín Arrau; el Subsecretario de Hacienda, señor Sebastián Vallebona, y el Fiscal Nacional del Ministerio Público, señor Ángel Valencia.",
+      "published_at": null,
+      "organization": "Senado de la República",
+      "category_ids": [],
+      "tags": [],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "status": "citada; sujeta a cambios",
+      "source_state": "ok",
+      "event_date": "2026-12-02",
+      "start_time": "11:00",
+      "commission": "Comisión Mixta para Boletín Nº 15975-25",
+      "event_type": "sesión de comisión del Senado",
+      "venue": "Sala N° 11, segundo piso, Valparaíso",
+      "date_basis": "Fecha de sesión declarada en citación oficial",
+      "bulletin": "15975-25",
+      "related_bulletins": [
+        {
+          "id": "15975-25",
+          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15975-25"
+        }
+      ],
+      "first_seen_at": "2026-11-29T20:05:21Z",
+      "updated_at": "2026-11-29T20:05:21Z",
+      "last_change_at": "2026-11-29T20:05:21Z",
+      "last_seen_at": "2026-11-29T20:05:21Z",
+      "content_hash": "9636e2ea0db252450e03bff0de47b083d54c6150011113fdb65098ce2f90563f",
+      "editorial_status": "pending_review",
+      "detail_url": "registro/2b7e69636cbc823020580c80/"
+    },
+    {
+      "id": "senado-agenda:2d651127e070f3e1dc4f2470",
+      "source_id": "senado-agenda",
+      "external_id": "2d651127e070f3e1dc4f2470",
+      "record_type": "evento",
+      "title": "Sesión de comisión del Senado · de Economía",
+      "summary": "1.- ( Bol.N° 14838-03) Para continuar el estudio de las indicaciones presentadas al proyecto de ley, en segundo trámite constitucional, que regula el desarrollo de plataformas de apuestas en línea (Boletín N° 14.838-03). A este punto se encuentra especialmente invitado el Subsecretario de Hacienda, señor Sebastián Vallebona.",
+      "published_at": null,
+      "organization": "Senado de la República",
+      "category_ids": [],
+      "tags": [],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "status": "citada; sujeta a cambios",
+      "source_state": "ok",
+      "event_date": "2026-12-01",
+      "start_time": "09:30",
+      "commission": "de Economía",
+      "event_type": "sesión de comisión del Senado",
+      "venue": "Sala N° 3 de Comisiones, Valparaíso",
+      "date_basis": "Fecha de sesión declarada en citación oficial",
+      "bulletin": "14838-03",
+      "related_bulletins": [
+        {
+          "id": "14838-03",
+          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=14838-03"
+        }
+      ],
+      "first_seen_at": "2026-11-29T20:05:21Z",
+      "updated_at": "2026-11-29T20:05:21Z",
+      "last_change_at": "2026-11-29T20:05:21Z",
+      "last_seen_at": "2026-11-29T20:05:21Z",
+      "content_hash": "376f63eea2cab63354efed9590189d09155be6a59d857921a15e083ac6a7c9d2",
+      "editorial_status": "pending_review",
+      "detail_url": "registro/d51f6a661c692134212e7e67/"
+    },
     {
       "id": "senado-agenda:94a6979d1ed47b85716b9f91",
       "source_id": "senado-agenda",
@@ -57,11 +127,18 @@
       "event_type": "sesión de comisión del Senado",
       "venue": "Sala 5",
       "date_basis": "Fecha de sesión declarada en citación oficial",
+      "bulletin": "17702-15",
+      "related_bulletins": [
+        {
+          "id": "17702-15",
+          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=17702-15"
+        }
+      ],
       "first_seen_at": "2026-11-29T16:24:28Z",
-      "last_seen_at": "2026-11-29T19:45:22Z",
-      "updated_at": "2026-11-29T19:45:22Z",
-      "last_change_at": "2026-11-29T19:45:22Z",
-      "content_hash": "1766ca368edceff4047dceb3654a2e1cccbd18644bd809ed7ea5bde3a358a6c5",
+      "last_seen_at": "2026-11-29T20:05:21Z",
+      "updated_at": "2026-11-29T20:05:21Z",
+      "last_change_at": "2026-11-29T20:05:21Z",
+      "content_hash": "6ee5242703043ea6cf9cb3c8ed21c81d93cd2bc931e9a6730b8f2db58df90b1a",
       "editorial_status": "pending_review",
       "detail_url": "registro/972bac3690616ed6b47359f0/"
     }

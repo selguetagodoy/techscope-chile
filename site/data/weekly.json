@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-11-29T19:52:36Z",
-  "period_start": "2026-11-22T19:52:36Z",
-  "period_end": "2026-11-29T19:52:36Z",
-  "coverage": "parcial · 4 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T20:08:28Z",
+  "period_start": "2026-11-22T20:08:28Z",
+  "period_end": "2026-11-29T20:08:28Z",
+  "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
     "Cámara · sesiones de comisiones (OpenData XML)",
     "SERNAC · actuaciones sobre mercados digitales",
-    "Senado · citaciones de comisiones"
+    "Observacom · Chile",
+    "SEC · consultas públicas de protocolos"
   ],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
