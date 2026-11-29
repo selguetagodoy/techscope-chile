@@ -49,3 +49,5 @@ El workflow automation.yml instala Chromium y ejecuta el extractor ANCI en los c
 Cámara: el HTML devolvió HTTP 403 en una prueba de Playwright. No se intenta eludir ese bloqueo. Se mantiene el JSON validado y el conector OpenData institucional; se informa la antigüedad de la captura original. Para una renovación manual autorizada, consultar la página oficial y seguir el formato de este documento.
 
 Prueba local (con Chrome instalado): python -m techscope.browser_capture --channel chrome, con PYTHONPATH=src y playwright instalado.
+
+El runner está fijado en Ubuntu 24.04 para garantizar compatibilidad con Chromium y Playwright 1.51. El resumen de cada ejecución distingue el resultado real de la extracción (incluidos errores tolerados) y fuerza la importación de una nueva captura válida.

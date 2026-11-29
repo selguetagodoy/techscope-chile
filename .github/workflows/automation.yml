@@ -46,8 +46,8 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
-    timeout-minutes: 12
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -62,6 +62,7 @@ jobs:
       - name: Install connector dependencies
         run: pip install -r requirements.txt
       - name: Refresh ANCI browser snapshot
+        id: browser_anci
         if: ${{ (github.event_name != 'schedule' && (inputs.source == '' || inputs.source == 'anci-news')) || github.event.schedule == '13 0,3,6,9,12,15,18,21 * * *' || github.event.schedule == '23 5 * * *' }}
         continue-on-error: true
         env:
@@ -70,6 +71,17 @@ jobs:
           pip install playwright==1.51.0
           python -m playwright install --with-deps chromium
           python -m techscope.browser_capture
+      - name: Report actual browser capture outcome
+        if: ${{ always() && steps.browser_anci.outcome != 'skipped' }}
+        env:
+          BROWSER_OUTCOME: ${{ steps.browser_anci.outcome }}
+        run: |
+          if [ "$BROWSER_OUTCOME" = "success" ]; then
+            echo '### ANCI: captura web nueva verificada' >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo '### ANCI: captura web no renovada; se utilizará la alternativa oficial o la última captura válida' >> "$GITHUB_STEP_SUMMARY"
+            echo '::warning::No se renovó la captura ANCI. Consultar el resultado del paso Playwright.'
+          fi
       - name: Run scheduled operation
         env:
           PYTHONPATH: src
@@ -78,6 +90,9 @@ jobs:
           REQUESTED_SOURCE: ${{ inputs.source }}
           CHILECOMPRA_API_TICKET: ${{ secrets.CHILECOMPRA_API_TICKET }}
         run: |
+          if [ "${{ steps.browser_anci.outcome }}" = "success" ]; then
+            python -m techscope collect --force --source anci-news
+          fi
           if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$REQUESTED_SOURCE" ]; then
             python -m techscope collect --force --source "$REQUESTED_SOURCE"
             python -m techscope report --kind daily
