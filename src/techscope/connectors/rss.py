@@ -58,7 +58,8 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
             summary=clean_html(desc)[:source.get("summary_limit", 650)],
             published_at=published,
             organization=channel_title,
-            record_type="noticia",
+            record_type=source.get("record_type", "noticia"),
+            extra=source.get("record_extra") if isinstance(source.get("record_extra"), dict) else None,
         )
         if record:
             output.append(record)
