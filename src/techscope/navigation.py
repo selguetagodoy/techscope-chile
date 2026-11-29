@@ -5,10 +5,10 @@ from html import escape
 from .storage import SITE, atomic_text
 
 GROUPS = (
-    ("Regulación", (("Boletín Oficial", "boletin-oficial/"), ("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
-    ("Observatorios", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
-    ("Datos y territorio", (("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
-    ("Reportes y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
+    ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?q=Contralor%C3%ADa"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-query=consulta"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
+    ("Histórico y datos", (("Histórico consultable", "radar/"), ("Congreso", "radar/#agenda"), ("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
+    ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
 )
 BASE = "https://selguetagodoy.github.io/techscope-chile/"
 TITLES = {path.rstrip("/"): label for _, links in GROUPS for label,path in links if "?" not in path}
@@ -19,7 +19,7 @@ def nav(prefix, route):
     def link(label, path):
         current = ' aria-current="page"' if route == path.rstrip("/") else ""
         return f'<a href="{prefix}{path}"{current}>{escape(label)}</a>'
-    parts = [link("Inicio", "")]
+    parts = [link("Hoy y semana", "")]
     for title, links in GROUPS:
         active = any(route == p.rstrip("/") for _,p in links)
         parts.append(f'<details class="nav-group{" nav-active" if active else ""}"><summary>{escape(title)}</summary><div class="nav-menu">' + "".join(link(label,path) for label,path in links) + "</div></details>")
@@ -69,7 +69,7 @@ def normalize(site=SITE):
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
         if 'assets/navigation.js' not in text:
-            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=2" defer></script></body>',1)
+            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=master1" defer></script></body>',1)
         footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto independiente creado por Sebastián Elgueta Godoy. Información pública con trazabilidad documental.</p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://selguetagodoy.github.io/contacto.html" target="_blank" rel="noopener noreferrer">Contacto profesional ↗</a><a href="https://selguetagodoy.github.io/sobre-mi.html" target="_blank" rel="noopener noreferrer">Perfil del creador ↗</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="https://github.com/selguetagodoy/techscope-chile">Repositorio</a><a href="{prefix}reportes/">Reportes</a></nav></footer>')
         if re.search(r'<footer class="page-footer[^"]*"',text):
             text=re.sub(r'<footer class="page-footer[^"]*"[^>]*>.*?</footer>',lambda _:footer,text,count=1,flags=re.S)

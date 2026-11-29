@@ -23,7 +23,9 @@
     link.href = url; link.download = filename; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
   const readJSON = async path => {
-    const response = await fetch(path, {cache:"no-store"});
+    const script = document.querySelector('script[src*="assets/regulatory.js"]');
+    const root = new URL("../", script.src);
+    const response = await fetch(new URL(path, root), {cache:"no-store"});
     if (!response.ok) throw new Error("No se pudo leer " + path + " (" + response.status + ")");
     return response.json();
   };
