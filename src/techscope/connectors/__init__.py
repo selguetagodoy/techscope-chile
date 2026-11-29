@@ -3,9 +3,10 @@ from . import (
     nic_domains, tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
-from . import official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sea_e_seia, sec_protocols
+from . import camara_sessions, official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sea_e_seia, sec_protocols
 
 CONNECTORS = {
+    "camara_sessions": camara_sessions.fetch,
     "sec_protocols": sec_protocols.fetch,
     "official_dated": official_dated.fetch,
     "cmf_regulatory": cmf_regulatory.fetch,

@@ -19,6 +19,31 @@ def series_card(i):
     points=" ".join(f"{5+j*290/max(1,len(values)-1):.2f},{55-(v-lo)*48/span:.2f}" for j,v in enumerate(values))
     rows="".join(f'<tr><td>{e(x["period"])}</td><td class="num">{e(num(x["value"]))}</td></tr>' for x in reversed(obs))
     return f'<article class="sector-series"><h3>{e(i["title"])}</h3><strong>{e(num(values[-1]))}</strong><p>{e(i.get("unit"))} · {e(obs[-1]["period"])}</p><svg viewBox="0 0 300 65" role="img" aria-label="Serie histórica de {e(i["title"])}"><polyline points="{points}" fill="none" stroke="#0B2545" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><p class="data-note">{e(obs[0]["period"])} – {e(obs[-1]["period"])} · <a href="{e(i.get("source_url"))}">{e(i.get("source"))}</a></p><details><summary>Ver serie completa</summary><div class="sector-series-table"><table class="data-table"><thead><tr><th>Período</th><th>Valor</th></tr></thead><tbody>{rows}</tbody></table></div></details></article>'
+def environmental_register():
+    """Publish official e-SEIA rows independently from historical documentary evidence."""
+    import csv,io
+    from collections import Counter
+    from .storage import atomic_json
+    snapshot=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{})
+    rows=list({str(r["project_id"]):r for r in snapshot.get("items",[]) if r.get("project_id")}.values())
+    rows.sort(key=lambda r:(r.get("date") or "",r.get("project_id") or ""),reverse=True)
+    states=Counter(r.get("status") or "No informado" for r in rows)
+    regions=Counter(r.get("region") or "No informado" for r in rows)
+    atomic_json(SITE/"data/data-centers-seia.json",{"captured_at":snapshot.get("captured_at"),"item_count":len(rows),"states":dict(states),"regions":dict(regions),"items":rows,"method":snapshot.get("note")})
+    fields=["project_id","title","owner","region","commune","presentation","status","date","date_basis","investment_usd","url","source_url"]
+    output=io.StringIO()
+    writer=csv.DictWriter(output,fieldnames=fields,extrasaction="ignore")
+    writer.writeheader()
+    for row in rows:
+        # Prevent formula interpretation in spreadsheets.
+        writer.writerow({k:("'"+v if isinstance(v,str) and v.lstrip().startswith(("=","+","-","@")) else v) for k,v in row.items()})
+    atomic_text(SITE/"data/data-centers-seia.csv","\ufeff"+output.getvalue())
+    metrics=" · ".join(f"{e(k)}: <strong>{n}</strong>" for k,n in sorted(states.items()))
+    geography=" · ".join(f"{e(k)}: {n}" for k,n in sorted(regions.items()))
+    table=''.join(f'<tr><td><a href="{e(r.get("url"))}">{e(r.get("title"))}</a><small>Expediente {e(r.get("project_id"))}</small></td><td>{e(r.get("owner"))}</td><td>{e(r.get("region"))}<small>{e(r.get("commune"))}</small></td><td>{e(r.get("status"))}<small>{e(r.get("presentation"))}</small></td><td>{e(r.get("date"))}<small>{e(r.get("date_basis"))}</small></td><td class="num">{e(num(r.get("investment_usd")))}</td></tr>' for r in rows)
+    markup=f'<h2>Registro de expedientes e-SEIA</h2><p class="sector-summary"><strong>{len(rows)}</strong> expedientes únicos por identificador oficial · {metrics}</p><p>{geography}</p><p class="data-note">Fecha de captura: {e(snapshot.get("captured_at") or "Sin captura")} · Búsqueda por nombre, no exhaustiva. Inversión declarada, no ejecutada. El estado ambiental no acredita operación.</p><p><a class="quiet-button" href="../data/data-centers-seia.csv" download>Descargar CSV</a> <a class="quiet-button" href="../data/data-centers-seia.json" download>Descargar JSON</a></p><div class="table-scroll"><table class="data-table"><thead><tr><th>Proyecto / expediente</th><th>Titular</th><th>Territorio</th><th>Estado ambiental</th><th>Fecha documental</th><th>Inversión declarada (USD)</th></tr></thead><tbody>{table}</tbody></table></div>'
+    return rows,markup
+
 def build_sectors(records,stats):
     base=BASE; urls=[]
     header='<header class="sector-header"><a class="sector-logo" href="../">TECHSCOPE CHILE</a><a href="../biblioteca/">Biblioteca normativa</a><a href="../obligaciones/">Obligaciones</a><a href="../oiv/">Registro OIV</a><a href="../calendario/">Calendario</a><a href="../radar/">Radar</a><a href="../datos/">Datos y territorio</a><a href="../reportes/">Reportes</a></header>'
@@ -31,22 +56,14 @@ def build_sectors(records,stats):
         list_html="".join(f'<article class="sector-record" data-record data-type="{e(r.get("record_type"))}" data-date="{e(str(r.get("published_at") or "")[:10])}"><div class="data-note">{e(date_label(r))} · {e(r.get("organization"))}</div><h3><a href="../registro/{slug(r)}/">{e(r["title"])}</a></h3><p>{e(r.get("summary") or "")}</p><a href="{e(r["url"])}">Fuente original ↗</a></article>' for r in relevant)
         extra=""
         if key=="data-centers":
+            official_projects,official_markup=environmental_register()
             projects=read_json(DATA/"curated/data_centers.json",[])
             auto_coeva=read_json(DATA/"datasets/sea-coeva-datacenters.json",{}).get("items",[])
-            auto_e_seia=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{}).get("items",[])
-            seen_ids={str(r.get("project_id")) for r in projects if r.get("project_id")}
-            seen_titles={normalized(r.get("title")) for r in projects if r.get("title")}
-            for record in auto_coeva+auto_e_seia:
-                project_id=str(record.get("project_id") or "")
-                title_key=normalized(record.get("title"))
-                if (project_id and project_id in seen_ids) or (title_key and title_key in seen_titles):
-                    continue
-                projects.append(record)
-                if project_id:seen_ids.add(project_id)
-                if title_key:seen_titles.add(title_key)
+            seen={(str(r.get("project_id") or ""),r.get("date")) for r in projects if r.get("project_id")}
+            projects += [r for r in auto_coeva if (str(r.get("project_id") or ""),r.get("date")) not in seen]
             projects.sort(key=lambda r:r.get("date") or "",reverse=True)
-            extra='<h2>Catastro documental ambiental</h2><p>Expedientes identificados por nombre en la capa pública de proyectos SEIA, hitos COEVA y antecedentes complementarios. La búsqueda por palabras clave no es exhaustiva; el estado del expediente no acredita operación ni vigencia actual.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Proyecto</th><th>Titular / región / comuna</th><th>Hito documentado</th><th>Fecha documental</th><th>Inversión declarada (USD)</th></tr></thead><tbody>'+''.join(f'<tr><td><a href="{e(r["url"])}">{e(r["title"])}</a></td><td>{e(r["owner"])}<small>{e(r.get("region"))}</small><small>{e(r.get("commune"))}</small></td><td>{e(r["milestone"])}<small>{e(r["note"])}</small>{('<small><a href="'+e(r.get("source_url"))+'">Fuente del hito ↗</a></small>') if r.get("source_url") else ""}</td><td>{e(r.get("date") or "Consultar expediente")}</td><td class="num">{e(num(r.get("investment_usd")))}</td></tr>' for r in projects)+'</tbody></table></div>'
-        summary_metrics=(f'<strong>{len(projects)}</strong> expedientes ambientales · <strong>{len(relevant)}</strong> documentos de actualidad · <strong>{len(indicators)}</strong> series estadísticas' if key=="data-centers" else f'<strong>{len(relevant)}</strong> documentos indexados · <strong>{len(indicators)}</strong> series estadísticas disponibles')
+            extra=official_markup+'<h2>Antecedentes documentales complementarios</h2><p>Hitos históricos de evaluación, consultas de pertinencia y calificaciones. Pueden corresponder a expedientes del registro anterior; no se suman al total de proyectos.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Proyecto</th><th>Titular / región / comuna</th><th>Hito documentado</th><th>Fecha documental</th><th>Inversión declarada (USD)</th></tr></thead><tbody>'+''.join(f'<tr><td><a href="{e(r["url"])}">{e(r["title"])}</a></td><td>{e(r["owner"])}<small>{e(r.get("region"))}</small><small>{e(r.get("commune"))}</small></td><td>{e(r["milestone"])}<small>{e(r["note"])}</small>{('<small><a href="'+e(r.get("source_url"))+'">Fuente del hito ↗</a></small>') if r.get("source_url") else ""}</td><td>{e(r.get("date") or "Consultar expediente")}</td><td class="num">{e(num(r.get("investment_usd")))}</td></tr>' for r in projects)+'</tbody></table></div>'
+        summary_metrics=(f'<strong>{len(official_projects)}</strong> expedientes e-SEIA únicos · <strong>{len(relevant)}</strong> documentos de actualidad · <strong>{len(indicators)}</strong> series estadísticas' if key=="data-centers" else f'<strong>{len(relevant)}</strong> documentos indexados · <strong>{len(indicators)}</strong> series estadísticas disponibles')
         body=f'<main id="main" class="wrap sector-main"><div class="sector-intro"><div class="eyebrow">Observatorio sectorial</div><h1>{e(name)}</h1><p>{e(desc)}</p><div class="sector-summary">{summary_metrics}</div></div>'
         framework=[x for x in read_json(DATA/"curated/regulatory_framework.json",[]) if x["sector"]==key]
         if framework:

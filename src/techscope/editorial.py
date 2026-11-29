@@ -20,6 +20,7 @@ def is_relevant(record):
         subject = normalized(f"{record.get('title','')} {record.get('summary','')}")
         return any(normalized(term) in subject for term in media_terms)
     if source in DOMAIN_SOURCES:return True
+    if source=="camara-agenda" and record.get("record_type")=="evento" and record.get("commission_id"):return True
     if source in {"camara-open-data","senado-tramitacion","fne-rss","diario-oficial","bcn-leychile","camara-agenda"}:
         title=title.replace("ministerios de transportes y telecomunicaciones","").replace("ministerio de transportes y telecomunicaciones","")
         return any(term in title for term in POSITIVE) or bool(re.search(r"\b(?:claro chile|entel|movistar|wom|telefonica|vtr|starlink)\b", title))
