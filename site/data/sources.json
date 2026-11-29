@@ -222,5 +222,25 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "press-general-ciper",
+    "name": "CIPER Chile · investigaciones TIC",
+    "url": "https://www.ciperchile.cl/feed/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "nic-cl-domains",
+    "name": "NIC Chile · dominios .CL asignados",
+    "url": "https://www.nic.cl/estadisticas/numDominios.json",
+    "frequency_hours": 168,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

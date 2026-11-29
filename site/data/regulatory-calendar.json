@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T01:06-03:00",
-  "item_count": 37,
+  "generated_at": "2026-11-29T01:11-03:00",
+  "item_count": 39,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -432,6 +432,19 @@
       "url": "https://www.subtel.gob.cl/se-abre-proceso-de-postulacion-para-integrar-el-consejo-de-la-sociedad-civil-de-la-subsecretaria-de-telecomunicaciones/"
     },
     {
+      "id": "tdlc-ae-42-26-audiencia",
+      "date": "2026-12-01",
+      "title": "Audiencia · Rol AE 42-26 · acuerdo extrajudicial FNE–I-MED",
+      "organization": "TDLC",
+      "kind": "Audiencia",
+      "sector": "economia-digital",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Aviso TDLC del 25/11/2026: audiencia a las 12:00 horas del 1 de diciembre.",
+      "related_instruments": [],
+      "url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/"
+    },
+    {
       "id": "primera-propuesta-consejeros-datos-2026",
       "date": "2026-12-03",
       "title": "Plazo legal para proponer al Senado la primera designación del Consejo de la Agencia de Protección de Datos",
@@ -474,6 +487,19 @@
       "evidence": "La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada; confirmar cierre y hora en Portal de Reportes.",
       "related_instruments": [],
       "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/"
+    },
+    {
+      "id": "tdlc-nc-556-25-audiencia",
+      "date": "2026-12-30",
+      "title": "Audiencia pública · Rol NC 556-25 · límites de tenencia de espectro",
+      "organization": "TDLC",
+      "kind": "Audiencia pública",
+      "sector": "telecomunicaciones",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Aviso TDLC del 12/11/2026: audiencia fijada para el 30 de diciembre.",
+      "related_instruments": [],
+      "url": "https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/"
     },
     {
       "id": "proteccion-datos-vigencia-2027",

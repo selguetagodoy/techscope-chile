@@ -1162,7 +1162,7 @@
     {
       "id": "cmf-consultas",
       "name": "CMF · normativa en consulta",
-      "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
+      "url": "https://www.cmfchile.cl/portal/normativa/624/w4-propertyvalue-49317.html",
       "category": "Economía digital / Ciberseguridad",
       "detail": "Consultas regulatorias Fintec, finanzas abiertas, pagos y seguridad.",
       "priority": "B · acceso automatizado pendiente",
@@ -1173,7 +1173,7 @@
       "method": "Identificar propuesta, fecha de cierre y documento original.",
       "access": "Portal público; acceso automatizado sujeto a prueba",
       "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
-      "verification": "Índice oficial localizado; no se comprobó acceso desde Actions.",
+      "verification": "Ruta oficial enlazada en navegación CMF; respuesta sin contenido legible en consulta automatizada.",
       "checked": "2026-11-29",
       "connector_ids": [],
       "integration_status": "Catastro · sin captura automática",
@@ -1402,22 +1402,24 @@
     {
       "id": "nic-cl",
       "name": "NIC Chile · estadísticas .CL",
-      "url": "https://www.nic.cl/estadisticas/",
+      "url": "https://www.nic.cl/estadisticas/crecimiento-detalle.html",
       "category": "Telecomunicaciones / Economía digital",
       "detail": "Series de nombres de dominio .CL desde 1997.",
-      "priority": "B · series públicas localizadas",
-      "format": "HTML/tablas",
-      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
-      "historical": "Según disponibilidad del archivo oficial",
+      "priority": "A · JSON oficial confirmado",
+      "format": "JSON / CSV",
+      "cadence": "Captura semanal; observación mensual",
+      "historical": "Desde septiembre de 1997",
       "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
-      "method": "Validar unidades, períodos y series antes de importar.",
+      "method": "Consumir JSON Google Visualization; validar fechas, meses, duplicados y valores. No confundir stock con altas o renovaciones.",
       "access": "Portal público; acceso automatizado sujeto a prueba",
       "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
-      "verification": "Página de estadísticas oficial localizada.",
+      "verification": "JSON oficial consultado; captura Actions pendiente.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
-      "automation_class": "B"
+      "connector_ids": [
+        "nic-cl-domains"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
+      "automation_class": "A"
     },
     {
       "id": "eurlex",
