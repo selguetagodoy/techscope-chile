@@ -205,17 +205,47 @@
     const obligationRows=matches(cyberObligations.items||[],['obligation','subjects','subject_group','legal_basis','deadline','authority','status','detail','trigger']).map(r=>[r.obligation+' · '+r.legal_basis,'obligaciones/?reg-query='+encodeURIComponent(q)]);
     const oivRows=matches(oivRegistry.items||[],['name','sector','resolution','status']).slice(0,100).map(r=>[r.name+' · '+r.sector+' · '+r.resolution,'oiv/?reg-query='+encodeURIComponent(q)]);
     const calendarRows=matches(regulatoryCalendar.items||[],['title','organization','kind','sector','evidence','related_instruments']).map(r=>[r.title+' · '+r.date,'calendario/?reg-query='+encodeURIComponent(q)]);
+    const radarRows=[];
+    const radarByTitle=new Map(),radarByBulletin=new Map();
+    for(const r of matches(records,['title','summary','organization','bulletin'])){
+      const type=r.record_type||'documento';
+      const titleKey=normalize(r.title||'').replace(/[^a-z0-9]+/g,' ').trim();
+      const bulletin=String(r.bulletin||'').replace(/[^0-9]/g,'');
+      const titleId=[type,titleKey].join('|'),bulletinId=bulletin?[type,bulletin].join('|'):'';
+      const existing=(bulletinId&&radarByBulletin.get(bulletinId))||radarByTitle.get(titleId);
+      if(existing){
+        existing.references+=1;
+        radarByTitle.set(titleId,existing);
+        if(bulletinId)radarByBulletin.set(bulletinId,existing);
+      }else{
+        const item={title:r.title||'Documento sin título',url:r.detail_url||r.url,references:1};
+        radarRows.push(item);radarByTitle.set(titleId,item);
+        if(bulletinId)radarByBulletin.set(bulletinId,item);
+      }
+    }
     const groups=[
       ['Biblioteca normativa',regRows],
       ['Obligaciones de ciberseguridad',obligationRows],
       ['Operadores de importancia vital',oivRows],
       ['Calendario regulatorio',calendarRows],
-      ['Radar documental',matches(records,['title','summary','organization','bulletin']).map(r=>[r.title,r.detail_url||r.url])],
+      ['Radar documental',radarRows.map(r=>[r.title,r.url,r.references])],
       ['Series estadísticas',matches(statistics.indicators||[],['title','source']).map(r=>[r.title,'datos/'])],
       [purchasesReady?'Compras públicas':'Compras públicas · índice pendiente',matches(purchases,['title','organization','procurement_code']).map(r=>[r.title,r.url])],
       ['Agenda',matches(events,['title','organization']).map(r=>[r.title,r.url])]
     ];
-    target.innerHTML=(!legalSearchReady?'<p class="data-note">'+(legalSearchFailed?'Cobertura parcial: uno o más índices legales no pudieron cargarse.':'Consultando índices jurídicos especializados…')+'</p>':'')+groups.map(([label,rows])=>'<section class="search-group"><h3>'+label+' · '+rows.length+'</h3>'+(rows.length?rows.slice(0,25).map(([title,url])=>'<p><a href="'+esc(url)+'">'+esc(title)+'</a></p>').join(''):'<p>Sin coincidencias en la información disponible.</p>')+'</section>').join('');
+    const resultGroups=groups.filter(([,rows])=>rows.length);
+    const total=resultGroups.reduce((sum,[,rows])=>sum+rows.length,0);
+    const status=[];
+    if(!legalSearchReady)status.push(legalSearchFailed?'Cobertura parcial: uno o más índices legales no pudieron cargarse.':'Consultando índices jurídicos especializados…');
+    if(!purchasesReady)status.push('El índice de compras públicas está en carga.');
+    const statusHtml=status.length?'<p class="data-note">'+status.map(esc).join(' ')+'</p>':'';
+    const summaryHtml=total
+      ?'<p class="data-note search-result-summary">'+fmtNum(total)+' resultados agrupados en '+fmtNum(resultGroups.length)+' secciones.</p>'
+      :(!legalSearchReady&&!legalSearchFailed
+        ?'<p class="data-note">La búsqueda sigue consultando los índices jurídicos disponibles.</p>'
+        :'<div class="empty-state"><strong>No hay resultados para “'+esc($('search').value.trim())+'”.</strong><p>Prueba con otra materia o busca el número oficial con y sin puntos o guiones.</p></div>');
+    const groupsHtml=resultGroups.map(([label,rows])=>'<section class="search-group"><h3>'+label+' · '+rows.length+'</h3>'+rows.slice(0,25).map(([title,url,references=1])=>'<p><a href="'+esc(url)+'">'+esc(title)+'</a>'+(references>1?'<small class="search-reference-note">'+fmtNum(references)+' referencias agrupadas</small>':'')+'</p>').join('')+'</section>').join('');
+    target.innerHTML=statusHtml+summaryHtml+groupsHtml;
   }
   function renderChips(){
     const target=$('active-filters');target.replaceChildren();
@@ -453,33 +483,15 @@
       $('digital-map').hidden=true;$('atlas-fallback').hidden=false;$('map-legend').hidden=true;
       const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value).sort((a,b)=>['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(a.regionCode)-['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(b.regionCode));
       $('atlas-fallback').innerHTML='<h3>Consulta territorial</h3><p>Cartografía no disponible; consulta los valores en la tabla:</p>'+rows.map(r=>'<div class="atlas-bar"><span>'+esc(r.name)+'</span><div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,mapUnit()==='%'?(r.pct||0):0))+'%"></span><b>'+esc(mapValue(r.pct))+'</b></div></div>').join('');
-      $('atlas-meta').textContent='Comparación regional';$('map-note').textContent='Detalle comunal disponible cuando se incorporen los datos correspondientes.';renderTerritoryTable();return;
+      const mapYear=window.territoryGeo?.metadata?.reference_year||"referencial";
+    $('atlas-meta').textContent=`${features.length} polígonos comunales · ${useCommune?'datos comunales':'valores regionales'} · DPA ${mapYear}`;
+    if(extMetric){
+      const scaleNote=useCommune?'Dato comunal.':'Dato agregado a nivel regional; las comunas de cada región comparten color.';
+      const caveat=extMetric.group==='Infraestructura'?' Los registros georreferenciados no equivalen a cobertura efectiva.':'';
+      $('map-note').textContent=`${extMetric.label} · ${extMetric.period} · ${extMetric.source}. ${scaleNote} Gris: sin dato.${caveat}`;
+    }else{
+      $('map-note').textContent=useCommune?'Datos comunales censales. Las comunas sin observación se muestran sin color.':'Dato censal agregado a nivel regional; las comunas de cada región comparten color.';
     }
-    $('digital-map').hidden=false;$('atlas-fallback').hidden=true;$('map-legend').hidden=false;
-    if(!map) {
-      map=window.L.map('digital-map',{zoomControl:true,scrollWheelZoom:false,attributionControl:true}).setView([-35.5,-71],4);
-      window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
-    }
-    if(mapLayer) { map.removeLayer(mapLayer); mapLayer=null; }
-    if(!features.length) { updateLegend(territoryRows($('map-level').value,$('map-service').value,$('territory-region').value)); renderTerritoryTable(); $('atlas-meta').textContent='Cartografía comunal no disponible'; $('map-note').textContent='Consulta los datos territoriales disponibles en la tabla. La capa comunal no está disponible.'; return; }
-    const level=$('map-level').value, service=$('map-service').value, regionCode=$('territory-region').value;
-    const useCommune=level==='commune'&&hasCommunes;
-    const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
-    updateLegend(statsRows);
-    const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
-    mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía MOP / IDE Chile',style:feature=>{
-      const p=feature.properties||{}; const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0'); const data=lookup.get(key);
-      return {color:'#748985',weight:.55,fillColor:pctColor(data?.pct),fillOpacity:.78};
-    },onEachFeature:(feature,layer)=>{
-      const p=feature.properties||{}; const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0'); const data=lookup.get(key);
-      const name=useCommune?(p.comuna||data?.name):(p.region||data?.name);
-      layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
-      layer.on('click',()=>{if(data) showTerritory(data);});
-    }}).addTo(map);
-    const bounds=mapLayer.getBounds(); if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
-    $('atlas-meta').textContent=`${features.length} polígonos comunales · DPA ${window.territoryGeo?.metadata?.reference_year||"referencial"}`;
-    $('map-note').textContent=useCommune?'Datos comunales censales. Las comunas sin observación se muestran sin color.':(level==='commune'?'No hay desagregación comunal disponible; se muestra el dato regional correspondiente.':'Los polígonos comunales heredan el porcentaje regional del Censo 2024.');
-    if(extMetric)$('map-note').textContent=extMetric.label+' · '+extMetric.period+' · '+extMetric.source+'. Gris: sin dato. Los registros de infraestructura no equivalen a cobertura efectiva.';
     renderTerritoryTable();
   }
   function showTerritory(data) { const m=window.TechScopeInclusion?.metric($('map-service').value);if(m){$('map-note').textContent=`${data.name}: ${mapValue(data.pct)}${data.yes!=null?' · '+fmtNum(data.yes)+' hogares':''}. ${m.period} · ${m.source}`;window.TechScopeInclusion?.selectCommune(data.code);return;} $('map-note').textContent=`${data.name}: ${fmtNum(data.pct,1)}% de hogares (${fmtNum(data.yes)} de ${fmtNum(data.total)}). Período de referencia ${statistics.territories?.reference_period||'2024'}.`; }

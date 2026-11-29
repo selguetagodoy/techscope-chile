@@ -1,6 +1,6 @@
 """Static pages for indexable views and permanent documentary citations."""
 from hashlib import sha256
-from html import escape
+from html import escape, unescape
 from pathlib import Path
 import re
 from .storage import SITE, atomic_text
@@ -13,6 +13,10 @@ def slug(record): return sha256(str(record.get("id","")).encode()).hexdigest()[:
 
 def date_label(r):
     return ("Publicado: "+str(r["published_at"])[:10]) if r.get("published_at") else ("Sin fecha de publicación · detectado: "+str(r.get("first_seen_at") or "no informado")[:10])
+
+def title_key(value):
+    text=unescape(re.sub(r"<[^>]+>", " ", str(value or "")))
+    return re.sub(r"\W+", " ", text.casefold()).strip()
 
 def card(r):
     badge='<p class="editorial-badge">Destacado editorial</p>' if r.get("editorial_status")=="reviewed" else ""
@@ -55,7 +59,10 @@ def build_pages(records, weekly, status, stats):
     kpis="".join(f'<div class="executive-metric"><span>{e(k)}</span><strong>{e(v)}</strong><small>{e(n)}</small></div>' for k,v,n in metrics)
     template=re.sub(r'(<aside[^>]*id="executive-metrics"[^>]*>).*?(</aside>)',lambda m:m[1]+kpis+m[2],template,count=1,flags=re.S)
     template=replace_block(template,"radar-preview","".join(map(card,recent)))
-    template=replace_block(template,"weekly-list","".join(map(card,weekly[:8])) or '<p class="empty-state">No hay destacados con revisión editorial y fecha confirmada. Consulta el radar documental.</p>')
+    bulletin_block=re.search(r'<div id="home-do-cards"[^>]*>(.*?)</div>',template,re.S)
+    bulletin_titles={title_key(t) for t in re.findall(r'<a\b[^>]*>(.*?)</a>',bulletin_block.group(1),re.S)} if bulletin_block else set()
+    homepage_weekly=[r for r in weekly if title_key(r.get("title")) not in bulletin_titles]
+    template=replace_block(template,"weekly-list","".join(map(card,homepage_weekly[:8])) or '<p class="empty-state">No hay destacados nuevos esta semana. Consulta el Boletín Oficial y el radar documental.</p>')
     template=replace_block(template,"record-list","".join(map(card,official[:25])))
     template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Observatorio de economía digital: documentos oficiales, radar, estadísticas y fuentes de Chile."><meta property="og:title" content="TechScope Chile · Observatorio de Economía Digital"><meta property="og:description" content="Documentos, datos y regulación digital de Chile.">',template,count=1) if 'property="og:title"' not in template else template
     template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Actualizado: "+local_cut.strftime("%d-%m-%Y %H:%M")+" · hora Chile" if local_cut else "Información y fuentes")+"</a>",template,count=1)
