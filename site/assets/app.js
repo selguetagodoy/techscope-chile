@@ -481,9 +481,33 @@
     const extMetric=window.TechScopeInclusion?.metric($('map-service').value);if(extMetric&&extMetric.aggregation==='none')$('map-level').value='commune';
     if(!features.length||!window.L){
       $('digital-map').hidden=true;$('atlas-fallback').hidden=false;$('map-legend').hidden=true;
-      const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value).sort((a,b)=>['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(a.regionCode)-['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(b.regionCode));
+      const sortOrder=['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'];
+      const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value).sort((a,b)=>sortOrder.indexOf(a.regionCode)-sortOrder.indexOf(b.regionCode));
       $('atlas-fallback').innerHTML='<h3>Consulta territorial</h3><p>Cartografía no disponible; consulta los valores en la tabla:</p>'+rows.map(r=>'<div class="atlas-bar"><span>'+esc(r.name)+'</span><div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,mapUnit()==='%'?(r.pct||0):0))+'%"></span><b>'+esc(mapValue(r.pct))+'</b></div></div>').join('');
-      const mapYear=window.territoryGeo?.metadata?.reference_year||"referencial";
+      $('atlas-meta').textContent='Comparación regional';$('map-note').textContent='Detalle comunal disponible cuando se incorporen los datos correspondientes.';renderTerritoryTable();return;
+    }
+    $('digital-map').hidden=false;$('atlas-fallback').hidden=true;$('map-legend').hidden=false;
+    if(!map){
+      map=window.L.map('digital-map',{zoomControl:true,scrollWheelZoom:false,attributionControl:true}).setView([-35.5,-71],4);
+      window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
+    }
+    if(mapLayer){map.removeLayer(mapLayer);mapLayer=null;}
+    const level=$('map-level').value,service=$('map-service').value,regionCode=$('territory-region').value;
+    const useCommune=level==='commune'&&hasCommunes;
+    const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
+    updateLegend(statsRows);
+    const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
+    mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía MOP / IDE Chile',style:feature=>{
+      const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
+      return {color:'#748985',weight:.55,fillColor:pctColor(data?.pct),fillOpacity:.78};
+    },onEachFeature:(feature,layer)=>{
+      const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
+      const name=useCommune?(p.comuna||data?.name):(p.region||data?.name);
+      layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
+      layer.on('click',()=>{if(data)showTerritory(data);});
+    }}).addTo(map);
+    const bounds=mapLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
+    const mapYear=window.territoryGeo?.metadata?.reference_year||'referencial';
     $('atlas-meta').textContent=`${features.length} polígonos comunales · ${useCommune?'datos comunales':'valores regionales'} · DPA ${mapYear}`;
     if(extMetric){
       const scaleNote=useCommune?'Dato comunal.':'Dato agregado a nivel regional; las comunas de cada región comparten color.';
