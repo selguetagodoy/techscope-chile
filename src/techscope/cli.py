@@ -95,6 +95,7 @@ def main(argv=None):
     sub = parser.add_subparsers(dest="command", required=True)
     collect_parser = sub.add_parser("collect", help="consulta conectores y normaliza nuevos registros")
     collect_parser.add_argument("--force", action="store_true", help="ignora el intervalo por fuente")
+    collect_parser.add_argument("--source", action="append", default=[], help="ID de fuente; repetible para recuperación selectiva")
     sub.add_parser("build", help="prepara los JSON estáticos que consume el sitio")
     report_parser = sub.add_parser("report", help="genera reporte desde los registros recopilados")
     report_parser.add_argument("--kind", choices=("daily", "weekly", "monthly"), default="daily")
@@ -103,7 +104,15 @@ def main(argv=None):
     sub.add_parser("check-links", help="valida los enlaces recientes sin eliminar registros")
     args = parser.parse_args(argv)
     if args.command == "collect":
-        collect(force=args.force)
+        if args.source:
+            from .storage import ROOT
+            configured = {s['id'] for s in read_json(ROOT / 'config/sources.json', {}).get('sources', []) if s.get('enabled', True)}
+            unknown = set(args.source) - configured
+            if unknown:parser.error('Fuentes no activas: '+', '.join(sorted(unknown)))
+            for source in dict.fromkeys(args.source):
+                collect(force=args.force, only_source=source)
+        else:
+            collect(force=args.force)
     elif args.command == "build":
         build_site()
     elif args.command == "report":

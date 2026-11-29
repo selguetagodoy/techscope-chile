@@ -116,3 +116,7 @@ This is an independent public-source research project. Researchers, policy analy
 - If this project is useful, consider starring the repository and [following the research portfolio](https://github.com/selguetagodoy).
 
 **Español:** Se reciben propuestas de nuevas fuentes públicas, correcciones de datos y mejoras de documentación o código mediante Issues y Pull Requests. No se deben compartir datos personales ni información confidencial.
+
+## Recuperación selectiva de fuentes
+
+En GitHub Actions, ejecutar «TechScope · captura y reportes» manualmente con el campo `source` (ID exacto de fuente activa). En un entorno local autorizado, con las dependencias instaladas, usar `python -m techscope collect --force --source anci-news --source sernac-noticias` con `PYTHONPATH=src`. La ejecución local se identifica como `local_manual`; no certifica disponibilidad desde GitHub Actions. No se deben sortear restricciones de acceso ni publicar credenciales. La Cámara conserva su enlace institucional y un estado de cobertura parcial cuando las citaciones no están disponibles.

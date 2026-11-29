@@ -2,6 +2,11 @@ name: TechScope · captura y reportes
 
 on:
   workflow_dispatch:
+    inputs:
+      source:
+        description: 'ID de fuente para reintento selectivo (vacío = todas)'
+        required: false
+        type: string
   push:
     branches: [main]
     paths:
@@ -60,9 +65,13 @@ jobs:
           PYTHONPATH: src
           EVENT_CRON: ${{ github.event.schedule }}
           EVENT_NAME: ${{ github.event_name }}
+          REQUESTED_SOURCE: ${{ inputs.source }}
           CHILECOMPRA_API_TICKET: ${{ secrets.CHILECOMPRA_API_TICKET }}
         run: |
-          if [ "$EVENT_NAME" != "schedule" ]; then
+          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ -n "$REQUESTED_SOURCE" ]; then
+            python -m techscope collect --force --source "$REQUESTED_SOURCE"
+            python -m techscope report --kind daily
+          elif [ "$EVENT_NAME" != "schedule" ]; then
             python -m techscope schedule
           else
             python -m techscope schedule --cron "$EVENT_CRON"
