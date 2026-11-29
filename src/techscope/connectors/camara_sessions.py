@@ -73,6 +73,20 @@ def soap_call(endpoint,method,params=None):
         detail=f"HTTP {status}" if status else str(exc).splitlines()[0][:180]
         raise FetchError(f"Cámara OpenData SOAP {method}: {detail}") from exc
 
+def http_post_call(endpoint,method,params=None):
+    url=endpoint.rstrip()+"/"+method
+    try:
+        response=SESSION.post(url,data=params or {},headers={"Content-Type":"application/x-www-form-urlencoded"},timeout=(8,25))
+        response.raise_for_status()
+        return response.content
+    except RequestException as exc:
+        response=getattr(exc,"response",None)
+        status=getattr(response,"status_code",None)
+        excerpt=" ".join((getattr(response,"text","") or "").split())[:220]
+        detail=f"HTTP {status}" if status else str(exc).splitlines()[0][:180]
+        if excerpt:detail+=" · "+excerpt
+        raise FetchError(f"Cámara OpenData POST {method}: {detail}") from exc
+
 def get_or_soap(url,state,cache_key,endpoint,method,params=None):
     try:
         body,_=get_url(url,state,cache_key,params=params)
@@ -82,7 +96,13 @@ def get_or_soap(url,state,cache_key,endpoint,method,params=None):
         status=int(match.group(1)) if match else None
         if status not in {403,404,405,500,502,503,504}:
             raise
-        return soap_call(endpoint,method,params)
+        try:
+            return soap_call(endpoint,method,params)
+        except FetchError as soap_error:
+            try:
+                return http_post_call(endpoint,method,params)
+            except FetchError as post_error:
+                raise FetchError(f"Cámara OpenData: GET falló ({exc}); SOAP 1.1 falló ({soap_error}); HTTP POST falló ({post_error})") from post_error
 
 def fetch(source,state,now,records):
     base=source["url"].rstrip("/")
