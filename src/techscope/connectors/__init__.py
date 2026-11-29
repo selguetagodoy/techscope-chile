@@ -5,7 +5,10 @@ from . import (
 
 from . import camara_sessions, official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sea_e_seia, sec_protocols
 
+from . import senado_agenda
+
 CONNECTORS = {
+    "senado_agenda": senado_agenda.fetch,
     "camara_sessions": camara_sessions.fetch,
     "sec_protocols": sec_protocols.fetch,
     "official_dated": official_dated.fetch,

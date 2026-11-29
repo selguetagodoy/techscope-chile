@@ -5,7 +5,7 @@ from html import escape
 from .storage import SITE, atomic_text
 
 GROUPS = (
-    ("Regulación", (("Bolet?n Oficial", "boletin-oficial/"), ("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Regulación", (("Boletín Oficial", "boletin-oficial/"), ("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
     ("Observatorios", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
     ("Datos y territorio", (("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
     ("Reportes y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),

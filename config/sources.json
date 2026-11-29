@@ -1375,6 +1375,34 @@
         "ciberseguridad financiera",
         "tokenización"
       ]
+    },
+    {
+      "id": "senado-agenda",
+      "name": "Senado · citaciones de comisiones",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "connector": "senado_agenda",
+      "frequency_hours": 3,
+      "enabled": true,
+      "priority": "A",
+      "window_days": 30,
+      "terms": [
+        "ciencia",
+        "tecnología",
+        "telecomunicaciones",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "datos personales",
+        "data center",
+        "centro de datos",
+        "digital",
+        "fintech",
+        "finanzas abiertas",
+        "medios de pago",
+        "infraestructura digital",
+        "espectro",
+        "conectividad",
+        "internet"
+      ]
     }
   ]
 }

@@ -1,5 +1,65 @@
 [
   {
+    "id": "senado-agenda:94a6979d1ed47b85716b9f91",
+    "source_id": "senado-agenda",
+    "external_id": "94a6979d1ed47b85716b9f91",
+    "record_type": "evento",
+    "title": "Sesión de comisión del Senado · de Obras Públicas",
+    "summary": "1.- ( Bol.N° 8654-15) Continuar el estudio del proyecto de ley, en segundo trámite constitucional, que modifica normas relativas al autocontrol en materia de pesaje respecto a empresas generadoras de carga. A esta sesión se ha invitado el Ministro de Obras Públicas y de Transportes y Telecomunicaciones.",
+    "published_at": null,
+    "organization": "Senado de la República",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "telecom"
+    ],
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "status": "citada; sujeta a cambios",
+    "source_state": "ok",
+    "event_date": "2026-12-02",
+    "start_time": "12:30",
+    "commission": "de Obras Públicas",
+    "event_type": "sesión de comisión del Senado",
+    "venue": "Sala N° 4 de Comisiones, tercer piso, Valparaíso.",
+    "date_basis": "Fecha de sesión declarada en citación oficial",
+    "first_seen_at": "2026-11-29T16:24:28Z",
+    "updated_at": "2026-11-29T16:24:28Z",
+    "last_change_at": "2026-11-29T16:24:28Z",
+    "last_seen_at": "2026-11-29T16:24:28Z",
+    "content_hash": "15b2144edab8fa7a014a28735f933f71c6c038fa6b9a21b1370bc6ec70b76582"
+  },
+  {
+    "id": "senado-agenda:89f3c35f57d9830a227ffcfa",
+    "source_id": "senado-agenda",
+    "external_id": "89f3c35f57d9830a227ffcfa",
+    "record_type": "evento",
+    "title": "Sesión de comisión del Senado · de Transportes y Telecomunicaciones",
+    "summary": "1.- ( Bol.N° 17702-15) Iniciar el estudio de las indicaciones presentadas al proyecto de ley, en segundo trámite constitucional, que modifica la ley N° 18.290, de Tránsito, para tipificar y sancionar la conducción temeraria de vehículos.",
+    "published_at": null,
+    "organization": "Senado de la República",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "telecom"
+    ],
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "status": "citada; sujeta a cambios",
+    "source_state": "ok",
+    "event_date": "2026-12-02",
+    "start_time": "09:00",
+    "commission": "de Transportes y Telecomunicaciones",
+    "event_type": "sesión de comisión del Senado",
+    "venue": "Sala 5",
+    "date_basis": "Fecha de sesión declarada en citación oficial",
+    "first_seen_at": "2026-11-29T16:24:28Z",
+    "updated_at": "2026-11-29T16:24:28Z",
+    "last_change_at": "2026-11-29T16:24:28Z",
+    "last_seen_at": "2026-11-29T16:24:28Z",
+    "content_hash": "431a10bc99c61e74458bea64a4a26be4c976371902fb9535d732ca3925872c01"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=327738",
     "source_id": "press-general-chocale",
     "external_id": "https://chocale.cl/?p=327738",

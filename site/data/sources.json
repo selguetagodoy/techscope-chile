@@ -442,5 +442,15 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "senado-agenda",
+    "name": "Senado · citaciones de comisiones",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "frequency_hours": 3,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

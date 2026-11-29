@@ -1958,6 +1958,26 @@
         "cen-presentaciones"
       ],
       "integration_status": "Configurada · primera captura pendiente"
+    },
+    {
+      "id": "senado-agenda",
+      "category": "Legislativo",
+      "name": "Senado · citaciones de comisiones",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "detail": "Fecha, comisión, horario, materia y lugar de sesiones citadas.",
+      "format": "HTML",
+      "cadence": "Cada 3 h",
+      "historical": "Agenda publicada",
+      "granularity": "Sesión de comisión",
+      "method": "Extraer tablas con fecha explícita y filtrar temas digitales.",
+      "access": "Portal público",
+      "restrictions": "Las sesiones pueden sufrir modificaciones; no equivale a agenda de Cámara.",
+      "priority": "A ? ?ndice oficial comprobado",
+      "verification": "Respuesta HTTP 200 desde entorno local, captura autónoma pendiente de verificar.",
+      "checked": "2026-11-29",
+      "connector_ids": [
+        "senado-agenda"
+      ]
     }
   ]
 }

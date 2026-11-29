@@ -6,4 +6,4 @@ class PublicSignalsTest(unittest.TestCase):
         self.assertEqual(len(bulletin_records(records)),1)
     def test_unknown_date_is_not_publication(self):
         row={"kind":"Gremial","sector":"IA","observed_on":"2026-11-29","published_date":None,"speaker":"A","publisher":"B","title":"T","summary":"S","url":"https://www.linkedin.com/posts/test"}
-        self.assertIn("fecha de publicaci?n no confirmada",signal_card(row))
+        self.assertIn("fecha de publicación no confirmada",signal_card(row))

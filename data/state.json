@@ -488,7 +488,8 @@
     "anci-news:api-news:2": {},
     "anci-news:api-news:3": {},
     "csirt-alerts:api-alerts:1": {},
-    "csirt-alerts:api-alerts:2": {}
+    "csirt-alerts:api-alerts:2": {},
+    "senado-agenda:citaciones-v1": {}
   },
   "sources": {
     "camara-open-data": {
@@ -892,6 +893,17 @@
       "items_seen": 20,
       "items_new": 11,
       "items_updated": 9,
+      "error": null
+    },
+    "senado-agenda": {
+      "last_attempt_at": "2026-11-29T16:24:28Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T16:24:28Z",
+      "status": "ok",
+      "items_seen": 2,
+      "items_new": 2,
+      "items_updated": 0,
       "error": null
     }
   },
