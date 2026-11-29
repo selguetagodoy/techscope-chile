@@ -166,7 +166,9 @@
       "enabled": true,
       "page_size": 100,
       "max_pages": 5,
-      "api_docs_url": "https://anci.gob.cl/api/v1/docs/"
+      "api_docs_url": "https://anci.gob.cl/api/v1/docs/",
+      "fallback_url": "https://anci.gob.cl/noticias/",
+      "fallback_pages": 3
     },
     {
       "id": "subtel-rss",
