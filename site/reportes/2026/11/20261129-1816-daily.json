@@ -1,0 +1,27 @@
+{
+  "report_id": "20261129-1816-daily",
+  "kind": "daily",
+  "title": "Reporte diario",
+  "generated_at": "2026-11-29T21:16:23Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-11-29T21:10:08Z",
+  "period_end": "2026-11-29T21:16:23Z",
+  "coverage": "parcial · 5 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Agencia Nacional de Ciberseguridad · noticias (RSS oficial) (no disponible temporalmente)",
+    "Cámara · sesiones de comisiones (OpenData XML) (no disponible temporalmente)",
+    "SERNAC · actuaciones sobre mercados digitales (no disponible temporalmente)",
+    "Observacom · Chile (no disponible temporalmente)",
+    "SEC · consultas públicas de protocolos (no disponible temporalmente)"
+  ],
+  "record_ids": [],
+  "regulatory_item_ids": [],
+  "record_item_count": 0,
+  "regulatory_item_count": 0,
+  "item_count": 0,
+  "markdown_url": "reportes/2026/11/20261129-1816-daily.md",
+  "text_url": "reportes/2026/11/20261129-1816-daily.txt",
+  "html_url": "reportes/2026/11/20261129-1816-daily.html",
+  "csv_url": "reportes/2026/11/20261129-1816-daily.csv",
+  "pdf_url": "reportes/2026/11/20261129-1816-daily.pdf"
+}
