@@ -1,12 +1,9 @@
 {
-  "generated_at": "2026-11-29T22:08:01Z",
-  "period_start": "2026-11-22T22:08:01Z",
-  "period_end": "2026-11-29T22:08:01Z",
-  "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
-  "coverage_errors": [
-    "Agencia Nacional de Ciberseguridad · noticias (RSS oficial)",
-    "Cámara · sesiones de comisiones (OpenData XML)"
-  ],
+  "generated_at": "2026-11-29T22:31:20Z",
+  "period_start": "2026-11-22T22:31:20Z",
+  "period_end": "2026-11-29T22:31:20Z",
+  "coverage": "correcta",
+  "coverage_errors": [],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
