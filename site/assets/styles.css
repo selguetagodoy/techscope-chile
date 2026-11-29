@@ -332,3 +332,25 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 .document-facts dt{font-size:12px;font-weight:600;color:#53677C}.document-facts dd{margin:3px 0 0;font-size:14px;color:#0B2545}
 .document-links{padding-left:18px;margin:0}.document-links li{padding:7px 0}.document-citation{font-size:13px;background:#F4F7FA;padding:12px;border-radius:6px}
 @media(max-width:800px){.document-grid{grid-template-columns:1fr}.document-hero{padding:24px 20px}.document-panel{padding:17px}}
+
+/* Statistical reading and regulatory tables */
+.series-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0 20px}
+.series-facts>div{padding:13px;border:1px solid #DCE4EC;border-radius:8px;background:#F4F7FA;display:grid;gap:3px;min-width:0}
+.series-facts span{font-size:12px;font-weight:600;color:#465B70}
+.series-facts strong{font:600 clamp(16px,2vw,24px)/1.3 var(--font-mono);color:#0B2545;overflow-wrap:anywhere}
+.series-facts small{font-size:11px;overflow-wrap:anywhere;color:#465B70}
+.series-observations{margin-top:16px;border-top:1px solid #DCE4EC;padding-top:10px}
+.series-observations summary{font-size:14px;font-weight:600;cursor:pointer;color:#116B70;padding:8px 0}
+.series-observations .table-scroll{max-height:360px;overflow:auto;border:1px solid #DCE4EC;border-radius:6px}
+.series-observations .data-table{min-width:0}
+.series-observations th[scope=row]{text-align:left;font-weight:500}
+.series-observations .data-table thead th,.regulatory-table thead th{position:sticky;top:0;z-index:1;background:#E9EFF5}
+.regulatory-main .table-scroll{max-height:65vh;overflow:auto;border:1px solid #DCE4EC;border-radius:9px}
+.regulatory-table td{vertical-align:top;padding:14px 13px}
+.regulatory-table tbody tr:nth-child(even){background:#F8FAFC}
+.regulatory-table td small{font-size:12px;line-height:1.5;margin-top:5px}
+.regulatory-table a{display:inline-block;font-weight:600;overflow-wrap:anywhere}
+.reg-reset{justify-self:start;padding:8px 14px;cursor:pointer}
+.reg-filters{padding:14px;background:#fff;border:1px solid #DCE4EC;border-radius:9px;margin-bottom:14px}
+.regulatory-main .table-scroll:focus-visible,.series-observations .table-scroll:focus-visible{outline:2px solid #116B70;outline-offset:2px}
+@media(max-width:650px){.series-facts{grid-template-columns:1fr;gap:6px}.series-facts>div{grid-template-columns:1fr auto;align-items:center;padding:10px}.series-facts small{grid-column:1/-1}.series-facts strong{font-size:19px}.regulatory-main .table-scroll{max-height:60vh}.regulatory-table{min-width:740px}.reg-filters{padding:10px}.reg-reset{grid-column:1/-1}}

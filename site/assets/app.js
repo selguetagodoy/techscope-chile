@@ -294,7 +294,8 @@
       catch (_) { button.textContent = 'Abre el archivo de texto'; }
     }));
   }
-  function latestIndicator(indicator) { return (indicator?.observations || []).filter(x=>x.value!=null).slice(-1)[0]; }
+  function validObservations(indicator) { return (indicator?.observations || []).filter(x=>x.value!=null&&Number.isFinite(Number(x.value))).slice().sort((a,b)=>String(a.period).localeCompare(String(b.period),'en',{numeric:true})); }
+  function latestIndicator(indicator) { return validObservations(indicator).at(-1); }
   function renderStatistics() {
     const indicators = (statistics.indicators || []).slice().sort((a,b)=>Number(b.id.startsWith('subtel-'))-Number(a.id.startsWith('subtel-'))), select = $('indicator-select'); select.replaceChildren();
     for (const item of indicators) { const opt=document.createElement('option'); opt.value=item.id; opt.textContent=item.title; select.appendChild(opt); }
@@ -311,14 +312,27 @@
   }
   function drawChart(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;
-    const points=(item.observations||[]).filter(x=>x.value!=null);
+    const points=validObservations(item);
     $('indicator-note').innerHTML=`${esc(item.source||'Fuente no declarada')} · ${esc(item.frequency||'frecuencia no declarada')} · ${esc(item.period_start||points[0]?.period||'')} a ${esc(item.period_end||points.at(-1)?.period||'')} · <a href="${esc(item.source_url||'#')}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>${item.snapshot ? ` · instantánea ${esc(item.as_of||'')}`:''}`;
     $('download-series').disabled=!points.length;
-    if (!window.Chart) { $('indicator-note').textContent+=' · La biblioteca del gráfico no está disponible; usa la descarga CSV.'; return; }
-    $('series-summary').textContent=points.length?'Último dato: '+fmtNum(points.at(-1).value,1)+' '+(item.unit||'')+' · '+points.at(-1).period+(item.snapshot?' · Instantánea de referencia':' · Serie oficial'): 'Sin observaciones disponibles.';
+    const unit=item.unit||'Unidad no informada', last=points.at(-1), first=points[0];
+    const display=(v)=>v==null?'Sin dato':fmtNum(v,2);
+    let facts=$('series-facts'), table=$('series-observations');
+    if(!facts){
+      facts=document.createElement('div');facts.id='series-facts';facts.className='series-facts';facts.setAttribute('aria-live','polite');
+      $('series-summary').after(facts);
+      table=document.createElement('details');table.id='series-observations';table.className='series-observations';
+      $('statistics-chart').closest('.chart-frame').after(table);
+    }
+    facts.innerHTML=[['Último valor',display(last?.value),unit+' · '+(last?.period||'Sin período')],['Primer dato',display(first?.value),first?.period||'Sin período'],['Observaciones',String(points.length),item.frequency||'Frecuencia no informada']].map(([name,value,note])=>'<div><span>'+esc(name)+'</span><strong>'+esc(value)+'</strong><small>'+esc(note)+'</small></div>').join('');
+    table.innerHTML='<summary>Consultar valores de la serie ('+points.length+')</summary><div class="table-scroll" role="region" aria-label="Observaciones de la serie" tabindex="0"><table class="data-table"><caption>'+esc(item.title)+' · '+esc(unit)+'</caption><thead><tr><th scope="col">Período</th><th scope="col">Valor</th></tr></thead><tbody>'+points.slice().reverse().map(x=>'<tr><th scope="row">'+esc(x.period)+'</th><td class="num">'+esc(display(x.value))+'</td></tr>').join('')+'</tbody></table></div>';
+    $('series-summary').textContent=points.length?(item.snapshot?'Instantánea de referencia. No implica una serie continua.':'Observaciones disponibles; los intervalos sin datos no se imputan.'):'Sin observaciones disponibles.';
+
+    if (!window.Chart) { $('series-summary').textContent+=' Gráfico no disponible; consulta la tabla o descarga CSV.'; return; }
+
     const ctx=$('statistics-chart');
     if(chart) chart.destroy();
-    chart=new Chart(ctx,{type:'line',data:{labels:points.map(x=>x.period),datasets:[{label:item.title,data:points.map(x=>Number(x.value)),borderColor:'#0B2545',backgroundColor:context=>{const c=context.chart;if(!c.chartArea)return 'rgba(11,37,69,.08)';const g=c.ctx.createLinearGradient(0,c.chartArea.top,0,c.chartArea.bottom);g.addColorStop(0,'rgba(11,37,69,.08)');g.addColorStop(1,'rgba(11,37,69,0)');return g;},borderWidth:2.5,pointRadius:0,pointHoverRadius:4,pointHoverBorderColor:'#fff',pointHoverBorderWidth:2,tension:.18,fill:true}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#0F172A',bodyColor:'#0B2545',borderColor:'#CBD5E1',borderWidth:1,bodyFont:{family:'IBM Plex Mono'},callbacks:{label:(c)=>`${fmtNum(c.raw,1)} ${item.unit||''}`}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#475569'},grid:{display:false}},y:{title:{display:true,text:item.unit||'Valor'},beginAtZero:false,ticks:{color:'#475569'},border:{display:false,dash:[3,4]},grid:{color:'#E2E8F0',tickBorderDash:[3,4]}}}}});
+    chart=new Chart(ctx,{type:'line',data:{labels:points.map(x=>x.period),datasets:[{label:item.title,data:points.map(x=>Number(x.value)),borderColor:'#0B2545',backgroundColor:context=>{const c=context.chart;if(!c.chartArea)return 'rgba(11,37,69,.08)';const g=c.ctx.createLinearGradient(0,c.chartArea.top,0,c.chartArea.bottom);g.addColorStop(0,'rgba(11,37,69,.08)');g.addColorStop(1,'rgba(11,37,69,0)');return g;},borderWidth:2.5,pointRadius:points.length<=12?3:0,pointHoverRadius:5,pointHoverBorderColor:'#fff',pointHoverBorderWidth:2,tension:0,fill:true}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#0F172A',bodyColor:'#0B2545',borderColor:'#CBD5E1',borderWidth:1,bodyFont:{family:'IBM Plex Mono'},callbacks:{label:(c)=>`${fmtNum(c.raw,1)} ${item.unit||''}`}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#475569'},grid:{display:false}},y:{title:{display:true,text:item.unit||'Valor'},beginAtZero:false,ticks:{color:'#475569'},border:{display:false,dash:[3,4]},grid:{color:'#E2E8F0',tickBorderDash:[3,4]}}}}});
   }
   function downloadSelectedSeries(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;

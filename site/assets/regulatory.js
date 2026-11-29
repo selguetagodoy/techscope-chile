@@ -48,6 +48,17 @@
       const element = $(id); if (element && params.has(id)) element.value = params.get(id);
     }
   };
+  const filters = document.querySelector('.reg-filters');
+  if(filters){
+    const ids=[...filters.querySelectorAll('input,select')];
+    const reset=document.createElement('button');reset.type='button';reset.className='quiet-button reg-reset';reset.textContent='Limpiar filtros';
+    reset.addEventListener('click',()=>{ids.forEach(el=>{el.value=''});persistFilters();ids[0]?.dispatchEvent(new Event('change'));});
+    filters.append(reset);
+  }
+  document.querySelectorAll('.regulatory-table').forEach(table=>{
+    const wrap=table.closest('.table-scroll');if(wrap){wrap.setAttribute('tabindex','0');wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Tabla regulatoria desplazable');}
+    table.querySelectorAll('thead th').forEach(th=>th.scope='col');
+  });
   const matches = (row, fields, query) => !query || normalize(fields.map(k => row[k] || "").join(" ")).includes(query);
   const link = (url, label) => url ? '<a href="' + escapeHTML(url) + '" target="_blank" rel="noopener noreferrer">' + escapeHTML(label) + ' ↗</a>' : "No disponible";
   const wire = (ids, render) => ids.filter(id => $(id)).forEach(id => {
