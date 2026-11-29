@@ -16,7 +16,9 @@ def date_label(r):
 
 def card(r):
     badge='<p class="editorial-badge">Destacado editorial</p>' if r.get("editorial_status")=="reviewed" else ""
-    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="registro/{slug(r)}/">{e(r.get("title"))}</a>{badge}</article>'
+    href=r.get("url") if r.get("regulatory_item") else f"registro/{slug(r)}/"
+    external=' target="_blank" rel="noopener noreferrer"' if r.get("regulatory_item") else ""
+    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="{e(href)}"{external}>{e(r.get("title"))}</a>{badge}</article>'
 
 def replace_block(text,id,content):
     pattern=rf'(<div id="{id}"[^>]*>).*?(</div>\s*<!-- static:{id} -->)'

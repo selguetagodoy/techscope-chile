@@ -8,6 +8,36 @@ from zoneinfo import ZoneInfo
 def build_operational(records):
     curated=read_json(DATA/"curated/plazos.json",[])
     deadlines={r["id"]:r for r in curated}
+    framework=read_json(DATA/"curated/regulatory_framework.json",[])
+    for item in framework:
+        event=item.get("calendar_event")
+        if not isinstance(event,dict) and item.get("deadline") and (item.get("deadline_basis") or item.get("deadline_note")):
+            event={
+                "id":"deadline-"+normalized(item.get("id","")).replace(" ","-"),
+                "date":item.get("deadline"),
+                "title":item.get("title"),
+                "kind":"Cierre de consulta (calculado)" if item.get("deadline_basis")=="calculated" else "Plazo regulatorio",
+                "date_basis":item.get("deadline_basis") or "explicit",
+                "evidence":item.get("deadline_note") or item.get("summary"),
+                "url":item.get("url"),
+                "related_instruments":item.get("related_instruments") or [item.get("id")],
+            }
+        if not isinstance(event,dict) or not event.get("date"):
+            continue
+        try:day=date.fromisoformat(str(event["date"])[:10]).isoformat()
+        except ValueError:continue
+        event_id=event.get("id") or ("reg-"+normalized(item.get("id","" )).replace(" ","-"))
+        deadlines[event_id]={
+            "id":event_id,"organization":item.get("authority"),
+            "title":event.get("title") or item.get("title"),
+            "kind":event.get("kind") or item.get("kind"),
+            "closing_date":day,"date_basis":event.get("date_basis","explicit"),
+            "url":event.get("url") or item.get("url"),
+            "evidence":event.get("evidence") or item.get("summary"),
+            "sector":item.get("sector"),
+            "status":event.get("status"),
+            "related_instruments":event.get("related_instruments") or [item.get("id")],
+        }
     for r in records:
         if r.get("record_type")!="consulta" or not r.get("event_date"):continue
         try:day=date.fromisoformat(str(r["event_date"])[:10]).isoformat()

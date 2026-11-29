@@ -5,7 +5,9 @@
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
     "frequency_hours": 24,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "senado-tramitacion",
@@ -13,7 +15,9 @@
     "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "diario-oficial",
@@ -21,7 +25,9 @@
     "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "bcn-leychile",
@@ -29,15 +35,19 @@
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma={law_id}",
     "frequency_hours": 24,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "anci-news",
     "name": "Agencia Nacional de Ciberseguridad · noticias",
-    "url": "https://anci.gob.cl/noticias/",
+    "url": "https://anci.gob.cl/api/v1/news/",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "subtel-rss",
@@ -45,7 +55,9 @@
     "url": "https://www.subtel.gob.cl/feed/",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "subtel-consultations",
@@ -53,7 +65,9 @@
     "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "fne-rss",
@@ -61,7 +75,9 @@
     "url": "https://www.fne.gob.cl/feed/",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "pisapapeles-rss",
@@ -69,7 +85,9 @@
     "url": "https://pisapapeles.net/feed/",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "camara-agenda",
@@ -77,7 +95,9 @@
     "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
     "frequency_hours": 3,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "chilecompra-licitaciones",
@@ -85,7 +105,9 @@
     "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
     "frequency_hours": 24,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "subtel-internet-statistics",
@@ -93,7 +115,9 @@
     "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
     "frequency_hours": 168,
     "priority": "A",
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "censo-2024-internet",
@@ -101,7 +125,9 @@
     "url": "https://censo2024.ine.gob.cl/wp-content/uploads/2025/05/H1_Servicios-basicos-hogar-y-tenencia-vivienda.xlsx",
     "frequency_hours": 720,
     "priority": "A",
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "world-bank-digital-indicators",
@@ -109,7 +135,9 @@
     "url": "https://api.worldbank.org/v2/country/CHL/indicator",
     "frequency_hours": 168,
     "priority": "A",
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "mop-dpa",
@@ -117,7 +145,9 @@
     "url": "https://geoide.minvu.cl/server/rest/services/Hosted/DS19/FeatureServer/3",
     "frequency_hours": 168,
     "priority": "A",
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "minciencia-news",
@@ -125,7 +155,9 @@
     "url": "https://minctci.gob.cl/noticias/",
     "frequency_hours": 6,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "subtel-traffic",
@@ -133,7 +165,9 @@
     "url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
     "frequency_hours": 168,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   },
   {
     "id": "anci-normativa",
@@ -141,7 +175,13 @@
     "url": "https://anci.gob.cl/normativa/",
     "frequency_hours": 24,
     "priority": null,
-    "enabled": true
+    "enabled": false,
+    "disabled_reason": "El índice HTML de normativa respondió HTTP 403 al conector. Se conserva el último snapshot y se usa la API oficial ANCI para noticias, junto con BCN LeyChile y Diario Oficial para textos normativos.",
+    "alternative_sources": [
+      "anci-news",
+      "bcn-leychile",
+      "diario-oficial"
+    ]
   },
   {
     "id": "bcch-online",
@@ -149,6 +189,8 @@
     "url": "https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_ESTADIST_EXPERIM/MN_EXPERIM01/EST_EXP_008/",
     "frequency_hours": 168,
     "priority": null,
-    "enabled": true
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

@@ -21,7 +21,7 @@ def series_card(i):
     return f'<article class="sector-series"><h3>{e(i["title"])}</h3><strong>{e(num(values[-1]))}</strong><p>{e(i.get("unit"))} · {e(obs[-1]["period"])}</p><svg viewBox="0 0 300 65" role="img" aria-label="Serie histórica de {e(i["title"])}"><polyline points="{points}" fill="none" stroke="#0B2545" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><p class="data-note">{e(obs[0]["period"])} – {e(obs[-1]["period"])} · <a href="{e(i.get("source_url"))}">{e(i.get("source"))}</a></p><details><summary>Ver serie completa</summary><div class="sector-series-table"><table class="data-table"><thead><tr><th>Período</th><th>Valor</th></tr></thead><tbody>{rows}</tbody></table></div></details></article>'
 def build_sectors(records,stats):
     base=BASE; urls=[]
-    header='<header class="sector-header"><a class="sector-logo" href="../">TECHSCOPE CHILE</a><a href="../radar/">Radar</a><a href="../datos/">Datos y territorio</a><a href="../reportes/">Reportes</a></header>'
+    header='<header class="sector-header"><a class="sector-logo" href="../">TECHSCOPE CHILE</a><a href="../biblioteca/">Biblioteca normativa</a><a href="../obligaciones/">Obligaciones</a><a href="../oiv/">Registro OIV</a><a href="../calendario/">Calendario</a><a href="../radar/">Radar</a><a href="../datos/">Datos y territorio</a><a href="../reportes/">Reportes</a></header>'
     nav='<nav class="sector-nav" aria-label="Observatorios sectoriales">'+''.join(f'<a href="../{key}/">{e(name)}</a>' for key,name,*_ in SECTORS)+'</nav>'
     for key,name,desc,terms,prefixes,sources in SECTORS:
         relevant=[r for r in records if r.get("source_id")!="pisapapeles-rss" and (r.get("regulatory_sector")==key or any(t in normalized(r.get("title")) for t in terms))]

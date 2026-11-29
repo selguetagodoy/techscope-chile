@@ -237,11 +237,12 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
 def build_site():
     """Copy validated datasets and non-secret source metadata into the static site."""
     config = read_json(ROOT / "config/sources.json", {"sources": []})
+    timezone_name = config.get("timezone", "America/Santiago")
     taxonomy = read_json(ROOT / "config/taxonomy.json", {"categories": [], "industry_presets": []})
     research = read_json(ROOT / "config/research_sources.json", {"sources": []})
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
-    public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled")} for s in config.get("sources", [])]
+    public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled", "disabled_reason", "alternative_sources")} for s in config.get("sources", [])]
     records, pending = partition(records, read_json(DATA / "editorial_approvals.json", {}))
     atomic_json(DATA / "pending.json", pending)
     from .static_pages import slug
@@ -342,6 +343,30 @@ def build_site():
     week_start = now - timedelta(days=7)
     weekly_items = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (published := publication_time(r)) and week_start < published <= now]
     weekly_items.sort(key=lambda r: publication_time(r), reverse=True)
+    local_week_start = week_start.astimezone(ZoneInfo(timezone_name)).date()
+    local_week_end = now.astimezone(ZoneInfo(timezone_name)).date()
+    for item in read_json(DATA / "curated/regulatory_framework.json", []):
+        basis = str(item.get("source_date_basis") or "").casefold()
+        published = item.get("publication_date")
+        if not published or not basis.startswith("publicación en diario oficial"):
+            continue
+        try:
+            publish_day = datetime.fromisoformat(str(published)[:10]).date()
+        except ValueError:
+            continue
+        if local_week_start <= publish_day <= local_week_end:
+            weekly_items.append({
+                "id": "regulatory-" + str(item.get("id") or published),
+                "title": (item.get("id") or item.get("instrument_number") or "Instrumento regulatorio") + " · " + (item.get("title") or ""),
+                "summary": item.get("summary"),
+                "url": item.get("url"),
+                "organization": item.get("authority"),
+                "published_at": published,
+                "record_type": "norma",
+                "source_id": "bcn-leychile",
+                "regulatory_item": True,
+            })
+    weekly_items.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
     status_rows = {row.get("id"): row for row in status.get("sources", [])}
     coverage_errors = []
     for source in config.get("sources", []):
@@ -360,7 +385,7 @@ def build_site():
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
         "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
         "message": message,
-        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status")} for r in weekly_items[:8]],
+        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "source_id", "regulatory_item")} for r in weekly_items[:8]],
     })
     if not (SITE / "reportes/index.json").exists():
         atomic_json(SITE / "reportes/index.json", [])
@@ -372,5 +397,7 @@ def build_site():
     build_pages(records, weekly_items, status, stats_doc)
     from .sectors import build_sectors
     build_sectors(records, stats_doc)
+    from .regulatory import build_regulatory
+    build_regulatory()
     return SITE
 

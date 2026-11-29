@@ -37,6 +37,29 @@ def _record_time(record: dict):
     return parse_instant(record.get("last_change_at") or record.get("first_seen_at"))
 
 
+def _regulatory_in_window(items: list[dict], start: datetime, end: datetime, timezone_name: str):
+    zone = ZoneInfo(timezone_name)
+    first_day = start.astimezone(zone).date()
+    end_local = end.astimezone(zone)
+    last_day = end_local.date()
+    if (end_local.hour, end_local.minute, end_local.second, end_local.microsecond) == (0, 0, 0, 0):
+        from datetime import timedelta
+        last_day -= timedelta(days=1)
+    selected = []
+    for item in items:
+        basis = str(item.get("source_date_basis") or "").casefold()
+        published = item.get("publication_date")
+        if not published or not basis.startswith("publicación en diario oficial"):
+            continue
+        try:
+            day = datetime.strptime(str(published)[:10], "%Y-%m-%d").date()
+        except ValueError:
+            continue
+        if first_day <= day <= last_day:
+            selected.append(item)
+    return sorted(selected, key=lambda row: (str(row.get("publication_date") or ""), str(row.get("id") or "")))
+
+
 def _coverage(status_doc: dict, sources_config: dict, now: datetime):
     rows = {r.get("id"): r for r in status_doc.get("sources", [])}
     errors = []
@@ -73,6 +96,9 @@ def generate(kind: str = "daily"):
     records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))
     changed = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (t := publication_time(r)) and start < t <= end]
     changed.sort(key=publication_time)
+    regulatory_items = _regulatory_in_window(
+        read_json(DATA / "curated/regulatory_framework.json", []), start, end, timezone_name
+    )
     coverage_errors = _coverage(status, source_cfg, now)
     local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     local_end = end.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
@@ -94,13 +120,13 @@ def generate(kind: str = "daily"):
         md += ["**Fuentes con cobertura pendiente o error**", ""]
         md.extend(f"- {name}" for name in coverage_errors)
         md.append("")
-    if not changed:
+    if not changed and not regulatory_items:
         if coverage_errors:
-            md.append("No hay registros con validación documental y fecha de publicación confirmada en este período. La cobertura fue parcial.")
+            md.append("No hay registros validados con fecha de publicación confirmada en este período. La cobertura fue parcial.")
         else:
-            md.append("No hay registros con validación documental y fecha de publicación confirmada en este período.")
-    else:
-        md.append(f"Documentos validados en fuente institucional: **{len(changed)}**.")
+            md.append("No hay registros validados con fecha de publicación confirmada en este período.")
+    elif changed:
+        md.append(f"Documentos del radar validados en fuente institucional: **{len(changed)}**.")
         md.append("")
         for record in changed:
             date = record.get("published_at") or "Fecha de publicación no declarada"
@@ -110,6 +136,15 @@ def generate(kind: str = "daily"):
                 md.append(f"  {record['summary']}")
             if record.get("bulletin"):
                 md.append(f"  Boletín: {record['bulletin']}")
+            md.append("")
+    if regulatory_items:
+        md += ["## Instrumentos regulatorios publicados en el período", "",
+               f"Publicaciones en Diario Oficial verificadas: **{len(regulatory_items)}**.", ""]
+        for item in regulatory_items:
+            authority = item.get("authority") or "Organismo no identificado"
+            number = item.get("instrument_number") or item.get("id") or "Instrumento"
+            md.append(f"- **[{number} · {item.get('title')}]({item.get('url')})** — {authority} · publicado {item.get('publication_date')}.")
+            md.append(f"  {item.get('summary') or ''} Estado de referencia: {item.get('status') or 'por verificar'}.")
             md.append("")
     markdown = "\n".join(md).rstrip() + "\n"
     plain = markdown.replace("**", "").replace("# ", "").replace("[", "").replace("](", " — ").replace(")", "")
@@ -125,7 +160,10 @@ def generate(kind: str = "daily"):
         "coverage": coverage_label,
         "coverage_errors": coverage_errors,
         "record_ids": [r["id"] for r in changed],
-        "item_count": len(changed),
+        "regulatory_item_ids": [r.get("id") for r in regulatory_items],
+        "record_item_count": len(changed),
+        "regulatory_item_count": len(regulatory_items),
+        "item_count": len(changed) + len(regulatory_items),
         "markdown_url": str(md_path.relative_to(SITE)).replace("\\", "/"),
         "text_url": str(txt_path.relative_to(SITE)).replace("\\", "/"),
         "html_url": str(html_path.relative_to(SITE)).replace("\\", "/"),
@@ -141,25 +179,58 @@ def generate(kind: str = "daily"):
     html_body = "\n".join(f"<p>{html_line(line)}</p>" for line in md if line.strip())
     atomic_text(html_path, f"<!doctype html><html lang=\"es\"><meta charset=\"utf-8\"><title>{html.escape(titles[kind])}</title><main><h1>{html.escape(titles[kind])}</h1>{html_body}</main></html>\n")
     csv_buffer = io.StringIO(newline="")
-    fields = ("id", "published_at", "record_type", "title", "organization", "bulletin", "status", "summary", "url")
+    fields = ("source_class", "id", "published_at", "record_type", "title", "organization", "bulletin", "status", "summary", "related_instruments", "date_basis", "url")
     writer = csv.DictWriter(csv_buffer, fieldnames=fields, extrasaction="ignore")
     writer.writeheader()
     def csv_safe(value):
         text = "" if value is None else str(value)
         return "'" + text if text.lstrip().startswith(("=", "+", "-", "@")) else text
-    writer.writerows({key: csv_safe(record.get(key)) for key in fields} for record in changed)
+    csv_rows = [
+        {"source_class": "Radar", **record}
+        for record in changed
+    ]
+    csv_rows.extend({
+        "source_class": "Marco regulatorio",
+        "id": item.get("id"),
+        "published_at": item.get("publication_date"),
+        "record_type": item.get("instrument_type") or item.get("kind"),
+        "title": item.get("title"),
+        "organization": item.get("authority"),
+        "status": item.get("status"),
+        "summary": item.get("summary"),
+        "related_instruments": " | ".join(item.get("related_instruments", [])),
+        "date_basis": item.get("source_date_basis"),
+        "url": item.get("url"),
+    } for item in regulatory_items)
+    writer.writerows({key: csv_safe(record.get(key)) for key in fields} for record in csv_rows)
     atomic_text(csv_path, "\ufeff" + csv_buffer.getvalue())
     atomic_json(root / f"{report_id}.json", summary)
     if kind == "weekly":
         weekly_items = sorted(changed, key=lambda r: (r.get("last_change_at") or r.get("published_at") or "", r.get("title", "")), reverse=True)
+        for item in regulatory_items:
+            weekly_items.append({
+                "id": "regulatory-" + str(item.get("id") or item.get("publication_date")),
+                "title": (item.get("id") or item.get("instrument_number") or "Instrumento regulatorio") + " · " + (item.get("title") or ""),
+                "summary": item.get("summary"),
+                "url": item.get("url"),
+                "organization": item.get("authority"),
+                "published_at": item.get("publication_date"),
+                "record_type": "norma",
+                "source_id": "bcn-leychile",
+                "regulatory_item": True,
+            })
+        weekly_items.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
         atomic_json(SITE / "data/weekly.json", {
             "generated_at": iso(now),
             "period_start": iso(start),
             "period_end": iso(end),
             "coverage": coverage_label,
             "coverage_errors": coverage_errors,
-            "item_count": len(changed),
-            "message": "No se detectaron novedades durante los últimos siete días." if not changed and not coverage_errors else ("No hay novedades registradas; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not changed else "Novedades registradas durante los últimos siete días."),
+            "record_item_count": len(changed),
+            "regulatory_item_count": len(regulatory_items),
+            "regulatory_item_ids": [r.get("id") for r in regulatory_items],
+            "item_count": len(changed) + len(regulatory_items),
+            "message": "No se detectaron novedades durante los últimos siete días." if not changed and not regulatory_items and not coverage_errors else ("No hay novedades registradas; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not changed and not regulatory_items else "Novedades registradas durante los últimos siete días."),
             "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at")} for r in weekly_items[:8]],
         })
     index = read_json(SITE / "reportes/index.json", [])

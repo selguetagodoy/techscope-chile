@@ -15,6 +15,7 @@
   const labelType = (v) => ({ norma:'Norma', proyecto:'Proyecto legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
   let records = [], sources = [], sourceCatalog = [], taxonomy = { categories:[], industry_presets:[] }, status = {};
   let statistics = { indicators:[], territories:{regions:[],communes:[]} }, purchases = [], events = [];
+  let regulatoryLibrary={items:[]}, cyberObligations={items:[]}, oivRegistry={items:[]}, regulatoryCalendar={items:[]};
   let radarPage=1; const PAGE_SIZE=25;
   let selectedCategory = '', selectedIndustry = '', chart = null, map = null, mapLayer = null;
 
@@ -126,9 +127,26 @@
   }
   function renderGlobalSearch(){
     const q=searchTerm(), target=$('global-results');if(!target)return;
-    if(!q){target.innerHTML='<p class="empty-state">Escribe una palabra o materia para buscar documentos, series y compras.</p>';return;}
-    const matches=(items,fields)=>items.filter(r=>normalize(fields.map(f=>r[f]||'').join(' ')).includes(q));
-    const groups=[['Radar documental',matches(records,['title','summary','organization','bulletin']).map(r=>[r.title,r.detail_url||r.url])],['Series estadísticas',matches(statistics.indicators||[],['title','source']).map(r=>[r.title,'datos/'])],['Compras públicas',matches(purchases,['title','organization','procurement_code']).map(r=>[r.title,r.url])],['Agenda',matches(events,['title','organization']).map(r=>[r.title,r.url])]];
+    if(!q){target.innerHTML='<p class="empty-state">Escribe una ley, resolución, obligación, entidad, materia o palabra clave.</p>';return;}
+    const matches=(items,fields)=>items.filter(r=>normalize(fields.map(f=>Array.isArray(r[f])?r[f].join(' '):(r[f]||'')).join(' ')).includes(q));
+    const queryId=q.replace(/^ley\s*/,'').replace(/[^a-z0-9]/g,'');
+    const regRows=matches(regulatoryLibrary.items||[],['id','instrument_id','instrument_number','title','authority','sector','status','summary','subjects','related_instruments']).sort((a,b)=>{
+      const score=x=>{const ids=[x.instrument_number,x.id].map(value=>normalize(value||'').replace(/[^a-z0-9]/g,''));return ids.some(value=>value===queryId||value.replace(/^ley/,'')===queryId)?2:normalize(x.title||'').includes(q)?1:0;};
+      return score(b)-score(a)||String(b.publication_date||'').localeCompare(String(a.publication_date||''));
+    }).map(r=>[r.instrument_number+' · '+r.title,'biblioteca/?reg-query='+encodeURIComponent(q)]);
+    const obligationRows=matches(cyberObligations.items||[],['obligation','subjects','subject_group','legal_basis','deadline','authority','status','detail','trigger']).map(r=>[r.obligation+' · '+r.legal_basis,'obligaciones/?reg-query='+encodeURIComponent(q)]);
+    const oivRows=matches(oivRegistry.items||[],['name','sector','resolution','status']).slice(0,100).map(r=>[r.name+' · '+r.sector+' · '+r.resolution,'oiv/?reg-query='+encodeURIComponent(q)]);
+    const calendarRows=matches(regulatoryCalendar.items||[],['title','organization','kind','sector','evidence','related_instruments']).map(r=>[r.title+' · '+r.date,'calendario/?reg-query='+encodeURIComponent(q)]);
+    const groups=[
+      ['Biblioteca normativa',regRows],
+      ['Obligaciones de ciberseguridad',obligationRows],
+      ['Operadores de importancia vital',oivRows],
+      ['Calendario regulatorio',calendarRows],
+      ['Radar documental',matches(records,['title','summary','organization','bulletin']).map(r=>[r.title,r.detail_url||r.url])],
+      ['Series estadísticas',matches(statistics.indicators||[],['title','source']).map(r=>[r.title,'datos/'])],
+      ['Compras públicas',matches(purchases,['title','organization','procurement_code']).map(r=>[r.title,r.url])],
+      ['Agenda',matches(events,['title','organization']).map(r=>[r.title,r.url])]
+    ];
     target.innerHTML=groups.map(([label,rows])=>'<section class="search-group"><h3>'+label+' · '+rows.length+'</h3>'+(rows.length?rows.slice(0,25).map(([title,url])=>'<p><a href="'+esc(url)+'">'+esc(title)+'</a></p>').join(''):'<p>Sin coincidencias en la información disponible.</p>')+'</section>').join('');
   }
   function renderChips(){
@@ -215,6 +233,12 @@
       const last=s.last_success_at?'Última consulta exitosa: '+fmtDate(s.last_success_at):'Sin consulta automática exitosa';
       const version=snapshot?' · Instantánea '+(snapshot.as_of?fmtDate(snapshot.as_of):'con período de referencia declarado'):'';
       row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version)+'</small></span><span class="source-status">'+esc(label)+'</span>';
+      target.appendChild(row);
+    }
+    for (const source of sources.filter(item => item.enabled === false)) {
+      const row=document.createElement('div');row.className='source-row source-disabled';
+      const alternatives=(source.alternative_sources||[]).map(url=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">Alternativa oficial ↗</a>').join(' · ');
+      row.innerHTML='<span class="source-dot"></span><span>'+esc(source.name)+'<small>'+esc(source.disabled_reason||'Automatización suspendida')+(alternatives?' · '+alternatives:'')+'</small></span><span class="source-status">suspendida</span>';
       target.appendChild(row);
     }
   }
@@ -395,10 +419,10 @@
     if(matchingStats.length) $('indicator-select').value=matchingStats[0].id,drawChart(matchingStats[0].id);
   }
   async function init() {
-    const [r,s,t,st,reports,weekly,stats,geo,purchaseData,eventData,catalog,deadlines,pipeline] = await Promise.all([
-      getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]})
+    const [r,s,t,st,reports,weekly,stats,geo,purchaseData,eventData,catalog,deadlines,pipeline,regDocs,obligationData,oivData,calendarData] = await Promise.all([
+      getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),getJSON('data/regulatory-library.json',{items:[]}),getJSON('data/cyber-obligations.json',{items:[]}),getJSON('data/oiv-register.json',{items:[]}),getJSON('data/regulatory-calendar.json',{items:[]})
     ]);
-    records=r;sources=s;taxonomy=t;status=st;statistics=stats;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
+    records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
     setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});

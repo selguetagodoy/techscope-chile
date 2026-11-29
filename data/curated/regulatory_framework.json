@@ -9,9 +9,26 @@
     "scope": "Prestadores de servicios esenciales y operadores de importancia vital",
     "summary": "Define obligaciones de seguridad, reporte de incidentes, fiscalización y régimen sancionatorio.",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
-    "date": null,
+    "date": "2024-04-08",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2024-04-08",
+    "instrument_number": "21.663",
+    "instrument_type": "Ley",
+    "effective_date": "2025-01-01",
+    "source_date_basis": "Publicación en Diario Oficial",
+    "related_instruments": [
+      "DS 285/2024",
+      "DS 295/2024",
+      "Res. 87/2025",
+      "Res. 187/2026",
+      "IG 3/2025"
+    ],
+    "subjects": [
+      "Prestadores de servicios esenciales y operadores de importancia vital"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ciberseguridad",
@@ -20,12 +37,26 @@
     "title": "Alerta temprana de incidentes",
     "authority": "ANCI / CSIRT Nacional",
     "status": "Obligación legal",
-    "scope": "Sujetos obligados; incidentes con impacto significativo",
-    "summary": "Alerta temprana en un máximo de tres horas desde que se toma conocimiento del incidente; actualización dentro de 72 horas, conforme a las reglas y excepciones aplicables.",
+    "scope": "Instituciones públicas y privadas del artículo 4; deberes específicos adicionales para OIV",
+    "summary": "Para incidentes con posible efecto significativo: alerta temprana dentro de 3 horas; segundo reporte dentro de 72 horas, o 24 horas si un OIV ve afectada la prestación de su servicio esencial; informe final dentro de 15 días corridos desde la alerta si el incidente está gestionado. Si sigue en curso, se envían informes parciales cada 15 días y el informe final dentro de 15 días desde su gestión. El plan de acción, solo para OIV, debe adoptarse e informarse dentro de un máximo de 7 días corridos desde que se conoce el incidente.",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
+    "related_instruments": [
+      "DS 295/2024"
+    ],
+    "source_date_basis": "Texto legal vigente; ver artículo 9 y DS 295/2024",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "Art. 9 · Ley 21.663",
+    "instrument_type": "Obligación",
+    "subjects": [
+      "Instituciones públicas y privadas del artículo 4; deberes específicos adicionales para OIV"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ciberseguridad",
@@ -36,10 +67,26 @@
     "status": "Reglamento publicado",
     "scope": "Sujetos obligados",
     "summary": "Regula el procedimiento de reporte de incidentes de la Ley 21.663.",
-    "url": "https://anci.gob.cl/normativa/decretos/",
-    "date": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1211466",
+    "date": "2025-03-01",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2025-03-01",
+    "instrument_number": "295/2024",
+    "instrument_type": "Decreto Supremo / Reglamento",
+    "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1211466",
+    "related_urls": [
+      "https://anci.gob.cl/normativa/decretos/"
+    ],
+    "related_instruments": [
+      "Ley 21.663"
+    ],
+    "source_date_basis": "Publicación en Diario Oficial",
+    "effective_date": null,
+    "subjects": [
+      "Sujetos obligados"
+    ],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ciberseguridad",
@@ -50,10 +97,28 @@
     "status": "Reglamento publicado",
     "scope": "Entidades comprendidas en el procedimiento OIV",
     "summary": "Establece procedimiento de calificación.",
-    "url": "https://anci.gob.cl/normativa/decretos/",
-    "date": null,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1211764",
+    "date": "2025-03-13",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2025-03-13",
+    "instrument_number": "285/2024",
+    "instrument_type": "Decreto Supremo / Reglamento",
+    "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1211764",
+    "related_urls": [
+      "https://anci.gob.cl/normativa/decretos/"
+    ],
+    "related_instruments": [
+      "Ley 21.663",
+      "Res. 87/2025",
+      "Res. 187/2026"
+    ],
+    "source_date_basis": "Publicación en Diario Oficial",
+    "effective_date": null,
+    "subjects": [
+      "Entidades comprendidas en el procedimiento OIV"
+    ],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ciberseguridad",
@@ -67,7 +132,26 @@
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf",
     "date": "2026-07-24",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "instrument_number": "187/2026",
+    "instrument_type": "Resolución Exenta",
+    "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1226358",
+    "related_urls": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/07/24/44507/01/2842835.pdf",
+      "https://anci.gob.cl/noticias/anci-finaliza-el-primer-proceso-de-calificacion-de-operadores-de-importancia-vital/"
+    ],
+    "related_instruments": [
+      "Ley 21.663",
+      "DS 285/2024",
+      "Res. 87/2025"
+    ],
+    "source_date_basis": "Publicación en Diario Oficial",
+    "publication_date": "2026-07-24",
+    "effective_date": null,
+    "subjects": [
+      "Operadores incluidos en la nómina"
+    ],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ciberseguridad",
@@ -81,6 +165,53 @@
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/26/44333-B/01/2747331.pdf",
     "date": "2025-12-26",
     "deadline": null,
+    "verified_on": "2026-11-28",
+    "instrument_number": "3/2025",
+    "instrument_type": "Instrucción General",
+    "related_instruments": [
+      "Ley 21.663",
+      "Res. 87/2025",
+      "Res. 187/2026"
+    ],
+    "source_date_basis": "Publicación en Diario Oficial",
+    "publication_date": "2025-12-26",
+    "effective_date": null,
+    "subjects": [
+      "Operadores de importancia vital conforme al artículo 8 i)"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
+  },
+  {
+    "sector": "ciberseguridad",
+    "kind": "Implementación",
+    "id": "Res. 87/2025",
+    "instrument_number": "87/2025",
+    "instrument_type": "Resolución Exenta",
+    "title": "Nómina OIV · primera etapa",
+    "authority": "ANCI",
+    "status": "Calificación final publicada; consultar la resolución para modificaciones o recursos",
+    "scope": "Operadores incluidos en la nómina de primera etapa",
+    "summary": "Aprueba la nómina final de operadores de importancia vital correspondiente a la primera etapa del primer proceso de calificación.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/12/17/44326-B/01/2743431.pdf",
+    "source_url": "https://www.bcn.cl/leychile/navegar?idNorma=1219600",
+    "related_urls": [
+      "https://anci.gob.cl/noticias/anci-presenta-nomina-de-oiv-correspondiente-al-primer-procedimiento-de-calificacion/"
+    ],
+    "date": "2025-12-17",
+    "publication_date": "2025-12-17",
+    "effective_date": null,
+    "deadline": null,
+    "subjects": [
+      "Operadores incluidos en la nómina"
+    ],
+    "related_instruments": [
+      "Ley 21.663",
+      "DS 285/2024",
+      "Res. 187/2026"
+    ],
+    "source_date_basis": "Publicación en Diario Oficial",
+    "validation_status": "Resolución final oficial; cada registro conserva página y número de fila.",
     "verified_on": "2026-11-28"
   },
   {
@@ -89,13 +220,30 @@
     "id": "MFA · 2026",
     "title": "Estándar obligatorio de autenticación multifactor",
     "authority": "ANCI",
-    "status": "Propuesta en consulta; no norma definitiva",
+    "status": "Propuesta en consulta; no es obligación vigente",
     "scope": "Sujetos definidos en la propuesta",
     "summary": "Consulta anunciada desde el 19 de noviembre por 30 días corridos. Verificar cierre exacto en fuente.",
     "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
     "date": "2026-11-19",
     "deadline": "2026-12-19",
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2026-11-19",
+    "instrument_number": "Consulta pública MFA 2026",
+    "instrument_type": "Consulta pública / propuesta",
+    "source_url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "related_urls": [
+      "https://anci.gob.cl/documents/5200/Estandar_1_20261105.pdf",
+      "https://portal.anci.gob.cl/"
+    ],
+    "deadline_basis": "calculated",
+    "deadline_note": "La ANCI indicó una consulta de 30 días corridos desde el 19-11-2026. El cierre del 19-12-2026 es calculado y debe confirmarse en el Portal ANCI.",
+    "source_date_basis": "Fecha de inicio declarada por ANCI",
+    "effective_date": null,
+    "subjects": [
+      "Sujetos definidos en la propuesta"
+    ],
+    "related_instruments": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ia-datos",
@@ -107,9 +255,35 @@
     "scope": "Responsables y encargados de tratamiento, según ley",
     "summary": "Nuevo régimen de derechos, obligaciones y fiscalización; consultar texto consolidado.",
     "url": "https://www.bcn.cl/leychile/navegar?i=1209272",
-    "date": null,
+    "date": "2024-12-13",
     "deadline": "2027-10-15",
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2024-12-13",
+    "instrument_number": "21.719",
+    "instrument_type": "Ley",
+    "effective_date": "2027-10-15",
+    "source_date_basis": "Publicación en Diario Oficial; fecha de vigencia fijada por Ley 21.855",
+    "related_instruments": [
+      "Ley 21.855"
+    ],
+    "calendar_event": {
+      "id": "proteccion-datos-vigencia-2027",
+      "date": "2027-10-15",
+      "title": "Entrada en vigencia del nuevo régimen de protección de datos personales",
+      "kind": "Entrada en vigencia",
+      "date_basis": "explicit",
+      "evidence": "La Ley 21.855 fija expresamente el 15 de octubre de 2027 como nueva fecha de entrada en vigencia de la Ley 21.719.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+      "related_instruments": [
+        "Ley 21.719",
+        "Ley 21.855"
+      ]
+    },
+    "subjects": [
+      "Responsables y encargados de tratamiento, según ley"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ia-datos",
@@ -123,7 +297,20 @@
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "date": "2026-11-23",
     "deadline": "2027-10-15",
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2026-11-23",
+    "instrument_number": "21.855",
+    "instrument_type": "Ley modificatoria",
+    "effective_date": "2027-10-15",
+    "source_date_basis": "Publicación en Diario Oficial",
+    "related_instruments": [
+      "Ley 21.719"
+    ],
+    "subjects": [
+      "Instalación de la Agencia y sujetos del régimen de datos"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ia-datos",
@@ -137,7 +324,34 @@
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "date": "2026-11-23",
     "deadline": "2026-12-03",
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2026-11-23",
+    "instrument_number": "Art. 2 / Ley 21.855",
+    "instrument_type": "Plazo transitorio",
+    "source_date_basis": "Fecha de publicación de la ley; plazo de 10 días calculado y pendiente de verificación de cumplimiento",
+    "related_instruments": [
+      "Ley 21.719",
+      "Ley 21.855"
+    ],
+    "calendar_event": {
+      "id": "primera-propuesta-consejeros-datos-2026",
+      "date": "2026-12-03",
+      "title": "Plazo legal para proponer al Senado la primera designación del Consejo de la Agencia de Protección de Datos",
+      "kind": "Plazo transitorio",
+      "date_basis": "calculated",
+      "evidence": "Ley 21.855, artículo segundo: propuesta dentro de los diez días siguientes a su publicación (23-11-2026). Fecha final calculada; el cumplimiento del hito debe verificarse por separado.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+      "related_instruments": [
+        "Ley 21.719",
+        "Ley 21.855"
+      ]
+    },
+    "effective_date": null,
+    "subjects": [
+      "Instalación institucional"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ia-datos",
@@ -151,7 +365,21 @@
     "url": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmID=17429",
     "date": "2026-11-10",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "instrument_number": "Boletines 16.821-19 y 15.869-19",
+    "instrument_type": "Proyecto de ley",
+    "date_label": "Último hito legislativo verificado",
+    "publication_date": null,
+    "related_instruments": [
+      "Política Nacional de IA"
+    ],
+    "source_date_basis": "Fecha del último hito legislativo verificado; no es fecha de publicación",
+    "effective_date": null,
+    "subjects": [
+      "Proveedores y usuarios según texto en tramitación"
+    ],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
     "sector": "ia-datos",
@@ -165,7 +393,18 @@
     "url": "https://minctci.gob.cl/politica-nacional-ctci",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "Política Nacional de IA",
+    "instrument_type": "Política pública",
+    "subjects": [
+      "Ecosistema público, privado y académico"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -179,7 +418,18 @@
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1165504",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "DS 6/2021",
+    "instrument_type": "Reglamento",
+    "subjects": [
+      "Proveedores y operadores de plataformas según ámbito normativo"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -193,7 +443,18 @@
     "url": "https://www.sii.cl/noticias/2025/300425noti02srm.htm",
     "date": "2025-04-30",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2025-04-30",
+    "effective_date": null,
+    "instrument_number": "Circular 38/2025",
+    "instrument_type": "Tributación",
+    "subjects": [
+      "Marketplaces y administradores de medios de pago, entre otros"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -207,7 +468,18 @@
     "url": "https://www.sii.cl/destacados/iva_digital/",
     "date": "2025-10-25",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2025-10-25",
+    "effective_date": null,
+    "instrument_number": "Implementación Ley 21.713",
+    "instrument_type": "Tributación",
+    "subjects": [
+      "Comercios y plataformas extranjeras comprendidas"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -221,7 +493,18 @@
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso142.pdf",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "Resolución 142/2025",
+    "instrument_type": "Tributación",
+    "subjects": [
+      "Vendedores remotos y operadores sujetos al régimen simplificado"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -235,7 +518,18 @@
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1187323",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "Ley 21.521",
+    "instrument_type": "Finanzas digitales",
+    "subjects": [
+      "Prestadores regulados de servicios financieros"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -249,7 +543,18 @@
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
     "date": "2026-06-01",
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": "2026-06-01",
+    "effective_date": null,
+    "instrument_number": "NCG 514",
+    "instrument_type": "Finanzas digitales",
+    "subjects": [
+      "Participantes del Sistema de Finanzas Abiertas"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   },
   {
     "sector": "economia-digital",
@@ -263,6 +568,17 @@
     "url": "https://www.subrei.gob.cl/acuerdos-comerciales/acuerdos-comerciales-vigentes/depa",
     "date": null,
     "deadline": null,
-    "verified_on": "2026-11-28"
+    "verified_on": "2026-11-28",
+    "publication_date": null,
+    "effective_date": null,
+    "instrument_number": "DEPA",
+    "instrument_type": "Comercio internacional",
+    "subjects": [
+      "Comercio digital transfronterizo"
+    ],
+    "related_instruments": [],
+    "related_urls": [],
+    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+    "source_date_basis": "Fecha documental declarada o sin fecha disponible; ver ficha y fuente oficial."
   }
 ]

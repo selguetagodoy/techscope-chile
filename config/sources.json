@@ -54,7 +54,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "frequency_hours": 3,
       "enabled": true,
-      "lookback_days": 4,
+      "lookback_days": 7,
       "terms": [
         "datos personales",
         "inteligencia artificial",
@@ -82,17 +82,26 @@
       "frequency_hours": 24,
       "enabled": true,
       "watch_law_ids": [
+        "1202434",
         "1209272",
-        "1230520"
+        "1230520",
+        "1211466",
+        "1211764",
+        "1219600",
+        "1226358",
+        "1219809"
       ]
     },
     {
       "id": "anci-news",
       "name": "Agencia Nacional de Ciberseguridad · noticias",
       "connector": "anci",
-      "url": "https://anci.gob.cl/noticias/",
+      "url": "https://anci.gob.cl/api/v1/news/",
       "frequency_hours": 3,
-      "enabled": true
+      "enabled": true,
+      "page_size": 100,
+      "max_pages": 5,
+      "api_docs_url": "https://anci.gob.cl/api/v1/docs/"
     },
     {
       "id": "subtel-rss",
@@ -267,9 +276,15 @@
       "connector": "anci_norms",
       "url": "https://anci.gob.cl/normativa/",
       "frequency_hours": 24,
-      "enabled": true,
+      "enabled": false,
       "record_types": [
         "norma"
+      ],
+      "disabled_reason": "El índice HTML de normativa respondió HTTP 403 al conector. Se conserva el último snapshot y se usa la API oficial ANCI para noticias, junto con BCN LeyChile y Diario Oficial para textos normativos.",
+      "alternative_sources": [
+        "anci-news",
+        "bcn-leychile",
+        "diario-oficial"
       ]
     },
     {

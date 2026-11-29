@@ -1,16 +1,15 @@
 {
-  "generated_at": "2026-11-29T01:32:24Z",
-  "period_start": "2026-11-22T01:32:24Z",
-  "period_end": "2026-11-29T01:32:24Z",
-  "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T02:44:33Z",
+  "period_start": "2026-11-22T02:44:33Z",
+  "period_end": "2026-11-29T02:44:33Z",
+  "coverage": "parcial · 4 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Senado · tramitación de proyectos",
     "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
-    "ChileCompra · licitaciones tecnológicas",
-    "ANCI · catálogo de normativa"
+    "ChileCompra · licitaciones tecnológicas"
   ],
-  "item_count": 5,
+  "item_count": 6,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -21,7 +20,10 @@
       "organization": "Diario Oficial de la República de Chile",
       "published_at": "2026-11-27T12:00:00Z",
       "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
+      "editorial_status": "source_validated",
+      "record_type": "norma",
+      "source_id": "diario-oficial",
+      "regulatory_item": null
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
@@ -31,7 +33,10 @@
       "organization": "Fiscalía Nacional Económica",
       "published_at": "2026-11-26T22:25:48Z",
       "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "fne-rss",
+      "regulatory_item": null
     },
     {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=49967",
@@ -41,7 +46,10 @@
       "organization": "Subsecretaría de Telecomunicaciones de Chile",
       "published_at": "2026-11-26T15:16:25Z",
       "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "subtel-rss",
+      "regulatory_item": null
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
@@ -51,7 +59,10 @@
       "organization": "Fiscalía Nacional Económica",
       "published_at": "2026-11-25T21:21:01Z",
       "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "fne-rss",
+      "regulatory_item": null
     },
     {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=49960",
@@ -61,7 +72,23 @@
       "organization": "Subsecretaría de Telecomunicaciones de Chile",
       "published_at": "2026-11-24T20:09:48Z",
       "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated"
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "subtel-rss",
+      "regulatory_item": null
+    },
+    {
+      "id": "regulatory-Ley 21.855",
+      "title": "Ley 21.855 · Modificación de la Ley 21.719",
+      "summary": "Posterga la vigencia al 15 de octubre de 2027; amplía el Consejo Directivo a cinco integrantes.",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+      "organization": "Congreso Nacional / Presidencia",
+      "published_at": "2026-11-23",
+      "last_change_at": null,
+      "editorial_status": null,
+      "record_type": "norma",
+      "source_id": "bcn-leychile",
+      "regulatory_item": true
     }
   ]
 }
