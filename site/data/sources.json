@@ -111,9 +111,9 @@
   },
   {
     "id": "chilecompra-licitaciones",
-    "name": "ChileCompra · licitaciones tecnológicas",
-    "url": "https://api.mercadopublico.cl/servicios/v1/publico/licitaciones.json",
-    "frequency_hours": 24,
+    "name": "ChileCompra · licitaciones tecnológicas (OCDS público)",
+    "url": "https://api.mercadopublico.cl/APISOCDS/OCDS/listaOCDSAgnoMes",
+    "frequency_hours": 6,
     "priority": null,
     "enabled": true,
     "disabled_reason": null,
