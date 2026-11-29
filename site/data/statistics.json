@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:06:35Z",
+  "generated_at": "2026-11-29T01:07:46Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -847,7 +847,7 @@
           "value": 4904397
         }
       ],
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     },
     {
       "id": "subtel-mobile-internet",
@@ -1658,7 +1658,7 @@
           "value": 22620235
         }
       ],
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     },
     {
       "id": "subtel-5g-connections",
@@ -1893,7 +1893,7 @@
           "value": 10818497
         }
       ],
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     },
     {
       "id": "IT.NET.USER.ZS",
@@ -2043,7 +2043,7 @@
       ],
       "period_start": "1990",
       "period_end": "2024",
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -2157,7 +2157,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -2383,7 +2383,7 @@
       ],
       "period_start": "1960",
       "period_end": "2024",
-      "captured_at": "2026-11-28T21:53:40-03:00"
+      "captured_at": "2026-11-28T22:07:00-03:00"
     }
   ],
   "territories": {
