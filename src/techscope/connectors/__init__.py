@@ -5,9 +5,10 @@ from . import (
 
 from . import camara_sessions, official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sea_e_seia, sec_protocols
 
-from . import senado_agenda, official_channels
+from . import senado_agenda, official_channels, cgr_dictamenes
 
 CONNECTORS = {
+    "cgr_dictamenes": cgr_dictamenes.fetch,
     "official_channels": official_channels.fetch,
     "senado_agenda": senado_agenda.fetch,
     "camara_sessions": camara_sessions.fetch,

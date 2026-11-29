@@ -54,7 +54,7 @@ def automatic_documentary(record):
     title=normalized(record.get("title"))
     from urllib.parse import urlparse
     host=(urlparse(record.get("url","")).hostname or "").lower()
-    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl"}
+    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl"}
     domain=allowed.get(source)
     if not domain or not (host==domain or host.endswith("."+domain)):return False
     terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai")

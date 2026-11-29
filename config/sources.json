@@ -1443,6 +1443,29 @@
         "conectividad",
         "internet"
       ]
+    },
+    {
+      "id": "cgr-dictamenes",
+      "name": "Contraloría General · dictámenes temáticos",
+      "organization": "Contraloría General de la República",
+      "url": "https://www.contraloria.cl/apibusca/search/dictamenes",
+      "connector": "cgr_dictamenes",
+      "enabled": true,
+      "priority": "A",
+      "frequency_hours": 12,
+      "record_type": "dictamen",
+      "query_terms": [
+        "ciberseguridad",
+        "datos personales",
+        "inteligencia artificial",
+        "telecomunicaciones",
+        "centro de datos",
+        "transporte de datos",
+        "firma electrónica",
+        "gobierno digital"
+      ],
+      "max_pages_per_query": 2,
+      "coverage_note": "Año en curso, hasta 40 resultados recientes por consulta temática; no es el universo de dictámenes."
     }
   ]
 }
