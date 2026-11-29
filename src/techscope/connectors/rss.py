@@ -1,6 +1,11 @@
 from __future__ import annotations
 
 from datetime import datetime
+import unicodedata
+
+
+def _fold(value):
+    return ' '.join(''.join(c for c in unicodedata.normalize('NFKD', str(value or '').casefold()) if not unicodedata.combining(c)).split())
 
 from lxml import etree
 
@@ -35,6 +40,14 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         if url and not url.startswith(("http://", "https://")):
             url = canonical_url(url, response.url)
         desc = _value(entry, {"description", "encoded", "summary", "content"}) or ""
+        categories = " ".join(xml_text(n) for n in entry.iter() if local_name(n) == "category")
+        text = _fold(f"{title or ''} {clean_html(desc)} {categories}")
+        terms = source.get("terms", [])
+        if terms and not any(_fold(t) in text for t in terms):
+            continue
+        country_terms = source.get("country_terms", [])
+        if country_terms and not any(_fold(t) in text for t in country_terms):
+            continue
         guid = _value(entry, {"guid", "id"}) or url
         published = _value(entry, {"pubdate", "published", "updated", "date"})
         record = make_record(
@@ -42,7 +55,7 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
             external_id=guid or url,
             title=title,
             url=url,
-            summary=clean_html(desc)[:650],
+            summary=clean_html(desc)[:source.get("summary_limit", 650)],
             published_at=published,
             organization=channel_title,
             record_type="noticia",
