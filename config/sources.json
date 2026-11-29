@@ -76,11 +76,12 @@
     },
     {
       "id": "bcn-leychile",
-      "name": "BCN LeyChile · textos legales seguidos",
+      "name": "BCN LeyChile · XML legado (requiere API key)",
       "connector": "bcn",
       "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma={law_id}",
       "frequency_hours": 24,
-      "enabled": true,
+      "enabled": false,
+      "disabled_reason": "El servicio XML legado de LeyChile requiere una API key; no está configurada. Se conservan los registros existentes y se usa BCN Datos Abiertos como alternativa.",
       "watch_law_ids": [
         "1202434",
         "1209272",
@@ -90,6 +91,27 @@
         "1219600",
         "1226358",
         "1219809"
+      ]
+    },
+    {
+      "id": "bcn-open-data",
+      "name": "BCN · datos abiertos de normas digitales",
+      "connector": "bcn_open_data",
+      "url": "https://datos.bcn.cl/sparql",
+      "frequency_hours": 24,
+      "enabled": true,
+      "api_docs_url": "https://datos.bcn.cl/es/",
+      "watch_norms": [
+        {"number": "21663", "publication_date": "2024-04-08", "title_contains": "LEY MARCO DE CIBERSEGURIDAD", "law_id": "1202434"},
+        {"number": "21719", "publication_date": "2024-12-13", "title_contains": "REGULA LA PROTECCION Y EL TRATAMIENTO DE LOS DATOS PERSONALES", "law_id": "1209272"}
+      ],
+      "unindexed_as_of": "2026-11-29",
+      "not_returned_by_open_data": [
+        {"number": "21855", "publication_date": "2026-11-23", "title_contains": "MODIFICA LA LEY N° 21.719", "law_id": "1230520"},
+        {"number": "295", "publication_date": "2025-03-01", "title_contains": "APRUEBA REGLAMENTO DE REPORTE DE INCIDENTES DE CIBERSEGURIDAD", "law_id": "1211466"},
+        {"number": "285", "publication_date": "2025-03-13", "title_contains": "APRUEBA REGLAMENTO DEL PROCEDIMIENTO DE CALIFICACION DE LOS OPERADORES DE IMPORTANCIA VITAL", "law_id": "1211764"},
+        {"number": "87", "publication_date": "2025-12-17", "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE AL PRIMER PROCESO DE CALIFICACION", "law_id": "1219600"},
+        {"number": "187", "publication_date": "2026-07-24", "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE A LA SEGUNDA ETAPA DEL PRIMER PROCESO DE CALIFICACION", "law_id": "1226358"}
       ]
     },
     {

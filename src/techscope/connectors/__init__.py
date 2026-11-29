@@ -1,5 +1,5 @@
 from . import (
-    anci, bcn, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
+    anci, bcn, bcn_open_data, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
     science, anci_norms, bcch_online, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
@@ -8,6 +8,7 @@ CONNECTORS = {
     "science": science.fetch,
     "anci": anci.fetch,
     "bcn": bcn.fetch,
+    "bcn_open_data": bcn_open_data.fetch,
     "camara": camara.fetch,
     "diario_oficial": diario_oficial.fetch,
     "rss": rss.fetch,
