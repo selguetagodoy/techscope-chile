@@ -102,16 +102,51 @@
       "enabled": true,
       "api_docs_url": "https://datos.bcn.cl/es/",
       "watch_norms": [
-        {"number": "21663", "publication_date": "2024-04-08", "title_contains": "LEY MARCO DE CIBERSEGURIDAD", "law_id": "1202434"},
-        {"number": "21719", "publication_date": "2024-12-13", "title_contains": "REGULA LA PROTECCION Y EL TRATAMIENTO DE LOS DATOS PERSONALES", "law_id": "1209272"}
+        {
+          "number": "21663",
+          "publication_date": "2024-04-08",
+          "title_contains": "LEY MARCO DE CIBERSEGURIDAD",
+          "law_id": "1202434"
+        },
+        {
+          "number": "21719",
+          "publication_date": "2024-12-13",
+          "title_contains": "REGULA LA PROTECCION Y EL TRATAMIENTO DE LOS DATOS PERSONALES",
+          "law_id": "1209272"
+        }
       ],
       "unindexed_as_of": "2026-11-29",
       "not_returned_by_open_data": [
-        {"number": "21855", "publication_date": "2026-11-23", "title_contains": "MODIFICA LA LEY N° 21.719", "law_id": "1230520"},
-        {"number": "295", "publication_date": "2025-03-01", "title_contains": "APRUEBA REGLAMENTO DE REPORTE DE INCIDENTES DE CIBERSEGURIDAD", "law_id": "1211466"},
-        {"number": "285", "publication_date": "2025-03-13", "title_contains": "APRUEBA REGLAMENTO DEL PROCEDIMIENTO DE CALIFICACION DE LOS OPERADORES DE IMPORTANCIA VITAL", "law_id": "1211764"},
-        {"number": "87", "publication_date": "2025-12-17", "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE AL PRIMER PROCESO DE CALIFICACION", "law_id": "1219600"},
-        {"number": "187", "publication_date": "2026-07-24", "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE A LA SEGUNDA ETAPA DEL PRIMER PROCESO DE CALIFICACION", "law_id": "1226358"}
+        {
+          "number": "21855",
+          "publication_date": "2026-11-23",
+          "title_contains": "MODIFICA LA LEY N° 21.719",
+          "law_id": "1230520"
+        },
+        {
+          "number": "295",
+          "publication_date": "2025-03-01",
+          "title_contains": "APRUEBA REGLAMENTO DE REPORTE DE INCIDENTES DE CIBERSEGURIDAD",
+          "law_id": "1211466"
+        },
+        {
+          "number": "285",
+          "publication_date": "2025-03-13",
+          "title_contains": "APRUEBA REGLAMENTO DEL PROCEDIMIENTO DE CALIFICACION DE LOS OPERADORES DE IMPORTANCIA VITAL",
+          "law_id": "1211764"
+        },
+        {
+          "number": "87",
+          "publication_date": "2025-12-17",
+          "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE AL PRIMER PROCESO DE CALIFICACION",
+          "law_id": "1219600"
+        },
+        {
+          "number": "187",
+          "publication_date": "2026-07-24",
+          "title_contains": "APRUEBA NOMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE A LA SEGUNDA ETAPA DEL PRIMER PROCESO DE CALIFICACION",
+          "law_id": "1226358"
+        }
       ]
     },
     {
@@ -332,13 +367,129 @@
       "enabled": true,
       "priority": "A",
       "resources": [
-        {"id": "2da9b023-6070-43f1-85ec-d2508f48840e", "name": "ClaveÚnica - Activaciones", "metrics": [{"column": "cantidad", "title": "Activaciones ClaveÚnica", "unit": "activaciones"}]},
-        {"id": "f0f9ec2f-91a1-407f-a7ba-3518e60d64e1", "name": "ClaveÚnica - Cantidad de Autenticaciones", "metrics": [{"column": "cantidad", "title": "Autenticaciones ClaveÚnica", "unit": "autenticaciones"}]},
-        {"id": "8b8fce4f-a5f2-4276-8abd-a666e16a0d73", "name": "DocDigital - Comunicaciones Enviadas", "metrics": [{"column": "cantidad", "title": "Comunicaciones enviadas por DocDigital", "unit": "comunicaciones"}]},
-        {"id": "3a4cd5af-8e62-44e8-b9a0-53410524929e", "name": "DocDigital - Comunicaciones Recibidas", "metrics": [{"column": "cantidad", "title": "Comunicaciones recibidas por DocDigital", "unit": "comunicaciones"}]},
-        {"id": "4acda61a-b491-43c4-bb7f-caa3808910e5", "name": "FirmaGob - Cantidad de Documentos", "metrics": [{"column": "cantidad", "title": "Documentos firmados mediante FirmaGob", "unit": "documentos"}]},
-        {"id": "6c084e76-c485-433c-ac91-a87db953ae5e", "name": "PISEE - Cantidad de transacciones", "metrics": [{"column": "cantidad_exitosa", "title": "Transacciones exitosas PISEE", "unit": "transacciones"}, {"column": "cantidad_fallida", "title": "Transacciones fallidas PISEE", "unit": "transacciones"}, {"column": "total", "title": "Transacciones totales PISEE", "unit": "transacciones"}]},
-        {"id": "53d31e52-36f5-4eec-b549-93703ebe6637", "name": "SIMPLE - Cantidad de Transacciones", "metrics": [{"column": "cantidad_iniciado", "title": "Trámites iniciados en SIMPLE", "unit": "trámites"}, {"column": "cantidad_finalizado", "title": "Trámites finalizados en SIMPLE", "unit": "trámites"}]}
+        {
+          "id": "2da9b023-6070-43f1-85ec-d2508f48840e",
+          "name": "ClaveÚnica - Activaciones",
+          "metrics": [
+            {
+              "column": "cantidad",
+              "title": "Activaciones ClaveÚnica",
+              "unit": "activaciones"
+            }
+          ]
+        },
+        {
+          "id": "f0f9ec2f-91a1-407f-a7ba-3518e60d64e1",
+          "name": "ClaveÚnica - Cantidad de Autenticaciones",
+          "metrics": [
+            {
+              "column": "cantidad",
+              "title": "Autenticaciones ClaveÚnica",
+              "unit": "autenticaciones"
+            }
+          ]
+        },
+        {
+          "id": "8b8fce4f-a5f2-4276-8abd-a666e16a0d73",
+          "name": "DocDigital - Comunicaciones Enviadas",
+          "metrics": [
+            {
+              "column": "cantidad",
+              "title": "Comunicaciones enviadas por DocDigital",
+              "unit": "comunicaciones"
+            }
+          ]
+        },
+        {
+          "id": "3a4cd5af-8e62-44e8-b9a0-53410524929e",
+          "name": "DocDigital - Comunicaciones Recibidas",
+          "metrics": [
+            {
+              "column": "cantidad",
+              "title": "Comunicaciones recibidas por DocDigital",
+              "unit": "comunicaciones"
+            }
+          ]
+        },
+        {
+          "id": "4acda61a-b491-43c4-bb7f-caa3808910e5",
+          "name": "FirmaGob - Cantidad de Documentos",
+          "metrics": [
+            {
+              "column": "cantidad",
+              "title": "Documentos firmados mediante FirmaGob",
+              "unit": "documentos"
+            }
+          ]
+        },
+        {
+          "id": "6c084e76-c485-433c-ac91-a87db953ae5e",
+          "name": "PISEE - Cantidad de transacciones",
+          "metrics": [
+            {
+              "column": "cantidad_exitosa",
+              "title": "Transacciones exitosas PISEE",
+              "unit": "transacciones"
+            },
+            {
+              "column": "cantidad_fallida",
+              "title": "Transacciones fallidas PISEE",
+              "unit": "transacciones"
+            },
+            {
+              "column": "total",
+              "title": "Transacciones totales PISEE",
+              "unit": "transacciones"
+            }
+          ]
+        },
+        {
+          "id": "53d31e52-36f5-4eec-b549-93703ebe6637",
+          "name": "SIMPLE - Cantidad de Transacciones",
+          "metrics": [
+            {
+              "column": "cantidad_iniciado",
+              "title": "Trámites iniciados en SIMPLE",
+              "unit": "trámites"
+            },
+            {
+              "column": "cantidad_finalizado",
+              "title": "Trámites finalizados en SIMPLE",
+              "unit": "trámites"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tdlc-news",
+      "name": "TDLC · noticias y actuaciones digitales",
+      "connector": "tdlc_news",
+      "url": "https://www.tdlc.cl/noticias/",
+      "frequency_hours": 6,
+      "enabled": true,
+      "priority": "A",
+      "terms": [
+        "telecomunicaciones",
+        "espectro",
+        "radioeléctrico",
+        "datos personales",
+        "inteligencia artificial",
+        "plataformas digitales",
+        "medios de pago",
+        "fintech",
+        "finanzas abiertas",
+        "comercio electrónico",
+        "data center",
+        "centro de datos",
+        "software",
+        "apple",
+        "google",
+        "i-med",
+        "entel",
+        "mercado digital",
+        "internet",
+        "ciberseguridad"
       ]
     }
   ]

@@ -17,6 +17,10 @@
       "priority": "A · servicio confirmado",
       "verification": "WSDL y operaciones verificadas; colección anual 2026 devolvió XML HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "camara-open-data"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -35,6 +39,10 @@
       "priority": "A · XML verificado; agenda adicional",
       "verification": "El XML del boletín 16821-19 respondió HTTP 200 y trajo historial. Página de transparencia devolvió 403 a automatización.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "senado-tramitacion"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -53,6 +61,10 @@
       "priority": "A · SPARQL público verificado",
       "verification": "El endpoint devolvió y validó por número, título, fecha y URI la Ley 21.663 y la Ley 21.719. Cinco normas seguidas no aparecieron en el catálogo al 29/11/2026 y se mantienen documentadas como no indexadas.",
       "checked": "2026-11-29",
+      "connector_ids": [
+        "bcn-open-data"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -71,6 +83,10 @@
       "priority": "A · acceso y estructura probados",
       "verification": "Edición 44.606 y PDF/CVE del 23/11/2026 verificados en HTML.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "diario-oficial"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -89,6 +105,13 @@
       "priority": "A · RSS; HTML revisable",
       "verification": "Feed oficial HTTP 200 y sección de consultas abierta.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "subtel-rss",
+        "subtel-consultations",
+        "subtel-internet-statistics",
+        "subtel-traffic"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -107,6 +130,8 @@
       "priority": "A · HTML simple",
       "verification": "Página de noticias respondió HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -125,6 +150,10 @@
       "priority": "A · HTML verificado",
       "verification": "Noticias, Observa y Plan Data Centers localizados con HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "minciencia-news"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -143,6 +172,11 @@
       "priority": "A · API pública documentada",
       "verification": "OpenAPI 3.1 y /news/ respondieron HTTP 200; el índice HTML y /normativa/ devolvieron HTTP 403 al conector. La API de noticias reemplaza el HTML; BCN/DO se usan para textos normativos.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "anci-news",
+        "anci-normativa"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -161,6 +195,10 @@
       "priority": "A · API oficial y recursos estructurados comprobados",
       "verification": "Se recuperaron siete recursos oficiales y diez métricas; las últimas observaciones consultadas corresponden a enero de 2026.",
       "checked": "2026-11-29",
+      "connector_ids": [
+        "gobierno-digital-products"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -179,6 +217,8 @@
       "priority": "A · base descargable; dato antiguo",
       "verification": "Base TIC ZIP y estructura XLSX enlazados desde ficha oficial.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -197,6 +237,8 @@
       "priority": "A · HTML verificado",
       "verification": "Listado de noticias HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -215,6 +257,8 @@
       "priority": "A · índice/actos probados",
       "verification": "Catálogo consultado y entradas PDF disponibles.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -233,6 +277,10 @@
       "priority": "A · RSS verificado",
       "verification": "El feed respondió application/rss+xml HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "fne-rss"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -251,6 +299,8 @@
       "priority": "B · catálogo accesible",
       "verification": "Sitio de sentencias identificado y probado.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -269,14 +319,16 @@
       "priority": "B · API oficial existe; alta y QA de credencial pendientes",
       "verification": "Portal CMF API y ejemplos identificados; host bloqueó HTTP automatizado en esta pasada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
       "id": "cmf-reg",
       "category": "Regulatorio",
       "name": "CMF · normas y normativa en consulta",
-      "url": "https://www.cmfchile.cl/portal/normativa/624/w4-article-106895.html",
-      "detail": "Normas de carácter general, normativa y publicaciones de impacto financiero.",
+      "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa.php?tpl=alt",
+      "detail": "Normas de carácter general, normativa y publicaciones de impacto financiero. La NCG 514 de Finanzas Abiertas se conserva como ficha de referencia, no como índice general.",
       "format": "HTML, PDF",
       "cadence": "Cada 3 h durante consulta activa, diario el resto",
       "historical": "Archivo normativo",
@@ -287,6 +339,8 @@
       "priority": "B · estructura validada manualmente; endpoint automatizado inestable",
       "verification": "Enlace oficial ubicado; peticiones HTTP a portal 503 durante comprobación.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -305,6 +359,10 @@
       "priority": "B · servicio/documentación existe; configuración de acceso",
       "verification": "Manual de acceso y página Informe de Sistemas de Pago examinadas.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "bcch-online"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -323,6 +381,8 @@
       "priority": "B · catálogo con redirección; estadística pública",
       "verification": "Redirección normativa actual al índice nuevo y página empresas disponible.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -341,6 +401,8 @@
       "priority": "C · buscador confirmado; automatización difícil",
       "verification": "Portal institucional ofrece búsqueda; scraping/endpoint de motor no validados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "C"
     },
     {
@@ -359,6 +421,8 @@
       "priority": "B · catálogo y CSV operativos; actualidad por conjunto",
       "verification": "Portal abrió HTTP 200; encontró recursos CSV históricos y enlace a jurisprudencia.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -377,6 +441,8 @@
       "priority": "B · HTML oficial",
       "verification": "Canal y fichas de dictámenes accedidos.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -395,6 +461,8 @@
       "priority": "B · ficha oficial verificada",
       "verification": "Página DEPA del portal SUBREI respondió.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -413,6 +481,8 @@
       "priority": "A · descarga API y licencia verificada",
       "verification": "Repo ANID, README/CC0/CSV y GitHub contents consultados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -431,6 +501,8 @@
       "priority": "B · portal vigente",
       "verification": "Portal de programas/convocatorias respondió.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -449,6 +521,8 @@
       "priority": "C · el endpoint de expediente/descarga no se pudo comprobar",
       "verification": "Ficha oficial encontrada; host bloqueó consulta automatizada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "C"
     },
     {
@@ -467,6 +541,8 @@
       "priority": "A · series/productos abiertos",
       "verification": "Ficha de Ocupación y Desocupación INE verificada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -485,6 +561,8 @@
       "priority": "B · series por edición",
       "verification": "Ficha de encuesta I+D del INE localizada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -503,6 +581,8 @@
       "priority": "B · producto estadístico oficial",
       "verification": "Página de Encuesta Nacional de Innovación consultada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -521,6 +601,10 @@
       "priority": "A · archivo y granularidad probados",
       "verification": "XLSX HTTP 200. Hoja 6 contiene CUT comuna; hoja 5 región.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "censo-2024-internet"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -539,6 +623,8 @@
       "priority": "B · edición disponible, variable a validar",
       "verification": "Ficha CASEN 2024 y archivos oficiales listados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -557,6 +643,10 @@
       "priority": "A · contrato API verificado; credencial necesaria",
       "verification": "Documentación describe endpoint JSON/estados y límite/condiciones.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "chilecompra-licitaciones"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -575,6 +665,8 @@
       "priority": "A · archivo/cadencia de publicación descritos",
       "verification": "Portal declara desfase, tamaños y actualización diaria.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -593,6 +685,8 @@
       "priority": "B · página y status vivos; endpoints de datos por validar",
       "verification": "/about-data y /status dieron HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -611,6 +705,8 @@
       "priority": "A · catálogo y recursos identificados",
       "verification": "package_show respondió con license CC BY y varios CSV.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -629,6 +725,8 @@
       "priority": "A · API de contenido y archivo probado",
       "verification": "README, licencia y archivo CSV en repositorio ANID examinados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -647,6 +745,10 @@
       "priority": "B · API y acceso documentados",
       "verification": "Página oficial BDE y publicación de pagos revisadas.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "bcch-online"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -665,6 +767,8 @@
       "priority": "A · servicio/geometría y atributos probados, fecha a validar",
       "verification": "MapServer/layers respondió en 200; capas 1 comunas, 2 provincias, 3 regiones; consulta geográfica en 4326.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -683,6 +787,8 @@
       "priority": "C · web verificada; extracción no validada",
       "verification": "Mapa oficial responde, descarga de capa no confirmada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "C"
     },
     {
@@ -701,6 +807,8 @@
       "priority": "C · portal disponible; endpoint privado/no verificado",
       "verification": "Portal ciudadano respondió y ficha de registro localizada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "C"
     },
     {
@@ -719,6 +827,8 @@
       "priority": "B · catálogo verificado, versión de la capa a seleccionar",
       "verification": "Geoportal y BCN mapas vectoriales inspeccionados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -737,6 +847,8 @@
       "priority": "B · enlace ZIP comprobado, metadata de versión por validar",
       "verification": "El índice lista ZIP de comunas/provincias/regiones.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -755,6 +867,8 @@
       "priority": "A · catálogo oficial; automatización por dataset",
       "verification": "Portales INE y catálogo consultados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -773,6 +887,8 @@
       "priority": "B · datos descargables; variable por comprobar",
       "verification": "Ficha de edición 2024 disponible.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -791,6 +907,8 @@
       "priority": "A · SDMX y Chile toolkit verificados",
       "verification": "dataflow SDMX y página Chile respondieron HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -809,6 +927,8 @@
       "priority": "B · dashboard oficial; API pública no verificada",
       "verification": "Página Policies y dashboards revisados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -827,6 +947,8 @@
       "priority": "B · portal oficial; ruta probada dio CDN 403",
       "verification": "About/indicator catalogue localizado; homepage bloqueada por CDN en una prueba.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -845,6 +967,10 @@
       "priority": "A · API respondió con dato y metadata",
       "verification": "GET de IT.NET.USER.ZS para Chile HTTP 200 con valores históricos.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "world-bank-digital-indicators"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -863,6 +989,8 @@
       "priority": "A · especificación JSON HTTP 200; lista de series por curar",
       "verification": "OpenAPI y thematic tree públicos.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -881,6 +1009,8 @@
       "priority": "B · categoría activa, RSS por verificar",
       "verification": "Página de sección abierta HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -899,6 +1029,10 @@
       "priority": "A · RSS verificado",
       "verification": "Feed devolvió RSS XML HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "pisapapeles-rss"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -917,6 +1051,8 @@
       "priority": "B · HTML activo",
       "verification": "Página de noticias accesible.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -935,6 +1071,8 @@
       "priority": "B · web pública; feed por validar",
       "verification": "Sitio institucional revisado.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -953,6 +1091,8 @@
       "priority": "B · catálogo disponible; recurso/endpoint se valida dataset a dataset",
       "verification": "Datos abiertos y puerta de patente localizada.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "B"
     },
     {
@@ -971,6 +1111,8 @@
       "priority": "A · documentos oficiales, sin registro continuo",
       "verification": "Landing plan y PDF oficial revisados.",
       "checked": "2026-11-28",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
       "automation_class": "A"
     },
     {
@@ -989,7 +1131,313 @@
       "priority": "B · Cámara accesible, Senado pendiente",
       "verification": "Página Cámara Citaciones respondió HTTP 200.",
       "checked": "2026-11-28",
+      "connector_ids": [
+        "camara-agenda"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
+    },
+    {
+      "id": "tdlc-news",
+      "name": "TDLC · noticias y actuaciones",
+      "url": "https://www.tdlc.cl/noticias/",
+      "category": "Competencia / Telecomunicaciones",
+      "detail": "Audiencias, resoluciones y actuaciones de causas digitales, complementarias a FNE.",
+      "priority": "A · conector inicial, pendiente de primera captura",
+      "format": "HTML",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Extraer títulos y fechas de fichas oficiales; filtrar materias digitales.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Listado público con fechas y causa NC 556-25 confirmado.",
+      "checked": "2026-11-29",
+      "connector_ids": [
+        "tdlc-news"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
+      "automation_class": "A"
+    },
+    {
+      "id": "cmf-consultas",
+      "name": "CMF · normativa en consulta",
+      "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
+      "category": "Economía digital / Ciberseguridad",
+      "detail": "Consultas regulatorias Fintec, finanzas abiertas, pagos y seguridad.",
+      "priority": "B · acceso automatizado pendiente",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Identificar propuesta, fecha de cierre y documento original.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Índice oficial localizado; no se comprobó acceso desde Actions.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "sgd-normas",
+      "name": "Secretaría de Gobierno Digital · WikiGuías",
+      "url": "https://wikiguias.digital.gob.cl/",
+      "category": "Estado digital / Ciberseguridad",
+      "detail": "Normas técnicas y guías de Ley 21.180, interoperabilidad e identidad digital.",
+      "priority": "B · catálogo técnico",
+      "format": "HTML",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Vigilar versiones y enlaces de guías; distinguir norma de orientación.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Portal oficial y guía metodológica 2026 localizados.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "csirt-alertas",
+      "name": "CSIRT Nacional · alertas públicas",
+      "url": "https://csirt.gob.cl/",
+      "category": "Ciberseguridad",
+      "detail": "Avisos públicos, boletines y alertas técnicas divulgables; separado de prensa ANCI.",
+      "priority": "B · endpoint por validar",
+      "format": "HTML/JSON/RSS por verificar",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Validar API oficial y esquema; indexar solo metadatos públicos, no artefactos técnicos sensibles.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Canal oficial identificado por Resolución Exenta 2/2025; API no probada en esta ejecución.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "sea-criterios",
+      "name": "SEA · criterios de evaluación ambiental",
+      "url": "https://www.sea.gob.cl/criterios-de-evaluacion-en-el-seia",
+      "category": "Data Centers",
+      "detail": "Criterios de evaluación, incluido documento específico de data centers.",
+      "priority": "B · documento localizado",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Capturar nuevas versiones y fechas de vigencia explícitas.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Índice y ficha de criterio data center localizados.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "eseia",
+      "name": "e-SEIA · búsqueda de proyectos",
+      "url": "https://seia.sea.gob.cl/busqueda/buscarProyecto.php",
+      "category": "Data Centers",
+      "detail": "Expedientes, inversión declarada, ubicación y etapa ambiental.",
+      "priority": "B · extracción de expedientes pendiente",
+      "format": "HTML / expedientes",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Consultar proyectos por nombre; verificar identificador y estado; no inferir agua o energía.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Buscador oficial referenciado por SEA.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "cen-acceso",
+      "name": "Coordinador Eléctrico Nacional · acceso abierto",
+      "url": "https://www.coordinador.cl/desarrollo/documentos/acceso-abierto/informacion-publica-de-solicitudes-en-acceso-abierto/",
+      "category": "Data Centers / Energía",
+      "detail": "Solicitudes públicas de acceso abierto e información de conexión.",
+      "priority": "B · portal localizado",
+      "format": "HTML/documentos",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Vincular solicitudes con proyectos solo mediante identificadores y coincidencias verificadas.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Página oficial enlaza plataforma de solicitudes.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "cne-normas",
+      "name": "CNE · portal normativo eléctrico",
+      "url": "https://portalnormativo.cne.cl/?page_id=1577",
+      "category": "Ciberseguridad / Data Centers",
+      "detail": "Normas técnicas, antecedentes de procedimientos y seguridad eléctrica.",
+      "priority": "B · portal localizado",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Vigilar normativa y consultas relevantes; separar proyecto de norma vigente.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Portal oficial y consulta de ciberseguridad eléctrica localizados.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "investchile-dc",
+      "name": "InvestChile · Data Center",
+      "url": "https://www.investchile.gob.cl/data-center/",
+      "category": "Data Centers",
+      "detail": "Información sectorial de inversión en infraestructura digital.",
+      "priority": "B · ficha localizada",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Revisar publicaciones y fichas; distinguir promoción de expedientes aprobados.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Página sectorial oficial localizada.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "sec-normas",
+      "name": "SEC · normas técnicas eléctricas",
+      "url": "https://www.sec.cl/normas-tecnicas-electricas/",
+      "category": "Ciberseguridad / Data Centers",
+      "detail": "Instrucciones y normas eléctricas relacionadas con instalaciones y continuidad.",
+      "priority": "B · catálogo localizado",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Filtrar por ciberseguridad, continuidad y data centers; contrastar publicación oficial.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Catálogo institucional localizado; advierte límites de textos compilados.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "supersalud-circulares",
+      "name": "Superintendencia de Salud · circulares a prestadores",
+      "url": "https://www.superdesalud.gob.cl/tax-instrucciones-dictadas-por-la-superintendencia/para-prestadores-institucionales-6256/circulares-6257/",
+      "category": "Ciberseguridad / Datos personales",
+      "detail": "Instrucciones sectoriales sobre sistemas, datos y prestadores cuando corresponda.",
+      "priority": "B · catálogo localizado",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Filtrar por interoperabilidad, seguridad y protección de datos; no presumir calificación OIV.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Listado oficial de circulares localizado.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "siss",
+      "name": "SISS · portal institucional",
+      "url": "https://www.siss.gob.cl/",
+      "category": "Ciberseguridad / OIV",
+      "detail": "Instrucciones del sector sanitario relevantes para continuidad y ciberseguridad.",
+      "priority": "C · sección y acceso por verificar",
+      "format": "HTML/PDF",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Localizar catálogo normativo y validar documentos antes de incorporar.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Institución identificada; ruta específica no verificada.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "C"
+    },
+    {
+      "id": "apdp-instalacion",
+      "name": "Agencia de Protección de Datos Personales · instalación",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
+      "category": "IA y datos personales",
+      "detail": "Seguimiento de nombramientos y reglamentos mediante BCN, Diario Oficial y Senado.",
+      "priority": "C · seguimiento indirecto",
+      "format": "HTML/XML/Diario Oficial",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Rastrear actos oficiales de instalación; no presumir sitio ni operación de la agencia.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Enlace legal ya registrado en el proyecto; canal propio por verificar.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "C"
+    },
+    {
+      "id": "nic-cl",
+      "name": "NIC Chile · estadísticas .CL",
+      "url": "https://www.nic.cl/estadisticas/",
+      "category": "Telecomunicaciones / Economía digital",
+      "detail": "Series de nombres de dominio .CL desde 1997.",
+      "priority": "B · series públicas localizadas",
+      "format": "HTML/tablas",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Validar unidades, períodos y series antes de importar.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Página de estadísticas oficial localizada.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "B"
+    },
+    {
+      "id": "eurlex",
+      "name": "EUR-Lex · regulación digital europea",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689",
+      "category": "Biblioteca / Referencias internacionales",
+      "detail": "AI Act y referencia comparada para GDPR, NIS2 y DMA; no son normativa chilena.",
+      "priority": "C · referencia comparada curada",
+      "format": "HTML/XML",
+      "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
+      "historical": "Según disponibilidad del archivo oficial",
+      "granularity": "Documento, fecha, organismo y enlace; datos agregados cuando corresponda",
+      "method": "Vincular textos oficiales y versiones; no mezclar con obligaciones chilenas.",
+      "access": "Portal público; acceso automatizado sujeto a prueba",
+      "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
+      "verification": "Texto oficial AI Act localizado.",
+      "checked": "2026-11-29",
+      "connector_ids": [],
+      "integration_status": "Catastro · sin captura automática",
+      "automation_class": "C"
     }
   ]
 }

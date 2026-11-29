@@ -1,9 +1,10 @@
 from . import (
     anci, bcn, bcn_open_data, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
-    science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
+    tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
 CONNECTORS = {
+    "tdlc_news": tdlc_news.fetch,
     "anci_norms": anci_norms.fetch,
     "science": science.fetch,
     "anci": anci.fetch,

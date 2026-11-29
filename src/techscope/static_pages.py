@@ -26,8 +26,21 @@ def replace_block(text,id,content):
     pattern=rf'(<div id="{id}"[^>]*>).*?(</div>)'
     return re.sub(pattern,lambda m:m[1]+content+m[2]+f'<!-- static:{id} -->',text,count=1,flags=re.S)
 
+def catalog_rows(items):
+    return "".join(
+        f'<tr><td><span class="class-badge class-{e(s.get("automation_class"))}">{e(s.get("automation_class"))}</span><small>{e(s.get("priority"))}</small></td>'
+        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">{e(s.get("name"))} ↗</a><small>{e(s.get("category"))} · {e(s.get("integration_status") or "Consultar cobertura")}</small><p>{e(s.get("detail"))}</p></td>'
+        f'<td>{e(s.get("format"))}<p>{e(s.get("granularity"))}</p></td><td>{e(s.get("cadence"))}<p>{e(s.get("historical"))}</p></td>'
+        f'<td>{e(s.get("method"))}<p>{e(s.get("access"))}</p></td><td>{e(s.get("restrictions"))}</td></tr>'
+        for s in items
+    )
+
 def build_pages(records, weekly, status, stats):
     template=(SITE/"index.html").read_text(encoding="utf8")
+    from .storage import read_json
+    items=read_json(SITE/"data/source-catalog.json",{}).get("items",[])
+    if items:
+        template=re.sub(r'(<tbody id="source-catalog-list">).*?(</tbody>)',lambda m:m[1]+catalog_rows(items)+m[2],template,count=1,flags=re.S)
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
     official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and r.get("record_type")!="evento"]
     featured={r["id"] for r in weekly[:8]}

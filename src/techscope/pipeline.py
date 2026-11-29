@@ -259,6 +259,9 @@ def build_site():
         public_item = dict(item)
         priority = str(item.get("priority", "C"))
         public_item["automation_class"] = priority[0] if priority[:1] in {"A", "B", "C"} else "C"
+        ids = item.get("connector_ids", [])
+        configured = [s for s in config.get("sources", []) if s["id"] in ids]
+        public_item["integration_status"] = ("Configurada · consultar cobertura efectiva" if any(s.get("enabled", True) for s in configured) else "Deshabilitada" if configured else "Catastro · sin captura automática")
         catalog.append(public_item)
     atomic_json(SITE / "data/source-catalog.json", {"captured_design_date": research.get("captured_design_date"), "items": catalog})
 
