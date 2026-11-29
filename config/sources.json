@@ -159,12 +159,16 @@
     },
     {
       "id": "anci-news",
-      "name": "Agencia Nacional de Ciberseguridad · noticias institucionales (RSS)",
-      "connector": "rss",
-      "url": "https://anci.gob.cl/rss/noticias",
+      "name": "Agencia Nacional de Ciberseguridad · noticias (API pública)",
+      "connector": "anci",
+      "url": "https://anci.gob.cl/api/v1/news/",
       "frequency_hours": 3,
       "enabled": true,
-      "api_docs_url": "https://anci.gob.cl/api/v1/docs/"
+      "api_docs_url": "https://anci.gob.cl/api/v1/docs/",
+      "fallback_url": "https://anci.gob.cl/noticias/",
+      "fallback_pages": 3,
+      "page_size": 100,
+      "max_pages": 5
     },
     {
       "id": "subtel-rss",
@@ -980,10 +984,10 @@
     },
     {
       "id": "csirt-alerts",
-      "name": "CSIRT Nacional · alertas públicas (RSS)",
+      "name": "CSIRT Nacional · alertas públicas (API pública)",
       "organization": "CSIRT Nacional / ANCI",
-      "url": "https://csirt.gob.cl/rss/alertas",
-      "connector": "rss",
+      "url": "https://csirt.gob.cl/api/v1/alerts/",
+      "connector": "csirt_alerts",
       "frequency_hours": 6,
       "record_type": "alerta",
       "priority": "A",
@@ -992,7 +996,10 @@
         "regulatory_sector": "ciberseguridad",
         "document_kind": "alerta técnica; no es norma"
       },
-      "summary_limit": 500
+      "summary_limit": 500,
+      "api_docs_url": "https://csirt.gob.cl/api/v1/docs/",
+      "page_size": 50,
+      "max_pages": 2
     },
     {
       "id": "cplt-noticias",
