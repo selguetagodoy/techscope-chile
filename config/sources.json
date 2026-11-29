@@ -102,7 +102,7 @@
     },
     {
       "id": "bcn-open-data",
-      "name": "BCN · datos abiertos de normas digitales",
+      "name": "BCN · Datos abiertos y LeyChile",
       "connector": "bcn_open_data",
       "url": "https://datos.bcn.cl/sparql",
       "frequency_hours": 24,
@@ -123,7 +123,8 @@
         }
       ],
       "unindexed_as_of": "2026-11-29",
-      "not_returned_by_open_data": [
+      "leychile_json_url": "https://servicios-leychile.bcn.cl/Navegar/get_norma_json?idNorma={law_id}",
+      "lawchile_watch_norms": [
         {
           "number": "21855",
           "publication_date": "2026-11-23",

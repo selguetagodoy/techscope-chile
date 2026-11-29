@@ -46,23 +46,24 @@
     {
       "id": "bcn-open-data",
       "category": "Legislativo/Regulatorio",
-      "name": "BCN · Datos Abiertos de normas",
+      "name": "BCN · Datos abiertos y LeyChile",
       "url": "https://datos.bcn.cl/sparql",
-      "detail": "Conjunto oficial de datos enlazados de normas legales, con URI estable, número, título y fecha de publicación; consulta SPARQL.",
-      "format": "SPARQL JSON; URIs RDF/HTML de norma",
+      "detail": "SPARQL aporta identificadores, títulos y fechas; el servicio JSON público de LeyChile entrega texto oficial y metadatos por idNorma para completar normas no indexadas.",
+      "format": "SPARQL JSON; JSON LeyChile con metadatos y texto oficial HTML",
       "cadence": "Consulta diaria de normas digitales seguidas",
       "historical": "Normas y metadatos históricos publicados por BCN",
       "granularity": "Norma, número, título, fecha de publicación y URI oficial",
-      "method": "Consultar por número y fecha; validar título esperado antes de generar cada registro y enlazar la ficha pública LeyChile.",
-      "access": "Endpoint de datos abiertos probado con HTTP 200 sin autenticación.",
-      "restrictions": "El catálogo aporta metadatos, no reemplaza el texto íntegro ni la publicación en Diario Oficial; el servicio XML legado de LeyChile requiere API key.",
-      "priority": "A · SPARQL público verificado",
-      "verification": "El endpoint devolvió y validó por número, título, fecha y URI la Ley 21.663 y la Ley 21.719. Cinco normas seguidas no aparecieron en el catálogo al 29/11/2026 y se mantienen documentadas como no indexadas.",
+      "method": "Consultar por número y fecha; validar número, título, idNorma y publicación con metadatos oficiales antes de generar registros. Mantener procedencia de ambas fuentes.",
+      "access": "SPARQL y servicio JSON LeyChile consultados sin credenciales el 2026-11-29.",
+      "restrictions": "El conjunto de datos abiertos puede omitir normas. El conector usa el servicio JSON que alimenta la ficha pública de LeyChile como respaldo, valida los metadatos y conserva la última captura válida si la fuente falla.",
+      "priority": "A — fuentes oficiales públicas verificadas",
+      "verification": "Prueba en vivo del 29/11/2026: siete normas verificadas con número, título, organismo emisor, fecha de promulgación, publicación y vigencia; cinco no estaban en el conjunto SPARQL.",
       "checked": "2026-11-29",
       "connector_ids": [
         "bcn-open-data"
       ],
-      "integration_status": "Configurada · consultar cobertura efectiva"
+      "integration_status": "Configurada · consultar cobertura efectiva",
+      "lawchile_json_url": "https://servicios-leychile.bcn.cl/Navegar/get_norma_json?idNorma={law_id}"
     },
     {
       "id": "diario",
