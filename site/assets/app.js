@@ -28,21 +28,34 @@
     history.replaceState(null,'',`${location.pathname}${p.size ? `?${p}` : ''}${location.hash}`);
   }
   function setStatus() {
-    const rows = status.sources || [];
-    const staleSources = rows.some(s => {
-      if (!s.last_success_at) return true;
-      const ageHours = (Date.now() - new Date(s.last_success_at).getTime()) / 3600000;
-      return ageHours > Math.max(2 * Number(s.frequency_hours || 24), 6);
-    });
-    const state = status.overall === 'ok' && staleSources ? 'stale' : (status.overall || 'not_run');
-    const names = { ok:'Captura completada', partial:'Cobertura parcial', failed:'Captura con fallos', stale:'Datos antiguos', not_run:'Aún sin captura' };
-    $('overall-state').textContent = names[state] || 'Estado de captura';
-    $('updated-at').textContent = status.generated_at ? `Último intento: ${fmtDate(status.generated_at)} · ${status.timezone || 'America/Santiago'}` : 'Aún no se ha ejecutado una captura en este repositorio.';
-    const banner = $('build-state');
-    if (state === 'not_run') banner.textContent = 'Versión preparada: no se ha ejecutado aún la primera captura. Esto no significa que las fuentes estén vacías.';
-    else if (state === 'ok') banner.textContent = `Última ejecución: ${fmtDate(status.generated_at)}. Fuentes activas consultadas dentro de sus frecuencias configuradas.`;
-    else if (state === 'stale') banner.textContent = 'Cobertura desactualizada: una o más fuentes superan la frecuencia prevista. Revisa el estado individual antes de interpretar una ventana sin novedades.';
-    else banner.textContent = `Cobertura parcial: revisa el estado individual y las fuentes que requieren configuración antes de interpretar una ventana sin novedades.`;
+    const rows=status.sources||[], ok=rows.filter(x=>x.status==='ok').length;
+    $('header-update').textContent=status.generated_at ? 'Actualizado: '+fmtDate(status.generated_at)+' · '+ok+'/'+rows.length+' fuentes' : 'Información y fuentes';
+    $('header-update').title='Consulta cobertura y fechas de actualización';
+  }
+  function route(){
+    const hash=location.hash.slice(1), aliases={main:'resumen',destacados:'resumen',novedades:'radar',agenda:'radar',estadisticas:'datos',atlas:'datos',cobertura:'reportes'};
+    const key=aliases[hash]||hash||'resumen', view=['resumen','radar','datos','licitaciones','reportes'].includes(key)?key:'resumen';
+    document.querySelectorAll('[data-view]').forEach(el=>el.hidden=el.dataset.view!==view);
+    document.querySelectorAll('[data-nav]').forEach(el=>{const active=el.dataset.nav===view;el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
+    if(view==='datos') requestAnimationFrame(()=>{renderMap();if(map)map.invalidateSize();if(chart)chart.resize();});
+    if(hash==='atlas'||hash==='agenda'||hash==='cobertura')requestAnimationFrame(()=>$(hash)?.scrollIntoView());else if(hash!=='main')window.scrollTo(0,0);
+  }
+  function renderExecutive(){
+    const latest=(statistics.indicators||[]).find(x=>x.id==='subtel-fixed-internet'), obs=latestIndicator(latest);
+    const cards=[['Documentos registrados',fmtNum(records.length),'Normas, proyectos, consultas y noticias'],['Proyectos legislativos',fmtNum(records.filter(r=>r.record_type==='proyecto').length),'Registros del radar, no necesariamente activos'],['Conexiones de Internet fija',obs?fmtNum(obs.value):'No disponible',obs?'SUBTEL · '+obs.period:'Consulta series oficiales']];
+    $('executive-metrics').innerHTML=cards.map(([label,value,note])=>'<div class="executive-metric"><span>'+esc(label)+'</span><strong>'+esc(value)+'</strong><small>'+esc(note)+'</small></div>').join('');
+    const recent=records.filter(r=>r.record_type!=='evento').slice().sort((a,b)=>String(b.published_at||b.first_seen_at||'').localeCompare(String(a.published_at||a.first_seen_at||''))).slice(0,3);
+    $('radar-preview').innerHTML=recent.length?recent.map(r=>'<article class="weekly-card"><div class="weekly-meta">'+fmtDate(r.published_at||r.first_seen_at)+' · '+esc(r.organization||'')+'</div><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a></article>').join(''):'<p class="empty-state">No hay documentos disponibles.</p>';
+  }
+  function renderChips(){
+    const target=$('active-filters');target.replaceChildren();
+    for(const id of ['search','category','industry','record-type','date-from','date-to']){
+      const el=$(id);if(!el.value)continue;
+      const b=document.createElement('button');b.type='button';b.className='filter-chip';
+      const value=el.tagName==='SELECT'?el.selectedOptions[0]?.textContent:el.value;
+      b.textContent=value+' ×';b.setAttribute('aria-label','Quitar filtro '+value);
+      b.onclick=()=>{el.value='';el.dispatchEvent(new Event(el.tagName==='INPUT'&&id==='search'?'input':'change'));};target.appendChild(b);
+    }
   }
   function renderTopics() {
     const list = $('topic-list'), select = $('category'), industry = $('industry');
@@ -51,7 +64,7 @@
       const name = c.name || c.id, tags = (c.tags || []).slice(0, 3).join(' · ');
       const b = document.createElement('button'); b.type = 'button'; b.className = 'topic-button'; b.dataset.category = c.id;
       b.innerHTML = `<strong>${esc(name)}</strong><small>${esc(tags)}</small>`;
-      b.addEventListener('click', () => { selectedCategory = selectedCategory === c.id ? '' : c.id; select.value = selectedCategory; updateTopics(); renderRecords(); updateURL(); document.querySelector('#novedades').scrollIntoView({behavior:'smooth'}); });
+      b.addEventListener('click', () => { selectedCategory = selectedCategory === c.id ? '' : c.id; select.value = selectedCategory; updateTopics(); renderRecords(); updateURL(); location.hash='radar'; });
       list.appendChild(b);
       const opt = document.createElement('option'); opt.value = c.id; opt.textContent = name; select.appendChild(opt);
     }
@@ -70,22 +83,22 @@
     return records.filter(r => {
       const hay = normalize([r.title,r.summary,r.organization,(r.tags||[]).join(' '),r.bulletin,r.cve,r.procurement_code].join(' '));
       const date = (r.published_at || r.first_seen_at || '').slice(0,10);
-      return (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && (!type || r.record_type === type) && (!from || date >= from) && (!to || date <= to);
+      return (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || date >= from) && (!to || date <= to);
     }).sort((a,b) => String(b.published_at || b.first_seen_at || '').localeCompare(String(a.published_at || a.first_seen_at || '')));
   }
   function renderRecords() {
-    const matches = matchingRecords();
-    $('result-count').textContent = `${matches.length} registro${matches.length === 1 ? '' : 's'} · selecciona la fuente original para verificar el detalle.`;
+    const matches = matchingRecords(); renderChips();
+    $('result-count').textContent = 'Mostrando '+Math.min(matches.length,150)+' de '+fmtNum(records.filter(r=>r.record_type!=='evento').length)+' registros'+(matches.length>150?' · '+fmtNum(matches.length)+' coincidencias':'')+'.';
     const list = $('record-list'); list.replaceChildren();
     if (!matches.length) {
       const p = document.createElement('p'); p.className='empty-state';
-      p.textContent = records.length ? 'No hay registros que coincidan con estos filtros.' : 'Los registros aparecerán tras la primera ejecución de los conectores.';
+      p.textContent = records.length ? 'No hay registros que coincidan con estos filtros.' : 'No hay registros disponibles para esta consulta.';
       list.appendChild(p); return;
     }
     for (const r of matches.slice(0,150)) {
       const card = document.createElement('article'); card.className='record-card';
       const tags = (r.tags||[]).slice(0,4).map(t=>`<span class="tag">${esc(t)}</span>`).join('');
-      card.innerHTML = `<div class="record-date">${fmtDate(r.published_at || r.first_seen_at)}</div><div><span class="record-type">${esc(labelType(r.record_type))}</span><h3 class="record-title"><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></h3><p class="record-summary">${esc(r.summary || 'Sin descripción breve en la fuente.')}</p><div class="record-meta"><span>${esc(r.organization || 'Organismo no identificado')}</span>${r.bulletin ? `<span>Boletín ${esc(r.bulletin)}</span>`:''}${r.status ? `<span>${esc(r.status)}</span>`:''}${r.event_date ? `<span>Sesión ${fmtDate(r.event_date)}${r.start_time ? ` · ${esc(r.start_time)}` : ''}</span>`:''}${tags}</div></div><a class="record-source" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>`;
+      card.innerHTML = `<div class="record-date">${fmtDate(r.published_at || r.first_seen_at)}</div><div><span class="record-type">${esc(labelType(r.record_type))}</span><h3 class="record-title"><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a></h3><p class="record-summary">${esc(r.summary || 'Sin descripción breve en la fuente.')}</p><div class="record-meta"><span>${esc(r.organization || 'Organismo no identificado')}</span>${r.bulletin ? `<span>Boletín ${esc(r.bulletin)}</span>`:''}${r.status ? `<span class="semantic-status">${esc(r.status)}</span>`:''}${r.event_date ? `<span>Sesión ${fmtDate(r.event_date)}${r.start_time ? ` · ${esc(r.start_time)}` : ''}</span>`:''}${tags}</div></div><a class="record-source" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>`;
       list.appendChild(card);
     }
   }
@@ -98,14 +111,14 @@
   function renderSources() {
     const target = $('source-list'); target.replaceChildren();
     const rows = status.sources || [];
-    if (!rows.length) { target.innerHTML='<p class="empty-state">Las fuentes aún no se han consultado desde este repositorio.</p>'; return; }
+    if (!rows.length) { target.innerHTML='<p class="empty-state">No hay información reciente de cobertura. Consulta el catastro de fuentes.</p>'; return; }
     for (const s of rows) {
       const row = document.createElement('div'); row.className='source-row';
       const ageHours = s.last_success_at ? (Date.now() - new Date(s.last_success_at).getTime()) / 3600000 : Infinity;
       const isStale = ageHours > Math.max(2 * Number(s.frequency_hours || 24), 6);
-      const label = s.status === 'error' ? 'error' : (s.status === 'unconfigured' ? 'requiere clave' : (!s.last_success_at ? 'sin captura' : (isStale ? 'desactualizada' : 'correcta')));
-      const stateClass = label === 'correcta' ? 'ok' : (label === 'error' ? 'error' : '');
-      row.innerHTML = `<span class="source-dot ${stateClass}" aria-hidden="true"></span><span>${esc(s.name)}<small>Intento: ${fmtDate(s.last_attempt_at)} · Último éxito: ${fmtDate(s.last_success_at)} · ${fmtNum(s.items_seen || 0)} elementos</small>${s.error ? `<small>${esc(s.error)}</small>`:''}</span><span class="source-status">${esc(label)}</span>`;
+      const label = s.status === 'error' ? 'no disponible' : (s.status === 'unconfigured' ? 'pendiente de acceso' : (!s.last_success_at ? 'sin actualización' : (isStale ? 'desactualizada' : 'correcta')));
+      const stateClass = label === 'correcta' ? 'ok' : (label === 'no disponible' ? 'error' : '');
+      row.innerHTML = `<span class="source-dot ${stateClass}" aria-hidden="true"></span><span>${esc(s.name)}<small>Intento: ${fmtDate(s.last_attempt_at)} · Último éxito: ${fmtDate(s.last_success_at)} · ${fmtNum(s.items_seen || 0)} elementos</small></span><span class="source-status">${esc(label)}</span>`;
       target.appendChild(row);
     }
   }
@@ -146,7 +159,7 @@
   function renderStatistics() {
     const indicators = statistics.indicators || [], select = $('indicator-select'); select.replaceChildren();
     for (const item of indicators) { const opt=document.createElement('option'); opt.value=item.id; opt.textContent=item.title; select.appendChild(opt); }
-    if (!indicators.length) { select.innerHTML='<option value="">Sin series disponibles</option>'; $('indicator-note').textContent='No hay series cargadas desde los conectores.'; $('key-metrics').innerHTML='<p class="empty-state">Sin indicadores publicados.</p>'; return; }
+    if (!indicators.length) { select.innerHTML='<option value="">Sin series disponibles</option>'; $('indicator-note').textContent='No hay series disponibles para este período.'; $('key-metrics').innerHTML='<p class="empty-state">Sin indicadores publicados.</p>'; return; }
     const current = indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
     $('statistics-meta').textContent=`${indicators.length} series · datos con período y fuente identificados`;
     const cards = indicators.slice(0,3).map(item=>{const latest=latestIndicator(item);return `<article class="metric-card"><span>${esc(item.title)}</span><strong>${fmtNum(latest?.value,1)}</strong><small>${esc(item.unit||'unidad no declarada')} · ${esc(latest?.period||'sin período')}</small></article>`;}).join('');
@@ -180,10 +193,19 @@
   }
   function renderRegions() {
     const rows=(statistics.territories?.regions||[]).slice().sort((a,b)=>String(a.region).localeCompare(String(b.region),'es'));
-    $('region-table').innerHTML=rows.length?rows.map(r=>`<tr><td>${esc(r.region||'')}</td><td>${r.services?.fixed?.percent==null?'—':`${fmtNum(r.services.fixed.percent,1)}%`}</td><td>${r.services?.mobile?.percent==null?'—':`${fmtNum(r.services.mobile.percent,1)}%`}</td><td>${r.services?.satellite?.percent==null?'—':`${fmtNum(r.services.satellite.percent,1)}%`}</td></tr>`).join(''):'<tr><td colspan="4">Sin datos regionales.</td></tr>';
+    const bar=(v)=>v==null?'—':'<div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,Number(v)))+'%"></span><b>'+fmtNum(v,1)+'%</b></div>';
+    $('region-table').innerHTML=rows.length?rows.map(r=>'<tr><td>'+esc(r.region||'')+'</td><td>'+bar(r.services?.fixed?.percent)+'</td><td>'+bar(r.services?.mobile?.percent)+'</td><td>'+bar(r.services?.satellite?.percent)+'</td></tr>').join(''):'<tr><td colspan="4">Información regional no disponible.</td></tr>';
     $('regional-meta').textContent=`${statistics.territories?.reference_period||'2024'} · INE · hogares que declaran el servicio`;
   }
-  function pctColor(value) { if(value==null)return '#e5e9e6'; if(value<25)return '#d9eee9'; if(value<50)return '#a9d7cb'; if(value<75)return '#60a99a'; return '#24756e'; }
+  let thresholds=[25,50,75];
+  function updateLegend(rows){
+    const vals=rows.map(r=>r.pct).filter(v=>v!=null&&Number.isFinite(Number(v))).map(Number).sort((a,b)=>a-b);
+    const q=p=>{const i=(vals.length-1)*p, lo=Math.floor(i);return vals[lo]+(vals[Math.ceil(i)]-vals[lo])*(i-lo);};
+    thresholds=vals.length?[q(.25),q(.5),q(.75)]:[25,50,75];
+    const edges=[vals.length?vals[0]:0,...thresholds,vals.length?vals.at(-1):100];
+    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador (%)':'Escala de referencia (%)')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtNum(v,1)+'–'+fmtNum(edges[i+1],1)+'</span>').join('')+'<span>Gris: sin dato</span>';
+  }
+  function pctColor(value) {if(value==null)return '#e5e9e6';return value<thresholds[0]?'#d9eee9':value<thresholds[1]?'#a9d7cb':value<thresholds[2]?'#60a99a':'#24756e';}
   function renderMap() {
     if(!window.L) { $('atlas-meta').textContent='La biblioteca de mapas no está disponible'; return; }
     const features=window.territoryGeo?.features||[];
@@ -192,11 +214,12 @@
       window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
     }
     if(mapLayer) { map.removeLayer(mapLayer); mapLayer=null; }
-    if(!features.length) { $('atlas-meta').textContent='Esperando cartografía comunal de la fuente MOP'; $('map-note').textContent='El mapa se activa cuando el conector cartográfico haya guardado el conjunto de datos.'; return; }
+    if(!features.length) { updateLegend(territoryRows($('map-level').value,$('map-service').value,$('territory-region').value)); renderTerritoryTable(); $('atlas-meta').textContent='Cartografía comunal no disponible'; $('map-note').textContent='Consulta los datos territoriales disponibles en la tabla. La capa comunal no está disponible.'; return; }
     const level=$('map-level').value, service=$('map-service').value, regionCode=$('territory-region').value;
     const hasCommunes=(statistics.territories?.communes||[]).length>0;
     const useCommune=level==='commune'&&hasCommunes;
     const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
+    updateLegend(statsRows);
     const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
     mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía MOP / IDE Chile',style:feature=>{
       const p=feature.properties||{}; const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0'); const data=lookup.get(key);
@@ -236,8 +259,8 @@
       return (!query||hay.includes(query))&&(!globalQuery||hay.includes(globalQuery))&&(!industryCats.length||(r.category_ids||[]).some(c=>industryCats.includes(c)))&&(!statusFilter||String(r.status||'')===statusFilter)&&(!regionFilter||normalize(region).includes(normalize(selectedRegion||regionFilter)));
     }).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
     const body=$('purchase-table');
-    const emptyMessage=purchases.length?'No hay licitaciones que coincidan con estos filtros.':'Sin licitaciones cargadas. Revisa si ChileCompra tiene configurado el ticket de API.';
-    body.innerHTML=rows.length?rows.slice(0,150).map(r=>`<tr><td>${fmtDate(r.published_at)}</td><td><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a><small>${esc(r.procurement_code||'')}</small></td><td>${esc(r.buyer||r.organization||'—')}</td><td>${esc(r.status||'—')}</td><td>${r.amount==null?'—':`${fmtNum(r.amount)} ${esc(r.currency||'')}`}</td></tr>`).join(''):`<tr><td colspan="5">${esc(emptyMessage)}</td></tr>`;
+    const emptyMessage=purchases.length?'No hay licitaciones que coincidan con estos filtros.':'No hay información de compras disponible. Consulta Mercado Público para verificar oportunidades vigentes.';
+    body.innerHTML=rows.length?rows.slice(0,150).map(r=>'<tr><td>'+fmtDate(r.published_at)+'</td><td>'+esc(r.procurement_code||'—')+'</td><td><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a></td><td>'+esc(r.buyer||r.organization||'—')+'</td><td>'+esc(r.status||'—')+'</td><td>'+esc(r.closing_at?fmtDate(r.closing_at):(r.awarded_at?fmtDate(r.awarded_at):'—'))+'</td><td class="num">'+(r.amount==null?'—':fmtNum(r.amount)+' '+esc(r.currency||'Moneda no informada'))+'</td></tr>').join(''):'<tr><td colspan="7">'+esc(emptyMessage)+' <a href="https://www.mercadopublico.cl/" target="_blank" rel="noopener noreferrer">Mercado Público ↗</a></td></tr>';
     $('purchases-meta').textContent=`${fmtNum(purchases.length)} licitaciones recopiladas · origen Mercado Público`;
   }
   function renderAgenda() {
@@ -258,12 +281,12 @@
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Los destaques se completarán tras la primera captura y el primer reporte semanal.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),getJSON('data/territories.geojson',{type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];
-    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderMap();renderPurchases();renderAgenda();
-    $('search').addEventListener('input',()=>{renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
+    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();route();window.addEventListener('hashchange',route);
+    $('search').addEventListener('input',()=>{if(location.hash!=='#radar' && $('search').value.trim())location.hash='radar';renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
     $('record-type').addEventListener('change',renderRecords);$('date-from').addEventListener('change',renderRecords);$('date-to').addEventListener('change',renderRecords);
-    $('clear-filters').addEventListener('click',()=>{$('search').value='';$('category').value='';$('industry').value='';$('record-type').value='';$('date-from').value='';$('date-to').value='';selectedCategory='';selectedIndustry='';updateTopics();renderRecords();renderAgenda();updateURL();});
+    $('clear-filters').addEventListener('click',()=>{$('search').value='';$('category').value='';$('industry').value='';$('record-type').value='';$('date-from').value='';$('date-to').value='';selectedCategory='';selectedIndustry='';updateTopics();renderRecords();renderAgenda();renderPurchases();updateURL();});
     $('download-filtered').addEventListener('click',downloadFilteredRecords);
     $('map-service').addEventListener('change',()=>{renderMap();renderRegions();});$('map-level').addEventListener('change',renderMap);$('territory-region').addEventListener('change',renderMap);
     $('purchase-search').addEventListener('input',renderPurchases);$('purchase-status').addEventListener('change',renderPurchases);$('purchase-region').addEventListener('change',renderPurchases);
@@ -272,7 +295,7 @@
     if(params.has('q'))$('search').value=params.get('q');
     if(params.has('category')){$('category').value=params.get('category');selectedCategory=params.get('category');updateTopics();}
     if(params.has('industry')){$('industry').value=params.get('industry');selectedIndustry=params.get('industry');}
-    renderRecords();renderAgenda();renderSearchMeta();
+    renderRecords();renderAgenda();renderPurchases();renderSearchMeta();
   }
   init();
 })();

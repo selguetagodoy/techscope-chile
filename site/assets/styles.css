@@ -53,3 +53,20 @@ button,input,select{font:inherit}
 @media(max-width:850px){.main-nav{gap:18px}.stats-layout{grid-template-columns:1fr}.metric-rail{grid-template-columns:repeat(3,1fr)}.atlas-layout{grid-template-columns:1fr}.atlas-side{display:grid;grid-template-columns:190px 1fr;gap:12px}.atlas-side>.footnote{grid-column:1/-1}.atlas-side .table-scroll{max-height:260px}.report-list{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:650px){.wrap{width:min(100% - 26px,600px)}.header-row{padding:10px 0;flex-wrap:wrap;gap:9px}.brand{min-width:unset;flex:1}.brand-mark{width:32px;height:32px}.brand strong{font-size:11px}.search-box{order:3;flex:1 1 100%;max-width:none;margin:0}.source-link{font-size:9px}.main-nav{gap:18px;min-height:39px}.main-nav a{font-size:10px}.hero{grid-template-columns:1fr;padding:23px 19px;gap:16px;min-height:0}.hero h1{font-size:36px}.hero-aside{padding:13px}.hero-aside strong{font-size:21px}.topic-list{grid-template-columns:repeat(2,1fr)}.topic-button{min-height:74px;padding:9px}.topic-button strong{font-size:10px}.topic-button small{font-size:8px}.industry-row{align-items:flex-start;flex-wrap:wrap}.industry-row select{width:100%}.weekly-list{grid-template-columns:1fr}.section-heading{align-items:start}.section-heading h2{font-size:22px}.data-note{display:none}.panel-controls{align-items:stretch;flex-direction:column}.panel-controls select{width:100%;min-width:0}.chart-frame{height:240px}.metric-rail{grid-template-columns:1fr}.subsection-heading{align-items:start;gap:10px}.atlas-toolbar{display:grid;grid-template-columns:1fr 1fr}.atlas-toolbar label:last-child{grid-column:1/-1}.atlas-toolbar select{width:100%;min-width:0}#digital-map{height:360px}.atlas-side{grid-template-columns:1fr}.atlas-side>.footnote{grid-column:auto}.atlas-side .table-scroll{max-height:250px}.compact-filters label{flex:1 1 42%}.compact-filters input{min-width:0;width:100%}.filters label{flex:1 1 42%}.filters select,.filters input{width:100%;min-width:0}.record-card{grid-template-columns:66px 1fr;gap:8px;padding:11px}.record-source{grid-column:2;white-space:normal}.record-title{font-size:12px}.record-summary{font-size:10px}.agenda-card{grid-template-columns:74px 1fr;gap:8px;padding:10px}.agenda-card>a{grid-column:2}.report-list,.source-list{grid-template-columns:1fr}.catalog-tools{align-items:stretch;flex-direction:column}.catalog-tools input,.catalog-tools select{width:100%;min-width:0}.catalog-tools a{margin-left:0}.page-footer{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Executive navigation and accessible view state */
+[data-view][hidden], [hidden]{display:none!important}
+.main-nav{gap:32px;min-height:50px}.main-nav a{font-size:13px;font-weight:600;padding:13px 0}
+.header-row{min-height:68px}.source-link{font-size:11px;font-weight:500;color:var(--muted)}
+.hero{margin-top:24px;min-height:250px}.executive-metrics{gap:0;padding:0}
+.executive-metric{padding:13px 18px;display:grid;gap:3px;border-bottom:1px solid #53676e}
+.executive-metric:last-child{border:0}.executive-metric small{color:#b8ccce;font-size:10px}
+.executive-metric strong{font-variant-numeric:tabular-nums}
+.active-filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 10px}.active-filters:empty{display:none}
+.filter-chip,.semantic-status{border:1px solid #c9ded6;background:#edf5f1;color:#26624d;border-radius:12px;padding:3px 9px;font-size:11px}
+.filter-chip{cursor:pointer}.filter-chip:hover{background:#d5eae0}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.inline-bar{position:relative;min-width:84px;height:22px;background:#eef4f1;border-radius:3px;overflow:hidden;font-variant-numeric:tabular-nums}
+.inline-bar span{position:absolute;inset:0 auto 0 0;background:#b9ded3}.inline-bar b{position:relative;display:block;text-align:right;padding:3px 5px;font-size:11px}
+#radar-preview{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:650px){.main-nav{gap:18px}.main-nav a{font-size:12px}.hero{margin-top:15px}.source-link{font-size:10px}#radar-preview{grid-template-columns:1fr}}

@@ -7,7 +7,7 @@
   <title>TechScope Chile · Observatorio digital</title>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
   <link rel="alternate" type="application/rss+xml" title="TechScope Chile · Reportes" href="feed.xml">
-  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/styles.css?v=20261128-ux2">
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,41 +18,37 @@
         <span><strong>TECHSCOPE CHILE</strong><small>OBSERVATORIO DE ECONOMÍA DIGITAL</small></span>
       </a>
       <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Buscar en normas, proyectos, datos…" aria-label="Buscar en TechScope Chile"></label>
-      <a class="source-link" href="#cobertura">Fuentes y cobertura</a>
+      <a class="source-link" id="header-update" href="#cobertura">Actualización y fuentes</a>
     </div>
     <nav class="main-nav wrap" aria-label="Navegación principal">
-      <a href="#main" class="active">Inicio</a><a href="#destacados">Semana</a><a href="#novedades">Radar</a><a href="#estadisticas">Estadísticas</a><a href="#atlas">Atlas</a><a href="#licitaciones">Licitaciones</a><a href="#agenda">Agenda</a><a href="#reportes">Reportes</a>
-    </nav>
+<a href="#resumen" data-nav="resumen">Resumen</a><a href="#radar" data-nav="radar">Radar y agenda</a><a href="#datos" data-nav="datos">Datos y atlas</a><a href="#licitaciones" data-nav="licitaciones">Licitaciones</a><a href="#reportes" data-nav="reportes">Reportes y fuentes</a>
+</nav>
   </header>
   <main id="main" class="wrap">
-    <div id="build-state" class="state-banner" role="status">Consultando estado del conjunto de datos…</div>
-    <section class="hero" aria-labelledby="hero-title">
+
+    <section class="hero" data-view="resumen" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow"><span class="status-led"></span> OBSERVATORIO DIGITAL DE CHILE</p>
+        <p class="eyebrow"><span class="status-led"></span> POLÍTICA PÚBLICA · MERCADO · CONECTIVIDAD</p>
         <h1 id="hero-title">Tecnología y regulación,<br>en una sola vista.</h1>
         <p class="hero-copy">Información pública de economía digital, documentos oficiales, actividad legislativa y estadísticas. Cada registro conserva su fuente original.</p>
-        <a class="button" href="#novedades">Explorar información <span aria-hidden="true">→</span></a>
+        <a class="button" href="#radar">Consultar radar regulatorio →</a>
       </div>
-      <aside class="hero-aside" aria-label="Estado de captura">
-        <p class="aside-label">ESTADO DEL OBSERVATORIO</p>
-        <strong id="overall-state">Sin captura</strong>
-        <span id="updated-at">Aún no se ha ejecutado una captura en este repositorio.</span>
-        <span class="aside-foot">La fecha refleja la última ejecución y el estado de cobertura por fuente.</span>
-      </aside>
+      <aside class="hero-aside executive-metrics" aria-label="Indicadores de síntesis" id="executive-metrics"><p>Indicadores del observatorio</p></aside>
     </section>
 
-    <section class="topic-section" aria-labelledby="topic-title">
-      <div class="section-heading"><div><h2 id="topic-title">Explorar por tema</h2><p>Materias de consulta y combinaciones rápidas para industrias.</p></div><a href="#novedades">Ver registros ↓</a></div>
-      <div id="topic-list" class="topic-list"><span class="muted">Cargando taxonomía…</span></div>
+    <section class="topic-section" data-view="radar" hidden aria-labelledby="topic-title">
+      <div class="section-heading"><div><h2 id="topic-title">Explorar por tema</h2><p>Materias de consulta y combinaciones rápidas para industrias.</p></div><a href="#radar">Ver registros ↓</a></div>
+      <div id="topic-list" class="topic-list"><span class="muted">Materias de consulta.</span></div>
       <div class="industry-row"><label for="industry">Filtro por industria</label><select id="industry"><option value="">Todas las industrias</option></select><span>El filtro puede combinarse con materia y búsqueda.</span></div>
     </section>
 
-    <section id="destacados" class="section weekly-section" aria-labelledby="weekly-title">
+    <section id="destacados" data-view="resumen" class="section weekly-section" aria-labelledby="weekly-title">
       <div class="section-heading"><div><h2 id="weekly-title">Destaques de la semana</h2><p id="weekly-meta">Selección factual de novedades registradas durante los últimos siete días.</p></div><a href="#reportes">Ver reportes →</a></div>
       <div id="weekly-list" class="weekly-list"><p class="empty-state">Los destaques se completarán tras la primera captura y el primer reporte semanal.</p></div>
     </section>
 
-    <section id="estadisticas" class="section" aria-labelledby="statistics-title">
+    <section data-view="resumen" class="section"><div class="section-heading"><div><h2>Últimos registros del radar</h2><p>Documentos recientes con acceso a la fuente original.</p></div><a href="#radar">Ver radar completo →</a></div><div id="radar-preview" class="weekly-list"></div></section>
+<section id="estadisticas" data-view="datos" hidden class="section" aria-labelledby="statistics-title">
       <div class="section-heading"><div><h2 id="statistics-title">Estadísticas digitales</h2><p>Series oficiales, período, unidad y enlace directo a la fuente.</p></div><span class="data-note" id="statistics-meta">Datos disponibles según sus fechas de referencia</span></div>
       <div class="stats-layout">
         <div class="chart-panel">
@@ -67,50 +63,50 @@
       <p class="footnote">Las cifras censales corresponden a hogares y al período de referencia indicado. No son mediciones de cobertura ni velocidad de red.</p>
     </section>
 
-    <section id="atlas" class="section" aria-labelledby="atlas-title">
-      <div class="section-heading"><div><h2 id="atlas-title">Atlas digital de Chile</h2><p>Consulta territorial sencilla con cartografía comunal y datos publicados por fuente.</p></div><span class="data-note" id="atlas-meta">Sin geometrías cargadas</span></div>
+    <section id="atlas" data-view="datos" hidden class="section" aria-labelledby="atlas-title">
+      <div class="section-heading"><div><h2 id="atlas-title">Atlas digital de Chile</h2><p>Consulta territorial sencilla con cartografía comunal y datos publicados por fuente.</p></div><span class="data-note" id="atlas-meta">Cartografía pendiente de disponibilidad</span></div>
       <div class="atlas-toolbar"><label for="map-service">Indicador territorial<select id="map-service"><option value="fixed">Hogares con Internet fija</option><option value="mobile">Hogares con Internet móvil</option><option value="satellite">Hogares con Internet satelital</option></select></label><label for="map-level">Detalle<select id="map-level"><option value="region">Región</option><option value="commune">Comuna</option></select></label><label for="territory-region">Filtrar por región<select id="territory-region"><option value="">Todas las regiones</option></select></label></div>
-      <div class="atlas-layout"><div id="digital-map" role="img" aria-label="Mapa de Chile por comuna" tabindex="0"></div><aside class="atlas-side"><div class="legend"><strong>Porcentaje de hogares</strong><span><i class="legend-swatch l1"></i>0–25%</span><span><i class="legend-swatch l2"></i>25–50%</span><span><i class="legend-swatch l3"></i>50–75%</span><span><i class="legend-swatch l4"></i>75–100%</span></div><p id="map-note" class="footnote">Los colores representan la proporción declarada por hogares en la fuente seleccionada.</p><div class="table-scroll compact-scroll"><table class="data-table"><thead><tr><th>Territorio</th><th>Hogares</th><th>Porcentaje</th></tr></thead><tbody id="territory-table"><tr><td colspan="3">Sin datos territoriales.</td></tr></tbody></table></div></aside></div>
-      <p class="footnote">Cartografía DPA IDE Chile / SUBDERE 2018, publicada por MOP. Referencia preliminar; revisar atribución y circulación con DIFROL antes de redistribuir datos cartográficos derivados. No se muestran capas de infraestructura crítica.</p>
+      <div class="atlas-layout"><div id="digital-map" role="img" aria-label="Mapa de Chile por comuna" tabindex="0"></div><aside class="atlas-side"><div class="legend" id="map-legend"><strong>Porcentaje de hogares</strong><span><i class="legend-swatch l1"></i>0–25%</span><span><i class="legend-swatch l2"></i>25–50%</span><span><i class="legend-swatch l3"></i>50–75%</span><span><i class="legend-swatch l4"></i>75–100%</span></div><p id="map-note" class="footnote">Los colores representan la proporción declarada por hogares en la fuente seleccionada.</p><div class="table-scroll compact-scroll"><table class="data-table"><thead><tr><th>Territorio</th><th>Hogares</th><th>Porcentaje</th></tr></thead><tbody id="territory-table"><tr><td colspan="3">Información territorial no disponible.</td></tr></tbody></table></div></aside></div>
+      <p class="footnote">Referencia territorial: Censo 2024 y cartografía oficial disponible. Consulta las limitaciones metodológicas en Fuentes y cobertura.</p>
     </section>
 
-    <section id="licitaciones" class="section" aria-labelledby="purchases-title">
+    <section id="licitaciones" data-view="licitaciones" hidden class="section" aria-labelledby="purchases-title">
       <div class="section-heading"><div><h2 id="purchases-title">Licitaciones e inversión tecnológica</h2><p>Compras públicas encontradas por términos relacionados con tecnología.</p></div><span class="data-note" id="purchases-meta">Mercado Público</span></div>
       <div class="filters compact-filters"><label>Buscar licitación<input id="purchase-search" type="search" placeholder="Organismo, materia o código"></label><label>Estado<select id="purchase-status"><option value="">Todos los estados</option></select></label><label>Región<select id="purchase-region"><option value="">Todas las regiones</option></select></label></div>
-      <div class="table-scroll"><table class="data-table"><thead><tr><th>Publicación</th><th>Compra</th><th>Organismo</th><th>Estado</th><th>Monto</th></tr></thead><tbody id="purchase-table"><tr><td colspan="5">Las licitaciones aparecerán cuando el conector tenga acceso a la API.</td></tr></tbody></table></div>
+      <div class="table-scroll"><table class="data-table"><thead><tr><th>Publicación</th><th>ID Mercado Público</th><th>Compra</th><th>Organismo</th><th>Estado</th><th>Cierre / adjudicación</th><th class="num">Monto</th></tr></thead><tbody id="purchase-table"><tr><td colspan="7">Información de compras aún no disponible. Consulta Mercado Público.</td></tr></tbody></table></div>
     </section>
 
-    <section id="agenda" class="section" aria-labelledby="agenda-title">
+    <section id="agenda" data-view="radar" hidden class="section" aria-labelledby="agenda-title">
       <div class="section-heading"><div><h2 id="agenda-title">Agenda digital</h2><p>Sesiones y acontecimientos con fuente directa.</p></div><span class="data-note" id="agenda-meta">Próximas fechas verificadas</span></div>
       <div id="agenda-list" class="agenda-list"><p class="empty-state">Aún no hay eventos próximos cargados.</p></div>
     </section>
 
-    <section id="novedades" class="section" aria-labelledby="items-title">
+    <section id="novedades" data-view="radar" hidden class="section" aria-labelledby="items-title">
       <div class="section-heading"><div><h2 id="items-title">Radar regulatorio y actividad legislativa</h2><p id="result-count">Registros con enlace a su fuente directa.</p></div><span class="data-note">Normas · Congreso · comunicados</span></div>
       <form id="filters" class="filters" onsubmit="return false">
         <label>Materia<select id="category"><option value="">Todas las materias</option></select></label>
-        <label>Tipo<select id="record-type"><option value="">Todos los tipos</option><option value="norma">Norma</option><option value="proyecto">Proyecto legislativo</option><option value="consulta">Consulta pública</option><option value="noticia">Noticia / comunicado</option><option value="evento">Agenda</option></select></label>
+        <label>Tipo<select id="record-type"><option value="">Todos los tipos</option><option value="norma">Norma</option><option value="proyecto">Proyecto legislativo</option><option value="consulta">Consulta pública</option><option value="noticia">Noticia / comunicado</option></select></label>
         <label>Desde<input id="date-from" type="date"></label><label>Hasta<input id="date-to" type="date"></label>
         <button id="download-filtered" class="quiet-button" type="button">Descargar selección CSV</button><button id="clear-filters" class="quiet-button" type="button">Limpiar filtros</button>
       </form>
       <p class="classification-note">Las categorías se asignan por coincidencia temática y pueden requerir verificación en la fuente original.</p>
-      <div id="record-list" class="record-list" aria-live="polite"><p class="empty-state">Los registros aparecerán tras la primera ejecución de los conectores.</p></div>
+      <div id="active-filters" class="active-filters" aria-label="Filtros activos"></div><div id="record-list" class="record-list" aria-live="polite"><p class="empty-state">No hay registros disponibles para esta consulta.</p></div>
     </section>
 
-    <section id="reportes" class="section report-section" aria-labelledby="report-title">
+    <section id="reportes" data-view="reportes" hidden class="section report-section" aria-labelledby="report-title">
       <div class="section-heading"><div><h2 id="report-title">Centro de reportes</h2><p>Cortes diarios, destaques semanales y compendios mensuales.</p></div><a id="rss-link" href="feed.xml">RSS / Atom ↗</a></div>
       <div id="report-list" class="report-list"><p class="empty-state">Aún no hay reportes generados.</p></div>
     </section>
 
-    <section id="cobertura" class="section coverage-section" aria-labelledby="coverage-title">
+    <section id="cobertura" data-view="reportes" hidden class="section coverage-section" aria-labelledby="coverage-title">
       <div class="section-heading"><div><h2 id="coverage-title">Fuentes y cobertura</h2><p>Una captura fallida conserva el último conjunto válido y se identifica aquí.</p></div></div>
-      <div id="source-list" class="source-list"><p class="empty-state">Las fuentes aún no se han consultado desde este repositorio.</p></div>
-      <details class="catalog-panel"><summary>Ver catastro de fuentes públicas y clasificación A / B / C</summary><div class="catalog-tools"><label>Buscar fuente<input id="source-catalog-search" type="search" placeholder="Organismo, API, formato…"></label><label>Automatización<select id="source-catalog-class"><option value="">Todas</option><option value="A">A · inmediata</option><option value="B">B · extracción adicional</option><option value="C">C · futura</option></select></label><a href="data/source-catalog.json" download>Descargar JSON ↗</a></div><div class="table-scroll"><table class="data-table source-catalog-table"><thead><tr><th>Clase</th><th>Fuente</th><th>Formatos / datos</th><th>Frecuencia e historia</th><th>Automatización y acceso</th><th>Restricciones</th></tr></thead><tbody id="source-catalog-list"><tr><td colspan="6">Cargando catastro.</td></tr></tbody></table></div></details>
+      <p class="footnote">Metodología territorial: los códigos comunales del Censo 2024 se contrastan con la cartografía disponible. No se imputan valores ni se presume homologación entre límites de años distintos.</p><div id="source-list" class="source-list"><p class="empty-state">Las fuentes aún no se han consultado desde este repositorio.</p></div>
+      <details class="catalog-panel"><summary>Ver catastro de fuentes públicas y clasificación A / B / C</summary><div class="catalog-tools"><label>Buscar fuente<input id="source-catalog-search" type="search" placeholder="Organismo, API, formato…"></label><label>Automatización<select id="source-catalog-class"><option value="">Todas</option><option value="A">A · inmediata</option><option value="B">B · extracción adicional</option><option value="C">C · futura</option></select></label><a href="data/source-catalog.json" download>Descargar JSON ↗</a></div><div class="table-scroll"><table class="data-table source-catalog-table"><thead><tr><th>Clase</th><th>Fuente</th><th>Formatos / datos</th><th>Frecuencia e historia</th><th>Automatización y acceso</th><th>Restricciones</th></tr></thead><tbody id="source-catalog-list"><tr><td colspan="6">Catastro de fuentes no disponible temporalmente.</td></tr></tbody></table></div></details>
     </section>
     <footer class="page-footer"><span>TECHSCOPE CHILE · Información pública con trazabilidad documental.</span><span>Zona horaria de presentación: America/Santiago</span></footer>
   </main>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
-  <script src="assets/app.js" defer></script>
+  <script src="assets/app.js?v=20261128-ux2" defer></script>
 </body>
 </html>
