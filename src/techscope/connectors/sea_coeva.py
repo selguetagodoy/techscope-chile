@@ -36,7 +36,8 @@ def grid(table):
         if cells:yield [cells.get(k) for k in range(max(cells)+1)]
 
 def parse_report(body,url,now):
-    doc=html.fromstring(body)
+    parser=html.HTMLParser(encoding="utf-8")
+    doc=html.fromstring(body,parser=parser)
     valid=0;output=[]
     for table in doc.xpath("//table"):
         cols=None
