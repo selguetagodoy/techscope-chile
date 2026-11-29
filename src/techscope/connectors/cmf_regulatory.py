@@ -11,7 +11,7 @@ from .common import FetchError, get_url, make_record
 from ..editorial import normalized
 
 
-DATE_RE = re.compile(r"\\b(\\d{1,2})[/-](\\d{1,2})[/-](20\\d{2})\\b")
+DATE_RE = re.compile(r"\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b")
 
 
 def _text(node) -> str:
@@ -47,14 +47,14 @@ def _official_url(value: str, base: str) -> str:
 def _document(body: bytes, response):
     encoding = None
     content_type = response.headers.get("Content-Type", "")
-    declared = re.search(r"""(?i)\\bcharset\\s*=\\s*['"]?([\\w.-]+)""", content_type)
+    declared = re.search(r"""(?i)\bcharset\s*=\s*['"]?([\w.-]+)""", content_type)
     if declared:
         encoding = declared.group(1)
     if not encoding and isinstance(body, (bytes, bytearray)):
-        meta = re.search(rb"""<meta[^>]+charset\\s*=\\s*['"]?\\s*([\\w.-]+)""", body[:4096], re.I)
+        meta = re.search(rb"""<meta[^>]+charset\s*=\s*['"]?\s*([\w.-]+)""", body[:4096], re.I)
         if meta:
             encoding = meta.group(1).decode("ascii", errors="ignore")
-        elif body.startswith((b"\\xff\\xfe", b"\\xfe\\xff")):
+        elif body.startswith((b"\xff\xfe", b"\xfe\xff")):
             encoding = "utf-16"
         else:
             encoding = "utf-8"
@@ -77,7 +77,7 @@ def _fetch_open_consultations(source: dict, state: dict, now: datetime) -> list[
         deadline = _day(_text(cells[1]))
         title = _text(cells[2])
         onclick = " ".join(row.xpath(".//a/@onclick"))
-        identifier = re.search(r"modalDocumento\\s*\\(\\s*(\\d+)\\s*\\)", onclick)
+        identifier = re.search(r"modalDocumento\s*\(\s*(\d+)\s*\)", onclick)
         if not published or not deadline or not title or not identifier:
             continue
         recognized += 1
@@ -131,12 +131,12 @@ def _fetch_recent_normative(source: dict, state: dict, now: datetime) -> list[di
         identifier_text = _text(cells[0])
         published = _day(_text(cells[1]))
         subject = _text(cells[2])
-        number_match = re.search(r"\\b(NCG|CIR|OFC)\\s*(?:N[º°.]?\\s*)?(\\d{1,6})\\b", identifier_text, re.I)
+        number_match = re.search(r"\b(NCG|CIR|OFC)\s*(?:N[º°.]?\s*)?(\d{1,6})\b", identifier_text, re.I)
         if not published or not subject or not number_match:
             continue
         links = row.xpath(".//a[@href]")
         pdf_anchor = next(
-            (a for a in links if re.search(r"\\.pdf(?:[?#].*)?$", a.get("href", ""), re.I)),
+            (a for a in links if re.search(r"\.pdf(?:[?#].*)?$", a.get("href", ""), re.I)),
             None,
         )
         if pdf_anchor is None:
