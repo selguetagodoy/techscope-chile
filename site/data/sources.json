@@ -212,5 +212,15 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "tdlc-news",
+    "name": "TDLC · noticias y actuaciones digitales",
+    "url": "https://www.tdlc.cl/noticias/",
+    "frequency_hours": 6,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]
