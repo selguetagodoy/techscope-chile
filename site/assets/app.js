@@ -506,7 +506,9 @@
       layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
       layer.on('click',()=>{if(data)showTerritory(data);});
     }}).addTo(map);
-    const bounds=mapLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
+    const focusFeatures=regionCode?features.filter(feature=>String(feature.properties?.cut_reg).padStart(2,'0')===String(regionCode).padStart(2,'0')):features;
+    const focusLayer=window.L.geoJSON({type:'FeatureCollection',features:focusFeatures});
+    const bounds=focusLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[14,14],maxZoom:8});
     const mapYear=window.territoryGeo?.metadata?.reference_year||'referencial';
     $('atlas-meta').textContent=`${features.length} polígonos comunales · ${useCommune?'datos comunales':'valores regionales'} · DPA ${mapYear}`;
     if(extMetric){
