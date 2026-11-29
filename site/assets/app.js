@@ -309,6 +309,7 @@
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download=`${item.id}.csv`;a.click();URL.revokeObjectURL(a.href);
   }
   function territoryRows(level, service, regionCode='') {
+    const extended=window.TechScopeInclusion?.rows(level,service,regionCode);if(extended)return extended;
     const dataset=statistics.territories||{};
     let rows=level==='commune'&&dataset.communes?.length?dataset.communes:dataset.regions||[];
     if(level==='commune'&&regionCode) rows=rows.filter(x=>String(x.region_code).padStart(2,'0')===regionCode);
@@ -327,23 +328,26 @@
 
   }
   let thresholds=[25,50,75];
+  function mapUnit(){return window.TechScopeInclusion?.metric($('map-service').value)?.unit||'%';}
+  function mapValue(v){return v==null?'Sin dato':`${fmtNum(v,1)} ${mapUnit()}`;}
   function updateLegend(rows){
     const vals=rows.map(r=>r.pct).filter(v=>v!=null&&Number.isFinite(Number(v))).map(Number).sort((a,b)=>a-b);
     const q=p=>{const i=(vals.length-1)*p, lo=Math.floor(i);return vals[lo]+(vals[Math.ceil(i)]-vals[lo])*(i-lo);};
     thresholds=vals.length?[q(.25),q(.5),q(.75)]:[25,50,75];
     const edges=[vals.length?vals[0]:0,...thresholds,vals.length?vals.at(-1):100];
-    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador (%)':'Escala de referencia (%)')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtNum(v,1)+'–'+fmtNum(edges[i+1],1)+'</span>').join('')+'<span>Gris: sin dato</span>';
+    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador ('+esc(mapUnit())+')':'Sin datos para el indicador')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtNum(v,1)+'–'+fmtNum(edges[i+1],1)+'</span>').join('')+'<span>Gris: sin dato</span>';
   }
   function pctColor(value) {if(value==null)return '#E2E8F0';return value<thresholds[0]?'#DCE7F5':value<thresholds[1]?'#93B4DF':value<thresholds[2]?'#3B6EB5':'#0B2545';}
   function renderMap() {
     const features=window.territoryGeo?.features||[];
-    const hasCommunes=(statistics.territories?.communes||[]).length>0;
+    const hasCommunes=(statistics.territories?.communes||[]).length>0||!!window.TechScopeInclusion?.loaded();
     const communeOption=$('map-level').querySelector('option[value="commune"]');communeOption.disabled=!hasCommunes;
     if(!hasCommunes&&$('map-level').value==='commune')$('map-level').value='region';
+    const extMetric=window.TechScopeInclusion?.metric($('map-service').value);if(extMetric&&extMetric.aggregation==='none')$('map-level').value='commune';
     if(!features.length||!window.L){
       $('digital-map').hidden=true;$('atlas-fallback').hidden=false;$('map-legend').hidden=true;
-      const rows=territoryRows('region',$('map-service').value).sort((a,b)=>['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(a.regionCode)-['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(b.regionCode));
-      $('atlas-fallback').innerHTML='<h3>Comparación regional · Censo 2024</h3><p>Mapa comunal en preparación. Datos regionales disponibles:</p>'+rows.map(r=>'<div class="atlas-bar"><span>'+esc(r.name)+'</span><div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,r.pct||0))+'%"></span><b>'+fmtNum(r.pct,1)+'%</b></div></div>').join('');
+      const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value).sort((a,b)=>['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(a.regionCode)-['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'].indexOf(b.regionCode));
+      $('atlas-fallback').innerHTML='<h3>Consulta territorial</h3><p>Cartografía no disponible; consulta los valores en la tabla:</p>'+rows.map(r=>'<div class="atlas-bar"><span>'+esc(r.name)+'</span><div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,mapUnit()==='%'?(r.pct||0):0))+'%"></span><b>'+esc(mapValue(r.pct))+'</b></div></div>').join('');
       $('atlas-meta').textContent='Comparación regional';$('map-note').textContent='Detalle comunal disponible cuando se incorporen los datos correspondientes.';renderTerritoryTable();return;
     }
     $('digital-map').hidden=false;$('atlas-fallback').hidden=true;$('map-legend').hidden=false;
@@ -364,20 +368,21 @@
     },onEachFeature:(feature,layer)=>{
       const p=feature.properties||{}; const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0'); const data=lookup.get(key);
       const name=useCommune?(p.comuna||data?.name):(p.region||data?.name);
-      layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':`${fmtNum(data.pct,1)}%`}`);
+      layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
       layer.on('click',()=>{if(data) showTerritory(data);});
     }}).addTo(map);
     const bounds=mapLayer.getBounds(); if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
     $('atlas-meta').textContent=`${features.length} polígonos comunales · DPA ${window.territoryGeo?.metadata?.reference_year||"referencial"}`;
     $('map-note').textContent=useCommune?'Datos comunales censales. Las comunas sin observación se muestran sin color.':(level==='commune'?'No hay desagregación comunal disponible; se muestra el dato regional correspondiente.':'Los polígonos comunales heredan el porcentaje regional del Censo 2024.');
+    if(extMetric)$('map-note').textContent=extMetric.label+' · '+extMetric.period+' · '+extMetric.source+'. Gris: sin dato. Los registros de infraestructura no equivalen a cobertura efectiva.';
     renderTerritoryTable();
   }
-  function showTerritory(data) { $('map-note').textContent=`${data.name}: ${fmtNum(data.pct,1)}% de hogares (${fmtNum(data.yes)} de ${fmtNum(data.total)}). Período de referencia ${statistics.territories?.reference_period||'2024'}.`; }
+  function showTerritory(data) { const m=window.TechScopeInclusion?.metric($('map-service').value);if(m){$('map-note').textContent=`${data.name}: ${mapValue(data.pct)}${data.yes!=null?' · '+fmtNum(data.yes)+' hogares':''}. ${m.period} · ${m.source}`;window.TechScopeInclusion?.selectCommune(data.code);return;} $('map-note').textContent=`${data.name}: ${fmtNum(data.pct,1)}% de hogares (${fmtNum(data.yes)} de ${fmtNum(data.total)}). Período de referencia ${statistics.territories?.reference_period||'2024'}.`; }
   function renderTerritoryTable() {
     const level=$('map-level').value, service=$('map-service').value, regionCode=$('territory-region').value;
     const rows=territoryRows(level,service,regionCode).sort((a,b)=>(b.pct??-1)-(a.pct??-1));
-    const visible=rows;
-    $('territory-table').innerHTML=visible.length?visible.map(r=>`<tr><td>${esc(r.name||'')}</td><td>${r.yes==null?'—':fmtNum(r.yes)}</td><td>${r.pct==null?'—':`${fmtNum(r.pct,1)}%`}</td></tr>`).join(''):'<tr><td colspan="3">Sin datos para este nivel territorial.</td></tr>';
+    const visible=rows;const header=$('territory-table').closest('table').querySelectorAll('th');header[1].textContent='Hogares (n)';header[2].textContent=mapUnit()==='%'?'Porcentaje':'Valor ('+mapUnit()+')';
+    $('territory-table').innerHTML=visible.length?visible.map(r=>`<tr><td>${esc(r.name||'')}</td><td>${r.yes==null?'—':fmtNum(r.yes)}</td><td>${r.pct==null?'—':esc(mapValue(r.pct))}</td></tr>`).join(''):'<tr><td colspan="3">Sin datos para este nivel territorial.</td></tr>';
   }
   function populateRegions() {
     const select=$('territory-region'), purchase=$('purchase-region');
@@ -423,7 +428,7 @@
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),getJSON('data/purchases.json',{items:[]}),getJSON('data/events.json',{items:[]}),getJSON('data/source-catalog.json',{items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),getJSON('data/regulatory-library.json',{items:[]}),getJSON('data/cyber-obligations.json',{items:[]}),getJSON('data/oiv-register.json',{items:[]}),getJSON('data/regulatory-calendar.json',{items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
-    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
+    setStatus();renderTopics();renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);window.TechScopeInclusion?.init().then(()=>{if(document.querySelector('#atlas:not([hidden])'))renderMap();});
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{radarPage=1;selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
