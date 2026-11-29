@@ -1,6 +1,10 @@
 # TechScope Chile
 
-Observatorio estático de información pública sobre tecnología, regulación y economía digital en Chile. La versión local queda preparada para migrarse a un repositorio GitHub y publicarse desde GitHub Pages; **en este momento no crea repositorios ni despliega el sitio**.
+Observatorio estático de información pública sobre tecnología, regulación y economía digital en Chile. Proyecto independiente desarrollado por Sebastián Elgueta Godoy y publicado mediante GitHub Pages.
+
+**Sitio público:** https://selguetagodoy.github.io/techscope-chile/ · [Portafolio profesional](https://selguetagodoy.github.io/) · [HealthScope Chile](https://selguetagodoy.github.io/healthscope/)
+
+[![Captura y reportes](https://github.com/selguetagodoy/techscope-chile/actions/workflows/automation.yml/badge.svg)](https://github.com/selguetagodoy/techscope-chile/actions/workflows/automation.yml) [![Publicación](https://github.com/selguetagodoy/techscope-chile/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/selguetagodoy/techscope-chile/actions/workflows/deploy-pages.yml)
 
 ## Qué incluye
 
@@ -25,7 +29,7 @@ Fuentes oficiales y públicas
   → normalización, deduplicación y estado por fuente
   → data/*.json y data/datasets/*.json
   → generación de informes y archivos estáticos
-  → GitHub Pages (publicación manual)
+  → GitHub Pages (publicación automática tras capturas exitosas y manual)
 ```
 
 ## Captura local
@@ -48,7 +52,7 @@ En Windows, activa `.venv\\Scripts\\activate` y configura `PYTHONPATH=src` en CM
 
 La configuración de `config/sources.json` incluye Cámara, Senado, Diario Oficial, BCN LeyChile, ANCI, feeds RSS de SUBTEL y FNE, Pisapapeles, agenda de comisiones de la Cámara, series SUBTEL, Censo 2024, Banco Mundial y límites comunales DPA del MOP.
 
-ChileCompra requiere un ticket gratuito de API, obtenido según el procedimiento oficial de Mercado Público. Al migrar, se guarda en **Settings → Secrets and variables → Actions** con el nombre `CHILECOMPRA_API_TICKET`. Mientras no exista, TechScope conserva los datos previos y muestra “requiere clave”; no expone el valor en el sitio ni en los logs.
+ChileCompra requiere un ticket gratuito de API, obtenido según el procedimiento oficial de Mercado Público. El ticket se guarda en **Settings → Secrets and variables → Actions** con el nombre `CHILECOMPRA_API_TICKET`. Mientras no exista, TechScope conserva los datos previos y muestra “requiere clave”; no expone el valor en el sitio ni en los logs.
 
 `config/research_sources.json` mantiene el catastro investigado, formatos, frecuencia, cobertura histórica, granularidad, método, requisitos de acceso, restricciones y prioridad. Que una fuente figure en el catastro no significa que ya tenga un conector activo.
 
@@ -58,14 +62,14 @@ El workflow `automation.yml` captura cada tres horas, comprueba enlaces por lote
 
 La validación diaria recorre hasta 200 enlaces por ejecución y conserva un cursor, de modo que el control cubre progresivamente todo el registro sin revisar solo las publicaciones más recientes.
 
-## Pasar a GitHub
+## Configuración y publicación en GitHub
 
 1. Crear un repositorio y subir el contenido de esta carpeta a la rama principal.
 2. En **Settings → Actions → General**, permitir que los workflows escriban archivos en el repositorio.
 3. En **Settings → Pages**, seleccionar GitHub Actions como origen.
 4. Agregar el secreto `CHILECOMPRA_API_TICKET` cuando se quiera activar ese conector.
-5. Revisar la primera captura en la pestaña Actions. Las capturas actualizan los JSON y reportes, sin publicar automáticamente.
-6. Cuando se decida montar el sitio, ejecutar manualmente el workflow `TechScope · publicación manual en GitHub Pages`.
+5. Revisar las capturas en la pestaña Actions. Una ejecución exitosa activa el flujo de publicación.
+6. `TechScope · publicación en GitHub Pages` también se ejecuta cuando cambian archivos de `site/` en `main` y permite publicación manual.
 
 ## Reportes y filtros
 
@@ -89,7 +93,7 @@ Los registros incorporan `id`, `source_id`, `external_id`, `record_type`, `title
 ## Estructura del repositorio
 
 ```text
-.github/workflows/      automatización y publicación manual
+.github/workflows/      automatización y publicación
 config/                 fuentes activas, catastro y taxonomía
 data/                   registros, cursores y snapshots de conectores
 site/                   sitio estático y JSON públicos
