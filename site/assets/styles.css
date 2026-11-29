@@ -628,3 +628,12 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
 
 .ts-visual-pulse .pulse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:850px){.ts-visual-pulse .pulse-grid{grid-template-columns:1fr}}
 \n.section-heading .route-page-title{font:600 26px/1.2 var(--font-display,var(--font-sans));letter-spacing:-.035em;color:var(--navy);margin:0}\n@media(max-width:650px){.section-heading .route-page-title{font-size:23px}}\n
+
+/* Keep regional statistics controls visible on narrow screens. */
+@media(max-width:650px){
+  #estadisticas .subsection-heading{flex-wrap:wrap;justify-content:flex-start;align-items:flex-start;gap:8px 10px}
+  #estadisticas .subsection-heading h3{flex:1 1 100%}
+  #estadisticas .subsection-heading>*{min-width:0}
+  #estadisticas .subsection-heading a{white-space:normal}
+  #estadisticas .subsection-heading #download-regions{margin-left:auto}
+}
