@@ -2306,7 +2306,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "a5d7f6f7fd2e45e78963200f8836e729144aa5a6ab1de5413c07a80a816fa5a1",
+    "content_hash": "345253a099eee2a98eb7711f51d70cc5162d34785f3af5b2c05b05c6d074185f",
     "reason": "editorial_review_required"
   },
   {
@@ -2765,6 +2765,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:858-95-LE26",
+    "title": "ADQUISICIÓN DE MEMORIAS RAM Y SERVIDOR NAS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=858-95-LE26",
+    "content_hash": "d68e130afa7dd31024c581159ba068f972162e178e36ea028e5f871714ec0a32",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:3391-37-L126",
     "title": "SERVICIO DE EMISIÓN DE LICENCIAS MÉDICAS ELECTRÓNICAS Y NOTIFICACIÓN GES, POR EL PERIODO DE 24 MESES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3391-37-L126",
@@ -2800,10 +2807,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:633-71-LE26",
+    "title": "ADQUISICIÓN DE EQUIPOS INFORMÁTICOS PARA CONAF",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=633-71-LE26",
+    "content_hash": "748416f949303f86105562d7e01569c0884320eac0fd32ce28da69f894318e64",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:AVC26-00747",
     "title": "OpenSSH / Alpine Linux - Vulnerabilidad Crítica",
     "url": "https://csirt.gob.cl/alertas/avc26-00747/",
     "content_hash": "4ef61763683cd9cdf9bcb06d5c8dd45568cbdc278e65c91da3f09d10a4c05596",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1533460-15-LE26",
+    "title": "ADQUISICION DE SMARPHONES Y SERVICIO TELEFONIA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1533460-15-LE26",
+    "content_hash": "b76a851a81d1e2055fbb8c33078b8f66263bc76d66789c8e7353b51a5d9186be",
     "reason": "editorial_review_required"
   },
   {
@@ -2842,10 +2863,17 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:3134-111-LE26",
+    "title": "SERVIDOR PARA LA JURISDICCIÓN DE AYSÉN.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3134-111-LE26",
+    "content_hash": "0d156c49250dd1acd39223a6477b556d1f981556d26b31eccf3f9c01b2ebed3e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "f65b2aa16447a2c2cd99ad0706cfbc882f99923a4d1df32512dee3c499344cd1",
+    "content_hash": "bc889189925889c3df1fe62abf03c428a9f72e9570418c5ba79f09ddf100cb99",
     "reason": "editorial_review_required"
   },
   {
@@ -2853,6 +2881,13 @@
     "title": "INSTRUMENTOS MUSICALES Y ARTISTICOS",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2711-45-LE26",
     "content_hash": "9435639dcec0ea8fb44b9df303ebcd9ad04e3389e204f2a470e45917dfd8a363",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4455-61-LE26",
+    "title": "SERVICIO ARRIENDO DE SOFWARE DE ASISTENCIA CLOUD",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4455-61-LE26",
+    "content_hash": "629a2b3c42f7120520f39869a0db704cac53e4e20aff10d4e778a487cd64d6d2",
     "reason": "editorial_review_required"
   },
   {
@@ -2867,6 +2902,13 @@
     "title": "REPUESTOS MANTENCION Y REPARACION TELEVIGILANCIA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4928-33-LE26",
     "content_hash": "f1cb3f27ebd40c9abdc29e03123be4febc6dc7d24e0186437250ab0807acc89f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:584105-43-CO26",
+    "title": "ADQ. DE LIC. DE SOFTWARE DE OPTIMIZACIÓN MATEM",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=584105-43-CO26",
+    "content_hash": "1931f935d61b81f195cc3b46e879839fd0668e0c326d7f3247db98bb575b0e23",
     "reason": "editorial_review_required"
   },
   {
