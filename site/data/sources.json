@@ -31,8 +31,18 @@
   },
   {
     "id": "bcn-leychile",
-    "name": "BCN LeyChile · textos legales seguidos",
+    "name": "BCN LeyChile · XML legado (requiere API key)",
     "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma={law_id}",
+    "frequency_hours": 24,
+    "priority": null,
+    "enabled": false,
+    "disabled_reason": "El servicio XML legado de LeyChile requiere una API key; no está configurada. Se conservan los registros existentes y se usa BCN Datos Abiertos como alternativa.",
+    "alternative_sources": null
+  },
+  {
+    "id": "bcn-open-data",
+    "name": "BCN · datos abiertos de normas digitales",
+    "url": "https://datos.bcn.cl/sparql",
     "frequency_hours": 24,
     "priority": null,
     "enabled": true,
