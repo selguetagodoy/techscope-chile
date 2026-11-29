@@ -4,6 +4,8 @@ import copy
 import hashlib
 import json
 import logging
+import os
+from urllib.parse import urlsplit
 import shutil
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -42,15 +44,32 @@ def _content_hash(record: dict) -> str:
     return hashlib.sha256(blob.encode("utf-8")).hexdigest()
 
 
+def _migrated_identity(record):
+    source = record.get("source_id")
+    if source not in {"anci-news", "csirt-alerts"}:
+        return None
+    url = urlsplit(record.get("url") or "")
+    host = (url.hostname or "").lower().removeprefix("www.")
+    if host not in {"anci.gob.cl", "csirt.gob.cl"} or not url.path:
+        return None
+    return source, host, url.path.rstrip("/").lower()
+
+
 def _merge(records: list[dict], incoming: list[dict], captured_at: str):
     ids = _source_index(records)
+    identities = {key: i for i,r in enumerate(records) if (key := _migrated_identity(r))}
     created = updated = 0
     for item in incoming:
         if not item or not item.get("id") or not item.get("url") or not item.get("title"):
             continue
         new = dict(item)
-        digest = _content_hash(new)
+        key = _migrated_identity(new)
         index = ids.get(new["id"])
+        if index is None and key in identities:
+            index = identities[key]
+            # Preserve published detail URLs when an official feed changes its ID format.
+            new["id"] = records[index]["id"]
+        digest = _content_hash(new)
         if index is None:
             new["first_seen_at"] = captured_at
             new["updated_at"] = captured_at
@@ -59,6 +78,7 @@ def _merge(records: list[dict], incoming: list[dict], captured_at: str):
             new["content_hash"] = digest
             records.append(new)
             ids[new["id"]] = len(records) - 1
+            if key: identities[key] = len(records) - 1
             created += 1
             continue
         old = records[index]
@@ -110,6 +130,8 @@ def _status_template(source: dict, previous: dict | None = None):
         "items_new": prior.get("items_new", 0),
         "items_updated": prior.get("items_updated", 0),
         "error": prior.get("error"),
+        "capture_environment": prior.get("capture_environment"),
+        "last_success_environment": prior.get("last_success_environment"),
     }
 
 
@@ -126,6 +148,7 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
     state.setdefault("report_cursors", {})
     source_status = {x.get("id"): x for x in read_json(DATA / "source_status.json", {}).get("sources", [])}
     runs_this_time = 0
+    environment = "github_actions" if os.environ.get("GITHUB_ACTIONS") == "true" else "local_manual"
 
     for source in config.get("sources", []):
         if not source.get("enabled", True):
@@ -144,6 +167,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
             if source.get("requires_env") and not __import__("os").environ.get(source["requires_env"], "").strip():
                 source_run = {
                     "last_attempt_at": captured_at,
+                    "capture_environment": environment,
+                    "last_success_environment": previous.get("last_success_environment") or row.get("last_success_environment"),
                     "last_success_at": previous.get("last_success_at"),
                     "status": "unconfigured",
                     "items_seen": row.get("items_seen", 0),
@@ -184,6 +209,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                 incoming_count = len(incoming)
             source_run = {
                 "last_attempt_at": captured_at,
+                "capture_environment": environment,
+                "last_success_environment": environment,
                 "last_success_at": captured_at,
                 "status": "ok",
                 "items_seen": incoming_count,
@@ -198,6 +225,8 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
             state["http"] = http_before
             source_run = {
                 "last_attempt_at": captured_at,
+                "capture_environment": environment,
+                "last_success_environment": previous.get("last_success_environment") or row.get("last_success_environment"),
                 "last_success_at": previous.get("last_success_at"),
                 "status": "error",
                 "items_seen": 0,

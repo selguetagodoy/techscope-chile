@@ -246,9 +246,10 @@
       const label = s.status === 'error' ? 'no disponible' : (s.status === 'unconfigured' ? 'pendiente de acceso' : (!s.last_success_at ? 'sin actualización' : (isStale ? 'desactualizada' : 'correcta')));
       const stateClass = label === 'correcta' ? 'ok' : (label === 'no disponible' ? 'error' : '');
       const snapshot=s.id==='censo-2024-internet'&&statistics.territories?.snapshot?statistics.territories:(s.id==='subtel-internet-statistics'?(statistics.indicators||[]).find(i=>i.snapshot&&i.id?.startsWith('subtel-')):null);
+      const provenance=s.last_success_environment==='local_manual'?' ? Captura local':s.last_success_environment==='github_actions'?' ? GitHub Actions':'';
       const last=s.last_success_at?'Última consulta exitosa: '+fmtDate(s.last_success_at):'Sin consulta automática exitosa';
       const version=snapshot?' · Instantánea '+(snapshot.as_of?fmtDate(snapshot.as_of):'con período de referencia declarado'):'';
-      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version)+'</small></span><span class="source-status">'+esc(label)+'</span>';
+      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version+provenance)+'</small></span><span class="source-status">'+esc(label)+'</span>';
       target.appendChild(row);
     }
     for (const source of sources.filter(item => item.enabled === false)) {
