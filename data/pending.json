@@ -1,5 +1,12 @@
 [
   {
+    "id": "sec-protocol-consultations:https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf",
+    "title": "Consulta pública de protocolo de certificación SEC: PE Nº8/12:2026 · Estacion de Energía Portátil",
+    "url": "https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf",
+    "content_hash": "d384c3ba7fb6a39141f472492ac1cdd3803adf32108a4e53cb8dc4e555c93a61",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "senado-tramitacion:18858-04",
     "title": "Modifica la ley N° 20.370, General de Educación, para incorporar en el currículum escolar la formación en el conocimiento y uso responsable de la inteligencia artificial",
     "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18858",
@@ -2177,6 +2184,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261128/pags/20261128074746.html",
+    "title": "Fundador de Globant y el impacto de la IA: “El rol humano se eleva, no se pierde”",
+    "url": "http://www.df.cl/df-mas/punto-de-partida/fundador-de-globant-y-el-impacto-de-la-ia-el-rol-humano-se-eleva-no-se",
+    "content_hash": "ea66f0a6bfbdac84fea329eb80f23da077de6931e1836da2cafdce890b819279",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=327375",
     "title": "Navidad 2026: Un 87% comprará regalos, pero un 43% prevé gastar menos",
     "url": "https://chocale.cl/2026/11/navidad-2026-un-87-comprara-regalos-pero-un-43-preve-gastar-menos/",
@@ -2254,6 +2268,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cmf-recent-normative:NCG-583-2026-11-27",
+    "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
+    "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
+    "content_hash": "3042a4beb524ee1dd5a12b91f5d9477054c672873a70aa55a254c17e6ea5dd15",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29426",
+    "title": "María Jaraquemada destacó cómo la información pública ayuda a enfrentar la violencia digital contra las mujeres",
+    "url": "https://www.consejotransparencia.cl/maria-jaraquemada-destaco-como-la-informacion-publica-ayuda-a-enfrentar-la-violencia-digital-contra-las-mujeres/",
+    "content_hash": "f26eadc834c2cdced6becf03124e34a920ccfccd3e0284a3a17e8b8a9b4944a2",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106648",
     "title": "FNE analizó los 10 años de los Estudios de Mercado en su 23° Día de la Competencia",
     "url": "https://www.fne.gob.cl/fne-analizo-los-10-anos-de-los-estudios-de-mercado-en-su-23-dia-de-la-competencia/",
@@ -2317,10 +2345,31 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29295",
+    "title": "CPLT advierte sobre la importancia de la transparencia en el uso de la inteligencia artificial y los algoritmos en el Estado",
+    "url": "https://www.consejotransparencia.cl/cplt-advierte-sobre-la-importancia-de-la-transparencia-en-el-uso-de-la-inteligencia-artificial-y-los-algoritmos-en-el-estado/",
+    "content_hash": "cba5d619f5167c9c1d66cb7b9dad1db98e8d907b7f484857a3e7ff547d1c42a5",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49821",
     "title": "Más de 2,3 millones de números cambiaron de compañía entre enero y septiembre impulsados por la competencia del mercado móvil",
     "url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
     "content_hash": "c3df615fd021ac636f69863d32324b46bdffa30f071accec40cf09132b217764",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/",
+    "title": "Integración de los centros de datos en el Sistema Eléctrico Nacional: situación actual y proyección",
+    "url": "https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/",
+    "content_hash": "6c90c1520a2e091e6e4f7df92ceafc1d17989c4b3b0eb340cbea4066ad8a05a1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/data-center-integration-in-the-national-electric-system/",
+    "title": "Data Center Integration in the National Electric System",
+    "url": "https://www.coordinador.cl/presentaciones/data-center-integration-in-the-national-electric-system/",
+    "content_hash": "10d3a108de2abc22b8b3248a1dbcb0dd69e5b008431aeeb0acb171b3267749c1",
     "reason": "editorial_review_required"
   },
   {
@@ -2391,6 +2440,20 @@
     "title": "CMF establece nuevos plazos para la inscripción de operadores de tarjetas de pago",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html",
     "content_hash": "b5279ac97d1a68af88658da279c6a8e57960079d9e6211c25dd22ce320831c17",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-recent-normative:NCG-579-2026-11-03",
+    "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
+    "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
+    "content_hash": "9e883ae57a33fae9336cbb4a806171c18f100cdba0ac3ff4be6745683da0e4ce",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29061",
+    "title": "Destacada abogada María Jaraquemada asume presidencia con foco en nueva Ley de Transparencia, inteligencia artificial y capacitación ciudadana",
+    "url": "https://www.consejotransparencia.cl/consejo-para-la-transparencia-destacada-abogada-maria-jaraquemada-asume-presidencia-con-foco-en-nueva-ley-de-transparencia-inteligencia-artificial-y-capacitacion-ciudadana/",
+    "content_hash": "9fe7422a487a2efad71b440d2e5f9f047f00466ea536aa589c9077f46382917b",
     "reason": "editorial_review_required"
   },
   {
@@ -2889,6 +2952,13 @@
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf",
     "content_hash": "0f0aee9c0ce450353576ddfe888a4571028308dbbc942432fef2a2eb92d3b144",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-observacom:https://www.observacom.org/?p=35186",
+    "title": "Radio pública a la chilena: opinión sobre iniciativa legislativa del gobierno",
+    "url": "https://www.observacom.org/radio-publica-a-la-chilena-opinion-sobre-iniciativa-legislativa-del-gobierno/",
+    "content_hash": "06198ced1fe1c70eb05d8b2b5b172fa28400c6044422819168af0ab5925a8d85",
+    "reason": "out_of_scope"
   },
   {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608697.pdf",

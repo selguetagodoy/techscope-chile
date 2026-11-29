@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T11:07-03:00",
-  "item_count": 40,
+  "generated_at": "2026-11-29T11:35-03:00",
+  "item_count": 41,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -391,6 +391,19 @@
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original.",
       "related_instruments": [],
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/"
+    },
+    {
+      "id": "sec-protocol-consultations:https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf",
+      "date": "2026-07-16",
+      "title": "Consulta pública de protocolo de certificación SEC: PE Nº8/12:2026 · Estacion de Energía Portátil",
+      "organization": "SEC",
+      "kind": "Consulta de protocolo SEC",
+      "sector": "Regulación digital",
+      "date_basis": "extracted",
+      "status": "Fecha vencida",
+      "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original.",
+      "related_instruments": [],
+      "url": "https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf"
     },
     {
       "id": "subtel-consultations:consulta-f517796a7a8ef174ccbecb4e",

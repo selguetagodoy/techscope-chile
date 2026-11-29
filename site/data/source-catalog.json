@@ -1278,7 +1278,7 @@
       "name": "Coordinador Eléctrico Nacional · acceso abierto",
       "url": "https://www.coordinador.cl/desarrollo/documentos/acceso-abierto/informacion-publica-de-solicitudes-en-acceso-abierto/",
       "category": "Data Centers / Energía",
-      "detail": "Solicitudes públicas de acceso abierto e información de conexión.",
+      "detail": "Solicitudes públicas de acceso abierto e información de conexión. El canal de presentaciones del CEN se captura por separado; no cubre solicitudes de conexión.",
       "priority": "B · portal localizado",
       "format": "HTML/documentos",
       "cadence": "Semanal o según publicación; automatización pendiente salvo conector indicado",
@@ -2014,6 +2014,50 @@
       "connector_ids": [],
       "integration_status": "Catastro · sin captura automática",
       "automation_class": "C"
+    },
+    {
+      "id": "sea-coeva-datacenters",
+      "name": "SEA · tablas mensuales de calificación ambiental",
+      "category": "Data Centers",
+      "url": "https://www.sea.gob.cl/noticias",
+      "detail": "Resultados COEVA y dirección ejecutiva: proyecto, región, DIA/EIA, resultado, inversión en millones de USD y expediente oficial.",
+      "format": "HTML estructurado",
+      "cadence": "Diaria para novedades; publicación mensual",
+      "historical": "Histórico inicial diciembre 2024, febrero 2025 y octubre 2026; se amplía con publicaciones detectadas.",
+      "granularity": "Hito de calificación por expediente, no estado operacional.",
+      "method": "Reconocer columnas por encabezado, expandir celdas agrupadas y conservar ID de expediente y fuente; acumular resultados.",
+      "access": "Tablas oficiales accesibles en consulta web; pendiente validación del runner.",
+      "restrictions": "No representa el universo completo de ingresos, titularidad, capacidad eléctrica ni vigencia actual.",
+      "priority": "A · tablas oficiales localizadas, conector pendiente de ejecución",
+      "verification": "Se verificaron las tablas SEA de diciembre 2024, febrero 2025 y octubre 2026.",
+      "checked": "2026-11-29",
+      "connector_ids": [
+        "sea-coeva-datacenters"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
+      "automation_class": "A"
+    },
+    {
+      "id": "cen-presentaciones",
+      "name": "CEN · presentaciones técnicas",
+      "category": "Data Centers / Energía",
+      "url": "https://www.coordinador.cl/presentaciones/",
+      "detail": "Estudios y presentaciones de integración eléctrica de infraestructura digital.",
+      "format": "HTML/PDF",
+      "cadence": "Diaria",
+      "historical": "Archivo institucional",
+      "granularity": "Publicación técnica",
+      "method": "Capturar entradas fechadas y enlaces oficiales; no inferir solicitudes ni autorizaciones.",
+      "access": "Portal público localizado",
+      "restrictions": "Estudios y anuncios no equivalen a autorización de conexión.",
+      "priority": "B · primera captura pendiente",
+      "verification": "Presentación sobre integración de data centers publicada el 17/11/2026 verificada.",
+      "checked": "2026-11-29",
+      "connector_ids": [
+        "cen-presentaciones"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
+      "automation_class": "B"
     }
   ]
 }
