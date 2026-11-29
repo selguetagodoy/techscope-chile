@@ -15,7 +15,8 @@ def date_label(r):
     return ("Publicado: "+str(r["published_at"])[:10]) if r.get("published_at") else ("Sin fecha de publicación · detectado: "+str(r.get("first_seen_at") or "no informado")[:10])
 
 def card(r):
-    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="registro/{slug(r)}/">{e(r.get("title"))}</a><p>{e("Revisión editorial completada" if r.get("editorial_status")=="reviewed" else "Fuente oficial · validación automática" if r.get("editorial_status")=="source_validated" else "Pendiente de revisión editorial")}</p></article>'
+    badge='<p class="editorial-badge">Destacado editorial</p>' if r.get("editorial_status")=="reviewed" else ""
+    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="registro/{slug(r)}/">{e(r.get("title"))}</a>{badge}</article>'
 
 def replace_block(text,id,content):
     pattern=rf'(<div id="{id}"[^>]*>).*?(</div>\s*<!-- static:{id} -->)'
@@ -26,10 +27,20 @@ def replace_block(text,id,content):
 def build_pages(records, weekly, status, stats):
     template=(SITE/"index.html").read_text(encoding="utf8")
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
-    recent=[r for r in records if r.get("published_at")][:3]
+    official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and r.get("record_type")!="evento"]
+    recent=[r for r in official if r.get("published_at")][:3]
+    from datetime import datetime, timezone, timedelta
+    from .editorial import publication_time
+    now=datetime.now(timezone.utc); recent_count=sum(1 for r in official if (t:=publication_time(r)) and now-timedelta(days=7)<=t<=now)
+    cut=status.get("generated_at")
+    from zoneinfo import ZoneInfo
+    local_cut=datetime.fromisoformat(cut.replace("Z","+00:00")).astimezone(ZoneInfo("America/Santiago")) if cut else None
+    metrics=[("Últimos 7 días",recent_count,"Publicación institucional fechada"),("Actos y normas",sum(r.get("record_type")=="norma" for r in official),"Documentos normativos indexados"),("Fuentes monitoreadas",len(status.get("sources",[])),"Fuentes configuradas"),("Último corte",local_cut.strftime("%H:%M") if local_cut else "—",local_cut.strftime("%d-%m-%Y · hora Chile") if local_cut else "Sin fecha")]
+    kpis="".join(f'<div class="executive-metric"><span>{e(k)}</span><strong>{e(v)}</strong><small>{e(n)}</small></div>' for k,v,n in metrics)
+    template=re.sub(r'(<aside[^>]*id="executive-metrics"[^>]*>).*?(</aside>)',lambda m:m[1]+kpis+m[2],template,count=1,flags=re.S)
     template=replace_block(template,"radar-preview","".join(map(card,recent)))
     template=replace_block(template,"weekly-list","".join(map(card,weekly[:8])) or '<p class="empty-state">No hay destacados con revisión editorial y fecha confirmada. Consulta el radar documental.</p>')
-    template=replace_block(template,"record-list","".join(map(card,records[:25])))
+    template=replace_block(template,"record-list","".join(map(card,official[:25])))
     template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Observatorio de economía digital: documentos oficiales, radar, estadísticas y fuentes de Chile."><meta property="og:title" content="TechScope Chile · Observatorio de Economía Digital"><meta property="og:description" content="Documentos, datos y regulación digital de Chile.">',template,count=1) if 'property="og:title"' not in template else template
     template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Última actualización: "+str(status.get("generated_at") or "pendiente")[:10])+"</a>",template,count=1)
     atomic_text(SITE/"index.html",template)
