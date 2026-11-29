@@ -388,3 +388,5 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 @media(max-width:560px){.ts-feature,.ts-grid,.ts-operational{grid-template-columns:1fr}.ts-toolbar{align-items:flex-start}.ts-data strong{font-size:1.3rem}.ts-search-button{min-width:0}.ts-demo{white-space:normal}}
 
 .ts-bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(35px,28%) auto;gap:.4rem;align-items:center;width:100%;border:0;background:white;text-align:left;padding:.45rem .1rem;cursor:pointer;font-size:.73rem;color:#334155}.ts-bar:hover{background:#eff6ff}.ts-bar-track{height:8px;background:#e2e8f0;border-radius:4px;overflow:hidden}.ts-bar-track i{display:block;height:100%;background:#0f766e}.ts-bar strong{font-size:.77rem;color:#0f4c81}.ts-dashboard{margin:1.5rem 0}.ts-dashboard .ts-module p{font-size:.85rem}
+
+.ts-source-alert{border:1px solid var(--border,#a3a3a3);border-radius:8px;padding:12px;margin:10px 0 18px;font-size:.9rem}.ts-source-alert summary{cursor:pointer;font-weight:650}.ts-source-alert ul{padding-left:20px}.ts-source-alert li{margin:5px 0}

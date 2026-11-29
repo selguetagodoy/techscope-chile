@@ -79,7 +79,7 @@ La validación diaria recorre hasta 200 enlaces por ejecución y conserva un cur
 
 `PYTHONPATH=src python -m techscope report --kind daily|weekly|monthly` crea Markdown, HTML, texto plano y CSV con fuentes enlazadas. La interfaz permite copiar el texto, descargar una serie estadística y exportar como CSV el conjunto de registros filtrado. La URL conserva `q`, `category` e `industry`, por lo que los filtros sectoriales se pueden reutilizar y compartir.
 
-Los informes HTML son imprimibles desde el navegador; la exportación automática a PDF se deja fuera para no añadir un navegador headless al workflow gratuito.
+Los informes se publican en HTML, texto, CSV y PDF mediante ReportLab, sin navegador headless. La cobertura parcial se declara cuando hay fuentes sin captura correcta.
 
 ## Datos territoriales y límites
 
