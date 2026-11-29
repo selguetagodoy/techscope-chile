@@ -54,7 +54,7 @@
   if(filters){
     const ids=[...filters.querySelectorAll('input,select')];
     const reset=document.createElement('button');reset.type='button';reset.className='quiet-button reg-reset';reset.textContent='Limpiar filtros';
-    reset.addEventListener('click',()=>{ids.forEach(el=>{el.value=''});persistFilters();ids[0]?.dispatchEvent(new Event('change'));});
+    reset.addEventListener('click',()=>{ids.forEach(el=>{el.value=el.id==='reg-month'?today().slice(0,7):el.id==='reg-period'?'7':''});persistFilters();ids[0]?.dispatchEvent(new Event('change'));});
     filters.append(reset);
   }
   document.querySelectorAll('.regulatory-table').forEach(table=>{
@@ -158,6 +158,17 @@
     setOptions($("reg-type"),distinct(items,"kind"),"Tipo de hito");
     $("reg-month").value=today().slice(0,7);
     restoreFilters();
+    const monthView=document.createElement('section');monthView.className='month-view';monthView.setAttribute('aria-label','Calendario visual mensual');$("reg-results").before(monthView);
+    const monthName=m=>new Intl.DateTimeFormat('es-CL',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-15T12:00:00Z'));
+    function shiftMonth(delta){let [y,m]=$("reg-month").value.split('-').map(Number);const d=new Date(Date.UTC(y,m-1+delta,1));$("reg-month").value=d.toISOString().slice(0,7);$("reg-period").value='month';persistFilters();render();}
+    function drawMonth(){
+      const month=$("reg-month").value||today().slice(0,7),[y,m]=month.split('-').map(Number),offset=(new Date(Date.UTC(y,m-1,1)).getUTCDay()+6)%7,last=new Date(Date.UTC(y,m,0)).getUTCDate(),q=normalize($("reg-query").value),type=$("reg-type").value;
+      const monthRows=items.filter(x=>String(x.date||'').slice(0,7)===month&&matches(x,["title","organization","kind","sector","evidence","related_instruments"],q)&&(!type||x.kind===type));
+      const byDay=new Map();monthRows.forEach(x=>{const n=Number(String(x.date).slice(8,10));if(!byDay.has(n))byDay.set(n,[]);byDay.get(n).push(x)});
+      monthView.innerHTML='<div class="month-toolbar"><button type="button" class="quiet-button month-prev" aria-label="Mes anterior">‹</button><h3>'+escapeHTML(monthName(month))+'</h3><button type="button" class="quiet-button month-next" aria-label="Mes siguiente">›</button><button type="button" class="quiet-button month-today">Hoy</button></div><div class="month-grid">'+['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(x=>'<span class="month-weekday">'+x+'</span>').join('')+'<span class="month-blank"></span>'.repeat(offset)+Array.from({length:last},(_,i)=>{const n=i+1,ds=month+'-'+String(n).padStart(2,'0'),events=byDay.get(n)||[];return '<button type="button" class="month-day'+(ds===today()?' month-current':'')+(events.length?' month-has-events':'')+'" data-day="'+ds+'" aria-label="'+dateLabel(ds)+', '+events.length+' hitos" '+(!events.length?'disabled':'')+'><strong>'+n+'</strong>'+(events.length?'<small>'+events.length+' hito'+(events.length===1?'':'s')+'</small>':'')+'</button>'}).join('')+'</div><p class="month-note">'+monthRows.length+' hitos registrados en '+escapeHTML(monthName(month))+' · selecciona un día con registros para ver sus detalles. El listado inferior mantiene sus propios filtros de período.</p><div class="month-selection" aria-live="polite"></div>';
+      monthView.querySelector('.month-prev').onclick=()=>shiftMonth(-1);monthView.querySelector('.month-next').onclick=()=>shiftMonth(1);monthView.querySelector('.month-today').onclick=()=>{$("reg-month").value=today().slice(0,7);$("reg-period").value='month';persistFilters();render()};
+      monthView.querySelectorAll('[data-day]:not(:disabled)').forEach(b=>b.onclick=()=>{monthView.querySelectorAll('[data-day]').forEach(z=>z.removeAttribute('aria-pressed'));b.setAttribute('aria-pressed','true');const ev=byDay.get(Number(b.dataset.day.slice(-2)));monthView.querySelector('.month-selection').innerHTML='<h4>'+escapeHTML(dateLabel(b.dataset.day))+'</h4>'+ev.map(x=>'<article><span class="source-badge">'+escapeHTML(x.kind||'Hito')+'</span><strong>'+escapeHTML(x.title)+'</strong><small>'+escapeHTML(x.organization||'')+' · '+escapeHTML(basis(x.date_basis))+' · '+escapeHTML(x.status||'')+'</small>'+link(x.url,'Fuente oficial')+'</article>').join('')});
+    }
     const filtered=()=>{
       const q=normalize($("reg-query").value),period=$("reg-period").value||"7",now=today();
       const base=new Date(now+"T00:00:00Z");
@@ -176,6 +187,7 @@
     };
     const basis=x=>({explicit:"Fecha explícita",extracted:"Fecha extraída del aviso",calculated:"Fecha calculada",publication:"Publicación",effective:"Entrada en vigencia"}[x]||x||"Fecha identificada");
     const render=()=>{
+      drawMonth();
       const rows=filtered();$("reg-meta").textContent=rows.length+" hitos en el período · "+(doc.item_count||items.length)+" fechas registradas";
       const groups=new Map();for(const row of rows){const key=String(row.date).slice(0,7);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(row);}
       $("reg-results").innerHTML=rows.length?[...groups.entries()].map(([month,events])=>'<section class="calendar-month"><h3>'+escapeHTML(new Intl.DateTimeFormat("es-CL",{month:"long",year:"numeric",timeZone:"America/Santiago"}).format(new Date(month+"-15T12:00:00Z")) )+'</h3>'+events.map(x=>'<article class="calendar-event"><time datetime="'+escapeHTML(x.date)+'">'+dateLabel(x.date)+'</time><div><span class="source-badge">'+escapeHTML(x.kind||"Hito")+' · '+escapeHTML(basis(x.date_basis))+'</span><h4>'+escapeHTML(x.title||"Hito regulatorio")+'</h4><p>'+escapeHTML(x.organization||"Organismo no informado")+' · '+escapeHTML(x.sector||"Regulación digital")+'</p><p>'+escapeHTML(x.evidence||"Fecha identificada en la fuente.")+'</p>'+(x.related_instruments?.length?'<small>Relacionado: '+escapeHTML(x.related_instruments.join(" · "))+'</small>':'')+'</div><div>'+link(x.url,"Fuente")+'<small>'+escapeHTML(x.status||"Estado por verificar")+'</small></div></article>').join("")+'</section>').join(""):'<p class="empty-state">No hay fechas para este período y filtros. Revisa el historial o consulta el calendario ICS.</p>';
