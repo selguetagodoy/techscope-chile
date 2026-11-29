@@ -11,6 +11,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 from .editorial import partition, publication_time
+from .source_health import public_source_status
 from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
 
 LOG = logging.getLogger("techscope")
@@ -312,9 +313,7 @@ def build_site():
     atomic_json(SITE / "data/records.json", records)
     search_fields = ("id", "title", "summary", "organization", "published_at", "document_date", "source_id", "record_type", "bulletin", "tags", "url", "detail_url")
     atomic_json(SITE / "data/search-index.json", {"items": [{k: r.get(k) for k in search_fields} for r in records]})
-    public_status = copy.deepcopy(status)
-    for row in public_status.get("sources", []):
-        row.pop("error", None)
+    public_status = public_source_status(status)
     atomic_json(SITE / "data/source_status.json", public_status)
     atomic_json(SITE / "data/sources.json", public_sources)
     atomic_json(SITE / "data/taxonomy.json", taxonomy)

@@ -215,7 +215,7 @@
   function renderRecords() {
     const matches = matchingRecords(); renderChips();
     const sort=$('radar-sort').value;
-    if(sort==='oldest')matches.sort((a,b)=>String(a.published_at||'9999').localeCompare(String(b.published_at||'9999')));
+    if(sort==='oldest')matches.sort((a,b)=>String(a.published_at||a.document_date||'9999').localeCompare(String(b.published_at||b.document_date||'9999')));
     if(sort==='title')matches.sort((a,b)=>String(a.title).localeCompare(String(b.title),'es'));
     const pages=Math.max(1,Math.ceil(matches.length/PAGE_SIZE));radarPage=Math.min(radarPage,pages);
     const start=(radarPage-1)*PAGE_SIZE, visible=matches.slice(start,start+PAGE_SIZE);
@@ -238,7 +238,7 @@
     }
   }
   function downloadFilteredRecords() {
-    const fields=['id','published_at','record_type','title','organization','bulletin','status','summary','url'];
+    const fields=['id','published_at','document_date','date_basis','record_type','title','organization','instrument_number','bulletin','status','summary','url'];
     const rows=[fields,...matchingRecords().map(r=>fields.map(field=>r[field]??''))];
     const csv=rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
     const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));link.download=`techscope-seleccion-${new Date().toISOString().slice(0,10)}.csv`;link.click();URL.revokeObjectURL(link.href);
@@ -254,10 +254,14 @@
       const label = s.status === 'error' ? 'no disponible' : (s.status === 'unconfigured' ? 'pendiente de acceso' : (!s.last_success_at ? 'sin actualización' : (isStale ? 'desactualizada' : 'correcta')));
       const stateClass = label === 'correcta' ? 'ok' : (label === 'no disponible' ? 'error' : '');
       const snapshot=s.id==='censo-2024-internet'&&statistics.territories?.snapshot?statistics.territories:(s.id==='subtel-internet-statistics'?(statistics.indicators||[]).find(i=>i.snapshot&&i.id?.startsWith('subtel-')):null);
-      const provenance=s.last_success_environment==='local_manual'?' ? Captura local':s.last_success_environment==='github_actions'?' ? GitHub Actions':'';
+      const provenance=s.last_success_environment==='local_manual'?' · Captura local':s.last_success_environment==='github_actions'?' · GitHub Actions':'';
       const last=s.last_success_at?'Última consulta exitosa: '+fmtDate(s.last_success_at):'Sin consulta automática exitosa';
       const version=snapshot?' · Instantánea '+(snapshot.as_of?fmtDate(snapshot.as_of):'con período de referencia declarado'):'';
-      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version+provenance)+'</small></span><span class="source-status">'+esc(label)+'</span>';
+      const diagnostics={access_restricted:'Acceso restringido por la fuente',timeout:'La fuente no respondió dentro del plazo',upstream_error:'Error del servicio institucional',rate_limited:'Límite de solicitudes',capture_failed:'No se pudo completar la captura',access_required:'Requiere acceso configurado'};
+      const diagnostic=diagnostics[s.diagnostic_code]||'';
+      const attempted=s.last_attempt_at?'Último intento: '+fmtDate(s.last_attempt_at):'';
+      const sourceLink=/^https?:\/\//i.test(s.url||'')&&!s.url.includes('{')?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>':'';
+      row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name)+'<small>'+esc(last+version+provenance)+'</small>'+(diagnostic?'<small class="source-diagnostic">'+esc(diagnostic)+' · '+esc(attempted)+'</small>':'')+'<small>'+sourceLink+'</small></span><span class="source-status">'+esc(label)+'</span>';
       target.appendChild(row);
     }
     for (const source of sources.filter(item => item.enabled === false)) {
