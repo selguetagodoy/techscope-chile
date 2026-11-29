@@ -2306,7 +2306,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "a3d7d50e26e011a6c09f642eb5b8c40f09502ada68c65ab14362102bf81f9639",
+    "content_hash": "c685da6d9b34b737251a1c7c24c82d3efa93c7ceb21f96555e72eec259ae6ea5",
     "reason": "editorial_review_required"
   },
   {
@@ -2548,10 +2548,52 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:3934-70-E226",
+    "title": "INSUMOS TALLERES MAS ADULTOS MAYORES",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3934-70-E226",
+    "content_hash": "995153c28cbf32e04a123afdcfdbde03a0dc0dd614c341ddd50e0967b4ce50d7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf",
     "title": "Resolución Exenta SII N° 159 del 16 de Noviembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Villa Alegre.",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf",
     "content_hash": "5e0f145f1e7e5c841e7ec281d5c3c7fa411fcf5ea533b74c411cca72b47f15ea",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:722-9-LP26",
+    "title": "Adquisición de servidores GORE Araucanía",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=722-9-LP26",
+    "content_hash": "e65902e579f864ac86b8a3cb2f4a64bd96873d5889f6aefbcac28caf2542a9e7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1425525-6-LR26",
+    "title": "Servicios de un Centro de Operaciones de Seguridad",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1425525-6-LR26",
+    "content_hash": "d378df34d24322c4e5c0e48e17e0b48c53a5b5a3a791fae5d9a1cf4b1fd665d1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2173-36-LE26",
+    "title": "PROVISIÓN E INSTALACIÓN DE CENTRAL TELEFÓNICA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2173-36-LE26",
+    "content_hash": "1983360b7f0088afef6bbef78a0ba3132621a097f0b06df41fce38295413c72c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1082957-37-LE26",
+    "title": "SERVICIOS DE DESARROLLO DE REPORTERÍA AVANZADA ANALÍTICA Y RE-VIRTUALIZACIÓN DE CURSOS PARA EL AULA VIRTUAL DE PROCHILE",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1082957-37-LE26",
+    "content_hash": "c1db2a695f3b7da74977c2e3c6b5f864b815288850d2a7acfb70027471299396",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:5350-27-LE26",
+    "title": "CONVENIO CUENTAS MICROSOFT OFFICE",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5350-27-LE26",
+    "content_hash": "5ea79877effd28f9a92c87e1e9eba6687d4c9301f8e4e701d1ac99b0de18df4c",
     "reason": "editorial_review_required"
   },
   {
@@ -2639,6 +2681,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:1316747-37-L126",
+    "title": "Almacenamiento impresora y proyectores",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1316747-37-L126",
+    "content_hash": "34965070515e1dcd50dac66dfcc1eb95b41607b37a44cd0702f0867e5d799676",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1562-92-LE26",
+    "title": "POR LINEA: LICENCIAS ENVI SARSCAPE Y CLAUDE TEAM",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1562-92-LE26",
+    "content_hash": "f6391b14dfd9ceaf5391118cbcd0d087ca0e7e35946313d53d05fe1c4bc81ad5",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:5622-3-LE26",
     "title": "SERVICIO DE TELEFONÍA FIJA IP PARA SERNAPESCA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5622-3-LE26",
@@ -2650,6 +2706,13 @@
     "title": "Tribunales de Justicia - Campaña Fraudulenta",
     "url": "https://csirt.gob.cl/alertas/acf26-01234/",
     "content_hash": "4b5613eff88178fcc549606707901c7aecbcfb28b70f67f3c21717990b7d6ada",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1469-354-L126",
+    "title": "ADQUISICIÓN DE SUSCRIPCIONES DE MICROSOFT 365 COPILOT EDU ADD-ON PARA TENANT M365 DE LA UNIVERSIDAD DE TALCA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-354-L126",
+    "content_hash": "a3af0ac9acfb48f57423669e39ad6a3ad96dc456a7299a8f3a26dd31e73c6a5d",
     "reason": "editorial_review_required"
   },
   {
@@ -2695,6 +2758,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:5052-35-LE26",
+    "title": "ADQUISICIÓN DE PITILLA PILAS BRAZALETES Y OTROS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5052-35-LE26",
+    "content_hash": "d2e32bc73b0052a8fb0a0397ac3bd21fcb9c9e32f52ac842d348140ab86b3897",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:AIA26-00270",
     "title": "Alerta de ciberseguridad: ataques a sistemas de refrigeración industrial expuestos a Internet - Investigación de Amenazas",
     "url": "https://csirt.gob.cl/alertas/aia26-00270/",
@@ -2730,10 +2800,17 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:2345-181-LP26",
+    "title": "ADQUISICIÓN EQUIPOS INFORMÁTICOS PARA LA MUNICIPALIDAD DE LAS CONDES",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2345-181-LP26",
+    "content_hash": "b6a7797e4d241761a41939b9e9a4ca8e441e659b5306fcd4f43dd745ca30a5b9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "0dcad44fd6fa0f160c1c25b46078b3dcf7365454b7517192310fabd43a795a0b",
+    "content_hash": "9a66db41f7f6e8e9811c9778e8caa7271254dfd151166b78e388f31fe4342ae1",
     "reason": "editorial_review_required"
   },
   {

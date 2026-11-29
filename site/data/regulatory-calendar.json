@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T13:24-03:00",
-  "item_count": 41,
+  "generated_at": "2026-11-29T13:42-03:00",
+  "item_count": 40,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -485,21 +485,6 @@
         "Ley 21.855"
       ],
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520"
-    },
-    {
-      "id": "deadline-mfa-·-2026",
-      "date": "2026-12-19",
-      "title": "Estándar obligatorio de autenticación multifactor",
-      "organization": "ANCI",
-      "kind": "Cierre de consulta (calculado)",
-      "sector": "ciberseguridad",
-      "date_basis": "calculated",
-      "status": "Fecha identificada",
-      "evidence": "La ANCI indicó una consulta de 30 días corridos desde el 19-11-2026. El cierre del 19-12-2026 es calculado y debe confirmarse en el Portal ANCI.",
-      "related_instruments": [
-        "MFA · 2026"
-      ],
-      "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/"
     },
     {
       "id": "anci-mfa-2026",
