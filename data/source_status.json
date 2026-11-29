@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:06:17Z",
+  "generated_at": "2026-11-29T16:09:06Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -154,13 +154,13 @@
       "priority": "A",
       "frequency_hours": 3,
       "status": "error",
-      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_attempt_at": "2026-11-29T16:06:47Z",
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: GET https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: HTTP 403; no se reintenta",
-      "capture_environment": null,
+      "error": "FetchError: GET https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx/retornarComisionesVigentes: 500 Server Error: Internal Server Error",
+      "capture_environment": "github_actions",
       "last_success_environment": null
     },
     {
