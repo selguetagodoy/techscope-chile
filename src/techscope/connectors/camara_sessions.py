@@ -107,7 +107,8 @@ def get_or_soap(url,state,cache_key,endpoint,method,params=None):
 def fetch(source,state,now,records):
     base=source["url"].rstrip("/")
     key=source["id"]+":xml-index"
-    body=get_or_soap(base+"/retornarComisionesVigentes",state,key,base,"retornarComisionesVigentes")
+    # The official parameterless HTTP GET example ends with a query delimiter.
+    body=get_or_soap(base+"/retornarComisionesVigentes?",state,key,base,"retornarComisionesVigentes")
     if body is not None:
         selected=commissions(body,source["commission_terms"])
         state.setdefault("commission_index",{})[source["id"]]=selected
