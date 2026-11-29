@@ -126,7 +126,7 @@ def fetch_opendata(source,state,now):
 
 def spanish_day_before(node):
     previous=" ".join(" ".join(node.xpath("preceding::text()")).split())
-    pattern=r"(?:LUNES|MARTES|MIERCOLES|MIÉRCOLES|JUEVES|VIERNES|SABADO|SÁBADO|DOMINGO)\\s*,?\\s*(\\d{1,2})\\s+DE\\s+([A-ZÁÉÍÓÚ]+)\\s+DE\\s+(\\d{4})"
+    pattern=r"(?:LUNES|MARTES|MIERCOLES|MIÉRCOLES|JUEVES|VIERNES|SABADO|SÁBADO|DOMINGO)\s*,?\s*(\d{1,2})\s+DE\s+([A-ZÁÉÍÓÚ]+)\s+DE\s+(\d{4})"
     matches=list(re.finditer(pattern,previous,re.I))
     if not matches:return None
     match=matches[-1]
@@ -151,7 +151,7 @@ def parse_citation_page(body,source,now,url,week_key):
         if any(term in normalized(values[1]) for term in ("suspend","cancel","anulad")):continue
         commission=values[0]
         if not commission or normalized(commission) in {"comision","comisiones"}:continue
-        time_match=re.search(r"\\b([01]?\\d|2[0-3]):([0-5]\\d)\\b"," ".join(values[1:3]))
+        time_match=re.search(r"\b([01]?\d|2[0-3]):([0-5]\d)\b"," ".join(values[1:3]))
         start_time=f"{int(time_match.group(1)):02d}:{time_match.group(2)}" if time_match else None
         details=" · ".join(value for value in values[3:] if value)[:1800]
         if not details:details="Citación publicada en el calendario oficial de la Cámara."
@@ -172,7 +172,7 @@ def fetch_official_agenda(source,state,now):
     today=now.date();end=today+timedelta(days=source.get("window_days",30))
     weeks={}
     for href in doc.xpath("//a[@href]/@href"):
-        match=re.search(r"citaciones_semana\\.aspx\\?prmSemana=(\\d{4})-(\\d{1,2})",href,re.I)
+        match=re.search(r"citaciones_semana\.aspx\\?prmSemana=(\d{4})-(\d{1,2})",href,re.I)
         if not match:continue
         year,week=int(match.group(1)),int(match.group(2))
         try:start=date.fromisocalendar(year,week,1)
