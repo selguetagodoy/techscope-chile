@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T01:19-03:00",
-  "item_count": 39,
+  "generated_at": "2026-11-29T10:31-03:00",
+  "item_count": 40,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -417,6 +417,19 @@
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original.",
       "related_instruments": [],
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/"
+    },
+    {
+      "id": "cne-ciberseguridad-consulta-2026",
+      "date": "2026-10-02",
+      "title": "Consulta pública · Norma Técnica de Ciberseguridad y Seguridad de la Información",
+      "organization": "CNE",
+      "kind": "Cierre de consulta pública (histórico)",
+      "sector": "ciberseguridad",
+      "date_basis": "explicit",
+      "status": "Fecha vencida",
+      "evidence": "La CNE amplió el plazo de consulta hasta el 2 de octubre de 2026. No acredita que la norma haya entrado en vigencia.",
+      "related_instruments": [],
+      "url": "https://www.cne.cl/prensa/prensa-2026/09-septiembre-2026/se-amplia-el-plazo-de-consulta-publica-para-la-elaboracion-de-la-norma-tecnica-de-ciberseguridad-y-seguridad-de-la-informacion/"
     },
     {
       "id": "cosoc-subtel-2026",

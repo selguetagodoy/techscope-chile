@@ -3,16 +3,16 @@
     "camara-open-data:retornarMensajesXAnno:2026": {},
     "camara-open-data:retornarMocionesXAnno:2026": {},
     "diario-oficial:28-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:15 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:52 -03"
     },
     "diario-oficial:27-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:21 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:54 -03"
     },
     "diario-oficial:26-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:23 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:55 -03"
     },
     "diario-oficial:25-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:25 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:57 -03"
     },
     "bcn-leychile:1209272": {
       "etag": "W/\"2b95b-TWfWr604yQUvtmdB4qPhLWCZZxw\""
@@ -30,17 +30,17 @@
       "last_modified": "Fri, 27 Nov 2026 20:52:04 GMT"
     },
     "pisapapeles-rss": {
-      "etag": "\"a92531a9d1c99b265351f857f6f5b96f\"",
-      "last_modified": "Sun, 29 Nov 2026 03:42:21 GMT"
+      "etag": "\"a267e1e829dc821f9e6d5088a820091c\"",
+      "last_modified": "Sun, 29 Nov 2026 11:42:37 GMT"
     },
     "world-bank-digital-indicators:IT.NET.USER.ZS": {
-      "last_modified": "Sun, 29 Nov 2026 00:18:01 GMT"
+      "last_modified": "Sun, 29 Nov 2026 08:25:14 GMT"
     },
     "world-bank-digital-indicators:IT.NET.BBND.P2": {
       "last_modified": "Sun, 29 Nov 2026 00:10:47 GMT"
     },
     "world-bank-digital-indicators:IT.CEL.SETS.P2": {
-      "last_modified": "Sun, 29 Nov 2026 00:18:02 GMT"
+      "last_modified": "Sun, 29 Nov 2026 08:25:14 GMT"
     },
     "senado-tramitacion:16821-19": {},
     "senado-tramitacion:18917-15": {},
@@ -108,16 +108,16 @@
     "anci-normativa:instrucciones": {},
     "bcch-online": {},
     "diario-oficial:24-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:26 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:59 -03"
     },
     "diario-oficial:23-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:27 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:30:00 -03"
     },
     "diario-oficial:22-11-2026": {
       "last_modified": "Sun, 29 Nov 2026 00:00:18 -03"
     },
     "diario-oficial:29-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 01:18:13 -03"
+      "last_modified": "Sun, 29 Nov 2026 10:29:50 -03"
     },
     "bcn-open-data:sparql": {},
     "gobierno-digital-products:package": {},
@@ -162,14 +162,38 @@
       "last_modified": "Fri, 27 Nov 2026 20:34:19 GMT"
     },
     "press-general-chocale": {
-      "etag": "W/\"3cfaa65b692fd83295a77b0995ac32df\"",
-      "last_modified": "Sun, 29 Nov 2026 03:28:28 GMT"
-    }
+      "etag": "W/\"24ead507db515b87837c00d6424b3edb\"",
+      "last_modified": "Sun, 29 Nov 2026 11:45:00 GMT"
+    },
+    "senado-tramitacion:16821-19:16821": {},
+    "senado-tramitacion:18917-15:18917": {},
+    "senado-tramitacion:18858-04:18858": {},
+    "senado-tramitacion:18820-19:18820": {},
+    "senado-tramitacion:18829-15:18829": {},
+    "senado-tramitacion:18765-07:18765": {},
+    "senado-tramitacion:18704-19:18704": {},
+    "senado-tramitacion:18758-15:18758": {},
+    "senado-tramitacion:18699-07:18699": {},
+    "senado-tramitacion:18696-07:18696": {},
+    "senado-tramitacion:18642-07:18642": {},
+    "senado-tramitacion:18669-06:18669": {},
+    "senado-tramitacion:18667-07:18667": {},
+    "sii-circulares:2026": {
+      "last_modified": "Tue, 17 Nov 2026 13:24:55 GMT"
+    },
+    "sii-resoluciones:2026": {
+      "last_modified": "Fri, 27 Nov 2026 16:04:45 GMT"
+    },
+    "cmf-comunicados:2026": {
+      "etag": "\"38495f-661424664a240\"",
+      "last_modified": "Fri, 27 Nov 2026 13:45:37 GMT"
+    },
+    "cne-prensa:2026": {}
   },
   "sources": {
     "camara-open-data": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 42,
       "items_new": 0,
@@ -177,17 +201,17 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T00:53:40Z",
-      "status": "error",
-      "items_seen": 0,
-      "items_new": 0,
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
+      "status": "ok",
+      "items_seen": 13,
+      "items_new": 13,
       "items_updated": 0,
-      "error": "FetchError: El servicio del Senado no devolvió expedientes para los boletines consultados."
+      "error": null
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -204,7 +228,7 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
       "last_success_at": "2026-11-29T00:45:19Z",
       "status": "error",
       "items_seen": 0,
@@ -213,8 +237,8 @@
       "error": "FetchError: GET https://anci.gob.cl/api/v1/news/: HTTP 403; no se reintenta"
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -222,8 +246,8 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 36,
       "items_new": 0,
@@ -231,8 +255,8 @@
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -240,16 +264,16 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
-      "items_seen": 0,
+      "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0,
+      "items_updated": 1,
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
       "last_success_at": null,
       "status": "error",
       "items_seen": 0,
@@ -258,7 +282,7 @@
       "error": "FetchError: GET https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: HTTP 403; no se reintenta"
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
       "last_success_at": null,
       "status": "unconfigured",
       "items_seen": 0,
@@ -267,8 +291,8 @@
       "error": "Requiere configurar el secreto CHILECOMPRA_API_TICKET en GitHub Actions."
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 5,
       "items_new": 0,
@@ -276,8 +300,8 @@
       "error": null
     },
     "censo-2024-internet": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 346,
       "items_new": 0,
@@ -285,8 +309,8 @@
       "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 6,
       "items_new": 0,
@@ -294,8 +318,8 @@
       "error": null
     },
     "mop-dpa": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 345,
       "items_new": 0,
@@ -303,8 +327,8 @@
       "error": null
     },
     "minciencia-news": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -312,8 +336,8 @@
       "error": null
     },
     "subtel-traffic": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -330,8 +354,8 @@
       "error": "FetchError: GET https://anci.gob.cl/normativa/decretos/: HTTP 403; no se reintenta"
     },
     "bcch-online": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -339,8 +363,8 @@
       "error": null
     },
     "bcn-open-data": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -348,8 +372,8 @@
       "error": null
     },
     "gobierno-digital-products": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -357,8 +381,8 @@
       "error": null
     },
     "tdlc-news": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -366,8 +390,8 @@
       "error": null
     },
     "press-general-ciper": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -375,8 +399,8 @@
       "error": null
     },
     "nic-cl-domains": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -384,8 +408,8 @@
       "error": null
     },
     "press-special-dpl": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -393,22 +417,85 @@
       "error": null
     },
     "press-special-telesemana": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
-      "items_seen": 1,
-      "items_new": 1,
+      "items_seen": 0,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "press-general-chocale": {
-      "last_attempt_at": "2026-11-29T04:18:00Z",
-      "last_success_at": "2026-11-29T04:18:00Z",
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
       "status": "ok",
-      "items_seen": 3,
-      "items_new": 3,
+      "items_seen": 2,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
+    },
+    "sii-circulares": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
+      "status": "ok",
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "sii-resoluciones": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
+      "status": "ok",
+      "items_seen": 23,
+      "items_new": 23,
+      "items_updated": 0,
+      "error": null
+    },
+    "cmf-comunicados": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
+      "status": "ok",
+      "items_seen": 32,
+      "items_new": 32,
+      "items_updated": 0,
+      "error": null
+    },
+    "sernac-noticias": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": null,
+      "status": "error",
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": "FetchError: GET https://www.sernac.cl/portal/604/w3-propertyvalue-66496.html: HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-propertyvalue-66496.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x74d7d12c2d80>, 'Connection to www.sernac.cl timed out. (connect timeout=8)'))"
+    },
+    "cne-prensa": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": "2026-11-29T13:29:35Z",
+      "status": "ok",
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "csirt-alerts": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": null,
+      "status": "error",
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": "FetchError: GET https://anci.gob.cl/api/v1/alerts/: HTTP 403; no se reintenta"
+    },
+    "cplt-noticias": {
+      "last_attempt_at": "2026-11-29T13:29:35Z",
+      "last_success_at": null,
+      "status": "error",
+      "items_seen": 0,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": "FetchError: No se reconocieron entradas oficiales fechadas; se conserva el snapshot anterior."
     }
   },
   "report_cursors": {

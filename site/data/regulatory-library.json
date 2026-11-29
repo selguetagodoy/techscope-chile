@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T01:19-03:00",
+  "generated_at": "2026-11-29T10:31-03:00",
   "verified_on": "2026-11-29",
-  "item_count": 22,
+  "item_count": 23,
   "items": [
     {
       "id": "Ley 21.663",
@@ -681,6 +681,35 @@
       "verified_on": "2026-11-29",
       "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
       "date_basis": "Publicación en Diario Oficial informada por SEA",
+      "calendar_event": null
+    },
+    {
+      "id": "CPLT-RE372-2024",
+      "instrument_id": "CPLT-RE372-2024",
+      "title": "Recomendaciones sobre transparencia algorítmica en servicios públicos",
+      "instrument_number": "Res. Ex. 372/2024",
+      "instrument_type": "Resolución · recomendaciones",
+      "authority": "Consejo para la Transparencia",
+      "publication_date": "2024-08-30",
+      "reference_date": "2024-08-30",
+      "effective_date": null,
+      "date_label": "Publicación en Diario Oficial informada por CPLT",
+      "status": "Recomendaciones publicadas; no equivalen a obligación legal general",
+      "sector": "ia-datos",
+      "subjects": [
+        "Organismos públicos"
+      ],
+      "scope": "Organismos públicos que utilizan sistemas automatizados o semiautomatizados de decisión",
+      "summary": "Recomendaciones sobre información de sistemas de decisión, servicios afectados, lógica y categorías de datos, con protección de datos personales.",
+      "deadline": null,
+      "related_instruments": [],
+      "related_urls": [
+        "https://www.consejotransparencia.cl/portal-de-transparencia/material-transparencia-algoritmica/"
+      ],
+      "url": "https://www.consejotransparencia.cl/cplt-lanza-recomendaciones-de-transparencia-algoritmica-en-servicios-publicos/",
+      "verified_on": "2026-11-29",
+      "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
+      "date_basis": "Publicación en Diario Oficial informada por CPLT",
       "calendar_event": null
     }
   ]

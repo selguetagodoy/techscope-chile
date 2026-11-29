@@ -1,13 +1,15 @@
 {
-  "generated_at": "2026-11-29T04:19:03Z",
-  "period_start": "2026-11-22T04:19:03Z",
-  "period_end": "2026-11-29T04:19:03Z",
-  "coverage": "parcial · 4 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T13:31:33Z",
+  "period_start": "2026-11-22T13:31:33Z",
+  "period_end": "2026-11-29T13:31:33Z",
+  "coverage": "parcial · 6 fuentes pendientes o desactualizadas",
   "coverage_errors": [
-    "Senado · tramitación de proyectos",
     "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
-    "ChileCompra · licitaciones tecnológicas"
+    "ChileCompra · licitaciones tecnológicas",
+    "SERNAC · actuaciones sobre mercados digitales",
+    "CSIRT Nacional · metadatos de alertas públicas",
+    "CPLT · transparencia algorítmica y protección de datos"
   ],
   "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",

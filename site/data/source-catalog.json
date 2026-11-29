@@ -256,10 +256,12 @@
       "access": "Documentos públicos.",
       "restrictions": "Distinguir texto de circular, borrador y material explicativo. Atribuir criterio al SERNAC.",
       "priority": "A · índice/actos probados",
-      "verification": "Catálogo consultado y entradas PDF disponibles.",
+      "verification": "Catálogo consultado y entradas PDF disponibles. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-28",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "sernac-noticias"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "A"
     },
     {
@@ -338,10 +340,12 @@
       "access": "Lectura pública; host respondió 503 desde esta red.",
       "restrictions": "No marcar vacío si el host bloquea acceso.",
       "priority": "B · estructura validada manualmente; endpoint automatizado inestable",
-      "verification": "Enlace oficial ubicado; peticiones HTTP a portal 503 durante comprobación.",
+      "verification": "Enlace oficial ubicado; peticiones HTTP a portal 503 durante comprobación. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-28",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "cmf-comunicados"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -380,10 +384,13 @@
       "access": "Páginas públicas; no se confirmó API general.",
       "restrictions": "Solo usar la clasificación tributaria oficial para empresas TIC y no estimar el universo con códigos propios.",
       "priority": "B · catálogo con redirección; estadística pública",
-      "verification": "Redirección normativa actual al índice nuevo y página empresas disponible.",
+      "verification": "Redirección normativa actual al índice nuevo y página empresas disponible. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-28",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "sii-circulares",
+        "sii-resoluciones"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -420,10 +427,12 @@
       "access": "Público por producto. Licencia particular por recurso.",
       "restrictions": "No inferir cobertura 2026 con un dataset que termina en 2010.",
       "priority": "B · catálogo y CSV operativos; actualidad por conjunto",
-      "verification": "Portal abrió HTTP 200; encontró recursos CSV históricos y enlace a jurisprudencia.",
+      "verification": "Portal abrió HTTP 200; encontró recursos CSV históricos y enlace a jurisprudencia. Se añadió un canal institucional de novedades; no constituye extracción de jurisprudencia.",
       "checked": "2026-11-28",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "cplt-noticias"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1174,10 +1183,12 @@
       "method": "Identificar propuesta, fecha de cierre y documento original.",
       "access": "Portal público; acceso automatizado sujeto a prueba",
       "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
-      "verification": "Ruta oficial enlazada en navegación CMF; respuesta sin contenido legible en consulta automatizada.",
+      "verification": "Ruta oficial enlazada en navegación CMF; respuesta sin contenido legible en consulta automatizada. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "cmf-comunicados"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1214,10 +1225,12 @@
       "method": "Validar API oficial y esquema; indexar solo metadatos públicos, no artefactos técnicos sensibles.",
       "access": "Portal público; acceso automatizado sujeto a prueba",
       "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
-      "verification": "Canal oficial identificado por Resolución Exenta 2/2025; API no probada en esta ejecución.",
+      "verification": "Canal oficial identificado por Resolución Exenta 2/2025; API no probada en esta ejecución. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "csirt-alerts"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1294,10 +1307,12 @@
       "method": "Vigilar normativa y consultas relevantes; separar proyecto de norma vigente.",
       "access": "Portal público; acceso automatizado sujeto a prueba",
       "restrictions": "No inferir obligaciones, fechas, disponibilidad ni cobertura ausentes; conservar enlace y fuente original.",
-      "verification": "Portal oficial y consulta de ciberseguridad eléctrica localizados.",
+      "verification": "Portal oficial y consulta de ciberseguridad eléctrica localizados. Canal oficial complementario configurado; no equivale a cobertura íntegra del catálogo normativo.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "cne-prensa"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {

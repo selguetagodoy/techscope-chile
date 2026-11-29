@@ -1,5 +1,82 @@
 [
   {
+    "id": "senado-tramitacion:18858-04",
+    "title": "Modifica la ley N° 20.370, General de Educación, para incorporar en el currículum escolar la formación en el conocimiento y uso responsable de la inteligencia artificial",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18858",
+    "content_hash": "3cfba75d4f295df51e75e9dc31f5537ea58f5ad1f51661eca7dfef04fdb48ecb",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18829-15",
+    "title": "Modifica la ley del Tránsito con el objeto de regular el uso de ciclos eléctricos, establecer exigencias a comercializadoras y plataformas de arriendos, crear una nueva categoría de ciclos eléctricos de alta velocidad y establece y un seguro especial",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18829",
+    "content_hash": "41f8b8708e59f492770fc4c64240218fbde80c3bb7a7811702225c6586fa6996",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "senado-tramitacion:18820-19",
+    "title": "Modifica la ley N° 21.663, marco de ciberseguridad, con el objeto de establecer nuevas obligaciones para las instituciones privadas que operen agentes de inteligencia artificial",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18820",
+    "content_hash": "418fd584d148ead188ed5277a99c4f643ca947f334df67f64369e469a011b32b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18765-07",
+    "title": "Modifica cuerpos legales que indica para prevenir y sancionar la utilización maliciosa de sistemas de inteligencia artificial en la comisión de fraudes y estafas",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18765",
+    "content_hash": "5f0047926271f58b32bc53e45be6de2d4aff49c1d4d6fbce403a0a439a4105ee",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18758-15",
+    "title": "Modifica la ley N° 18.290, de Tránsito, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley N° 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, para crear los delitos de homicidio vial y lesiones viales gravísimas",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18758",
+    "content_hash": "d6ef6e2472595c9e233ef7f952b29b9b90994a9d16d905c1eb2b5a6386fd072c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "senado-tramitacion:18704-19",
+    "title": "Establece normas de protección para niños, niñas y adolescentes en materia de plataformas digitales",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18704",
+    "content_hash": "c184e80c618763340a11369a6f8a02fc9b70e1118f96464e6f67e0d5d3495768",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18699-07",
+    "title": "Modifica el Código de Procedimiento Civil para regular la ejecución de las resoluciones judiciales de bloqueo de sitios web y plataformas en línea",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18699",
+    "content_hash": "16e5d9324bce2d7b3b5f3e3c43777f224355d74519846104edf3663a0eaca5d6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18696-07",
+    "title": "Modifica el Código Penal para establecer una circunstancia agravante por delitos cometidos contra conductores de transporte público, escolar y de aplicaciones tecnológicas, en el ejercicio de sus funciones o con ocasión de ellas",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18696",
+    "content_hash": "3233985ac93d144e36d63bf507458aa09d3ef8610a2fe1b00d5cf0b1d821af06",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18669-06",
+    "title": "Establece deberes y prohibiciones aplicables al uso de sistemas de inteligencia artificial y cuentas automatizadas en procesos electorales y plebiscitarios",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18669",
+    "content_hash": "4e885f0b7ced7c6fc1a61e0aaa398552dfd320759771b867ad615faf2cd01bcc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18667-07",
+    "title": "Modifica el Código Penal para sancionar la manipulación artificial de la opinión pública mediante granjas de cuentas, bots y redes digitales coordinadas",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18667",
+    "content_hash": "da02b5b1f14becab35de39ea5273858a1c66d1165df14487cd5cbe991f60a19b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18642-07",
+    "title": "Modifica diversos cuerpos legales para prevenir y sancionar la manipulación digital de la opinión pública y el uso de redes coordinadas de cuentas automatizadas",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18642",
+    "content_hash": "cea47e5271fe24a2232ee346e62bcb7fa592db68d2293379df7baa7cb993862d",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.leychile.cl/Navegar?idNorma=1059778",
     "title": "Decreto Supremo N°14, de 2014: Modifica decreto n°181, de 2002, que aprueba reglamento de la ley 19.799 sobre documentos electrónicos, firma electrónica y la certificación de dicha firma, y deroga los decretos que indica.",
     "url": "https://www.leychile.cl/Navegar?idNorma=1059778",
@@ -2145,7 +2222,7 @@
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=278774",
     "title": "Hackers entraron a la nube de la Fuerza Aérea de Estados Unidos y aún no se sabe si robaron datos",
     "url": "https://pisapapeles.net/intrusion-en-cloud-one-fuerza-aerea-estados-unidos/",
-    "content_hash": "5a3c769de8ad70976f83185eb86a3449dfc2c057603970875ee2b6270cb3b239",
+    "content_hash": "4bad76a36a945350647879e2d67d7712f9a42586ab6c270eb9c7366df2a4f1e4",
     "reason": "out_of_scope"
   },
   {
@@ -2196,6 +2273,13 @@
     "url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
     "content_hash": "5b26ed55bcb154104e4a03b49b39d02a26dca7e669980a0aa3bc4e3d5bc8e092",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-tramitacion:18917-15",
+    "title": "Modifica el decreto con fuerza de ley N° 1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18917",
+    "content_hash": "f487d67ce922d8cd6271a01195856db25c26a280488fdf6260429eebdbdfa3fb",
+    "reason": "out_of_scope"
   },
   {
     "id": "camara-open-data:18917-15",
@@ -2275,6 +2359,20 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf",
+    "title": "Resolución Exenta SII N° 159 del 16 de Noviembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Villa Alegre.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf",
+    "content_hash": "5e0f145f1e7e5c841e7ec281d5c3c7fa411fcf5ea533b74c411cca72b47f15ea",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
+    "title": "Resolución Exenta SII N° 156 del 13 de Noviembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
+    "content_hash": "da70314e15133b35bcc1311f5ffab2170a73032cbbfcd7d8c1d8e1ae9716bfd6",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106563",
     "title": "Resolución de inicio de investigación por adquisición de control en Fiordo Austral SpA por parte de Saria Spain and South América Holding, S.L.",
     "url": "https://www.fne.gob.cl/adquisicion-de-control-en-fiordo-austral-spa-por-parte-de-saria-spain-and-south-america-holding-s-l/",
@@ -2289,11 +2387,25 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html",
+    "title": "CMF establece nuevos plazos para la inscripción de operadores de tarjetas de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html",
+    "content_hash": "b5279ac97d1a68af88658da279c6a8e57960079d9e6211c25dd22ce320831c17",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18829-15",
     "title": "Modifica la ley del Tránsito con el objeto de regular el uso de ciclos eléctricos, establecer exigencias a comercializadoras y plataformas de arriendos, crear una nueva categoría de ciclos eléctricos de alta velocidad y establece y un seguro especial",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18829",
     "content_hash": "97a194694a4db86f47d959e0d866225c58d54008db569411d31fbc5a3719924e",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
+    "title": "Resolución Exenta SII N° 142 del 20 de Octubre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
+    "content_hash": "11a6cb8339e036d65ccd81d7155d3f7f9aadbf4e0888fbea2057f97fc6455284",
+    "reason": "editorial_review_required"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
@@ -2310,10 +2422,87 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+    "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
+    "content_hash": "46f8b8056e40a6002b49e9dbef374e86b851a667e907b4f1541f60f6100e5765",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso132.pdf",
+    "title": "Resolución Exenta SII N° 132 del 25 de Septiembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Colina",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso132.pdf",
+    "content_hash": "b0fc64fb9b0982607ba74e288e898defb5f72442e5006e1acdfab3d50fc7a27e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso131.pdf",
+    "title": "Resolución Exenta SII N° 131 del 25 de Septiembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Puerto Octay",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso131.pdf",
+    "content_hash": "3b0b561a48a67a6a00469370c2526f8d6f10bd2e73791a9856819b6fc159271b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso130.pdf",
+    "title": "Resolución Exenta SII N° 130 del 25 de Septiembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso130.pdf",
+    "content_hash": "665ed39435ea208e08cadc6c66e41566e459e777a41edcd1ac7c9c306cc9fec5",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18696-07",
     "title": "Modifica el Código Penal para establecer una circunstancia agravante por delitos cometidos contra conductores de transporte público, escolar y de aplicaciones tecnológicas, en el ejercicio de sus funciones o con ocasión de ellas",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18696",
     "content_hash": "13bfb3d101e9297ee4de9e58340c5334ca82caa133a3d0ead7bc285591e64f07",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso122.pdf",
+    "title": "Resolución Exenta SII N° 122 del 10 de Septiembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Cochamó.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso122.pdf",
+    "content_hash": "04d168dc5d37d7905f26321b409a17a4144a4eb739132fa92fee1d1465b4294d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
+    "title": "Resolución Exenta SII N° 121 del 04 de Septiembre del 2026 — Implementa nuevas validaciones aplicables a los archivos de los documentos tributarios electronicos en los procesos de facturacion electronica.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
+    "content_hash": "f11e965770aa18a1efcadb304585da42a2241aca2f21c2404a0cce08db84eb83",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso118.pdf",
+    "title": "Resolución Exenta SII N° 118 del 03 de Septiembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso118.pdf",
+    "content_hash": "e11a290752630f290fe26b56e41b0c5e504a6441fddb11fdb26c2070a2c1b891",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso113.pdf",
+    "title": "Resolución Exenta SII N° 113 del 31 de Agosto del 2026 — Establece obligación de presentar la declaración jurada anual N°1965 sobre montos percibidos y/o devengados por creadores de contenido digital y empresas proveedoras de contenido digital.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso113.pdf",
+    "content_hash": "8f25421a556047d6ef3de1f76dae87bc067f508e63ba437efea0c4d0f9a2291d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-112599.html",
+    "title": "CMF pone en consulta normativa que actualiza el listado de actividades complementarias que pueden realizar las empresas operadoras de tarjetas de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-112599.html",
+    "content_hash": "f3fd2dc00c7aab8d0c7b46d8c826d137aa13061829deadf0fd3d2616ab1c223e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-112253.html",
+    "title": "CMF anuncia la plena entrada en vigencia de la normativa sobre seguridad y autenticación de operaciones",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-112253.html",
+    "content_hash": "7b6205d070fd4246a110a1f3476a0652d187e5dd39235110a7a3f38561709d4e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso101.pdf",
+    "title": "Resolución Exenta SII N° 101 del 30 de Julio del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso unico a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso101.pdf",
+    "content_hash": "6aa8f00ebd375111c19d006643229b2880cfffd31c7181fb79c9287eef7dd172",
     "reason": "editorial_review_required"
   },
   {
@@ -2331,10 +2520,52 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso92.pdf",
+    "title": "Resolución Exenta SII N° 92 del 10 de Julio del 2026 — Autoriza acceso a los servicios de interoperabilidad cartografía digital “Sii-mapas” a la Ilustre Municipalidad de Chonchi.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso92.pdf",
+    "content_hash": "6734edd8e729b7e3e138c212271517bd1c70ccbfb57d4364dee930f00141b92a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-111436.html",
+    "title": "CMF rechaza solicitudes de inscripción y autorización a prestadores de servicios fintec, por no dar cumplimiento a las exigencias legales y regulatorias",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-111436.html",
+    "content_hash": "973b8fe2bd8319a803073066b0f789f55ba5d03873758c38c0f6e27968dd79f3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-111431.html",
+    "title": "CMF cancela inscripciones en el Registro de Prestadores de Servicios Financieros por incumplimiento de requerimientos de la Ley Fintec y la NCG N°502",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-111431.html",
+    "content_hash": "57dcc75c4126e92744306dbfc280c3e0cc5592c8e8c55896282f6dfcd376ca1b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso69.pdf",
+    "title": "Resolución Exenta SII N° 69 del 02 de Junio del 2026 — Habilita sistema para que contribuyentes sin domicilio ni residencia en chile que presten servicios de apuestas, juegos de azar, casinos y de servicios análogos o conexos, prestados en línea o a través de plataformas digitales, cumplan obligaciones tributarias que indica.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso69.pdf",
+    "content_hash": "a4527eb5fcf3856343894291061e0f05060af86751f65bbf3566721e8665a46c",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18286-03",
     "title": "Modifica la ley N° 19.799, sobre documentos electrónicos, firma electrónica y servicios de certificación de dicha firma, y otros cuerpos legales relacionados",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18286",
     "content_hash": "e5ac300588e811fb1e35a4e10842e8e7cb7d623012d8c9e0ad97d314ed86da1a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+    "title": "CMF modifica la normativa que regula el Sistema de Finanzas Abiertas e incorpora anexo técnico",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110881.html",
+    "content_hash": "032339a16f15a0b6d915a5605551d6ae53d5600c3c6d1c1f82c7b74fddfaee1f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-110879.html",
+    "title": "CMF emite normativa que ajusta los requisitos de autenticación reforzada, permitiendo que grupos de clientes puedan seguir utilizando sus tarjetas de coordenadas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-110879.html",
+    "content_hash": "1c7382025bfa3f53aeafeedf709d810e8960fcdabb5f53e27f2d8f5b209bb1fe",
     "reason": "editorial_review_required"
   },
   {
@@ -2345,10 +2576,122 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso63.pdf",
+    "title": "Resolución Exenta SII N° 63 del 29 de Abril del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso63.pdf",
+    "content_hash": "1388956182c21519a9e9b6df72a57680676ee0e90deddd3ab5d151212a0e9515",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso62.pdf",
+    "title": "Resolución Exenta SII N° 62 del 28 de Abril del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso62.pdf",
+    "content_hash": "425aac721c12cdde66f9aafe23007db4126163bd753c05153a06d8953664367d",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
     "title": "Resolución Nº 85 exenta, de 2026, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de operadores de importancia vital correspondiente a la segunda etapa del primer proceso de calificación y da inicio a la consulta pública respectiva.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
     "content_hash": "d7d9bbf6203476542232c190b1493046828af4c30c9354dc588a8fe13e88b479",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso53.pdf",
+    "title": "Resolución Exenta SII N° 53 del 10 de Abril del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso unico a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso53.pdf",
+    "content_hash": "8d2a9ec745068f9048d68afb867ae8de103fc6baecf80b03a1926e1e8650ce8f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso51.pdf",
+    "title": "Resolución Exenta SII N° 51 del 08 de Abril del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Graneros.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso51.pdf",
+    "content_hash": "da39595eb73976a4dcebd80744f9c0431083fb936b8a4ce22e2b2d1843478d45",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-109304.html",
+    "title": "CMF inicia campaña de educación financiera sobre mecanismos de seguridad y autenticación para la prevención de fraudes",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-109304.html",
+    "content_hash": "9255a2e0d9fcd6b38284447bb7552ca3564445928f5c3d20d38c64c56f7aa608",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-109108.html",
+    "title": "CMF pone en consulta normativa que ajusta los requisitos de autenticación de operaciones",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-109108.html",
+    "content_hash": "fe6598cf9abeecb21dfd1e2473dcd5ff592f30da58f183526e3fb05058851362",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-108874.html",
+    "title": "CMF aplica multa a Operadora de Tarjetas de Pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-108874.html",
+    "content_hash": "0a25c4074f5e09aee3622344233acad075448433b52b622e83efa0e374bd2d7a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso34.pdf",
+    "title": "Resolución Exenta SII N° 34 del 04 de Marzo del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Puente Alto.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso34.pdf",
+    "content_hash": "5d1571f8229361394124f4dbb4e0fe9f2a30edb1fead30c98e399783343ce3be",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso23.pdf",
+    "title": "Resolución Exenta SII N° 23 del 10 de Febrero del 2026 — Inscripción de oficio en el registro especial de operadores de plataformas digitales de intermediación de ventas con domicilio o residencia en chile.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso23.pdf",
+    "content_hash": "fa511843a086354956a51c553e095cf73ca315e44ec03e73b1bcb101ceba670c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-103411.html",
+    "title": "CMF establece deber de comunicación previa para prestadores financieros tradicionales autorizados a entregar servicios Fintec",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-103411.html",
+    "content_hash": "3934b8878c2c1d4fe1ec5cf99fd1629b27150b9a5489f4981dec8f570fb7d962",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso20.pdf",
+    "title": "Resolución Exenta SII N° 20 del 04 de Febrero del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Rio Bueno",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso20.pdf",
+    "content_hash": "8f37bf58a1ad894de523356d2f1599d3f47f6111899fe5a525a6b44a07081b1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-103167.html",
+    "title": "CMF publica ajustes a la normativa de prevención del lavado de activos, financiamiento del terrorismo y proliferación de armas de destrucción masiva en relación con normativa de la UAF",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-103167.html",
+    "content_hash": "58dc74275aec5e999d3afb3fdf6f6cced32b24089a8af1870ccaeba1e6953161",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso18.pdf",
+    "title": "Resolución Exenta SII N° 18 del 29 de Enero del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Hualañé.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso18.pdf",
+    "content_hash": "16d36cebb2e0f14da554a71d877370f658b6003696b05a0c5eea863c75b01106",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso5.pdf",
+    "title": "Resolución Exenta SII N° 05 del 14 de Enero del 2026 — Dispone cambio de sujeto total y la calidad de agente retenedor del iva a los emisores de medios de pago que indica, respecto de contribuyentes que no se hayan sujetado o no cumplan con lo dispuesto en el régimen de tributación simplificada, conforme al artículo 3° inciso séptimo de la ley sobre impuesto a las ventas y servicios.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso5.pdf",
+    "content_hash": "fbeb6195080f60542b91225fc404328b84454f52dcd6ed4e07820edc7b8e9047",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso1.pdf",
+    "title": "Resolución Exenta SII N° 01 del 05 de Enero del 2026 — Autoriza a la entidad que indica para incorporarse al registro de operadores de medios de pago electrónicos para ferias libres.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso1.pdf",
+    "content_hash": "96b88fc607a8e3dcf36ecae0d0689de28c963747967d04dbe186d1a7065b05af",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-102547.html",
+    "title": "CMF pone en consulta pública modificaciones al Anexo Técnico de la normativa que regula el Sistema de Finanzas Abiertas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-102547.html",
+    "content_hash": "0ab9c11a8814ea8908a59287a9f2d464e19468305e48162b9d28a1b1e5fc97ec",
     "reason": "editorial_review_required"
   },
   {
@@ -2387,10 +2730,80 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-101151.html",
+    "title": "CMF revoca autorización de existencia y cancela registro de U-Pay Processing Tarjetas Prepago S.A.",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-101151.html",
+    "content_hash": "becc3cdde66eef17a0a6ff1d6910249226992d31c2c73d3f3f2894223fbe9f19",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-100963.html",
+    "title": "CMF informa sobre la habilitación del Segundo Factor de Autenticación en ClaveÚnica para acceder al portal Conoce tu Deuda",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-100963.html",
+    "content_hash": "8a31333b834098762b1143b184ff698d94fc643534404b9871c128b26d8aaba7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-100482.html",
+    "title": "CMF pone en consulta pública modificaciones a la normativa que regula el Sistema de Finanzas Abiertas (SFA)",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-100482.html",
+    "content_hash": "41c48558deffce1192d452b6e199ecc0e045a76a39e74de92f76c0142a84ea02",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
     "title": "Resolución N° 50 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de Operadores de Importancia Vital correspondiente al primer proceso de calificación y da inicio a la consulta pública.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
     "content_hash": "b37ad8acf498de6b4133100387b5d92f0a5ec5891210f6f283e3a6bd3126e5ad",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-97614.html",
+    "title": "CMF incorpora al Registro de Deuda Consolidada (REDEC) a los asesores crediticios que se registren conforme la Ley Fintec",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-97614.html",
+    "content_hash": "bb6ddf71cf35b27d464829bdbc48582295fa3f23483609719938c1130f340350",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-97396.html",
+    "title": "CMF modifica en un año la entrada en vigencia de la eliminación de las tarjetas de coordenadas como mecanismo de autenticación de usuarios en pagos y transferencias electrónicas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-97396.html",
+    "content_hash": "db41af756775df808c8b7e662831198eb4b29c84851ddee319a660e21a168abf",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-97142.html",
+    "title": "CMF publica normativa que actualiza la regulación sobre canales de atención bancaria",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-97142.html",
+    "content_hash": "7d6b3a60bb5527b1934116fadaf7c9b92f648b630c911cff01705d3c95f25a4a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-96829.html",
+    "title": "CMF publica modificaciones normativas sobre la regulación de emisores y operadores de tarjetas de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96829.html",
+    "content_hash": "a15929915238f679ef3084e12349337d76be87172ae755c42b48f7d3771c2f8d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-96563.html",
+    "title": "CMF somete a una segunda consulta pública la normativa que actualiza la regulación sobre canales de atención bancaria",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96563.html",
+    "content_hash": "d1fd79534be8fdfad29a7e0ea537e0dad109a6ca005361789340c9d98e26bb9d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-96458.html",
+    "title": "CMF pone en consulta una normativa que incorpora el Anexo Técnico y actualiza la regulación del Sistema de Finanzas Abiertas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96458.html",
+    "content_hash": "79fbb327f09162f25fa6e3034245cf7c39b5fe094bd8f7ded082db9662581a16",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-95680.html",
+    "title": "CMF emite nueva normativa sobre seguridad y autenticación de los medios de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-95680.html",
+    "content_hash": "cc8582655ed36ee09c9099a676d6eced8f7df36205e5df6cd1297388dd00f2e6",
     "reason": "editorial_review_required"
   },
   {
@@ -2401,10 +2814,31 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-94016.html",
+    "title": "CMF pone en consulta pública normativa que actualiza la regulación sobre canales de atención bancaria",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-94016.html",
+    "content_hash": "89ff2fe51cfedd1f181839d8bc11b85ec18c8def2232e4002bbfadb564329824",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-93382.html",
+    "title": "CMF pone en consulta nueva normativa sobre seguridad y autenticación de los medios de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-93382.html",
+    "content_hash": "90cde3467b3ca288639e4080a05f01f80964a0b53dd4cf07adc8a9b8eb7268e0",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
     "title": "Decreto N° 293, de 2024, del Ministerio del Interior: Aprueba Reglamento para el funcionamiento de la Red de Conectividad Segura del Estado y las obligaciones especiales de los organismos de la administración del Estado.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
     "content_hash": "4e17975a3250d4db3c060e01b3236a77e3c2dceb15e1bc6842c046f81495e745",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
+    "title": "Comisión para el Mercado Financiero firma convenio con la CAF para construir el sitio web del Sistema de Finanzas Abiertas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
+    "content_hash": "6ef6ba5425a9cff34ea3aef4b775331412fadae9f5ce159466d5736ffb6940b1",
     "reason": "editorial_review_required"
   },
   {
@@ -2478,6 +2912,41 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-90522.html",
+    "title": "CMF informa balance al término del periodo de transitoriedad para la inscripción y autorización en el Registro de Prestadores de Servicios Financieros",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-90522.html",
+    "content_hash": "4202f02e451e5acdfd9ad4a2fe08e01f3d31af50db5f90d6b96cfcc108c1d354",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89761.html",
+    "title": "CMF emite norma que crea el “Manual de Sistema de Información Fintec”",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89761.html",
+    "content_hash": "dcf5698a7b235690235491ce2df836367c2d90e2eb4ed6695d18af47fc0ec626",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89516.html",
+    "title": "CMF extiende plazo de consulta sobre modificaciones a la regulación de emisores y operadores de tarjetas de pago",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89516.html",
+    "content_hash": "a92b8061d51dcb1f974984f9754217339db0eb14fa0a66d69d01a4f0e456a851",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89379.html",
+    "title": "CMF publica nuevos archivos normativos sobre Ingresos y Costos de Emisión y Operación de Tarjetas",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89379.html",
+    "content_hash": "62009483d2d10365ccd1798f225a36f215674a0350e5d594c5dbe718a1ae5f8a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89148.html",
+    "title": "CMF informa resultados de nueva convocatoria a proyectos de investigación",
+    "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89148.html",
+    "content_hash": "b5068dded1685208cf7266add5a185b33aa690ce03f822a7551b587c5e954c20",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
     "title": "DFL N° 1-21.663, del Ministerio del Interior y Seguridad Pública: Fija planta del personal de directivos de la Agencia Nacional de Ciberseguridad y regula otras materias a que se refiere el Artículo primero de la Ley Nº 21.663.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf",
@@ -2492,6 +2961,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "senado-tramitacion:16821-19",
+    "title": "Regula los sistemas de inteligencia artificial",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821",
+    "content_hash": "90edd79395c43b824b7bf42848a2feb57b5bc4e011704182ee6b0617c73d3382",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:21663-2024-04-08",
     "title": "LEY MARCO DE CIBERSEGURIDAD",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
@@ -2503,6 +2979,55 @@
     "title": "Decreto N° 7, de 2023, del Ministerio Secretaría General de la Presidencia: Establece Norma Técnica de Seguridad de la Información y Ciberseguridad conforme a la ley N°21.180.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2023/08/17/43629/01/2361371.pdf",
     "content_hash": "9c5948aa399aa37d81cbbb0cd13902c4902741dd8ae0130d38928930b7cb0143",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-dc",
+    "title": "Proyección de nuevos data centers y desafíos ambientales en Chile",
+    "url": "https://www.itsitio.com/ch/sustentabilidad/chile-proyecta-367-mw-en-nuevos-data-centers-y-crece-el-desafio-ambiental/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-privacidad",
+    "title": "Postergación de la ley de datos personales y preparación empresarial",
+    "url": "https://www.itsitio.com/ch/seguridad/ley-de-proteccion-de-datos-se-posterga-a-octubre-de-2027-pero-el-72-de-las-empresas-no-esta-preparada/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-nube",
+    "title": "Nube inteligente y transformación de servicios públicos en Chile",
+    "url": "https://www.itsitio.com/ch/cloud/chile-prioriza-la-nube-inteligente-como-plataforma-base-para-gobierno-digital-y-servicios-publicos/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-itsitio:curated:itsitio-pagos",
+    "title": "Pagos instantáneos y adopción comercial en Chile",
+    "url": "https://www.itsitio.com/ch/fintech/un-pix-chileno-el-desafio-de-llevar-los-pagos-instantaneos-al-comercio/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-dpl:curated:dpl-mesa-dc",
+    "title": "Mesa permanente de data centers en Chile",
+    "url": "https://dplnews.com/minciencia-diputados-mesa-data-centers-chile/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-pulso:curated:pulso-mesa-dc",
+    "title": "Coordinación estatal para facilitar proyectos de data centers",
+    "url": "https://www.latercera.com/nacional/noticia/gobierno-crea-mesa-permanente-para-acelerar-instalacion-de-data-centers-y-reducir-trabas-burocraticas/",
+    "content_hash": null,
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-bio:curated:bio-incidentes",
+    "title": "Incidentes de ciberseguridad en prestadores de servicios esenciales",
+    "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/07/ciberataques-a-servicios-esenciales-organismos-han-reportado-566-incidentes-significativos-en-2026.shtml",
+    "content_hash": null,
     "reason": "editorial_review_required"
   }
 ]
