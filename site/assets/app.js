@@ -30,6 +30,25 @@
     return snapshotRequests.get(key);
   };
   async function getJSON(path,fallback){try{return await window.TechScopeReadJSON(path)}catch{return fallback}}
+  const optionalAssets=new Map();
+  function loadOptionalAsset(key,src,stylesheet=false) {
+    if(optionalAssets.has(key))return optionalAssets.get(key);
+    const promise=new Promise(resolve=>{
+      const el=document.createElement(stylesheet?'link':'script');
+      if(stylesheet){el.rel='stylesheet';el.href=src;}else{el.src=src;el.async=true;}
+      el.onload=()=>resolve(true);el.onerror=()=>resolve(false);
+      document.head.appendChild(el);
+    });
+    optionalAssets.set(key,promise);
+    return promise;
+  }
+  function loadDataAssets(){
+    return Promise.all([
+      window.Chart?Promise.resolve(true):loadOptionalAsset('chart','https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js'),
+      window.L?Promise.resolve(true):loadOptionalAsset('leaflet','https://unpkg.com/leaflet@1.9.4/dist/leaflet.js'),
+      loadOptionalAsset('leaflet-css','https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',true)
+    ]);
+  }
   let inclusionRequest=null;
   function loadInclusion(){if(!inclusionRequest&&window.TechScopeInclusion)inclusionRequest=window.TechScopeInclusion.init().then(()=>{if(!document.querySelector('#atlas')?.hidden)renderMap()});return inclusionRequest}
   function updateURL() {
@@ -68,7 +87,13 @@
     document.querySelectorAll('[data-view]').forEach(el=>el.hidden=el.dataset.view!==view);
     document.querySelectorAll('[data-nav]').forEach(el=>{const active=el.dataset.nav===view;el.classList.toggle('active',active);if(active)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current');});
     if(view==='buscar') renderGlobalSearch();
-    if(view==='datos') {loadInclusion();if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});renderTerritoryTable();mapDataRequest.then(()=>requestAnimationFrame(()=>{renderMap();if(map)map.invalidateSize();if(chart)chart.resize();}));}
+    if(view==='datos') {
+      if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});
+      renderTerritoryTable();
+      const assets=loadDataAssets();
+      // Render the series and territorial tables even if a CDN is unavailable.
+      Promise.all([assets,mapDataRequest]).then(()=>{if(document.querySelector('#atlas')?.hidden)return;drawChart($('indicator-select').value);renderMap();loadInclusion();requestAnimationFrame(()=>{if(map)map.invalidateSize();if(chart)chart.resize();});});
+    }
     if(hash==='atlas'||hash==='agenda'||hash==='cobertura')requestAnimationFrame(()=>$(hash)?.scrollIntoView());else if(hash!=='main')window.scrollTo(0,0);
   }
   let radarScope='official', mediaFilter='';
@@ -341,8 +366,9 @@
     table.innerHTML='<summary>Consultar valores de la serie ('+points.length+')</summary><div class="table-scroll" role="region" aria-label="Observaciones de la serie" tabindex="0"><table class="data-table"><caption>'+esc(item.title)+' · '+esc(unit)+'</caption><thead><tr><th scope="col">Período</th><th scope="col">Valor</th></tr></thead><tbody>'+points.slice().reverse().map(x=>'<tr><th scope="row">'+esc(x.period)+'</th><td class="num">'+esc(display(x.value))+'</td></tr>').join('')+'</tbody></table></div>';
     $('series-summary').textContent=points.length?(item.snapshot?'Instantánea de referencia. No implica una serie continua.':'Observaciones disponibles; los intervalos sin datos no se imputan.'):'Sin observaciones disponibles.';
 
-    if (!window.Chart) { $('series-summary').textContent+=' Gráfico no disponible; consulta la tabla o descarga CSV.'; return; }
+    if (!window.Chart) { $('series-summary').textContent+=' Consulta la tabla o descarga CSV mientras se carga el gráfico.'; return; }
 
+    if($('statistics-chart').closest('[data-view]')?.hidden)return;
     const ctx=$('statistics-chart');
     if(chart) chart.destroy();
     chart=new Chart(ctx,{type:'line',data:{labels:points.map(x=>x.period),datasets:[{label:item.title,data:points.map(x=>Number(x.value)),borderColor:'#0B2545',backgroundColor:context=>{const c=context.chart;if(!c.chartArea)return 'rgba(11,37,69,.08)';const g=c.ctx.createLinearGradient(0,c.chartArea.top,0,c.chartArea.bottom);g.addColorStop(0,'rgba(11,37,69,.08)');g.addColorStop(1,'rgba(11,37,69,0)');return g;},borderWidth:2.5,pointRadius:points.length<=12?3:0,pointHoverRadius:5,pointHoverBorderColor:'#fff',pointHoverBorderWidth:2,tension:0,fill:true}]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#0F172A',bodyColor:'#0B2545',borderColor:'#CBD5E1',borderWidth:1,bodyFont:{family:'IBM Plex Mono'},callbacks:{label:(c)=>`${fmtNum(c.raw,1)} ${item.unit||''}`}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#475569'},grid:{display:false}},y:{title:{display:true,text:item.unit||'Valor'},beginAtZero:false,ticks:{color:'#475569'},border:{display:false,dash:[3,4]},grid:{color:'#E2E8F0',tickBorderDash:[3,4]}}}}});

@@ -63,6 +63,11 @@ def normalize(site=SITE):
         text=page.read_text(encoding="utf-8")
         prefix="./" if not route or '<base href="../"' in text else "../"
         old=text
+        if not route or route in VIEW_ROUTES:
+            # Chart.js and Leaflet are requested by app.js only on the data view.
+            text=re.sub(r'<script\b[^>]*src="https://(?:cdn\.jsdelivr\.net/npm/chart\.js|unpkg\.com/leaflet@)[^"]*"[^>]*>\s*</script>', '', text)
+            text=re.sub(r'<link\b[^>]*href="https://unpkg\.com/leaflet@[^"]+\.css"[^>]*>', '', text)
+
         text=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com/css2\?[^"]+">','',text)
         text=text.replace("</head>",'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"></head>',1)
         if '<option value="dictamen">' not in text:
@@ -91,7 +96,7 @@ def normalize(site=SITE):
             tile_html="".join(f'<a href="{path}"><strong>{escape(title)}</strong><span>{escape(desc)}</span></a>' for title,desc,path in tiles)
             text=re.sub(r'(<section data-view="resumen" class="section sector-entry">.*?<div class="sector-tiles">).*?(</div>)',lambda m:m[1]+tile_html+m[2],text,count=1,flags=re.S)
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)
-        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=health2',text)
+        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=performance1',text)
         text=re.sub(r'(assets/sector\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         if not route:
