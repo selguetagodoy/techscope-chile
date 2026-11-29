@@ -225,8 +225,8 @@
     },
     "cmf-recent-normative": {},
     "sernac-noticias:2026": {
-      "etag": "W/\"1a2c4-66147677bc1c0\"",
-      "last_modified": "Fri, 27 Nov 2026 19:52:47 GMT"
+      "etag": "W/\"9ca26-6614778b58c00\"",
+      "last_modified": "Fri, 27 Nov 2026 19:57:36 GMT"
     },
     "anci-news": {
       "last_modified": "Fri, 20 Nov 2026 11:58:11 GMT"
@@ -483,7 +483,12 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4891-45-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4180-13-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2413-31-LE26": {},
-    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3316-16-LE26": {}
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3316-16-LE26": {},
+    "anci-news:api-news:1": {},
+    "anci-news:api-news:2": {},
+    "anci-news:api-news:3": {},
+    "csirt-alerts:api-alerts:1": {},
+    "csirt-alerts:api-alerts:2": {}
   },
   "sources": {
     "camara-open-data": {
@@ -523,13 +528,15 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "status": "error",
-      "items_seen": 0,
-      "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: GET https://anci.gob.cl/rss/noticias: HTTP 403; no se reintenta"
+      "last_attempt_at": "2026-11-29T16:05:57Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T16:05:57Z",
+      "status": "ok",
+      "items_seen": 293,
+      "items_new": 282,
+      "items_updated": 11,
+      "error": null
     },
     "subtel-rss": {
       "last_attempt_at": "2026-11-29T15:42:03Z",
@@ -748,13 +755,15 @@
       "error": null
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "status": "error",
-      "items_seen": 0,
-      "items_new": 0,
+      "last_attempt_at": "2026-11-29T16:06:17Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T16:06:17Z",
+      "status": "ok",
+      "items_seen": 4,
+      "items_new": 4,
       "items_updated": 0,
-      "error": "FetchError: GET https://www.sernac.cl/portal/604/w3-channel.html: HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-channel.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x79822ef41640>, 'Connection to www.sernac.cl timed out. (connect timeout=8)'))"
+      "error": null
     },
     "cne-prensa": {
       "last_attempt_at": "2026-11-29T15:42:03Z",
@@ -766,13 +775,15 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "status": "error",
-      "items_seen": 0,
-      "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: GET https://csirt.gob.cl/rss/alertas: HTTP 403; no se reintenta"
+      "last_attempt_at": "2026-11-29T16:06:07Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-29T16:06:07Z",
+      "status": "ok",
+      "items_seen": 100,
+      "items_new": 90,
+      "items_updated": 10,
+      "error": null
     },
     "cplt-noticias": {
       "last_attempt_at": "2026-11-29T15:42:03Z",

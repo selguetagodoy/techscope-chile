@@ -51,8 +51,8 @@
   },
   {
     "id": "anci-news",
-    "name": "Agencia Nacional de Ciberseguridad · noticias institucionales (RSS)",
-    "url": "https://anci.gob.cl/rss/noticias",
+    "name": "Agencia Nacional de Ciberseguridad · noticias (API pública)",
+    "url": "https://anci.gob.cl/api/v1/news/",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,
@@ -101,8 +101,8 @@
   },
   {
     "id": "camara-agenda",
-    "name": "Cámara · citaciones de comisiones",
-    "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
+    "name": "Cámara · sesiones de comisiones (OpenData XML)",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,
@@ -316,7 +316,7 @@
   {
     "id": "sernac-noticias",
     "name": "SERNAC · actuaciones sobre mercados digitales",
-    "url": "https://www.sernac.cl/portal/604/w3-channel.html",
+    "url": "https://sernac.cl/portal/604/w3-propertyvalue-66496.html",
     "frequency_hours": 6,
     "priority": "B",
     "enabled": true,
@@ -335,8 +335,8 @@
   },
   {
     "id": "csirt-alerts",
-    "name": "CSIRT Nacional · alertas públicas (RSS)",
-    "url": "https://csirt.gob.cl/rss/alertas",
+    "name": "CSIRT Nacional · alertas públicas (API pública)",
+    "url": "https://csirt.gob.cl/api/v1/alerts/",
     "frequency_hours": 6,
     "priority": "A",
     "enabled": true,

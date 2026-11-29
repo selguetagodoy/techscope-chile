@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:42:03Z",
+  "generated_at": "2026-11-29T16:06:17Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -14,7 +14,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 42,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "senado-tramitacion",
@@ -27,7 +29,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 13,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "diario-oficial",
@@ -40,7 +44,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "bcn-open-data",
@@ -53,20 +59,24 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "anci-news",
-      "name": "Agencia Nacional de Ciberseguridad · noticias institucionales (RSS)",
-      "url": "https://anci.gob.cl/rss/noticias",
+      "name": "Agencia Nacional de Ciberseguridad · noticias (API pública)",
+      "url": "https://anci.gob.cl/api/v1/news/",
       "priority": "A",
       "frequency_hours": 3,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "items_seen": 0,
-      "items_new": 0,
-      "items_updated": 0
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T16:05:57Z",
+      "last_success_at": "2026-11-29T16:05:57Z",
+      "items_seen": 293,
+      "items_new": 282,
+      "items_updated": 11,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "subtel-rss",
@@ -79,7 +89,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "subtel-consultations",
@@ -92,7 +104,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 36,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "fne-rss",
@@ -105,7 +119,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "pisapapeles-rss",
@@ -118,12 +134,14 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "camara-agenda",
-      "name": "Cámara · citaciones de comisiones",
-      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
+      "name": "Cámara · sesiones de comisiones (OpenData XML)",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
       "priority": "A",
       "frequency_hours": 3,
       "status": "error",
@@ -131,7 +149,9 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "chilecompra-licitaciones",
@@ -144,7 +164,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 20,
       "items_new": 11,
-      "items_updated": 9
+      "items_updated": 9,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "subtel-internet-statistics",
@@ -157,7 +179,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 5,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "censo-2024-internet",
@@ -170,7 +194,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 346,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "world-bank-digital-indicators",
@@ -183,7 +209,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 6,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "mop-dpa",
@@ -196,7 +224,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 345,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "minciencia-news",
@@ -209,7 +239,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "subtel-traffic",
@@ -222,7 +254,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "bcch-online",
@@ -235,7 +269,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "gobierno-digital-products",
@@ -248,7 +284,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "tdlc-news",
@@ -261,7 +299,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 3,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-general-ciper",
@@ -274,7 +314,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "nic-cl-domains",
@@ -287,7 +329,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-special-dpl",
@@ -300,7 +344,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-special-telesemana",
@@ -313,7 +359,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-general-chocale",
@@ -326,7 +374,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sii-circulares",
@@ -339,7 +389,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sii-resoluciones",
@@ -352,7 +404,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "cmf-comunicados",
@@ -365,7 +419,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "contraloria-noticias",
@@ -378,20 +434,24 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sernac-noticias",
       "name": "SERNAC · actuaciones sobre mercados digitales",
-      "url": "https://www.sernac.cl/portal/604/w3-channel.html",
+      "url": "https://sernac.cl/portal/604/w3-propertyvalue-66496.html",
       "priority": "B",
       "frequency_hours": 6,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "items_seen": 0,
-      "items_new": 0,
-      "items_updated": 0
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T16:06:17Z",
+      "last_success_at": "2026-11-29T16:06:17Z",
+      "items_seen": 4,
+      "items_new": 4,
+      "items_updated": 0,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "cne-prensa",
@@ -404,20 +464,24 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "csirt-alerts",
-      "name": "CSIRT Nacional · alertas públicas (RSS)",
-      "url": "https://csirt.gob.cl/rss/alertas",
+      "name": "CSIRT Nacional · alertas públicas (API pública)",
+      "url": "https://csirt.gob.cl/api/v1/alerts/",
       "priority": "A",
       "frequency_hours": 6,
-      "status": "error",
-      "last_attempt_at": "2026-11-29T15:42:03Z",
-      "last_success_at": "2026-11-29T14:49:48Z",
-      "items_seen": 0,
-      "items_new": 0,
-      "items_updated": 0
+      "status": "ok",
+      "last_attempt_at": "2026-11-29T16:06:07Z",
+      "last_success_at": "2026-11-29T16:06:07Z",
+      "items_seen": 100,
+      "items_new": 90,
+      "items_updated": 10,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual"
     },
     {
       "id": "cplt-noticias",
@@ -430,7 +494,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 3,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-general-df",
@@ -443,7 +509,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "press-special-observacom",
@@ -456,7 +524,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "guild-derechos-digitales",
@@ -469,7 +539,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sec-protocol-consultations",
@@ -482,7 +554,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sea-coeva-datacenters",
@@ -495,7 +569,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "cen-presentaciones",
@@ -508,7 +584,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "sea-e-seia-datacenters",
@@ -521,7 +599,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 26,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "cmf-open-consultations",
@@ -534,7 +614,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0
+      "items_updated": 0,
+      "capture_environment": null,
+      "last_success_environment": null
     },
     {
       "id": "cmf-recent-normative",
@@ -547,7 +629,9 @@
       "last_success_at": "2026-11-29T15:42:03Z",
       "items_seen": 2,
       "items_new": 0,
-      "items_updated": 2
+      "items_updated": 2,
+      "capture_environment": null,
+      "last_success_environment": null
     }
   ]
 }

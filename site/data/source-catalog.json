@@ -1129,23 +1129,23 @@
       "id": "camaracitas",
       "category": "Agenda",
       "name": "Cámara · citaciones de comisiones",
-      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
-      "detail": "Citaciones y próximas sesiones públicas; se debe mostrar fecha y enlace y volver a verificar cambios/cancelaciones.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
+      "detail": "Sesiones de comisiones y estados informados por WSComision; no equivale a tabla temática de citaciones.",
       "format": "HTML/PDF",
       "cadence": "Cada 3 h en días de sesión, diario demás días",
       "historical": "Agenda visible según historial institucional",
       "granularity": "Comisión, fecha/hora, proyecto",
-      "method": "Rastrear citaciones de comisiones y consultar el boletín para reconocer el asunto tecnológico.",
+      "method": "Consultar retornarComisionesVigentes y retornarSesionesXComisionYAnno por comisión y año. No inferir tabla, citación ni estado.",
       "access": "HTML público. Senado tiene página separada con acceso automatizado más débil.",
       "restrictions": "No presentar citación pasada como próxima ni fecha provisional como confirmada.",
-      "priority": "B · Cámara accesible, Senado pendiente",
-      "verification": "Página Cámara Citaciones respondió HTTP 200.",
-      "checked": "2026-11-28",
+      "priority": "A · servicio XML documentado",
+      "verification": "Contrato XML HTTP GET/SOAP documentado oficialmente; captura desde Actions pendiente.",
+      "checked": "2026-11-29",
       "connector_ids": [
         "camara-agenda"
       ],
       "integration_status": "Configurada · consultar cobertura efectiva",
-      "automation_class": "B"
+      "automation_class": "A"
     },
     {
       "id": "tdlc-news",

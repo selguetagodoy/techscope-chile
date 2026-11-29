@@ -2270,15 +2270,15 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
     "title": "Falsa factura de la Universidad del Mar - Campaña Fraudulenta",
-    "url": "http://csirt.gob.cl/alertas/acf26-01238/",
-    "content_hash": "920dd1faf0bdcd3b5329b8a8761cfcc9e1e76e44877bf1dcd50bb8dbfb55dec4",
+    "url": "https://csirt.gob.cl/alertas/acf26-01238/",
+    "content_hash": "94de305d08b3b319ba42e70b54c1f12d0bdc69ab638dd38d220e4aa0f67ea511",
     "reason": "editorial_review_required"
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01239/",
     "title": "Sitio fraudulento de apuestas online - Campaña Fraudulenta",
-    "url": "http://csirt.gob.cl/alertas/acf26-01239/",
-    "content_hash": "8756abf5b023c34dbf9f0c629333dd1dffe4c37fbf0517c6b11127f95adfad14",
+    "url": "https://csirt.gob.cl/alertas/acf26-01239/",
+    "content_hash": "3686fe6cb2d14b5ea59ec2e8cd32a9576adbe8f01fa17c066b46d6a428ff7a32",
     "reason": "editorial_review_required"
   },
   {
@@ -2319,15 +2319,15 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01237/",
     "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
-    "url": "http://csirt.gob.cl/alertas/acf26-01237/",
-    "content_hash": "e1568a0c688b3a116b35632c60b0cf5850526fd227321bbd06210385c4173f96",
+    "url": "https://csirt.gob.cl/alertas/acf26-01237/",
+    "content_hash": "e846da7039169d87161c048eaf873b20d1fc12351d08062817bf16c38be81d61",
     "reason": "editorial_review_required"
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00754/",
     "title": "\"Fail2Install\" (Drupal) - Vulnerabilidad Crítica",
-    "url": "http://csirt.gob.cl/alertas/avc26-00754/",
-    "content_hash": "9bbf9021dbaf6b23e13a87305632841e42c8da43a553763ed855df9f1922a5b6",
+    "url": "https://csirt.gob.cl/alertas/avc26-00754/",
+    "content_hash": "75ff673a250c9293eeae3d7bfd3d1d25ee5c17aafa2b8636ae3cfaa90c03b684",
     "reason": "editorial_review_required"
   },
   {
@@ -2354,8 +2354,8 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00753/",
     "title": "VMware - Vulnerabilidad Crítica",
-    "url": "http://csirt.gob.cl/alertas/avc26-00753/",
-    "content_hash": "5d66968d3e8ceb0876a2c4f4b6cda428e5e3102d2cdbaa3380d5b7c8eb59810c",
+    "url": "https://csirt.gob.cl/alertas/avc26-00753/",
+    "content_hash": "6a1731a7155fe125a9cfae740d6a5990f710dfb5e2f274be107e7ec816739e45",
     "reason": "editorial_review_required"
   },
   {
@@ -2368,8 +2368,8 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
     "title": "Microsoft Entra Connect Health - Filtración de Datos",
-    "url": "http://csirt.gob.cl/alertas/afd26-00002/",
-    "content_hash": "0d7aa5af5c541cbf17def7ea08bdc0fd2f0d98948ec874feb7b786a0570559e5",
+    "url": "https://csirt.gob.cl/alertas/afd26-00002/",
+    "content_hash": "aaa8ce9d127dcfd95853975da7a48d5ef99747d1f9df080ba0415c27d77029ca",
     "reason": "editorial_review_required"
   },
   {
@@ -2383,21 +2383,21 @@
     "id": "anci-news:https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
     "title": "Comienza consulta pública sobre MFA",
     "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
-    "content_hash": "40ff90d1b133f66af902aefc3fa4763561a0d48ee5375615eac8a2a209b6e79e",
+    "content_hash": "feb00b86fabf6a959323e2fc53e0c4f365aae10657902d97069590d230c7a76a",
     "reason": "editorial_review_required"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
     "title": "Recomendaciones ANCI ante el uso de herramientas de IA en ciberataques",
     "url": "https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
-    "content_hash": "a34dbecc6ce7c2a5ce03145ef1e6e7a2947c8f38d69f2ae807c93a9a212255a4",
+    "content_hash": "9cb0171695d8dc819e6b28df87f243a8eebf36b8008af7cb32a42a21cd61a8c8",
     "reason": "editorial_review_required"
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00752/",
     "title": "\"nginx2root\" (F5 NGINX) - Vulnerabilidad Crítica",
-    "url": "http://csirt.gob.cl/alertas/avc26-00752/",
-    "content_hash": "e45b8fa7750c435a0b16b35e6eec827550d0970c6408788a55923e142d1b10d7",
+    "url": "https://csirt.gob.cl/alertas/avc26-00752/",
+    "content_hash": "4ee73ee9cd9268df0b5460eaf1fff007c41505328409887097a264bc6e187d79",
     "reason": "editorial_review_required"
   },
   {
@@ -2410,8 +2410,8 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00751/",
     "title": "Oracle Java - Vulnerabilidad Crítica",
-    "url": "http://csirt.gob.cl/alertas/avc26-00751/",
-    "content_hash": "65b46533df0907c147b6de86c504957de801c4a29c46173fab9929ec9a555a57",
+    "url": "https://csirt.gob.cl/alertas/avc26-00751/",
+    "content_hash": "443c5030f75ff784d386de357b95a7fea417ebd5906ef1d299eb098cd742f20c",
     "reason": "editorial_review_required"
   },
   {
@@ -2550,8 +2550,8 @@
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01236/",
     "title": "Ariat - Campaña Fraudulenta",
-    "url": "http://csirt.gob.cl/alertas/acf26-01236/",
-    "content_hash": "6fc738719897a14a453d2274f7ffe692e90f2a7e0e898fc12f99568da8e4d08d",
+    "url": "https://csirt.gob.cl/alertas/acf26-01236/",
+    "content_hash": "4ba8a7f4c8cabe9728a2aa085cf6b5a82d6430c1f1e0b35b04ec53b58bc9e8ec",
     "reason": "editorial_review_required"
   },
   {
@@ -2590,6 +2590,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01235",
+    "title": "Dirección del Trabajo - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01235/",
+    "content_hash": "65f178579f08df368f63d40ea02275a4645f38811642c0a89f6b0b355855213c",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:3253-111-LP26",
     "title": "SERVICIO DE ARRIENDO MANT. Y SOPORTE SISTEMAS GUB",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3253-111-LP26",
@@ -2611,6 +2618,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:AVC26-00750",
+    "title": "FortiClient - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00750/",
+    "content_hash": "41f76ef093a4da823e99a32a5f13f0317008b58c5fa7ad3177f1530b12aed63b",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:5622-3-LE26",
     "title": "SERVICIO DE TELEFONÍA FIJA IP PARA SERNAPESCA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5622-3-LE26",
@@ -2618,10 +2632,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01234",
+    "title": "Tribunales de Justicia - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01234/",
+    "content_hash": "4b5613eff88178fcc549606707901c7aecbcfb28b70f67f3c21717990b7d6ada",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:735-7-LE26",
     "title": "Suscripción Splunk y servicios asociados",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=735-7-LE26",
     "content_hash": "4a2de9f3272800fe0d5ebe82832d230b46fe4ca479a7d49867bb0148b3981032",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00749",
+    "title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00749/",
+    "content_hash": "dee633258c715d87b50189545ec8a3f0b6a86f0aff066a63ed32e7fde1641fbe",
     "reason": "editorial_review_required"
   },
   {
@@ -2639,10 +2667,45 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:AVC26-00748",
+    "title": "Apple - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00748/",
+    "content_hash": "3f240a6c1546c0dcc53953df51d866f08ad2097040108397942ec77b946aaa91",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01233",
+    "title": "Poder Judicial - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01233/",
+    "content_hash": "a104b438e0f973bca2930c29cf7e02f231de4f4a02e2e990f098c441ac0c420a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AIA26-00270",
+    "title": "Alerta de ciberseguridad: ataques a sistemas de refrigeración industrial expuestos a Internet - Investigación de Amenazas",
+    "url": "https://csirt.gob.cl/alertas/aia26-00270/",
+    "content_hash": "2f8b71fb65a2f4043c035602e105cacfd6c1c684b04cc283ec69f6dac4c2b243",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:647431-9-LE26",
     "title": "ADQUISICIÓN DE TARJETAS DE PVC",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=647431-9-LE26",
     "content_hash": "38a38d8edca8251520a0ab226cc2a4dd77da395bc3186a5e444b849912c243ba",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00747",
+    "title": "OpenSSH / Alpine Linux - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00747/",
+    "content_hash": "4ef61763683cd9cdf9bcb06d5c8dd45568cbdc278e65c91da3f09d10a4c05596",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01232",
+    "title": "Scotiabank - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01232/",
+    "content_hash": "1feac854cdca125a21c5070b495fa531031f4210364ad13e63cefc02987c681a",
     "reason": "editorial_review_required"
   },
   {
@@ -2660,10 +2723,59 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01231",
+    "title": "Blue Express - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01231/",
+    "content_hash": "398d2ac915754f4757497410351239a012fb931a42988248ffd2be941f548b40",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01230",
+    "title": "Bold - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01230/",
+    "content_hash": "5342c471f4ad2410e7a339c2a07c7a7fbe7077d184d2c030257e12cb8970858e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01229",
+    "title": "FoodCorp - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01229/",
+    "content_hash": "8e74435055a9ca14df3982e103c20f2304473abbd994bff1554b8f07ac49adb7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29061",
     "title": "Destacada abogada María Jaraquemada asume presidencia con foco en nueva Ley de Transparencia, inteligencia artificial y capacitación ciudadana",
     "url": "https://www.consejotransparencia.cl/consejo-para-la-transparencia-destacada-abogada-maria-jaraquemada-asume-presidencia-con-foco-en-nueva-ley-de-transparencia-inteligencia-artificial-y-capacitacion-ciudadana/",
     "content_hash": "9fe7422a487a2efad71b440d2e5f9f047f00466ea536aa589c9077f46382917b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01228",
+    "title": "Banco Santander - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01228/",
+    "content_hash": "1bf977ad3166b244dcd76dcdd67b6ad3de0936fe0ec43955e33935a82eea4e6f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01227",
+    "title": "Falsa oferta laboral - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01227/",
+    "content_hash": "14eae853616bfe7676697c81b7fc9cda190a5f2a8c581bdfaa42e5855942c0fa",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01226",
+    "title": "Kendal - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01226/",
+    "content_hash": "dc0385a51c58840c819c188504fc0932eda4ccd0647fe09b6cf064f36a197e34",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/guia-para-mitigar-vulnerabilidades-en-aplicaciones-con-php/",
+    "title": "Guía para mitigar vulnerabilidades en aplicaciones con PHP",
+    "url": "https://csirt.gob.cl/articulo/guia-para-mitigar-vulnerabilidades-en-aplicaciones-con-php/",
+    "content_hash": "dbaf3eb17db103ac7a8f806b400c47b906eacf13474bfdc94441c04d767b3735",
     "reason": "editorial_review_required"
   },
   {
@@ -2674,10 +2786,59 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "csirt-alerts:ACF26-01225",
+    "title": "Carabineros de Chile - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01225/",
+    "content_hash": "5dabf4e81dcac0abf7686733e3c74801688830acbb51a98a2675e3ef133a5d65",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00746",
+    "title": "Cisco (varios productos) - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00746/",
+    "content_hash": "f049ca69fa1c9d1d19eb00ef5005e208dc1a21ecb4eb7a31b353cb81c5d8dcb4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00745",
+    "title": "Oracle Java - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00745/",
+    "content_hash": "901189bc7b6a864c9862df8b4c9a90b635bc9e2cdebea5e150417ac586d5a708",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00744",
+    "title": "GitLab - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00744/",
+    "content_hash": "7eb7433842369bcb539e74d2961efb601e2a214d716a7512332be0a0bbdb82ec",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00743",
+    "title": "Node.js - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00743/",
+    "content_hash": "0e55a4a0bf8e3c428178422ab3a8b3024586dc1f0d7e785f63a6c99e25cb250d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00742",
+    "title": "eMudhra - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00742/",
+    "content_hash": "d2211236002754c298adb42dd6fff518b3136f31d3290227b734295505e8d1ca",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00741",
+    "title": "Fortinet - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00741/",
+    "content_hash": "36084c3a6ded62e6b51c6e484a4235f9192f5566f7d713847d740fba267a8485",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00740/",
     "title": "PHP - Vulnerabilidad Crítica",
-    "url": "http://csirt.gob.cl/alertas/avc26-00740/",
-    "content_hash": "915da650deb0fac403b184a4950314e3363f7052a36cac6c366ae7ae7ce2d288",
+    "url": "https://csirt.gob.cl/alertas/avc26-00740/",
+    "content_hash": "1b489f53f40421c264f3fbd343be5e04ece52e9c7091395d4771b554dabdfec3",
     "reason": "editorial_review_required"
   },
   {
@@ -2688,10 +2849,129 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01223",
+    "title": "Troyano Mispadu (URSA) - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01223/",
+    "content_hash": "1d0b75afc1698f084fe0d5cb4ec08eb10fafcd2a6c09e7af8d3fa10484a9b36b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01224",
+    "title": "Colloky - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01224/",
+    "content_hash": "7a39e2528bcb6e0860ed47022258fa7d1651b724159bfbf4e6ce281235e042c6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01222",
+    "title": "Sodimac - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01222/",
+    "content_hash": "86b3641eab1bb20b5c4ca0bd9cc963e8d8a98f2d3b7cc5df501035448c69ef4b",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-news:https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
     "title": "Conexiones más seguras dentro del Estado: RCSE incorpora ASPA",
     "url": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
-    "content_hash": "e7494388ee2abab581825866e00d5a6a622e127a5dd2232d1c719ef0e880bd31",
+    "content_hash": "a0588740294546f715cbbb89ebc3cd82ef3ff999765a4339bf957ae2898173f8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01221",
+    "title": "Haka Honu - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01221/",
+    "content_hash": "183c3b1c5f409f24b62d3f5eb81494ddf67e05dae0041236e4d3542ff04e718d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01220",
+    "title": "Wom - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01220/",
+    "content_hash": "3a91fbc967244ca04b443b3cf3b8bf8ed27c1ca8d2548b7f38905446fa57f089",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01219",
+    "title": "DHL - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01219/",
+    "content_hash": "c91435661139c96fd657586595bc6bac249ed4c8fcca0c913aed593f9e51cc21",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01218",
+    "title": "Lotto - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01218/",
+    "content_hash": "5fa96f93c96be4afd62bf1e5ae2269379a0a5640d3ffd7ce96d73b29316701a4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01217",
+    "title": "Marshall - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01217/",
+    "content_hash": "8c3e46cfd7e3d953f2ac26e6537d3837c32cf35e94bd30c4f4ec4f6866b56902",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01216",
+    "title": "Cannon - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01216/",
+    "content_hash": "14babf19f19ff9cdfbdef550794bc5bf91affcb52d9c0ee6e1bd10a0a3449918",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01215",
+    "title": "Microsoft - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01215/",
+    "content_hash": "95317ad4c458c3e70c2c1a2906d7e5ac6e6e818568ad5a9d0b4d88fe87967c00",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00739",
+    "title": "Microsoft Update Tuesday 2026 Octubre - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00739/",
+    "content_hash": "f2f9e985d21fb87a7274554a266dbe900a72b03341200941b57e387ac92d7e35",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01214",
+    "title": "Banco Itaú - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01214/",
+    "content_hash": "0a7f8c5d3c6f3c0af324d5e7de9fb9fed1a88aca0163bc52feb44e1682346530",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01213",
+    "title": "Haka Honu - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01213/",
+    "content_hash": "6bcc2d177114db9254716b5388d1f12c2520a9822710fdf8e28ae62b572767d3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01212",
+    "title": "Troyano en falso documento - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01212/",
+    "content_hash": "fcfdb30d92986c73c55bae3de8e3c3df1ca2bb9b16865327b6768015fa9b2348",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01211",
+    "title": "Microsoft - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01211/",
+    "content_hash": "659f52e694aa90d9b6bef7c7288919441dfecc0a4ab617358aa0cd6874d90399",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01210",
+    "title": "Gimport - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01210/",
+    "content_hash": "bf47d51d970678a28c4e9df3a020e144e161ed75ef88520fa228c69e0d7f8a7d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01209",
+    "title": "CorreosChile - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01209/",
+    "content_hash": "05093b42ab9d67e39b476c782e078f2f7dcb5d4d27c0b238b508c58bcd2c6376",
     "reason": "editorial_review_required"
   },
   {
@@ -2706,6 +2986,13 @@
     "title": "CMF lanza Sandbox Tecnológico ATENA para la implementación del Sistema de Finanzas Abiertas",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",
     "content_hash": "46f8b8056e40a6002b49e9dbef374e86b851a667e907b4f1541f60f6100e5765",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00738",
+    "title": "WordPress - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00738/",
+    "content_hash": "9ee605d74ba95150b4f6b750f30d1efe04065b2a519d4e9dee643d4a277977ac",
     "reason": "editorial_review_required"
   },
   {
@@ -2730,10 +3017,164 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01208",
+    "title": "Movistar - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01208/",
+    "content_hash": "e04c0beb9d351f0d2b238d009bc5e5129e60ed200de70f910766887aadeb193b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01206",
+    "title": "Microsoft - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01206/",
+    "content_hash": "b752b3ff2b6ae4173b166cf17f0894d34825f5af5872d8578c717af48e442de7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01207",
+    "title": "Apple - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01207/",
+    "content_hash": "f3b829d3a5a22c21ab7cf6d0234b60c4980cccc4a90404fed6d39586d8631f7d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01205",
+    "title": "Banco Itaú - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01205/",
+    "content_hash": "4e30786598161e35c7ebd7cba9e43364e3eea36c4fe6647a350d51de76b23e2e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01204",
+    "title": "Gacel - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01204/",
+    "content_hash": "5b3cb631deec39ec01df15d1111078209d43695fff2b205ec7aebe3ea367a396",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01203",
+    "title": "Forum - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01203/",
+    "content_hash": "05a81142308a7c5f77cc4dec7a32f5608a0bf3a93cd30e032a6646208054fe7e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01202",
+    "title": "Entel - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01202/",
+    "content_hash": "b9a76ca80a732dba70584b16abf1f852f1ee48ae9ff009a7b5244189763ea94e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01201",
+    "title": "Autofin - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01201/",
+    "content_hash": "59cd703d206bd7807d6e9856431066462f756028d0e11b0a243ad68fd7829870",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01199",
+    "title": "Walmart - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01199/",
+    "content_hash": "146c44e9290e19f4a4d8f5502578af64aa4188fbf7305efd6aea04d7e6b789a4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01200",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01200/",
+    "content_hash": "51ea98079f5a682447555091f9a38bf2794158a84c9ae055642487eb684eb7fe",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01198",
+    "title": "Microsoft SharePoint - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01198/",
+    "content_hash": "c416bf93a5f25e645a1b3dd94ae1c8562e84b630973f790949f58acf35bb61a2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01197",
+    "title": "Forum - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01197/",
+    "content_hash": "5a2582cdf57c56ab9ece7ea7f143c9c2ce745d80f0ec286e7cd8b4d819b70bb6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01196",
+    "title": "Microsoft - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01196/",
+    "content_hash": "a912b88628ddf638ec8a4afa4c8520ec6c247a107bdb9d00fe4710786005605d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01194",
+    "title": "CorreosChile - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01194/",
+    "content_hash": "37cce4d5088e2aab975724ec073218c7ce4cafdd1f9e10c2c92e2c128c388929",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01193",
+    "title": "Microsoft - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01193/",
+    "content_hash": "c2da2cb00e75cc7744db8df5a3c3e7f75f0df5e8e87aeba9f1077ab3a4b01825",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01195",
+    "title": "The Brands Club - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01195/",
+    "content_hash": "7ade6ea12afa614897c6b8aa671b104fff386f0194ef47975e9e736df3ffec4e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01192",
+    "title": "Starlink - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01192/",
+    "content_hash": "1cc7df3fe38b1c5f721be177fc8ba3c138968f8fe889ca58fda7256ec55fb1bb",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01189",
+    "title": "Colloky - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01189/",
+    "content_hash": "cbdcb0f948eb8c129b4ac2b247c0414e8a68ec3ef17af77a9089f80cbb6ac9bf",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01190",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01190/",
+    "content_hash": "c844b67c2c019725265f486a960c1bb512f3e819f866bade8ea231353f0e6f46",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01191",
+    "title": "Documento falso - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01191/",
+    "content_hash": "c58a53c7ac135fdfbe0233e4c604f19dadf0eda455d6223af4d983950e24366d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-participa-en-nueva-version-de-industrial-cyber-summit-chile-2026/",
+    "title": "ANCI participa en nueva versión de Industrial Cyber Summit Chile 2026",
+    "url": "https://anci.gob.cl/noticias/anci-participa-en-nueva-version-de-industrial-cyber-summit-chile-2026/",
+    "content_hash": "11db0f0ed2058b9393a19af1888472c92dff9631223fc52773f31696146d6d50",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18696-07",
     "title": "Modifica el Código Penal para establecer una circunstancia agravante por delitos cometidos contra conductores de transporte público, escolar y de aplicaciones tecnológicas, en el ejercicio de sus funciones o con ocasión de ellas",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18696",
     "content_hash": "13bfb3d101e9297ee4de9e58340c5334ca82caa133a3d0ead7bc285591e64f07",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00737",
+    "title": "Cisco FMC & SCC - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00737/",
+    "content_hash": "1f18fab7e660097452274f66be7c43d27da01503e5451cee7fe8ecb1513f375d",
     "reason": "editorial_review_required"
   },
   {
@@ -2744,10 +3185,108 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:AVC26-00736",
+    "title": "cPanel - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00736/",
+    "content_hash": "b2b60f7e993b55aaba3cd95b6fce5e857c7b1c89423504ec55c59d7215e42bcf",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00735",
+    "title": "Microsoft Patch Tuesday 2026 Septiembre - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00735/",
+    "content_hash": "021993a99e09021438975601580ad42a035efd5cdad40f359a0a4a40e1ea5313",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/zimbra-explotacion-para-criptomineria/",
+    "title": "Zimbra: explotación para criptominería",
+    "url": "https://csirt.gob.cl/articulo/zimbra-explotacion-para-criptomineria/",
+    "content_hash": "f61874efe35e11fd4b377b0c85db1447f3635cda5efe6d56afa5037a7a6849c3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01186",
+    "title": "Pasaste sin TAG - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01186/",
+    "content_hash": "9a037da22f98e2646beb527b450520f151aa377a29a506a6fd745a5280afb2e7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01187",
+    "title": "Sitio falso de créditos - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01187/",
+    "content_hash": "f262ae780cfc62da1377bb7bd3a58171edc9b568aeea272a895f56e1c41e8bc1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01185",
+    "title": "MetLife - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01185/",
+    "content_hash": "412020b903e49ef31b4591922fbbb6775aba25d543bb88348ea152b0b68ac094",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01184",
+    "title": "Banco Itaú - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01184/",
+    "content_hash": "6253981a34bc4718d32354576dc5e8720dcc22998bc4bac147b4ad31caab8fb0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01182",
+    "title": "Microsoft Outlook - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01182/",
+    "content_hash": "0a2b869c7d9648eaeebf0310f40709449b213a4f7597856dfcfae8e6fcdfd3f1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01183",
+    "title": "Líder - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01183/",
+    "content_hash": "87c8f92a44f27cac73698a60f45968e2ec2a5920e257380106fccda74089d62d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AVC26-00734",
+    "title": "Explotación activa de MikroTik RouterOS - Vulnerabilidad Crítica",
+    "url": "https://csirt.gob.cl/alertas/avc26-00734/",
+    "content_hash": "00d5362694f6aef0dcd123d062fc73586795f4484b76bc28a512b283902d5220",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01180",
+    "title": "Owala - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01180/",
+    "content_hash": "af0ee4ac9815aa02dd21a9731c19334850c341efbbdfdfdf093a54d9cf4b4d33",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01181",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01181/",
+    "content_hash": "f81d7b04ea9fd155bfd8e329195ba56ad2446e4e3e5c9822b32a649045d0999b",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
     "title": "Resolución Exenta SII N° 121 del 04 de Septiembre del 2026 — Implementa nuevas validaciones aplicables a los archivos de los documentos tributarios electronicos en los procesos de facturacion electronica.",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
     "content_hash": "f11e965770aa18a1efcadb304585da42a2241aca2f21c2404a0cce08db84eb83",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01179",
+    "title": "Forum - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01179/",
+    "content_hash": "750d4f4163a6d20a7784dc57d575ba7665207efc3178fdca76d190dda44f3a8b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01178",
+    "title": "Poder Judicial - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01178/",
+    "content_hash": "f66de9050901c95867b9fcd83eac7d3e3c85d926da3988ba57a203a99fc4ce91",
     "reason": "editorial_review_required"
   },
   {
@@ -2758,10 +3297,136 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:ACF26-01177",
+    "title": "Lems - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01177/",
+    "content_hash": "a0c81c8d78c1da6fd16f2b5e4942fe258e558de2d3a11599debb44179c442c0d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01176",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01176/",
+    "content_hash": "fd852ae51605a680ae0fbcf601ad401e03f8143436afdb9e42d97f55a5ebc439",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/abuso-de-oauth-device-code-bloqueo-y-respuesta-en-microsoft-entra-id/",
+    "title": "Abuso de OAuth Device Code: bloqueo y respuesta en Microsoft Entra ID",
+    "url": "https://csirt.gob.cl/articulo/abuso-de-oauth-device-code-bloqueo-y-respuesta-en-microsoft-entra-id/",
+    "content_hash": "f180c7ace4f87825e23f356cd611f36cba91b4243103b41ed92ca4f5a3807898",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01175",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01175/",
+    "content_hash": "3612ff2c62410b86d8d1d4b54042f03c22413b8faecffe2c2d92e310f7b0574c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01174",
+    "title": "Falsa factura - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01174/",
+    "content_hash": "b4c6cb301512252cc6b3113c7b215b62d865e57cfed12d4d383ee1935bcd2979",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01173",
+    "title": "Tesorería General de la República - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01173/",
+    "content_hash": "1e64b64ecb1f8c4ed641a53faa30d54fe956c054429a3d520a460e02c162316b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AIA26-00269",
+    "title": "Token jacking: abuso de credenciales en servicios de IA - Investigación de Amenazas",
+    "url": "https://csirt.gob.cl/alertas/aia26-00269/",
+    "content_hash": "4879e696993240c2d2e0595e8a87596c18e9d70da5aed01c13c8e6269b95df8c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01172",
+    "title": "Tesorería General de la República - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01172/",
+    "content_hash": "62ed683aa5a746b44a8e82a88f3eef11692fbf438a3492988643a9941c7e9c34",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01171",
+    "title": "Columbia - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01171/",
+    "content_hash": "f95e0e19c9a8d9c1dd9ffa1c4f0b04df74d558694bb6f9cf2115c75dda53a244",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01170",
+    "title": "TGR - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01170/",
+    "content_hash": "459babbd6e8294a30f8a5b58081158dd176f9c7266ce6133768f2957ece87770",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01169",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01169/",
+    "content_hash": "5f2ca1e6d8341c323c015f3c15c8e91ca4d5b65389b1782864193103a2c30903",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01168",
+    "title": "Falsa tienda de accesorios para autos - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01168/",
+    "content_hash": "a402a99888719b2e905806bd19ebf67c3c6d76197c97dfec03b6255fb86ed71e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01167",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01167/",
+    "content_hash": "8fb582adc0ae0771c3d0df20234ccde5947d9a2ef877e360e37f5a5ab153ef1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01166",
+    "title": "Tesorería General de la República - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01166/",
+    "content_hash": "bcbbd8c79b6a51371a3aa942b1286df10edc0f40f2eef4040775270864319769",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso113.pdf",
     "title": "Resolución Exenta SII N° 113 del 31 de Agosto del 2026 — Establece obligación de presentar la declaración jurada anual N°1965 sobre montos percibidos y/o devengados por creadores de contenido digital y empresas proveedoras de contenido digital.",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso113.pdf",
     "content_hash": "8f25421a556047d6ef3de1f76dae87bc067f508e63ba437efea0c4d0f9a2291d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01164",
+    "title": "GTD Telsur - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01164/",
+    "content_hash": "39ae7a67cd5624a6cdb710dcd020e686ac8c0810ac6260d9ed8a90524a942330",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:ACF26-01165",
+    "title": "Starken - Campaña Fraudulenta",
+    "url": "https://csirt.gob.cl/alertas/acf26-01165/",
+    "content_hash": "473b91ca8cf8a03458520c613f675046806b1563a5cb0b26d1e0ac2453478744",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/mesa-nacional-contra-fraude-financiero-transnacional/",
+    "title": "Organismos públicos y del sector privado financiero crean Mesa Nacional contra Fraude Financiero Transnacional",
+    "url": "https://anci.gob.cl/noticias/mesa-nacional-contra-fraude-financiero-transnacional/",
+    "content_hash": "54299a5c14b084c99fd0f4bf5cc956c4f6ce40b96b35dfddbe7dd32e532f0396",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/boletin-de-investigacion-de-amenazas-t2-2026/",
+    "title": "Boletín de Investigación de Amenazas | T2 2026",
+    "url": "https://csirt.gob.cl/articulo/boletin-de-investigacion-de-amenazas-t2-2026/",
+    "content_hash": "392cd39e7fe8c78e46a34654df80fb78a2dfb735c4b637530aab0541fa5c2057",
     "reason": "editorial_review_required"
   },
   {
@@ -2786,6 +3451,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-finaliza-el-primer-proceso-de-calificacion-de-operadores-de-importancia-vital/",
+    "title": "ANCI finaliza el primer proceso de calificación de Operadores de Importancia Vital",
+    "url": "https://anci.gob.cl/noticias/anci-finaliza-el-primer-proceso-de-calificacion-de-operadores-de-importancia-vital/",
+    "content_hash": "ab45fa8a876354550ecfc60a431439d4c41769e2832583da8d6dd77431716426",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:187-2026-07-24",
     "title": "APRUEBA NÓMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE A LA SEGUNDA ETAPA DEL PRIMER PROCESO DE CALIFICACIÓN",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1226358",
@@ -2807,6 +3479,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://csirt.gob.cl/articulo/boletin-investigacion-de-amenazas-t1-2026/",
+    "title": "Boletín de Investigación de Amenazas | T1 2026",
+    "url": "https://csirt.gob.cl/articulo/boletin-investigacion-de-amenazas-t1-2026/",
+    "content_hash": "dca773c3cdd39de78f63ceddb6efa5e2041f4a90539283d8d5d2ac4b445149ef",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/en/news/anci-workshop-on-digital-government-agcid-singapur-caribe-english/",
+    "title": "ANCI trains Caribbean delegation in cybersecurity as part of workshop organized by AGCID and Singapore",
+    "url": "https://anci.gob.cl/en/news/anci-workshop-on-digital-government-agcid-singapur-caribe-english/",
+    "content_hash": "de304415954fd25c1dee00dda4de16727a65ba873a03b92f19f6bc9618f36ad4",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-111436.html",
     "title": "CMF rechaza solicitudes de inscripción y autorización a prestadores de servicios fintec, por no dar cumplimiento a las exigencias legales y regulatorias",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-111436.html",
@@ -2818,6 +3504,48 @@
     "title": "CMF cancela inscripciones en el Registro de Prestadores de Servicios Financieros por incumplimiento de requerimientos de la Ley Fintec y la NCG N°502",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-111431.html",
     "content_hash": "57dcc75c4126e92744306dbfc280c3e0cc5592c8e8c55896282f6dfcd376ca1b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-presenta-resultados-de-la-consulta-p%C3%BAblica-de-la-segunda-etapa-del-primer-procedimiento-de-calificaci%C3%B3n-de-oiv/",
+    "title": "ANCI presenta resultados de la consulta pública de la segunda etapa del primer procedimiento de calificación de OIV",
+    "url": "https://anci.gob.cl/noticias/anci-presenta-resultados-de-la-consulta-p%C3%BAblica-de-la-segunda-etapa-del-primer-procedimiento-de-calificaci%C3%B3n-de-oiv/",
+    "content_hash": "51f5954c87ab025a69bf101d92031014b280e3dbd34db73ba8706c4a037383f5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:AIA26-00268",
+    "title": "Abuso del flujo OAuth Device Code en Microsoft Entra ID / Microsoft 365 - Investigación de Amenazas",
+    "url": "https://csirt.gob.cl/alertas/aia26-00268/",
+    "content_hash": "17d75f72d350ea2cdeee535fffe43e598466fc179cdb8acb257d6f39e4b9e023",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/segundo-patagonia-ciber-concepcion/",
+    "title": "Exitoso Segundo Patagonia Ciber reúne altas autoridades y líderes de sectores esenciales en el Gran Concepción",
+    "url": "https://anci.gob.cl/noticias/segundo-patagonia-ciber-concepcion/",
+    "content_hash": "9f19c2561fa8774894a95d59a71e41dfa823bd652eb0df8cc086b7fb65fb0294",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sernac-noticias:https://sernac.cl/portal/604/w3-article-88856.html",
+    "title": "CyberDay 2026: Cancelación unilateral de compras es lo más reclamado tras evento de comercio electrónico",
+    "url": "https://sernac.cl/portal/604/w3-article-88856.html",
+    "content_hash": "f8333ff458520d420d35d28fd5f9cbb5804b96669c6e47fa874e506c0203f458",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/obligaciones-instruccion-general-n4/",
+    "title": "Recuerda las obligaciones para OIV que trajo la Instrucción General N°4",
+    "url": "https://anci.gob.cl/noticias/obligaciones-instruccion-general-n4/",
+    "content_hash": "d4159a0df3cdf7a51b570873b41dd67b3308e09b4996531de7426a9d34ad4c53",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-vi-jornadas-stic/",
+    "title": "ANCI presenta experiencia en la creación de equipos de inteligencia de amenazas ante audiencia hispanoamericana",
+    "url": "https://anci.gob.cl/noticias/anci-vi-jornadas-stic/",
+    "content_hash": "9dd47d38176ae52d6ee66f5a7a69327e5f6ae53ea080562649b28138553c523a",
     "reason": "editorial_review_required"
   },
   {
@@ -2849,6 +3577,62 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-y-estado-mayor-conjunto-firman-acuerdo/",
+    "title": "ANCI y Estado Mayor Conjunto firman convenio de colaboración",
+    "url": "https://anci.gob.cl/noticias/anci-y-estado-mayor-conjunto-firman-acuerdo/",
+    "content_hash": "ed7d5237758ddcbeeeddce3cb7d8dac43ad753697daef3f268dd7e71d43fdf99",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/consulta-publica-oiv-ante-intermitencias-en-claveunica/",
+    "title": "Consulta pública OIV segunda etapa: ante intermitencias en ClaveÚnica",
+    "url": "https://anci.gob.cl/noticias/consulta-publica-oiv-ante-intermitencias-en-claveunica/",
+    "content_hash": "237035a6210d575c44fe128957ea24c6234655c81b3b14154d310f0856566f47",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-recibe-a-delegacion-del-cens/",
+    "title": "ANCI y CENS colaboran para mejorar el tratamiento de datos de salud",
+    "url": "https://anci.gob.cl/noticias/anci-recibe-a-delegacion-del-cens/",
+    "content_hash": "6ba84c4f068e61fb66945fde73a48be78213465c3a61f49e5857b7fe3c4e2242",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/directora-anci-recibida-ministro-de-seguridad-publica/",
+    "title": "Directora Nacional (S) de la ANCI se reunió con el Ministro de Seguridad Pública, Martín Arrau",
+    "url": "https://anci.gob.cl/noticias/directora-anci-recibida-ministro-de-seguridad-publica/",
+    "content_hash": "4dab0eda84fb9189fa74aa593e1d5db5820e421d408785456f65b525bbe313e6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/primera-reunion-nuevas-anci-y-cmf-2026/",
+    "title": "Primera reunión protocolar entre nuevas autoridades de ANCI y CMF",
+    "url": "https://anci.gob.cl/noticias/primera-reunion-nuevas-anci-y-cmf-2026/",
+    "content_hash": "3e8621666132579e824b93d76f7f5c1ddd5c3be16647c1bca111ba594a8ef8af",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/sobre-reciente-informacion-de-supuestas-filtraciones/",
+    "title": "Sobre reciente información de supuestas filtraciones",
+    "url": "https://anci.gob.cl/noticias/sobre-reciente-informacion-de-supuestas-filtraciones/",
+    "content_hash": "6c7c717f3186330bd0a86c14a76f7cbf8bccb0a2bee528c65db471bfbd4397be",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/sexta-88-gobierno-analisis-amenazas/",
+    "title": "Sexta edición de 8.8 Gobierno incluyó análisis de las amenazas que más impactaron a Chile en 2025",
+    "url": "https://anci.gob.cl/noticias/sexta-88-gobierno-analisis-amenazas/",
+    "content_hash": "22806f810c7cdcb7d6ee656fb85e8a1326ae20e0a44c4ccd3d0b12e187cf0499",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/adp-lanza-concurso-director-nacional-anci/",
+    "title": "Alta Dirección Pública lanza concurso para nuevo Director Nacional ANCI",
+    "url": "https://anci.gob.cl/noticias/adp-lanza-concurso-director-nacional-anci/",
+    "content_hash": "2c51b322ecb16ed0d048fd8e1546773a15f6518101fe0f283932ce4a6c42d28e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18284-29",
     "title": "Establece medidas de control, prohibición y resguardo de la integridad deportiva respecto de plataformas de apuestas en línea no autorizadas",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18284",
@@ -2856,10 +3640,45 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-realiza-charla-a-funcionarios-municipales-de-providencia/",
+    "title": "ANCI realiza charla a funcionarios municipales de Providencia",
+    "url": "https://anci.gob.cl/noticias/anci-realiza-charla-a-funcionarios-municipales-de-providencia/",
+    "content_hash": "67953b2ed6c422b22b57f86b2321ff33be2fd0ebb9ba823e38c6ca02d08df4eb",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-alog-2026/",
+    "title": "ANCI participa de convocatoria de la industria logística, servicio esencial regulado",
+    "url": "https://anci.gob.cl/noticias/anci-alog-2026/",
+    "content_hash": "bc71915639322030fb3a08158ab542f706188c853a399577e4dece52db82796e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/actualizacion-anci-filtraciones-por-robo-de-credenciales/",
+    "title": "Actualización ANCI: filtraciones por robo de credenciales",
+    "url": "https://anci.gob.cl/noticias/actualizacion-anci-filtraciones-por-robo-de-credenciales/",
+    "content_hash": "c75ede38ceabd34362abf9d72f7d50f23c25258f5cc89da278df0d63c1b8cbae",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/proceso-de-observaciones-oiv-preguntas-frecuentes/",
+    "title": "Proceso de observaciones OIV: Preguntas Frecuentes",
+    "url": "https://anci.gob.cl/noticias/proceso-de-observaciones-oiv-preguntas-frecuentes/",
+    "content_hash": "9ed45924519c062825580b2925e2cd3c6ab97ea7223c1620d6afece88777902d",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso63.pdf",
     "title": "Resolución Exenta SII N° 63 del 29 de Abril del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso63.pdf",
     "content_hash": "1388956182c21519a9e9b6df72a57680676ee0e90deddd3ab5d151212a0e9515",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/inscribete-patagonia-ciber-2026-biobio/",
+    "title": "Revisa la agenda: Patagonia Ciber vuelve este 11 y 12 de junio en el Biobío",
+    "url": "https://anci.gob.cl/noticias/inscribete-patagonia-ciber-2026-biobio/",
+    "content_hash": "6be47d2b95cc0803354eebe37cd77567eced77b1f2608b5b0627322aee709fe6",
     "reason": "editorial_review_required"
   },
   {
@@ -2870,6 +3689,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/nomina-preliminar-de-segunda-etapa-de-oiv/",
+    "title": "ANCI presenta nómina preliminar de segunda etapa de OIV",
+    "url": "https://anci.gob.cl/noticias/nomina-preliminar-de-segunda-etapa-de-oiv/",
+    "content_hash": "1ed6a5147d2cdd6ef49115eb66aaa03b0951b9f6e6bcbec7df08d26191517d3c",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
     "title": "Resolución Nº 85 exenta, de 2026, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de operadores de importancia vital correspondiente a la segunda etapa del primer proceso de calificación y da inicio a la consulta pública respectiva.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/04/24/44433/01/2801433.pdf",
@@ -2877,10 +3703,45 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/presentacion-observaciones-oiv/",
+    "title": "Mi organización aparece en la lista preliminar de OIV, ¿qué debo hacer?",
+    "url": "https://anci.gob.cl/noticias/presentacion-observaciones-oiv/",
+    "content_hash": "05df69b7ba5802398c275436b2e2dc5b7a148a9891a839260b87b189c2bef1dd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/informe-de-investigacion-de-amenazas-2025/",
+    "title": "Informe de Investigación de Amenazas 2025",
+    "url": "https://csirt.gob.cl/articulo/informe-de-investigacion-de-amenazas-2025/",
+    "content_hash": "b79ae09752aeb21e9e15ebbf7f46656e16f6353394fc7549bfb5ff5d4f9a2cf4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/reporte-ciudadano-pieza-clave-en-la-prevencion-de-incidentes/",
+    "title": "\"Reporte Ciudadano\": pieza clave en la prevención de incidentes",
+    "url": "https://csirt.gob.cl/articulo/reporte-ciudadano-pieza-clave-en-la-prevencion-de-incidentes/",
+    "content_hash": "397c748bebc5f0bb71afb838d3091765790ef295a06be43253d380eb6f82aeab",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/charla-9-basicos-1-actualizar/",
+    "title": "Charla 9 Básicos: Actualizar periódicamente",
+    "url": "https://anci.gob.cl/noticias/charla-9-basicos-1-actualizar/",
+    "content_hash": "bacdce89d4af19c5b3650b3c0658f39858bd4af1e5d1fe0c871927037356d2f8",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso53.pdf",
     "title": "Resolución Exenta SII N° 53 del 10 de Abril del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso unico a la clave tributaria",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso53.pdf",
     "content_hash": "8d2a9ec745068f9048d68afb867ae8de103fc6baecf80b03a1926e1e8650ce8f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/exitoso-dialogo-latam-ue-anci/",
+    "title": "Más de un centenar de asistentes reune exitoso diálogo Latinoamérica-UE, liderado por ANCI",
+    "url": "https://anci.gob.cl/noticias/exitoso-dialogo-latam-ue-anci/",
+    "content_hash": "291bdae76ed9ff7c489d196ba10690ec639f07da647a65fc0f5e9eed8ce6afd3",
     "reason": "editorial_review_required"
   },
   {
@@ -2933,6 +3794,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-cisa-embajada-eeuu/",
+    "title": "ANCI participa de Entrenamiento Bicentenario de CISA en la embajada de EE.UU.",
+    "url": "https://anci.gob.cl/noticias/anci-cisa-embajada-eeuu/",
+    "content_hash": "95dac9b127bf5563c8dd1e6e96d02e8aaa4719804efeeba272a29b5cee09fc98",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso20.pdf",
     "title": "Resolución Exenta SII N° 20 del 04 de Febrero del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Rio Bueno",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso20.pdf",
@@ -2954,10 +3822,45 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/chile-se-integra-al-centro-lac4/",
+    "title": "Chile se integra al centro LAC4",
+    "url": "https://anci.gob.cl/noticias/chile-se-integra-al-centro-lac4/",
+    "content_hash": "117a384edbc9606b865b2a4a2a49ade8530c7e2158d05fa8aaeb69eefe97b03d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/ciberlupa-quieres-saber-si-tus-datos-se-han-filtrado/",
+    "title": "Ciberlupa: ¿Quieres saber si tus datos se han filtrado?",
+    "url": "https://anci.gob.cl/noticias/ciberlupa-quieres-saber-si-tus-datos-se-han-filtrado/",
+    "content_hash": "d65c2169608b0ebbce23b88d46638b1febcd0f3bb5d758d6bfa4681c46426c47",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/ciberlupa-filtraciones/",
+    "title": "Ciberlupa: ¿Cómo informar de filtraciones a la ciudadanía de forma segura?",
+    "url": "https://csirt.gob.cl/articulo/ciberlupa-filtraciones/",
+    "content_hash": "e5ccf68e79a954abb78b6210e2dc4fc38c7a2ab31d1acd2630f451ee15e61e26",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-practica-profesional-area-de-comunicaciones/",
+    "title": "La ANCI ofrece práctica profesional para área de comunicaciones",
+    "url": "https://anci.gob.cl/noticias/anci-practica-profesional-area-de-comunicaciones/",
+    "content_hash": "bccc8ec9a901c8c6f4892ed91c259d816b734ef74200b7f8d98bddc0d51405a8",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso5.pdf",
     "title": "Resolución Exenta SII N° 05 del 14 de Enero del 2026 — Dispone cambio de sujeto total y la calidad de agente retenedor del iva a los emisores de medios de pago que indica, respecto de contribuyentes que no se hayan sujetado o no cumplan con lo dispuesto en el régimen de tributación simplificada, conforme al artículo 3° inciso séptimo de la ley sobre impuesto a las ventas y servicios.",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso5.pdf",
     "content_hash": "fbeb6195080f60542b91225fc404328b84454f52dcd6ed4e07820edc7b8e9047",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/los-9-basicos-de-la-ciberseguridad/",
+    "title": "Los 9 básicos: ANCI lanza simples consejos que previenen ciberataques",
+    "url": "https://anci.gob.cl/noticias/los-9-basicos-de-la-ciberseguridad/",
+    "content_hash": "d8bd6fb21db7a281c793d75536ef4534072b036209d039c0c67e7d598ae65044",
     "reason": "editorial_review_required"
   },
   {
@@ -2972,6 +3875,20 @@
     "title": "CMF pone en consulta pública modificaciones al Anexo Técnico de la normativa que regula el Sistema de Finanzas Abiertas",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-102547.html",
     "content_hash": "0ab9c11a8814ea8908a59287a9f2d464e19468305e48162b9d28a1b1e5fc97ec",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-primer-balance/",
+    "title": "ANCI presenta su primer balance anual",
+    "url": "https://anci.gob.cl/noticias/anci-primer-balance/",
+    "content_hash": "a24713cf8b3af9bedeea9f4216d9420a0c14efcdc698cd5444f998e342c6fc4d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/que-debo-hacer-si-mis-datos-aparecieron-en-una-filtracion/",
+    "title": "¿Qué debo hacer si mis datos aparecieron en una filtración?",
+    "url": "https://csirt.gob.cl/articulo/que-debo-hacer-si-mis-datos-aparecieron-en-una-filtracion/",
+    "content_hash": "076c227a96a53b7b4891f52b1c13da4216138e8440a54cb8fa602907de300057",
     "reason": "editorial_review_required"
   },
   {
@@ -2996,6 +3913,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-poder-judicial-firman-acuerdo/",
+    "title": "ANCI y el Poder Judicial firman acuerdo de colaboración",
+    "url": "https://anci.gob.cl/noticias/anci-poder-judicial-firman-acuerdo/",
+    "content_hash": "667e0f08453db64574994847ee8dc77158b0bd0f6687678364534db8c37dafa7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-presenta-nomina-de-oiv-correspondiente-al-primer-procedimiento-de-calificacion/",
+    "title": "ANCI presenta nómina de OIV correspondiente a primera etapa del primer procedimiento de calificación",
+    "url": "https://anci.gob.cl/noticias/anci-presenta-nomina-de-oiv-correspondiente-al-primer-procedimiento-de-calificacion/",
+    "content_hash": "54561d809b5f42ce1f22904e5b77c5a67492abeb2e8b3169917e5879449506a5",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:87-2025-12-17",
     "title": "APRUEBA NÓMINA DE OPERADORES DE IMPORTANCIA VITAL CORRESPONDIENTE AL PRIMER PROCESO DE CALIFICACIÓN",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1219600",
@@ -3010,10 +3941,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/director-resalta-logros-anci-radio-universo/",
+    "title": "Director resalta logros del primer año de la ANCI en radio Universo",
+    "url": "https://anci.gob.cl/noticias/director-resalta-logros-anci-radio-universo/",
+    "content_hash": "0f49fd8e626dc415f380f0add3f0bb0c934c31ddd91c272b284e4e4d805efedf",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-101151.html",
     "title": "CMF revoca autorización de existencia y cancela registro de U-Pay Processing Tarjetas Prepago S.A.",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-101151.html",
     "content_hash": "becc3cdde66eef17a0a6ff1d6910249226992d31c2c73d3f3f2894223fbe9f19",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/participacion-anci-en-xix-jornadas-stic2025/",
+    "title": "Chile participa en las XIX Jornadas STIC2025 en España",
+    "url": "https://anci.gob.cl/noticias/participacion-anci-en-xix-jornadas-stic2025/",
+    "content_hash": "2b8b4c8be86d6d3d5ce77fd7fb5cf7c52d73f70c0c8dc0f62012de422acf45b6",
     "reason": "editorial_review_required"
   },
   {
@@ -3024,6 +3969,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-cloudflare-2025/",
+    "title": "ANCI informa sobre caída de sitios web por incidente de Cloudflare",
+    "url": "https://anci.gob.cl/noticias/anci-cloudflare-2025/",
+    "content_hash": "2c267ece680a533a74bb03cac674cc2e7d7a41e615bdd6fbe2e958be43dd88ef",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/resultados-consulta-publica-calificacion-oiv/",
+    "title": "Resultados de la consulta pública del primer procedimiento de calificación de OIV",
+    "url": "https://anci.gob.cl/noticias/resultados-consulta-publica-calificacion-oiv/",
+    "content_hash": "b7b30c434233f7b222926fd58d7f0c316f3c683f804c9bc2c0d17522f06938cb",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-100482.html",
     "title": "CMF pone en consulta pública modificaciones a la normativa que regula el Sistema de Finanzas Abiertas (SFA)",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-100482.html",
@@ -3031,10 +3990,122 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/recuerda-al-pudu-para-reconocer-un-phishing/",
+    "title": "Recuerda al PUDÚ para reconocer un phishing",
+    "url": "https://anci.gob.cl/noticias/recuerda-al-pudu-para-reconocer-un-phishing/",
+    "content_hash": "1a9f942ccf94c94d9632f39e2df6a6d4b28f18d32c5788e70700a6146edb26b0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/nueva-charla-anci-gremios/",
+    "title": "Nueva reunión de la ANCI con gremios sobre proceso OIV",
+    "url": "https://anci.gob.cl/noticias/nueva-charla-anci-gremios/",
+    "content_hash": "53e199c677e8760452e5203267352b3e38b5803fd8223eb5ddf8a34b523ea38b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/ccs-confianza-digital/",
+    "title": "CCS lanza guía de compra segura online con ANCI y Sernac",
+    "url": "https://anci.gob.cl/noticias/ccs-confianza-digital/",
+    "content_hash": "b88201a83b94d7f288b2d9d9f0ba2a45e846d136964da80d5e01e0ddbf5d8315",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/fin-del-soporte-de-windows-10-anci-recomienda-actualizar-o-renovar-equipos/",
+    "title": "Fin del soporte de Windows 10: ANCI recomienda actualizar o renovar equipos",
+    "url": "https://anci.gob.cl/noticias/fin-del-soporte-de-windows-10-anci-recomienda-actualizar-o-renovar-equipos/",
+    "content_hash": "2def6995748fbeb0121043d662cb7721fa7b08bafe1dd94efed87b4ea835ee91",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-canada/",
+    "title": "Director de la ANCI se reúne con la embajadora de Canadá en Chile",
+    "url": "https://anci.gob.cl/noticias/anci-canada/",
+    "content_hash": "47152570341e156d76ad4b3f856aef9fe2365ed1683d6b4c6ce6bb585f05a881",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-publica-guia-jovenes-rrss/",
+    "title": "ANCI publica guía para prevenir riesgos en redes sociales",
+    "url": "https://anci.gob.cl/noticias/anci-publica-guia-jovenes-rrss/",
+    "content_hash": "ed0f5a94d691b440a5b220cce51a01cbd42f7a505915fa5e542e92e89417adc7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/videos-charlas-icann-dns/",
+    "title": "En video: Las charlas de ICANN sobre DNS y DNSSEC",
+    "url": "https://anci.gob.cl/noticias/videos-charlas-icann-dns/",
+    "content_hash": "ff71d738fe78c9a6d505f633423efa2121b5fdf7fddf07b6f5e5d1c74d1bc92a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/director-ucv-oiv/",
+    "title": "Director de la ANCI participa de programa en UCV sobre Operadores de Importancia Vital",
+    "url": "https://anci.gob.cl/noticias/director-ucv-oiv/",
+    "content_hash": "f1fa353f00af04379b62b3ebe4a2e61bb16d68c4458abb695ec3a16bc3facb4f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/director-de-la-anci-en-radio-adn/",
+    "title": "Director de la ANCI en radio ADN",
+    "url": "https://anci.gob.cl/noticias/director-de-la-anci-en-radio-adn/",
+    "content_hash": "d647c74ad0ad2f13e411f1b49869d98484e23403e1a328032fa41175db409e2f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-primera-lista-preliminar-oiv/",
+    "title": "ANCI se reúne con gremios de servicios esenciales ante publicación de la primera lista preliminar OIV",
+    "url": "https://anci.gob.cl/noticias/anci-primera-lista-preliminar-oiv/",
+    "content_hash": "ac0ee80e7aa04eb8e50078aaa832effd0e31df82337295654a16dd63b34e2ceb",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-ciso-latam-2025/",
+    "title": "Director de la ANCI participó en la Latam CISO Summit 2025",
+    "url": "https://anci.gob.cl/noticias/anci-ciso-latam-2025/",
+    "content_hash": "7c33c61d131a50c076de545a998fe88f921d0b7152d955f5493131b669aa0005",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/oiv-portal-anci-consulta-publica/",
+    "title": "Proceso de Calificación de OIV: Cómo usar el Portal ANCI y participar en la consulta pública",
+    "url": "https://anci.gob.cl/noticias/oiv-portal-anci-consulta-publica/",
+    "content_hash": "51119623bb0558bccd0ab600112ef6c428cb90a57d5aaf7aa95b369cbbad4e5a",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
     "title": "Resolución N° 50 exenta, de 2025, de la Agencia Nacional de Ciberseguridad, que aprueba la nómina preliminar de calificación de Operadores de Importancia Vital correspondiente al primer proceso de calificación y da inicio a la consulta pública.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/09/16/44252/01/2699936.pdf",
     "content_hash": "b37ad8acf498de6b4133100387b5d92f0a5ec5891210f6f283e3a6bd3126e5ad",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/consulta-publica-proceso-de-calificacion-oiv/",
+    "title": "Comienza consulta pública en el primer proceso de calificación de Operadores de Importancia Vital",
+    "url": "https://anci.gob.cl/noticias/consulta-publica-proceso-de-calificacion-oiv/",
+    "content_hash": "a2ecfebea2b6717cb931f299bdcc067a30d23f42188937a1e4e2f3e4c8d246a2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/exitoso-she-secures-2025/",
+    "title": "Exitoso SheSecures Chile 2025 reunió 151 competidoras",
+    "url": "https://anci.gob.cl/noticias/exitoso-she-secures-2025/",
+    "content_hash": "5f3a487feeacef21b562b22bfa2fbf1b014cdb499cad9bf3da39dc986c894a39",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/mexico-reunion-ciberseguridad-ia/",
+    "title": "México es sede de reunión sobre seguridad en la IA, con participación de la ANCI",
+    "url": "https://anci.gob.cl/noticias/mexico-reunion-ciberseguridad-ia/",
+    "content_hash": "9b50a861dfce3cda7b7f975e8c2f48a8e0561a72cac3bb8b39235e2ca78cbf76",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-webinar-para-alta-direccion-publica/",
+    "title": "Director de ANCI participó en webinar para la Alta Dirección Pública",
+    "url": "https://anci.gob.cl/noticias/anci-webinar-para-alta-direccion-publica/",
+    "content_hash": "a1f26e4508d974be495dc76ff0aae833cab2fc650330ae49d7618f284e5e9c2e",
     "reason": "editorial_review_required"
   },
   {
@@ -3059,10 +4130,38 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/inscripciones-shesecures-2025-chile/",
+    "title": "Ya puedes inscribirte para competir en SheSecures 2025 Chile",
+    "url": "https://anci.gob.cl/noticias/inscripciones-shesecures-2025-chile/",
+    "content_hash": "1bd37457cd54e5ca6eb7842a9b283519ae1f225a68329a0820e35fc128f0f68f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/minseg-primera-cuenta-publica/",
+    "title": "Ministro de Seguridad Pública destaca instalación de la ANCI en su primera cuenta pública",
+    "url": "https://anci.gob.cl/noticias/minseg-primera-cuenta-publica/",
+    "content_hash": "a8477c0c57f5ce4181183d4f6d499300165fd240d015d969f535cfabd2d72637",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-96829.html",
     "title": "CMF publica modificaciones normativas sobre la regulación de emisores y operadores de tarjetas de pago",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96829.html",
     "content_hash": "a15929915238f679ef3084e12349337d76be87172ae755c42b48f7d3771c2f8d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/espa%C3%B1a-y-chile-consolidan-su-alianza-en-ciberseguridad/",
+    "title": "ANCI firma convenio bilateral con el CNI-CCN de España",
+    "url": "https://anci.gob.cl/noticias/espa%C3%B1a-y-chile-consolidan-su-alianza-en-ciberseguridad/",
+    "content_hash": "cc6fe297d7aafa0ed09749932a3a399dcc1a96d3eba868c8330edf999869c622",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-firma-acuerdo-con-incibe/",
+    "title": "ANCI firma acuerdo de colaboración y cooperación con INCIBE de España",
+    "url": "https://anci.gob.cl/noticias/anci-firma-acuerdo-con-incibe/",
+    "content_hash": "f73bcc29db5f8063af4f5907ec1dd29b55c60f3f1ba07d9399cac661f28f6a14",
     "reason": "editorial_review_required"
   },
   {
@@ -3080,10 +4179,94 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/concurso-adp-divisi%C3%B3n-de-vinculacion-con-el-medio/",
+    "title": "Concurso ADP Jefe/a División de Vinculación con el Medio",
+    "url": "https://anci.gob.cl/noticias/concurso-adp-divisi%C3%B3n-de-vinculacion-con-el-medio/",
+    "content_hash": "24169f59ddd0db0c8a676f3f91c3363e2155a246aaa73b79bc98fe18589957fe",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/convocatoria-adp-para-jefea-division-administracion-y-finanzas/",
+    "title": "Convocatoria ADP para Jefe/a División Administración y Finanzas",
+    "url": "https://anci.gob.cl/noticias/convocatoria-adp-para-jefea-division-administracion-y-finanzas/",
+    "content_hash": "5cb708c20b273af4e2c4fe90d6f715523f1918d6a580b2a4de62e5ab6f10b635",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/camara-de-diputados-idea/",
+    "title": "ANCI expone en mesa de Trabajo de Diputados e IDEA",
+    "url": "https://anci.gob.cl/noticias/camara-de-diputados-idea/",
+    "content_hash": "81c7f1d5712fc3fa92caa4a9247d4926e4a2ee5b3cb75e7468010015b5204c16",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/chillan-hacksecure-2025/",
+    "title": "En Chillán, director de la ANCI expone en III HackSecure, organizado por Santo Tomás",
+    "url": "https://anci.gob.cl/noticias/chillan-hacksecure-2025/",
+    "content_hash": "4beaafd16393e8b38b0ffba307203b266482ce83f292ee0cf68cbb64819d8ff0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sernac-noticias:https://sernac.cl/portal/604/w3-article-86271.html",
+    "title": "SERNAC ofició a Samsung y ABC por cancelar unilateralmente compras por Internet",
+    "url": "https://sernac.cl/portal/604/w3-article-86271.html",
+    "content_hash": "17867eb5d83d31e1a5a70ed42ef703d28f99f4f1770ac4188ce9537feff4e157",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/legal-500-2025/",
+    "title": "Director de la ANCI da comienzo a Legal 500 en panel con firmas tecnológicas",
+    "url": "https://anci.gob.cl/noticias/legal-500-2025/",
+    "content_hash": "d1695d0380592902a6c97250bed27c539d605a74a9a68cdd9b8e8d170497ecf7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-95680.html",
     "title": "CMF emite nueva normativa sobre seguridad y autenticación de los medios de pago",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-95680.html",
     "content_hash": "cc8582655ed36ee09c9099a676d6eced8f7df36205e5df6cd1297388dd00f2e6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/concurso-adp-busca-jefea-de-la-division-juridica-de-la-anci/",
+    "title": "Concurso ADP busca Jefe/a de la División Jurídica de la ANCI",
+    "url": "https://anci.gob.cl/noticias/concurso-adp-busca-jefea-de-la-division-juridica-de-la-anci/",
+    "content_hash": "1d2c9fef673f246c567bb261e58d0bcd44cfe9be11d792a01928af56b2daedeb",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/88-gobierno-2025/",
+    "title": "Es este jueves: 8.8 Gobierno 2025 presentará casos de respuesta exitosa a incidentes en el sector público",
+    "url": "https://anci.gob.cl/noticias/88-gobierno-2025/",
+    "content_hash": "48bbfe2c7b7238b151d51093881dd8ea72bdd70bc5822d4992eba6bf97af1e98",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/concurso-adp-busca-subdirector-a-nacional-para-la-anci/",
+    "title": "Concurso ADP busca Subdirector/a Nacional para la ANCI",
+    "url": "https://anci.gob.cl/noticias/concurso-adp-busca-subdirector-a-nacional-para-la-anci/",
+    "content_hash": "419da07c29a45c8e750035e930e3c0200c289aff4447766e213f33d00193abee",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-es-parte-de-nueva-comisi%C3%B3n-asesora-ministerial-de-segpres-datos/",
+    "title": "ANCI es parte de nueva Comisión Asesora Ministerial de Segpres",
+    "url": "https://anci.gob.cl/noticias/anci-es-parte-de-nueva-comisi%C3%B3n-asesora-ministerial-de-segpres-datos/",
+    "content_hash": "03028a32bdf084fd600eff07ef749f9b41e348cd7c1640b527b16a264574af14",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/cuanto-tiempo-tenemos-para-cambiar-claves/",
+    "title": "Tienen mis claves ¿Cuánto tiempo tengo para cambiarlas?",
+    "url": "https://csirt.gob.cl/articulo/cuanto-tiempo-tenemos-para-cambiar-claves/",
+    "content_hash": "a037ded262ed19f7c016f493c426ca36cf03b20a796cf553bf91245638c5cca2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/inscripcion-obligatoria-de-prestadores-de-servicios-esenciales-en-portal-anci/",
+    "title": "Inscripción obligatoria de prestadores de servicios esenciales en el Portal ANCI",
+    "url": "https://anci.gob.cl/noticias/inscripcion-obligatoria-de-prestadores-de-servicios-esenciales-en-portal-anci/",
+    "content_hash": "f2ab7276f52d4e4202559a48879fb3a06aac460dc396ba23e0f2db8b9736b45b",
     "reason": "editorial_review_required"
   },
   {
@@ -3094,10 +4277,80 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/en/news/anci-launches-first-cybersecurity-strengthening/",
+    "title": "In Chilean Patagonia: ANCI launches the first cybersecurity strengthening project for Latin America and the Caribbean",
+    "url": "https://anci.gob.cl/en/news/anci-launches-first-cybersecurity-strengthening/",
+    "content_hash": "dbdea1553d122882df2770e68b98bf4c5e31d7875998e4a5e17bbe920508648a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/puerto-varas-es-sede-del-primer-evento-nacional-anci/",
+    "title": "Puerto Varas fue sede del primer evento nacional de la ANCI: Patagonia Ciber 2025",
+    "url": "https://anci.gob.cl/noticias/puerto-varas-es-sede-del-primer-evento-nacional-anci/",
+    "content_hash": "96a60d17f39ed5535154ac4e70a5bef054da6609905cfbe2f81c0b7f82719596",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/se-abre-concurso-para-jefe-del-csirt-nacional/",
+    "title": "Se abre concurso para Jefe/a del CSIRT Nacional",
+    "url": "https://anci.gob.cl/noticias/se-abre-concurso-para-jefe-del-csirt-nacional/",
+    "content_hash": "6266e8d07743eac6dd0700cb77623891bfcbf65e15b4a9446d4456514725037e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-super-salud-2025/",
+    "title": "Superintendencia de Salud recibe a la ANCI para facilitar la implementación de la Ley Marco por sus regulados",
+    "url": "https://anci.gob.cl/noticias/anci-super-salud-2025/",
+    "content_hash": "e06dddb413e5b1f39572da89013b0e0b494d783ce24849fd164f405f850262f9",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/fraude-infostealers/",
+    "title": "Fraude con infostealers: cómo no ser parte del problema",
+    "url": "https://csirt.gob.cl/articulo/fraude-infostealers/",
+    "content_hash": "40f446d50ff4e35828d33cdd8c9f2365205019f2b8c70db606a277eba9ad3534",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-participa-en-jornada-de-la-anepe/",
+    "title": "ANCI participa en jornada académica de la ANEPE",
+    "url": "https://anci.gob.cl/noticias/anci-participa-en-jornada-de-la-anepe/",
+    "content_hash": "022cd6ed3640b7821aa6d618a3bc3be476cd66de998a84c86d152d0e3348c623",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/deber-de-reportar-taxonomia/",
+    "title": "Deber de reportar: la taxonomía",
+    "url": "https://anci.gob.cl/noticias/deber-de-reportar-taxonomia/",
+    "content_hash": "19dd0562ed0016f4a6c6edd115a073ecddc5202175a702f9e87a1afa5f576e67",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-94016.html",
     "title": "CMF pone en consulta pública normativa que actualiza la regulación sobre canales de atención bancaria",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-94016.html",
     "content_hash": "89ff2fe51cfedd1f181839d8bc11b85ec18c8def2232e4002bbfadb564329824",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-y-cen-refuerzan-trabajo-conjunto/",
+    "title": "ANCI y Coordinador Eléctrico Nacional refuerzan trabajo conjunto",
+    "url": "https://anci.gob.cl/noticias/anci-y-cen-refuerzan-trabajo-conjunto/",
+    "content_hash": "ba859f1f199920e00612d7a57231da240f16fca6013041330dc527c73bf07845",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/la-importancia-de-reportar/",
+    "title": "La importancia de reportar",
+    "url": "https://anci.gob.cl/noticias/la-importancia-de-reportar/",
+    "content_hash": "6cc6c68b887bab38a0805f2192f20b350784e25509927f3a27be310ad1c6965b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/analisis-anci-ransomware-vanhelsing/",
+    "title": "Nuevo análisis ANCI: actividad de ransomware VanHelsing",
+    "url": "https://anci.gob.cl/noticias/analisis-anci-ransomware-vanhelsing/",
+    "content_hash": "4359e7865390c88fec4842474d587625f8f0de73bd053eb8c398fe3f7b619a44",
     "reason": "editorial_review_required"
   },
   {
@@ -3108,6 +4361,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/diario-oficial-reglamento-rcse/",
+    "title": "Diario Oficial publica reglamento para el funcionamiento de la RCSE",
+    "url": "https://anci.gob.cl/noticias/diario-oficial-reglamento-rcse/",
+    "content_hash": "2004aa9920e2381d449010aa77e5ac88f5a56733bac6482b05235d952f65ea3d",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
     "title": "Decreto N° 293, de 2024, del Ministerio del Interior: Aprueba Reglamento para el funcionamiento de la Red de Conectividad Segura del Estado y las obligaciones especiales de los organismos de la administración del Estado.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf",
@@ -3115,10 +4375,31 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/anci-en-charla-biblioteca-del-congreso-nacional/",
+    "title": "Director de la ANCI presenta en la Biblioteca del Congreso Nacional",
+    "url": "https://anci.gob.cl/noticias/anci-en-charla-biblioteca-del-congreso-nacional/",
+    "content_hash": "d475b179c6c4a27e683b2f291397fa76c0d2eee07031c3a5104574d3c68b1e06",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/video-dia-copia-de-seguridad/",
+    "title": "VIDEO | Día de la copia de seguridad",
+    "url": "https://anci.gob.cl/noticias/video-dia-copia-de-seguridad/",
+    "content_hash": "9f178d6c89c93b111f6879dc62ac7ce9cc4b6313698d530cd8425bf7954f19c7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
     "title": "Comisión para el Mercado Financiero firma convenio con la CAF para construir el sitio web del Sistema de Finanzas Abiertas",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html",
     "content_hash": "6ef6ba5425a9cff34ea3aef4b775331412fadae9f5ce159466d5736ffb6940b1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/analisis-anci-ransomware-medusa/",
+    "title": "Nuevo análisis ANCI: infección con ransomware MedusaLocker",
+    "url": "https://anci.gob.cl/noticias/analisis-anci-ransomware-medusa/",
+    "content_hash": "3ffb23818997f9b2ebaa7e40b03071274bed27b8ab9db79d7407df07c3b84166",
     "reason": "editorial_review_required"
   },
   {
@@ -3133,6 +4414,13 @@
     "title": "Decreto N° 285, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba Reglamento del Procedimiento de Calificación de los Operadores de Importancia Vital de la ley N° 21.663.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/13/44098/01/2620188.pdf",
     "content_hash": "747ec5923c194b0cf8300c83b4fdef170e54e13eec6b688a97dd3d8c52da3f83",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/procedimiento-calificacion-operadores-de-importancia-vital/",
+    "title": "Se publica procedimiento de calificación de operadores de importancia vital",
+    "url": "https://anci.gob.cl/noticias/procedimiento-calificacion-operadores-de-importancia-vital/",
+    "content_hash": "20a4de78b8444d6097c6a95313a995720743b9316db856cfe9bbe06d43d5ffc7",
     "reason": "editorial_review_required"
   },
   {
@@ -3164,10 +4452,31 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "sernac-noticias:https://sernac.cl/portal/604/w3-article-84209.html",
+    "title": "SERNAC oficia a Dafity para monitorear cumplimiento de sus compromisos con los consumidores, tras anuncio de cierre en Chile",
+    "url": "https://sernac.cl/portal/604/w3-article-84209.html",
+    "content_hash": "7bef5d681418fbe7dbe6b61680ca158779068c0b19653cdefffaf479bd5d4d2c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/aprobado-reglamento-estructura-anci/",
+    "title": "Se aprueba el reglamento que fija la estructura interna de la ANCI",
+    "url": "https://anci.gob.cl/noticias/aprobado-reglamento-estructura-anci/",
+    "content_hash": "d7499e418b9ee7af71848493d0fd1ba884e19a2e8c5cdaba73053e1b39d444b9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-normativa:https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf",
     "title": "Decreto N°483, de 2024, del Ministerio del Interior y Seguridad Pública: Aprueba Reglamento que determina la estructura interna de la Agencia Nacional de Ciberseguridad.",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf",
     "content_hash": "0f0aee9c0ce450353576ddfe888a4571028308dbbc942432fef2a2eb92d3b144",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/notas-de-prensa/primera-reunion-anci-minrel/",
+    "title": "Primera reunión de trabajo de la ANCI con el Ministro de Relaciones Exteriores",
+    "url": "https://anci.gob.cl/noticias/notas-de-prensa/primera-reunion-anci-minrel/",
+    "content_hash": "abbcc9c91d877a5d230400e386d433d95098737d0d45f4f51dbe22807f8ad0c3",
     "reason": "editorial_review_required"
   },
   {
@@ -3206,10 +4515,38 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/video-director-nacional-88-replica/",
+    "title": "VIDEO Director nacional en \"Réplica\" de 8.8",
+    "url": "https://anci.gob.cl/noticias/video-director-nacional-88-replica/",
+    "content_hash": "db62c0dcf0129daff9d0dbf19b5e21243ed99af8ca55e9308992653acc70b4c7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/notas-de-prensa/director-nacional-diario-concepcion-2025/",
+    "title": "Entrevista al Director Nacional en Diario Concepción",
+    "url": "https://anci.gob.cl/noticias/notas-de-prensa/director-nacional-diario-concepcion-2025/",
+    "content_hash": "75b72e1e80744bebc67482b9e1f5e8adfcd5d8b666a770bee68bec08d21fef33",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/director-anci-primer-podcast/",
+    "title": "Primer podcast de la ANCI responderá las principales dudas de los sectores público y privado.",
+    "url": "https://anci.gob.cl/noticias/director-anci-primer-podcast/",
+    "content_hash": "a6117ed0a76203515dae147183c43829ce10e15c1543b82f285659f2af78ca32",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89761.html",
     "title": "CMF emite norma que crea el “Manual de Sistema de Información Fintec”",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89761.html",
     "content_hash": "dcf5698a7b235690235491ce2df836367c2d90e2eb4ed6695d18af47fc0ec626",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "sernac-noticias:https://sernac.cl/portal/604/w3-article-83893.html",
+    "title": "Yves Rocher y cese de sus operaciones en Chile: SERNAC oficia a empresa tras reclamos por incumplimientos en despacho de productos",
+    "url": "https://sernac.cl/portal/604/w3-article-83893.html",
+    "content_hash": "5d46913da4190f0484888e4e4d0f047167a6d01ce8f2fc5341a55bf854ba3c7b",
     "reason": "editorial_review_required"
   },
   {
@@ -3220,10 +4557,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/senador-pugh-destaca-nombramiento-del-director-de-la-anci-en-visita-a-sus-instalaciones/",
+    "title": "Senador Pugh destaca nombramiento del Director de la ANCI en visita a sus instalaciones",
+    "url": "https://anci.gob.cl/noticias/senador-pugh-destaca-nombramiento-del-director-de-la-anci-en-visita-a-sus-instalaciones/",
+    "content_hash": "5feb7449b7e0901468e9e7c0acc663a778165101c6b84eaaaf1ba8de6312b58e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-89379.html",
     "title": "CMF publica nuevos archivos normativos sobre Ingresos y Costos de Emisión y Operación de Tarjetas",
     "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89379.html",
     "content_hash": "62009483d2d10365ccd1798f225a36f215674a0350e5d594c5dbe718a1ae5f8a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/notas-de-prensa/director-%C3%A1lvarez-explica-datos-clave-de-la-anci-a-agenda-econ%C3%B3mica-de-cnn-chile/",
+    "title": "Director Álvarez explica datos clave de la ANCI a Agenda Económica de CNN Chile",
+    "url": "https://anci.gob.cl/noticias/notas-de-prensa/director-%C3%A1lvarez-explica-datos-clave-de-la-anci-a-agenda-econ%C3%B3mica-de-cnn-chile/",
+    "content_hash": "167daf26de34203f9bb91879aa62fab175e389c32e43467245b6fa3e015a3045",
     "reason": "editorial_review_required"
   },
   {
@@ -3241,10 +4592,241 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://anci.gob.cl/noticias/dfl-de-la-ley-21663-fue-publicado-en-el-diario-oficial/",
+    "title": "DFL de la Ley 21.663 fue publicado en el Diario Oficial",
+    "url": "https://anci.gob.cl/noticias/dfl-de-la-ley-21663-fue-publicado-en-el-diario-oficial/",
+    "content_hash": "df0d338cd06ee0301430967dbd3ac0093d6c6e48dea1a794844644b2c0279d55",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:21719-2024-12-13",
     "title": "REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272",
     "content_hash": "c913146371ee6c559576e333023fb4bada5e4c2322ceb8a2e3d3850e5a4438e4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/csirt-realiza-charla-concientizaci%C3%B3n-instituto-aiep/",
+    "title": "Director del CSIRT realiza charla de concientización a instituto AIEP",
+    "url": "https://anci.gob.cl/noticias/csirt-realiza-charla-concientizaci%C3%B3n-instituto-aiep/",
+    "content_hash": "033e424a3caed3b5fa79018098a8a1d53c0a4a30c16b448d985e927a228ff8ae",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinaci%C3%B3n-recibe-delegaci%C3%B3n-empresarial-espa%C3%B1ola/",
+    "title": "Coordinación recibe delegación empresarial española",
+    "url": "https://anci.gob.cl/noticias/coordinaci%C3%B3n-recibe-delegaci%C3%B3n-empresarial-espa%C3%B1ola/",
+    "content_hash": "72f0bb0174972fa14d5b313d10639c53c27fcdbc943ad446e7e08f65e4eabe3f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/csirt-de-gobierno-realiz%C3%B3-charla-para-preparar-a-los-servicios-p%C3%BAblicos-para-la-pronta-implementaci%C3%B3n-de-la-ley-21663/",
+    "title": "CSIRT de Gobierno realizó charla para preparar a los servicios públicos para la pronta implementación de la Ley 21.663",
+    "url": "https://anci.gob.cl/noticias/csirt-de-gobierno-realiz%C3%B3-charla-para-preparar-a-los-servicios-p%C3%BAblicos-para-la-pronta-implementaci%C3%B3n-de-la-ley-21663/",
+    "content_hash": "b9c7967ef924ef8c6cd766b51cf7b662ceb0d34c0425ee2cc92c381ca9cad7ae",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/reaparece-el-ransomware-meow/",
+    "title": "Reaparece el ransomware Meow",
+    "url": "https://csirt.gob.cl/articulo/reaparece-el-ransomware-meow/",
+    "content_hash": "1f08e47d1ab3cd0b9899186872afc8f5d7dc99961fdd0e8915ff5082197d1ca9",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinador-nacional-anepe/",
+    "title": "Coordinador Nacional expone ante nuevos generales y almirantes en Anepe",
+    "url": "https://anci.gob.cl/noticias/coordinador-nacional-anepe/",
+    "content_hash": "31011d255c7f4fdc96f1f37ff6645c27f72284d46761117ed71d3f083e4d76d5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/repositorios-git-para-proyectos-misp/",
+    "title": "CSIRT publica repositorios para mejorar MISP",
+    "url": "https://csirt.gob.cl/articulo/repositorios-git-para-proyectos-misp/",
+    "content_hash": "690507aecfc04597d6ff146ddcd52a10b7cf297d6067c190a85b1a2aee2e1669",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/cwe-en-el-mapeo-de-debilidades/",
+    "title": "Usos y prácticas con CWE en el mapeo de debilidades de software y hardware",
+    "url": "https://csirt.gob.cl/articulo/cwe-en-el-mapeo-de-debilidades/",
+    "content_hash": "2ea54295fc1bc07be247970e2fa75cc4230a43a1009ffc8e73159564aa236922",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/se-reinician-los-escaneos-masivos-de-vulnerabilidades-en-la-rce/",
+    "title": "Se reinician los escaneos masivos de vulnerabilidades en la RCE",
+    "url": "https://csirt.gob.cl/articulo/se-reinician-los-escaneos-masivos-de-vulnerabilidades-en-la-rce/",
+    "content_hash": "9e1c286e1bded9b13752f665f27017458a660cc32576ca3b12ff1bc6265b4778",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/cnc-particip%C3%B3-en-seminario-internacional-del-gobierno-de-brasil/",
+    "title": "CNC participó en seminario internacional del gobierno de Brasil",
+    "url": "https://anci.gob.cl/noticias/cnc-particip%C3%B3-en-seminario-internacional-del-gobierno-de-brasil/",
+    "content_hash": "011b5bc9d49e9c00689f69faed14d2b5514ca325550fc630a56fadd8bcd2245a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinador-alvarez-expone-sector-electrico/",
+    "title": "Coordinación expone ante especialistas de la industria eléctrica en conferencia internacional",
+    "url": "https://anci.gob.cl/noticias/coordinador-alvarez-expone-sector-electrico/",
+    "content_hash": "85bd45f5094ebdfecb31f88feea053f7568ea232b7222243e634ad727924aab3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/chilecompra-expone-sus-lecciones-aprendidas-tras-el-ciberataque-de-2023/",
+    "title": "ChileCompra expone sus lecciones aprendidas tras el ciberataque de 2023",
+    "url": "https://anci.gob.cl/noticias/chilecompra-expone-sus-lecciones-aprendidas-tras-el-ciberataque-de-2023/",
+    "content_hash": "bab45c5f8e90e4c5aee3b93f8219b0f70997009cec20c900f9d0f95be927c46a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/tgr-invita-al-coordinador-nacional-a-exponer-sobre-ley-marco/",
+    "title": "TGR invita al Coordinador Nacional a exponer sobre Ley Marco",
+    "url": "https://anci.gob.cl/noticias/tgr-invita-al-coordinador-nacional-a-exponer-sobre-ley-marco/",
+    "content_hash": "8da9cccfbf1184789aca2a78ffe4f26256c1a54a531e5fa89444e172d642401f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/comisi%C3%B3n-experta-en-tecnolog%C3%ADas-cu%C3%A1nticas-entreg%C3%B3-informe-con-recomendaciones-para-fortalecer-el-ecosistema/",
+    "title": "Comisión experta en tecnologías cuánticas entregó informe con recomendaciones para fortalecer el ecosistema",
+    "url": "https://anci.gob.cl/noticias/comisi%C3%B3n-experta-en-tecnolog%C3%ADas-cu%C3%A1nticas-entreg%C3%B3-informe-con-recomendaciones-para-fortalecer-el-ecosistema/",
+    "content_hash": "57e1e6bff87afb8bf113d6d5dad76295f85b9f96bee5aaea3a051abf89c17370",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/mekotio-c%C3%B3mo-trabaja-el-troyano-bancario-m%C3%A1s-efectivo-de-latinoam%C3%A9rica/",
+    "title": "Mekotio: cómo trabaja el troyano bancario más efectivo de Latinoamérica",
+    "url": "https://csirt.gob.cl/articulo/mekotio-c%C3%B3mo-trabaja-el-troyano-bancario-m%C3%A1s-efectivo-de-latinoam%C3%A9rica/",
+    "content_hash": "71bd5b2981de588ccc96a0dbdc535ab49a6fd0ce9606da9ee5d29f96772f9973",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinador-nacional-los-pa%C3%ADses-que-han-avanzado-fuertemente-son-los-que-fortalecieron-su-institucionalidad/",
+    "title": "Coordinador Nacional: “Los países que han avanzado fuertemente son los que fortalecieron su institucionalidad”",
+    "url": "https://anci.gob.cl/noticias/coordinador-nacional-los-pa%C3%ADses-que-han-avanzado-fuertemente-son-los-que-fortalecieron-su-institucionalidad/",
+    "content_hash": "054cc2b5ba20b1e6d7453348c6e0769c4d2ce89b06b72cef18e2f5c20da2fd80",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/tenemos-institucionalidad-que-nos-permite-responder-a-los-desaf%C3%ADos-tecnol%C3%B3gicos/",
+    "title": "\"Tenemos institucionalidad que nos permite responder a los desafíos tecnológicos”",
+    "url": "https://anci.gob.cl/noticias/tenemos-institucionalidad-que-nos-permite-responder-a-los-desaf%C3%ADos-tecnol%C3%B3gicos/",
+    "content_hash": "4b88a69555c58712c07174fa7bc3a40635bd3f8c07cbed7b63e04067a8a59d07",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/que-hacer-dominio-abusado/",
+    "title": "¿Qué hacer cuando un dominio está siendo usado para phishing o distribución de malware?",
+    "url": "https://csirt.gob.cl/articulo/que-hacer-dominio-abusado/",
+    "content_hash": "907e317f5f0d5e7f70971ac3ba5336f6aa51513e7e14c5a2a6048c597eefef8e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/c%C3%B3mo-garantizar-que-la-gente-se-equivoque-y-se-enoje-cuando-ingresa-su-pin/",
+    "title": "Cómo garantizar que la gente se equivoque y se enoje cuando ingresa su PIN",
+    "url": "https://csirt.gob.cl/articulo/c%C3%B3mo-garantizar-que-la-gente-se-equivoque-y-se-enoje-cuando-ingresa-su-pin/",
+    "content_hash": "ce2e2ee0799b807a3c8322cf21f5cc4fd3d967689141dc937fb9fb914ecd4ba0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/latam-ciso-summit-2024-costa-rica-estrechando-v%C3%ADnculos-de-cooperaci%C3%B3n-y-colaboraci%C3%B3n-t%C3%A9cnica/",
+    "title": "LATAM Ciso Summit 2024 Costa Rica: estrechando vínculos de cooperación y colaboración técnica",
+    "url": "https://anci.gob.cl/noticias/latam-ciso-summit-2024-costa-rica-estrechando-v%C3%ADnculos-de-cooperaci%C3%B3n-y-colaboraci%C3%B3n-t%C3%A9cnica/",
+    "content_hash": "1f701ff4a439c735e0c128e9983006e07b9e79966123098bde6224f6a1a89a56",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/como-priorizar-parches-de-vulnerabilidades/",
+    "title": "Vulnerabilidades: ¿cómo priorizar los parches?",
+    "url": "https://csirt.gob.cl/articulo/como-priorizar-parches-de-vulnerabilidades/",
+    "content_hash": "7099c6705865b5a7a5c55fcc1916a2cb3156c8efe015c94eecab741e3829e154",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/csirtamericas-week-chile-potenciando-el-factor-humano-para-la-gesti%C3%B3n-de-respuesta-a-incidentes-en-el-estado/",
+    "title": "CSIRTAmericas Week Chile: Potenciando el factor humano para la gestión de respuesta a incidentes en el Estado",
+    "url": "https://anci.gob.cl/noticias/csirtamericas-week-chile-potenciando-el-factor-humano-para-la-gesti%C3%B3n-de-respuesta-a-incidentes-en-el-estado/",
+    "content_hash": "d29ba85300b1d41f98bb905a151bdb923664865b91d37b543190153aea666019",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/capturar-la-bandera-c%C3%B3mo-descubrir-y-motivar-futuros-talentos-en-ciberseguridad/",
+    "title": "Capturar la bandera: Cómo descubrir y motivar futuros talentos en ciberseguridad",
+    "url": "https://csirt.gob.cl/articulo/capturar-la-bandera-c%C3%B3mo-descubrir-y-motivar-futuros-talentos-en-ciberseguridad/",
+    "content_hash": "a2fb0423638b935ed973910f2841e7174d4b4b808bb8cde19a27bf8da29b5515",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinador-nacional-csirtamericas-chile-2024/",
+    "title": "Comenzó el evento CSIRTAmericas Week Chile 2024",
+    "url": "https://anci.gob.cl/noticias/coordinador-nacional-csirtamericas-chile-2024/",
+    "content_hash": "edc70615406f87a7f2b203519974507dcb0c9a192ae6f1e66b1559a9d02ea1e1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/coordinador-nacional-particip%C3%B3-en-conversatorio-y-en-la-presentaci%C3%B3n-del-noc-de-carabineros/",
+    "title": "Coordinador Nacional participó en conversatorio y en la presentación del NOC de Carabineros",
+    "url": "https://anci.gob.cl/noticias/coordinador-nacional-particip%C3%B3-en-conversatorio-y-en-la-presentaci%C3%B3n-del-noc-de-carabineros/",
+    "content_hash": "344243f0e573a251dd45f943b4ed0dc923852e0bcb56327e934a1b0d198ab41e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/ejercicio-escudo-cibern%C3%A9tico-entre-chile-y-brasil/",
+    "title": "Ejercicio Escudo Cibernético entre Chile y Brasil",
+    "url": "https://anci.gob.cl/noticias/ejercicio-escudo-cibern%C3%A9tico-entre-chile-y-brasil/",
+    "content_hash": "14bf853b128f04526ca7f57c66c3db01d2c322e72c345de5b200ce42aa65d937",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/especialista-csirt-incibe-2024/",
+    "title": "Especialista CSIRT comparte la experiencia de Chile en evento del Incibe y la OEA realizado en España",
+    "url": "https://anci.gob.cl/noticias/especialista-csirt-incibe-2024/",
+    "content_hash": "a853f10748ff7353c9e07a36b1b3b1dddc34f9b2ab5393b3d450eec9f1725086",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/obligar-a-cambiar-claves-cada-90-dias-es-mala-idea/",
+    "title": "Porqué obligar a cambiar las contraseñas cada 90 días (o con cualquier otra frecuencia) es una mala idea",
+    "url": "https://csirt.gob.cl/articulo/obligar-a-cambiar-claves-cada-90-dias-es-mala-idea/",
+    "content_hash": "a44bb017c53217e402d4023f53e8b2b11ef11961db618ad8bf8ce2c93db9d864",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/infostealer-un-esp%C3%ADa-en-tus-dispositivos/",
+    "title": "Infostealer: un espía en tus dispositivos",
+    "url": "https://csirt.gob.cl/articulo/infostealer-un-esp%C3%ADa-en-tus-dispositivos/",
+    "content_hash": "cfe32cdda3026617d26f817ee8518fe24fe90625a3cf3c089584e50d049c995d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/video-exitoso-primer-episodio-de-csirt-podcast/",
+    "title": "VIDEO | Exitoso primer episodio de CSIRT Podcast",
+    "url": "https://anci.gob.cl/noticias/video-exitoso-primer-episodio-de-csirt-podcast/",
+    "content_hash": "f94db9d288cd48554c1383112bc1f8e2c6572d8a95c40cb9a176bf4d745a49d8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/la-importancia-de-resguardar-nuestros-activos-ics-e-infraestructura-cr%C3%ADtica/",
+    "title": "La importancia de resguardar nuestros activos ICS e infraestructura crítica",
+    "url": "https://csirt.gob.cl/articulo/la-importancia-de-resguardar-nuestros-activos-ics-e-infraestructura-cr%C3%ADtica/",
+    "content_hash": "bad4501d046466401de55aeff940fbbb35a7f6d2e2755966c50ac6fdaa132394",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/que-es-ciberseguridad/",
+    "title": "¿Qué es ciberseguridad?",
+    "url": "https://csirt.gob.cl/articulo/que-es-ciberseguridad/",
+    "content_hash": "83bcdc9bdf380ea96acd44df445f8934baf759f508423c329f8ee07a46bc6ffd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/csirt-tele13radio/",
+    "title": "Jefe del CSIRT explica cómo protegernos de fraudes bancarios en T13 Radio",
+    "url": "https://anci.gob.cl/noticias/csirt-tele13radio/",
+    "content_hash": "1b0d04cd0051b2196121720b4cba4cf5552951d32b602f3558ddbb8e8694a038",
     "reason": "editorial_review_required"
   },
   {
@@ -3255,10 +4837,80 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "anci-news:https://csirt.gob.cl/articulo/los-primeros-pasos-para-armar-un-plan-de-respaldo-en-infraestructuras/",
+    "title": "Los primeros pasos para armar un plan de respaldo en infraestructuras",
+    "url": "https://csirt.gob.cl/articulo/los-primeros-pasos-para-armar-un-plan-de-respaldo-en-infraestructuras/",
+    "content_hash": "c664b198e684ff3fab63655cb0607d3c7f13d0a45cb2cc64c7de4dce28b7c143",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/reconocimiento-y-exploracion-en-la-red-de-conectividad-del-estado/",
+    "title": "Reconocimiento y exploración en la Red de Conectividad del Estado",
+    "url": "https://csirt.gob.cl/articulo/reconocimiento-y-exploracion-en-la-red-de-conectividad-del-estado/",
+    "content_hash": "8701d87e7a7323b42b027d75a6ab79418b8f2c1660285302c270bfe782f83a6c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/video-coordinador-nacional-explica-principales-alcances-de-nueva-ley-marco/",
+    "title": "VIDEO | Coordinador Nacional explica principales alcances de nueva Ley Marco",
+    "url": "https://anci.gob.cl/noticias/video-coordinador-nacional-explica-principales-alcances-de-nueva-ley-marco/",
+    "content_hash": "66e3de910d83951e8d47fbc991facc0034db1d04a4ef8ee2e38f79a11850051e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://csirt.gob.cl/articulo/las-metricas-en-ciberseguridad-importan/",
+    "title": "Las métricas en ciberseguridad importan",
+    "url": "https://csirt.gob.cl/articulo/las-metricas-en-ciberseguridad-importan/",
+    "content_hash": "a7eac45037438d39536fc5ba4943e2eab261f3f76478b3ef5fd83bce5815d2ff",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/equipo-de-la-coordinacion-nacional-explica-los-alcances-de-la-ley-21663/",
+    "title": "Equipo de la Coordinación Nacional explica los alcances de la Ley 21.663",
+    "url": "https://anci.gob.cl/noticias/equipo-de-la-coordinacion-nacional-explica-los-alcances-de-la-ley-21663/",
+    "content_hash": "2bf509d61e47e1103c8a5f76326974d7d412e1ef2f0e0bbd9d354f627318ce93",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:21663-2024-04-08",
     "title": "LEY MARCO DE CIBERSEGURIDAD",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434",
     "content_hash": "43da19d04661129fc0a369168de5057011ccfb9476e6a8fbc58ac3708abdff84",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/en/news/chile-enacts-cybersecurity-law-creates-cybersecurity-agency/",
+    "title": "Government of President Boric enacts Cybersecurity law",
+    "url": "https://anci.gob.cl/en/news/chile-enacts-cybersecurity-law-creates-cybersecurity-agency/",
+    "content_hash": "048f96d2696e62b2e2798688cda195327047e73b4446615e5d7d3c09497cc5b0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/chile-obtuvo-primer-y-segundo-lugar-en-la-final-del-oea-cyberwomen-challenge/",
+    "title": "Chile obtuvo 1er y 2do lugar en la final del OEA Cyberwomen Challenge",
+    "url": "https://anci.gob.cl/noticias/chile-obtuvo-primer-y-segundo-lugar-en-la-final-del-oea-cyberwomen-challenge/",
+    "content_hash": "bb58f53f8adfe333fc508a8e5b0a1916f9c7cc60496d5d62f4faa9c819731dc6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/chile-obtiene-el-primer-lugar-en-el-oea-cyber-challenge/",
+    "title": "Chile obtiene el primer lugar en el OEA Cyber Challenge",
+    "url": "https://anci.gob.cl/noticias/chile-obtiene-el-primer-lugar-en-el-oea-cyber-challenge/",
+    "content_hash": "4eeb05b2282bf057d9ac683bd7559c63b3e284db0585be030e40b52dd872eec2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/actualizacion-de-alerta-de-seguridad-de-la-informacion-no-encontramos-indicios-de-malware-en-infraestructura-actual-de-chilecompra/",
+    "title": "Actualización | No encontramos indicios de malware en infraestructura de ChileCompra",
+    "url": "https://anci.gob.cl/noticias/actualizacion-de-alerta-de-seguridad-de-la-informacion-no-encontramos-indicios-de-malware-en-infraestructura-actual-de-chilecompra/",
+    "content_hash": "18b07360181eaea231f63fa51648a8d282692c5af9b59f76ee69c31cd0461791",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:https://anci.gob.cl/noticias/actualizacion-de-alerta-de-seguridad-de-la-informacion-ioc-de-ransomware-en-maquinas-ifx/",
+    "title": "IOC de ransomware en máquinas IFX",
+    "url": "https://anci.gob.cl/noticias/actualizacion-de-alerta-de-seguridad-de-la-informacion-ioc-de-ransomware-en-maquinas-ifx/",
+    "content_hash": "1913c1a9b2cd85822494ffacd52d6f29c150b34ab1342b7ffeaf925b095bb28b",
     "reason": "editorial_review_required"
   },
   {
