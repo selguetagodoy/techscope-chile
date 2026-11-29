@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:36:38Z",
+  "generated_at": "2026-11-29T15:44:34Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -847,7 +847,7 @@
           "value": 4904397
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-fiber",
@@ -1654,7 +1654,7 @@
           "value": 4279547
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-residential-fiber",
@@ -2461,7 +2461,7 @@
           "value": 4063780
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-mobile-internet",
@@ -3272,7 +3272,7 @@
           "value": 22620235
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-5g-connections",
@@ -3507,7 +3507,7 @@
           "value": 10818497
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-traffic-fixed",
@@ -3882,7 +3882,7 @@
           "value": 3427290.45
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "subtel-traffic-mobile",
@@ -4333,7 +4333,7 @@
           "value": 696164.21
         }
       ],
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "BX.GSR.CCIS.CD",
@@ -4547,7 +4547,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "BX.GSR.CCIS.ZS",
@@ -4761,7 +4761,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "TX.VAL.ICTG.ZS.UN",
@@ -4875,7 +4875,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "IT.NET.USER.ZS",
@@ -5025,7 +5025,7 @@
       ],
       "period_start": "1990",
       "period_end": "2024",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -5139,7 +5139,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -5365,7 +5365,7 @@
       ],
       "period_start": "1960",
       "period_end": "2024",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "bcch-online-share",
@@ -5413,7 +5413,7 @@
         }
       ],
       "note": "Estadística experimental, sujeta a revisiones; ventas nominales.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-2da9b023-cantidad",
@@ -5825,7 +5825,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-f0f9ec2f-cantidad",
@@ -6233,7 +6233,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-8b8fce4f-cantidad",
@@ -6545,7 +6545,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-3a4cd5af-cantidad",
@@ -6857,7 +6857,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-4acda61a-cantidad",
@@ -7113,7 +7113,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-6c084e76-cantidad_exitosa",
@@ -7521,7 +7521,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-6c084e76-cantidad_fallida",
@@ -7929,7 +7929,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-6c084e76-total",
@@ -8337,7 +8337,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-53d31e52-cantidad_iniciado",
@@ -8705,7 +8705,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "sgd-53d31e52-cantidad_finalizado",
@@ -9073,7 +9073,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-11-29T12:34:08-03:00"
+      "captured_at": "2026-11-29T12:42:03-03:00"
     },
     {
       "id": "nic-cl-domains-stock",

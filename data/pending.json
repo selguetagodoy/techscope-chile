@@ -2292,7 +2292,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "65ee759e099bdc0f53afd5788afdaee846569783e6ac852f7a19255554afd833",
+    "content_hash": "a3d7d50e26e011a6c09f642eb5b8c40f09502ada68c65ab14362102bf81f9639",
     "reason": "editorial_review_required"
   },
   {
@@ -2418,14 +2418,28 @@
     "id": "chilecompra-licitaciones:977274-1-LE26",
     "title": "ADQ DE LICENCIAS DE SOFTWARE PARA LA MZSC",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=977274-1-LE26",
-    "content_hash": "6b5c8d9823fc76c17be6535c25dad79176a0b7209d8a862cc1751b22f235b8bd",
+    "content_hash": "0f165cf9d7cbc3c179f4912f560a25548ddc562c1f89625344b600447729324e",
     "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:650-62-LE26",
     "title": "ADMINISTRACION CENTRAL TELEFONICA IP",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=650-62-LE26",
-    "content_hash": "f5c70b0abbe2823c23a108639a505754512867ab59d63c2e12b1850ee85298e6",
+    "content_hash": "e0e74f06ac18c33556f9eba7da9dd5411b019d110c4a62c46b570ffae6527142",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:812261-85-LP26",
+    "title": "SERVICIO SOFTWARE Y EQUIPO EN COMODATO LABORATARIO",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=812261-85-LP26",
+    "content_hash": "46ab0392730b6d7d3aa24bc9886a7bd049e4b550f652f02b30ebb2579c0ec992",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4401-69-LE26",
+    "title": "SC 865 ADQUISICIÓN INTERNET BANDA ANCHA SATELITAL",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4401-69-LE26",
+    "content_hash": "8935f19157640e4d63306ff512323db46ac4382e1646d78c7c1c1494770e1475",
     "reason": "editorial_review_required"
   },
   {
@@ -2433,6 +2447,13 @@
     "title": "Más de 2,3 millones de números cambiaron de compañía entre enero y septiembre impulsados por la competencia del mercado móvil",
     "url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
     "content_hash": "c3df615fd021ac636f69863d32324b46bdffa30f071accec40cf09132b217764",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4238-102-L126",
+    "title": "INSUMOS Y EQUIPOS PGMA. MAIS 2026",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4238-102-L126",
+    "content_hash": "8fbe3becacd437f99b6cc317aba5a089bfa7011019a198c33f16139349371a55",
     "reason": "editorial_review_required"
   },
   {
@@ -2453,28 +2474,28 @@
     "id": "chilecompra-licitaciones:1456837-9-LP26",
     "title": "SERVICIO DE PLATAFORMA DE GESTIÓN EDUCATIVA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1456837-9-LP26",
-    "content_hash": "a88162e2fe627533aef05fcc82cb5d5aa96ba56c523d0b17a85c7fece377d5e9",
+    "content_hash": "05ebbeca9efedaff09e8dbae5310c6cae77a8a4ff244c5fe5eabd11142243e8d",
     "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:2410-68-LE26",
     "title": "ADQUISICIÓN DE ESCÁNERES E IMPRESORAS CON INSUMOS DE IMPRESIÓN",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2410-68-LE26",
-    "content_hash": "cdd16a6cede78faca8a2c208fd7de4779060dd02bcead35fc072c5ec15308c2c",
+    "content_hash": "45c1888887e3e76105ef81fc2e328d2e416a1b2bec8759afa9edd200d7307a93",
     "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:2981-338-LE26",
     "title": "LICENCIAS ADOBE ACROBAT PRO - JENATID",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2981-338-LE26",
-    "content_hash": "c926dd1ac5967c68df1b78eb46e383b3a1d0a437bb29ec5a47c1d3eade4233a0",
+    "content_hash": "f69c0cd1a8f5c7274879475f7bbd983ca8206eda24fd388806d639d15724b698",
     "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:2961-78-L126",
     "title": "SERVICIO DE BAM",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2961-78-L126",
-    "content_hash": "34d8c1c5b89d3f5ba5042601966682570f33c9ffe55753557cb49dc7fbece14e",
+    "content_hash": "baf48536e016247050296c951bfafd2ef9ad8b8150556c0118089975f4ac8b0f",
     "reason": "editorial_review_required"
   },
   {
@@ -2523,7 +2544,7 @@
     "id": "chilecompra-licitaciones:1211839-83-LE26",
     "title": "ADQ. DE COMPUTADORES ALL IN ONE REACONDICIONADOS",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1211839-83-LE26",
-    "content_hash": "71130f082a0d166019357f45b6462fa8efb5e74c29831b1d562622e6dde48679",
+    "content_hash": "67d981f7fbab2843d1e4fb3460df0744b2b5ad1c181fe7a57462eae844b176fa",
     "reason": "editorial_review_required"
   },
   {
@@ -2541,6 +2562,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:1084156-55-LE26",
+    "title": "ADQUISICIÓN PRODUCTOS PROYECTO TP",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1084156-55-LE26",
+    "content_hash": "3eacacacd162d7f0909a51e47752633aca1f4afa59b5e0602e3fd02b514049ef",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106563",
     "title": "Resolución de inicio de investigación por adquisición de control en Fiordo Austral SpA por parte de Saria Spain and South América Holding, S.L.",
     "url": "https://www.fne.gob.cl/adquisicion-de-control-en-fiordo-austral-spa-por-parte-de-saria-spain-and-south-america-holding-s-l/",
@@ -2548,10 +2576,24 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:5067-174-LE26",
+    "title": "CDP 94271 CC 111 - DISPOSITIVOS DE CONECTIVIDAD",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5067-174-LE26",
+    "content_hash": "3bbd6ac3943ea87adc8c641089f1fe72d0e2ffc969f437223352239688126919",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1493-47-LE26",
+    "title": "CONTRATACION DE TELEFONIA MOVIL Y SERVICIO BANDA ANCHA MOVIL BAM PARA LA MUNICIPALIDAD DE SAN NICOLAS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1493-47-LE26",
+    "content_hash": "600e46a289bb2666b5dbe406b339a7db145cbf26ad66aa8cd1cb2accf9d250cb",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:3253-111-LP26",
     "title": "SERVICIO DE ARRIENDO MANT. Y SOPORTE SISTEMAS GUB",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3253-111-LP26",
-    "content_hash": "070291afd0828d72dfb9c0f564d75b88149ed8a803efc83cdd19f495b405ce53",
+    "content_hash": "f7e7d86dd8ee376901969d5476d1b2083a5b21dcc15c426bb8dca3eea8a5ea51",
     "reason": "editorial_review_required"
   },
   {
@@ -2562,10 +2604,45 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:1461054-62-LE26",
+    "title": "Modernización Laboratorio Enlaces y Redes Colegio",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1461054-62-LE26",
+    "content_hash": "c11987c1ba5cab84b8a86f0f50bc4c70a81a6980ef8f84d9da2f402c12cc60b2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:5622-3-LE26",
+    "title": "SERVICIO DE TELEFONÍA FIJA IP PARA SERNAPESCA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5622-3-LE26",
+    "content_hash": "61199bab577837076e92d7e3bd57463349548706b31ac0f5f9e48b0d4b66e7e9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:735-7-LE26",
     "title": "Suscripción Splunk y servicios asociados",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=735-7-LE26",
-    "content_hash": "97c98c1291b6f1c68c4c0fe62f97fe26a14d91225eb4ac9bdfca79c0282a1d1a",
+    "content_hash": "4a2de9f3272800fe0d5ebe82832d230b46fe4ca479a7d49867bb0148b3981032",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:707427-36-LE26",
+    "title": "INSUMOS Y EQUIPAMIENTO COMPUTACIONAL INTEGRA XII",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707427-36-LE26",
+    "content_hash": "d0f41a21f29f5d191fd5005449ee1fffcdfd952f5a7680c13b2b5c62b7b1db69",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4086-56-L126",
+    "title": "ADQUISICIÓN DE PLOTTER E INSUMOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4086-56-L126",
+    "content_hash": "d7de642af14f3aefeb11e85b7cd3e2b958daef4dcb8049eb084fe06ac59fac11",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:647431-9-LE26",
+    "title": "ADQUISICIÓN DE TARJETAS DE PVC",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=647431-9-LE26",
+    "content_hash": "38a38d8edca8251520a0ab226cc2a4dd77da395bc3186a5e444b849912c243ba",
     "reason": "editorial_review_required"
   },
   {
@@ -2579,7 +2656,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "231945fc33b42ee7aa20203ea47eec04cfca2f818b2b2b7e8cea8de93334853c",
+    "content_hash": "0dcad44fd6fa0f160c1c25b46078b3dcf7365454b7517192310fabd43a795a0b",
     "reason": "editorial_review_required"
   },
   {

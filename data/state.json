@@ -3,16 +3,16 @@
     "camara-open-data:retornarMensajesXAnno:2026": {},
     "camara-open-data:retornarMocionesXAnno:2026": {},
     "diario-oficial:28-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:26 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:21 -03"
     },
     "diario-oficial:27-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:28 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:22 -03"
     },
     "diario-oficial:26-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:30 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:24 -03"
     },
     "diario-oficial:25-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:32 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:26 -03"
     },
     "bcn-leychile:1209272": {
       "etag": "W/\"2b95b-TWfWr604yQUvtmdB4qPhLWCZZxw\""
@@ -108,16 +108,16 @@
     "anci-normativa:instrucciones": {},
     "bcch-online": {},
     "diario-oficial:24-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:34 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:28 -03"
     },
     "diario-oficial:23-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:36 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:30 -03"
     },
     "diario-oficial:22-11-2026": {
       "last_modified": "Sun, 29 Nov 2026 00:00:18 -03"
     },
     "diario-oficial:29-11-2026": {
-      "last_modified": "Sun, 29 Nov 2026 12:34:24 -03"
+      "last_modified": "Sun, 29 Nov 2026 12:42:18 -03"
     },
     "bcn-open-data:sparql": {},
     "gobierno-digital-products:package": {},
@@ -362,12 +362,133 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129123408:1063796-7-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129123408:2409-82-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129123408:1000-27-LP26": {},
-    "chilecompra-licitaciones:ocds-detail:2026-11:20261129123408:1274667-30-LE26": {}
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129123408:1274667-30-LE26": {},
+    "chilecompra-licitaciones:ocds-list:2026-11:20261129124203:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1211839-83-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1456837-9-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2410-68-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2961-78-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2981-338-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3253-111-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:650-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:735-7-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:977274-1-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1461054-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2354-46-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3506-115-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4481-8-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4238-102-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:746-11-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1048-96-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5051-80-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2727-22-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1493-47-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3935-128-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057544-395-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057049-439-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4401-69-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2663-102-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:812261-85-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1987-7-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1058097-30-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3820-28-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:817-60-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1111432-84-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:948806-147-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:644-9-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057417-163-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1533460-14-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5622-3-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:761-28-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3506-114-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3469-57-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4238-98-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1108338-62-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1176-31-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4465-28-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2898-19-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2997-67-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2898-18-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057509-399-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:837-129-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1514-144-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1973-116-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1973-115-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5661-56-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2318-86-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057434-37-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2546-68-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:707427-36-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3833-68-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1196-19-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1016414-26-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4127-65-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4252-20-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1346279-15-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2735-166-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3471-72-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4290-80-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2410-159-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4086-56-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1723-44-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5147-51-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2111-336-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2295-116-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1558333-3-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1084156-55-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3847-46-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1638-112-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3553-45-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4937-8-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1171142-116-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1481-27-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057532-101-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1171142-117-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057547-469-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5559-3-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:935-35-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1426038-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2460-160-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2415-29-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1233822-28-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1232828-4-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:660872-36-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057429-122-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2099-68-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3443-52-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1655-49-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1171317-77-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4080-23-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2490-115-B226": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057430-79-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:751-13-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4294-27-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1157-11-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:973155-1-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057384-177-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:647694-19-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057509-407-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:527481-76-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5067-174-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2066-10-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1150-26-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2424-124-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2709-95-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:5416-49-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2279-90-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:14-35-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4371-44-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:1057508-141-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:647431-9-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4891-45-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:4180-13-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:2413-31-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261129124203:3316-16-LE26": {}
   },
   "sources": {
     "camara-open-data": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 42,
       "items_new": 0,
@@ -375,8 +496,8 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 13,
       "items_new": 0,
@@ -384,8 +505,8 @@
       "error": null
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -402,7 +523,7 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
       "last_success_at": "2026-11-29T14:49:48Z",
       "status": "error",
       "items_seen": 0,
@@ -411,8 +532,8 @@
       "error": "FetchError: GET https://anci.gob.cl/rss/noticias: HTTP 403; no se reintenta"
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -420,8 +541,8 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 36,
       "items_new": 0,
@@ -429,8 +550,8 @@
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -438,8 +559,8 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -447,7 +568,7 @@
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
       "last_success_at": null,
       "status": "error",
       "items_seen": 0,
@@ -456,8 +577,8 @@
       "error": "FetchError: GET https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: HTTP 403; no se reintenta"
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 5,
       "items_new": 0,
@@ -465,8 +586,8 @@
       "error": null
     },
     "censo-2024-internet": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 346,
       "items_new": 0,
@@ -474,8 +595,8 @@
       "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 6,
       "items_new": 0,
@@ -483,8 +604,8 @@
       "error": null
     },
     "mop-dpa": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 345,
       "items_new": 0,
@@ -492,8 +613,8 @@
       "error": null
     },
     "minciencia-news": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -501,8 +622,8 @@
       "error": null
     },
     "subtel-traffic": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -519,8 +640,8 @@
       "error": "FetchError: GET https://anci.gob.cl/normativa/decretos/: HTTP 403; no se reintenta"
     },
     "bcch-online": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -528,8 +649,8 @@
       "error": null
     },
     "bcn-open-data": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -537,8 +658,8 @@
       "error": null
     },
     "gobierno-digital-products": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 10,
       "items_new": 0,
@@ -546,8 +667,8 @@
       "error": null
     },
     "tdlc-news": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -555,8 +676,8 @@
       "error": null
     },
     "press-general-ciper": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -564,8 +685,8 @@
       "error": null
     },
     "nic-cl-domains": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -573,8 +694,8 @@
       "error": null
     },
     "press-special-dpl": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -582,8 +703,8 @@
       "error": null
     },
     "press-special-telesemana": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -591,17 +712,17 @@
       "error": null
     },
     "press-general-chocale": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
-      "items_seen": 2,
-      "items_new": 1,
+      "items_seen": 0,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "sii-circulares": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -609,8 +730,8 @@
       "error": null
     },
     "sii-resoluciones": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -618,8 +739,8 @@
       "error": null
     },
     "cmf-comunicados": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -627,17 +748,17 @@
       "error": null
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
       "last_success_at": "2026-11-29T14:49:48Z",
       "status": "error",
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: GET https://www.sernac.cl/portal/604/w3-channel.html: HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-channel.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x716eb35ea2a0>, 'Connection to www.sernac.cl timed out. (connect timeout=8)'))"
+      "error": "FetchError: GET https://www.sernac.cl/portal/604/w3-channel.html: HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-channel.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x79822ef41640>, 'Connection to www.sernac.cl timed out. (connect timeout=8)'))"
     },
     "cne-prensa": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -645,7 +766,7 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
       "last_success_at": "2026-11-29T14:49:48Z",
       "status": "error",
       "items_seen": 0,
@@ -654,8 +775,8 @@
       "error": "FetchError: GET https://csirt.gob.cl/rss/alertas: HTTP 403; no se reintenta"
     },
     "cplt-noticias": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 3,
       "items_new": 0,
@@ -663,8 +784,8 @@
       "error": null
     },
     "press-general-df": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -672,8 +793,8 @@
       "error": null
     },
     "press-special-observacom": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -681,8 +802,8 @@
       "error": null
     },
     "guild-derechos-digitales": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -690,8 +811,8 @@
       "error": null
     },
     "sec-protocol-consultations": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 1,
       "items_new": 0,
@@ -699,8 +820,8 @@
       "error": null
     },
     "sea-coeva-datacenters": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -708,8 +829,8 @@
       "error": null
     },
     "cen-presentaciones": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -717,8 +838,8 @@
       "error": null
     },
     "cmf-open-consultations": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -726,8 +847,8 @@
       "error": null
     },
     "cmf-recent-normative": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 2,
       "items_new": 0,
@@ -735,8 +856,8 @@
       "error": null
     },
     "contraloria-noticias": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 0,
       "items_new": 0,
@@ -744,12 +865,21 @@
       "error": null
     },
     "sea-e-seia-datacenters": {
-      "last_attempt_at": "2026-11-29T15:34:08Z",
-      "last_success_at": "2026-11-29T15:34:08Z",
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
       "status": "ok",
       "items_seen": 26,
       "items_new": 0,
       "items_updated": 0,
+      "error": null
+    },
+    "chilecompra-licitaciones": {
+      "last_attempt_at": "2026-11-29T15:42:03Z",
+      "last_success_at": "2026-11-29T15:42:03Z",
+      "status": "ok",
+      "items_seen": 20,
+      "items_new": 11,
+      "items_updated": 9,
       "error": null
     }
   },
@@ -881,9 +1011,7 @@
         "1063796-7-LE26",
         "2409-82-LE26",
         "1000-27-LP26",
-        "1274667-30-LE26"
-      ],
-      "pending": [
+        "1274667-30-LE26",
         "1461054-62-LE26",
         "2354-46-LE26",
         "3506-115-LE26",
@@ -994,7 +1122,9 @@
         "4891-45-LE26",
         "4180-13-LE26",
         "2413-31-LE26",
-        "3316-16-LE26",
+        "3316-16-LE26"
+      ],
+      "pending": [
         "697058-9-LE26",
         "2066-11-LE26",
         "3813-35-LE26",
