@@ -2,6 +2,10 @@ name: TechScope · captura y reportes
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/automation.yml'
   schedule:
     - cron: '13 0,3,6,9,12,15,18,21 * * *'
       timezone: America/Santiago
@@ -51,7 +55,7 @@ jobs:
           EVENT_NAME: ${{ github.event_name }}
           CHILECOMPRA_API_TICKET: ${{ secrets.CHILECOMPRA_API_TICKET }}
         run: |
-          if [ "$EVENT_NAME" = "workflow_dispatch" ]; then
+          if [ "$EVENT_NAME" != "schedule" ]; then
             python -m techscope schedule
           else
             python -m techscope schedule --cron "$EVENT_CRON"
