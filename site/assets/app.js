@@ -110,10 +110,17 @@
     if(!location.hash.startsWith('#doc='))drawerReturnHash=location.hash;
     drawerTrigger=trigger;location.hash='doc='+encodeURIComponent(id);showDocument(id);
   }
+  function closeDocument(){
+    const dialog=$('doc-drawer');
+    if(location.hash.startsWith('#doc='))history.replaceState(null,'',location.pathname+location.search+(drawerReturnHash||''));
+    if(dialog.open)dialog.close();
+    drawerTrigger?.focus();
+  }
   function setupDrawer(){
-    const dialog=$('doc-drawer');$('drawer-close').onclick=()=>dialog.close();
-    dialog.addEventListener('close',()=>{if(location.hash.startsWith('#doc=')){history.replaceState(null,'',location.pathname+location.search+(drawerReturnHash||''));}drawerTrigger?.focus();});
-    dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left)dialog.close();}});
+    const dialog=$('doc-drawer');$('drawer-close').onclick=closeDocument;
+    dialog.addEventListener('cancel',e=>{e.preventDefault();closeDocument();});
+    dialog.addEventListener('close',()=>{if(dialog.open)return;drawerTrigger?.focus();});
+    dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left)closeDocument();}});
     $('drawer-copy').onclick=async()=>{const r=drawerRecord;if(!r)return;const date=r.published_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'long',day:'numeric'}).format(new Date(r.published_at)):'s. f.';const citation=(r.organization||'Fuente institucional')+'. ('+date+'). '+r.title+'. '+r.url;try{await navigator.clipboard.writeText(citation);$('drawer-feedback').textContent='Cita copiada.';}catch{const field=document.createElement('textarea');field.value=citation;$('drawer-feedback').replaceChildren(field);field.select();}};
     $('record-list').addEventListener('click',e=>{const link=e.target.closest('[data-doc]');if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openDocument(link.dataset.doc,link);});
   }
