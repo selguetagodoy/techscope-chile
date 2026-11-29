@@ -571,7 +571,32 @@
     const matchingStats=(statistics.indicators||[]).filter(i=>normalize([i.title,i.source].join(' ')).includes(q));
     if(matchingStats.length) $('indicator-select').value=matchingStats[0].id,drawChart(matchingStats[0].id);
   }
+  // Dedicated report and coverage pages do not need the documentary or statistical archives.
+  async function initLightView(view){
+    const [st,extra]=await Promise.all([
+      getJSON('data/source_status.json',{overall:'not_run',sources:[]}),
+      view==='reportes'?getJSON('reportes/index.json',[]):getJSON('data/sources.json',[])
+    ]);
+    status=st;setStatus();
+    if(view==='reportes')renderReports(extra);
+    else{
+      sources=extra;renderSources();
+      await ensureCatalog();
+      $('source-catalog-search').addEventListener('input',renderSourceCatalog);
+      $('source-catalog-class').addEventListener('change',renderSourceCatalog);
+    }
+    const redirect=()=>{
+      const h=location.hash.slice(1);
+      const routes={main:'',resumen:'',destacados:'',radar:'radar/',novedades:'radar/',agenda:'radar/#agenda',datos:'datos/',estadisticas:'datos/',atlas:'datos/#atlas',buscar:'buscar/',licitaciones:'licitaciones/',reportes:'reportes/',fuentes:'fuentes/',cobertura:'fuentes/#cobertura'};
+      if(h.startsWith('doc=')){location.href=new URL('radar/#'+h,appRoot).href;return;}
+      if(Object.hasOwn(routes,h)&&!((view==='fuentes'&&['fuentes','cobertura'].includes(h))||(view==='reportes'&&h==='reportes')))location.href=new URL(routes[h],appRoot).href;
+    };
+    window.addEventListener('hashchange',redirect);redirect();
+    const search=$('search');if(search)search.addEventListener('keydown',e=>{if(e.key==='Enter'&&search.value.trim()){e.preventDefault();location.href=new URL('buscar/?q='+encodeURIComponent(search.value.trim()),appRoot).href;}});
+  }
   async function init() {
+    const initialView=document.body.dataset.defaultView;
+    if(['reportes','fuentes'].includes(initialView))return initLightView(initialView);
     const [r,s,t,st,reports,weekly,stats,geo,purchaseData,eventData,catalog,deadlines,pipeline,regDocs,obligationData,oivData,calendarData] = await Promise.all([
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),Promise.resolve({items:[]}),getJSON('data/events.json',{items:[]}),Promise.resolve({items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]})
     ]);

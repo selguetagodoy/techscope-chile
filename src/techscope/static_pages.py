@@ -39,6 +39,19 @@ def catalog_rows(items):
         for s in items
     )
 
+ROUTE_HEADING_IDS={"radar":"items-title","datos":"inclusion-title","licitaciones":"purchases-title","reportes":"report-title","fuentes":"coverage-title"}
+def route_heading(page,view):
+    """Promote the actual page title; the hidden homepage title is not the route's H1."""
+    page=re.sub(r'<h1([^>]*)>(.*?)</h1>',r'<h2\1>\2</h2>',page,count=1,flags=re.S)
+    if view=="buscar":
+        pattern=r'<h2(\s*)>Buscar en TechScope</h2>'
+    elif view in ROUTE_HEADING_IDS:
+        pattern=r'<h2(\s+id="'+ROUTE_HEADING_IDS[view]+r'"[^>]*)>(.*?)</h2>'
+        return re.sub(pattern,r'<h1\1 class="route-page-title">\2</h1>',page,count=1,flags=re.S)
+    else:
+        return page
+    return re.sub(pattern,r'<h1 class="route-page-title">Buscar en TechScope</h1>',page,count=1)
+
 def build_pages(records, weekly, status, stats):
     template=(SITE/"index.html").read_text(encoding="utf8")
     from .storage import read_json
@@ -71,6 +84,7 @@ def build_pages(records, weekly, status, stats):
         page=template.replace("<head>","<head><base href=\x22../\x22>")
         page=page.replace("<body>","<body data-default-view=\x22"+view+"\x22>")
         page=re.sub(r'<section([^>]*data-view="([^"]+)"[^>]*)>',lambda m:'<section'+re.sub(r'\s+hidden\b','',m[1])+(' hidden' if m[2]!=view else '')+'>',page)
+        page=route_heading(page,view)
         atomic_text(SITE/path/"index.html",page)
     from .document_page import render_record
     for r in records:
