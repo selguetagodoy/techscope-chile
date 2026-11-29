@@ -172,7 +172,7 @@ def fetch_official_agenda(source,state,now):
     today=now.date();end=today+timedelta(days=source.get("window_days",30))
     weeks={}
     for href in doc.xpath("//a[@href]/@href"):
-        match=re.search(r"citaciones_semana\.aspx\\?prmSemana=(\d{4})-(\d{1,2})",href,re.I)
+        match=re.search(r"citaciones_semana\.aspx\?prmSemana=(\d{4})-(\d{1,2})",href,re.I)
         if not match:continue
         year,week=int(match.group(1)),int(match.group(2))
         try:start=date.fromisocalendar(year,week,1)
