@@ -15,7 +15,11 @@ def is_relevant(record):
     title=normalized(record.get("title"))
     # Match the actual subject, not the name of a ministry cited in a legal instrument.
     if any(term in title for term in NEGATIVE):return False
-    if source in DOMAIN_SOURCES or source=="pisapapeles-rss":return True
+    if source=="pisapapeles-rss" or source.startswith(("press-", "guild-")):
+        media_terms = ["subtel","telecomunicaciones","espectro radioeléctrico","fibra óptica","redes de telecomunicaciones","portabilidad","conectividad","data center","centro de datos","ciberseguridad","protección de datos","datos personales","regulación digital","ley de inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electrónico","plataformas digitales","gobierno digital","licitaciones tecnológicas","contratación tecnológica","neutralidad de red","homologación multibanda","operadores móviles","infraestructura digital","5g privado","internet satelital","compras públicas de tecnología"]
+        subject = normalized(f"{record.get('title','')} {record.get('summary','')}")
+        return any(normalized(term) in subject for term in media_terms)
+    if source in DOMAIN_SOURCES:return True
     if source in {"camara-open-data","senado-tramitacion","fne-rss","diario-oficial","bcn-leychile","camara-agenda"}:
         title=title.replace("ministerios de transportes y telecomunicaciones","").replace("ministerio de transportes y telecomunicaciones","")
         return any(term in title for term in POSITIVE) or bool(re.search(r"\b(?:claro chile|entel|movistar|wom|telefonica|vtr|starlink)\b", title))
