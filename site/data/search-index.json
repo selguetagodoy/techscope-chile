@@ -1255,29 +1255,33 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
       "title": "Falsa factura de la Universidad del Mar - Campaña Fraudulenta",
-      "summary": "Se trata de una modalidad de fraude en la que se suplanta a la Universidad Viña del Mar, donde se solicita el supuesto cobro de un derecho administrativo oblig…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-27T14:35:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/acf26-01238/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01238/",
       "detail_url": "registro/52d8274c5fd1a37bfcbc11a1/"
     },
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01239/",
       "title": "Sitio fraudulento de apuestas online - Campaña Fraudulenta",
-      "summary": "Se trata de una modalidad de fraude en la que se muestra un supuesto sitio web de apuestas llamada Orobet, diseñado para sustraer datos de usuarios.Recuerda si…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-27T14:07:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/acf26-01239/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01239/",
       "detail_url": "registro/492607ceaa7c4896ca4c16cd/"
     },
     {
@@ -1392,15 +1396,17 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01237/",
       "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
-      "summary": "Se trata de un caso de suplantación de una institución pública (el Servicio de Impuestos Internos) en emails destinados a difundir el malware Mispadu, también …",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-26T12:07:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/acf26-01237/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01237/",
       "detail_url": "registro/f93a88c2697e91c788ee43e8/"
     },
     {
@@ -1420,8 +1426,8 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00754/",
       "title": "\"Fail2Install\" (Drupal) - Vulnerabilidad Crítica",
-      "summary": "La Agencia de Ciberseguridad de Estados Unidos (CISA) incorporó a su listado de vulnerabilidades actualmente en explotación (KEV, que recomendamos a todos visi…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-25T14:15:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
@@ -1430,7 +1436,7 @@
       "tags": [
         "ciberseguridad"
       ],
-      "url": "http://csirt.gob.cl/alertas/avc26-00754/",
+      "url": "https://csirt.gob.cl/alertas/avc26-00754/",
       "detail_url": "registro/b4789b5e4b6c90e26bf5075e/"
     },
     {
@@ -1466,29 +1472,33 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00753/",
       "title": "VMware - Vulnerabilidad Crítica",
-      "summary": "VMware informó de varias nuevas vulnerabilidades que afectan a sus productos, incluyendo una calificada como crítica (CVSS de 9.8) e identificada como CVE-2026…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-24T15:33:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/avc26-00753/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00753/",
       "detail_url": "registro/67fe5ca054de89caec560408/"
     },
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
       "title": "Microsoft Entra Connect Health - Filtración de Datos",
-      "summary": "Microsoft comunicó, a diversas entidades afectadas, que sufrió una filtración de datos luego de la explotación, por parte de atacantes, de una vulnerabilidad e…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-23T15:25:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/afd26-00002/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/afd26-00002/",
       "detail_url": "registro/f1224f490ec5fcf21e56f240/"
     },
     {
@@ -1605,15 +1615,17 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00752/",
       "title": "\"nginx2root\" (F5 NGINX) - Vulnerabilidad Crítica",
-      "summary": "Se han dado a conocer 5 vulnerabilidades que afectan a NGINX de F5, las que han sido apodadas \"nginx2root\". Cada una puede permitir, de manera independiente, l…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-19T12:44:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/avc26-00752/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00752/",
       "detail_url": "registro/c74e1465cd00487c7c63fdf7/"
     },
     {
@@ -1636,15 +1648,17 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00751/",
       "title": "Oracle Java - Vulnerabilidad Crítica",
-      "summary": "Como parte de su publicación mensual de actualizaciones de seguridad correspondiente a noviembre de 2026, Oracle informó de la vulnerabilidad de corrupción de …",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-18T12:13:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/avc26-00751/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00751/",
       "detail_url": "registro/55d666f066d1a354bfc46c49/"
     },
     {
@@ -1990,15 +2004,17 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01236/",
       "title": "Ariat - Campaña Fraudulenta",
-      "summary": "Se trata de una modalidad de fraude en la que se suplanta a la tienda de botas Ariat para sustraer datos de usuarios.El fraude logra su credibilidad utilizando…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-11-13T13:49:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/acf26-01236/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01236/",
       "detail_url": "registro/7a02611c15b12180ff3ae3f4/"
     },
     {
@@ -3039,15 +3055,17 @@
     {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00740/",
       "title": "PHP - Vulnerabilidad Crítica",
-      "summary": "Compartimos información publicada por el equipo de desarrollo de PHP sobre dos vulnerabilidades críticas, identificadas como CVE-2026-109618 y CVE-2026-109619,…",
-      "organization": "CSIRT Nacional | Alertas",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-10-21T15:47:00Z",
       "document_date": null,
       "source_id": "csirt-alerts",
       "record_type": "alerta",
       "bulletin": null,
-      "tags": [],
-      "url": "http://csirt.gob.cl/alertas/avc26-00740/",
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00740/",
       "detail_url": "registro/a3bee6165c2a551961f9c44b/"
     },
     {
