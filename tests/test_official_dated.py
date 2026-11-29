@@ -17,6 +17,6 @@ class OfficialIndexTests(unittest.TestCase):
         self.assertEqual(dates_in("02 nov 2026"),{"2026-11-02"})
     def test_alerts(self):
         item={"title":"Alerta de ciberseguridad","date":"2026-11-28","url":"https://anci.gob.cl/alertas/ejemplo/","code":"TEST","body":"sensitive raw payload"}
-        found=parse_items({"items":[item]},{"id":"csirt-alerts"})
+        found=parse_items({"items":[item]},{"id":"csirt-alerts","url":"https://csirt.gob.cl/api/v1/alerts/"})
         self.assertEqual(len(found),1)
         self.assertNotIn("sensitive raw payload",str(found))
