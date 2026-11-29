@@ -8,6 +8,8 @@ on:
       - '.github/workflows/automation.yml'
       - 'src/**'
       - 'config/**'
+      - 'data/curated/**'
+      - 'tests/**'
       - 'requirements.txt'
   schedule:
     - cron: '13 0,3,6,9,12,15,18,21 * * *'
@@ -66,15 +68,29 @@ jobs:
             python -m techscope schedule --cron "$EVENT_CRON"
           fi
       - name: Validate generated observatory
+        env:
+          PYTHONPATH: src
         run: python -m unittest discover -s tests -p "test_*.py"
       - name: Commit changed data and reports
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          if [ "$(git rev-parse HEAD)" != "$(git rev-parse origin/main)" ]; then
+            echo 'Main advanced during capture; a fresh run will rebuild the current revision. No generated files will overwrite newer work.'
+            exit 0
+          fi
           git add data site
           if git diff --cached --quiet; then
             echo "No hay cambios de datos que guardar."
           else
             git commit -m "Actualiza datos y reportes de TechScope"
-            git push
+            if ! git push; then
+              git fetch origin main
+              if [ "$(git rev-parse HEAD^)" != "$(git rev-parse origin/main)" ]; then
+                echo 'Concurrent change detected; discard stale generated commit and keep remote main.'
+                exit 0
+              fi
+              exit 1
+            fi
           fi
