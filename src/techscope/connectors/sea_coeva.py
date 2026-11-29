@@ -10,20 +10,29 @@ from ..editorial import normalized
 def txt(n):return " ".join(" ".join(n.itertext()).split())
 def is_dc(t):return bool(re.search(r"\b(?:data\s*centers?|centros? de datos)\b",normalized(t)))
 def grid(table):
+    """Expand HTML row/column spans into a rectangular sequence of rows."""
     pending={}
     for tr in table.xpath(".//tr"):
         cells={}
-        for idx,(node,count) in list(pending.items()):
-            cells[idx]=node
-            if count<=1:del pending[idx]
-            else:pending[idx]=(node,count-1)
-        i=0
+        next_pending={}
+        col=0
         for node in tr.xpath("./th|./td"):
-            while i in cells:i+=1
-            for j in range(int(node.get("colspan","1"))):
-                cells[i+j]=node
-                if int(node.get("rowspan","1"))>1:pending[i+j]=(node,int(node.get("rowspan"))-1)
-            i+=int(node.get("colspan","1"))
+            while col in pending:
+                prior,remaining=pending[col]
+                cells[col]=prior
+                if remaining>1:next_pending[col]=(prior,remaining-1)
+                col+=1
+            colspan=max(1,int(node.get("colspan","1")))
+            rowspan=max(1,int(node.get("rowspan","1")))
+            for offset in range(colspan):
+                cells[col+offset]=node
+                if rowspan>1:next_pending[col+offset]=(node,rowspan-1)
+            col+=colspan
+        for idx,(prior,remaining) in pending.items():
+            if idx not in cells:
+                cells[idx]=prior
+                if remaining>1:next_pending[idx]=(prior,remaining-1)
+        pending=next_pending
         if cells:yield [cells.get(k) for k in range(max(cells)+1)]
 
 def parse_report(body,url,now):
