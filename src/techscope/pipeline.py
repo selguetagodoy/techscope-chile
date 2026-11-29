@@ -243,6 +243,13 @@ def build_site():
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
     public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled", "disabled_reason", "alternative_sources")} for s in config.get("sources", [])]
+    # Persistent manually indexed media coverage; live capture takes precedence by URL.
+    existing_urls = {str(r.get("url", "")).rstrip("/") for r in records}
+    for item in read_json(DATA / "curated/media_seed.json", []):
+        url = str(item.get("url", "")).rstrip("/")
+        if url and url not in existing_urls:
+            records.append(item)
+            existing_urls.add(url)
     records, pending = partition(records, read_json(DATA / "editorial_approvals.json", {}))
     atomic_json(DATA / "pending.json", pending)
     from .static_pages import slug
