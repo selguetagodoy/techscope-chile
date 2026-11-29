@@ -128,24 +128,38 @@ def _fetch_recent_normative(source: dict, state: dict, now: datetime) -> list[di
         cells = row.xpath("./td")
         if len(cells) < 3:
             continue
-        identifier_text = _text(cells[0])
-        published = _day(_text(cells[1]))
-        subject = _text(cells[2])
+        cell_texts = [_text(cell) for cell in cells]
+        # CMF changes column order between indexes; identify dates and norm numbers
+        # from the row content instead of assuming fixed positions.
+        published = next((value for value in (_day(text) for text in cell_texts) if value), None)
+        identifier_text = " ".join(DATE_RE.sub(" ", text) for text in cell_texts)
         number_match = re.search(r"\b(NCG|CIR|OFC)\s*(?:N[º°.]?\s*)?(\d{1,6})\b", identifier_text, re.I)
-        if not published or not subject or not number_match:
-            continue
         links = row.xpath(".//a[@href]")
         pdf_anchor = next(
             (a for a in links if re.search(r"\.pdf(?:[?#].*)?$", a.get("href", ""), re.I)),
             None,
         )
-        if pdf_anchor is None:
+        if not published or not number_match or pdf_anchor is None:
             continue
         document_url = _official_url(pdf_anchor.get("href"), response.url)
         if not document_url:
             continue
+
+        norm_pattern = re.compile(r"\b(NCG|CIR|OFC)\s*(?:N[º°.]?\s*)?\d{1,6}\b", re.I)
+        subject_candidates = []
+        for value in cell_texts:
+            candidate = DATE_RE.sub(" ", value)
+            candidate = norm_pattern.sub(" ", candidate)
+            candidate = re.sub(r"\b(?:pdf|ver|descargar|documento|texto)\b", " ", candidate, flags=re.I)
+            candidate = " ".join(candidate.split()).strip(" -–—:;,.")
+            if len(candidate) >= 8 and re.search(r"[A-Za-zÁÉÍÓÚáéíóúñÑ]{3}", candidate):
+                subject_candidates.append(candidate)
+        subject = max(subject_candidates, key=len, default="")
+        if not subject:
+            continue
+
         recognized += 1
-        full_text = _text(row)
+        full_text = " ".join(cell_texts)
         if not _matches_terms(full_text, source.get("terms", [])):
             continue
         norm_type, norm_number = number_match.group(1).upper(), number_match.group(2)
