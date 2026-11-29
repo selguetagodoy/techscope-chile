@@ -959,8 +959,8 @@
       "id": "cplt-noticias",
       "name": "CPLT · transparencia algorítmica y protección de datos",
       "organization": "Consejo para la Transparencia",
-      "connector": "official_dated",
-      "url": "https://www.consejotransparencia.cl/category/sin-categoria/",
+      "connector": "rss",
+      "url": "https://www.consejotransparencia.cl/feed/",
       "host": "consejotransparencia.cl",
       "link_pattern": "/(?:cplt-|consejo-para-la-transparencia-|organismos-publicos-|inedita-evaluacion-|el-consejo-para-la-transparencia-)[^/]+/?$",
       "mode": "dated",
@@ -969,13 +969,18 @@
       "enabled": true,
       "priority": "B",
       "terms": [
-        "transparencia algorítmica",
-        "inteligencia artificial",
         "datos personales",
-        "decisiones automatizadas",
+        "protección de datos",
         "violencia digital",
-        "algoritmos"
-      ]
+        "ciberseguridad",
+        "inteligencia artificial",
+        "transparencia algorítmica",
+        "gobierno digital",
+        "acceso a información digital",
+        "datos abiertos",
+        "interoperabilidad"
+      ],
+      "summary_limit": 300
     },
     {
       "id": "press-general-df",
