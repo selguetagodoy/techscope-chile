@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:14:29Z",
+  "generated_at": "2026-11-29T00:36:59Z",
   "coverage": "parcial · instantánea estadística inicial",
   "indicators": [
     {
@@ -149,7 +149,8 @@
         }
       ],
       "period_start": "1990",
-      "period_end": "2024"
+      "period_end": "2024",
+      "captured_at": "2026-11-28T21:12:27-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -262,7 +263,8 @@
         }
       ],
       "period_start": "2000",
-      "period_end": "2024"
+      "period_end": "2024",
+      "captured_at": "2026-11-28T21:12:27-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -487,7 +489,8 @@
         }
       ],
       "period_start": "1960",
-      "period_end": "2024"
+      "period_end": "2024",
+      "captured_at": "2026-11-28T21:12:27-03:00"
     },
     {
       "id": "subtel-fixed-internet",
@@ -1597,6 +1600,9 @@
     ],
     "communes": [],
     "source": "INE · Censo 2024",
-    "source_url": "https://censo2024.ine.gob.cl/"
+    "source_url": "https://censo2024.ine.gob.cl/",
+    "snapshot": true,
+    "as_of": "2026-11-28",
+    "captured_at": null
   }
 }

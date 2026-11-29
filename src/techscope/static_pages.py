@@ -1,0 +1,47 @@
+"""Static pages for indexable views and permanent documentary citations."""
+from hashlib import sha256
+from html import escape
+from pathlib import Path
+import re
+from .storage import SITE, atomic_text
+
+BASE="https://selguetagodoy.github.io/techscope-chile/"
+VIEWS={"radar":"radar","datos":"datos","licitaciones":"licitaciones","reportes":"reportes"}
+
+def e(v): return escape(str(v or ""),quote=True)
+def slug(record): return sha256(str(record.get("id","")).encode()).hexdigest()[:24]
+
+def date_label(r):
+    return ("Publicado: "+str(r["published_at"])[:10]) if r.get("published_at") else ("Sin fecha de publicación · detectado: "+str(r.get("first_seen_at") or "no informado")[:10])
+
+def card(r):
+    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="registro/{slug(r)}/">{e(r.get("title"))}</a><p>{e("Revisión editorial completada" if r.get("editorial_status")=="reviewed" else "Pendiente de revisión editorial")}</p></article>'
+
+def replace_block(text,id,content):
+    pattern=rf'(<div id="{id}"[^>]*>).*?(</div>\s*<!-- static:{id} -->)'
+    if re.search(pattern,text,re.S): return re.sub(pattern,lambda m:m[1]+content+m[2],text,count=1,flags=re.S)
+    pattern=rf'(<div id="{id}"[^>]*>).*?(</div>)'
+    return re.sub(pattern,lambda m:m[1]+content+m[2]+f'<!-- static:{id} -->',text,count=1,flags=re.S)
+
+def build_pages(records, weekly, status, stats):
+    template=(SITE/"index.html").read_text(encoding="utf8")
+    records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
+    recent=[r for r in records if r.get("published_at")][:3]
+    template=replace_block(template,"radar-preview","".join(map(card,recent)))
+    template=replace_block(template,"weekly-list","".join(map(card,weekly[:8])) or '<p class="empty-state">No hay destacados con revisión editorial y fecha confirmada. Consulta el radar documental.</p>')
+    template=replace_block(template,"record-list","".join(map(card,records[:25])))
+    template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Observatorio de economía digital: documentos oficiales, radar, estadísticas y fuentes de Chile."><meta property="og:title" content="TechScope Chile · Observatorio de Economía Digital"><meta property="og:description" content="Documentos, datos y regulación digital de Chile.">',template,count=1) if 'property="og:title"' not in template else template
+    template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Última actualización: "+str(status.get("generated_at") or "pendiente")[:10])+"</a>",template,count=1)
+    atomic_text(SITE/"index.html",template)
+    for path,view in VIEWS.items():
+        page=template.replace("<head>","<head><base href=\x22../\x22>")
+        page=page.replace("<body>","<body data-default-view=\x22"+view+"\x22>")
+        page=re.sub(r'<section([^>]*data-view="([^"]+)"[^>]*)>',lambda m:'<section'+re.sub(r'\s+hidden\b','',m[1])+(' hidden' if m[2]!=view else '')+'>',page)
+        atomic_text(SITE/path/"index.html",page)
+    for r in records:
+        key=slug(r); title=e(r.get("title")); url=e(r.get("url"))
+        atomic_text(SITE/"registro"/key/"index.html",f'<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title} · TechScope Chile</title><meta property="og:title" content="{title}"><meta property="og:url" content="{BASE}registro/{key}/"><link rel="canonical" href="{BASE}registro/{key}/"><link rel="stylesheet" href="../../assets/styles.css"></head><body><main class="wrap section"><a href="../../radar/">← Radar documental</a><h1>{title}</h1><p>{e(date_label(r))} · {e(r.get("organization"))}</p><p class="semantic-status">{e("Revisión editorial completada" if r.get("editorial_status")=="reviewed" else "Pendiente de revisión editorial · clasificación automática")}</p><h2>Documento indexado</h2><p>{e(r.get("summary") or "Consulta el documento original.")}</p><p><a href="{url}" rel="noopener noreferrer">Fuente original ↗</a></p><p class="footnote">La indexación no equivale a una validación editorial.</p></main></body></html>')
+    # Withdraw static pages for records excluded by the quality gate.
+    valid={slug(r) for r in records}
+    for file in (SITE/"registro").glob("*/index.html"):
+        if file.parent.name not in valid: file.unlink()

@@ -7,6 +7,7 @@ from urllib.parse import urljoin
 from lxml import html
 
 from .common import get_url, make_record
+from ..editorial import rejection
 
 DATE_RE = re.compile(r"\b(\d{1,2}[/-]\d{1,2}[/-]\d{4})\b")
 
@@ -15,7 +16,7 @@ def _iso_day(raw: str):
     match = DATE_RE.search(raw or "")
     if not match:
         return None
-    day, month, year = map(int, match.groups())
+    day, month, year = map(int, re.split(r"[/-]", match.group(1)))
     try:
         return datetime(year, month, day).date().isoformat()
     except ValueError:
@@ -63,6 +64,6 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
             published_at=None, organization="SUBTEL", record_type="consulta", status=state_label,
             extra={"event_date": event_date, "event_type": "consulta pública", "consultation_status": state_label},
         )
-        if record:
+        if record and not rejection(record):
             output.append(record)
     return output

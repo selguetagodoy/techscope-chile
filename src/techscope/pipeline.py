@@ -8,6 +8,7 @@ import shutil
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+from .editorial import partition, publication_time
 from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
 
 LOG = logging.getLogger("techscope")
@@ -241,8 +242,15 @@ def build_site():
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
     public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled")} for s in config.get("sources", [])]
+    records, pending = partition(records, read_json(DATA / "editorial_approvals.json", {}))
+    atomic_json(DATA / "pending.json", pending)
+    from .static_pages import slug
+    records = [{**r, "detail_url": f"registro/{slug(r)}/"} for r in records]
     atomic_json(SITE / "data/records.json", records)
-    atomic_json(SITE / "data/source_status.json", status)
+    public_status = copy.deepcopy(status)
+    for row in public_status.get("sources", []):
+        row.pop("error", None)
+    atomic_json(SITE / "data/source_status.json", public_status)
     atomic_json(SITE / "data/sources.json", public_sources)
     atomic_json(SITE / "data/taxonomy.json", taxonomy)
     catalog = []
@@ -266,7 +274,7 @@ def build_site():
     live_indicators = []
     for key in ("subtel-internet-statistics", "world-bank-digital-indicators"):
         doc = dataset_docs.get(key) or {}
-        live_indicators.extend(doc.get("indicators", []))
+        live_indicators.extend({**item, "captured_at": doc.get("captured_at")} for item in doc.get("indicators", []))
     live_ids = {item.get("id") for item in live_indicators}
     fixed_series = facts.get("fixed_series", [])
     mobile_series = facts.get("mobile_series", [])
@@ -302,7 +310,7 @@ def build_site():
         "generated_at": iso(now_utc()),
         "coverage": "parcial · instantánea estadística inicial" if seed_indicators and not dataset_docs.get("subtel-internet-statistics") else "según estado por fuente",
         "indicators": live_indicators,
-        "territories": {"reference_period": census.get("reference_period", facts.get("census_year", "2024")), "regions": census_regions, "communes": census_communes, "source": census.get("source", "INE · Censo 2024"), "source_url": census.get("source_url", "https://censo2024.ine.gob.cl/")},
+        "territories": {"reference_period": census.get("reference_period", facts.get("census_year", "2024")), "regions": census_regions, "communes": census_communes, "source": census.get("source", "INE · Censo 2024"), "source_url": census.get("source_url", "https://censo2024.ine.gob.cl/"), "snapshot": not bool(census.get("regions")), "as_of": seed.get("as_of") if not census.get("regions") else None, "captured_at": census.get("captured_at")},
     }
     atomic_json(SITE / "data/statistics.json", stats_doc)
     geojson = dataset_docs.get("mop-dpa") or {"type": "FeatureCollection", "features": [], "metadata": {"source_url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer", "reference_year": 2018, "attribution": "DPA IDE Chile / SUBDERE 2018, MOP; la cartografía derivada requiere revisión de DIFROL."}}
@@ -313,8 +321,8 @@ def build_site():
     atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
     now = now_utc()
     week_start = now - timedelta(days=7)
-    weekly_items = [r for r in records if (changed_at := parse_instant(r.get("last_change_at") or r.get("first_seen_at"))) and week_start < changed_at <= now]
-    weekly_items.sort(key=lambda r: (r.get("last_change_at") or r.get("published_at") or "", r.get("title", "")), reverse=True)
+    weekly_items = [r for r in records if r.get("editorial_status") == "reviewed" and (published := publication_time(r)) and week_start < published <= now]
+    weekly_items.sort(key=lambda r: publication_time(r), reverse=True)
     status_rows = {row.get("id"): row for row in status.get("sources", [])}
     coverage_errors = []
     for source in config.get("sources", []):
@@ -328,16 +336,18 @@ def build_site():
         elif last_success is None or now - last_success > stale_after:
             coverage_errors.append(source["name"])
     coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {len(coverage_errors)} fuentes pendientes o desactualizadas" if coverage_errors else "correcta")
-    message = "Aún no se ha generado la primera captura." if status.get("overall") == "not_run" else ("No hay novedades; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not weekly_items and coverage_errors else ("No se detectaron novedades durante los últimos siete días." if not weekly_items else "Novedades registradas durante los últimos siete días."))
+    message = "No hay destacados con revisión editorial y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión." if not weekly_items else "Selección editorial de documentos publicados durante los últimos siete días."
     atomic_json(SITE / "data/weekly.json", {
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
         "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
         "message": message,
-        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at")} for r in weekly_items[:8]],
+        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status")} for r in weekly_items[:8]],
     })
     if not (SITE / "reportes/index.json").exists():
         atomic_json(SITE / "reportes/index.json", [])
     if not (SITE / "feed.xml").exists():
         atomic_text(SITE / "feed.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>TechScope Chile · Reportes</title><description>Reportes automáticos sobre tecnología, regulación y economía digital de Chile.</description><link>./</link></channel></rss>\n')
+    from .static_pages import build_pages
+    build_pages(records, weekly_items, status, stats_doc)
     return SITE
 

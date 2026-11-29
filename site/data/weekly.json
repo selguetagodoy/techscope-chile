@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T00:14:29Z",
-  "period_start": "2026-11-22T00:14:29Z",
-  "period_end": "2026-11-29T00:14:29Z",
+  "generated_at": "2026-11-29T00:36:59Z",
+  "period_start": "2026-11-22T00:36:59Z",
+  "period_end": "2026-11-29T00:36:59Z",
   "coverage": "parcial · 6 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Agencia Nacional de Ciberseguridad · noticias",
@@ -11,80 +11,7 @@
     "INE · Censo 2024, servicios de Internet por territorio",
     "MOP · división político-administrativa comunal"
   ],
-  "item_count": 326,
-  "message": "Novedades registradas durante los últimos siete días.",
-  "items": [
-    {
-      "id": "subtel-rss:https://www.subtel.gob.cl/?p=49715",
-      "title": "“El proyecto es factible”: Subtel presenta en Madrid avances del Cable Antártico para que Chile lidere la conectividad científica global",
-      "summary": "En el marco de un encuentro internacional organizado por CAF, la subsecretaria de Telecomunicaciones, Romina Garrido, expuso la viabilidad técnica […]",
-      "url": "https://www.subtel.gob.cl/el-proyecto-es-factible-subtel-presenta-en-madrid-avances-del-cable-antartico-para-que-chile-lidere-la-conectividad-cientifica-global/",
-      "organization": "Subsecretaría de Telecomunicaciones de Chile",
-      "published_at": "2026-11-09T11:51:33Z",
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2019/05/Public_Consultation_for_the_5G_Contest_in_Chile.pdf",
-      "title": "english version",
-      "summary": "Public Consultation for the 5G Contest in Chile ( english version )",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2019/05/Public_Consultation_for_the_5G_Contest_in_Chile.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_WOM_SA.pdf",
-      "title": "descargar comentario",
-      "summary": "descargar comentario",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_WOM_SA.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_VTR_Comunicaciones_SPA.pdf",
-      "title": "descargar comentario",
-      "summary": "descargar comentario",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_VTR_Comunicaciones_SPA.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Telefonica_Moviles_Chile_SA.pdf",
-      "title": "descargar comentario",
-      "summary": "Telefónica Móviles Chile S.A. ( descargar comentario )",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Telefonica_Moviles_Chile_SA.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Grupo_GTD.pdf",
-      "title": "descargar comentario",
-      "summary": "descargar comentario",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Grupo_GTD.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_GSMA.pdf",
-      "title": "descargar comentario",
-      "summary": "descargar comentario",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_GSMA.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    },
-    {
-      "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Entel_PCS_Telecomunicaciones_SA.pdf",
-      "title": "descargar comentario",
-      "summary": "ENTEL PCS TELECOMUNICACIONES S.A. ( descargar comentario )",
-      "url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Entel_PCS_Telecomunicaciones_SA.pdf",
-      "organization": "SUBTEL",
-      "published_at": null,
-      "last_change_at": "2026-11-29T00:10:23Z"
-    }
-  ]
+  "item_count": 0,
+  "message": "No hay destacados con revisión editorial y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión.",
+  "items": []
 }

@@ -14,8 +14,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 42,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "senado-tramitacion",
@@ -28,8 +27,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "diario-oficial",
@@ -42,8 +40,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "bcn-leychile",
@@ -56,8 +53,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 1,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "anci-news",
@@ -70,8 +66,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: GET https://anci.gob.cl/api/v1/news/: HTTP 403; no se reintenta"
+      "items_updated": 0
     },
     {
       "id": "subtel-rss",
@@ -84,8 +79,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "subtel-consultations",
@@ -98,8 +92,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 251,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "fne-rss",
@@ -112,8 +105,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 10,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "pisapapeles-rss",
@@ -126,8 +118,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "camara-agenda",
@@ -140,8 +131,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: GET https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx: HTTP 403; no se reintenta"
+      "items_updated": 0
     },
     {
       "id": "chilecompra-licitaciones",
@@ -154,8 +144,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "Requiere configurar el secreto CHILECOMPRA_API_TICKET en GitHub Actions."
+      "items_updated": 0
     },
     {
       "id": "subtel-internet-statistics",
@@ -168,8 +157,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: No se pudo reconocer la serie mensual en la hoja 7.1.CO_TOT_FIJAS."
+      "items_updated": 0
     },
     {
       "id": "censo-2024-internet",
@@ -182,8 +170,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: No se encontró la hoja comunal de equipos y servicios del Censo 2024."
+      "items_updated": 0
     },
     {
       "id": "world-bank-digital-indicators",
@@ -196,8 +183,7 @@
       "last_success_at": "2026-11-29T00:12:27Z",
       "items_seen": 3,
       "items_new": 0,
-      "items_updated": 0,
-      "error": null
+      "items_updated": 0
     },
     {
       "id": "mop-dpa",
@@ -210,8 +196,7 @@
       "last_success_at": null,
       "items_seen": 0,
       "items_new": 0,
-      "items_updated": 0,
-      "error": "FetchError: ArcGIS MOP respondió: Error performing query operation"
+      "items_updated": 0
     }
   ]
 }

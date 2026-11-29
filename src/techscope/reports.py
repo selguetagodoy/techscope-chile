@@ -8,6 +8,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+from .editorial import partition, publication_time
 from .pipeline import iso, now_utc, parse_instant
 from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
 
@@ -46,9 +47,9 @@ def _coverage(status_doc: dict, sources_config: dict, now: datetime):
         interval = max(1, int(source.get("frequency_hours", 24)))
         stale_after = timedelta(hours=max(2 * interval, 6))
         if attempt_status == "unconfigured":
-            errors.append(f"{source['name']} (pendiente de configuración: {row.get('error') or 'requisito de acceso'})")
+            errors.append(f"{source['name']} (integración en preparación)")
         elif attempt_status == "error":
-            errors.append(f"{source['name']} (falló: {row.get('error') or 'sin detalle'})")
+            errors.append(f"{source['name']} (no disponible temporalmente)")
         elif attempt_status == "not_run" or last_success is None:
             errors.append(f"{source['name']} (sin captura exitosa)")
         elif now - last_success > stale_after:
@@ -67,12 +68,9 @@ def generate(kind: str = "daily"):
     start, end, _ = _range_for(kind, now, cursor, timezone_name)
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "overall": "not_run", "sources": []})
-    def time_for_report(record):
-        if kind in {"daily", "weekly"}:
-            return _record_time(record)
-        return parse_instant(record.get("published_at")) or _record_time(record)
-    changed = [r for r in records if (t := time_for_report(r)) and start < t <= end]
-    changed.sort(key=lambda r: (r.get("last_change_at") or r.get("published_at") or "", r.get("title", "")))
+    records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))
+    changed = [r for r in records if r.get("editorial_status") == "reviewed" and (t := publication_time(r)) and start < t <= end]
+    changed.sort(key=publication_time)
     coverage_errors = _coverage(status, source_cfg, now)
     local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     local_end = end.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
@@ -96,11 +94,11 @@ def generate(kind: str = "daily"):
         md.append("")
     if not changed:
         if coverage_errors:
-            md.append("No se detectaron novedades en las fuentes consultadas durante esta ventana. La cobertura fue parcial, por lo que esto no equivale a confirmar ausencia de novedades.")
+            md.append("No hay registros con revisión editorial y fecha de publicación confirmada en este período. La cobertura fue parcial.")
         else:
-            md.append("No se detectaron novedades en esta ventana; las fuentes activas consultadas se encuentran dentro de sus frecuencias configuradas.")
+            md.append("No hay registros con revisión editorial y fecha de publicación confirmada en este período.")
     else:
-        md.append(f"Novedades detectadas: **{len(changed)}**.")
+        md.append(f"Documentos revisados: **{len(changed)}**.")
         md.append("")
         for record in changed:
             date = record.get("published_at") or "Fecha de publicación no declarada"
