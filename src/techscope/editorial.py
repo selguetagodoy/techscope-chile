@@ -9,7 +9,7 @@ def normalized(value):
 
 POSITIVE = ("telecomunicaciones","espectro","radioelectrico","5g","6g","fibra optica","ciberseguridad","inteligencia artificial","datos personales","data center","centro de datos","nube","cloud","plataformas digitales","plataforma digital","conectividad","portabilidad","satelital","roaming","banda ancha","app store","apple","google","microsoft","amazon web services","meta platforms","internet","digitalizacion","digitalizar","soberania digital","identidad digital","entornos digitales","redes sociales","sistemas informaticos","firma electronica","documentos electronicos","servicios digitales","algoritm","bots","sitios web","plataformas en linea","comercializacion digital","interoperabilidad","trazabilidad del gasto electoral digital","aplicaciones tecnologicas","contenido digital","espacios digitales","tecnologias digitales","telecomunicacion","autenticacion multifactor","digital","software","i-med")
 NEGATIVE = ("sector forestal","mercado forestal","industria forestal","licencias de conductor","licencia de conductor","ley del transito","pesca artesanal","salmon","acuicultura","logisfashion","fiordo austral","coordinador electrico nacional","homicidio vial","ciclos electricos")
-DOMAIN_SOURCES = {"subtel-rss","subtel-consultations","anci-news"}
+DOMAIN_SOURCES = {"csirt-alerts", "subtel-rss","subtel-consultations","anci-news"}
 def is_relevant(record):
     source=record.get("source_id","")
     title=normalized(record.get("title"))
