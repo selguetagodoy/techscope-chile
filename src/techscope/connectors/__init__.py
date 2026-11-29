@@ -1,6 +1,6 @@
 from . import (
     anci, bcn, bcn_open_data, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
-    science, anci_norms, bcch_online, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
+    science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
 CONNECTORS = {
@@ -20,6 +20,7 @@ CONNECTORS = {
 
 DATASET_CONNECTORS = {
     "bcch_online": bcch_online.fetch,
+    "gobierno_digital": gobierno_digital.fetch,
     "subtel_traffic": subtel_traffic.fetch,
     "censo2024": censo2024.fetch,
     "mop_dpa": mop_dpa.fetch,

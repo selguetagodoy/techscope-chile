@@ -317,6 +317,29 @@
       "url": "https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_ESTADIST_EXPERIM/MN_EXPERIM01/EST_EXP_008/",
       "frequency_hours": 168,
       "enabled": true
+    },
+    {
+      "id": "gobierno-digital-products",
+      "name": "Secretaría de Gobierno Digital · estadísticas de productos",
+      "kind": "dataset",
+      "connector": "gobierno_digital",
+      "url": "https://datos.gob.cl/api/3/action/package_show",
+      "datastore_url": "https://datos.gob.cl/api/3/action/datastore_search",
+      "dataset_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "package_id": "estadisticas-productos-dgd",
+      "organization": "division-de-gobierno-digital",
+      "frequency_hours": 24,
+      "enabled": true,
+      "priority": "A",
+      "resources": [
+        {"id": "2da9b023-6070-43f1-85ec-d2508f48840e", "name": "ClaveÚnica - Activaciones", "metrics": [{"column": "cantidad", "title": "Activaciones ClaveÚnica", "unit": "activaciones"}]},
+        {"id": "f0f9ec2f-91a1-407f-a7ba-3518e60d64e1", "name": "ClaveÚnica - Cantidad de Autenticaciones", "metrics": [{"column": "cantidad", "title": "Autenticaciones ClaveÚnica", "unit": "autenticaciones"}]},
+        {"id": "8b8fce4f-a5f2-4276-8abd-a666e16a0d73", "name": "DocDigital - Comunicaciones Enviadas", "metrics": [{"column": "cantidad", "title": "Comunicaciones enviadas por DocDigital", "unit": "comunicaciones"}]},
+        {"id": "3a4cd5af-8e62-44e8-b9a0-53410524929e", "name": "DocDigital - Comunicaciones Recibidas", "metrics": [{"column": "cantidad", "title": "Comunicaciones recibidas por DocDigital", "unit": "comunicaciones"}]},
+        {"id": "4acda61a-b491-43c4-bb7f-caa3808910e5", "name": "FirmaGob - Cantidad de Documentos", "metrics": [{"column": "cantidad", "title": "Documentos firmados mediante FirmaGob", "unit": "documentos"}]},
+        {"id": "6c084e76-c485-433c-ac91-a87db953ae5e", "name": "PISEE - Cantidad de transacciones", "metrics": [{"column": "cantidad_exitosa", "title": "Transacciones exitosas PISEE", "unit": "transacciones"}, {"column": "cantidad_fallida", "title": "Transacciones fallidas PISEE", "unit": "transacciones"}, {"column": "total", "title": "Transacciones totales PISEE", "unit": "transacciones"}]},
+        {"id": "53d31e52-36f5-4eec-b549-93703ebe6637", "name": "SIMPLE - Cantidad de Transacciones", "metrics": [{"column": "cantidad_iniciado", "title": "Trámites iniciados en SIMPLE", "unit": "trámites"}, {"column": "cantidad_finalizado", "title": "Trámites finalizados en SIMPLE", "unit": "trámites"}]}
+      ]
     }
   ]
 }
