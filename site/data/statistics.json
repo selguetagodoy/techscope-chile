@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:30:29Z",
+  "generated_at": "2026-11-29T03:51:38Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -847,7 +847,7 @@
           "value": 4904397
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-fiber",
@@ -1654,7 +1654,7 @@
           "value": 4279547
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-residential-fiber",
@@ -2461,7 +2461,7 @@
           "value": 4063780
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-mobile-internet",
@@ -3272,7 +3272,7 @@
           "value": 22620235
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-5g-connections",
@@ -3507,7 +3507,7 @@
           "value": 10818497
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-traffic-fixed",
@@ -3882,7 +3882,7 @@
           "value": 3427290.45
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-traffic-mobile",
@@ -4333,7 +4333,7 @@
           "value": 696164.21
         }
       ],
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "BX.GSR.CCIS.CD",
@@ -4547,7 +4547,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "BX.GSR.CCIS.ZS",
@@ -4761,7 +4761,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "TX.VAL.ICTG.ZS.UN",
@@ -4875,7 +4875,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "IT.NET.USER.ZS",
@@ -5025,7 +5025,7 @@
       ],
       "period_start": "1990",
       "period_end": "2024",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -5139,7 +5139,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -5365,7 +5365,7 @@
       ],
       "period_start": "1960",
       "period_end": "2024",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "bcch-online-share",
@@ -5413,7 +5413,3667 @@
         }
       ],
       "note": "Estadística experimental, sujeta a revisiones; ventas nominales.",
-      "captured_at": "2026-11-29T00:29:36-03:00"
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-2da9b023-cantidad",
+      "title": "Activaciones ClaveÚnica",
+      "unit": "activaciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "2da9b023-6070-43f1-85ec-d2508f48840e",
+      "resource_name": "ClaveÚnica - Activaciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2017-12",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2017-12",
+          "value": 2581167
+        },
+        {
+          "period": "2018-01",
+          "value": 2683741
+        },
+        {
+          "period": "2018-02",
+          "value": 2777065
+        },
+        {
+          "period": "2018-03",
+          "value": 2932432
+        },
+        {
+          "period": "2018-04",
+          "value": 3080436
+        },
+        {
+          "period": "2018-05",
+          "value": 3183787
+        },
+        {
+          "period": "2018-06",
+          "value": 3272760
+        },
+        {
+          "period": "2018-07",
+          "value": 3359441
+        },
+        {
+          "period": "2018-08",
+          "value": 3462552
+        },
+        {
+          "period": "2018-09",
+          "value": 3541520
+        },
+        {
+          "period": "2018-10",
+          "value": 3642842
+        },
+        {
+          "period": "2018-11",
+          "value": 3740274
+        },
+        {
+          "period": "2018-12",
+          "value": 3822427
+        },
+        {
+          "period": "2019-01",
+          "value": 3963121
+        },
+        {
+          "period": "2019-02",
+          "value": 4269091
+        },
+        {
+          "period": "2019-03",
+          "value": 4437356
+        },
+        {
+          "period": "2019-04",
+          "value": 4605542
+        },
+        {
+          "period": "2019-05",
+          "value": 4771164
+        },
+        {
+          "period": "2019-06",
+          "value": 4920686
+        },
+        {
+          "period": "2019-07",
+          "value": 5076651
+        },
+        {
+          "period": "2019-08",
+          "value": 5245965
+        },
+        {
+          "period": "2019-09",
+          "value": 5392396
+        },
+        {
+          "period": "2019-10",
+          "value": 5572537
+        },
+        {
+          "period": "2019-11",
+          "value": 5741436
+        },
+        {
+          "period": "2019-12",
+          "value": 5924994
+        },
+        {
+          "period": "2020-01",
+          "value": 6115912
+        },
+        {
+          "period": "2020-02",
+          "value": 6271337
+        },
+        {
+          "period": "2020-03",
+          "value": 6512270
+        },
+        {
+          "period": "2020-04",
+          "value": 6866139
+        },
+        {
+          "period": "2020-05",
+          "value": 7331930
+        },
+        {
+          "period": "2020-06",
+          "value": 7612327
+        },
+        {
+          "period": "2020-07",
+          "value": 7938812
+        },
+        {
+          "period": "2020-08",
+          "value": 8774693
+        },
+        {
+          "period": "2020-09",
+          "value": 9131198
+        },
+        {
+          "period": "2020-10",
+          "value": 9382791
+        },
+        {
+          "period": "2020-11",
+          "value": 9628049
+        },
+        {
+          "period": "2020-12",
+          "value": 9786073
+        },
+        {
+          "period": "2021-01",
+          "value": 10055803
+        },
+        {
+          "period": "2021-02",
+          "value": 10284700
+        },
+        {
+          "period": "2021-03",
+          "value": 10520795
+        },
+        {
+          "period": "2021-04",
+          "value": 10962131
+        },
+        {
+          "period": "2021-05",
+          "value": 11346573
+        },
+        {
+          "period": "2021-06",
+          "value": 11847727
+        },
+        {
+          "period": "2021-07",
+          "value": 12307110
+        },
+        {
+          "period": "2021-08",
+          "value": 12745147
+        },
+        {
+          "period": "2021-09",
+          "value": 13182738
+        },
+        {
+          "period": "2021-10",
+          "value": 13401912
+        },
+        {
+          "period": "2021-11",
+          "value": 13588076
+        },
+        {
+          "period": "2021-12",
+          "value": 13745230
+        },
+        {
+          "period": "2022-01",
+          "value": 13868511
+        },
+        {
+          "period": "2022-02",
+          "value": 13978025
+        },
+        {
+          "period": "2022-03",
+          "value": 14075301
+        },
+        {
+          "period": "2022-04",
+          "value": 14163896
+        },
+        {
+          "period": "2022-05",
+          "value": 14198496
+        },
+        {
+          "period": "2022-06",
+          "value": 14263977
+        },
+        {
+          "period": "2022-07",
+          "value": 14309148
+        },
+        {
+          "period": "2022-08",
+          "value": 14343981
+        },
+        {
+          "period": "2022-09",
+          "value": 14389282
+        },
+        {
+          "period": "2022-10",
+          "value": 14442965
+        },
+        {
+          "period": "2022-11",
+          "value": 14497227
+        },
+        {
+          "period": "2022-12",
+          "value": 14544249
+        },
+        {
+          "period": "2023-01",
+          "value": 14609876
+        },
+        {
+          "period": "2023-02",
+          "value": 14652237
+        },
+        {
+          "period": "2023-03",
+          "value": 14695879
+        },
+        {
+          "period": "2023-04",
+          "value": 14740838
+        },
+        {
+          "period": "2023-05",
+          "value": 14781717
+        },
+        {
+          "period": "2023-06",
+          "value": 14820705
+        },
+        {
+          "period": "2023-07",
+          "value": 14860717
+        },
+        {
+          "period": "2023-08",
+          "value": 14901257
+        },
+        {
+          "period": "2023-09",
+          "value": 14930701
+        },
+        {
+          "period": "2023-10",
+          "value": 14966759
+        },
+        {
+          "period": "2023-11",
+          "value": 15149731
+        },
+        {
+          "period": "2023-12",
+          "value": 15214094
+        },
+        {
+          "period": "2024-01",
+          "value": 15263610
+        },
+        {
+          "period": "2024-02",
+          "value": 15302202
+        },
+        {
+          "period": "2024-03",
+          "value": 15338712
+        },
+        {
+          "period": "2024-04",
+          "value": 15373513
+        },
+        {
+          "period": "2024-05",
+          "value": 15405111
+        },
+        {
+          "period": "2024-06",
+          "value": 15444235
+        },
+        {
+          "period": "2024-07",
+          "value": 15544679
+        },
+        {
+          "period": "2024-08",
+          "value": 15570994
+        },
+        {
+          "period": "2024-09",
+          "value": 15598861
+        },
+        {
+          "period": "2024-10",
+          "value": 15648475
+        },
+        {
+          "period": "2024-11",
+          "value": 15685288
+        },
+        {
+          "period": "2024-12",
+          "value": 15710613
+        },
+        {
+          "period": "2025-01",
+          "value": 15745163
+        },
+        {
+          "period": "2025-02",
+          "value": 15776773
+        },
+        {
+          "period": "2025-03",
+          "value": 15806769
+        },
+        {
+          "period": "2025-04",
+          "value": 15831757
+        },
+        {
+          "period": "2025-05",
+          "value": 15862878
+        },
+        {
+          "period": "2025-06",
+          "value": 15895612
+        },
+        {
+          "period": "2025-07",
+          "value": 15932076
+        },
+        {
+          "period": "2025-08",
+          "value": 15962949
+        },
+        {
+          "period": "2025-09",
+          "value": 15991438
+        },
+        {
+          "period": "2025-10",
+          "value": 16044637
+        },
+        {
+          "period": "2025-11",
+          "value": 16073514
+        },
+        {
+          "period": "2025-12",
+          "value": 16099331
+        },
+        {
+          "period": "2026-01",
+          "value": 16135384
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-f0f9ec2f-cantidad",
+      "title": "Autenticaciones ClaveÚnica",
+      "unit": "autenticaciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "f0f9ec2f-91a1-407f-a7ba-3518e60d64e1",
+      "resource_name": "ClaveÚnica - Cantidad de Autenticaciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-01",
+          "value": 1713212
+        },
+        {
+          "period": "2018-02",
+          "value": 1726014
+        },
+        {
+          "period": "2018-03",
+          "value": 2318059
+        },
+        {
+          "period": "2018-04",
+          "value": 2188966
+        },
+        {
+          "period": "2018-05",
+          "value": 2188804
+        },
+        {
+          "period": "2018-06",
+          "value": 2177936
+        },
+        {
+          "period": "2018-07",
+          "value": 2177966
+        },
+        {
+          "period": "2018-08",
+          "value": 2314695
+        },
+        {
+          "period": "2018-09",
+          "value": 1956840
+        },
+        {
+          "period": "2018-10",
+          "value": 2469983
+        },
+        {
+          "period": "2018-11",
+          "value": 2801520
+        },
+        {
+          "period": "2018-12",
+          "value": 2454247
+        },
+        {
+          "period": "2019-01",
+          "value": 3177243
+        },
+        {
+          "period": "2019-02",
+          "value": 4902683
+        },
+        {
+          "period": "2019-03",
+          "value": 4778425
+        },
+        {
+          "period": "2019-04",
+          "value": 3754690
+        },
+        {
+          "period": "2019-05",
+          "value": 4389839
+        },
+        {
+          "period": "2019-06",
+          "value": 4333082
+        },
+        {
+          "period": "2019-07",
+          "value": 4086058
+        },
+        {
+          "period": "2019-08",
+          "value": 4461662
+        },
+        {
+          "period": "2019-09",
+          "value": 2795733
+        },
+        {
+          "period": "2019-10",
+          "value": 3026920
+        },
+        {
+          "period": "2019-11",
+          "value": 3292216
+        },
+        {
+          "period": "2019-12",
+          "value": 4981030
+        },
+        {
+          "period": "2020-01",
+          "value": 5753311
+        },
+        {
+          "period": "2020-02",
+          "value": 5468556
+        },
+        {
+          "period": "2020-03",
+          "value": 8560389
+        },
+        {
+          "period": "2020-04",
+          "value": 11969963
+        },
+        {
+          "period": "2020-05",
+          "value": 17610322
+        },
+        {
+          "period": "2020-06",
+          "value": 21274942
+        },
+        {
+          "period": "2020-07",
+          "value": 27300037
+        },
+        {
+          "period": "2020-08",
+          "value": 53969542
+        },
+        {
+          "period": "2020-09",
+          "value": 37756658
+        },
+        {
+          "period": "2020-10",
+          "value": 33322871
+        },
+        {
+          "period": "2020-11",
+          "value": 28449797
+        },
+        {
+          "period": "2020-12",
+          "value": 28295704
+        },
+        {
+          "period": "2021-01",
+          "value": 38974234
+        },
+        {
+          "period": "2021-02",
+          "value": 33348285
+        },
+        {
+          "period": "2021-03",
+          "value": 48359610
+        },
+        {
+          "period": "2021-04",
+          "value": 88092452
+        },
+        {
+          "period": "2021-05",
+          "value": 88173154
+        },
+        {
+          "period": "2021-06",
+          "value": 71983975
+        },
+        {
+          "period": "2021-07",
+          "value": 61575813
+        },
+        {
+          "period": "2021-08",
+          "value": 51337146
+        },
+        {
+          "period": "2021-09",
+          "value": 45065453
+        },
+        {
+          "period": "2021-10",
+          "value": 45782133
+        },
+        {
+          "period": "2021-11",
+          "value": 43332937
+        },
+        {
+          "period": "2021-12",
+          "value": 38488316
+        },
+        {
+          "period": "2022-01",
+          "value": 48883021
+        },
+        {
+          "period": "2022-02",
+          "value": 44512388
+        },
+        {
+          "period": "2022-03",
+          "value": 42328657
+        },
+        {
+          "period": "2022-04",
+          "value": 44833678
+        },
+        {
+          "period": "2022-05",
+          "value": 42839191
+        },
+        {
+          "period": "2022-06",
+          "value": 40272829
+        },
+        {
+          "period": "2022-07",
+          "value": 43588520
+        },
+        {
+          "period": "2022-08",
+          "value": 39129359
+        },
+        {
+          "period": "2022-09",
+          "value": 31470442
+        },
+        {
+          "period": "2022-10",
+          "value": 35686819
+        },
+        {
+          "period": "2022-11",
+          "value": 35585507
+        },
+        {
+          "period": "2022-12",
+          "value": 32496072
+        },
+        {
+          "period": "2023-01",
+          "value": 37170905
+        },
+        {
+          "period": "2023-02",
+          "value": 31671292
+        },
+        {
+          "period": "2023-03",
+          "value": 41485915
+        },
+        {
+          "period": "2023-04",
+          "value": 41956175
+        },
+        {
+          "period": "2023-05",
+          "value": 39846010
+        },
+        {
+          "period": "2023-06",
+          "value": 35685485
+        },
+        {
+          "period": "2023-07",
+          "value": 36683438
+        },
+        {
+          "period": "2023-08",
+          "value": 38229574
+        },
+        {
+          "period": "2023-09",
+          "value": 32557575
+        },
+        {
+          "period": "2023-10",
+          "value": 36922442
+        },
+        {
+          "period": "2023-11",
+          "value": 37607068
+        },
+        {
+          "period": "2023-12",
+          "value": 34957521
+        },
+        {
+          "period": "2024-01",
+          "value": 39070569
+        },
+        {
+          "period": "2024-02",
+          "value": 34662882
+        },
+        {
+          "period": "2024-03",
+          "value": 38990405
+        },
+        {
+          "period": "2024-04",
+          "value": 44510204
+        },
+        {
+          "period": "2024-05",
+          "value": 45420187
+        },
+        {
+          "period": "2024-06",
+          "value": 34833428
+        },
+        {
+          "period": "2024-07",
+          "value": 44804428
+        },
+        {
+          "period": "2024-08",
+          "value": 39450930
+        },
+        {
+          "period": "2024-09",
+          "value": 33914478
+        },
+        {
+          "period": "2024-10",
+          "value": 42551630
+        },
+        {
+          "period": "2024-11",
+          "value": 39508436
+        },
+        {
+          "period": "2024-12",
+          "value": 36612077
+        },
+        {
+          "period": "2025-01",
+          "value": 42020247
+        },
+        {
+          "period": "2025-02",
+          "value": 36151171
+        },
+        {
+          "period": "2025-03",
+          "value": 44427370
+        },
+        {
+          "period": "2025-04",
+          "value": 44505210
+        },
+        {
+          "period": "2025-05",
+          "value": 39569745
+        },
+        {
+          "period": "2025-06",
+          "value": 39722940
+        },
+        {
+          "period": "2025-07",
+          "value": 44628802
+        },
+        {
+          "period": "2025-08",
+          "value": 40050789
+        },
+        {
+          "period": "2025-09",
+          "value": 35862781
+        },
+        {
+          "period": "2025-10",
+          "value": 39577106
+        },
+        {
+          "period": "2025-11",
+          "value": 38900857
+        },
+        {
+          "period": "2025-12",
+          "value": 36873027
+        },
+        {
+          "period": "2026-01",
+          "value": 38180779
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-8b8fce4f-cantidad",
+      "title": "Comunicaciones enviadas por DocDigital",
+      "unit": "comunicaciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "8b8fce4f-a5f2-4276-8abd-a666e16a0d73",
+      "resource_name": "DocDigital - Comunicaciones Enviadas",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2020-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2020-01",
+          "value": 11
+        },
+        {
+          "period": "2020-02",
+          "value": 14
+        },
+        {
+          "period": "2020-03",
+          "value": 99
+        },
+        {
+          "period": "2020-04",
+          "value": 326
+        },
+        {
+          "period": "2020-05",
+          "value": 585
+        },
+        {
+          "period": "2020-06",
+          "value": 1420
+        },
+        {
+          "period": "2020-07",
+          "value": 4515
+        },
+        {
+          "period": "2020-08",
+          "value": 6154
+        },
+        {
+          "period": "2020-09",
+          "value": 8113
+        },
+        {
+          "period": "2020-10",
+          "value": 9589
+        },
+        {
+          "period": "2020-11",
+          "value": 10491
+        },
+        {
+          "period": "2020-12",
+          "value": 11799
+        },
+        {
+          "period": "2021-01",
+          "value": 9615
+        },
+        {
+          "period": "2021-02",
+          "value": 9148
+        },
+        {
+          "period": "2021-03",
+          "value": 12197
+        },
+        {
+          "period": "2021-04",
+          "value": 11991
+        },
+        {
+          "period": "2021-05",
+          "value": 13050
+        },
+        {
+          "period": "2021-06",
+          "value": 14430
+        },
+        {
+          "period": "2021-07",
+          "value": 15374
+        },
+        {
+          "period": "2021-08",
+          "value": 18052
+        },
+        {
+          "period": "2021-09",
+          "value": 18562
+        },
+        {
+          "period": "2021-10",
+          "value": 18600
+        },
+        {
+          "period": "2021-11",
+          "value": 21189
+        },
+        {
+          "period": "2021-12",
+          "value": 23403
+        },
+        {
+          "period": "2022-01",
+          "value": 19006
+        },
+        {
+          "period": "2022-02",
+          "value": 14900
+        },
+        {
+          "period": "2022-03",
+          "value": 20661
+        },
+        {
+          "period": "2022-04",
+          "value": 20255
+        },
+        {
+          "period": "2022-05",
+          "value": 21303
+        },
+        {
+          "period": "2022-06",
+          "value": 19285
+        },
+        {
+          "period": "2022-07",
+          "value": 20635
+        },
+        {
+          "period": "2022-08",
+          "value": 24546
+        },
+        {
+          "period": "2022-09",
+          "value": 21310
+        },
+        {
+          "period": "2022-10",
+          "value": 21976
+        },
+        {
+          "period": "2022-11",
+          "value": 24271
+        },
+        {
+          "period": "2022-12",
+          "value": 27295
+        },
+        {
+          "period": "2023-01",
+          "value": 22064
+        },
+        {
+          "period": "2023-02",
+          "value": 18744
+        },
+        {
+          "period": "2023-03",
+          "value": 22712
+        },
+        {
+          "period": "2023-04",
+          "value": 23517
+        },
+        {
+          "period": "2023-05",
+          "value": 26698
+        },
+        {
+          "period": "2023-06",
+          "value": 23789
+        },
+        {
+          "period": "2023-07",
+          "value": 24716
+        },
+        {
+          "period": "2023-08",
+          "value": 28635
+        },
+        {
+          "period": "2023-09",
+          "value": 20690
+        },
+        {
+          "period": "2023-10",
+          "value": 24368
+        },
+        {
+          "period": "2023-11",
+          "value": 28702
+        },
+        {
+          "period": "2023-12",
+          "value": 27978
+        },
+        {
+          "period": "2024-01",
+          "value": 30283
+        },
+        {
+          "period": "2024-02",
+          "value": 29172
+        },
+        {
+          "period": "2024-03",
+          "value": 32379
+        },
+        {
+          "period": "2024-04",
+          "value": 43613
+        },
+        {
+          "period": "2024-05",
+          "value": 45124
+        },
+        {
+          "period": "2024-06",
+          "value": 43829
+        },
+        {
+          "period": "2024-07",
+          "value": 53154
+        },
+        {
+          "period": "2024-08",
+          "value": 55975
+        },
+        {
+          "period": "2024-09",
+          "value": 49770
+        },
+        {
+          "period": "2024-10",
+          "value": 65908
+        },
+        {
+          "period": "2024-11",
+          "value": 61196
+        },
+        {
+          "period": "2024-12",
+          "value": 63127
+        },
+        {
+          "period": "2025-01",
+          "value": 65313
+        },
+        {
+          "period": "2025-02",
+          "value": 52233
+        },
+        {
+          "period": "2025-03",
+          "value": 65669
+        },
+        {
+          "period": "2025-04",
+          "value": 72853
+        },
+        {
+          "period": "2025-05",
+          "value": 73800
+        },
+        {
+          "period": "2025-06",
+          "value": 78653
+        },
+        {
+          "period": "2025-07",
+          "value": 88862
+        },
+        {
+          "period": "2025-08",
+          "value": 91295
+        },
+        {
+          "period": "2025-09",
+          "value": 87399
+        },
+        {
+          "period": "2025-10",
+          "value": 105470
+        },
+        {
+          "period": "2025-11",
+          "value": 100446
+        },
+        {
+          "period": "2025-12",
+          "value": 106126
+        },
+        {
+          "period": "2026-01",
+          "value": 104401
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-3a4cd5af-cantidad",
+      "title": "Comunicaciones recibidas por DocDigital",
+      "unit": "comunicaciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "3a4cd5af-8e62-44e8-b9a0-53410524929e",
+      "resource_name": "DocDigital - Comunicaciones Recibidas",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2020-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2020-01",
+          "value": 877
+        },
+        {
+          "period": "2020-02",
+          "value": 70
+        },
+        {
+          "period": "2020-03",
+          "value": 828
+        },
+        {
+          "period": "2020-04",
+          "value": 1395
+        },
+        {
+          "period": "2020-05",
+          "value": 6132
+        },
+        {
+          "period": "2020-06",
+          "value": 9919
+        },
+        {
+          "period": "2020-07",
+          "value": 40200
+        },
+        {
+          "period": "2020-08",
+          "value": 38232
+        },
+        {
+          "period": "2020-09",
+          "value": 35550
+        },
+        {
+          "period": "2020-10",
+          "value": 42689
+        },
+        {
+          "period": "2020-11",
+          "value": 43833
+        },
+        {
+          "period": "2020-12",
+          "value": 53308
+        },
+        {
+          "period": "2021-01",
+          "value": 48233
+        },
+        {
+          "period": "2021-02",
+          "value": 37897
+        },
+        {
+          "period": "2021-03",
+          "value": 52050
+        },
+        {
+          "period": "2021-04",
+          "value": 55362
+        },
+        {
+          "period": "2021-05",
+          "value": 63603
+        },
+        {
+          "period": "2021-06",
+          "value": 69911
+        },
+        {
+          "period": "2021-07",
+          "value": 70843
+        },
+        {
+          "period": "2021-08",
+          "value": 81902
+        },
+        {
+          "period": "2021-09",
+          "value": 81783
+        },
+        {
+          "period": "2021-10",
+          "value": 86757
+        },
+        {
+          "period": "2021-11",
+          "value": 91748
+        },
+        {
+          "period": "2021-12",
+          "value": 102144
+        },
+        {
+          "period": "2022-01",
+          "value": 82381
+        },
+        {
+          "period": "2022-02",
+          "value": 65009
+        },
+        {
+          "period": "2022-03",
+          "value": 87157
+        },
+        {
+          "period": "2022-04",
+          "value": 83714
+        },
+        {
+          "period": "2022-05",
+          "value": 93450
+        },
+        {
+          "period": "2022-06",
+          "value": 84889
+        },
+        {
+          "period": "2022-07",
+          "value": 87306
+        },
+        {
+          "period": "2022-08",
+          "value": 104889
+        },
+        {
+          "period": "2022-09",
+          "value": 90229
+        },
+        {
+          "period": "2022-10",
+          "value": 90125
+        },
+        {
+          "period": "2022-11",
+          "value": 105825
+        },
+        {
+          "period": "2022-12",
+          "value": 107437
+        },
+        {
+          "period": "2023-01",
+          "value": 89339
+        },
+        {
+          "period": "2023-02",
+          "value": 84049
+        },
+        {
+          "period": "2023-03",
+          "value": 100309
+        },
+        {
+          "period": "2023-04",
+          "value": 105016
+        },
+        {
+          "period": "2023-05",
+          "value": 112110
+        },
+        {
+          "period": "2023-06",
+          "value": 94774
+        },
+        {
+          "period": "2023-07",
+          "value": 101039
+        },
+        {
+          "period": "2023-08",
+          "value": 109427
+        },
+        {
+          "period": "2023-09",
+          "value": 55139
+        },
+        {
+          "period": "2023-10",
+          "value": 67992
+        },
+        {
+          "period": "2023-11",
+          "value": 82872
+        },
+        {
+          "period": "2023-12",
+          "value": 85410
+        },
+        {
+          "period": "2024-01",
+          "value": 86382
+        },
+        {
+          "period": "2024-02",
+          "value": 88555
+        },
+        {
+          "period": "2024-03",
+          "value": 95338
+        },
+        {
+          "period": "2024-04",
+          "value": 120443
+        },
+        {
+          "period": "2024-05",
+          "value": 128434
+        },
+        {
+          "period": "2024-06",
+          "value": 126770
+        },
+        {
+          "period": "2024-07",
+          "value": 159589
+        },
+        {
+          "period": "2024-08",
+          "value": 166002
+        },
+        {
+          "period": "2024-09",
+          "value": 148409
+        },
+        {
+          "period": "2024-10",
+          "value": 196141
+        },
+        {
+          "period": "2024-11",
+          "value": 178855
+        },
+        {
+          "period": "2024-12",
+          "value": 189185
+        },
+        {
+          "period": "2025-01",
+          "value": 197223
+        },
+        {
+          "period": "2025-02",
+          "value": 164515
+        },
+        {
+          "period": "2025-03",
+          "value": 200840
+        },
+        {
+          "period": "2025-04",
+          "value": 224145
+        },
+        {
+          "period": "2025-05",
+          "value": 225339
+        },
+        {
+          "period": "2025-06",
+          "value": 239377
+        },
+        {
+          "period": "2025-07",
+          "value": 274037
+        },
+        {
+          "period": "2025-08",
+          "value": 281391
+        },
+        {
+          "period": "2025-09",
+          "value": 274867
+        },
+        {
+          "period": "2025-10",
+          "value": 326973
+        },
+        {
+          "period": "2025-11",
+          "value": 317550
+        },
+        {
+          "period": "2025-12",
+          "value": 349189
+        },
+        {
+          "period": "2026-01",
+          "value": 342881
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-4acda61a-cantidad",
+      "title": "Documentos firmados mediante FirmaGob",
+      "unit": "documentos",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "4acda61a-b491-43c4-bb7f-caa3808910e5",
+      "resource_name": "FirmaGob - Cantidad de Documentos",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2021-03",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2021-03",
+          "value": 123547
+        },
+        {
+          "period": "2021-04",
+          "value": 472746
+        },
+        {
+          "period": "2021-05",
+          "value": 497208
+        },
+        {
+          "period": "2021-06",
+          "value": 531288
+        },
+        {
+          "period": "2021-07",
+          "value": 620715
+        },
+        {
+          "period": "2021-08",
+          "value": 734295
+        },
+        {
+          "period": "2021-09",
+          "value": 1061216
+        },
+        {
+          "period": "2021-10",
+          "value": 1157079
+        },
+        {
+          "period": "2021-11",
+          "value": 1175093
+        },
+        {
+          "period": "2021-12",
+          "value": 4208962
+        },
+        {
+          "period": "2022-01",
+          "value": 4377600
+        },
+        {
+          "period": "2022-02",
+          "value": 1716384
+        },
+        {
+          "period": "2022-03",
+          "value": 1248652
+        },
+        {
+          "period": "2022-04",
+          "value": 1079608
+        },
+        {
+          "period": "2022-05",
+          "value": 1360440
+        },
+        {
+          "period": "2022-06",
+          "value": 1329350
+        },
+        {
+          "period": "2022-07",
+          "value": 1230018
+        },
+        {
+          "period": "2022-08",
+          "value": 1254228
+        },
+        {
+          "period": "2022-09",
+          "value": 1265464
+        },
+        {
+          "period": "2022-10",
+          "value": 1106904
+        },
+        {
+          "period": "2022-11",
+          "value": 1257693
+        },
+        {
+          "period": "2022-12",
+          "value": 1289569
+        },
+        {
+          "period": "2023-01",
+          "value": 1316186
+        },
+        {
+          "period": "2023-02",
+          "value": 1091122
+        },
+        {
+          "period": "2023-03",
+          "value": 1746809
+        },
+        {
+          "period": "2023-04",
+          "value": 1437702
+        },
+        {
+          "period": "2023-05",
+          "value": 1775915
+        },
+        {
+          "period": "2023-06",
+          "value": 1447636
+        },
+        {
+          "period": "2023-07",
+          "value": 1598027
+        },
+        {
+          "period": "2023-08",
+          "value": 1727553
+        },
+        {
+          "period": "2023-09",
+          "value": 1490003
+        },
+        {
+          "period": "2023-10",
+          "value": 2032509
+        },
+        {
+          "period": "2023-11",
+          "value": 1661438
+        },
+        {
+          "period": "2023-12",
+          "value": 2188359
+        },
+        {
+          "period": "2024-01",
+          "value": 1708313
+        },
+        {
+          "period": "2024-02",
+          "value": 1709241
+        },
+        {
+          "period": "2024-03",
+          "value": 2290406
+        },
+        {
+          "period": "2024-04",
+          "value": 2032152
+        },
+        {
+          "period": "2024-05",
+          "value": 2220194
+        },
+        {
+          "period": "2024-06",
+          "value": 2327519
+        },
+        {
+          "period": "2024-07",
+          "value": 2370501
+        },
+        {
+          "period": "2024-08",
+          "value": 2818167
+        },
+        {
+          "period": "2024-09",
+          "value": 2979578
+        },
+        {
+          "period": "2024-10",
+          "value": 3388620
+        },
+        {
+          "period": "2024-11",
+          "value": 3468894
+        },
+        {
+          "period": "2024-12",
+          "value": 2934981
+        },
+        {
+          "period": "2025-01",
+          "value": 3098316
+        },
+        {
+          "period": "2025-02",
+          "value": 2573238
+        },
+        {
+          "period": "2025-03",
+          "value": 3340389
+        },
+        {
+          "period": "2025-04",
+          "value": 3373106
+        },
+        {
+          "period": "2025-05",
+          "value": 3347973
+        },
+        {
+          "period": "2025-06",
+          "value": 3677722
+        },
+        {
+          "period": "2025-07",
+          "value": 4344930
+        },
+        {
+          "period": "2025-08",
+          "value": 3686704
+        },
+        {
+          "period": "2025-09",
+          "value": 4103303
+        },
+        {
+          "period": "2025-10",
+          "value": 4867856
+        },
+        {
+          "period": "2025-11",
+          "value": 4753621
+        },
+        {
+          "period": "2025-12",
+          "value": 4950797
+        },
+        {
+          "period": "2026-01",
+          "value": 4824366
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-6c084e76-cantidad_exitosa",
+      "title": "Transacciones exitosas PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "6c084e76-c485-433c-ac91-a87db953ae5e",
+      "resource_name": "PISEE - Cantidad de transacciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-01",
+          "value": 8856851
+        },
+        {
+          "period": "2018-02",
+          "value": 8373962
+        },
+        {
+          "period": "2018-03",
+          "value": 11890059
+        },
+        {
+          "period": "2018-04",
+          "value": 9614910
+        },
+        {
+          "period": "2018-05",
+          "value": 8940668
+        },
+        {
+          "period": "2018-06",
+          "value": 10682275
+        },
+        {
+          "period": "2018-07",
+          "value": 12848631
+        },
+        {
+          "period": "2018-08",
+          "value": 12128737
+        },
+        {
+          "period": "2018-09",
+          "value": 1603497
+        },
+        {
+          "period": "2018-10",
+          "value": 3216989
+        },
+        {
+          "period": "2018-11",
+          "value": 7512842
+        },
+        {
+          "period": "2018-12",
+          "value": 14969001
+        },
+        {
+          "period": "2019-01",
+          "value": 19231397
+        },
+        {
+          "period": "2019-02",
+          "value": 16061745
+        },
+        {
+          "period": "2019-03",
+          "value": 17637169
+        },
+        {
+          "period": "2019-04",
+          "value": 15578674
+        },
+        {
+          "period": "2019-05",
+          "value": 16782532
+        },
+        {
+          "period": "2019-06",
+          "value": 15621404
+        },
+        {
+          "period": "2019-07",
+          "value": 12497687
+        },
+        {
+          "period": "2019-08",
+          "value": 6550656
+        },
+        {
+          "period": "2019-09",
+          "value": 6833018
+        },
+        {
+          "period": "2019-10",
+          "value": 5050442
+        },
+        {
+          "period": "2019-11",
+          "value": 5958285
+        },
+        {
+          "period": "2019-12",
+          "value": 13066346
+        },
+        {
+          "period": "2020-01",
+          "value": 13040570
+        },
+        {
+          "period": "2020-02",
+          "value": 13151759
+        },
+        {
+          "period": "2020-03",
+          "value": 22525922
+        },
+        {
+          "period": "2020-04",
+          "value": 14223167
+        },
+        {
+          "period": "2020-05",
+          "value": 15045406
+        },
+        {
+          "period": "2020-06",
+          "value": 4363489
+        },
+        {
+          "period": "2020-07",
+          "value": 4890922
+        },
+        {
+          "period": "2020-08",
+          "value": 23715179
+        },
+        {
+          "period": "2020-09",
+          "value": 14874730
+        },
+        {
+          "period": "2020-10",
+          "value": 26309291
+        },
+        {
+          "period": "2020-11",
+          "value": 27610367
+        },
+        {
+          "period": "2020-12",
+          "value": 24182433
+        },
+        {
+          "period": "2021-01",
+          "value": 19947935
+        },
+        {
+          "period": "2021-02",
+          "value": 18689106
+        },
+        {
+          "period": "2021-03",
+          "value": 18924850
+        },
+        {
+          "period": "2021-04",
+          "value": 10399565
+        },
+        {
+          "period": "2021-05",
+          "value": 3864551
+        },
+        {
+          "period": "2021-06",
+          "value": 3910980
+        },
+        {
+          "period": "2021-07",
+          "value": 4600078
+        },
+        {
+          "period": "2021-08",
+          "value": 6628839
+        },
+        {
+          "period": "2021-09",
+          "value": 8070588
+        },
+        {
+          "period": "2021-10",
+          "value": 6192163
+        },
+        {
+          "period": "2021-11",
+          "value": 4894466
+        },
+        {
+          "period": "2021-12",
+          "value": 6650914
+        },
+        {
+          "period": "2022-01",
+          "value": 8766100
+        },
+        {
+          "period": "2022-02",
+          "value": 16514467
+        },
+        {
+          "period": "2022-03",
+          "value": 23413050
+        },
+        {
+          "period": "2022-04",
+          "value": 22418008
+        },
+        {
+          "period": "2022-05",
+          "value": 16129048
+        },
+        {
+          "period": "2022-06",
+          "value": 14125524
+        },
+        {
+          "period": "2022-07",
+          "value": 20873791
+        },
+        {
+          "period": "2022-08",
+          "value": 23670615
+        },
+        {
+          "period": "2022-09",
+          "value": 16341144
+        },
+        {
+          "period": "2022-10",
+          "value": 17369098
+        },
+        {
+          "period": "2022-11",
+          "value": 18555215
+        },
+        {
+          "period": "2022-12",
+          "value": 17676243
+        },
+        {
+          "period": "2023-01",
+          "value": 19424046
+        },
+        {
+          "period": "2023-02",
+          "value": 19295709
+        },
+        {
+          "period": "2023-03",
+          "value": 26356764
+        },
+        {
+          "period": "2023-04",
+          "value": 20765875
+        },
+        {
+          "period": "2023-05",
+          "value": 17227570
+        },
+        {
+          "period": "2023-06",
+          "value": 15751318
+        },
+        {
+          "period": "2023-07",
+          "value": 45499079
+        },
+        {
+          "period": "2023-08",
+          "value": 20956374
+        },
+        {
+          "period": "2023-09",
+          "value": 20765884
+        },
+        {
+          "period": "2023-10",
+          "value": 21268932
+        },
+        {
+          "period": "2023-11",
+          "value": 18211900
+        },
+        {
+          "period": "2023-12",
+          "value": 20066042
+        },
+        {
+          "period": "2024-01",
+          "value": 33800585
+        },
+        {
+          "period": "2024-02",
+          "value": 25338292
+        },
+        {
+          "period": "2024-03",
+          "value": 25871570
+        },
+        {
+          "period": "2024-04",
+          "value": 26036427
+        },
+        {
+          "period": "2024-05",
+          "value": 33681265
+        },
+        {
+          "period": "2024-06",
+          "value": 23262842
+        },
+        {
+          "period": "2024-07",
+          "value": 27380060
+        },
+        {
+          "period": "2024-08",
+          "value": 31956704
+        },
+        {
+          "period": "2024-09",
+          "value": 24622373
+        },
+        {
+          "period": "2024-10",
+          "value": 29326903
+        },
+        {
+          "period": "2024-11",
+          "value": 25502886
+        },
+        {
+          "period": "2024-12",
+          "value": 29228548
+        },
+        {
+          "period": "2025-01",
+          "value": 26891722
+        },
+        {
+          "period": "2025-02",
+          "value": 27873734
+        },
+        {
+          "period": "2025-03",
+          "value": 54824261
+        },
+        {
+          "period": "2025-04",
+          "value": 93327646
+        },
+        {
+          "period": "2025-05",
+          "value": 67715710
+        },
+        {
+          "period": "2025-06",
+          "value": 42764116
+        },
+        {
+          "period": "2025-07",
+          "value": 35347982
+        },
+        {
+          "period": "2025-08",
+          "value": 28215428
+        },
+        {
+          "period": "2025-09",
+          "value": 24654472
+        },
+        {
+          "period": "2025-10",
+          "value": 27366615
+        },
+        {
+          "period": "2025-11",
+          "value": 27504185
+        },
+        {
+          "period": "2025-12",
+          "value": 30542691
+        },
+        {
+          "period": "2026-01",
+          "value": 29013665
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-6c084e76-cantidad_fallida",
+      "title": "Transacciones fallidas PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "6c084e76-c485-433c-ac91-a87db953ae5e",
+      "resource_name": "PISEE - Cantidad de transacciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-01",
+          "value": 17041
+        },
+        {
+          "period": "2018-02",
+          "value": 40509
+        },
+        {
+          "period": "2018-03",
+          "value": 23078
+        },
+        {
+          "period": "2018-04",
+          "value": 55114
+        },
+        {
+          "period": "2018-05",
+          "value": 110243
+        },
+        {
+          "period": "2018-06",
+          "value": 20124
+        },
+        {
+          "period": "2018-07",
+          "value": 31588
+        },
+        {
+          "period": "2018-08",
+          "value": 29474
+        },
+        {
+          "period": "2018-09",
+          "value": 4565
+        },
+        {
+          "period": "2018-10",
+          "value": 8273
+        },
+        {
+          "period": "2018-11",
+          "value": 17954
+        },
+        {
+          "period": "2018-12",
+          "value": 16048
+        },
+        {
+          "period": "2019-01",
+          "value": 26334
+        },
+        {
+          "period": "2019-02",
+          "value": 21007
+        },
+        {
+          "period": "2019-03",
+          "value": 32039
+        },
+        {
+          "period": "2019-04",
+          "value": 74403
+        },
+        {
+          "period": "2019-05",
+          "value": 78309
+        },
+        {
+          "period": "2019-06",
+          "value": 36513
+        },
+        {
+          "period": "2019-07",
+          "value": 29605
+        },
+        {
+          "period": "2019-08",
+          "value": 60454
+        },
+        {
+          "period": "2019-09",
+          "value": 23005
+        },
+        {
+          "period": "2019-10",
+          "value": 18588
+        },
+        {
+          "period": "2019-11",
+          "value": 310947
+        },
+        {
+          "period": "2019-12",
+          "value": 12912
+        },
+        {
+          "period": "2020-01",
+          "value": 12723
+        },
+        {
+          "period": "2020-02",
+          "value": 17055
+        },
+        {
+          "period": "2020-03",
+          "value": 38050
+        },
+        {
+          "period": "2020-04",
+          "value": 51862
+        },
+        {
+          "period": "2020-05",
+          "value": 16536
+        },
+        {
+          "period": "2020-06",
+          "value": 20639
+        },
+        {
+          "period": "2020-07",
+          "value": 13987
+        },
+        {
+          "period": "2020-08",
+          "value": 6625
+        },
+        {
+          "period": "2020-09",
+          "value": 2919
+        },
+        {
+          "period": "2020-10",
+          "value": 11175
+        },
+        {
+          "period": "2020-11",
+          "value": 43827
+        },
+        {
+          "period": "2020-12",
+          "value": 45036
+        },
+        {
+          "period": "2021-01",
+          "value": 32472
+        },
+        {
+          "period": "2021-02",
+          "value": 26531
+        },
+        {
+          "period": "2021-03",
+          "value": 49441
+        },
+        {
+          "period": "2021-04",
+          "value": 49768
+        },
+        {
+          "period": "2021-05",
+          "value": 43368
+        },
+        {
+          "period": "2021-06",
+          "value": 23150
+        },
+        {
+          "period": "2021-07",
+          "value": 5337
+        },
+        {
+          "period": "2021-08",
+          "value": 5187
+        },
+        {
+          "period": "2021-09",
+          "value": 6302
+        },
+        {
+          "period": "2021-10",
+          "value": 122666
+        },
+        {
+          "period": "2021-11",
+          "value": 0
+        },
+        {
+          "period": "2021-12",
+          "value": 18040
+        },
+        {
+          "period": "2022-01",
+          "value": 7759
+        },
+        {
+          "period": "2022-02",
+          "value": 6591
+        },
+        {
+          "period": "2022-03",
+          "value": 15881
+        },
+        {
+          "period": "2022-04",
+          "value": 46531
+        },
+        {
+          "period": "2022-05",
+          "value": 43219
+        },
+        {
+          "period": "2022-06",
+          "value": 10295
+        },
+        {
+          "period": "2022-07",
+          "value": 22062
+        },
+        {
+          "period": "2022-08",
+          "value": 26331
+        },
+        {
+          "period": "2022-09",
+          "value": 12605
+        },
+        {
+          "period": "2022-10",
+          "value": 40372
+        },
+        {
+          "period": "2022-11",
+          "value": 67468
+        },
+        {
+          "period": "2022-12",
+          "value": 26216
+        },
+        {
+          "period": "2023-01",
+          "value": 58077
+        },
+        {
+          "period": "2023-02",
+          "value": 221374
+        },
+        {
+          "period": "2023-03",
+          "value": 925756
+        },
+        {
+          "period": "2023-04",
+          "value": 311655
+        },
+        {
+          "period": "2023-05",
+          "value": 120987
+        },
+        {
+          "period": "2023-06",
+          "value": 60967
+        },
+        {
+          "period": "2023-07",
+          "value": 57305
+        },
+        {
+          "period": "2023-08",
+          "value": 66961
+        },
+        {
+          "period": "2023-09",
+          "value": 37835
+        },
+        {
+          "period": "2023-10",
+          "value": 78116
+        },
+        {
+          "period": "2023-11",
+          "value": 29400
+        },
+        {
+          "period": "2023-12",
+          "value": 25524
+        },
+        {
+          "period": "2024-01",
+          "value": 177118
+        },
+        {
+          "period": "2024-02",
+          "value": 82734
+        },
+        {
+          "period": "2024-03",
+          "value": 94253
+        },
+        {
+          "period": "2024-04",
+          "value": 154604
+        },
+        {
+          "period": "2024-05",
+          "value": 169673
+        },
+        {
+          "period": "2024-06",
+          "value": 131104
+        },
+        {
+          "period": "2024-07",
+          "value": 331428
+        },
+        {
+          "period": "2024-08",
+          "value": 135739
+        },
+        {
+          "period": "2024-09",
+          "value": 258799
+        },
+        {
+          "period": "2024-10",
+          "value": 111814
+        },
+        {
+          "period": "2024-11",
+          "value": 165167
+        },
+        {
+          "period": "2024-12",
+          "value": 426983
+        },
+        {
+          "period": "2025-01",
+          "value": 49043
+        },
+        {
+          "period": "2025-02",
+          "value": 103613
+        },
+        {
+          "period": "2025-03",
+          "value": 206248
+        },
+        {
+          "period": "2025-04",
+          "value": 857782
+        },
+        {
+          "period": "2025-05",
+          "value": 97399
+        },
+        {
+          "period": "2025-06",
+          "value": 442791
+        },
+        {
+          "period": "2025-07",
+          "value": 219069
+        },
+        {
+          "period": "2025-08",
+          "value": 211481
+        },
+        {
+          "period": "2025-09",
+          "value": 460144
+        },
+        {
+          "period": "2025-10",
+          "value": 154660
+        },
+        {
+          "period": "2025-11",
+          "value": 401189
+        },
+        {
+          "period": "2025-12",
+          "value": 269950
+        },
+        {
+          "period": "2026-01",
+          "value": 150895
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-6c084e76-total",
+      "title": "Transacciones totales PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "6c084e76-c485-433c-ac91-a87db953ae5e",
+      "resource_name": "PISEE - Cantidad de transacciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-01",
+          "value": 8873892
+        },
+        {
+          "period": "2018-02",
+          "value": 8414471
+        },
+        {
+          "period": "2018-03",
+          "value": 11913137
+        },
+        {
+          "period": "2018-04",
+          "value": 9670024
+        },
+        {
+          "period": "2018-05",
+          "value": 9050911
+        },
+        {
+          "period": "2018-06",
+          "value": 10702399
+        },
+        {
+          "period": "2018-07",
+          "value": 12880219
+        },
+        {
+          "period": "2018-08",
+          "value": 12158211
+        },
+        {
+          "period": "2018-09",
+          "value": 1608062
+        },
+        {
+          "period": "2018-10",
+          "value": 3225262
+        },
+        {
+          "period": "2018-11",
+          "value": 7530796
+        },
+        {
+          "period": "2018-12",
+          "value": 14985049
+        },
+        {
+          "period": "2019-01",
+          "value": 19257731
+        },
+        {
+          "period": "2019-02",
+          "value": 16082752
+        },
+        {
+          "period": "2019-03",
+          "value": 17669208
+        },
+        {
+          "period": "2019-04",
+          "value": 15653077
+        },
+        {
+          "period": "2019-05",
+          "value": 16860841
+        },
+        {
+          "period": "2019-06",
+          "value": 15657917
+        },
+        {
+          "period": "2019-07",
+          "value": 12527292
+        },
+        {
+          "period": "2019-08",
+          "value": 6611110
+        },
+        {
+          "period": "2019-09",
+          "value": 6856023
+        },
+        {
+          "period": "2019-10",
+          "value": 5069030
+        },
+        {
+          "period": "2019-11",
+          "value": 6269232
+        },
+        {
+          "period": "2019-12",
+          "value": 13079258
+        },
+        {
+          "period": "2020-01",
+          "value": 13053293
+        },
+        {
+          "period": "2020-02",
+          "value": 13168814
+        },
+        {
+          "period": "2020-03",
+          "value": 22563972
+        },
+        {
+          "period": "2020-04",
+          "value": 14275029
+        },
+        {
+          "period": "2020-05",
+          "value": 15061942
+        },
+        {
+          "period": "2020-06",
+          "value": 4384128
+        },
+        {
+          "period": "2020-07",
+          "value": 4904909
+        },
+        {
+          "period": "2020-08",
+          "value": 23721804
+        },
+        {
+          "period": "2020-09",
+          "value": 14877649
+        },
+        {
+          "period": "2020-10",
+          "value": 26313941
+        },
+        {
+          "period": "2020-11",
+          "value": 27654194
+        },
+        {
+          "period": "2020-12",
+          "value": 24218948
+        },
+        {
+          "period": "2021-01",
+          "value": 19980407
+        },
+        {
+          "period": "2021-02",
+          "value": 18697348
+        },
+        {
+          "period": "2021-03",
+          "value": 18935548
+        },
+        {
+          "period": "2021-04",
+          "value": 10406871
+        },
+        {
+          "period": "2021-05",
+          "value": 3878659
+        },
+        {
+          "period": "2021-06",
+          "value": 3917013
+        },
+        {
+          "period": "2021-07",
+          "value": 4604359
+        },
+        {
+          "period": "2021-08",
+          "value": 6628851
+        },
+        {
+          "period": "2021-09",
+          "value": 8070592
+        },
+        {
+          "period": "2021-10",
+          "value": 6192190
+        },
+        {
+          "period": "2021-11",
+          "value": 4766130
+        },
+        {
+          "period": "2021-12",
+          "value": 6650929
+        },
+        {
+          "period": "2022-01",
+          "value": 8766130
+        },
+        {
+          "period": "2022-02",
+          "value": 16514479
+        },
+        {
+          "period": "2022-03",
+          "value": 23413089
+        },
+        {
+          "period": "2022-04",
+          "value": 22435236
+        },
+        {
+          "period": "2022-05",
+          "value": 16129087
+        },
+        {
+          "period": "2022-06",
+          "value": 14125556
+        },
+        {
+          "period": "2022-07",
+          "value": 20873795
+        },
+        {
+          "period": "2022-08",
+          "value": 23677370
+        },
+        {
+          "period": "2022-09",
+          "value": 16341217
+        },
+        {
+          "period": "2022-10",
+          "value": 17369129
+        },
+        {
+          "period": "2022-11",
+          "value": 18562274
+        },
+        {
+          "period": "2022-12",
+          "value": 17676269
+        },
+        {
+          "period": "2023-01",
+          "value": 19471673
+        },
+        {
+          "period": "2023-02",
+          "value": 19501903
+        },
+        {
+          "period": "2023-03",
+          "value": 27221601
+        },
+        {
+          "period": "2023-04",
+          "value": 21011017
+        },
+        {
+          "period": "2023-05",
+          "value": 17313856
+        },
+        {
+          "period": "2023-06",
+          "value": 15800195
+        },
+        {
+          "period": "2023-07",
+          "value": 45536110
+        },
+        {
+          "period": "2023-08",
+          "value": 20990046
+        },
+        {
+          "period": "2023-09",
+          "value": 20803719
+        },
+        {
+          "period": "2023-10",
+          "value": 21347048
+        },
+        {
+          "period": "2023-11",
+          "value": 18241300
+        },
+        {
+          "period": "2023-12",
+          "value": 20091566
+        },
+        {
+          "period": "2024-01",
+          "value": 33977703
+        },
+        {
+          "period": "2024-02",
+          "value": 25421026
+        },
+        {
+          "period": "2024-03",
+          "value": 25965823
+        },
+        {
+          "period": "2024-04",
+          "value": 26191031
+        },
+        {
+          "period": "2024-05",
+          "value": 33850938
+        },
+        {
+          "period": "2024-06",
+          "value": 23393946
+        },
+        {
+          "period": "2024-07",
+          "value": 27711488
+        },
+        {
+          "period": "2024-08",
+          "value": 32092443
+        },
+        {
+          "period": "2024-09",
+          "value": 24881172
+        },
+        {
+          "period": "2024-10",
+          "value": 29438717
+        },
+        {
+          "period": "2024-11",
+          "value": 25668053
+        },
+        {
+          "period": "2024-12",
+          "value": 29655531
+        },
+        {
+          "period": "2025-01",
+          "value": 26940765
+        },
+        {
+          "period": "2025-02",
+          "value": 27977347
+        },
+        {
+          "period": "2025-03",
+          "value": 55030509
+        },
+        {
+          "period": "2025-04",
+          "value": 94185428
+        },
+        {
+          "period": "2025-05",
+          "value": 67813109
+        },
+        {
+          "period": "2025-06",
+          "value": 43206907
+        },
+        {
+          "period": "2025-07",
+          "value": 35567051
+        },
+        {
+          "period": "2025-08",
+          "value": 28426909
+        },
+        {
+          "period": "2025-09",
+          "value": 25114616
+        },
+        {
+          "period": "2025-10",
+          "value": 27521275
+        },
+        {
+          "period": "2025-11",
+          "value": 27905374
+        },
+        {
+          "period": "2025-12",
+          "value": 30812641
+        },
+        {
+          "period": "2026-01",
+          "value": 29164560
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-53d31e52-cantidad_iniciado",
+      "title": "Trámites iniciados en SIMPLE",
+      "unit": "trámites",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "53d31e52-36f5-4eec-b549-93703ebe6637",
+      "resource_name": "SIMPLE - Cantidad de Transacciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-11",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-11",
+          "value": 4
+        },
+        {
+          "period": "2018-12",
+          "value": 7
+        },
+        {
+          "period": "2019-01",
+          "value": 101
+        },
+        {
+          "period": "2019-02",
+          "value": 93
+        },
+        {
+          "period": "2019-03",
+          "value": 93
+        },
+        {
+          "period": "2019-04",
+          "value": 117
+        },
+        {
+          "period": "2019-05",
+          "value": 491
+        },
+        {
+          "period": "2019-06",
+          "value": 481
+        },
+        {
+          "period": "2019-07",
+          "value": 454
+        },
+        {
+          "period": "2019-08",
+          "value": 484
+        },
+        {
+          "period": "2019-09",
+          "value": 456
+        },
+        {
+          "period": "2019-10",
+          "value": 944
+        },
+        {
+          "period": "2019-11",
+          "value": 1414
+        },
+        {
+          "period": "2019-12",
+          "value": 2787
+        },
+        {
+          "period": "2020-01",
+          "value": 3874
+        },
+        {
+          "period": "2020-02",
+          "value": 6645
+        },
+        {
+          "period": "2020-03",
+          "value": 13654
+        },
+        {
+          "period": "2020-04",
+          "value": 21412
+        },
+        {
+          "period": "2020-05",
+          "value": 32647
+        },
+        {
+          "period": "2020-06",
+          "value": 36902
+        },
+        {
+          "period": "2020-07",
+          "value": 69521
+        },
+        {
+          "period": "2020-08",
+          "value": 77176
+        },
+        {
+          "period": "2020-09",
+          "value": 913142
+        },
+        {
+          "period": "2020-10",
+          "value": 731207
+        },
+        {
+          "period": "2020-11",
+          "value": 503260
+        },
+        {
+          "period": "2020-12",
+          "value": 342335
+        },
+        {
+          "period": "2021-01",
+          "value": 611870
+        },
+        {
+          "period": "2021-02",
+          "value": 288181
+        },
+        {
+          "period": "2021-03",
+          "value": 385518
+        },
+        {
+          "period": "2021-04",
+          "value": 721048
+        },
+        {
+          "period": "2021-05",
+          "value": 497482
+        },
+        {
+          "period": "2021-06",
+          "value": 690953
+        },
+        {
+          "period": "2021-07",
+          "value": 721233
+        },
+        {
+          "period": "2021-08",
+          "value": 730044
+        },
+        {
+          "period": "2021-09",
+          "value": 603797
+        },
+        {
+          "period": "2021-10",
+          "value": 478781
+        },
+        {
+          "period": "2021-11",
+          "value": 519997
+        },
+        {
+          "period": "2021-12",
+          "value": 550012
+        },
+        {
+          "period": "2022-01",
+          "value": 640601
+        },
+        {
+          "period": "2022-02",
+          "value": 670969
+        },
+        {
+          "period": "2022-03",
+          "value": 666676
+        },
+        {
+          "period": "2022-04",
+          "value": 538158
+        },
+        {
+          "period": "2022-05",
+          "value": 660903
+        },
+        {
+          "period": "2022-06",
+          "value": 424576
+        },
+        {
+          "period": "2022-07",
+          "value": 342185
+        },
+        {
+          "period": "2022-08",
+          "value": 332855
+        },
+        {
+          "period": "2022-09",
+          "value": 291993
+        },
+        {
+          "period": "2022-10",
+          "value": 461105
+        },
+        {
+          "period": "2022-11",
+          "value": 390994
+        },
+        {
+          "period": "2022-12",
+          "value": 273566
+        },
+        {
+          "period": "2023-01",
+          "value": 324887
+        },
+        {
+          "period": "2023-02",
+          "value": 352076
+        },
+        {
+          "period": "2023-03",
+          "value": 405522
+        },
+        {
+          "period": "2023-04",
+          "value": 379229
+        },
+        {
+          "period": "2023-05",
+          "value": 331040
+        },
+        {
+          "period": "2023-06",
+          "value": 646922
+        },
+        {
+          "period": "2023-07",
+          "value": 229737
+        },
+        {
+          "period": "2023-08",
+          "value": 228585
+        },
+        {
+          "period": "2023-09",
+          "value": 205284
+        },
+        {
+          "period": "2023-10",
+          "value": 274110
+        },
+        {
+          "period": "2023-11",
+          "value": 304662
+        },
+        {
+          "period": "2023-12",
+          "value": 338537
+        },
+        {
+          "period": "2024-01",
+          "value": 380034
+        },
+        {
+          "period": "2024-02",
+          "value": 402605
+        },
+        {
+          "period": "2024-03",
+          "value": 469019
+        },
+        {
+          "period": "2024-04",
+          "value": 399210
+        },
+        {
+          "period": "2024-05",
+          "value": 375886
+        },
+        {
+          "period": "2024-06",
+          "value": 374888
+        },
+        {
+          "period": "2024-07",
+          "value": 445747
+        },
+        {
+          "period": "2024-08",
+          "value": 440941
+        },
+        {
+          "period": "2024-09",
+          "value": 325912
+        },
+        {
+          "period": "2024-10",
+          "value": 361326
+        },
+        {
+          "period": "2024-11",
+          "value": 363485
+        },
+        {
+          "period": "2024-12",
+          "value": 349141
+        },
+        {
+          "period": "2025-01",
+          "value": 831279
+        },
+        {
+          "period": "2025-02",
+          "value": 371592
+        },
+        {
+          "period": "2025-03",
+          "value": 420986
+        },
+        {
+          "period": "2025-04",
+          "value": 365665
+        },
+        {
+          "period": "2025-05",
+          "value": 439138
+        },
+        {
+          "period": "2025-06",
+          "value": 288598
+        },
+        {
+          "period": "2025-07",
+          "value": 331890
+        },
+        {
+          "period": "2025-08",
+          "value": 358502
+        },
+        {
+          "period": "2025-09",
+          "value": 282196
+        },
+        {
+          "period": "2025-10",
+          "value": 349224
+        },
+        {
+          "period": "2025-11",
+          "value": 344326
+        },
+        {
+          "period": "2025-12",
+          "value": 295021
+        },
+        {
+          "period": "2026-01",
+          "value": 376799
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
+    },
+    {
+      "id": "sgd-53d31e52-cantidad_finalizado",
+      "title": "Trámites finalizados en SIMPLE",
+      "unit": "trámites",
+      "frequency": "mensual",
+      "territorial_level": "país",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_page": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "source_resource_id": "53d31e52-36f5-4eec-b549-93703ebe6637",
+      "resource_name": "SIMPLE - Cantidad de Transacciones",
+      "license": "Creative Commons Attribution",
+      "package_modified": "2026-11-01T08:31:49.402521",
+      "period_start": "2018-11",
+      "period_end": "2026-01",
+      "observations": [
+        {
+          "period": "2018-11",
+          "value": 0
+        },
+        {
+          "period": "2018-12",
+          "value": 0
+        },
+        {
+          "period": "2019-01",
+          "value": 57
+        },
+        {
+          "period": "2019-02",
+          "value": 81
+        },
+        {
+          "period": "2019-03",
+          "value": 86
+        },
+        {
+          "period": "2019-04",
+          "value": 88
+        },
+        {
+          "period": "2019-05",
+          "value": 98
+        },
+        {
+          "period": "2019-06",
+          "value": 137
+        },
+        {
+          "period": "2019-07",
+          "value": 135
+        },
+        {
+          "period": "2019-08",
+          "value": 176
+        },
+        {
+          "period": "2019-09",
+          "value": 208
+        },
+        {
+          "period": "2019-10",
+          "value": 212
+        },
+        {
+          "period": "2019-11",
+          "value": 346
+        },
+        {
+          "period": "2019-12",
+          "value": 695
+        },
+        {
+          "period": "2020-01",
+          "value": 1519
+        },
+        {
+          "period": "2020-02",
+          "value": 3302
+        },
+        {
+          "period": "2020-03",
+          "value": 7083
+        },
+        {
+          "period": "2020-04",
+          "value": 11043
+        },
+        {
+          "period": "2020-05",
+          "value": 17534
+        },
+        {
+          "period": "2020-06",
+          "value": 22052
+        },
+        {
+          "period": "2020-07",
+          "value": 52419
+        },
+        {
+          "period": "2020-08",
+          "value": 59554
+        },
+        {
+          "period": "2020-09",
+          "value": 254381
+        },
+        {
+          "period": "2020-10",
+          "value": 258882
+        },
+        {
+          "period": "2020-11",
+          "value": 276204
+        },
+        {
+          "period": "2020-12",
+          "value": 218421
+        },
+        {
+          "period": "2021-01",
+          "value": 399370
+        },
+        {
+          "period": "2021-02",
+          "value": 197163
+        },
+        {
+          "period": "2021-03",
+          "value": 223697
+        },
+        {
+          "period": "2021-04",
+          "value": 420307
+        },
+        {
+          "period": "2021-05",
+          "value": 357553
+        },
+        {
+          "period": "2021-06",
+          "value": 539250
+        },
+        {
+          "period": "2021-07",
+          "value": 563924
+        },
+        {
+          "period": "2021-08",
+          "value": 594411
+        },
+        {
+          "period": "2021-09",
+          "value": 475008
+        },
+        {
+          "period": "2021-10",
+          "value": 322258
+        },
+        {
+          "period": "2021-11",
+          "value": 373461
+        },
+        {
+          "period": "2021-12",
+          "value": 390675
+        },
+        {
+          "period": "2022-01",
+          "value": 448866
+        },
+        {
+          "period": "2022-02",
+          "value": 475725
+        },
+        {
+          "period": "2022-03",
+          "value": 463699
+        },
+        {
+          "period": "2022-04",
+          "value": 378703
+        },
+        {
+          "period": "2022-05",
+          "value": 473468
+        },
+        {
+          "period": "2022-06",
+          "value": 305466
+        },
+        {
+          "period": "2022-07",
+          "value": 222694
+        },
+        {
+          "period": "2022-08",
+          "value": 216416
+        },
+        {
+          "period": "2022-09",
+          "value": 180875
+        },
+        {
+          "period": "2022-10",
+          "value": 274175
+        },
+        {
+          "period": "2022-11",
+          "value": 241370
+        },
+        {
+          "period": "2022-12",
+          "value": 173078
+        },
+        {
+          "period": "2023-01",
+          "value": 199552
+        },
+        {
+          "period": "2023-02",
+          "value": 234756
+        },
+        {
+          "period": "2023-03",
+          "value": 261101
+        },
+        {
+          "period": "2023-04",
+          "value": 239763
+        },
+        {
+          "period": "2023-05",
+          "value": 214396
+        },
+        {
+          "period": "2023-06",
+          "value": 384159
+        },
+        {
+          "period": "2023-07",
+          "value": 139725
+        },
+        {
+          "period": "2023-08",
+          "value": 138118
+        },
+        {
+          "period": "2023-09",
+          "value": 123574
+        },
+        {
+          "period": "2023-10",
+          "value": 173047
+        },
+        {
+          "period": "2023-11",
+          "value": 169460
+        },
+        {
+          "period": "2023-12",
+          "value": 224202
+        },
+        {
+          "period": "2024-01",
+          "value": 266205
+        },
+        {
+          "period": "2024-02",
+          "value": 293796
+        },
+        {
+          "period": "2024-03",
+          "value": 335333
+        },
+        {
+          "period": "2024-04",
+          "value": 301123
+        },
+        {
+          "period": "2024-05",
+          "value": 285293
+        },
+        {
+          "period": "2024-06",
+          "value": 288996
+        },
+        {
+          "period": "2024-07",
+          "value": 343116
+        },
+        {
+          "period": "2024-08",
+          "value": 329647
+        },
+        {
+          "period": "2024-09",
+          "value": 237546
+        },
+        {
+          "period": "2024-10",
+          "value": 257105
+        },
+        {
+          "period": "2024-11",
+          "value": 257806
+        },
+        {
+          "period": "2024-12",
+          "value": 265022
+        },
+        {
+          "period": "2025-01",
+          "value": 634244
+        },
+        {
+          "period": "2025-02",
+          "value": 289278
+        },
+        {
+          "period": "2025-03",
+          "value": 314825
+        },
+        {
+          "period": "2025-04",
+          "value": 287683
+        },
+        {
+          "period": "2025-05",
+          "value": 364467
+        },
+        {
+          "period": "2025-06",
+          "value": 223569
+        },
+        {
+          "period": "2025-07",
+          "value": 250024
+        },
+        {
+          "period": "2025-08",
+          "value": 241318
+        },
+        {
+          "period": "2025-09",
+          "value": 195192
+        },
+        {
+          "period": "2025-10",
+          "value": 252079
+        },
+        {
+          "period": "2025-11",
+          "value": 247653
+        },
+        {
+          "period": "2025-12",
+          "value": 221289
+        },
+        {
+          "period": "2026-01",
+          "value": 282574
+        }
+      ],
+      "note": "Último período informado por el conjunto: 2026-01.",
+      "captured_at": "2026-11-29T00:50:28-03:00"
     },
     {
       "id": "subtel-portability-total",

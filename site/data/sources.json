@@ -202,5 +202,15 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "gobierno-digital-products",
+    "name": "Secretaría de Gobierno Digital · estadísticas de productos",
+    "url": "https://datos.gob.cl/api/3/action/package_show",
+    "frequency_hours": 24,
+    "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

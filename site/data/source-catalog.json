@@ -1,5 +1,5 @@
 {
-  "captured_design_date": "2026-11-28",
+  "captured_design_date": "2026-11-29",
   "items": [
     {
       "id": "camara",
@@ -148,19 +148,19 @@
     {
       "id": "sgd",
       "category": "Regulatorio/Estadístico",
-      "name": "Secretaría de Gobierno Digital · conjuntos CKAN",
-      "url": "https://datos.gob.cl/organization/division-de-gobierno-digital",
-      "detail": "Recursos oficiales de trámites digitales, identidad e interoperabilidad. CKAN contiene transacciones ClaveÚnica y otros conjuntos de la Secretaría.",
-      "format": "CKAN JSON API, CSV, XLSX según ficha",
-      "cadence": "Diaria para metadata; recursos según calendario de cada dataset",
-      "historical": "Historia y periodo distintos por conjunto",
-      "granularity": "Dataset, recurso, métrica, fecha y unidad declaradas",
-      "method": "Buscar CKAN por organización/tema; leer package_show/metadata_modified; bajar recurso solo si cambió su hash.",
-      "access": "CKAN de lectura accesible en prueba. Licencia propia por dataset.",
-      "restrictions": "No tomar la actualización de catálogo por la actualización de observaciones. Validar contrato y periodo.",
-      "priority": "A · CKAN API y dataset CSV comprobados",
-      "verification": "API package_show de ClaveÚnica y recursos CSV/metadata consultados.",
-      "checked": "2026-11-28",
+      "name": "Secretaría de Gobierno Digital · estadísticas de productos",
+      "url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "detail": "Conjunto CKAN oficial con series mensuales de ClaveÚnica, DocDigital, FirmaGob, PISEE y SIMPLE. Sus recursos están disponibles mediante datastore_search.",
+      "format": "CKAN JSON API, datastore JSON",
+      "cadence": "Revisión diaria de metadatos y recursos seguidos",
+      "historical": "Series mensuales desde 2017, según cada producto",
+      "granularity": "Producto, métrica mensual, periodo y unidad",
+      "method": "Validar paquete y organismo; consultar siete recursos mediante sus identificadores oficiales y conservar el periodo observado de cada indicador.",
+      "access": "package_show y datastore_search respondieron HTTP 200 sin autenticación.",
+      "restrictions": "Licencia del paquete: Creative Commons Attribution. La metadata fue modificada el 01/11/2026, pero las series verificadas llegan hasta 01/2026; mostrar la fecha de observación.",
+      "priority": "A · API oficial y recursos estructurados comprobados",
+      "verification": "Se recuperaron siete recursos oficiales y diez métricas; las últimas observaciones consultadas corresponden a enero de 2026.",
+      "checked": "2026-11-29",
       "automation_class": "A"
     },
     {
