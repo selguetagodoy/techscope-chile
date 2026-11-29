@@ -1,5 +1,26 @@
 [
   {
+    "report_id": "20261129-1946-daily",
+    "kind": "daily",
+    "title": "Reporte diario",
+    "generated_at": "2026-11-29T22:46:13Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-11-29T22:31:20Z",
+    "period_end": "2026-11-29T22:46:13Z",
+    "coverage": "correcta · conectores activos dentro de sus frecuencias",
+    "coverage_errors": [],
+    "record_ids": [],
+    "regulatory_item_ids": [],
+    "record_item_count": 0,
+    "regulatory_item_count": 0,
+    "item_count": 0,
+    "markdown_url": "reportes/2026/11/20261129-1946-daily.md",
+    "text_url": "reportes/2026/11/20261129-1946-daily.txt",
+    "html_url": "reportes/2026/11/20261129-1946-daily.html",
+    "csv_url": "reportes/2026/11/20261129-1946-daily.csv",
+    "pdf_url": "reportes/2026/11/20261129-1946-daily.pdf"
+  },
+  {
     "report_id": "20261129-1931-daily",
     "kind": "daily",
     "title": "Reporte diario",
