@@ -242,5 +242,35 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "press-special-dpl",
+    "name": "DPL News",
+    "url": "https://dplnews.com/feed/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-special-telesemana",
+    "name": "TeleSemana",
+    "url": "https://www.telesemana.com/feed/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-general-chocale",
+    "name": "Chocale",
+    "url": "https://chocale.cl/feed/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]
