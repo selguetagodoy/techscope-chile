@@ -51,8 +51,8 @@
   },
   {
     "id": "anci-news",
-    "name": "Agencia Nacional de Ciberseguridad · noticias",
-    "url": "https://anci.gob.cl/api/v1/news/",
+    "name": "Agencia Nacional de Ciberseguridad · noticias institucionales (RSS)",
+    "url": "https://anci.gob.cl/rss/noticias",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,
@@ -325,8 +325,8 @@
   },
   {
     "id": "csirt-alerts",
-    "name": "CSIRT Nacional · metadatos de alertas públicas",
-    "url": "https://anci.gob.cl/api/v1/alerts/",
+    "name": "CSIRT Nacional · alertas públicas (RSS)",
+    "url": "https://csirt.gob.cl/rss/alertas",
     "frequency_hours": 6,
     "priority": "A",
     "enabled": true,
