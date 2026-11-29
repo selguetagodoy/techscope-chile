@@ -2261,6 +2261,20 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
+    "title": "Falsa factura de la Universidad del Mar - Campaña Fraudulenta",
+    "url": "http://csirt.gob.cl/alertas/acf26-01238/",
+    "content_hash": "60e1afecf412b47be1518a090910175193e3dfd1ef7f03364853121c380ea2a8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01239/",
+    "title": "Sitio fraudulento de apuestas online - Campaña Fraudulenta",
+    "url": "http://csirt.gob.cl/alertas/acf26-01239/",
+    "content_hash": "3735212bb9426c4bbe1b3a585ef3600b207f4447f1584b7a998d4b2052f79c8c",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
     "title": "27/11/2026 TDLC dicta resolución sobre Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772 El 26 de noviembre de 2026, el Tribunal de Defensa de la Libre Competencia dictó la resolución N° 94/2026 en autos Rol NC N° 543-25 caratulados “Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772”. Metro Emisora de Medios de Pago S.A. […]",
     "url": "https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
@@ -2296,6 +2310,20 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01237/",
+    "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+    "url": "http://csirt.gob.cl/alertas/acf26-01237/",
+    "content_hash": "88ea1e5bd65f78503b7aa26032f08b9783ac3c1a62d8687c8426f35fe732ff36",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00754/",
+    "title": "\"Fail2Install\" (Drupal) - Vulnerabilidad Crítica",
+    "url": "http://csirt.gob.cl/alertas/avc26-00754/",
+    "content_hash": "71215b042d19101ef478585b09e8ca3a94260cbd8ba2162cb9e78f3dea7d2f30",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
     "title": "25/11/2026 TDLC fija fecha de audiencia en causa AE N°42-26 “Acuerdo extrajudicial entre Fiscalía Nacional Económica e I-MED S.A.” para el 1° de diciembre de 2026 En los autos Rol AE N° 42-26, caratulados “Acuerdo extrajudicial entre Fiscalía Nacional Económica e I-MED S.A.”, el Tribunal de Defensa de la Libre Competencia, con fecha 25 de noviembre de 2026, fijó fecha para la audiencia señalada en el artículo 39 letra ñ) del Decreto Ley N° 211 para el 1° de diciembre de […]",
     "url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -2317,6 +2345,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00753/",
+    "title": "VMware - Vulnerabilidad Crítica",
+    "url": "http://csirt.gob.cl/alertas/avc26-00753/",
+    "content_hash": "fe22d8190d52aa18acb244a606de3f397f4120a442a64ab1dceb3fbd9a82e2a8",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106619",
     "title": "FNE realizará este jueves Día de la Competencia sobre los 10 años de los Estudios de Mercado",
     "url": "https://www.fne.gob.cl/fne-realizara-este-jueves-dia-de-la-competencia-sobre-los-10-anos-de-los-estudios-de-mercado/",
@@ -2324,10 +2359,38 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
+    "title": "Microsoft Entra Connect Health - Filtración de Datos",
+    "url": "http://csirt.gob.cl/alertas/afd26-00002/",
+    "content_hash": "1aa90f9d8a9faf9906bf9f8ca3f0d2c6011389423b17d137439b332be3e202d9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "bcn-open-data:21855-2026-11-23",
     "title": "MODIFICA LA LEY N° 21.719, QUE REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES, EN EL SENTIDO QUE INDICA",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "content_hash": "93829a6e30fdb04d076c22446af36b943d17b91eb67c20e6fe0cd17f0f9d0bd4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "title": "Comienza consulta pública sobre MFA",
+    "url": "http://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "content_hash": "a55d1ac640c12d9f21254f9d6480be5b738dc0527f8696111c77f408d6afd90e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+    "title": "Recomendaciones ANCI ante el uso de herramientas de IA en ciberataques",
+    "url": "http://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+    "content_hash": "ae905aaba8235f5510b8b3c263fc7eabfe3e2ccadf926191da881a3299180daa",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00752/",
+    "title": "\"nginx2root\" (F5 NGINX) - Vulnerabilidad Crítica",
+    "url": "http://csirt.gob.cl/alertas/avc26-00752/",
+    "content_hash": "1ad59410243eca9ae5de20437ade079145b183d8e17e97e8fff0eb6f7a4b0e77",
     "reason": "editorial_review_required"
   },
   {
@@ -2349,6 +2412,13 @@
     "title": "CPLT advierte sobre la importancia de la transparencia en el uso de la inteligencia artificial y los algoritmos en el Estado",
     "url": "https://www.consejotransparencia.cl/cplt-advierte-sobre-la-importancia-de-la-transparencia-en-el-uso-de-la-inteligencia-artificial-y-los-algoritmos-en-el-estado/",
     "content_hash": "cba5d619f5167c9c1d66cb7b9dad1db98e8d907b7f484857a3e7ff547d1c42a5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00751/",
+    "title": "Oracle Java - Vulnerabilidad Crítica",
+    "url": "http://csirt.gob.cl/alertas/avc26-00751/",
+    "content_hash": "767c531280735f18115c3e4659a92206aa56fc7661edb3a45b9ed71249bf6b46",
     "reason": "editorial_review_required"
   },
   {
@@ -2415,6 +2485,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01236/",
+    "title": "Ariat - Campaña Fraudulenta",
+    "url": "http://csirt.gob.cl/alertas/acf26-01236/",
+    "content_hash": "02ba0149edc78f20b5e1ba16207631dc80c68e7100c35d1e02572ae7ab8aa58e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
     "title": "Resolución Exenta SII N° 156 del 13 de Noviembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
@@ -2464,10 +2541,24 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00740/",
+    "title": "PHP - Vulnerabilidad Crítica",
+    "url": "http://csirt.gob.cl/alertas/avc26-00740/",
+    "content_hash": "bd91ffbd70012fbe9f9c050ed34ea9534a98da890dbf92f1078a0cd18fb6e60f",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
     "title": "Resolución Exenta SII N° 142 del 20 de Octubre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
     "content_hash": "11a6cb8339e036d65ccd81d7155d3f7f9aadbf4e0888fbea2057f97fc6455284",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+    "title": "Conexiones más seguras dentro del Estado: RCSE incorpora ASPA",
+    "url": "http://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+    "content_hash": "2864a17998af2f969f37c32dcff9419f8090298fbb32f960c0da97cf851e85bd",
     "reason": "editorial_review_required"
   },
   {

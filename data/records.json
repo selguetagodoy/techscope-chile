@@ -10915,6 +10915,50 @@
     "content_hash": "5161f823ddba1a776497a5a64b9b61111e3cfea7eed7a2296fc9f67addd63b67"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/acf26-01238/",
+    "record_type": "alerta",
+    "title": "Falsa factura de la Universidad del Mar - Campaña Fraudulenta",
+    "summary": "]>",
+    "published_at": "2026-11-27T14:35:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/acf26-01238/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "60e1afecf412b47be1518a090910175193e3dfd1ef7f03364853121c380ea2a8"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01239/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/acf26-01239/",
+    "record_type": "alerta",
+    "title": "Sitio fraudulento de apuestas online - Campaña Fraudulenta",
+    "summary": "]>",
+    "published_at": "2026-11-27T14:07:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/acf26-01239/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "3735212bb9426c4bbe1b3a585ef3600b207f4447f1584b7a998d4b2052f79c8c"
+  },
+  {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
     "source_id": "tdlc-news",
     "external_id": "https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
@@ -11112,6 +11156,28 @@
     "content_hash": "f502c27edf65033b46f656ab0d76789ee0fbd9d9bf64ef82ef168c44191d8cb0"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01237/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/acf26-01237/",
+    "record_type": "alerta",
+    "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+    "summary": "]>",
+    "published_at": "2026-11-26T12:07:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/acf26-01237/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "88ea1e5bd65f78503b7aa26032f08b9783ac3c1a62d8687c8426f35fe732ff36"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
     "source_id": "fne-rss",
     "external_id": "https://www.fne.gob.cl/?p=106644",
@@ -11130,6 +11196,28 @@
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
     "content_hash": "9e1e6477ef7d02bba048e9d0b135783bb9d1fdec7182cc0db1c0b1dd2aa1d4a5"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00754/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/avc26-00754/",
+    "record_type": "alerta",
+    "title": "\"Fail2Install\" (Drupal) - Vulnerabilidad Crítica",
+    "summary": "]>",
+    "published_at": "2026-11-25T14:15:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/avc26-00754/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "71215b042d19101ef478585b09e8ca3a94260cbd8ba2162cb9e78f3dea7d2f30"
   },
   {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -11233,6 +11321,28 @@
     "content_hash": "732b136d029ca75ac681a48312bdc3d42ca53d242f6b8fbe0c3bdb4fe60017f2"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00753/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/avc26-00753/",
+    "record_type": "alerta",
+    "title": "VMware - Vulnerabilidad Crítica",
+    "summary": "]>",
+    "published_at": "2026-11-24T15:33:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/avc26-00753/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "fe22d8190d52aa18acb244a606de3f397f4120a442a64ab1dceb3fbd9a82e2a8"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106619",
     "source_id": "fne-rss",
     "external_id": "https://www.fne.gob.cl/?p=106619",
@@ -11251,6 +11361,28 @@
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
     "content_hash": "7a0c720533bd4c2c4aac4fd58f1f4c91297be1fe794c82f411aef51e2a5b2226"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/afd26-00002/",
+    "record_type": "alerta",
+    "title": "Microsoft Entra Connect Health - Filtración de Datos",
+    "summary": "]>",
+    "published_at": "2026-11-23T15:25:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/afd26-00002/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "1aa90f9d8a9faf9906bf9f8ca3f0d2c6011389423b17d137439b332be3e202d9"
   },
   {
     "id": "diario-oficial:CVE-2907953",
@@ -11362,6 +11494,46 @@
     "content_hash": "cd5007c2294f9e050f368a9d312819da0d286033e947dc1b1eb2bf845a615a8c"
   },
   {
+    "id": "anci-news:http://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "record_type": "noticia",
+    "title": "Comienza consulta pública sobre MFA",
+    "summary": "]>",
+    "published_at": "2026-11-19T19:33:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "a55d1ac640c12d9f21254f9d6480be5b738dc0527f8696111c77f408d6afd90e"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+    "record_type": "noticia",
+    "title": "Recomendaciones ANCI ante el uso de herramientas de IA en ciberataques",
+    "summary": "]>",
+    "published_at": "2026-11-19T15:30:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "ae905aaba8235f5510b8b3c263fc7eabfe3e2ccadf926191da881a3299180daa"
+  },
+  {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49889",
     "source_id": "subtel-rss",
     "external_id": "https://www.subtel.gob.cl/?p=49889",
@@ -11384,6 +11556,28 @@
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
     "content_hash": "8879dbe612f539b63d8485576cc747f88dd771cda31f5a5d61ef45b6474e4922"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00752/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/avc26-00752/",
+    "record_type": "alerta",
+    "title": "\"nginx2root\" (F5 NGINX) - Vulnerabilidad Crítica",
+    "summary": "]>",
+    "published_at": "2026-11-19T12:44:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/avc26-00752/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "1ad59410243eca9ae5de20437ade079145b183d8e17e97e8fff0eb6f7a4b0e77"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
@@ -11453,6 +11647,28 @@
     "last_change_at": "2026-11-29T14:33:11Z",
     "last_seen_at": "2026-11-29T14:33:11Z",
     "content_hash": "cba5d619f5167c9c1d66cb7b9dad1db98e8d907b7f484857a3e7ff547d1c42a5"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00751/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/avc26-00751/",
+    "record_type": "alerta",
+    "title": "Oracle Java - Vulnerabilidad Crítica",
+    "summary": "]>",
+    "published_at": "2026-11-18T12:13:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/avc26-00751/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "767c531280735f18115c3e4659a92206aa56fc7661edb3a45b9ed71249bf6b46"
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=47577",
@@ -11670,6 +11886,52 @@
     "content_hash": "5e0f145f1e7e5c841e7ec281d5c3c7fa411fcf5ea533b74c411cca72b47f15ea"
   },
   {
+    "id": "anci-news:http://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
+    "record_type": "noticia",
+    "title": "ANCI realiza en Coquimbo el Séptimo Taller de Fortalecimiento de Capacidades Regulatorias en Ciberseguridad",
+    "summary": "]>",
+    "published_at": "2026-11-13T17:48:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "b7ff0a70c1f93b4175428427fe8d97efe6c75a81acfadcda606230fc601f9ea7"
+  },
+  {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01236/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/acf26-01236/",
+    "record_type": "alerta",
+    "title": "Ariat - Campaña Fraudulenta",
+    "summary": "]>",
+    "published_at": "2026-11-13T13:49:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/acf26-01236/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "02ba0149edc78f20b5e1ba16207631dc80c68e7100c35d1e02572ae7ab8aa58e"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
     "source_id": "sii-resoluciones",
     "external_id": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
@@ -11833,6 +12095,30 @@
     "content_hash": "9830d2362d90b06d87ceb07f36532d255e27a9f23780523e8bcc28b6eba742b4"
   },
   {
+    "id": "anci-news:http://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
+    "record_type": "noticia",
+    "title": "Contraloría y ANCI firman convenio para fortalecer la ciberseguridad en el sector público",
+    "summary": "]>",
+    "published_at": "2026-11-06T13:54:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "e39c800f1e258a7bfbf6c42617a5eefa7f6e7fc38bcd62aa3f6f6ccf585a5e6a"
+  },
+  {
     "id": "anci-news:https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
     "source_id": "anci-news",
     "external_id": "https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
@@ -11957,6 +12243,30 @@
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
     "content_hash": "17050cdf090c06fdbe146d2e210f8afcfd2340902ef6bf62a475945bfeb2a6c7"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
+    "record_type": "noticia",
+    "title": "Más de 600 personas de todo Chile compitieron en el primer Ejercicio Nacional de Ciberseguridad de la ANCI",
+    "summary": "]>",
+    "published_at": "2026-10-30T19:36:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "fbd07f1d91d9d6ec0167c8b1ad47d950c7a5183f7e9800c9dd133fcf9fe9e1cc"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
@@ -12085,6 +12395,28 @@
     "content_hash": "97a194694a4db86f47d959e0d866225c58d54008db569411d31fbc5a3719924e"
   },
   {
+    "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00740/",
+    "source_id": "csirt-alerts",
+    "external_id": "http://csirt.gob.cl/alertas/avc26-00740/",
+    "record_type": "alerta",
+    "title": "PHP - Vulnerabilidad Crítica",
+    "summary": "]>",
+    "published_at": "2026-10-21T15:47:00Z",
+    "organization": "CSIRT Nacional | Alertas",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://csirt.gob.cl/alertas/avc26-00740/",
+    "status": null,
+    "source_state": "ok",
+    "regulatory_sector": "ciberseguridad",
+    "document_kind": "alerta técnica; no es norma",
+    "first_seen_at": "2026-11-29T14:36:29Z",
+    "updated_at": "2026-11-29T14:36:29Z",
+    "last_change_at": "2026-11-29T14:36:29Z",
+    "last_seen_at": "2026-11-29T14:36:29Z",
+    "content_hash": "bd91ffbd70012fbe9f9c050ed34ea9534a98da890dbf92f1078a0cd18fb6e60f"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
     "source_id": "sii-resoluciones",
     "external_id": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
@@ -12106,6 +12438,26 @@
     "content_hash": "11a6cb8339e036d65ccd81d7155d3f7f9aadbf4e0888fbea2057f97fc6455284"
   },
   {
+    "id": "anci-news:http://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+    "record_type": "noticia",
+    "title": "Conexiones más seguras dentro del Estado: RCSE incorpora ASPA",
+    "summary": "]>",
+    "published_at": "2026-10-16T12:41:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "2864a17998af2f969f37c32dcff9419f8090298fbb32f960c0da97cf851e85bd"
+  },
+  {
     "id": "anci-news:https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
     "source_id": "anci-news",
     "external_id": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
@@ -12124,6 +12476,30 @@
     "last_change_at": "2026-11-29T00:45:19Z",
     "last_seen_at": "2026-11-29T00:45:19Z",
     "content_hash": "b651173e5e9914162e952928999e463e32bdfb48beb5bfed40dfe06cedb5c3e0"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+    "record_type": "noticia",
+    "title": "Cápsula 4: Deberes y obligaciones de la Ley Marco de Ciberseguridad",
+    "summary": "]>",
+    "published_at": "2026-10-15T19:34:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "a245287c2e2b0d91b7eb2162ebd56288c83bd78fac1f7f9e818b7dffc9db16c5"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
@@ -12148,6 +12524,30 @@
     "last_change_at": "2026-11-29T00:45:19Z",
     "last_seen_at": "2026-11-29T00:45:19Z",
     "content_hash": "60ca7ec5210738c2b12b8f79ec88df3e42dea1430bf97d0482fa058f5c90ef84"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+    "record_type": "noticia",
+    "title": "ANCI participó del noveno Seminario de Ciberseguridad de la PDI",
+    "summary": "]>",
+    "published_at": "2026-10-08T14:59:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "9630ee674caee27d3642fd156dc59f6d364c01407fae8d582fca3a0ea6f31a3b"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/anci-summit-pais-digital-2026/",
@@ -12196,6 +12596,30 @@
     "last_change_at": "2026-11-29T00:45:19Z",
     "last_seen_at": "2026-11-29T00:45:19Z",
     "content_hash": "5ce4783ded7356bfc9484b54cc4e9ddfdca10af8aadc9069d9fc76117aa5417c"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
+    "record_type": "noticia",
+    "title": "ANCI realizará el primer Ejercicio Nacional de Ciberseguridad, clave para mejorar la preparación país ante incidentes",
+    "summary": "]>",
+    "published_at": "2026-10-07T14:38:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/anci-ejercicio-nacional/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "adb4b075dc0281d9cf1c21c9b847d9d39f2b6b8f5971fa29b4b13122e5925eeb"
   },
   {
     "id": "camara-open-data:18765-07",
@@ -12248,6 +12672,30 @@
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
     "content_hash": "185b2c5543fe390265ea16e1bd167fb04fd0df8d6fbbf11cb07e642132df8112"
+  },
+  {
+    "id": "anci-news:http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
+    "source_id": "anci-news",
+    "external_id": "http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
+    "record_type": "noticia",
+    "title": "ANCI da inicio al Mes de la Ciberseguridad 2026",
+    "summary": "]>",
+    "published_at": "2026-10-02T12:28:00Z",
+    "organization": "Agencia Nacional de Ciberseguridad | Noticias",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "http://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T14:36:25Z",
+    "updated_at": "2026-11-29T14:36:25Z",
+    "last_change_at": "2026-11-29T14:36:25Z",
+    "last_seen_at": "2026-11-29T14:36:25Z",
+    "content_hash": "5c00357c3df1404e3760e99e774ad1ce7d627dbd6179f41ae2e84c2839cd9200"
   },
   {
     "id": "camara-open-data:18758-15",
