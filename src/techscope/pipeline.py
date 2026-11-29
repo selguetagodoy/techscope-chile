@@ -438,5 +438,7 @@ def build_site():
     build_sectors(records, stats_doc)
     from .regulatory import build_regulatory
     build_regulatory()
+    from .navigation import normalize
+    normalize()
     return SITE
 

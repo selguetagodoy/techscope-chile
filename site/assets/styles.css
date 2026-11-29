@@ -243,3 +243,23 @@ input:focus,select:focus,button:focus-visible,a:focus-visible{outline:2px solid 
 
 @media(min-width:851px){.main-nav{gap:11px;flex-wrap:wrap}.main-nav a{font-size:12px;padding:8px 7px}}
 .home-shortcuts{margin-top:16px}.home-shortcuts a{color:#0B2545;border-color:#CBD5E1;background:#fff}.home-shortcuts a:hover{background:#EFF6FF}
+
+/* Architecture v1: shared navigation across all principal routes. */
+.site-header .unified-nav{display:flex;align-items:center;gap:8px;overflow:visible;min-height:48px;flex-wrap:wrap;padding-bottom:6px}
+.unified-nav>a,.unified-nav summary{font:600 13px/1.4 var(--font-sans);color:#334155;padding:10px 13px;border-radius:5px;white-space:nowrap;cursor:pointer}
+.unified-nav>a[aria-current=page],.unified-nav .nav-active>summary{color:#0B2545;background:#E8F1F7}
+.unified-nav details{position:relative}
+.unified-nav summary{list-style:none}
+.unified-nav summary::-webkit-details-marker{display:none}
+.unified-nav summary::after{content:"";display:inline-block;width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);margin:0 0 3px 9px}
+.unified-nav details[open]>summary{background:#E8F1F7}
+.unified-nav details[open]>summary::after{transform:rotate(225deg);margin-bottom:0}
+.unified-nav .nav-menu{position:absolute;left:0;top:100%;width:max-content;min-width:220px;max-width:calc(100vw - 28px);z-index:1000;background:white;border:1px solid #CBD5E1;border-radius:7px;box-shadow:0 12px 24px #0B25451A;padding:6px}
+.unified-nav .nav-menu a{display:block;white-space:normal;padding:10px 13px;font-size:13px;color:#0B2545;border:0;border-radius:4px}
+.unified-nav .nav-menu a:hover,.unified-nav .nav-menu a:focus-visible,.unified-nav .nav-menu a[aria-current=page]{background:#E8F1F7}
+.unified-nav details:last-child .nav-menu{left:auto;right:0}
+.unified-nav :focus-visible{outline:2px solid #2563EB;outline-offset:2px}
+.nav-search{margin-left:auto}
+#pulso-sectorial #home-media-list>article:nth-child(n+4),#pulso-sectorial #home-tech-list>article:nth-child(n+3){display:none}
+#pulso-sectorial{border-top:2px solid #DCE5EC}
+@media(max-width:650px){.site-header .unified-nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;min-height:unset}.unified-nav>a{grid-column:1/-1}.unified-nav summary{white-space:normal;padding:9px 7px}.unified-nav .nav-menu{position:static;width:auto;min-width:0;max-width:100%;box-shadow:none}.unified-nav .nav-menu a{padding:8px 6px}.nav-search{margin-left:0}}

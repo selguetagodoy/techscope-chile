@@ -1,0 +1,80 @@
+"""Normalize the public navigation and the hierarchy of the landing page."""
+from pathlib import Path
+import re
+from html import escape
+from .storage import SITE, atomic_text
+
+GROUPS = (
+    ("Regulación", (("Radar regulatorio", "radar/"), ("Biblioteca normativa", "biblioteca/"), ("Obligaciones", "obligaciones/"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Observatorios", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"), ("Homologaciones", "homologaciones/"))),
+    ("Datos y territorio", (("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
+    ("Reportes y fuentes", (("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
+)
+BASE = "https://selguetagodoy.github.io/techscope-chile/"
+TITLES = {path.rstrip("/"): label for _, links in GROUPS for label,path in links if "?" not in path}
+TITLES["buscar"] = "Buscar"
+VIEW_ROUTES = {"radar", "datos", "licitaciones", "reportes", "fuentes", "buscar"}
+
+def nav(prefix, route):
+    def link(label, path):
+        current = ' aria-current="page"' if route == path.rstrip("/") else ""
+        return f'<a href="{prefix}{path}"{current}>{escape(label)}</a>'
+    parts = [link("Inicio", "")]
+    for title, links in GROUPS:
+        active = any(route == p.rstrip("/") for _,p in links)
+        parts.append(f'<details class="nav-group{" nav-active" if active else ""}"><summary>{escape(title)}</summary><div class="nav-menu">' + "".join(link(label,path) for label,path in links) + "</div></details>")
+    return '<nav class="main-nav wrap unified-nav" aria-label="Navegación principal">'+"".join(parts)+"</nav>"
+
+def header(prefix, route):
+    return ('<header class="site-header"><div class="header-row wrap">'
+            f'<a class="brand" href="{prefix}"><span class="brand-mark" aria-hidden="true">T</span><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a>'
+            f'<a class="quiet-button nav-search" href="{prefix}buscar/">Buscar en TechScope</a>'
+            f'<a class="source-link" href="{prefix}fuentes/">Fuentes y actualización</a></div>{nav(prefix,route)}</header>')
+
+def home_order(text):
+    # Preserve the IDs used by the data renderers. Only reorder the sections.
+    sections = list(re.finditer(r'<section\b[^>]*data-view="resumen"[^>]*>.*?</section>',text,re.S))
+    if len(sections) < 5:
+        return text
+    def rank(m):
+        s=m[0]
+        if 'class="hero"' in s: return 0
+        if 'id="destacados"' in s: return 1
+        if 'sector-entry' in s: return 2
+        if 'id="radar-preview"' in s: return 3
+        if 'id="pulso-sectorial"' in s: return 4
+        return 5
+    replacements = sorted(sections,key=rank)
+    for old,new in reversed(list(zip(sections,replacements))):
+        text=text[:old.start()]+new[0]+text[old.end():]
+    return text
+
+def normalize(site=SITE):
+    pages = [site/"index.html", *sorted(site.glob("*/index.html"))]
+    for page in pages:
+        if not page.exists(): continue
+        route = "" if page.parent==site else page.parent.name
+        text=page.read_text(encoding="utf-8")
+        prefix="./" if not route or '<base href="../"' in text else "../"
+        old=text
+        if re.search(r'<header class="site-header">',text) and 'id="search"' in text:
+            text=re.sub(r'<nav class="main-nav[^"]*"[^>]*>.*?</nav>',lambda _:nav(prefix,route),text,count=1,flags=re.S)
+        elif re.search(r'<header\b.*?</header>',text,re.S):
+            text=re.sub(r'<header\b.*?</header>',lambda _:header(prefix,route),text,count=1,flags=re.S)
+        else:
+            text=text.replace("<body>","<body>"+header(prefix,route),1)
+        if not route:
+            text=home_order(text)
+        if route in VIEW_ROUTES:
+            title=f"{TITLES[route]} | TechScope Chile"
+            text=re.sub(r'<title>.*?</title>',f'<title>{escape(title)}</title>',text,count=1,flags=re.S)
+            text=re.sub(r'<meta property="og:title" content="[^"]*">',f'<meta property="og:title" content="{escape(title)}">',text,count=1)
+        if not re.search(r'<link rel="canonical"',text):
+            text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
+        elif route in VIEW_ROUTES:
+            text=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{BASE}{route}/">',text,count=1)
+        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261129-order1"',text)
+        if text!=old: atomic_text(page,text)
+
+if __name__ == "__main__":
+    normalize()
