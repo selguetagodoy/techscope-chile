@@ -42,8 +42,9 @@ def build_operational(records):
         if r.get("record_type")!="consulta" or not r.get("event_date"):continue
         try:day=date.fromisoformat(str(r["event_date"])[:10]).isoformat()
         except ValueError:continue
-        if r.get("status") not in {"abierta","cerrada","publicada"}:continue
-        deadlines[r["id"]]={"id":r["id"],"organization":r.get("organization"),"title":r.get("title"),"kind":"Consulta pública","closing_date":day,"date_basis":"extracted","url":r.get("official_index_url") or r["url"],"evidence":"Fecha de cierre extraída del aviso institucional; confirmar hora en el original."}
+        explicit_protocol = r.get("source_id") == "sec-protocol-consultations"
+        if not explicit_protocol and r.get("status") not in {"abierta","cerrada","publicada"}:continue
+        deadlines[r["id"]]={"id":r["id"],"organization":r.get("organization"),"title":r.get("title"),"kind":"Consulta de protocolo SEC" if explicit_protocol else "Consulta pública","closing_date":day,"date_basis":"extracted","url":r["url"] if explicit_protocol else (r.get("official_index_url") or r["url"]),"evidence":"Fecha de cierre extraída del aviso institucional; confirmar hora en el original."}
     months={m:i+1 for i,m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
     known_urls={x["url"] for x in deadlines.values()}
     for r in records:
