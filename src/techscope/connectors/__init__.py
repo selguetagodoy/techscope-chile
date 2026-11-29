@@ -3,7 +3,7 @@ from . import (
     nic_domains, tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
 )
 
-from . import official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sec_protocols
+from . import official_dated, csirt_alerts, cmf_regulatory, sea_coeva, sea_e_seia, sec_protocols
 
 CONNECTORS = {
     "sec_protocols": sec_protocols.fetch,
@@ -27,6 +27,7 @@ CONNECTORS = {
 
 DATASET_CONNECTORS = {
     "sea_coeva": sea_coeva.fetch,
+    "sea_e_seia": sea_e_seia.fetch,
     "nic_domains": nic_domains.fetch,
     "bcch_online": bcch_online.fetch,
     "gobierno_digital": gobierno_digital.fetch,

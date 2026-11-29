@@ -1226,6 +1226,16 @@
       ]
     },
     {
+      "id": "sea-e-seia-datacenters",
+      "name": "SEA · expedientes e-SEIA de data centers (servicio ArcGIS público)",
+      "connector": "sea_e_seia",
+      "url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
+      "kind": "dataset",
+      "frequency_hours": 24,
+      "enabled": true,
+      "priority": "A"
+    },
+    {
       "id": "cmf-open-consultations",
       "name": "CMF · Normativa en Consulta abierta",
       "organization": "Comisión para el Mercado Financiero",

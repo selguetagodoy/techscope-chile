@@ -32,12 +32,22 @@ def build_sectors(records,stats):
         extra=""
         if key=="data-centers":
             projects=read_json(DATA/"curated/data_centers.json",[])
-            auto=read_json(DATA/"datasets/sea-coeva-datacenters.json",{}).get("items",[])
-            seen={(r.get("project_id"),r.get("date")) for r in projects if r.get("project_id")}
-            projects+= [r for r in auto if (r.get("project_id"),r.get("date")) not in seen]
+            auto_coeva=read_json(DATA/"datasets/sea-coeva-datacenters.json",{}).get("items",[])
+            auto_e_seia=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{}).get("items",[])
+            seen_ids={str(r.get("project_id")) for r in projects if r.get("project_id")}
+            seen_titles={normalized(r.get("title")) for r in projects if r.get("title")}
+            for record in auto_coeva+auto_e_seia:
+                project_id=str(record.get("project_id") or "")
+                title_key=normalized(record.get("title"))
+                if (project_id and project_id in seen_ids) or (title_key and title_key in seen_titles):
+                    continue
+                projects.append(record)
+                if project_id:seen_ids.add(project_id)
+                if title_key:seen_titles.add(title_key)
             projects.sort(key=lambda r:r.get("date") or "",reverse=True)
-            extra='<h2>Catastro documental ambiental</h2><p>Hitos documentales y calificaciones oficiales SEA; selección no exhaustiva. Los hitos no equivalen a operación, construcción o vigencia actual.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Proyecto</th><th>Titular / región</th><th>Hito documentado</th><th>Fecha documental</th><th>Inversión declarada (USD)</th></tr></thead><tbody>'+''.join(f'<tr><td><a href="{e(r["url"])}">{e(r["title"])}</a></td><td>{e(r["owner"])}<small>{e(r.get("region"))}</small></td><td>{e(r["milestone"])}<small>{e(r["note"])}</small>{('<small><a href="'+e(r.get("source_url"))+'">Fuente del hito ↗</a></small>') if r.get("source_url") else ""}</td><td>{e(r.get("date") or "Consultar expediente")}</td><td class="num">{e(num(r.get("investment_usd")))}</td></tr>' for r in projects)+'</tbody></table></div>'
-        body=f'<main id="main" class="wrap sector-main"><div class="sector-intro"><div class="eyebrow">Observatorio sectorial</div><h1>{e(name)}</h1><p>{e(desc)}</p><div class="sector-summary"><strong>{len(relevant)}</strong> documentos indexados · <strong>{len(indicators)}</strong> series estadísticas disponibles</div></div>'
+            extra='<h2>Catastro documental ambiental</h2><p>Expedientes identificados por nombre en la capa pública de proyectos SEIA, hitos COEVA y antecedentes complementarios. La búsqueda por palabras clave no es exhaustiva; el estado del expediente no acredita operación ni vigencia actual.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Proyecto</th><th>Titular / región / comuna</th><th>Hito documentado</th><th>Fecha documental</th><th>Inversión declarada (USD)</th></tr></thead><tbody>'+''.join(f'<tr><td><a href="{e(r["url"])}">{e(r["title"])}</a></td><td>{e(r["owner"])}<small>{e(r.get("region"))}</small><small>{e(r.get("commune"))}</small></td><td>{e(r["milestone"])}<small>{e(r["note"])}</small>{('<small><a href="'+e(r.get("source_url"))+'">Fuente del hito ↗</a></small>') if r.get("source_url") else ""}</td><td>{e(r.get("date") or "Consultar expediente")}</td><td class="num">{e(num(r.get("investment_usd")))}</td></tr>' for r in projects)+'</tbody></table></div>'
+        summary_metrics=(f'<strong>{len(projects)}</strong> expedientes ambientales · <strong>{len(relevant)}</strong> documentos de actualidad · <strong>{len(indicators)}</strong> series estadísticas' if key=="data-centers" else f'<strong>{len(relevant)}</strong> documentos indexados · <strong>{len(indicators)}</strong> series estadísticas disponibles')
+        body=f'<main id="main" class="wrap sector-main"><div class="sector-intro"><div class="eyebrow">Observatorio sectorial</div><h1>{e(name)}</h1><p>{e(desc)}</p><div class="sector-summary">{summary_metrics}</div></div>'
         framework=[x for x in read_json(DATA/"curated/regulatory_framework.json",[]) if x["sector"]==key]
         if framework:
             body+='<h2>Marco regulatorio y obligaciones</h2><p class="data-note">Ficha de orientación documental · última revisión de referencias: '+e(max(x["verified_on"] for x in framework))+'. La aplicabilidad y vigencia individual deben contrastarse con la fuente.</p><div class="reg-framework">'+''.join(f'<article class="sector-record reg-item"><div class="data-note">{e(x["kind"])} · {e(x["authority"])}</div><h3>{e(x["id"])} · {e(x["title"])}</h3><p><strong>{e(x["status"])}</strong></p><p><strong>Ámbito:</strong> {e(x["scope"])}</p><p>{e(x["summary"])}</p>'+ (f'<p><strong>Fecha de referencia:</strong> {e(x["deadline"])}</p>' if x.get("deadline") else '')+f'<a href="{e(x["url"])}">Fuente oficial ↗</a></article>' for x in framework)+'</div>'
