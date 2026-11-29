@@ -1464,17 +1464,19 @@
       "url": "https://www.df.cl/",
       "detail": "Regulación económica, inversión, telecomunicaciones, fintech y competencia.",
       "format": "HTML / RSS por verificar",
-      "cadence": "Cada 6 h si se valida conector",
+      "cadence": "Cada 12 h",
       "historical": "Por verificar",
       "granularity": "Titular, fecha, URL y metadatos públicos",
       "method": "Validar feed y condiciones de acceso; filtrar por tema y Chile cuando corresponda.",
       "access": "Metadatos públicos; suscripción",
       "restrictions": "No sortear muros de pago; no copiar artículos completos; distinguir de normativa oficial.",
       "priority": "B · validación técnica pendiente",
-      "verification": "Metadatos públicos; suscripción",
+      "verification": "Fuente institucional localizada; conector configurado, captura efectiva pendiente.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "press-general-df"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1672,17 +1674,19 @@
       "url": "https://www.observacom.org/",
       "detail": "Plataformas, neutralidad de red y derechos digitales.",
       "format": "HTML / RSS por verificar",
-      "cadence": "Cada 6 h si se valida conector",
+      "cadence": "Cada 12 h",
       "historical": "Por verificar",
       "granularity": "Titular, fecha, URL y metadatos públicos",
       "method": "Validar feed y condiciones de acceso; filtrar por tema y Chile cuando corresponda.",
       "access": "URL candidata; endpoint y acceso automático por verificar.",
       "restrictions": "No sortear muros de pago; no copiar artículos completos; distinguir de normativa oficial.",
       "priority": "B · validación técnica pendiente",
-      "verification": "Candidata, sin prueba HTTP de captura",
+      "verification": "Fuente institucional localizada; conector configurado, captura efectiva pendiente.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "press-special-observacom"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1812,17 +1816,19 @@
       "url": "https://www.derechosdigitales.org/",
       "detail": "Privacidad, vigilancia, derechos digitales e IA.",
       "format": "HTML / RSS por verificar",
-      "cadence": "Cada 6 h si se valida conector",
+      "cadence": "Cada 12 h",
       "historical": "Por verificar",
       "granularity": "Titular, fecha, URL y metadatos públicos",
       "method": "Validar feed y condiciones de acceso; filtrar por tema y Chile cuando corresponda.",
       "access": "URL candidata; endpoint y acceso automático por verificar.",
       "restrictions": "No sortear muros de pago; no copiar artículos completos; distinguir de normativa oficial.",
       "priority": "B · validación técnica pendiente",
-      "verification": "Candidata, sin prueba HTTP de captura",
+      "verification": "Fuente institucional localizada; conector configurado, captura efectiva pendiente.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "guild-derechos-digitales"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
@@ -1954,17 +1960,19 @@
       "url": "https://www.sec.cl/consulta-publica/",
       "detail": "Protocolos, producto, norma y cierre de consulta; futuro conector de calendario.",
       "format": "HTML / documentos; verificar datos estructurados",
-      "cadence": "Cada 24 h si se valida conector",
+      "cadence": "Cada 24 h",
       "historical": "Por verificar",
       "granularity": "Acto, protocolo, equipo o estándar cuando se publique",
       "method": "Validar esquema y disponibilidad; extraer solo datos y documentos públicos.",
       "access": "Tabla pública localizada",
       "restrictions": "No inferir certificación chilena desde registros extranjeros; no recopilar identificadores personales.",
       "priority": "B · validación técnica pendiente",
-      "verification": "Tabla pública localizada",
+      "verification": "Fuente institucional localizada; conector configurado, captura efectiva pendiente.",
       "checked": "2026-11-29",
-      "connector_ids": [],
-      "integration_status": "Catastro · sin captura automática",
+      "connector_ids": [
+        "sec-protocol-consultations"
+      ],
+      "integration_status": "Configurada · consultar cobertura efectiva",
       "automation_class": "B"
     },
     {
