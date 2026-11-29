@@ -21,7 +21,7 @@ const isCgr=x=>/contralor|^cgr$/.test(fold(org(x)+' '+(x.source_id||'')))&&/dict
 const media=x=>/^(press-|guild-|pisapapeles)/.test(x.source_id||'');
 const norm=x=>x.record_type==='norma'||!!x.instrument_number;
 const lawKey=x=>{const n=String(x.instrument_number||'').trim();if(/^ley(?: modificatoria)?$/i.test(String(x.instrument_type||''))&&/^\d{2}[.\s]?\d{3}$/.test(n))return 'ley-'+n.replace(/\D/g,'');if(x.record_type!=='norma')return '';const m=title(x).match(/^\s*ley\s*(?:n[úu]mero|n[°º.]|nro\.?)?\s*(\d{2}[.\s]?\d{3})/i);return m?'ley-'+m[1].replace(/\D/g,''):''};
-function unique(items,key=x=>lawKey(x)||fold(title(x)).replace(/\W+/g,' ').trim()){const seen=new Set();return items.filter(x=>{let k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true})}
+function unique(items,key=x=>lawKey(x)||((x.record_type==='evento'||x.event_date)?id(x):fold(title(x)).replace(/\W+/g,' ').trim()+'|'+String(publication(x)||x.document_date||''))){const seen=new Set();return items.filter(x=>{let k=key(x);if(!k||seen.has(k))return false;seen.add(k);return true})}
 const link=(label,path)=>'<a href="'+e(safe(path))+'">'+e(label)+'</a>';
 function cards(items,empty='No hay registros confirmados para este período.',limit=4){return items.length?items.slice(0,limit).map(x=>card(x)).join(''):'<p class="ts-empty">'+e(empty)+'</p>'}
 const recordsById=new Map();const impacted=k=>{try{return localStorage.getItem('techscope-impact:'+k)==='1'}catch{return false}};
