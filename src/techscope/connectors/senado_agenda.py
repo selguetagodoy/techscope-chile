@@ -41,8 +41,8 @@ def parse(body,source,now):
         if any(t in normalized(full) for t in ("sesion suspendida","sesion cancelada","se suspende la sesion")):continue
         subject_norm=normalized(subject)
         subject_norm=subject_norm.replace("ministerio de transportes y telecomunicaciones","").replace("ministro de obras publicas y de transportes y telecomunicaciones","").replace("ministro de transportes y telecomunicaciones","")
-        dedicated=any(normalized(t) in normalized(name) for t in ("ciencia y tecnologia","desafios del futuro","transportes y telecomunicaciones"))
-        if not dedicated and not any(normalized(t) in subject_norm for t in source["terms"]):continue
+        # Subject-only scope: commission membership does not imply digital relevance.
+        if not any(normalized(t) in subject_norm for t in source["terms"]):continue
         time=re.search(r"\b([01]?\d|2[0-3]):[0-5]\d\b",timing)
         if not time or not subject:continue
         bulletins=[]
@@ -57,6 +57,8 @@ def parse(body,source,now):
     return list(output.values())
 
 def fetch(source,state,now,records):
-    body,_=get_url(source["url"],state,source["id"]+":citaciones-v2")
-    if body is None:return []
+    key=source["id"]+":citaciones-v3"
+    state.setdefault("http",{}).pop(key,None)
+    body,_=get_url(source["url"],state,key)
+    if body is None:raise FetchError("Senado: respuesta sin snapshot completo")
     return parse(body,source,now)

@@ -107,6 +107,27 @@ def _merge(records: list[dict], incoming: list[dict], captured_at: str):
     return created, updated
 
 
+def reconcile_agenda(records, incoming, source_id, day, captured_at):
+    """Preserve history but retire future citations absent from a complete official snapshot."""
+    current = {r["id"] for r in incoming if r.get("id")}
+    retired = 0
+    for r in records:
+        if r.get("source_id") != source_id or r.get("record_type") != "evento":
+            continue
+        if not r.get("event_date") or r["event_date"] < day or r["id"] in current:
+            continue
+        if r.get("agenda_active") is False:
+            continue
+        r["agenda_active"] = False
+        r["status"] = "No figura en la última agenda temática consultada; no implica cancelación"
+        r["agenda_retired_at"] = captured_at
+        r["last_change_at"] = captured_at
+        r["updated_at"] = captured_at
+        r["content_hash"] = _content_hash(r)
+        retired += 1
+    return retired
+
+
 def _is_due(source: dict, last_attempt: str | None, now: datetime, force: bool) -> bool:
     if force or not last_attempt:
         return True
@@ -205,6 +226,11 @@ def collect(force: bool = False, only_source=None, exclude_sources=()):
                 incoming = connector(source, state, local_now, records)
                 if not isinstance(incoming, list):
                     raise ValueError("El conector no devolvió una lista de registros.")
+                if source["id"] == "senado-agenda":
+                    for event in incoming:
+                        event["agenda_active"] = True
+                    retired = reconcile_agenda(records, incoming, source["id"], local_now.date().isoformat(), captured_at)
+                    LOG.info("Senado: %d citas retiradas del calendario vigente", retired)
                 added, changed = _merge(records, incoming, captured_at)
                 incoming_count = len(incoming)
             source_run = {
@@ -377,7 +403,7 @@ def build_site():
     for r in procurement_records:
         r["active_at_last_cut"] = bool(last_purchase_success and r.get("last_seen_at")==last_purchase_success and r.get("status")=="Publicada")
         if r.get("status")=="Publicada" and not r["active_at_last_cut"]:r["status"]="Estado por actualizar"
-    event_records = [r for r in records if r.get("record_type") in {"evento", "consulta"} and (r.get("event_date") or "") >= now_utc().astimezone(ZoneInfo("America/Santiago")).date().isoformat()]
+    event_records = [r for r in records if r.get("record_type") in {"evento", "consulta"} and r.get("agenda_active") is not False and (r.get("event_date") or "") >= now_utc().astimezone(ZoneInfo("America/Santiago")).date().isoformat()]
     atomic_json(SITE / "data/purchases.json", {"generated_at": iso(now_utc()), "items": procurement_records[:500]})
     atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
     now = now_utc()
