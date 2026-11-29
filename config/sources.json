@@ -71,7 +71,14 @@
         "5g",
         "fibra óptica",
         "cloud",
-        "nube"
+        "nube",
+        "servicio limitado de telecomunicaciones",
+        "servicios limitados de telecomunicaciones",
+        "equipos de alcance reducido",
+        "homologación multibanda",
+        "certificación de equipos de telecomunicaciones",
+        "protocolo de certificación",
+        "radioeléctrico"
       ]
     },
     {
@@ -197,7 +204,39 @@
       "connector": "rss",
       "url": "https://pisapapeles.net/feed/",
       "frequency_hours": 3,
-      "enabled": true
+      "enabled": true,
+      "terms": [
+        "subtel",
+        "telecomunicaciones",
+        "espectro radioeléctrico",
+        "fibra óptica",
+        "redes de telecomunicaciones",
+        "portabilidad",
+        "conectividad",
+        "data center",
+        "centro de datos",
+        "ciberseguridad",
+        "protección de datos",
+        "datos personales",
+        "regulación digital",
+        "ley de inteligencia artificial",
+        "fintech",
+        "finanzas abiertas",
+        "medios de pago",
+        "comercio electrónico",
+        "plataformas digitales",
+        "gobierno digital",
+        "licitaciones tecnológicas",
+        "contratación tecnológica",
+        "neutralidad de red",
+        "homologación multibanda",
+        "operadores móviles",
+        "infraestructura digital",
+        "5g privado",
+        "internet satelital",
+        "compras públicas de tecnología"
+      ],
+      "summary_limit": 300
     },
     {
       "id": "camara-agenda",
@@ -490,6 +529,49 @@
         "mercado digital",
         "internet",
         "ciberseguridad"
+      ]
+    },
+    {
+      "id": "press-general-ciper",
+      "name": "CIPER Chile · investigaciones TIC",
+      "connector": "rss",
+      "url": "https://www.ciperchile.cl/feed/",
+      "frequency_hours": 6,
+      "enabled": true,
+      "terms": [
+        "subtel",
+        "telecomunicaciones",
+        "espectro radioeléctrico",
+        "fibra óptica",
+        "redes de telecomunicaciones",
+        "portabilidad",
+        "conectividad",
+        "data center",
+        "centro de datos",
+        "ciberseguridad",
+        "protección de datos",
+        "datos personales",
+        "regulación digital",
+        "ley de inteligencia artificial",
+        "fintech",
+        "finanzas abiertas",
+        "medios de pago",
+        "comercio electrónico",
+        "plataformas digitales",
+        "gobierno digital",
+        "licitaciones tecnológicas",
+        "contratación tecnológica",
+        "neutralidad de red",
+        "homologación multibanda",
+        "operadores móviles",
+        "infraestructura digital",
+        "5g privado",
+        "internet satelital",
+        "compras públicas de tecnología"
+      ],
+      "summary_limit": 240,
+      "record_types": [
+        "noticia"
       ]
     }
   ]
