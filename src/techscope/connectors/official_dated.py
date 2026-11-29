@@ -9,7 +9,7 @@ from ..editorial import normalized
 MONTHS={k:i+1 for i,k in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split())}
 MONTHS.update({k[:3]:v for k,v in list(MONTHS.items())})
 NUMERIC=re.compile(r"\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b")
-WORDS=re.compile(r"\b(\d{1,2})\s+(?:de\s+)?([a-z]+)\s+(?:del?\s+)?(20\d{2})\b")
+WORDS=re.compile(r"\b(\d{1,2})\s+(?:de\s+)?([a-z]+),?\s+(?:del?\s+)?(20\d{2})\b")
 ISO=re.compile(r"\b(20\d{2})-(\d{2})-(\d{2})\b")
 
 def dates_in(text):
