@@ -22,17 +22,20 @@ def parse(body, base, source):
         protocol=next((i for i,h in enumerate(headers) if "protocolo" in h),None)
         product=next((i for i,h in enumerate(headers) if "producto" in h),None)
         if protocol is None and product is None: continue
+        standard=next((i for i,h in enumerate(headers) if h=="norma"),None)
+        category=next((i for i,h in enumerate(headers) if "categoria" in h),None)
         for row in rows[1:]:
             cells=row.xpath("./td|./th")
             if not cells: continue
-            text=txt(row)
+            # Restrict matching and summaries to product, protocol and standard; exclude contact details.
+            text=" · ".join(txt(cells[i]) for i in (protocol,product,category,standard) if i is not None and i<len(cells))
             links=[]
             for a in row.xpath(".//a[@href]"):
                 u=urljoin(base,a.get("href"))
                 host=urlsplit(u).hostname or ""
                 if (host=="sec.cl" or host.endswith(".sec.cl")) and re.search(r"\.pdf(?:$|[?#])",u,re.I):
                     links.append((u,txt(a)))
-            if not links or len(text)<15:continue
+            if not links or not text:continue
             recognized+=1
             if not any(normalized(t) in normalized(text) for t in source["terms"]):continue
             def cell_date(index):
