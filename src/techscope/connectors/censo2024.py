@@ -41,7 +41,7 @@ def _load_census(body: bytes, source: dict, now: datetime):
         wb = load_workbook(BytesIO(body), read_only=True, data_only=True)
     except Exception as exc:
         raise FetchError(f"No se pudo leer el XLSX del Censo 2024: {exc}") from exc
-    ws = next((s for s in wb.worksheets if "6." in s.title and "comuna" in _norm(s.title)), None)
+    ws = wb["6"] if "6" in wb.sheetnames else next((s for s in wb.worksheets if "6." in s.title and "comuna" in _norm(s.title)), None)
     if ws is None:
         ws = next((s for s in wb.worksheets if "comuna" in _norm(s.title) and "servicio" in _norm(s.title)), None)
     if ws is None:
@@ -50,6 +50,7 @@ def _load_census(body: bytes, source: dict, now: datetime):
     header = None
     indexes = {}
     buckets = {}
+    national = {k:{"yes":0,"total":0} for k in SERVICE_COLUMNS}
     for row in rows:
         cells = list(row)
         normalized = [_norm(v) for v in cells]
@@ -71,8 +72,16 @@ def _load_census(body: bytes, source: dict, now: datetime):
             continue
         region_code = _code(cells[indexes["region_code"]], 2)
         commune_code = _code(cells[indexes["commune_code"]], 5)
-        if region_code == "00":
+        availability = _norm(cells[indexes["availability"]])
+        if availability not in {"si", "no", "disponibilidad no declarada"}:
             continue
+        if region_code == "00":
+            for name in SERVICE_COLUMNS:
+                count = _count(cells[indexes[name]])
+                national[name]["total"] += count
+                if availability == "si":national[name]["yes"] += count
+            continue
+        if not region_code.isdigit() or not commune_code.isdigit():continue
         level = "commune" if commune_code.isdigit() and int(commune_code) > 0 else "region"
         code = commune_code if level == "commune" else region_code
         key = f"{level}:{code}"
@@ -95,6 +104,20 @@ def _load_census(body: bytes, source: dict, now: datetime):
     rows_out = list(buckets.values())
     regions = [r for r in rows_out if r["level"] == "region"]
     communes = [r for r in rows_out if r["level"] == "commune"]
+    if communes and not regions:
+        aggregate={}
+        for r in communes:
+            code=r["region_code"]
+            obj=aggregate.setdefault(code,{"level":"region","territory_code":code,"region_code":code,"region":r["region"],"services":{k:{"yes":0,"total":0} for k in SERVICE_COLUMNS}})
+            for k in SERVICE_COLUMNS:
+                for field in ("yes","total"):obj["services"][k][field]+=r["services"][k][field]
+        regions=list(aggregate.values());rows_out+=regions
+    if len(communes)!=346 or len(regions)!=16:
+        raise FetchError(f"Cobertura censal no coincide con 346 comunas y 16 regiones: {len(communes)}, {len(regions)}")
+    for k in SERVICE_COLUMNS:
+        for field in ("yes","total"):
+            if national[k][field] != sum(r["services"][k][field] for r in communes):
+                raise FetchError(f"Reconciliación nacional fallida para {k}/{field}")
     if not communes or not regions:
         raise FetchError(f"La hoja comunal del Censo 2024 produjo {len(regions)} regiones y {len(communes)} comunas; se conserva el último conjunto válido.")
     for row in rows_out:

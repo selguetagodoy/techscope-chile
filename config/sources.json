@@ -8,8 +8,33 @@
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
       "frequency_hours": 24,
       "enabled": true,
-      "record_types": ["proyecto"],
-      "terms": ["inteligencia artificial", "datos personales", "ciberseguridad", "digital", "telecomunicaciones", "internet", "plataforma", "fintech", "firma electrónica", "comercio electrónico", "centro de datos", "fibra óptica", "5g", "interoperabilidad", "identidad digital", "software", "nube", "cloud", "criptomoneda", "tecnología", "tecnológica", "tecnológico"]
+      "record_types": [
+        "proyecto"
+      ],
+      "terms": [
+        "inteligencia artificial",
+        "datos personales",
+        "ciberseguridad",
+        "digital",
+        "telecomunicaciones",
+        "internet",
+        "plataforma",
+        "fintech",
+        "firma electrónica",
+        "comercio electrónico",
+        "centro de datos",
+        "fibra óptica",
+        "5g",
+        "interoperabilidad",
+        "identidad digital",
+        "software",
+        "nube",
+        "cloud",
+        "criptomoneda",
+        "tecnología",
+        "tecnológica",
+        "tecnológico"
+      ]
     },
     {
       "id": "senado-tramitacion",
@@ -18,7 +43,9 @@
       "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
       "frequency_hours": 3,
       "enabled": true,
-      "watch_bulletins": ["16821-19"]
+      "watch_bulletins": [
+        "16821-19"
+      ]
     },
     {
       "id": "diario-oficial",
@@ -28,7 +55,24 @@
       "frequency_hours": 3,
       "enabled": true,
       "lookback_days": 4,
-      "terms": ["datos personales", "inteligencia artificial", "ciberseguridad", "telecomunicaciones", "internet", "plataformas digitales", "firma electrónica", "comercio electrónico", "interoperabilidad", "servicios digitales", "tecnología", "centro de datos", "5g", "fibra óptica", "cloud", "nube"]
+      "terms": [
+        "datos personales",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "telecomunicaciones",
+        "internet",
+        "plataformas digitales",
+        "firma electrónica",
+        "comercio electrónico",
+        "interoperabilidad",
+        "servicios digitales",
+        "tecnología",
+        "centro de datos",
+        "5g",
+        "fibra óptica",
+        "cloud",
+        "nube"
+      ]
     },
     {
       "id": "bcn-leychile",
@@ -37,13 +81,16 @@
       "url": "https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma={law_id}",
       "frequency_hours": 24,
       "enabled": true,
-      "watch_law_ids": ["1209272", "1230520"]
+      "watch_law_ids": [
+        "1209272",
+        "1230520"
+      ]
     },
     {
       "id": "anci-news",
       "name": "Agencia Nacional de Ciberseguridad · noticias",
       "connector": "anci",
-      "url": "https://anci.gob.cl/api/v1/news/",
+      "url": "https://anci.gob.cl/noticias/",
       "frequency_hours": 3,
       "enabled": true
     },
@@ -62,8 +109,13 @@
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
       "frequency_hours": 3,
       "enabled": true,
-      "record_types": ["consulta"],
-      "terms": ["consulta pública", "participación ciudadana"]
+      "record_types": [
+        "consulta"
+      ],
+      "terms": [
+        "consulta pública",
+        "participación ciudadana"
+      ]
     },
     {
       "id": "fne-rss",
@@ -88,9 +140,25 @@
       "url": "https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx",
       "frequency_hours": 3,
       "enabled": true,
-      "record_types": ["evento"],
+      "record_types": [
+        "evento"
+      ],
       "weeks_to_scan": 3,
-      "terms": ["tecnología", "inteligencia artificial", "digital", "internet", "telecom", "software", "ciberseguridad", "plataforma", "datos personales", "fintech", "comercio electrónico", "centro de datos", "gobierno digital"]
+      "terms": [
+        "tecnología",
+        "inteligencia artificial",
+        "digital",
+        "internet",
+        "telecom",
+        "software",
+        "ciberseguridad",
+        "plataforma",
+        "datos personales",
+        "fintech",
+        "comercio electrónico",
+        "centro de datos",
+        "gobierno digital"
+      ]
     },
     {
       "id": "chilecompra-licitaciones",
@@ -100,9 +168,29 @@
       "frequency_hours": 6,
       "enabled": true,
       "requires_env": "CHILECOMPRA_API_TICKET",
-      "record_types": ["licitacion"],
+      "record_types": [
+        "licitacion"
+      ],
       "lookback_days": 2,
-      "terms": ["software", "licencia", "cloud", "nube", "inteligencia artificial", "ciberseguridad", "telecomunicaciones", "fibra óptica", "data center", "centro de datos", "transformación digital", "servicios digitales", "datos personales", "plataforma", "interoperabilidad", "conectividad", "equipamiento computacional"]
+      "terms": [
+        "software",
+        "licencia",
+        "cloud",
+        "nube",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "telecomunicaciones",
+        "fibra óptica",
+        "data center",
+        "centro de datos",
+        "transformación digital",
+        "servicios digitales",
+        "datos personales",
+        "plataforma",
+        "interoperabilidad",
+        "conectividad",
+        "equipamiento computacional"
+      ]
     },
     {
       "id": "subtel-internet-statistics",
@@ -136,15 +224,14 @@
     },
     {
       "id": "mop-dpa",
-      "name": "MOP · división político-administrativa comunal",
+      "name": "MINVU · cartografía comunal DPA 2020",
       "kind": "dataset",
       "connector": "mop_dpa",
-      "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer",
-      "layer_id": 1,
+      "url": "https://geoide.minvu.cl/server/rest/services/Hosted/DS19/FeatureServer/3",
+      "layer_id": 3,
       "frequency_hours": 168,
       "enabled": true,
       "priority": "A"
     }
   ]
 }
-

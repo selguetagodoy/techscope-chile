@@ -69,7 +69,7 @@ def generate(kind: str = "daily"):
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "overall": "not_run", "sources": []})
     records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))
-    changed = [r for r in records if r.get("editorial_status") == "reviewed" and (t := publication_time(r)) and start < t <= end]
+    changed = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (t := publication_time(r)) and start < t <= end]
     changed.sort(key=publication_time)
     coverage_errors = _coverage(status, source_cfg, now)
     local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
@@ -94,11 +94,11 @@ def generate(kind: str = "daily"):
         md.append("")
     if not changed:
         if coverage_errors:
-            md.append("No hay registros con revisión editorial y fecha de publicación confirmada en este período. La cobertura fue parcial.")
+            md.append("No hay registros con validación documental y fecha de publicación confirmada en este período. La cobertura fue parcial.")
         else:
-            md.append("No hay registros con revisión editorial y fecha de publicación confirmada en este período.")
+            md.append("No hay registros con validación documental y fecha de publicación confirmada en este período.")
     else:
-        md.append(f"Documentos revisados: **{len(changed)}**.")
+        md.append(f"Documentos validados en fuente institucional: **{len(changed)}**.")
         md.append("")
         for record in changed:
             date = record.get("published_at") or "Fecha de publicación no declarada"

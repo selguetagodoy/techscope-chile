@@ -1,0 +1,31 @@
+{
+  "report_id": "20261128-2147-monthly",
+  "kind": "monthly",
+  "title": "Compendio mensual",
+  "generated_at": "2026-11-29T00:47:14Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-10-01T03:00:00Z",
+  "period_end": "2026-11-01T03:00:00Z",
+  "coverage": "parcial · 2 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Cámara · citaciones de comisiones (no disponible temporalmente)",
+    "ChileCompra · licitaciones tecnológicas (integración en preparación)"
+  ],
+  "record_ids": [
+    "camara-open-data:18758-15",
+    "camara-open-data:18704-19",
+    "camara-open-data:18765-07",
+    "anci-news:https://anci.gob.cl/noticias/anci-summit-pais-digital-2026/",
+    "anci-news:https://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
+    "anci-news:https://anci.gob.cl/noticias/capsula-4-obligaciones-ley-marco/",
+    "camara-open-data:18829-15",
+    "subtel-rss:https://www.subtel.gob.cl/?p=49503",
+    "camara-open-data:18820-19",
+    "anci-news:https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/"
+  ],
+  "item_count": 10,
+  "markdown_url": "reportes/2026/11/20261128-2147-monthly.md",
+  "text_url": "reportes/2026/11/20261128-2147-monthly.txt",
+  "html_url": "reportes/2026/11/20261128-2147-monthly.html",
+  "csv_url": "reportes/2026/11/20261128-2147-monthly.csv"
+}

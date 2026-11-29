@@ -1,16 +1,74 @@
 {
-  "generated_at": "2026-11-29T00:39:01Z",
-  "period_start": "2026-11-22T00:39:01Z",
-  "period_end": "2026-11-29T00:39:01Z",
-  "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T00:47:17Z",
+  "period_start": "2026-11-22T00:47:17Z",
+  "period_end": "2026-11-29T00:47:17Z",
+  "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
   "coverage_errors": [
-    "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
-    "ChileCompra · licitaciones tecnológicas",
-    "INE · Censo 2024, servicios de Internet por territorio",
-    "MOP · división político-administrativa comunal"
+    "ChileCompra · licitaciones tecnológicas"
   ],
-  "item_count": 0,
-  "message": "No hay destacados con revisión editorial y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión.",
-  "items": []
+  "item_count": 6,
+  "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
+  "items": [
+    {
+      "id": "diario-oficial:CVE-2909658",
+      "title": "Extracto de Notificación Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución Nº 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
+      "summary": "Documento publicado en el Diario Oficial. Revisar el texto y vigencia en la fuente original.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/27/44610/01/2909658.pdf",
+      "organization": "Diario Oficial de la República de Chile",
+      "published_at": "2026-11-27T12:00:00Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
+      "title": "FNE acusa a Apple por abuso de posición dominante y pide al TDLC multa de US$ 80 millones",
+      "summary": "La Fiscalía Nacional Económica (FNE) presentó ante el Tribunal de Defensa de la Libre Competencia (TDLC) un requerimiento por abuso de posición dominante en contra de Apple Inc., acusándola de imponer restricciones a la libre competencia en el sistema operativo iOS en los mercados de distribución de aplicaciones y de distribución de bienes digitales de […]",
+      "url": "https://www.fne.gob.cl/fne-acusa-a-apple-por-abuso-de-posicion-dominante-y-pide-al-tdlc-multa-de-us-80-millones/",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-11-26T22:25:48Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=49967",
+      "title": "La Araucanía: Subtel y Claro inauguran primera conexión 5G en la localidad cordillerana de Liucura",
+      "summary": "La nueva antena 5G forma parte del despliegue de localidades obligatorias de Claro en sectores rurales y fronterizos, cuyas obras […]",
+      "url": "https://www.subtel.gob.cl/la-araucania-subtel-y-claro-inauguran-primera-conexion-5g-en-la-localidad-cordillerana-de-liucura/",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-11-26T15:16:25Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
+      "title": "FNE e I-MED S.A. suscriben acuerdo extrajudicial que elimina restricciones a la competencia e incorpora pago de US$ 4 millones a beneficio fiscal",
+      "summary": "La Fiscalía Nacional Económica (FNE) sometió a aprobación del Tribunal de Defensa de la Libre Competencia (TDLC) un acuerdo extrajudicial firmado con la empresa de servicios de intermediación en el ámbito de la salud I-MED S.A. (I-MED). El acuerdo pone término a una investigación iniciada en noviembre de 2024 por la FNE y tiene como […]",
+      "url": "https://www.fne.gob.cl/fne-e-i-med-s-a-suscriben-acuerdo-extrajudicial-que-elimina-restricciones-a-la-competencia-e-incorpora-pago-de-us-4-millones-a-beneficio-fiscal/",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-11-25T21:21:01Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    },
+    {
+      "id": "camara-open-data:18917-15",
+      "title": "Modifica el decreto con fuerza de ley N° 1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor",
+      "summary": "Mensaje. Ingreso: 2026-11-25. Cámara de origen: Cámara de Diputados.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18917",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-11-25T00:00:00Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=49960",
+      "title": "Se abre proceso de postulación para integrar el Consejo de la Sociedad Civil de la Subsecretaría de Telecomunicaciones",
+      "summary": "Proceso se extenderá hasta el 29 de noviembre. Existen siete cupos para integrar el Consejo. Conoce todos los antecedentes necesarios […]",
+      "url": "https://www.subtel.gob.cl/se-abre-proceso-de-postulacion-para-integrar-el-consejo-de-la-sociedad-civil-de-la-subsecretaria-de-telecomunicaciones/",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-11-24T20:09:48Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated"
+    }
+  ]
 }

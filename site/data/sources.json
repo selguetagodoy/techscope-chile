@@ -34,7 +34,7 @@
   {
     "id": "anci-news",
     "name": "Agencia Nacional de Ciberseguridad · noticias",
-    "url": "https://anci.gob.cl/api/v1/news/",
+    "url": "https://anci.gob.cl/noticias/",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true
@@ -113,8 +113,8 @@
   },
   {
     "id": "mop-dpa",
-    "name": "MOP · división político-administrativa comunal",
-    "url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer",
+    "name": "MINVU · cartografía comunal DPA 2020",
+    "url": "https://geoide.minvu.cl/server/rest/services/Hosted/DS19/FeatureServer/3",
     "frequency_hours": 168,
     "priority": "A",
     "enabled": true

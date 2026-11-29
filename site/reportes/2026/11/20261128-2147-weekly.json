@@ -1,0 +1,27 @@
+{
+  "report_id": "20261128-2147-weekly",
+  "kind": "weekly",
+  "title": "Destaques semanales",
+  "generated_at": "2026-11-29T00:47:06Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-11-22T00:47:06Z",
+  "period_end": "2026-11-29T00:47:06Z",
+  "coverage": "parcial · 2 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Cámara · citaciones de comisiones (no disponible temporalmente)",
+    "ChileCompra · licitaciones tecnológicas (integración en preparación)"
+  ],
+  "record_ids": [
+    "subtel-rss:https://www.subtel.gob.cl/?p=49960",
+    "camara-open-data:18917-15",
+    "fne-rss:https://www.fne.gob.cl/?p=106644",
+    "subtel-rss:https://www.subtel.gob.cl/?p=49967",
+    "fne-rss:https://www.fne.gob.cl/?p=106652",
+    "diario-oficial:CVE-2909658"
+  ],
+  "item_count": 6,
+  "markdown_url": "reportes/2026/11/20261128-2147-weekly.md",
+  "text_url": "reportes/2026/11/20261128-2147-weekly.txt",
+  "html_url": "reportes/2026/11/20261128-2147-weekly.html",
+  "csv_url": "reportes/2026/11/20261128-2147-weekly.csv"
+}

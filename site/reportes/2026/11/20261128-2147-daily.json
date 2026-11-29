@@ -1,0 +1,20 @@
+{
+  "report_id": "20261128-2147-daily",
+  "kind": "daily",
+  "title": "Reporte diario",
+  "generated_at": "2026-11-29T00:47:09Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-11-28T03:00:00Z",
+  "period_end": "2026-11-29T00:47:09Z",
+  "coverage": "parcial · 2 fuentes con error, sin captura o desactualizadas",
+  "coverage_errors": [
+    "Cámara · citaciones de comisiones (no disponible temporalmente)",
+    "ChileCompra · licitaciones tecnológicas (integración en preparación)"
+  ],
+  "record_ids": [],
+  "item_count": 0,
+  "markdown_url": "reportes/2026/11/20261128-2147-daily.md",
+  "text_url": "reportes/2026/11/20261128-2147-daily.txt",
+  "html_url": "reportes/2026/11/20261128-2147-daily.html",
+  "csv_url": "reportes/2026/11/20261128-2147-daily.csv"
+}

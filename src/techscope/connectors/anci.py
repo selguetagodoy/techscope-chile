@@ -1,48 +1,23 @@
-from __future__ import annotations
-
-import json
 from datetime import datetime
+from urllib.parse import urljoin
+from zoneinfo import ZoneInfo
+from lxml import html
+from .common import get_url, make_record
+from .subtel_consultations import spanish_date, text
 
-from .common import FetchError, get_url, make_record
-
-
-def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list[dict]:
-    body, _ = get_url(source["url"], state, source["id"])
-    if body is None:
-        return []
-    try:
-        data = json.loads(body)
-    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        raise FetchError(f"Respuesta JSON ANCI inválida: {exc}") from exc
-    items = data.get("items")
-    if not isinstance(items, list):
-        raise FetchError("La respuesta ANCI no contiene el arreglo 'items'.")
-    output = []
-    for item in items:
-        title = item.get("title")
-        url = item.get("url") or item.get("file")
-        if url and url.startswith("http://anci.gob.cl/"):
-            url = "https://" + url[len("http://"):]
-        if not url:
-            continue
-        related = item.get("related_files") or []
-        summary = item.get("body") or item.get("description") or ""
-        record = make_record(
-            source=source,
-            external_id=url,
-            title=title,
-            url=url,
-            summary=summary,
-            published_at=item.get("date"),
-            organization="Agencia Nacional de Ciberseguridad",
-            record_type="noticia",
-            extra={
-                "publisher_category": item.get("category"),
-                "source_tags": item.get("tags") or [],
-                "related_documents": [f.get("file") for f in related if f.get("file")],
-            },
-        )
-        if record:
-            output.append(record)
-    return output
-
+def fetch(source,state,now,records):
+    body,response=get_url(source["url"],state,source["id"]+":news-html")
+    if body is None:return []
+    root=html.fromstring(body); out=[]
+    for title_node in root.xpath("//a[h2]"):
+        href=urljoin(response.url,title_node.get("href",""))
+        if "/noticias/" not in href:continue
+        parent=title_node.getparent()
+        dates=parent.xpath("./time")
+        date=spanish_date(text(dates[0])) if dates else None
+        if not date:continue
+        summary=" ".join(text(x) for x in parent.xpath("./h3"))
+        r=make_record(source=source,external_id=href,title=text(title_node),url=href,summary=summary,published_at=date,organization="Agencia Nacional de Ciberseguridad",record_type="noticia")
+        if r:out.append(r)
+    if not out:raise ValueError("No se identificaron noticias fechadas")
+    return out

@@ -321,7 +321,7 @@ def build_site():
     atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
     now = now_utc()
     week_start = now - timedelta(days=7)
-    weekly_items = [r for r in records if r.get("editorial_status") == "reviewed" and (published := publication_time(r)) and week_start < published <= now]
+    weekly_items = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (published := publication_time(r)) and week_start < published <= now]
     weekly_items.sort(key=lambda r: publication_time(r), reverse=True)
     status_rows = {row.get("id"): row for row in status.get("sources", [])}
     coverage_errors = []
@@ -336,7 +336,7 @@ def build_site():
         elif last_success is None or now - last_success > stale_after:
             coverage_errors.append(source["name"])
     coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {len(coverage_errors)} fuentes pendientes o desactualizadas" if coverage_errors else "correcta")
-    message = "No hay destacados con revisión editorial y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión." if not weekly_items else "Selección editorial de documentos publicados durante los últimos siete días."
+    message = "No hay destacados con validación documental y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión." if not weekly_items else "Selección documental automática de documentos publicados durante los últimos siete días."
     atomic_json(SITE / "data/weekly.json", {
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
         "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
