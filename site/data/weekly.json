@@ -1,15 +1,16 @@
 {
-  "generated_at": "2026-11-29T02:44:33Z",
-  "period_start": "2026-11-22T02:44:33Z",
-  "period_end": "2026-11-29T02:44:33Z",
-  "coverage": "parcial · 4 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-29T03:00:58Z",
+  "period_start": "2026-11-22T03:00:58Z",
+  "period_end": "2026-11-29T03:00:58Z",
+  "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Senado · tramitación de proyectos",
+    "BCN LeyChile · textos legales seguidos",
     "Agencia Nacional de Ciberseguridad · noticias",
     "Cámara · citaciones de comisiones",
     "ChileCompra · licitaciones tecnológicas"
   ],
-  "item_count": 6,
+  "item_count": 7,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -75,6 +76,19 @@
       "editorial_status": "source_validated",
       "record_type": "noticia",
       "source_id": "subtel-rss",
+      "regulatory_item": null
+    },
+    {
+      "id": "diario-oficial:CVE-2907953",
+      "title": "Ley número 21.855.- Modifica la ley N° 21.719, que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales, en el sentido que indica",
+      "summary": "Documento publicado en el Diario Oficial. Revisar el texto y vigencia en la fuente original.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+      "organization": "Diario Oficial de la República de Chile",
+      "published_at": "2026-11-23T12:00:00Z",
+      "last_change_at": "2026-11-29T02:59:35Z",
+      "editorial_status": "source_validated",
+      "record_type": "norma",
+      "source_id": "diario-oficial",
       "regulatory_item": null
     },
     {
