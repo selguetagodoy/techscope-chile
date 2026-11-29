@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:20:11Z",
+  "generated_at": "2026-11-29T01:21:29Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -847,7 +847,7 @@
           "value": 4904397
         }
       ],
-      "captured_at": "2026-11-28T22:16:06-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "subtel-fiber",
@@ -1654,7 +1654,7 @@
           "value": 4279547
         }
       ],
-      "captured_at": "2026-11-28T22:16:06-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "subtel-residential-fiber",
@@ -2461,7 +2461,7 @@
           "value": 4063780
         }
       ],
-      "captured_at": "2026-11-28T22:16:06-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "subtel-mobile-internet",
@@ -3272,7 +3272,7 @@
           "value": 22620235
         }
       ],
-      "captured_at": "2026-11-28T22:16:06-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "subtel-5g-connections",
@@ -3507,7 +3507,7 @@
           "value": 10818497
         }
       ],
-      "captured_at": "2026-11-28T22:16:06-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "BX.GSR.CCIS.CD",
@@ -3721,7 +3721,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "BX.GSR.CCIS.ZS",
@@ -3935,7 +3935,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "TX.VAL.ICTG.ZS.UN",
@@ -4049,7 +4049,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "IT.NET.USER.ZS",
@@ -4199,7 +4199,7 @@
       ],
       "period_start": "1990",
       "period_end": "2024",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -4313,7 +4313,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -4539,7 +4539,7 @@
       ],
       "period_start": "1960",
       "period_end": "2024",
-      "captured_at": "2026-11-28T22:16:54-03:00"
+      "captured_at": "2026-11-28T22:20:45-03:00"
     }
   ],
   "territories": {
