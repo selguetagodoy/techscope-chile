@@ -1,12 +1,5 @@
 [
   {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130145141.html",
-    "title": "CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar",
-    "url": "http://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
-    "content_hash": "89c86f8d3d0741980ac7483bb559c7f4b5af6a50ce9d83cdda89d354f6764e0f",
-    "reason": "editorial_review_required"
-  },
-  {
     "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
     "title": "Sesión de comisión del Senado · de Defensa Nacional",
     "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
@@ -35,6 +28,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127164204.html",
+    "title": "Movistar Chile eleva su Ebitda 32% en el tercer trimestre, pero amplía su pérdida a $ 180 mil millones",
+    "url": "http://www.df.cl/empresas/industria/movistar-chile-eleva-su-ebitda-32-en-el-tercer-trimestre-pero-amplia-su",
+    "content_hash": "9da15dc0633162a43b44b2e706d20725c528130a709098e90fa96869924c3c51",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "cgr-dictamenes:D502N26",
     "title": "Dictamen D502N26 · No se advierten reparos que formular al rechazo de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Los Lagos del informe de mitigación de impacto vial que indica.",
     "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D502N26/html",
@@ -59,7 +59,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "33c088b7ef86ee96100888561323747d1bb06364273b1f861b7e4e31bf965f7e",
+    "content_hash": "5c51de88a601b59adc7f9b516009241f01da536e3be3572c00384f5fa3a8a274",
     "reason": "editorial_review_required"
   },
   {
@@ -2555,6 +2555,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-df-index:https://www.df.cl/empresas/industria/movistar-chile-eleva-su-ebitda-32-en-el-tercer-trimestre-pero-amplia-su",
+    "title": "Movistar Chile eleva su Ebitda 32% en el tercer trimestre, pero amplía su pérdida a $ 180 mil millones",
+    "url": "https://www.df.cl/empresas/industria/movistar-chile-eleva-su-ebitda-32-en-el-tercer-trimestre-pero-amplia-su",
+    "content_hash": "3db30bb18989d206b9e4f21d7f5b18b0cb8887cffe06673af447d0712db80584",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
     "title": "Arteaga Gorziglia nombra a nueva directora de derecho corporativo y protección de datos",
     "url": "https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
@@ -2579,7 +2586,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "11a2d1b0145fe93f1c3f924e3af6490b030ee284f1d663f5f434684727fa4440",
+    "content_hash": "71a4981fd858394e3a8a396a827da5e1dcc6001511351794f0fa102f6e494818",
     "reason": "editorial_review_required"
   },
   {
@@ -3062,7 +3069,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "4b514391d1062da8c2d0641bb8e349aedfcec1c0e45c72c257d73370fc40bb43",
+    "content_hash": "f5d4bedd0ccabd8a8fc910a8f1af6c7da02d4b58f780cbd379ea549b74ff7f46",
     "reason": "editorial_review_required"
   },
   {

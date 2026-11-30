@@ -59,7 +59,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-11-30T15:53:52-03:00",
+    "captured_at": "2026-11-30T16:05:33-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1130,6 +1130,14 @@
     }
   ],
   "business_records": [
+    {
+      "title": "\"Desfase\" entre conexiones de 24 meses y obras de hasta 8 años complica inversiones en data centers de Chile",
+      "url": "https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
+      "published_at": "2026-11-30T12:01:42Z",
+      "organization": "Energía Estratégica",
+      "record_type": "noticia",
+      "editorial_status": "attributed_media"
+    },
     {
       "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
       "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
@@ -7362,14 +7370,14 @@
       },
       {
         "period": "2026-11",
-        "value": 3
+        "value": 4
       }
     ]
   },
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-11-30T15:53:52-03:00",
+    "captured_at": "2026-11-30T16:05:33-03:00",
     "observations": [
       {
         "period": "2026-08",

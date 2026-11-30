@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "cut": "2026-11-30T18:53:52Z",
-  "record_count": 788,
+  "cut": "2026-11-30T19:05:33Z",
+  "record_count": 790,
   "record_types": {
-    "noticia": 409,
+    "noticia": 411,
     "evento": 9,
     "dictamen": 25,
     "norma": 65,
@@ -22,56 +22,56 @@
       "definition": "Identificador estable del registro",
       "type": "texto",
       "caution": "No es el número de ley ni de boletín.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "source_id",
       "definition": "Identificador del conector",
       "type": "texto",
       "caution": "Relaciona el registro con sources.json.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "external_id",
       "definition": "Identificador de la fuente original",
       "type": "texto",
       "caution": "Puede faltar; no se inventa.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "title",
       "definition": "Título original o editorial",
       "type": "texto",
       "caution": "Conservar el sentido del documento.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "summary",
       "definition": "Extracto o síntesis",
       "type": "texto",
       "caution": "No reemplaza el original.",
-      "present": 743
+      "present": 745
     },
     {
       "field": "record_type",
       "definition": "Tipo documental",
       "type": "texto",
       "caution": "Norma, proyecto, consulta, alerta, noticia, evento, licitación o dictamen.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "organization",
       "definition": "Organismo o entidad emisora",
       "type": "texto",
       "caution": "No necesariamente coincide con el medio de publicación.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "published_at",
       "definition": "Fecha de publicación confirmada",
       "type": "ISO 8601",
       "caution": "Nulo si no se acredita. No equivale a fecha de emisión.",
-      "present": 698
+      "present": 700
     },
     {
       "field": "document_date",
@@ -85,28 +85,28 @@
       "definition": "Evidencia o criterio de datación",
       "type": "texto",
       "caution": "Explica la fecha cuando la fuente la declara.",
-      "present": 162
+      "present": 165
     },
     {
       "field": "first_seen_at",
       "definition": "Primera detección por TechScope",
       "type": "ISO 8601",
       "caution": "Fecha de captura, no de publicación.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "last_seen_at",
       "definition": "Última detección",
       "type": "ISO 8601",
       "caution": "No confirma cambios materiales.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "last_change_at",
       "definition": "Último cambio detectado",
       "type": "ISO 8601",
       "caution": "No es una fecha legal.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "event_date",
@@ -134,35 +134,35 @@
       "definition": "Enlace al original",
       "type": "URL",
       "caution": "Consultar el texto oficial.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "detail_url",
       "definition": "Ficha interna",
       "type": "URL relativa",
       "caution": "Ruta permanente del registro.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "editorial_status",
       "definition": "Estado de revisión",
       "type": "texto",
       "caution": "reviewed: revisión editorial; source_validated: validación documental automática; pending_review: revisión pendiente.",
-      "present": 788
+      "present": 790
     },
     {
       "field": "content_hash",
       "definition": "Huella del contenido",
       "type": "texto",
       "caution": "Permite detectar cambios; no certifica autenticidad.",
-      "present": 781
+      "present": 783
     },
     {
       "field": "capture_method",
       "definition": "Método de captura",
       "type": "texto",
       "caution": "Identifica el mecanismo cuando está informado.",
-      "present": 132
+      "present": 130
     },
     {
       "field": "bulletin",
