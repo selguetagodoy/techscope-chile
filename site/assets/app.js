@@ -3,18 +3,20 @@
   const $ = (id) => document.getElementById(id);
   const normalize = (s) => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const dayFormatter=new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',day:'2-digit',month:'short',year:'numeric'});
   const fmtDate = (v) => {
     if (!v) return 'Fecha no declarada';
     const raw=String(v), normalizedDate=/^\d{4}-\d{2}-\d{2}$/.test(raw)?`${raw}T12:00:00Z`:/^\d{4}-\d{2}$/.test(raw)?`${raw}-15T12:00:00Z`:raw;
     const d = new Date(normalizedDate);
     if (Number.isNaN(d.getTime())) return esc(v);
-    return new Intl.DateTimeFormat('es-CL', { timeZone:'America/Santiago', day:'2-digit', month:'short', year:'numeric' }).format(d);
+    return dayFormatter.format(d);
   };
-  const fmtNum = (v, digits=0) => v == null || Number.isNaN(Number(v)) ? '—' : new Intl.NumberFormat('es-CL', { maximumFractionDigits:digits }).format(Number(v));
-  const fmtValue = (v, unit, digits=1) => v == null || Number.isNaN(Number(v)) ? '—' : new Intl.NumberFormat('es-CL', /%/.test(String(unit||'')) ? {minimumFractionDigits:1,maximumFractionDigits:1} : {maximumFractionDigits:digits}).format(Number(v));
+  const numberFormats=new Map(); const nf=(digits,fixed=false)=>{const key=digits+':'+fixed;if(!numberFormats.has(key))numberFormats.set(key,new Intl.NumberFormat('es-CL',fixed?{minimumFractionDigits:digits,maximumFractionDigits:digits}:{maximumFractionDigits:digits}));return numberFormats.get(key);};
+  const fmtNum = (v,digits=0)=>v==null||Number.isNaN(Number(v))?'-':nf(digits).format(Number(v));
+  const fmtValue = (v, unit, digits=1) => v == null || Number.isNaN(Number(v)) ? '—' : (/%/.test(String(unit||''))?nf(1,true):nf(digits)).format(Number(v));
   const fmtPercent = v => fmtValue(v,'%')+'%';
   const csvCell = (value) => { const text=String(value??'');const safe=/^[=+\-@]/.test(text.trimStart())?`'${text}`:text;return `"${safe.replaceAll('"','""')}"`; };
-  const labelType = (v) => ({ norma:'Norma', dictamen:'Dictamen de Contraloría', proyecto:'Proyecto legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
+  const labelType = (v) => ({ norma:'Norma', dictamen:'Dictamen de Contraloría', proyecto:'Proyecto legislativo', votacion:'Votación legislativa', indicacion:'Indicación legislativa', informe_legislativo:'Documento legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
   let records = [], sources = [], sourceCatalog = [], taxonomy = { categories:[], industry_presets:[] }, status = {};
   let statistics = { indicators:[], territories:{regions:[],communes:[]} }, purchases = [], events = [];
   let regulatoryLibrary={items:[]}, cyberObligations={items:[]}, oivRegistry={items:[]}, regulatoryCalendar={items:[]};
@@ -44,15 +46,31 @@
     optionalAssets.set(key,promise);
     return promise;
   }
-  function loadDataAssets(){
-    return Promise.all([
-      window.Chart?Promise.resolve(true):loadOptionalAsset('chart','assets/vendor/chartjs/chart.umd.min.js'),
-      window.L?Promise.resolve(true):loadOptionalAsset('leaflet','assets/vendor/leaflet/leaflet.js'),
-      loadOptionalAsset('leaflet-css','assets/vendor/leaflet/leaflet.css',true)
-    ]);
+  function loadChartAsset(){
+    return window.Chart?Promise.resolve(true):loadOptionalAsset('chart','assets/vendor/chartjs/chart.umd.min.js');
   }
-  let inclusionRequest=null;
-  function loadInclusion(){if(!inclusionRequest&&window.TechScopeInclusion)inclusionRequest=window.TechScopeInclusion.init().then(()=>{if(!document.querySelector('#atlas')?.hidden)renderMap()});return inclusionRequest}
+  let inclusionRequest=null,atlasRequest=null,atlasObserver=null;
+  function loadInclusion(){
+    if(!inclusionRequest&&window.TechScopeInclusion)inclusionRequest=loadChartAsset().then(()=>window.TechScopeInclusion.init());
+    return inclusionRequest||Promise.resolve();
+  }
+  function ensureAtlas(){
+    if(atlasRequest)return atlasRequest;
+    atlasObserver?.disconnect();
+    $('atlas-meta').textContent='Cargando cartografia';
+    if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});
+    atlasRequest=Promise.all([mapDataRequest,loadOptionalAsset('leaflet','assets/vendor/leaflet/leaflet.js'),loadOptionalAsset('leaflet-css','assets/vendor/leaflet/leaflet.css',true),loadInclusion()]).then(()=>{
+      if($('atlas').hidden)return;
+      renderMap();requestAnimationFrame(()=>map?.invalidateSize());
+    });
+    return atlasRequest;
+  }
+  function observeAtlas(){
+    if(atlasRequest||atlasObserver)return;
+    if(!('IntersectionObserver' in window)){ensureAtlas();return;}
+    atlasObserver=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting))ensureAtlas();},{rootMargin:'160px'});
+    for(const id of ['atlas','comparacion-comunal','velocidades-historicas'])atlasObserver.observe($(id));
+  }
   function updateURL() {
     const p = new URLSearchParams(location.search);
     const values = {q:$('search').value.trim(),category:$('category').value,industry:$('industry').value,org:$('record-org')?.value,from:$('date-from').value,to:$('date-to').value,type:$('record-type').value};
@@ -108,11 +126,9 @@
     if(view==='licitaciones'){ensurePurchases();}
     if(view==='fuentes'){ensureCatalog();}
     if(view==='datos') {
-      if(!mapDataRequest)mapDataRequest=loadMapData().then(g=>{window.territoryGeo=g;});
       renderTerritoryTable();
-      const assets=loadDataAssets();
-      // Render the series and territorial tables even if a CDN is unavailable.
-      Promise.all([assets,mapDataRequest]).then(()=>{if(document.querySelector('#atlas')?.hidden)return;drawChart($('indicator-select').value);renderMap();loadInclusion();requestAnimationFrame(()=>{if(map)map.invalidateSize();if(chart)chart.resize();});});
+      loadChartAsset().then(()=>{if(!$('estadisticas').hidden)drawChart($('indicator-select').value);});
+      observeAtlas();if(hash==='atlas')ensureAtlas();
     }
     if(hash==='atlas'||hash==='agenda'||hash==='cobertura')requestAnimationFrame(()=>$(hash)?.scrollIntoView());else if(hash!=='main')window.scrollTo(0,0);
   }
@@ -542,7 +558,7 @@
     if(chart)chart.destroy();canvas.hidden=false;if(staticChart)staticChart.hidden=true;
     const markers=item.annotations||(item.id==='subtel-5g-connections'?[{year:'2021',label:'Inicio del despliegue 5G'}]:[]);
     const markerPlugin={id:'techscopeMarkers',afterDraw(instance){if(!markers.length)return;const x=instance.scales.x,area=instance.chartArea,ctx=instance.ctx;markers.forEach(marker=>{const index=points.findIndex(point=>String(point.period).startsWith(String(marker.year||marker.period||'')));if(index<0)return;const px=x.getPixelForValue(index);ctx.save();ctx.strokeStyle='#a55f37';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(px,area.top);ctx.lineTo(px,area.bottom);ctx.stroke();ctx.fillStyle='#8b4b2d';ctx.font='12px Inter,Arial,sans-serif';ctx.fillText(marker.label||'Hito',Math.min(px+5,area.right-150),area.top+14);ctx.restore();});}};
-    chart=new Chart(canvas,{type:'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:'#0b746b',backgroundColor:'rgba(11,116,107,.08)',borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:'#0b746b',pointBorderColor:'#fff',pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#172b3d',bodyColor:'#172b3d',borderColor:'#dbe2e5',borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtValue(context.raw,unit,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#526168',font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit},beginAtZero:false,ticks:{color:'#526168',font:{family:'Inter'},callback:value=>fmtValue(value,unit,1)},border:{display:false,dash:[3,4]},grid:{color:'#dbe2e5',tickBorderDash:[3,4]}}}}});
+    chart=new Chart(canvas,{type:'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:'#0b746b',backgroundColor:'rgba(11,116,107,.08)',borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:'#0b746b',pointBorderColor:'#fff',pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{animation:false,responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#172b3d',bodyColor:'#172b3d',borderColor:'#dbe2e5',borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtValue(context.raw,unit,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#526168',font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit},beginAtZero:false,ticks:{color:'#526168',font:{family:'Inter'},callback:value=>fmtValue(value,unit,1)},border:{display:false,dash:[3,4]},grid:{color:'#dbe2e5',tickBorderDash:[3,4]}}}}});
   }
   function downloadSelectedSeries(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;
@@ -706,7 +722,7 @@
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;window.territoryGeo={type:'FeatureCollection',features:[]};events=eventData.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];purchases=purchaseData.items||[];sourceCatalog=catalogData.items||[];
     setupDrawer();renderDeadlines();renderPipeline();
-    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();if($('source-list'))renderSources();if($('source-catalog-list'))renderSourceCatalog();if($('report-list'))renderReports(reports);if($('weekly-list'))renderWeekly(weekly);if($('indicator-select'))renderStatistics();if($('region-table'))populateRegions();if($('purchase-list'))renderPurchases();if($('agenda-list'))renderAgenda();if($('executive-metrics'))renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
+    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};if($('source-list'))renderSources();if($('source-catalog-list'))renderSourceCatalog();if($('report-list'))renderReports(reports);if($('weekly-list'))renderWeekly(weekly);if($('indicator-select'))renderStatistics();if($('region-table'))populateRegions();if($('executive-metrics'))renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{radarPage=1;selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
@@ -717,7 +733,7 @@
     for(const [id,scope] of [['radar-official','official'],['radar-media','media']])$(id).addEventListener('click',()=>{radarScope=scope;mediaSelect.hidden=scope!=='media';radarPage=1;for(const [i,v] of [['radar-official','official'],['radar-media','media']])$(i).setAttribute('aria-pressed',String(v===scope));renderRecords();});
     $('radar-sort').addEventListener('change',()=>{radarPage=1;renderRecords();});
     $('download-json').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(matchingRecords(),null,2)],{type:'application/json'}));a.download='techscope-radar.json';a.click();URL.revokeObjectURL(a.href);});
-    $('map-service').addEventListener('change',()=>{renderMap();renderRegions();});$('map-level').addEventListener('change',renderMap);$('territory-region').addEventListener('change',renderMap);
+    for(const id of ['map-service','map-level','territory-region'])$(id).addEventListener('change',()=>{renderTerritoryTable();ensureAtlas().then(()=>renderMap());});
     $('purchase-search').addEventListener('input',renderPurchases);$('purchase-status').addEventListener('change',renderPurchases);$('purchase-region').addEventListener('change',renderPurchases);
     $('source-catalog-search').addEventListener('input',renderSourceCatalog);$('source-catalog-class').addEventListener('change',renderSourceCatalog);
     const params=new URLSearchParams(location.search);

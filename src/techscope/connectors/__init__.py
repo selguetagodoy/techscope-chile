@@ -1,3 +1,4 @@
+from . import media_metadata
 from . import (
     anci, bcn, bcn_open_data, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
     nic_domains, tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
@@ -8,6 +9,7 @@ from . import camara_sessions, official_dated, csirt_alerts, cmf_regulatory, sea
 from . import senado_documents, camara_votes, senado_agenda, official_channels, cgr_dictamenes, browser_snapshot
 
 CONNECTORS = {
+    "media_metadata": media_metadata.fetch,
     "senado_documents": senado_documents.fetch,
     "camara_votes": camara_votes.fetch,
     "cgr_dictamenes": cgr_dictamenes.fetch,
