@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T01:35:23Z",
+  "generated_at": "2026-11-30T01:46:51Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -3512,7 +3512,7 @@
     {
       "id": "subtel-traffic-fixed",
       "title": "Tráfico mensual de Internet fija",
-      "unit": "TB",
+      "unit": "EB",
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
@@ -3523,371 +3523,373 @@
       "observations": [
         {
           "period": "2019-01",
-          "value": 724594.59
+          "value": 0.7246
         },
         {
           "period": "2019-02",
-          "value": 667794.85
+          "value": 0.6678
         },
         {
           "period": "2019-03",
-          "value": 664016.59
+          "value": 0.664
         },
         {
           "period": "2019-04",
-          "value": 707812.04
+          "value": 0.7078
         },
         {
           "period": "2019-05",
-          "value": 755253.99
+          "value": 0.7553
         },
         {
           "period": "2019-06",
-          "value": 783563.06
+          "value": 0.7836
         },
         {
           "period": "2019-07",
-          "value": 878244.54
+          "value": 0.8782
         },
         {
           "period": "2019-08",
-          "value": 841185.25
+          "value": 0.8412
         },
         {
           "period": "2019-09",
-          "value": 837105.68
+          "value": 0.8371
         },
         {
           "period": "2019-10",
-          "value": 925908.79
+          "value": 0.9259
         },
         {
           "period": "2019-11",
-          "value": 877550.45
+          "value": 0.8776
         },
         {
           "period": "2019-12",
-          "value": 916657.96
+          "value": 0.9167
         },
         {
           "period": "2020-01",
-          "value": 919275.67
+          "value": 0.9193
         },
         {
           "period": "2020-02",
-          "value": 864315.14
+          "value": 0.8643
         },
         {
           "period": "2020-03",
-          "value": 1133979.11
+          "value": 1.134
         },
         {
           "period": "2020-04",
-          "value": 1230972.99
+          "value": 1.231
         },
         {
           "period": "2020-05",
-          "value": 1302758.91
+          "value": 1.3028
         },
         {
           "period": "2020-06",
-          "value": 1324946.55
+          "value": 1.3249
         },
         {
           "period": "2020-07",
-          "value": 1380527.18
+          "value": 1.3805
         },
         {
           "period": "2020-08",
-          "value": 1427439.36
+          "value": 1.4274
         },
         {
           "period": "2020-09",
-          "value": 1351725.71
+          "value": 1.3517
         },
         {
           "period": "2020-10",
-          "value": 1385806.03
+          "value": 1.3858
         },
         {
           "period": "2020-11",
-          "value": 1392408.13
+          "value": 1.3924
         },
         {
           "period": "2020-12",
-          "value": 1478307.33
+          "value": 1.4783
         },
         {
           "period": "2021-01",
-          "value": 1493912.11
+          "value": 1.4939
         },
         {
           "period": "2021-02",
-          "value": 1341477.35
+          "value": 1.3415
         },
         {
           "period": "2021-03",
-          "value": 1650772.33
+          "value": 1.6508
         },
         {
           "period": "2021-04",
-          "value": 1722864.81
+          "value": 1.7229
         },
         {
           "period": "2021-05",
-          "value": 1724027.64
+          "value": 1.724
         },
         {
           "period": "2021-06",
-          "value": 1761957.21
+          "value": 1.762
         },
         {
           "period": "2021-07",
-          "value": 1801063.03
+          "value": 1.8011
         },
         {
           "period": "2021-08",
-          "value": 1814891.72
+          "value": 1.8149
         },
         {
           "period": "2021-09",
-          "value": 1743017.04
+          "value": 1.743
         },
         {
           "period": "2021-10",
-          "value": 1863443.61
+          "value": 1.8634
         },
         {
           "period": "2021-11",
-          "value": 1811895.02
+          "value": 1.8119
         },
         {
           "period": "2021-12",
-          "value": 1889311.85
+          "value": 1.8893
         },
         {
           "period": "2022-01",
-          "value": 1919833.38
+          "value": 1.9198
         },
         {
           "period": "2022-02",
-          "value": 1727728.6
+          "value": 1.7277
         },
         {
           "period": "2022-03",
-          "value": 1940004.08
+          "value": 1.94
         },
         {
           "period": "2022-04",
-          "value": 1956419.24
+          "value": 1.9564
         },
         {
           "period": "2022-05",
-          "value": 2053840.82
+          "value": 2.0538
         },
         {
           "period": "2022-06",
-          "value": 2128659.75
+          "value": 2.1287
         },
         {
           "period": "2022-07",
-          "value": 2205401.77
+          "value": 2.2054
         },
         {
           "period": "2022-08",
-          "value": 2182241.37
+          "value": 2.1822
         },
         {
           "period": "2022-09",
-          "value": 2108599.93
+          "value": 2.1086
         },
         {
           "period": "2022-10",
-          "value": 2218197.31
+          "value": 2.2182
         },
         {
           "period": "2022-11",
-          "value": 2232306.11
+          "value": 2.2323
         },
         {
           "period": "2022-12",
-          "value": 2295742.93
+          "value": 2.2957
         },
         {
           "period": "2023-01",
-          "value": 2431086.95
+          "value": 2.4311
         },
         {
           "period": "2023-02",
-          "value": 2161442.36
+          "value": 2.1614
         },
         {
           "period": "2023-03",
-          "value": 2410582.94
+          "value": 2.4106
         },
         {
           "period": "2023-04",
-          "value": 2359941.27
+          "value": 2.3599
         },
         {
           "period": "2023-05",
-          "value": 2495752.8
+          "value": 2.4958
         },
         {
           "period": "2023-06",
-          "value": 2553172.57
+          "value": 2.5532
         },
         {
           "period": "2023-07",
-          "value": 2635357.74
+          "value": 2.6354
         },
         {
           "period": "2023-08",
-          "value": 2618186.55
+          "value": 2.6182
         },
         {
           "period": "2023-09",
-          "value": 2573274.29
+          "value": 2.5733
         },
         {
           "period": "2023-10",
-          "value": 2591619.57
+          "value": 2.5916
         },
         {
           "period": "2023-11",
-          "value": 2534196.49
+          "value": 2.5342
         },
         {
           "period": "2023-12",
-          "value": 2648585.16
+          "value": 2.6486
         },
         {
           "period": "2024-01",
-          "value": 2649907.37
+          "value": 2.6499
         },
         {
           "period": "2024-02",
-          "value": 2543702.99
+          "value": 2.5437
         },
         {
           "period": "2024-03",
-          "value": 2665247.6
+          "value": 2.6652
         },
         {
           "period": "2024-04",
-          "value": 2648593.1
+          "value": 2.6486
         },
         {
           "period": "2024-05",
-          "value": 2854415.1
+          "value": 2.8544
         },
         {
           "period": "2024-06",
-          "value": 2904419.92
+          "value": 2.9044
         },
         {
           "period": "2024-07",
-          "value": 2879862.39
+          "value": 2.8799
         },
         {
           "period": "2024-08",
-          "value": 2799957.36
+          "value": 2.8
         },
         {
           "period": "2024-09",
-          "value": 2743812.89
+          "value": 2.7438
         },
         {
           "period": "2024-10",
-          "value": 2828902.0
+          "value": 2.8289
         },
         {
           "period": "2024-11",
-          "value": 2799853.03
+          "value": 2.7999
         },
         {
           "period": "2024-12",
-          "value": 2877713.6
+          "value": 2.8777
         },
         {
           "period": "2025-01",
-          "value": 2902308.7
+          "value": 2.9023
         },
         {
           "period": "2025-02",
-          "value": 2795515.57
+          "value": 2.7955
         },
         {
           "period": "2025-03",
-          "value": 3034502.13
+          "value": 3.0345
         },
         {
           "period": "2025-04",
-          "value": 3050181.49
+          "value": 3.0502
         },
         {
           "period": "2025-05",
-          "value": 3179890.34
+          "value": 3.1799
         },
         {
           "period": "2025-06",
-          "value": 2915698.4
+          "value": 2.9157
         },
         {
           "period": "2025-07",
-          "value": 3073805.28
+          "value": 3.0738
         },
         {
           "period": "2025-08",
-          "value": 3113447.58
+          "value": 3.1134
         },
         {
           "period": "2025-09",
-          "value": 2981645.29
+          "value": 2.9816
         },
         {
           "period": "2025-10",
-          "value": 3024096.08
+          "value": 3.0241
         },
         {
           "period": "2025-11",
-          "value": 3044747.44
+          "value": 3.0447
         },
         {
           "period": "2025-12",
-          "value": 3240609.64
+          "value": 3.2406
         },
         {
           "period": "2026-01",
-          "value": 3163637.13
+          "value": 3.1636
         },
         {
           "period": "2026-02",
-          "value": 2868703.7
+          "value": 2.8687
         },
         {
           "period": "2026-03",
-          "value": 3017621.32
+          "value": 3.0176
         },
         {
           "period": "2026-04",
-          "value": 2911756.74
+          "value": 2.9118
         },
         {
           "period": "2026-05",
-          "value": 3253711.95
+          "value": 3.2537
         },
         {
           "period": "2026-06",
-          "value": 3427290.45
+          "value": 3.4273
         }
       ],
-      "captured_at": "2026-11-29T22:19:32-03:00"
+      "captured_at": "2026-11-29T22:19:32-03:00",
+      "source_unit": "TB",
+      "unit_conversion": "TB decimal → EB"
     },
     {
       "id": "subtel-traffic-mobile",
       "title": "Tráfico mensual de Internet móvil",
-      "unit": "TB",
+      "unit": "PB",
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
@@ -3898,442 +3900,444 @@
       "observations": [
         {
           "period": "2017-06",
-          "value": 53141.13
+          "value": 53.1411
         },
         {
           "period": "2017-07",
-          "value": 58721.0
+          "value": 58.721
         },
         {
           "period": "2017-08",
-          "value": 63980.47
+          "value": 63.9805
         },
         {
           "period": "2017-09",
-          "value": 65689.46
+          "value": 65.6895
         },
         {
           "period": "2017-10",
-          "value": 68154.23
+          "value": 68.1542
         },
         {
           "period": "2017-11",
-          "value": 70547.43
+          "value": 70.5474
         },
         {
           "period": "2017-12",
-          "value": 79065.21
+          "value": 79.0652
         },
         {
           "period": "2018-01",
-          "value": 88921.02
+          "value": 88.921
         },
         {
           "period": "2018-02",
-          "value": 86537.83
+          "value": 86.5378
         },
         {
           "period": "2018-03",
-          "value": 97004.16
+          "value": 97.0042
         },
         {
           "period": "2018-04",
-          "value": 95818.28
+          "value": 95.8183
         },
         {
           "period": "2018-05",
-          "value": 105134.57
+          "value": 105.1346
         },
         {
           "period": "2018-06",
-          "value": 105671.64
+          "value": 105.6716
         },
         {
           "period": "2018-07",
-          "value": 115633.54
+          "value": 115.6335
         },
         {
           "period": "2018-08",
-          "value": 118105.13
+          "value": 118.1051
         },
         {
           "period": "2018-09",
-          "value": 123422.22
+          "value": 123.4222
         },
         {
           "period": "2018-10",
-          "value": 132463.46
+          "value": 132.4635
         },
         {
           "period": "2018-11",
-          "value": 132627.88
+          "value": 132.6279
         },
         {
           "period": "2018-12",
-          "value": 145180.41
+          "value": 145.1804
         },
         {
           "period": "2019-01",
-          "value": 146105.94
+          "value": 146.1059
         },
         {
           "period": "2019-02",
-          "value": 154355.76
+          "value": 154.3558
         },
         {
           "period": "2019-03",
-          "value": 159924.7
+          "value": 159.9247
         },
         {
           "period": "2019-04",
-          "value": 161940.3
+          "value": 161.9403
         },
         {
           "period": "2019-05",
-          "value": 177439.37
+          "value": 177.4394
         },
         {
           "period": "2019-06",
-          "value": 177218.22
+          "value": 177.2182
         },
         {
           "period": "2019-07",
-          "value": 172035.94
+          "value": 172.0359
         },
         {
           "period": "2019-08",
-          "value": 193814.18
+          "value": 193.8142
         },
         {
           "period": "2019-09",
-          "value": 192498.71
+          "value": 192.4987
         },
         {
           "period": "2019-10",
-          "value": 208785.34
+          "value": 208.7853
         },
         {
           "period": "2019-11",
-          "value": 187157.47
+          "value": 187.1575
         },
         {
           "period": "2019-12",
-          "value": 196207.87
+          "value": 196.2079
         },
         {
           "period": "2020-01",
-          "value": 206241.37
+          "value": 206.2414
         },
         {
           "period": "2020-02",
-          "value": 203529.89
+          "value": 203.5299
         },
         {
           "period": "2020-03",
-          "value": 237840.21
+          "value": 237.8402
         },
         {
           "period": "2020-04",
-          "value": 244870.32
+          "value": 244.8703
         },
         {
           "period": "2020-05",
-          "value": 242890.2
+          "value": 242.8902
         },
         {
           "period": "2020-06",
-          "value": 240292.2
+          "value": 240.2922
         },
         {
           "period": "2020-07",
-          "value": 248494.19
+          "value": 248.4942
         },
         {
           "period": "2020-08",
-          "value": 252217.52
+          "value": 252.2175
         },
         {
           "period": "2020-09",
-          "value": 251189.73
+          "value": 251.1897
         },
         {
           "period": "2020-10",
-          "value": 262205.12
+          "value": 262.2051
         },
         {
           "period": "2020-11",
-          "value": 263045.14
+          "value": 263.0451
         },
         {
           "period": "2020-12",
-          "value": 274894.71
+          "value": 274.8947
         },
         {
           "period": "2021-01",
-          "value": 279259.23
+          "value": 279.2592
         },
         {
           "period": "2021-02",
-          "value": 262595.2
+          "value": 262.5952
         },
         {
           "period": "2021-03",
-          "value": 301521.46
+          "value": 301.5215
         },
         {
           "period": "2021-04",
-          "value": 312357.77
+          "value": 312.3578
         },
         {
           "period": "2021-05",
-          "value": 316931.27
+          "value": 316.9313
         },
         {
           "period": "2021-06",
-          "value": 315837.08
+          "value": 315.8371
         },
         {
           "period": "2021-07",
-          "value": 330763.41
+          "value": 330.7634
         },
         {
           "period": "2021-08",
-          "value": 330974.82
+          "value": 330.9748
         },
         {
           "period": "2021-09",
-          "value": 332315.68
+          "value": 332.3157
         },
         {
           "period": "2021-10",
-          "value": 352736.6
+          "value": 352.7366
         },
         {
           "period": "2021-11",
-          "value": 344721.82
+          "value": 344.7218
         },
         {
           "period": "2021-12",
-          "value": 359263.9
+          "value": 359.2639
         },
         {
           "period": "2022-01",
-          "value": 369056.24
+          "value": 369.0562
         },
         {
           "period": "2022-02",
-          "value": 352365.55
+          "value": 352.3655
         },
         {
           "period": "2022-03",
-          "value": 383547.38
+          "value": 383.5474
         },
         {
           "period": "2022-04",
-          "value": 370848.64
+          "value": 370.8486
         },
         {
           "period": "2022-05",
-          "value": 404878.29
+          "value": 404.8783
         },
         {
           "period": "2022-06",
-          "value": 407307.01
+          "value": 407.307
         },
         {
           "period": "2022-07",
-          "value": 436859.77
+          "value": 436.8598
         },
         {
           "period": "2022-08",
-          "value": 434204.53
+          "value": 434.2045
         },
         {
           "period": "2022-09",
-          "value": 427481.24
+          "value": 427.4812
         },
         {
           "period": "2022-10",
-          "value": 453755.43
+          "value": 453.7554
         },
         {
           "period": "2022-11",
-          "value": 446461.75
+          "value": 446.4617
         },
         {
           "period": "2022-12",
-          "value": 464818.78
+          "value": 464.8188
         },
         {
           "period": "2023-01",
-          "value": 500253.13
+          "value": 500.2531
         },
         {
           "period": "2023-02",
-          "value": 459286.31
+          "value": 459.2863
         },
         {
           "period": "2023-03",
-          "value": 491779.91
+          "value": 491.7799
         },
         {
           "period": "2023-04",
-          "value": 473814.52
+          "value": 473.8145
         },
         {
           "period": "2023-05",
-          "value": 496563.66
+          "value": 496.5637
         },
         {
           "period": "2023-06",
-          "value": 492468.85
+          "value": 492.4688
         },
         {
           "period": "2023-07",
-          "value": 519743.03
+          "value": 519.743
         },
         {
           "period": "2023-08",
-          "value": 515842.88
+          "value": 515.8429
         },
         {
           "period": "2023-09",
-          "value": 499944.11
+          "value": 499.9441
         },
         {
           "period": "2023-10",
-          "value": 512886.16
+          "value": 512.8862
         },
         {
           "period": "2023-11",
-          "value": 497387.01
+          "value": 497.387
         },
         {
           "period": "2023-12",
-          "value": 520567.48
+          "value": 520.5675
         },
         {
           "period": "2024-01",
-          "value": 545490.63
+          "value": 545.4906
         },
         {
           "period": "2024-02",
-          "value": 527260.76
+          "value": 527.2608
         },
         {
           "period": "2024-03",
-          "value": 552367.49
+          "value": 552.3675
         },
         {
           "period": "2024-04",
-          "value": 505552.33
+          "value": 505.5523
         },
         {
           "period": "2024-05",
-          "value": 557158.49
+          "value": 557.1585
         },
         {
           "period": "2024-06",
-          "value": 539498.39
+          "value": 539.4984
         },
         {
           "period": "2024-07",
-          "value": 552533.72
+          "value": 552.5337
         },
         {
           "period": "2024-08",
-          "value": 539918.83
+          "value": 539.9188
         },
         {
           "period": "2024-09",
-          "value": 538697.01
+          "value": 538.697
         },
         {
           "period": "2024-10",
-          "value": 561784.32
+          "value": 561.7843
         },
         {
           "period": "2024-11",
-          "value": 528793.43
+          "value": 528.7934
         },
         {
           "period": "2024-12",
-          "value": 540588.17
+          "value": 540.5882
         },
         {
           "period": "2025-01",
-          "value": 560207.23
+          "value": 560.2072
         },
         {
           "period": "2025-02",
-          "value": 522494.65
+          "value": 522.4946
         },
         {
           "period": "2025-03",
-          "value": 562980.05
+          "value": 562.9801
         },
         {
           "period": "2025-04",
-          "value": 556765.24
+          "value": 556.7652
         },
         {
           "period": "2025-05",
-          "value": 615605.65
+          "value": 615.6056
         },
         {
           "period": "2025-06",
-          "value": 604945.81
+          "value": 604.9458
         },
         {
           "period": "2025-07",
-          "value": 623220.03
+          "value": 623.22
         },
         {
           "period": "2025-08",
-          "value": 621150.09
+          "value": 621.1501
         },
         {
           "period": "2025-09",
-          "value": 602139.49
+          "value": 602.1395
         },
         {
           "period": "2025-10",
-          "value": 626718.76
+          "value": 626.7188
         },
         {
           "period": "2025-11",
-          "value": 631028.44
+          "value": 631.0284
         },
         {
           "period": "2025-12",
-          "value": 651753.92
+          "value": 651.7539
         },
         {
           "period": "2026-01",
-          "value": 677788.94
+          "value": 677.7889
         },
         {
           "period": "2026-02",
-          "value": 631610.71
+          "value": 631.6107
         },
         {
           "period": "2026-03",
-          "value": 666348.78
+          "value": 666.3488
         },
         {
           "period": "2026-04",
-          "value": 650349.54
+          "value": 650.3495
         },
         {
           "period": "2026-05",
-          "value": 681063.19
+          "value": 681.0632
         },
         {
           "period": "2026-06",
-          "value": 696164.21
+          "value": 696.1642
         }
       ],
-      "captured_at": "2026-11-29T22:19:32-03:00"
+      "captured_at": "2026-11-29T22:19:32-03:00",
+      "source_unit": "TB",
+      "unit_conversion": "TB decimal → PB"
     },
     {
       "id": "BX.GSR.CCIS.CD",
