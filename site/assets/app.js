@@ -139,6 +139,7 @@
     if(technical.length)techList.innerHTML=technical.map(card).join('');
   }
   function renderExecutive(){
+    if(!$('executive-metrics')||!$('radar-preview'))return;
     const limit=Date.now()-7*86400000, now=Date.now();
     const official=records.filter(r=>!isMedia(r)&&r.record_type!=='evento');
     const recent=official.filter(r=>r.published_at&&Date.parse(r.published_at)>=limit&&Date.parse(r.published_at)<=now);
