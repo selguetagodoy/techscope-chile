@@ -10,7 +10,36 @@ def business_record(record):
     title=normalized(record.get("title") or "")
     return editorial_eligible(record) and any(x in title for x in SECTOR_TERMS) and (any(x in title for x in BUSINESS_TERMS) or (record.get("source_id")=="investchile-blog" and any(x in title for x in ("pone en marcha","inaugur","instal","lanzamiento"))))
 
-def build_snapshot(records):
+def paired_share(indicators, numerator_id, denominator_id, title):
+    """Pair the same reported period, never combine different vintages."""
+    from math import isfinite
+    n,d=(indicators.get(k,{}) for k in (numerator_id,denominator_id))
+    def values(series):
+        return {str(x["period"]):x["value"] for x in series.get("observations",[]) if x.get("period") and isinstance(x.get("value"),(int,float)) and not isinstance(x["value"],bool) and isfinite(x["value"])}
+    a,b=values(n),values(d)
+    observations=[{"period":p,"value":round(100*a[p]/b[p],4)} for p in sorted(a.keys() & b.keys()) if b[p]>0 and 0<=a[p]<=b[p]]
+    return {"title":title,"unit":"%","source_url":n.get("source_url"),"denominator_source_url":d.get("source_url"),"observations":observations,"note":"Cálculo sobre el mismo mes y universo informado. Conexiones, no personas."}
+
+def sector_indicators(stats):
+    from math import isfinite
+    indicators={i["id"]:i for i in (stats or {}).get("indicators",[]) if i.get("id")}
+    def extract(key):
+        i=indicators.get(key,{})
+        if not i:return {}
+        rows=[{"period":str(x["period"]),"value":x["value"]} for x in i.get("observations",[]) if x.get("period") and isinstance(x.get("value"),(int,float)) and not isinstance(x["value"],bool) and isfinite(x["value"])]
+        rows.sort(key=lambda x:x["period"])
+        return {**{k:i.get(k) for k in ("id","title","unit","source_url","source","frequency","note")},"observations":rows}
+    return {
+        "fiber_share":paired_share(indicators,"subtel-fiber","subtel-fixed-internet","Fibra en conexiones fijas"),
+        "fiveg_share":paired_share(indicators,"subtel-5g-connections","subtel-mobile-internet","5G en conexiones móviles"),
+        "fixed":extract("subtel-fixed-internet"),"mobile":extract("subtel-mobile-internet"),
+        "fixed_traffic":extract("subtel-traffic-fixed"),"mobile_traffic":extract("subtel-traffic-mobile"),
+        "ict_exports":extract("BX.GSR.CCIS.CD"),"ict_share":extract("BX.GSR.CCIS.ZS"),
+        "domains":extract("nic-cl-domains-stock"),"claveunica":extract("sgd-2da9b023-cantidad"),
+        "pisee":extract("sgd-6c084e76-cantidad_total") or extract("sgd-6c084e76-total"),
+    }
+
+def build_snapshot(records,stats=None):
     curated=read_json(DATA/"curated/sector_intelligence.json",{})
     seia=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{})
     items={str(r["project_id"]):r for r in seia.get("items",[]) if r.get("project_id")}
@@ -19,6 +48,7 @@ def build_snapshot(records):
     commerce=next((x for x in read_json(DATA/"datasets/bcch-online.json",{}).get("indicators",[]) if x.get("id")=="bcch-online-share"),{})
     recent=sorted((r for r in records if business_record(r)),key=lambda x:x.get("published_at") or "",reverse=True)[:30]
     result={**curated,"seia":{"captured_at":seia.get("captured_at"),"source_url":seia.get("source_url"),"items":[{k:r.get(k) for k in FIELDS} for r in items.values()]},"telecom":read_json(DATA/"curated/telecom_dashboard.json",{}),"commerce":commerce,"associations":[x for x in pub.get("accounts",[]) if x.get("kind")=="Gremial"],"obligations":read_json(DATA/"curated/cyber_obligations.json",{}).get("items",[]),"ai_framework":[x for x in framework if x.get("sector")=="ia-datos"],"business_records":[{k:r.get(k) for k in ("title","url","published_at","organization","record_type","editorial_status")} for r in recent]}
+    result["market_indicators"]=sector_indicators(stats)
     employment=read_json(DATA/"datasets/ine-employment-ict.json",{})
     result["employment_series"]=employment
     values=employment.get("observations",[])
