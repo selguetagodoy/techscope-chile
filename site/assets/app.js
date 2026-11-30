@@ -323,7 +323,7 @@
     updateTopics();
   }
   function updateTopics() { document.querySelectorAll('.topic-button').forEach(b=>{const active=b.dataset.category===selectedCategory;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',String(active));}); }
-  function currentIndustry() { return (taxonomy.industry_presets || []).find(x => (x.key || x.url_key) === $('industry').value); }
+  function currentIndustry() { const select=$('industry');return select?(taxonomy.industry_presets || []).find(x => (x.key || x.url_key) === select.value):undefined; }
   function searchTerm() { return normalize($('search').value.trim()); }
   function matchingRecords() {
     const q = searchTerm(), cat = $('category').value, type = $('record-type').value;
