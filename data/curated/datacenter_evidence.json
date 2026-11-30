@@ -1,0 +1,116 @@
+{
+  "verified_on": "2026-11-30",
+  "method": "Evidencia documental pública seleccionada. No representa mediciones operacionales; no se suman magnitudes diferentes ni se vinculan proyectos sin correspondencia inequívoca.",
+  "items": [
+    {
+      "id": "chile2-2031",
+      "project": "Data Center Chile 2",
+      "project_id": "2150658104",
+      "category": "Demanda de red proyectada",
+      "value": 20.4,
+      "unit": "MW",
+      "period": "2031",
+      "document": "CEN · minuta Nuevo Transformador, tabla 4-4, p. 13",
+      "source_url": "https://www.coordinador.cl/wp-content/uploads/2025/01/Minuta_Solicitud_Nuevo_Transformador_para_Data_Center_Chile.pdf",
+      "note": "Proyección del promotor; no consumo efectivo ni MW TI."
+    },
+    {
+      "id": "santiago4-2027",
+      "project": "Data Center Santiago Chile 4",
+      "project_id": null,
+      "category": "Demanda de red proyectada",
+      "value": 150,
+      "unit": "MW",
+      "period": "Diciembre 2027 (plan de 2025)",
+      "document": "CEN · DE03608-25, anexo 1, p. 2",
+      "source_url": "https://www.coordinador.cl/wp-content/uploads/2025/07/DE03608-25.pdf",
+      "note": "Proyección histórica del promotor; el Coordinador solicitó aclarar el cronograma de suministro. No acredita conexión ni ejecución."
+    },
+    {
+      "id": "cerrillos-backup",
+      "project": "Data Center Cerrillos",
+      "project_id": null,
+      "category": "Generación de respaldo",
+      "value": 120.25,
+      "unit": "MW",
+      "period": "Octubre 2026",
+      "document": "SEA · consulta de pertinencia, p. 5, considerando 8.3",
+      "source_url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+      "note": "Potencia instalada de emergencia, no demanda de red ni carga TI. Pertinencia separada de los expedientes DIA/RCA."
+    },
+    {
+      "id": "cerrillos-cooling",
+      "project": "Data Center Cerrillos",
+      "project_id": null,
+      "category": "Agua de refrigeración",
+      "value": 0,
+      "unit": "Consumo de agua de chillers",
+      "period": "Octubre 2026",
+      "document": "SEA · consulta de pertinencia, p. 1",
+      "source_url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+      "note": "63 chillers de condensación por aire no requieren agua para funcionar; no implica consumo total de agua igual a cero."
+    },
+    {
+      "id": "param-water",
+      "project": "Ampliación Data Center PARAM",
+      "project_id": "2132722997",
+      "category": "Agua para personal",
+      "value": 21,
+      "unit": "m³/día",
+      "period": "Evaluación ambiental histórica",
+      "document": "SEA · informe consolidado, tabla 4.5.2",
+      "source_url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=ac%2Ff2%2Fd1e1a5ee1a9628acc781bdf1b58f4f6e66b8",
+      "note": "Máximo estimado para trabajadores durante operación; agua de refrigeración adicional no cuantificada aquí."
+    }
+  ],
+  "demand_series": [
+    {
+      "project": "Data Center Chile 2",
+      "project_id": "2150658104",
+      "source_url": "https://www.coordinador.cl/wp-content/uploads/2025/01/Minuta_Solicitud_Nuevo_Transformador_para_Data_Center_Chile.pdf",
+      "document": "CEN · tabla 4-4, p. 13 (proyección del promotor)",
+      "observations": [
+        {
+          "period": "2025",
+          "value": 1.5
+        },
+        {
+          "period": "2026",
+          "value": 9.7
+        },
+        {
+          "period": "2027",
+          "value": 13.2
+        },
+        {
+          "period": "2028",
+          "value": 19
+        },
+        {
+          "period": "2029",
+          "value": 19.3
+        },
+        {
+          "period": "2030",
+          "value": 19.8
+        },
+        {
+          "period": "2031",
+          "value": 20.4
+        },
+        {
+          "period": "2032",
+          "value": 20.4
+        },
+        {
+          "period": "2033",
+          "value": 20.4
+        },
+        {
+          "period": "2034",
+          "value": 20.4
+        }
+      ]
+    }
+  ]
+}

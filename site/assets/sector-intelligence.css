@@ -9,3 +9,5 @@
 .intel-filters label{min-width:0;max-width:100%;flex:1 1 10rem}.intel-filters select,.intel-filters input{box-sizing:border-box;min-width:0;width:100%;max-width:100%}
 .sector-intelligence .table-scroll{display:block;width:100%;max-width:100%;min-width:0;overflow-x:auto;overscroll-behavior-inline:contain}
 .sector-intelligence .intel-table{width:100%;min-width:600px;table-layout:auto}.intel-card li strong{white-space:normal;text-align:right}
+
+.dc-map,.dc-evidence{margin:1.5rem 0;max-width:100%;min-width:0}.dc-map svg{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:16/9;border:1px solid var(--line,#8394a05c);border-radius:12px;margin:.8rem 0}.dc-map svg path{cursor:pointer}.dc-map svg path:hover{stroke-width:2}.dc-map-legend{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0}.dc-map-legend button{white-space:normal;text-align:left}.dc-map-details{padding:.8rem;border:1px solid var(--line,#8394a05c);border-radius:10px}.dc-map-details ul{padding-left:1.2rem}.dc-map-details small{display:inline}.dc-map select{max-width:100%;font:inherit;padding:.4rem}.dc-evidence .table-scroll{overflow-x:auto}

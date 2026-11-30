@@ -56,6 +56,9 @@ def build_snapshot(records,stats=None):
         latest=values[-1]
         result["employment"]={**result.get("employment",{}),**latest}
     result["anci_instruments"]=[{k:r.get(k) for k in ("title","url","published_at","organization","record_type","editorial_status")} for r in sorted((r for r in records if r.get("record_type")=="norma" and ("anci" in normalized(r.get("source_id") or "") or "agencia nacional de ciberseguridad" in normalized(r.get("organization") or "")) and editorial_eligible(r)),key=lambda r:r.get("published_at") or "",reverse=True)[:30]]
+    result["datacenter_evidence"]=read_json(DATA/"curated/datacenter_evidence.json",{})
+    territories=read_json(SITE/"data/territories.geojson",{})
+    result["datacenter_geography"]=datacenter_geography(items.values(),territories.get("features",[]))
     atomic_json(SITE/"data/sector-intelligence.json",result)
     return result
 

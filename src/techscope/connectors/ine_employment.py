@@ -1,5 +1,6 @@
 """National ENE activity change: conservative extraction from public INE releases."""
 import re
+import unicodedata
 from datetime import date
 from urllib.parse import urljoin,urlsplit
 from lxml import html
@@ -34,7 +35,7 @@ def parse_article(body,url):
     except ValueError:return None
     # Use only the national paragraph before informal-employment and regional sections.
     for p in doc.xpath("//p"):
-        text=normalized(p.text_content())
+        text=' '.join(''.join(c for c in unicodedata.normalize('NFKD',p.text_content().casefold()) if not unicodedata.combining(c)).split())
         if "segun sector economico" not in text or "poblacion ocupada" not in text or "ocupadas informales" in text:continue
         m=VALUE.search(text)
         if m:

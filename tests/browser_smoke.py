@@ -26,6 +26,12 @@ with sync_playwright() as p:
                     control.fill("no-existe-xyz-987654")
                     expect(page.locator(".sector-intelligence .intel-filters [role=status]")).to_contain_text("0 de ")
                     control.clear()
+                if route=="data-centers/":
+                    expect(page.locator(".dc-map svg path").first).to_be_attached(timeout=15000)
+                    expect(page.locator(".dc-map-legend button").first).to_be_visible()
+                    page.locator(".dc-map-legend button").first.click()
+                    expect(page.locator(".dc-map-details h4")).to_be_visible()
+                    expect(page.locator(".dc-evidence tbody tr")).to_have_count(5)
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(width,route,"overflow")
             print("PASS",width,route or "/",flush=True)
         page.goto(ROOT,wait_until="domcontentloaded")
