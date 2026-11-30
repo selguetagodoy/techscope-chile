@@ -68,7 +68,8 @@ def build_pages(records, weekly, status, stats):
     cut=status.get("generated_at")
     from zoneinfo import ZoneInfo
     local_cut=datetime.fromisoformat(cut.replace("Z","+00:00")).astimezone(ZoneInfo("America/Santiago")) if cut else None
-    metrics=[("Últimos 7 días",recent_count,"Publicación institucional fechada"),("Actos y normas",sum(r.get("record_type")=="norma" for r in official),"Documentos normativos indexados"),("Fuentes monitoreadas",len(status.get("sources",[])),"Fuentes configuradas"),("Último corte",local_cut.strftime("%H:%M") if local_cut else "—",local_cut.strftime("%d-%m-%Y · hora Chile") if local_cut else "Sin fecha")]
+    source_rows=status.get("sources",[]);source_ok=sum(r.get("status")=="ok" for r in source_rows)
+    metrics=[("Últimos 7 días",recent_count,"Publicación institucional fechada"),("Actos y normas",sum(r.get("record_type")=="norma" for r in official),"Documentos normativos indexados"),("Fuentes al día",f"{source_ok}/{len(source_rows)}","captura correcta en el último corte"),("Último corte",local_cut.strftime("%H:%M") if local_cut else "—",local_cut.strftime("%d-%m-%Y · hora Chile") if local_cut else "Sin fecha")]
     kpis="".join(f'<div class="executive-metric"><span>{e(k)}</span><strong>{e(v)}</strong><small>{e(n)}</small></div>' for k,v,n in metrics)
     template=re.sub(r'(<aside[^>]*id="executive-metrics"[^>]*>).*?(</aside>)',lambda m:m[1]+kpis+m[2],template,count=1,flags=re.S)
     template=replace_block(template,"radar-preview","".join(map(card,recent)))
