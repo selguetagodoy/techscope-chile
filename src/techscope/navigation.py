@@ -113,12 +113,12 @@ def normalize(site=SITE):
         text=re.sub(r'<span class="brand-mark" aria-hidden="true">.*?</span>',lambda _:f'<span class="brand-mark" aria-hidden="true"><img src="{prefix}assets/brand.svg" alt="" width="44" height="44"></span>',text,count=1,flags=re.S)
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
-        text=re.sub(r'(assets/styles\.css)(?:\?[^\"]*)?', r'\1?v=20261130-political-qa5',text)
-        text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?', r'\1?v=20261130-political-qa5',text)
+        text=re.sub(r'(assets/styles\.css)(?:\?[^\"]*)?', r'\1?v=20261130-month-events6',text)
+        text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?', r'\1?v=20261130-month-events6',text)
         if 'assets/navigation.js' in text:
-            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-political-qa5',text)
+            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-month-events6',text)
         else:
-            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-political-qa5" defer></script></body>',1)
+            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-month-events6" defer></script></body>',1)
         if route=="":
             text=re.sub(r'<script\b[^>]*src="(?:\./)?assets/(?:app\.js|digital-inclusion\.js)(?:\?[^"]*)?"[^>]*>\s*</script>', '', text)
         footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto creado y desarrollado por <a class="creator-credit" href="{prefix}acerca/">Sebastián Elgueta Godoy</a>, sociólogo e investigador en políticas públicas, regulación y transformación digital. · 2026 · Proyecto independiente.</p><p class="creator-contact"><a href="mailto:e.elguetagodoy@gmail.com">Contacto</a> · <a href="https://github.com/selguetagodoy">GitHub</a> · <a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy">LinkedIn</a></p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="{prefix}acerca/">Sobre el creador</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="{prefix}reportes/">Reportes</a><a href="{prefix}biblioteca/">Biblioteca normativa</a></nav></footer>')
@@ -133,7 +133,7 @@ def normalize(site=SITE):
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)
         text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=20261130-audit10',text)
         text=re.sub(r'(assets/sector\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
-        text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?',r'\1?v=20261130-political-qa5',text)
+        text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?',r'\1?v=20261130-month-events6',text)
         if not route:
             text=home_order(text)
         if route in VIEW_ROUTES:
@@ -150,7 +150,7 @@ def normalize(site=SITE):
             text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
         elif route in VIEW_ROUTES:
             text=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{BASE}{route}/">',text,count=1)
-        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-political-qa5"',text)
+        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-month-events6"',text)
         if not route:
             text=premium_home(text)
         text=re.sub(r'[ \t]+(?=\n)','',text)

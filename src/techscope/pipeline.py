@@ -510,6 +510,8 @@ def build_site():
     from .sectors import build_sectors
     build_sectors(records, stats_doc)
     from .regulatory import build_regulatory
+    from .monthly_events import build_monthly_events
+    build_monthly_events()
     build_regulatory()
     from .public_signals import build_public_signals
     build_public_signals(records, status)
