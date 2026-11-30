@@ -1,0 +1,245 @@
+{
+  "verified_on": "2026-11-30",
+  "method": "Fuentes de acceso público consultables por separado. Sin entrevistas, datos internos, puntajes propietarios ni escenarios privados. Las cifras de inventario GPS y CBRE tienen universos y fechas diferentes y no se suman.",
+  "metrics": [
+    {
+      "id": "gps-rm",
+      "title": "Potencia TI en RM",
+      "value": 311.4,
+      "unit": "MW TI",
+      "period": "1S 2026",
+      "source": "GPS Property, citado por Emol",
+      "url": "https://www.emol.com/noticias/Economia/2026/11/21/1217716/data-center-en-chile-cifras.html",
+      "note": "39 instalaciones metropolitanas en operación; cifra divulgada el 21/11/2026."
+    },
+    {
+      "id": "gps-chile",
+      "title": "Potencia TI en Chile",
+      "value": 321,
+      "unit": "MW TI aprox.",
+      "period": "1S 2026",
+      "source": "GPS Property, citado por Emol",
+      "url": "https://www.emol.com/noticias/Economia/2026/11/21/1217716/data-center-en-chile-cifras.html",
+      "note": "42 data centers dedicados en operación a escala nacional."
+    },
+    {
+      "id": "cbre-scl",
+      "title": "Inventario comercial Santiago",
+      "value": 165.8,
+      "unit": "MW",
+      "period": "1T 2026",
+      "source": "CBRE Research",
+      "url": "https://www.cbre.com/press-releases/global-data-center-supply-demand-scarcity-available-space",
+      "note": "Universo comercial CBRE; no equivale al inventario amplio GPS."
+    },
+    {
+      "id": "cbre-vacancy",
+      "title": "Vacancia comercial Santiago",
+      "value": 3.3,
+      "unit": "%",
+      "period": "1T 2026",
+      "source": "CBRE Research",
+      "url": "https://www.cbre.com/press-releases/global-data-center-supply-demand-scarcity-available-space",
+      "note": "Vacancia en inventario comercial monitoreado."
+    },
+    {
+      "id": "cbre-growth",
+      "title": "Crecimiento del inventario comercial",
+      "value": 12,
+      "unit": "%",
+      "period": "1T 2025–1T 2026",
+      "source": "CBRE Research",
+      "url": "https://www.cbre.com/press-releases/global-data-center-supply-demand-scarcity-available-space",
+      "note": "Variación interanual."
+    },
+    {
+      "id": "construction",
+      "title": "Costo indicativo de construcción Santiago",
+      "value": 9.75,
+      "unit": "US$ millones/MW",
+      "period": "2026–27",
+      "source": "Turner & Townsend DCCI",
+      "url": "https://reports.turnerandtownsend.com/data-centre-construction-cost-index-2026/cost-trends",
+      "note": "Equivalente a 9,75 US$/W; referencia constructiva publicada, no presupuesto de un proyecto."
+    },
+    {
+      "id": "bess-power",
+      "title": "Potencia BESS en operación nacional",
+      "value": 3672,
+      "unit": "MW",
+      "period": "Oct 2026",
+      "source": "ACERA, tabla 3",
+      "url": "https://cdn.acera.cl/wp-content/uploads/2026/11/2026-10-Boletin-Estadisticas-ACERA.pdf",
+      "note": "Incluye almacenamiento híbrido y stand-alone; no dedicado a data centers."
+    },
+    {
+      "id": "bess-energy",
+      "title": "Energía BESS en operación nacional",
+      "value": 17202,
+      "unit": "MWh",
+      "period": "Oct 2026",
+      "source": "ACERA, tabla 3",
+      "url": "https://cdn.acera.cl/wp-content/uploads/2026/11/2026-10-Boletin-Estadisticas-ACERA.pdf",
+      "note": "Capacidad energética nacional, no potencia."
+    },
+    {
+      "id": "ernc-cap",
+      "title": "Participación ERNC en potencia neta",
+      "value": 51.6,
+      "unit": "%",
+      "period": "Oct 2026",
+      "source": "ACERA, tabla 3",
+      "url": "https://cdn.acera.cl/wp-content/uploads/2026/11/2026-10-Boletin-Estadisticas-ACERA.pdf",
+      "note": "ERNC nacional, excluye hidráulica convencional."
+    },
+    {
+      "id": "ernc-generation",
+      "title": "Participación ERNC en generación",
+      "value": 47,
+      "unit": "%",
+      "period": "Oct 2026",
+      "source": "ACERA, tabla 1",
+      "url": "https://cdn.acera.cl/wp-content/uploads/2026/11/2026-10-Boletin-Estadisticas-ACERA.pdf",
+      "note": "Generación mensual nacional, no electricidad contratada por data centers."
+    }
+  ],
+  "market": {
+    "period": "1T 2026",
+    "source": "CBRE Research",
+    "url": "https://www.cbre.com/press-releases/global-data-center-supply-demand-scarcity-available-space",
+    "rows": [
+      {
+        "market": "Northern Virginia",
+        "inventory_mw": 4182,
+        "vacancy_pct": 0.3,
+        "growth_pct": 37.3
+      },
+      {
+        "market": "Atlanta",
+        "inventory_mw": 1465.2,
+        "vacancy_pct": 1,
+        "growth_pct": 14.5
+      },
+      {
+        "market": "Londres",
+        "inventory_mw": 1338.4,
+        "vacancy_pct": 8.6,
+        "growth_pct": 21.3
+      },
+      {
+        "market": "Dallas–Fort Worth",
+        "inventory_mw": 1249.4,
+        "vacancy_pct": 1.8,
+        "growth_pct": 43.7
+      },
+      {
+        "market": "Fráncfort",
+        "inventory_mw": 1222.5,
+        "vacancy_pct": 5,
+        "growth_pct": 23
+      },
+      {
+        "market": "Tokio",
+        "inventory_mw": 1086,
+        "vacancy_pct": 6,
+        "growth_pct": 14.4
+      },
+      {
+        "market": "Sídney",
+        "inventory_mw": 950,
+        "vacancy_pct": 4.5,
+        "growth_pct": 20.2
+      },
+      {
+        "market": "Chicago",
+        "inventory_mw": 910.6,
+        "vacancy_pct": 2.2,
+        "growth_pct": 37.7
+      },
+      {
+        "market": "Singapur",
+        "inventory_mw": 821,
+        "vacancy_pct": 2,
+        "growth_pct": 11.2
+      },
+      {
+        "market": "Hong Kong",
+        "inventory_mw": 687,
+        "vacancy_pct": 18,
+        "growth_pct": 6.1
+      },
+      {
+        "market": "París",
+        "inventory_mw": 666.8,
+        "vacancy_pct": 6.7,
+        "growth_pct": 14.6
+      },
+      {
+        "market": "Ámsterdam",
+        "inventory_mw": 634,
+        "vacancy_pct": 9.4,
+        "growth_pct": 11.3
+      },
+      {
+        "market": "São Paulo",
+        "inventory_mw": 536.7,
+        "vacancy_pct": 9.6,
+        "growth_pct": 8.9
+      },
+      {
+        "market": "Querétaro",
+        "inventory_mw": 298.2,
+        "vacancy_pct": 10.6,
+        "growth_pct": 450.2
+      },
+      {
+        "market": "Santiago",
+        "inventory_mw": 165.8,
+        "vacancy_pct": 3.3,
+        "growth_pct": 12
+      },
+      {
+        "market": "Bogotá",
+        "inventory_mw": 44.3,
+        "vacancy_pct": 18.7,
+        "growth_pct": 0
+      }
+    ]
+  },
+  "gps_history": [
+    {
+      "period": "2021",
+      "value": 89.7,
+      "url": "https://www.emol.com/noticias/Economia/2026/02/12/1191254/data-centers-chile.html"
+    },
+    {
+      "period": "2S 2025",
+      "value": 258.5,
+      "url": "https://www.emol.com/noticias/Economia/2026/02/12/1191254/data-centers-chile.html"
+    },
+    {
+      "period": "1S 2026",
+      "value": 311.4,
+      "url": "https://www.emol.com/noticias/Economia/2026/11/21/1217716/data-center-en-chile-cifras.html"
+    }
+  ],
+  "gps_history_note": "Valores publicados por GPS en cortes distintos y divulgados por prensa; posibles revisiones de perímetro, no serie armonizada. DF difundió 319,4 MW en septiembre de 2026; no se adopta como valor comparable sin reconciliación.",
+  "coverage": [
+    {
+      "label": "PUE / WUE nacional",
+      "status": "Sin serie pública comparable validada"
+    },
+    {
+      "label": "Plazos integrales de permisos y conexión",
+      "status": "Sin serie pública homogénea validada"
+    },
+    {
+      "label": "Precio eléctrico contratado por instalación",
+      "status": "Sin serie pública homogénea validada"
+    },
+    {
+      "label": "Capacidad de cables submarinos",
+      "status": "Pendiente de reconstrucción desde fichas públicas individuales"
+    }
+  ]
+}

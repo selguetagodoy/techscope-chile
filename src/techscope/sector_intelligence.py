@@ -39,6 +39,22 @@ def sector_indicators(stats):
         "pisee":extract("sgd-6c084e76-cantidad_total") or extract("sgd-6c084e76-total"),
     }
 
+def datacenter_geography(items, features):
+    """Join official municipality boundaries; no facility coordinates are inferred."""
+    by_name={normalized(x.get("properties",{}).get("comuna")):x for x in features}
+    groups={}
+    for row in items:
+        name=normalized(row.get("commune") or "")
+        matches=[name] if name in by_name else [x.strip() for x in name.split("-") if x.strip() in by_name]
+        for name in set(matches):
+            groups.setdefault(name,[]).append(str(row["project_id"]))
+    out=[]
+    for name,ids in sorted(groups.items()):
+        feature=by_name[name]
+        p=feature.get("properties",{})
+        out.append({"type":"Feature","properties":{"name":p.get("comuna"),"region":p.get("region"),"code":p.get("cut_com"),"project_ids":sorted(set(ids))},"geometry":feature.get("geometry")})
+    return {"type":"FeatureCollection","features":out,"method":"Límites comunales MOP/DPA; coincidencia por nombre, no ubicación puntual."}
+
 def build_snapshot(records,stats=None):
     curated=read_json(DATA/"curated/sector_intelligence.json",{})
     seia=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{})
@@ -59,6 +75,7 @@ def build_snapshot(records,stats=None):
     result["datacenter_evidence"]=read_json(DATA/"curated/datacenter_evidence.json",{})
     territories=read_json(SITE/"data/territories.geojson",{})
     result["datacenter_geography"]=datacenter_geography(items.values(),territories.get("features",[]))
+    result["datacenter_public_benchmark"]=read_json(DATA/"curated/datacenter_public_benchmark.json",{})
     atomic_json(SITE/"data/sector-intelligence.json",result)
     return result
 
