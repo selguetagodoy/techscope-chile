@@ -46,9 +46,19 @@ def parse_index(body,base,source,now,encoding=None):
         host=urlsplit(url).hostname or ""
         if not (host==source["host"] or host.endswith("."+source["host"])) or not re.search(source["link_pattern"],url,re.I):continue
         if len(title)<12:continue
-        if source["mode"]=="media_index":
+        if source["mode"]=="government_index":
+            if "card-news-a" not in (a.get("class") or "").split():continue
+            ds=dates_in(title)
+            if len(ds)!=1:continue
+            headings=a.xpath(".//h2|.//h3|.//h4|.//h5")
+            label=txt(headings[0]) if headings else re.sub(r"^\d{1,2} de [a-z]+ de 20\d{2}\s*","",title,flags=re.I)
+            desc=""
+        elif source["mode"]=="media_index":
             # Only explicit dated article URLs and actual headline links, not navigation or teaser links.
-            if "d-main-card__permalink" not in (a.get("class") or "").split():continue
+            ancestor_class=source.get("headline_ancestor_class")
+            if ancestor_class:
+                if not any(ancestor_class in (p.get("class") or "").split() for p in a.iterancestors()):continue
+            elif "d-main-card__permalink" not in (a.get("class") or "").split():continue
             m=re.search(r"/(20\d{2})/(\d{2})/(\d{2})/",urlsplit(url).path)
             if not m:continue
             try:ds={date(*map(int,m.groups())).isoformat()}
@@ -100,14 +110,14 @@ def parse_index(body,base,source,now,encoding=None):
         recognized+=1
         if not any(normalized(t) in normalized(label+" "+desc) for t in source["terms"]):continue
         if source["mode"]!="sii" and day<date(now.year-1,1,1).isoformat():continue
-        record=make_record(source=source,external_id=url,title=label,url=url,summary=desc,published_at=day,organization=source["organization"],record_type=source["record_type"],extra={"date_basis":"Fecha del acto declarada en índice" if source["mode"]=="sii" else "Fecha de publicación en listado institucional"})
+        record=make_record(source=source,external_id=url,title=label,url=url,summary=desc,published_at=day,organization=source["organization"],record_type=source["record_type"],extra={"date_basis":"Fecha del acto declarada en índice" if source["mode"]=="sii" else ("Fecha en URL del articulo" if source["mode"]=="media_index" else "Fecha de publicación en listado institucional")})
         if record:out[url]=record
     if not recognized:raise FetchError("No se reconocieron entradas oficiales fechadas; se conserva el snapshot anterior.")
     return list(out.values())
 
 def fetch(source,state,now,records):
     url=source["url"].format(year=now.year)
-    body,response=get_url(url,state,source["id"]+":"+str(now.year))
+    body,response=get_url(url,state,source["id"]+":"+str(now.year),accept="text/html,application/xhtml+xml")
     if body is None:return []
     content_type=response.headers.get("Content-Type","")
     charset=re.search(r"""(?i)\bcharset\s*=\s*['"]?([\w.-]+)""",content_type)

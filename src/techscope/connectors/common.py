@@ -21,10 +21,10 @@ class FetchError(RuntimeError):
     pass
 
 
-def get_url(url: str, state: dict, cache_key: str, *, timeout=(8, 25), params=None):
+def get_url(url: str, state: dict, cache_key: str, *, timeout=(8, 25), params=None, accept=None):
     """GET with conditional headers and bounded retries; returns (body, response)."""
     cache = state.setdefault("http", {}).setdefault(cache_key, {})
-    headers = {}
+    headers = {"Accept":accept} if accept else {}
     if cache.get("etag"):
         headers["If-None-Match"] = cache["etag"]
     if cache.get("last_modified"):

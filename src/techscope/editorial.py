@@ -11,10 +11,10 @@ POSITIVE = ("telecomunicaciones","espectro","radioelectrico","5g","6g","fibra op
 NEGATIVE = ("sector forestal","mercado forestal","industria forestal","licencias de conductor","licencia de conductor","ley del transito","pesca artesanal","salmon","acuicultura","logisfashion","fiordo austral","coordinador electrico nacional","homicidio vial","ciclos electricos")
 DOMAIN_SOURCES = {"csirt-alerts", "subtel-rss","subtel-consultations","anci-news"}
 
-MEDIA_TERMS = ("subtel","telecomunicaciones","espectro radioelectrico","fibra optica","portabilidad","conectividad","data center","centro de datos","centros de datos","ciberseguridad","ciberataque","proteccion de datos","datos personales","regulacion digital","inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electronico","plataformas digitales","gobierno digital","licitaciones tecnologicas","contratacion tecnologica","neutralidad de red","homologacion multibanda","operadores moviles","infraestructura digital","5g privado","internet satelital","compras publicas de tecnologia","derechos digitales","gobernanza de internet","regulacion de plataformas","economia digital","soberania digital","transformacion digital","identidad digital","interoperabilidad","servicios digitales","violencia digital","desinformacion digital","algoritmos","inversion tecnologica","openai","starlink","autenticacion multifactor","telefonia movil","robo de cables","talento digital","evento digital","compras online","5g","algoritmic","seguridad digital","era digital")
+MEDIA_TERMS = ("subtel","telecomunicaciones","espectro radioelectrico","fibra optica","portabilidad","conectividad","data center","centro de datos","centros de datos","ciberseguridad","ciberataque","proteccion de datos","datos personales","regulacion digital","inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electronico","plataformas digitales","gobierno digital","licitaciones tecnologicas","contratacion tecnologica","neutralidad de red","homologacion multibanda","operadores moviles","infraestructura digital","5g privado","internet satelital","compras publicas de tecnologia","derechos digitales","gobernanza de internet","regulacion de plataformas","economia digital","soberania digital","transformacion digital","identidad digital","interoperabilidad","servicios digitales","violencia digital","desinformacion digital","algoritmos","inversion tecnologica","openai","starlink","autenticacion multifactor","telefonia movil","robo de cables","talento digital","evento digital","compras online","5g","algoritmic","seguridad digital","era digital","deep web","datos de acceso","satelites")
 MEDIA_DOMAINS = {"pisapapeles-rss":"pisapapeles.net","press-general-ciper":"ciperchile.cl","press-special-dpl":"dplnews.com","press-special-telesemana":"telesemana.com","press-general-chocale":"chocale.cl","press-general-df":"df.cl","press-special-observacom":"observacom.org","guild-derechos-digitales":"derechosdigitales.org"}
 
-MEDIA_DOMAINS.update({"press-general-exante":"ex-ante.cl","guild-acti":"acti.cl","guild-chiledata":"chiledatacenters.com","guild-chiletelcos":"chiletelcos.cl","guild-sofofa":"sofofa.cl","press-special-itsitio":"itsitio.com","press-general-mostrador":"elmostrador.cl"})
+MEDIA_DOMAINS.update({"press-general-exante":"ex-ante.cl","guild-acti":"acti.cl","guild-chiledata":"chiledatacenters.com","guild-chiletelcos":"chiletelcos.cl","guild-sofofa":"sofofa.cl","press-special-itsitio":"itsitio.com","press-general-mostrador":"elmostrador.cl","press-general-biobio":"biobiochile.cl"})
 
 def chile_context(record):
     subject=normalized(str(record.get("title") or "")+" "+str(record.get("summary") or ""))
@@ -46,6 +46,22 @@ def editorial_score(record, now):
     novelty=4 if impact>=4 else 2
     return round(6*impact+5*sector+4*recency+3*source+2*novelty,2)
 
+def same_news_event(a,b):
+    """Conservative cross-source similarity, retaining all documents in the archive."""
+    if a.get("record_type")!="noticia" or b.get("record_type")!="noticia" or a.get("source_id")==b.get("source_id"):return False
+    pa,pb=publication_time(a),publication_time(b)
+    if not pa or not pb or abs((pa-pb).total_seconds())>172800:return False
+    ta,tb=normalized(a.get("title")),normalized(b.get("title"))
+    if not ta or not tb:return False
+    na,nb=set(re.findall(r"\d+(?:[.,-]\d+)*",ta)),set(re.findall(r"\d+(?:[.,-]\d+)*",tb))
+    if na and nb and na!=nb:return False
+    stop={"de","la","el","los","las","en","y","a","por","para","un","una","del","al","que","con","su","se","chile"}
+    wa,wb=(set(re.findall(r"[a-z0-9]+",t))-stop for t in (ta,tb))
+    if min(len(wa),len(wb))<5:return False
+    if any((word in wa)!=(word in wb) for word in ("rechaza","rechazado","aprueba","aprobado","suspende","deroga")):return False
+    shared=len(wa&wb)
+    return shared>=6 and shared/len(wa|wb)>=0.65 and shared/min(len(wa),len(wb))>=0.85
+
 def ranked_editorial(records, now):
     """Deduplicate exact canonical article URLs and identified laws, preserving archive."""
     unique=unique_weekly(records)
@@ -57,6 +73,10 @@ def ranked_editorial(records, now):
         key=(u.netloc.lower(),u.path.rstrip("/"),u.query)
         if key in seen and key[1]:continue
         seen.add(key)
+        duplicate=next((existing for existing in out if same_news_event(existing,r)),None)
+        if duplicate is not None:
+            duplicate.setdefault("related_coverage",[]).append({"title":r.get("title"),"url":r.get("url"),"organization":r.get("organization")})
+            continue
         out.append({**r,"editorial_score":editorial_score(r,now)})
     return out
 
@@ -104,9 +124,10 @@ def automatic_documentary(record):
     title=normalized(record.get("title"))
     from urllib.parse import urlparse
     host=(urlparse(record.get("url","")).hostname or "").lower()
-    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl","tdlc-news":"tdlc.cl","cmf-comunicados":"cmfchile.cl","contraloria-noticias":"contraloria.cl","cplt-noticias":"consejotransparencia.cl","cne-prensa":"cne.cl","sernac-noticias":"sernac.cl","segegob-noticias":"msgg.gob.cl","economia-noticias":"economia.gob.cl","hacienda-noticias":"hacienda.cl"}
+    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl","tdlc-news":"tdlc.cl","cmf-comunicados":"cmfchile.cl","contraloria-noticias":"contraloria.cl","cplt-noticias":"consejotransparencia.cl","cne-prensa":"cne.cl","sernac-noticias":"sernac.cl","segegob-noticias":"msgg.gob.cl","economia-noticias":"economia.gob.cl","hacienda-noticias":"hacienda.cl","gobierno-noticias":"gob.cl","camara-votaciones":"camara.cl"}
     domain=allowed.get(source)
     if not domain or not (host==domain or host.endswith("."+domain) or (source=="sernac-noticias" and host in {"economia.gob.cl","www.economia.gob.cl"})):return False
+    if source=="camara-votaciones":return record.get("record_type")=="votacion" and bool(record.get("vote_totals") and record.get("official_identifier") and record.get("bulletin"))
     terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai","medios de pago","tarjetas de pago","finanzas abiertas","fintech","fintec","violencia digital","seguridad de la informacion","economia digital","derechos digitales")
     return any(t in title for t in terms) and len(title)>24
 

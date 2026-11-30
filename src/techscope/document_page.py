@@ -5,7 +5,7 @@ from .navigation import header
 from .static_pages import editorial_title, readable_date
 
 VERSION = "20261130-premium2"
-TYPES={"dictamen":"Dictamen de Contraloría","norma":"Normativa","proyecto":"Proyecto legislativo","consulta":"Consulta pública","noticia":"Noticia o comunicado","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Evento"}
+TYPES={"votacion":"Votación legislativa","dictamen":"Dictamen de Contraloría","norma":"Normativa","proyecto":"Proyecto legislativo","consulta":"Consulta pública","noticia":"Noticia o comunicado","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Evento"}
 def e(v): return escape(str(v or ""),quote=True)
 def safe_url(v):
     if not isinstance(v,str): return ""
