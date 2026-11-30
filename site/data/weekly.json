@@ -1,15 +1,29 @@
 {
-  "generated_at": "2026-11-30T01:46:52Z",
-  "period_start": "2026-11-23T01:46:52Z",
-  "period_end": "2026-11-30T01:46:52Z",
+  "generated_at": "2026-11-30T01:51:33Z",
+  "period_start": "2026-11-23T01:51:33Z",
+  "period_end": "2026-11-30T01:51:33Z",
   "coverage": "parcial · 2 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "Observacom · Chile",
     "SEC · consultas públicas de protocolos"
   ],
-  "item_count": 8,
+  "item_count": 11,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "tdlc-news:https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
+      "title": "27/11/2026 TDLC dicta resolución sobre Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772 El 26 de noviembre de 2026, el Tribunal de Defensa de la Libre Competencia dictó la resolución N° 94/2026 en autos Rol NC N° 543-25 caratulados “Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772”. Metro Emisora de Medios de Pago S.A. […]",
+      "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
+      "url": "https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "published_at": "2026-11-27T12:00:00Z",
+      "last_change_at": "2026-11-29T04:05:38Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "tdlc-news",
+      "regulatory_item": null,
+      "editorial_score": 92.85
+    },
     {
       "id": "diario-oficial:CVE-2909658",
       "title": "Extracto de Notificación Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución Nº 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
@@ -36,7 +50,21 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 81.72
+      "editorial_score": 81.71
+    },
+    {
+      "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
+      "title": "25/11/2026 TDLC fija fecha de audiencia en causa AE N°42-26 “Acuerdo extrajudicial entre Fiscalía Nacional Económica e I-MED S.A.” para el 1° de diciembre de 2026 En los autos Rol AE N° 42-26, caratulados “Acuerdo extrajudicial entre Fiscalía Nacional Económica e I-MED S.A.”, el Tribunal de Defensa de la Libre Competencia, con fecha 25 de noviembre de 2026, fijó fecha para la audiencia señalada en el artículo 39 letra ñ) del Decreto Ley N° 211 para el 1° de diciembre de […]",
+      "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
+      "url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "published_at": "2026-11-25T12:00:00Z",
+      "last_change_at": "2026-11-29T04:05:38Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "tdlc-news",
+      "regulatory_item": null,
+      "editorial_score": 78.85
     },
     {
       "id": "regulatory-Ley 21.855",
@@ -64,7 +92,21 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 73.63
+      "editorial_score": 73.62
+    },
+    {
+      "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29426",
+      "title": "María Jaraquemada destacó cómo la información pública ayuda a enfrentar la violencia digital contra las mujeres",
+      "summary": "La presidenta del Consejo para la Transparencia (CPLT), María Jaraquemada, participó este jueves en el diálogo “Democracia sin violencia digital”, realizado en el ex Congreso Nacional, en Santiago. El encuentro abordó cómo las amenazas y el hostigamiento en redes sociales pueden desalentar la partic",
+      "url": "https://www.consejotransparencia.cl/maria-jaraquemada-destaco-como-la-informacion-publica-ayuda-a-enfrentar-la-violencia-digital-contra-las-mujeres/",
+      "organization": "Consejo para la Transparencia",
+      "published_at": "2026-11-26T21:24:58Z",
+      "last_change_at": "2026-11-29T14:33:11Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "cplt-noticias",
+      "regulatory_item": null,
+      "editorial_score": 69.63
     },
     {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=49967",
@@ -79,48 +121,6 @@
       "source_id": "subtel-rss",
       "regulatory_item": null,
       "editorial_score": 69.12
-    },
-    {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=278794",
-      "title": "ChatGPT prepara una integración más profunda con Android para competir con Gemini",
-      "summary": "Lee la nota original en el siguiente link: ChatGPT prepara una integración más profunda con Android para competir con Gemini OpenAI estaría desarrollando nuevas funciones para convertir a ChatGPT en una alternativa más completa a Gemini como asistente de Android. Lee la nota original en el siguiente link: ChatGPT prepara una integración más profunda con Android para competir con Gemini Pisapapeles",
-      "url": "https://pisapapeles.net/chatgpt-prepara-una-integracion-mas-profunda-con-android-para-competir-con-gemini/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-11-28T01:06:31Z",
-      "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "source_id": "pisapapeles-rss",
-      "regulatory_item": null,
-      "editorial_score": 65.94
-    },
-    {
-      "id": "subtel-rss:https://www.subtel.gob.cl/?p=49960",
-      "title": "Se abre proceso de postulación para integrar el Consejo de la Sociedad Civil de la Subsecretaría de Telecomunicaciones",
-      "summary": "Proceso se extenderá hasta el 29 de noviembre. Existen siete cupos para integrar el Consejo. Conoce todos los antecedentes necesarios […]",
-      "url": "https://www.subtel.gob.cl/se-abre-proceso-de-postulacion-para-integrar-el-consejo-de-la-sociedad-civil-de-la-subsecretaria-de-telecomunicaciones/",
-      "organization": "Subsecretaría de Telecomunicaciones de Chile",
-      "published_at": "2026-11-24T20:09:48Z",
-      "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "source_id": "subtel-rss",
-      "regulatory_item": null,
-      "editorial_score": 65.53
-    },
-    {
-      "id": "press-special-telesemana:https://www.telesemana.com/?p=159128",
-      "title": "Claro activa una estación 5G en Liucura tras la recepción técnica de Subtel",
-      "summary": "Claro Chile puso en servicio una estación base 5G en Liucura, localidad cordillerana de la comuna de Lonquimay, en la Región de La Araucanía, después de que la Subsecretaría de Telecomunicaciones (Subtel) recibiera las obras sin observacion",
-      "url": "https://www.telesemana.com/blog/2026/11/26/claro-activa-una-estacion-5g-en-liucura-tras-la-recepcion-tecnica-de-subtel/",
-      "organization": "TeleSemana.com",
-      "published_at": "2026-11-26T16:24:03Z",
-      "last_change_at": "2026-11-29T04:18:00Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "source_id": "press-special-telesemana",
-      "regulatory_item": null,
-      "editorial_score": 63.22
     }
   ]
 }
