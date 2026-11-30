@@ -11,7 +11,8 @@ from zoneinfo import ZoneInfo
 
 from .editorial import partition, publication_time, ranked_editorial
 from .pipeline import iso, now_utc, parse_instant
-from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json\nfrom .static_pages import editorial_title
+from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
+from .static_pages import editorial_title
 from email.utils import format_datetime
 from urllib.parse import urljoin
 
