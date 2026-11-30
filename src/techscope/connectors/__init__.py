@@ -1,4 +1,4 @@
-from . import media_metadata
+from . import media_metadata, ine_employment
 from . import (
     anci, bcn, bcn_open_data, camara, camara_agenda, censo2024, chilecompra, diario_oficial, subtel_consultations,
     nic_domains, tdlc_news, science, anci_norms, bcch_online, gobierno_digital, subtel_traffic, mop_dpa, rss, senado, subtel_statistics, world_bank,
@@ -37,6 +37,7 @@ CONNECTORS = {
 }
 
 DATASET_CONNECTORS = {
+    "ine_employment": ine_employment.fetch,
     "sea_coeva": sea_coeva.fetch,
     "sea_e_seia": sea_e_seia.fetch,
     "nic_domains": nic_domains.fetch,

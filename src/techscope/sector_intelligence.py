@@ -8,7 +8,7 @@ SECTOR_TERMS = ("data center","telecomunic","tecnolog","digital","inteligencia a
 BUSINESS_TERMS = ("adquisici","fusion","inversi","asociaci","alianza","concentracion","financiamiento","expansion","capital")
 def business_record(record):
     title=normalized(record.get("title") or "")
-    return editorial_eligible(record) and any(x in title for x in SECTOR_TERMS) and any(x in title for x in BUSINESS_TERMS)
+    return editorial_eligible(record) and any(x in title for x in SECTOR_TERMS) and (any(x in title for x in BUSINESS_TERMS) or (record.get("source_id")=="investchile-blog" and any(x in title for x in ("pone en marcha","inaugur","instal","lanzamiento"))))
 
 def build_snapshot(records):
     curated=read_json(DATA/"curated/sector_intelligence.json",{})
@@ -19,6 +19,13 @@ def build_snapshot(records):
     commerce=next((x for x in read_json(DATA/"datasets/bcch-online.json",{}).get("indicators",[]) if x.get("id")=="bcch-online-share"),{})
     recent=sorted((r for r in records if business_record(r)),key=lambda x:x.get("published_at") or "",reverse=True)[:30]
     result={**curated,"seia":{"captured_at":seia.get("captured_at"),"source_url":seia.get("source_url"),"items":[{k:r.get(k) for k in FIELDS} for r in items.values()]},"telecom":read_json(DATA/"curated/telecom_dashboard.json",{}),"commerce":commerce,"associations":[x for x in pub.get("accounts",[]) if x.get("kind")=="Gremial"],"obligations":read_json(DATA/"curated/cyber_obligations.json",{}).get("items",[]),"ai_framework":[x for x in framework if x.get("sector")=="ia-datos"],"business_records":[{k:r.get(k) for k in ("title","url","published_at","organization","record_type","editorial_status")} for r in recent]}
+    employment=read_json(DATA/"datasets/ine-employment-ict.json",{})
+    result["employment_series"]=employment
+    values=employment.get("observations",[])
+    if values:
+        latest=values[-1]
+        result["employment"]={**result.get("employment",{}),**latest}
+    result["anci_instruments"]=[{k:r.get(k) for k in ("title","url","published_at","organization","record_type","editorial_status")} for r in sorted((r for r in records if r.get("record_type")=="norma" and ("anci" in normalized(r.get("source_id") or "") or "agencia nacional de ciberseguridad" in normalized(r.get("organization") or "")) and editorial_eligible(r)),key=lambda r:r.get("published_at") or "",reverse=True)[:30]]
     atomic_json(SITE/"data/sector-intelligence.json",result)
     return result
 

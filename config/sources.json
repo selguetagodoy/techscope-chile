@@ -2877,6 +2877,41 @@
         "vumar"
       ],
       "max_articles": 8
+    },
+    {
+      "id": "ine-employment-ict",
+      "name": "INE · empleo en información y comunicaciones",
+      "kind": "dataset",
+      "connector": "ine_employment",
+      "url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
+      "frequency_hours": 24,
+      "enabled": true,
+      "priority": "A"
+    },
+    {
+      "id": "investchile-blog",
+      "name": "InvestChile · actualidad de inversiones",
+      "organization": "InvestChile",
+      "connector": "rss",
+      "url": "https://blog.investchile.gob.cl/rss.xml",
+      "frequency_hours": 12,
+      "enabled": true,
+      "terms": [
+        "data center",
+        "centro de datos",
+        "tecnología",
+        "servicios globales",
+        "inteligencia artificial",
+        "fintech",
+        "software",
+        "nube",
+        "telecomunicaciones"
+      ],
+      "summary_limit": 240,
+      "record_type": "noticia",
+      "record_types": [
+        "noticia"
+      ]
     }
   ]
 }
