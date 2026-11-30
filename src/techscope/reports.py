@@ -84,20 +84,53 @@ def _coverage(status_doc: dict, sources_config: dict, now: datetime):
 
 
 def canonical_editions(items, timezone_name="America/Santiago"):
-    """Expose one daily edition per local day; retain historical files on disk."""
+    """Expose one edition per local day/week/month, preferring stable daily IDs."""
+    zone = ZoneInfo(timezone_name)
     editions = {}
     for item in items:
+        kind = item.get("kind")
         stamp = parse_instant(item.get("generated_at"))
-        if item.get("kind") == "daily" and stamp:
-            key = ("daily", stamp.astimezone(ZoneInfo(timezone_name)).date().isoformat())
+        period = parse_instant(item.get("period_start")) or stamp
+        if kind == "daily" and stamp:
+            key = ("daily", stamp.astimezone(zone).date().isoformat())
+        elif kind == "weekly" and period:
+            key = ("weekly", period.astimezone(zone).strftime("%G-W%V"))
+        elif kind == "monthly" and period:
+            key = ("monthly", period.astimezone(zone).strftime("%Y-%m"))
         else:
             key = ("other", item.get("report_id"))
         old = editions.get(key)
-        stable = lambda r: r.get("kind") == "daily" and len(str(r.get("report_id", ""))) == 14
-        score = lambda r: (stable(r), bool(r.get("item_count", 0)), str(r.get("generated_at") or ""))
+        report_id = str(item.get("report_id") or "")
+        stable = kind == "daily" and len(report_id) == 14 and report_id.endswith("-daily")
+        score = lambda row: (
+            row.get("kind") == "daily" and len(str(row.get("report_id") or "")) == 14 and str(row.get("report_id") or "").endswith("-daily"),
+            int(row.get("item_count") or 0) > 0,
+            str(row.get("generated_at") or ""),
+        )
         if old is None or score(item) > score(old):
             editions[key] = item
-    return sorted(editions.values(), key=lambda r: str(r.get("generated_at") or ""), reverse=True)
+    return sorted(editions.values(), key=lambda row: str(row.get("generated_at") or ""), reverse=True)
+
+
+def _visible_editions(items, timezone_name, now):
+    """Keep positive editions and today's clean no-news daily cut only."""
+    zone = ZoneInfo(timezone_name)
+    today = now.astimezone(zone).date()
+    visible = []
+    for item in items:
+        try:
+            has_items = int(item.get("item_count") or 0) > 0
+        except (TypeError, ValueError):
+            has_items = False
+        stamp = parse_instant(item.get("generated_at"))
+        current_empty_daily = (
+            item.get("kind") == "daily"
+            and stamp is not None
+            and stamp.astimezone(zone).date() == today
+        )
+        if has_items or current_empty_daily:
+            visible.append(item)
+    return canonical_editions(visible, timezone_name)
 
 def _write_feed(index, now, timezone_name):
     rss = ET.Element("rss", version="2.0")
@@ -107,8 +140,8 @@ def _write_feed(index, now, timezone_name):
     base_url = "https://selguetagodoy.github.io/techscope-chile/"
     ET.SubElement(channel, "link").text = base_url
     ET.SubElement(channel, "lastBuildDate").text = format_datetime(now.astimezone(ZoneInfo(timezone_name)))
-    latest_daily = next((row for row in index if row.get("kind") == "daily" and int(row.get("item_count") or 0) > 0), None)
-    if latest_daily:
+    latest_daily = next((row for row in index if row.get("kind") == "daily"), None)
+    if latest_daily and int(latest_daily.get("item_count") or 0) > 0:
         entry = ET.SubElement(channel, "item")
         stamp = parse_instant(latest_daily.get("generated_at"))
         label = stamp.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y") if stamp else ""
@@ -138,9 +171,9 @@ def generate(kind: str = "daily"):
     regulatory_items = _regulatory_in_window(
         read_json(DATA / "curated/regulatory_framework.json", []), start, end, timezone_name
     )
-    if not changed and not regulatory_items:
+    if not changed and not regulatory_items and kind != "daily":
         existing = read_json(SITE / "reportes/index.json", [])
-        visible = canonical_editions([row for row in existing if int(row.get("item_count") or 0) > 0], timezone_name)
+        visible = _visible_editions(existing, timezone_name, now)
         atomic_json(SITE / "reportes/index.json", visible[:120])
         _write_feed(visible, now, timezone_name)
         return {"kind":kind,"item_count":0,"published":False,"reason":"sin novedades verificables"}
@@ -304,7 +337,7 @@ def generate(kind: str = "daily"):
             "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "regulatory_item")} for r in weekly_items[:8]],
         })
     index = read_json(SITE / "reportes/index.json", [])
-    index = canonical_editions([summary] + [r for r in index if r.get("item_count",0)>0], timezone_name)
+    index = _visible_editions([summary] + index, timezone_name, now)
     atomic_json(SITE / "reportes/index.json", index[:120])
     _write_feed(index, now, timezone_name)
     state["report_cursors"][cursor_key] = iso(now)
