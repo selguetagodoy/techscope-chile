@@ -33,13 +33,16 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         root = etree.fromstring(body)
     except etree.XMLSyntaxError as exc:
         raise FetchError(f"Feed RSS/Atom inválido: {exc}") from exc
-    channel_title = _value(root, {"title"}) or source["name"]
+    if local_name(root) not in {"rss", "feed", "rdf"}:
+        raise FetchError("La respuesta no es un documento RSS/Atom")
+    channel_title = source.get("organization") or _value(root, {"title"}) or source["name"]
     entries = [n for n in root.iter() if local_name(n) in {"item", "entry"}]
     output = []
     counters={"received":len(entries),"topic_discarded":0,"country_discarded":0,"invalid":0,"accepted":0}
     for entry in entries:
         title = _value(entry, {"title"})
-        url = _value(entry, {"link"})
+        alternate = next((child.get("href") for child in entry if local_name(child) == "link" and child.get("href") and child.get("rel", "alternate") == "alternate"), None)
+        url = alternate or _value(entry, {"link"})
         if url and not url.startswith(("http://", "https://")):
             url = canonical_url(url, response.url)
         desc = _value(entry, {"description", "encoded", "summary", "content"}) or ""
@@ -78,7 +81,7 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
             record_type=source.get("record_type", "noticia"),
             extra=source.get("record_extra") if isinstance(source.get("record_extra"), dict) else None,
         )
-        if record:
+        if record and record.get("published_at"):
             output.append(record)
         else:
             counters["invalid"]+=1

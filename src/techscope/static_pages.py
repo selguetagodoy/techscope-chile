@@ -160,9 +160,10 @@ def build_pages(records, weekly, status, stats):
         urgent=' class="deadline-urgent"' if 0<=days<7 else ""
         return f'<li><time{urgent} datetime="{e(row.get("closing_date"))}">{e(readable_date(row.get("closing_date")))}</time><a href="{e(row.get("url") or "calendario/")}">{e(row.get("title"))}</a><span>{e(row.get("organization"))}</span></li>'
     deadlines_markup="".join(deadline_row(row) for row in home_doc["deadlines"][:3]) or '<li class="empty-state">No hay cierres próximos confirmados en las fuentes cargadas.</li>'
+    keys_markup = "".join(key_cards) or '<p class="empty-state">No hay novedades confirmadas en este corte.</p>'
     brief=(f'<section id="homepage-brief" class="home-brief section" data-view="resumen" aria-labelledby="brief-title">'
            f'<div class="home-brief-heading"><div><p class="eyebrow">LECTURA EDITORIAL · {e(readable_date(cut) if cut else "Corte disponible")}</p><h2 id="brief-title">Claves de la semana</h2></div><a href="reportes/">Ver reportes →</a></div>'
-           f'<div class="home-key-grid">{"".join(key_cards) or "<p class=\"empty-state\">No hay novedades confirmadas en este corte.</p>"}</div>'
+           f'<div class="home-key-grid">{keys_markup}</div>'
            f'<div class="home-deadlines"><div><p class="eyebrow">AGENDA</p><h2>Próximos plazos</h2><p>Fechas y trámites con respaldo en la fuente oficial.</p></div><ul>{deadlines_markup}</ul><a href="calendario/">Abrir calendario →</a></div></section>')
     hero=re.search(r'<section class="hero"[^>]*>.*?</section>',template,re.S)
     if hero:
