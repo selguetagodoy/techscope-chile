@@ -35,10 +35,14 @@ def build_home(site, records, now, timezone_name):
         "headline": "¿Qué cambió hoy?",
         "dek": "Normas, dictámenes, consultas y publicaciones recientes sobre regulación digital en Chile.",
         "keys": keys,
-        "source_health": {"state": state},
+        "source_health": {"state": state, "available": active, "total": len(rows)},
     }
-    from .editorial_home import update_home
-    local = now.astimezone(ZoneInfo(timezone_name))
-    update_home(site, records, [], [], [], local)
+    if (site / "index.html").exists():
+        from .editorial_home import update_home
+        local = now.astimezone(ZoneInfo(timezone_name))
+        weekly = read_json(site / "data/weekly.json", {}) or {}
+        events = read_json(site / "data/events.json", {}) or {}
+        calendar = read_json(site / "data/regulatory-calendar.json", {}) or {}
+        update_home(site, records, weekly.get("items", []), events.get("items", []), calendar.get("items", []), local)
     atomic_text(path, json.dumps(home, ensure_ascii=False, separators=(",", ":")))
     return home

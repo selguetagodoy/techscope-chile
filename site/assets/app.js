@@ -390,7 +390,7 @@
       const label=s.status==='active'?'Activa':s.status==='manual'?'Manual':'Parcial';
       const stateClass=s.status==='active'?'ok':s.status==='manual'?'manual':'partial';
       const last=s.last_success_at?'Última actualización: '+fmtDate(s.last_success_at):'Sin actualización registrada';
-      const sourceLink=/^https?:\\/\\//i.test(s.url||'')&&!s.url.includes('{')?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>':'';
+      const sourceLink=/^https?:\/\//i.test(s.url||'')&&!s.url.includes('{')?'<a href="'+esc(s.url)+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>':'';
       row.innerHTML='<span class="source-dot '+stateClass+'"></span><span>'+esc(s.name||'Fuente pública')+'<small>'+esc(last)+'</small><small>'+sourceLink+'</small></span><span class="source-status">'+label+'</span>';
       target.appendChild(row);
     }
