@@ -391,7 +391,7 @@
     {
       "id": "subtel-traffic-fixed",
       "title": "Tráfico mensual de Internet fija",
-      "unit": "TB",
+      "unit": "EB",
       "frequency": "mensual",
       "source": "SUBTEL",
       "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
@@ -402,7 +402,7 @@
     {
       "id": "subtel-traffic-mobile",
       "title": "Tráfico mensual de Internet móvil",
-      "unit": "TB",
+      "unit": "PB",
       "frequency": "mensual",
       "source": "SUBTEL",
       "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",

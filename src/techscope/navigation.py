@@ -27,13 +27,15 @@ def nav(prefix, route):
         parts.append(f'<details class="nav-group{" nav-active" if active else ""}"><summary>{escape(title)}</summary><div class="nav-menu">' + "".join(link(label,path) for label,path in links) + "</div></details>")
         if title == "Temas":
             parts.extend(link(label,path) for label,path in DIRECT_LINKS)
-    return '<nav class="main-nav wrap unified-nav" aria-label="Navegación principal">'+"".join(parts)+"</nav>"
+    return '<nav id="main-nav" class="main-nav wrap unified-nav" aria-label="Navegación principal">'+"".join(parts)+"</nav>"
 
 def header(prefix, route):
     return ('<header class="site-header"><div class="header-row wrap">'
             f'<a class="brand" href="{prefix}"><span class="brand-mark" aria-hidden="true">T</span><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a>'
-            f'<a class="quiet-button nav-search" href="{prefix}buscar/">Buscar en TechScope</a>'
-            f'<a class="source-link" href="{prefix}fuentes/">Fuentes y actualización</a></div>{nav(prefix,route)}</header>')
+            f'<button class="mobile-menu-toggle" id="main-menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span><span>Menú</span></button>'
+            f'<a class="quiet-button nav-search" href="{prefix}buscar/">Buscar</a>'
+            f'<a class="source-link" href="{prefix}fuentes/"><span class="coverage-dot" aria-hidden="true"></span><span>Fuentes</span></a>'
+            f'<a class="header-demo" href="mailto:e.elguetagodoy@gmail.com?subject=Solicitud%20de%20demo%20TechScope%20Chile">Solicitar demo</a></div>{nav(prefix,route)}</header>')
 
 def home_order(text):
     # Preserve the IDs used by the data renderers. Only reorder the sections.
@@ -55,6 +57,28 @@ def home_order(text):
         text=text[:old.start()]+new[0]+text[old.end():]
     return text
 
+def premium_home(text):
+    """Keep the homepage to its editorial content; every interactive view has its own route."""
+    tokens=list(re.finditer(r'</?section\b[^>]*>',text,re.I|re.S));stack=[];remove=[];brief_seen=False
+    for token in tokens:
+        tag=token.group(0)
+        if tag.startswith('</'):
+            if not stack:continue
+            should_remove,start,is_root=stack.pop()
+            if is_root and should_remove:remove.append((start,token.end()))
+            continue
+        root=not stack
+        if root:
+            keep='class="hero"' in tag
+            if 'id="homepage-brief"' in tag and not brief_seen:keep=True;brief_seen=True
+        else:keep=True
+        should_remove=(stack[-1][0] if stack else not keep)
+        stack.append((should_remove,token.start(),root))
+    for start,end in reversed(remove):text=text[:start]+text[end:]
+    text=re.sub(r'<dialog\b[^>]*id="doc-drawer"[^>]*>.*?</dialog>','',text,count=1,flags=re.S)
+    text=re.sub(r'<details\b[^>]*id="optional-coverage"[^>]*>.*?</details>','',text,count=1,flags=re.S)
+    return text
+
 def normalize(site=SITE):
     pages = [site/"index.html", *sorted(site.glob("*/index.html"))]
     for page in pages:
@@ -68,8 +92,10 @@ def normalize(site=SITE):
             text=re.sub(r'<script\b[^>]*src="https://(?:cdn\.jsdelivr\.net/npm/chart\.js|unpkg\.com/leaflet@)[^"]*"[^>]*>\s*</script>', '', text)
             text=re.sub(r'<link\b[^>]*href="https://unpkg\.com/leaflet@[^"]+\.css"[^>]*>', '', text)
 
-        text=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis.com/css2\?[^"]+">','',text)
-        text=text.replace("</head>",'<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap"></head>',1)
+        text=re.sub(r'<link\b[^>]*href="https://fonts\.googleapis\.com/css2\?[^"]+"[^>]*>', '', text)
+        text=re.sub(r'<link\b[^>]*rel="preconnect"[^>]*href="https://fonts\.(?:googleapis|gstatic)\.com"[^>]*>', '', text)
+        if f'{prefix}assets/fonts.css' not in text:
+            text=text.replace("</head>",f'<link rel="stylesheet" href="{prefix}assets/fonts.css"></head>',1)
         if '<option value="dictamen">' not in text:
             text=text.replace('<option value="norma">Norma</option>','<option value="norma">Norma</option><option value="dictamen">Dictamen de Contraloría</option>')
         text=text.replace("Bolet?n Oficial","Boletín Oficial").replace("Ver bolet?n ?","Ver boletín →")
@@ -79,14 +105,21 @@ def normalize(site=SITE):
             text=re.sub(r'<header\b.*?</header>',lambda _:header(prefix,route),text,count=1,flags=re.S)
         else:
             text=text.replace("<body>","<body>"+header(prefix,route),1)
+        if 'id="main-menu-toggle"' not in text:
+            text=text.replace('<label class="search-box">','<button class="mobile-menu-toggle" id="main-menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span><span>Menú</span></button><label class="search-box">',1)
+        text=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',f'<a class="source-link" id="header-update" href="{prefix}fuentes/" aria-label="Estado de las fuentes: consultar metodología"><span class="coverage-dot" aria-hidden="true"></span><span>Fuentes</span></a><a class="header-demo" href="mailto:e.elguetagodoy@gmail.com?subject=Solicitud%20de%20demo%20TechScope%20Chile">Solicitar demo</a>',text,count=1,flags=re.S)
+        text=re.sub(r'<a href="mailto:[^"]*subject=Solicitud[^"]*">Solicitar demo</a>', '', text, flags=re.I)
         text=re.sub(r'<span class="brand-mark" aria-hidden="true">.*?</span>',lambda _:f'<span class="brand-mark" aria-hidden="true"><img src="{prefix}assets/brand.svg" alt="" width="44" height="44"></span>',text,count=1,flags=re.S)
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
         if 'assets/navigation.js' in text:
-            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-ux-review2',text)
+            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-premium2',text)
         else:
-            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-ux-review2" defer></script></body>',1)
-        footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto independiente creado por Sebastián Elgueta Godoy. Información pública con trazabilidad documental.</p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://selguetagodoy.github.io/bio-en.html" target="_blank" rel="noopener noreferrer">Perfil del creador ↗</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="https://github.com/selguetagodoy/techscope-chile">Repositorio</a><a href="{prefix}reportes/">Reportes</a></nav></footer>')
+            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-premium2" defer></script></body>',1)
+        if route=="":
+            text=re.sub(r'<script\b[^>]*src="(?:\./)?assets/(?:app\.js|digital-inclusion\.js)(?:\?[^"]*)?"[^>]*>\s*</script>', '', text)
+        footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto independiente creado por Sebastián Elgueta Godoy. Información pública con trazabilidad documental.</p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:e.elguetagodoy@gmail.com">e.elguetagodoy@gmail.com</a><a href="mailto:e.elguetagodoy@gmail.com?subject=Aviso%20de%20norma%20o%20noticia%20TechScope%20Chile">Sugerir una norma o noticia</a><a href="https://selguetagodoy.github.io/bio-en.html" target="_blank" rel="noopener noreferrer">Perfil del creador ↗</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="https://github.com/selguetagodoy/techscope-chile">Repositorio</a><a href="{prefix}reportes/">Reportes</a></nav></footer>')
+        footer=re.sub(r'<a href="mailto:[^"]*subject=Solicitud[^"]*">Solicitar demo</a>', '', footer, flags=re.I)
         if re.search(r'<footer class="page-footer[^"]*"',text):
             text=re.sub(r'<footer class="page-footer[^"]*"[^>]*>.*?</footer>',lambda _:footer,text,count=1,flags=re.S)
         else:
@@ -96,7 +129,7 @@ def normalize(site=SITE):
             tile_html="".join(f'<a href="{path}"><strong>{escape(title)}</strong><span>{escape(desc)}</span></a>' for title,desc,path in tiles)
             text=re.sub(r'(<section data-view="resumen" class="section sector-entry">.*?<div class="sector-tiles">).*?(</div>)',lambda m:m[1]+tile_html+m[2],text,count=1,flags=re.S)
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)
-        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=20261130-ux-review2',text)
+        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=20261130-premium2',text)
         text=re.sub(r'(assets/sector\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         if not route:
@@ -105,19 +138,20 @@ def normalize(site=SITE):
             title=f"{TITLES[route]} | TechScope Chile"
             text=re.sub(r'<title>.*?</title>',f'<title>{escape(title)}</title>',text,count=1,flags=re.S)
             text=re.sub(r'<meta property="og:title" content="[^"]*">',f'<meta property="og:title" content="{escape(title)}">',text,count=1)
-        text=text.replace("TRES OBSERVATORIOS", "ÁREAS DE SEGUIMIENTO").replace("Explorar biblioteca normativa →","Biblioteca normativa →")
-        if route in {"radar","datos","fuentes","reportes","boletin-oficial","voces","homologaciones","territorio"}:
-            descriptions={"radar":"Radar de documentos, decisiones y actividad legislativa del ecosistema digital chileno.","datos":"Estadísticas de inclusión, conectividad y economía digital de Chile, con datos regionales y comunales.","fuentes":"Catálogo de organismos y fuentes públicas, cobertura y metodología de TechScope Chile.","reportes":"Archivo de cortes diarios y reportes semanales de regulación digital chilena.","boletin-oficial":"Selección de actos oficiales indexados sobre regulación digital chilena y enlaces a su texto original.","voces":"Publicaciones y declaraciones del ecosistema digital, separadas de los actos oficiales.","homologaciones":"Normas técnicas, certificaciones y homologaciones en Chile.","territorio":"Fichas regionales y comunales de conectividad e inclusión digital de Chile."}
-            meta=f'<meta name="description" content="{escape(descriptions[route])}">'
-            if re.search(r'<meta name="description"[^>]*>',text): text=re.sub(r'<meta name="description"[^>]*>',lambda _:meta,text,count=1)
-            else: text=text.replace("</head>",meta+"</head>",1)
-        if route == "datos":
-            text=re.sub(r'<title>.*?</title>','<title>Inclusión y desconexión digital | TechScope Chile</title>',text,count=1,flags=re.S)
+        section_image = "home" if not route else "data" if route=="datos" else "radar" if route in {"radar","buscar","licitaciones"} else "sources" if route in {"fuentes","reportes"} else "sector"
+        image_url = BASE+"assets/og/"+section_image+".png"
+        if 'property="og:image"' not in text:
+            text=text.replace("</head>",f'<meta property="og:image" content="{image_url}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{image_url}"></head>',1)
+        else:
+            text=re.sub(r'<meta property="og:image" content="[^"]*">',f'<meta property="og:image" content="{image_url}">',text,count=1)
         if not re.search(r'<link rel="canonical"',text):
             text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
         elif route in VIEW_ROUTES:
             text=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{BASE}{route}/">',text,count=1)
-        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-ux-review2"',text)
+        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-premium2"',text)
+        if not route:
+            text=premium_home(text)
+        text=re.sub(r'[ \t]+(?=\n)','',text)
         if text!=old: atomic_text(page,text)
 
 if __name__ == "__main__":

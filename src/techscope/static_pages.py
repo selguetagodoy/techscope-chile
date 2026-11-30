@@ -3,7 +3,7 @@ from hashlib import sha256
 from html import escape, unescape
 from pathlib import Path
 import re
-from .storage import SITE, atomic_text
+from .storage import SITE, atomic_json, atomic_text
 
 BASE="https://selguetagodoy.github.io/techscope-chile/"
 VIEWS={"radar":"radar","datos":"datos","licitaciones":"licitaciones","reportes":"reportes","fuentes":"fuentes","buscar":"buscar"}
@@ -12,17 +12,57 @@ def e(v): return escape(str(v or ""),quote=True)
 def slug(record): return sha256(str(record.get("id","")).encode()).hexdigest()[:24]
 
 def date_label(r):
-    return ("Publicado: "+str(r["published_at"])[:10]) if r.get("published_at") else ("Sin fecha de publicación · detectado: "+str(r.get("first_seen_at") or "no informado")[:10])
+    value = r.get("published_at")
+    if value:
+        return "Publicado: " + readable_date(value)
+    seen = r.get("first_seen_at")
+    return "Sin fecha de publicación" + (" · detectado: " + readable_date(seen) if seen else "")
+
+
+def readable_date(value):
+    from datetime import datetime
+    raw = str(value or "")
+    if re.fullmatch(r"\d{4}-\d{2}", raw):
+        month = int(raw[5:7])
+        months = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+        return f"{months[month - 1]} {raw[:4]}" if 1 <= month <= 12 else raw
+    try:
+        date = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if date.tzinfo is not None:
+            from zoneinfo import ZoneInfo
+            date=date.astimezone(ZoneInfo("America/Santiago"))
+        return f"{date.day} {('ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic')[date.month - 1]} {date.year}"
+    except ValueError:
+        return raw
 
 def title_key(value):
     text=unescape(re.sub(r"<[^>]+>", " ", str(value or "")))
     return re.sub(r"\W+", " ", text.casefold()).strip()
 
-def card(r):
+
+def editorial_title(record, overrides=None):
+    explicit = (overrides or {}).get(str(record.get("id") or "")) or (overrides or {}).get(str(record.get("url") or ""))
+    if explicit:
+        return str(explicit)
+    raw = unescape(re.sub(r"<[^>]+>", " ", str(record.get("title") or "Documento sin título"))).strip()
+    raw = re.sub(r"^extracto de notificación\s*[:–—-]?\s*", "", raw, flags=re.I)
+    letters = [char for char in raw if char.isalpha()]
+    if len(letters) >= 12 and sum(char.isupper() for char in letters) / len(letters) >= .78:
+        raw = raw.lower()
+        raw = raw[0].upper() + raw[1:]
+        for acronym in ("N°", "NCG", "CMF", "FNE", "TDLC", "SUBTEL", "ISP", "ANCI", "S.A.", "SpA"):
+            raw = re.sub(rf"\b{re.escape(acronym.casefold())}\b", acronym, raw, flags=re.I)
+    return raw
+
+
+def card(r, overrides=None):
     badge='<p class="editorial-badge">Destacado editorial</p>' if r.get("editorial_status")=="reviewed" else ""
     href=r.get("url") if r.get("regulatory_item") else f"registro/{slug(r)}/"
     external=' target="_blank" rel="noopener noreferrer"' if r.get("regulatory_item") else ""
-    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="{e(href)}"{external}>{e(r.get("title"))}</a>{badge}</article>'
+    label = editorial_title(r, overrides)
+    official = f'<small class="official-title">Título de la fuente: {e(r.get("title"))}</small>' if label != r.get("title") else ""
+    summary = f'<p>{e(str(r.get("summary") or "")[:240])}</p>' if r.get("summary") else ""
+    return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="{e(href)}"{external}>{e(label)}</a>{official}{summary}{badge}</article>'
 
 def replace_block(text,id,content):
     pattern=rf'(<div id="{id}"[^>]*>).*?(</div>\s*<!-- static:{id} -->)'
@@ -41,24 +81,25 @@ def catalog_rows(items):
 
 ROUTE_HEADING_IDS={"radar":"items-title","datos":"inclusion-title","licitaciones":"purchases-title","reportes":"report-title","fuentes":"coverage-title"}
 def route_heading(page,view):
-    """Promote the actual page title; the hidden homepage title is not the route's H1."""
+    """Give each static view a meaningful H1 for readers and search engines."""
     page=re.sub(r'<h1([^>]*)>(.*?)</h1>',r'<h2\1>\2</h2>',page,count=1,flags=re.S)
     if view=="buscar":
-        pattern=r'<h2(\s*)>Buscar en TechScope</h2>'
-    elif view in ROUTE_HEADING_IDS:
+        return re.sub(r'<h2(\s*)>Buscar en TechScope</h2>',r'<h1 class="route-page-title">Buscar en TechScope</h1>',page,count=1)
+    if view in ROUTE_HEADING_IDS:
         pattern=r'<h2(\s+id="'+ROUTE_HEADING_IDS[view]+r'"[^>]*)>(.*?)</h2>'
         return re.sub(pattern,r'<h1\1 class="route-page-title">\2</h1>',page,count=1,flags=re.S)
-    else:
-        return page
-    return re.sub(pattern,r'<h1 class="route-page-title">Buscar en TechScope</h1>',page,count=1)
+    return page
 
 def build_pages(records, weekly, status, stats):
-    template=(SITE/"index.html").read_text(encoding="utf8")
+    template=(SITE.parent/"src/techscope/templates/index.html").read_text(encoding="utf8")
     from .storage import read_json
-    items=read_json(SITE/"data/source-catalog.json",{}).get("items",[])
-    template=template.replace("Ver catastro de fuentes públicas y clasificación A / B / C (incluye fuentes no automatizadas)","Catálogo de fuentes públicas").replace("Automatización<select","Estado<select").replace('<option value="A">A · inmediata</option><option value="B">B · extracción adicional</option><option value="C">C · futura</option>','<option value="Activa">Activa</option><option value="Parcial">Parcial</option><option value="Manual">Manual</option>')
-    if items:
-        template=re.sub(r'(<tbody id="source-catalog-list">).*?(</tbody>)',lambda m:m[1]+catalog_rows(items)+m[2],template,count=1,flags=re.S)
+    title_overrides = read_json(SITE.parent / "data/curated/editorial_titles.json", {})
+    home_editorial = read_json(SITE.parent / "data/curated/home_editorial.json", {})
+    map_config = read_json(SITE.parent / "config/map.json", {})
+    map_attribution=e(map_config.get("attribution") or "Cartografía referencial")
+    map_note=e(map_config.get("note") or "Límites referenciales para visualización.")
+    template=re.sub(r'Cartografía de referencia DPA 2020, servicio MINVU\.',f'Cartografía: {map_attribution}. {map_note}',template,count=1)
+    template=re.sub(r'(<tbody id="source-catalog-list">).*?(</tbody>)',r'\1\2',template,count=1,flags=re.S)
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
     official=[r for r in records if r.get("source_id")!="pisapapeles-rss" and not str(r.get("source_id") or "").startswith(("press-", "guild-")) and r.get("record_type")!="evento"]
     featured={r["id"] for r in weekly[:8]}
@@ -69,18 +110,80 @@ def build_pages(records, weekly, status, stats):
     cut=status.get("generated_at")
     from zoneinfo import ZoneInfo
     local_cut=datetime.fromisoformat(cut.replace("Z","+00:00")).astimezone(ZoneInfo("America/Santiago")) if cut else None
-    source_rows=status.get("sources",[]);source_ok=sum(r.get("status")=="ok" for r in source_rows)
-    metrics=[("Últimos 7 días",recent_count,"Publicación institucional fechada"),("Actos y normas",sum(r.get("record_type")=="norma" for r in official),"Documentos normativos indexados"),("Fuentes al día",f"{source_ok}/{len(source_rows)}","captura correcta en el último corte"),("Último corte",local_cut.strftime("%H:%M") if local_cut else "—",local_cut.strftime("%d-%m-%Y · hora Chile") if local_cut else "Sin fecha")]
-    kpis="".join(f'<div class="executive-metric"><span>{e(k)}</span><strong>{e(v)}</strong><small>{e(n)}</small></div>' for k,v,n in metrics)
-    template=re.sub(r'(<aside[^>]*id="executive-metrics"[^>]*>).*?(</aside>)',lambda m:m[1]+kpis+m[2],template,count=1,flags=re.S)
-    template=replace_block(template,"radar-preview","".join(map(card,recent)))
-    bulletin_block=re.search(r'<div id="home-do-cards"[^>]*>(.*?)</div>',template,re.S)
-    bulletin_titles={title_key(t) for t in re.findall(r'<a\b[^>]*>(.*?)</a>',bulletin_block.group(1),re.S)} if bulletin_block else set()
-    homepage_weekly=[r for r in weekly if title_key(r.get("title")) not in bulletin_titles]
-    template=replace_block(template,"weekly-list","".join(map(card,homepage_weekly[:8])) or '<p class="empty-state">No hay destacados nuevos esta semana. Consulta el Boletín Oficial y el radar documental.</p>')
-    template=replace_block(template,"record-list","".join(map(card,official[:25])))
-    template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="Observatorio de economía digital: documentos oficiales, radar, estadísticas y fuentes de Chile."><meta property="og:title" content="TechScope Chile · Observatorio de Economía Digital"><meta property="og:description" content="Documentos, datos y regulación digital de Chile.">',template,count=1) if 'property="og:title"' not in template else template
-    template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>',lambda m:m[0].split(">")[0]+">"+e("Actualizado: "+local_cut.strftime("%d-%m-%Y %H:%M")+" · hora Chile" if local_cut else "Información y fuentes")+"</a>",template,count=1)
+    template=re.sub(r'<aside[^>]*id="executive-metrics"[^>]*>.*?</aside>', '<aside class="hero-aside executive-metrics" id="executive-metrics" hidden></aside>', template, count=1, flags=re.S)
+    template=replace_block(template,"radar-preview","".join(card(row,title_overrides) for row in recent))
+    homepage_weekly=weekly
+    template=replace_block(template,"weekly-list","".join(card(row,title_overrides) for row in homepage_weekly[:3]) or '<p class="empty-state">No hay destacados nuevos esta semana. Consulta el Boletín Oficial y el radar documental.</p>')
+    def compact_home_record(row):
+        return {"id": row.get("id"), "title": editorial_title(row, title_overrides),
+                "official_title": row.get("title"), "summary": str(row.get("summary") or "")[:260],
+                "url": row.get("url"), "detail_url": row.get("detail_url"),
+                "organization": row.get("organization"), "published_at": row.get("published_at"),
+                "record_type": row.get("record_type"), "source_id": row.get("source_id")}
+    from datetime import date
+    today = datetime.now(ZoneInfo("America/Santiago")).date().isoformat()
+    deadline_rows = read_json(SITE / "data/deadlines.json", {}).get("items", [])
+    deadline_rows = sorted((row for row in deadline_rows if str(row.get("closing_date") or "") >= today), key=lambda row: row.get("closing_date") or "")[:4]
+    source_rows = status.get("sources", [])
+    enabled_count = sum(1 for row in source_rows if row.get("status") == "ok")
+    home_doc = {
+        "schema": 1,
+        "generated_at": cut,
+        "headline": home_editorial.get("headline") or "La agenda digital de Chile, explicada con evidencia",
+        "dek": "Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios.",
+        "editorial_headline": home_editorial.get("headline", ""),
+        "keys": [compact_home_record(row) for row in homepage_weekly[:3]],
+        "deadlines": [{"title": row.get("title"), "organization": row.get("organization"),
+                       "closing_date": row.get("closing_date"), "url": row.get("url"),
+                       "kind": row.get("kind"), "evidence": str(row.get("evidence") or "")[:180]}
+                      for row in deadline_rows],
+        "source_health": {"state": "ok" if source_rows and enabled_count == len(source_rows) else "partial",
+                          "generated_at": cut, "available": enabled_count, "total": len(source_rows)},
+    }
+    atomic_json(SITE / "data/home.json", home_doc)
+    template=replace_block(template,"record-list","".join(card(row,title_overrides) for row in official[:25]))
+    key_cards=[]
+    for index,row in enumerate(home_doc["keys"]):
+        meta=" · ".join(x for x in (readable_date(row.get("published_at")), row.get("organization")) if x)
+        href=row.get("detail_url") or row.get("url") or "radar/"
+        analysis=home_editorial.get("keys",{}).get(row.get("id"))
+        summary=analysis or row.get("summary") or "Consulta el documento original y su contexto en el radar."
+        featured_class=" home-key-lead" if index==0 else ""
+        analysis_label='<span class="home-analysis-label">LECTURA</span> ' if analysis else ''
+        official_title=row.get("official_title")
+        official_markup=('<small class="official-title">Título de la fuente: '+e(official_title)+'</small>') if official_title and official_title!=row.get("title") else ""
+        key_cards.append(f'<article class="home-key{featured_class}"><p class="weekly-meta">{e(meta)}</p><h3><a href="{e(href)}">{e(row.get("title"))}</a></h3>{official_markup}<p class="home-analysis">{analysis_label}{e(summary)}</p><a class="home-key-source" href="{e(row.get("url") or href)}">Fuente y ficha ↗</a></article>')
+    from datetime import date as date_type
+    def deadline_row(row):
+        try:days=(date_type.fromisoformat(str(row.get("closing_date")))-date_type.fromisoformat(today)).days
+        except ValueError:days=99
+        urgent=' class="deadline-urgent"' if 0<=days<7 else ""
+        return f'<li><time{urgent} datetime="{e(row.get("closing_date"))}">{e(readable_date(row.get("closing_date")))}</time><a href="{e(row.get("url") or "calendario/")}">{e(row.get("title"))}</a><span>{e(row.get("organization"))}</span></li>'
+    deadlines_markup="".join(deadline_row(row) for row in home_doc["deadlines"][:3]) or '<li class="empty-state">No hay cierres próximos confirmados en las fuentes cargadas.</li>'
+    brief=(f'<section id="homepage-brief" class="home-brief section" data-view="resumen" aria-labelledby="brief-title">'
+           f'<div class="home-brief-heading"><div><p class="eyebrow">LECTURA EDITORIAL · {e(readable_date(cut) if cut else "Corte disponible")}</p><h2 id="brief-title">Claves de la semana</h2></div><a href="reportes/">Ver reportes →</a></div>'
+           f'<div class="home-key-grid">{"".join(key_cards) or "<p class=\"empty-state\">No hay novedades confirmadas en este corte.</p>"}</div>'
+           f'<div class="home-deadlines"><div><p class="eyebrow">AGENDA</p><h2>Próximos plazos</h2><p>Fechas y trámites con respaldo en la fuente oficial.</p></div><ul>{deadlines_markup}</ul><a href="calendario/">Abrir calendario →</a></div></section>')
+    hero=re.search(r'<section class="hero"[^>]*>.*?</section>',template,re.S)
+    if hero:
+        template=template[:hero.end()]+brief+template[hero.end():]
+    for pattern in (
+        r'<section id="home-official-bulletin"[^>]*>.*?</section>',
+        r'<section id="destacados"[^>]*>.*?</section>',
+        r'<section id="home-public-voices"[^>]*>.*?</section>',
+        r'<section data-view="resumen" class="section">.*?<div id="radar-preview".*?</section>',
+    ):
+        template=re.sub(pattern,"",template,count=1,flags=re.S)
+    template=re.sub(r'<div class="regulatory-shortcuts home-shortcuts">.*?</div>', '', template, count=1, flags=re.S)
+    template=re.sub(r'<meta name="description"[^>]*>', '<meta name="description" content="TechScope Chile explica la agenda digital con evidencia: regulación, telecomunicaciones, ciberseguridad, datos y economía digital.">',template,count=1)
+    template=re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="TechScope Chile · Inteligencia regulatoria digital">',template,count=1)
+    template=re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios de Chile.">',template,count=1)
+    template=re.sub(r'<h1 id="hero-title">.*?</h1>', '<h1 id="hero-title">'+e(home_doc["headline"])+'</h1>', template, count=1, flags=re.S)
+    template=re.sub(r'<p class="hero-copy">.*?</p>', '<p class="hero-copy">Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios.</p>', template, count=1, flags=re.S)
+    template=re.sub(r'<div class="hero-actions">.*?</div>', '<div class="hero-actions"><a class="button" href="radar/">Explorar el radar →</a></div>', template, count=1, flags=re.S)
+    if 'property="og:image"' not in template:
+        template=template.replace('</head>','<meta property="og:image" content="'+BASE+'assets/og/home.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="TechScope Chile · Inteligencia regulatoria digital"><meta name="twitter:description" content="Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios de Chile."><meta name="twitter:image" content="'+BASE+'assets/og/home.png"></head>',1)
+    template=re.sub(r'<a class="source-link" id="header-update"[^>]*>.*?</a>', '<a class="source-link" id="header-update" href="fuentes/" aria-label="Estado de las fuentes: consultar metodología"><span class="coverage-dot" aria-hidden="true"></span><span>Fuentes</span></a>',template,count=1)
     atomic_text(SITE/"index.html",template)
     for path,view in VIEWS.items():
         page=template.replace("<head>","<head><base href=\x22../\x22>")
@@ -91,7 +194,7 @@ def build_pages(records, weekly, status, stats):
     from .document_page import render_record
     for r in records:
         key=slug(r)
-        atomic_text(SITE/"registro"/key/"index.html",render_record(r,key,BASE))
+        atomic_text(SITE/"registro"/key/"index.html",render_record(r,key,BASE,title_overrides))
     # Withdraw static pages for records excluded by the quality gate.
     valid={slug(r) for r in records}
     for file in (SITE/"registro").glob("*/index.html"):
