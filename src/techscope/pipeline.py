@@ -445,7 +445,7 @@ def build_site():
     atomic_json(SITE / "data/events.json", {"generated_at": iso(now_utc()), "items": event_records[:500]})
     now = now_utc()
     week_start = now - timedelta(days=7)
-    weekly_items = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (published := publication_time(r)) and week_start < published <= now]
+    weekly_items = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated", "attributed_media"} and (published := publication_time(r)) and week_start < published <= now]
     weekly_items.sort(key=lambda r: publication_time(r), reverse=True)
     local_week_start = week_start.astimezone(ZoneInfo(timezone_name)).date()
     local_week_end = now.astimezone(ZoneInfo(timezone_name)).date()
@@ -470,8 +470,8 @@ def build_site():
                 "source_id": "bcn-leychile",
                 "regulatory_item": True,
             })
-    from .editorial import unique_weekly
-    weekly_items = unique_weekly(weekly_items)
+    from .editorial import ranked_editorial
+    weekly_items = ranked_editorial(weekly_items, now)
     status_rows = {row.get("id"): row for row in status.get("sources", [])}
     coverage_errors = []
     for source in config.get("sources", []):
@@ -492,7 +492,7 @@ def build_site():
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
         "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
         "message": message,
-        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "source_id", "regulatory_item")} for r in weekly_items[:8]],
+        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "source_id", "regulatory_item", "editorial_score")} for r in weekly_items[:8]],
     })
     if not (SITE / "reportes/index.json").exists():
         atomic_json(SITE / "reportes/index.json", [])

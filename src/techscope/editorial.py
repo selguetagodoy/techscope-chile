@@ -10,13 +10,57 @@ def normalized(value):
 POSITIVE = ("telecomunicaciones","espectro","radioelectrico","5g","6g","fibra optica","ciberseguridad","inteligencia artificial","datos personales","data center","centro de datos","nube","cloud","plataformas digitales","plataforma digital","conectividad","portabilidad","satelital","roaming","banda ancha","app store","apple","google","microsoft","amazon web services","meta platforms","internet","digitalizacion","digitalizar","soberania digital","identidad digital","entornos digitales","redes sociales","sistemas informaticos","firma electronica","documentos electronicos","servicios digitales","algoritm","bots","sitios web","plataformas en linea","comercializacion digital","interoperabilidad","trazabilidad del gasto electoral digital","aplicaciones tecnologicas","contenido digital","espacios digitales","tecnologias digitales","telecomunicacion","autenticacion multifactor","digital","software","i-med")
 NEGATIVE = ("sector forestal","mercado forestal","industria forestal","licencias de conductor","licencia de conductor","ley del transito","pesca artesanal","salmon","acuicultura","logisfashion","fiordo austral","coordinador electrico nacional","homicidio vial","ciclos electricos")
 DOMAIN_SOURCES = {"csirt-alerts", "subtel-rss","subtel-consultations","anci-news"}
+
+MEDIA_TERMS = ("subtel","telecomunicaciones","espectro radioelectrico","fibra optica","portabilidad","conectividad","data center","centro de datos","centros de datos","ciberseguridad","ciberataque","proteccion de datos","datos personales","regulacion digital","inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electronico","plataformas digitales","gobierno digital","licitaciones tecnologicas","contratacion tecnologica","neutralidad de red","homologacion multibanda","operadores moviles","infraestructura digital","5g privado","internet satelital","compras publicas de tecnologia","derechos digitales","gobernanza de internet","regulacion de plataformas","economia digital","soberania digital","transformacion digital","identidad digital","interoperabilidad","servicios digitales","violencia digital","desinformacion digital","algoritmos","inversion tecnologica","openai","starlink","autenticacion multifactor")
+MEDIA_DOMAINS = {"pisapapeles-rss":"pisapapeles.net","press-general-ciper":"ciperchile.cl","press-special-dpl":"dplnews.com","press-special-telesemana":"telesemana.com","press-general-chocale":"chocale.cl","press-general-df":"df.cl","press-special-observacom":"observacom.org","guild-derechos-digitales":"derechosdigitales.org"}
+
+def attributed_media(record):
+    """Accept dated, in-scope captured articles as attributed reporting, not confirmed facts."""
+    from urllib.parse import urlparse
+    domain=MEDIA_DOMAINS.get(record.get("source_id"))
+    host=(urlparse(record.get("url") or "").hostname or "").lower()
+    return bool(domain and (host==domain or host.endswith("."+domain))
+        and record.get("capture_method")!="manual_source_index"
+        and record.get("source_state")=="ok" and record.get("record_type")=="noticia"
+        and publication_time(record) and not rejection(record))
+
+def editorial_eligible(record):
+    return record.get("editorial_status") in {"reviewed","source_validated","attributed_media"} or bool(record.get("regulatory_item"))
+
+def editorial_score(record, now):
+    """Transparent deterministic ranking; never upgrades source verification."""
+    title=normalized(record.get("title"))
+    subject=normalized(title+" "+str(record.get("summary") or ""))
+    impact=5 if any(k in title for k in ("aprueba","despach","publica ley","ley ","sancion","multa","acus","fallo","vigencia","designa","renuncia")) else 4 if any(k in title for k in ("proyecto","consulta publica","acuerdo","inversion","presupuesto","anuncia","reglamento","resolucion","minister")) else 2
+    sector=5 if any(k in subject for k in MEDIA_TERMS) else 3
+    published=publication_time(record)
+    age=max(0,(now-published).total_seconds()/86400) if published else 30
+    recency=max(0,5-age/2)
+    source=3 if record.get("editorial_status")=="attributed_media" else 5
+    novelty=4 if impact>=4 else 2
+    return round(6*impact+5*sector+4*recency+3*source+2*novelty,2)
+
+def ranked_editorial(records, now):
+    """Deduplicate exact canonical article URLs and identified laws, preserving archive."""
+    unique=unique_weekly(records)
+    seen=set()
+    out=[]
+    from urllib.parse import urlsplit
+    for r in sorted(unique,key=lambda r:(editorial_score(r,now),str(r.get("published_at") or "")),reverse=True):
+        u=urlsplit(r.get("url") or "")
+        key=(u.netloc.lower(),u.path.rstrip("/"),u.query)
+        if key in seen and key[1]:continue
+        seen.add(key)
+        out.append({**r,"editorial_score":editorial_score(r,now)})
+    return out
+
 def is_relevant(record):
     source=record.get("source_id","")
     title=normalized(record.get("title"))
     # Match the actual subject, not the name of a ministry cited in a legal instrument.
     if any(term in title for term in NEGATIVE):return False
     if source=="pisapapeles-rss" or source.startswith(("press-", "guild-")):
-        media_terms = ["subtel","telecomunicaciones","espectro radioeléctrico","fibra óptica","redes de telecomunicaciones","portabilidad","conectividad","data center","centro de datos","ciberseguridad","protección de datos","datos personales","regulación digital","ley de inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electrónico","plataformas digitales","gobierno digital","licitaciones tecnológicas","contratación tecnológica","neutralidad de red","homologación multibanda","operadores móviles","infraestructura digital","5g privado","internet satelital","compras públicas de tecnología"]
+        media_terms = MEDIA_TERMS
         subject = normalized(f"{record.get('title','')} {record.get('summary','')}")
         return any(normalized(term) in subject for term in media_terms)
     if source in DOMAIN_SOURCES:return True
@@ -66,10 +110,11 @@ def partition(records, approvals):
         reason = rejection(r)
         approved = bool(r.get("content_hash") and approvals.get(r.get("id")) == r["content_hash"])
         validated = not reason and automatic_documentary(r)
-        if reason or not approved and not validated:
+        media = not reason and attributed_media(r)
+        if reason or not approved and not validated and not media:
             pending.append({"id":r.get("id"),"title":r.get("title"),"url":r.get("url"),"content_hash":r.get("content_hash"),"reason":reason or "editorial_review_required"})
         if not reason:
-            indexed.append({**r,"editorial_status":"reviewed" if approved else ("source_validated" if validated else "pending_review")})
+            indexed.append({**r,"editorial_status":"reviewed" if approved else ("source_validated" if validated else ("attributed_media" if media else "pending_review"))})
     assert all(not rejection(r) for r in indexed)
     return indexed,pending
 

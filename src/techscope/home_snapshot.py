@@ -21,5 +21,13 @@ def build_home(site, records, now, timezone_name):
         "deadlines":home.get("deadlines",[])[:4],
         "source_health":{"state":"ok" if rows and available==len(rows) else "partial","available":available,"total":len(rows),"generated_at":status.get("generated_at")},
     }
+    from .editorial_home import update_home, media_rows
+    local=now.astimezone(ZoneInfo(timezone_name))
+    events=read_json(site/"data/events.json",{}) or {}
+    calendar=read_json(site/"data/regulatory-calendar.json",{}) or {}
+    weekly=read_json(site/"data/weekly.json",{}) or {}
+    home["media"]=[{k:r.get(k) for k in ("id","title","organization","published_at","url","editorial_status","capture_method")} for r in media_rows(records,local)]
+    if (site/"index.html").exists():
+        update_home(site,records,weekly.get("items",[]),events.get("items",[]),calendar.get("items",[]),local)
     atomic_text(path,json.dumps(home,ensure_ascii=False,separators=(",",":")))
     return home

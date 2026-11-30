@@ -1,0 +1,25 @@
+﻿import unittest
+from datetime import datetime, timezone, date
+from techscope.editorial import attributed_media, partition, ranked_editorial
+from techscope.editorial_home import agenda_rows
+
+class EditorialIntegration(unittest.TestCase):
+    def record(self, **kw):
+        return dict(id="p",source_id="press-special-telesemana",url="https://www.telesemana.com/blog/noticia",record_type="noticia",title="Chile aprueba proyecto de inteligencia artificial",published_at="2026-11-29T12:00:00Z",source_state="ok",**kw)
+    def test_attribution(self):
+        r=self.record()
+        self.assertTrue(attributed_media(r))
+        self.assertEqual(partition([r],{})[0][0]["editorial_status"],"attributed_media")
+        self.assertFalse(attributed_media({**r,"url":"https://example.org/noticia"}))
+        self.assertFalse(attributed_media({**r,"capture_method":"manual_source_index"}))
+        self.assertFalse(attributed_media({**r,"published_at":None}))
+    def test_rank_and_deduplicate(self):
+        r=self.record()
+        rows=ranked_editorial([r,{**r,"id":"copy"}],datetime(2026,11,29,15,tzinfo=timezone.utc))
+        self.assertEqual(len(rows),1)
+        self.assertGreater(rows[0]["editorial_score"],60)
+    def test_agenda(self):
+        r=dict(title="Citación",event_date="2026-12-01",url="https://www.camara.cl",status="Citada")
+        rows=agenda_rows([r,{**r,"agenda_active":False},{**r,"event_date":"2026-12-15"}],[],date(2026,11,30),date(2026,12,6),date(2026,11,29))
+        self.assertEqual(len(rows),1)
+

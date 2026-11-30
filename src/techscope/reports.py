@@ -111,7 +111,7 @@ def generate(kind: str = "daily"):
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "overall": "not_run", "sources": []})
     records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))
-    changed = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated"} and (t := publication_time(r)) and start < t <= end]
+    changed = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated", "attributed_media"} and (t := publication_time(r)) and start < t <= end]
     changed.sort(key=publication_time)
     regulatory_items = _regulatory_in_window(
         read_json(DATA / "curated/regulatory_framework.json", []), start, end, timezone_name
@@ -143,11 +143,12 @@ def generate(kind: str = "daily"):
         else:
             md.append("No hay registros validados con fecha de publicación confirmada en este período.")
     elif changed:
-        md.append(f"Documentos del radar validados en fuente institucional: **{len(changed)}**.")
+        md.append(f"Documentos oficiales y cobertura sectorial atribuida: **{len(changed)}**.")
         md.append("")
         for record in changed:
             date = record.get("published_at") or "Fecha de publicación no declarada"
             org = record.get("organization") or "Organismo no identificado"
+            if record.get("editorial_status") == "attributed_media": org = "Prensa / posición atribuida: " + org
             md.append(f"- **[{record['title']}]({record['url']})** — {org} · {date}")
             if record.get("summary"):
                 md.append(f"  {record['summary']}")

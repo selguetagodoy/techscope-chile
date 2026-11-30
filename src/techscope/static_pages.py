@@ -119,7 +119,7 @@ def build_pages(records, weekly, status, stats):
                 "official_title": row.get("title"), "summary": str(row.get("summary") or "")[:260],
                 "url": row.get("url"), "detail_url": row.get("detail_url"),
                 "organization": row.get("organization"), "published_at": row.get("published_at"),
-                "record_type": row.get("record_type"), "source_id": row.get("source_id")}
+                "record_type": row.get("record_type"), "source_id": row.get("source_id"), "editorial_status":row.get("editorial_status")}
     from datetime import date
     today = datetime.now(ZoneInfo("America/Santiago")).date().isoformat()
     deadline_rows = read_json(SITE / "data/deadlines.json", {}).get("items", [])
@@ -129,7 +129,7 @@ def build_pages(records, weekly, status, stats):
     home_doc = {
         "schema": 1,
         "generated_at": cut,
-        "headline": home_editorial.get("headline") or "La agenda digital de Chile, explicada con evidencia",
+        "headline": "La agenda digital de Chile, explicada con evidencia",
         "dek": "Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios.",
         "editorial_headline": home_editorial.get("headline", ""),
         "keys": [compact_home_record(row) for row in homepage_weekly[:3]],
@@ -144,7 +144,7 @@ def build_pages(records, weekly, status, stats):
     template=replace_block(template,"record-list","".join(card(row,title_overrides) for row in official[:25]))
     key_cards=[]
     for index,row in enumerate(home_doc["keys"]):
-        meta=" · ".join(x for x in (readable_date(row.get("published_at")), row.get("organization")) if x)
+        meta=" · ".join(x for x in ("Prensa atribuida" if row.get("editorial_status")=="attributed_media" else "",readable_date(row.get("published_at")), row.get("organization")) if x)
         href=row.get("detail_url") or row.get("url") or "radar/"
         analysis=home_editorial.get("keys",{}).get(row.get("id"))
         summary=analysis or row.get("summary") or "Consulta el documento original y su contexto en el radar."
