@@ -169,4 +169,11 @@ if(document.body.dataset.defaultView==='radar'){
 }
 }
 setupHeader();setupAccessibility();organizeViews();organizeSector();home();
+// UX: keep search within its own page and prevent supplementary homepage modules leaking into other views.
+if(document.body.dataset.defaultView==='buscar'){
+ const box=document.querySelector('.header-row .search-box'), section=document.querySelector('section[data-view="buscar"]'), results=document.getElementById('global-results');
+ if(box&&section&&results){box.classList.add('ts-page-search');section.insertBefore(box,results);const input=box.querySelector('input');if(input){input.placeholder='Ley, organismo, tema o número de boletín';}}
+}
+const optional=document.getElementById('optional-coverage');if(optional&&document.body.dataset.defaultView&&document.body.dataset.defaultView!=='resumen')optional.hidden=true;
+
 })();
