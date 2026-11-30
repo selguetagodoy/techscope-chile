@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 51,
+  "count": 54,
   "items": [
+    {
+      "slug": "8b5475098c4405d598ccbf4f",
+      "title": "Cámara debate memorándum de inteligencia artificial entre MinCiencia y OpenAI",
+      "official_title": "Cámara debate memorándum de inteligencia artificial entre MinCiencia y OpenAI",
+      "type": "noticia",
+      "date": "2026-11-30",
+      "date_label": "Publicado: 30 nov 2026",
+      "organization": "Veredictum, según Cámara de Diputadas y Diputados",
+      "summary": "Según Veredictum (30/11), que remite a la Cámara, la ministra Ximena Lincolao explicó que el memorándum explora pilotos y capacitación, sin compromisos de compra ni exclusividad. Parlamentarios plantearon dudas sobre soberanía digital y protección de datos. La fecha de la sesión no se confunde con la de publicación.",
+      "url": "https://veredictum.cl/memorandum-con-open-ai-debate-en-comision-de-futuro/"
+    },
     {
       "slug": "a560b9dd3e96ea2c455bab63",
       "title": "Más de un tercio de las empresas en Chile está poco preparado para cumplir la Ley de Datos Personales",
@@ -58,6 +69,17 @@
       "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/"
     },
     {
+      "slug": "cc9a7aef7d3b1597fb0d4f69",
+      "title": "Cámara pide antecedentes sobre protección de datos y pilotos del memorándum OpenAI",
+      "official_title": "Cámara pide antecedentes sobre protección de datos y pilotos del memorándum OpenAI",
+      "type": "oficio",
+      "date": "2026-11-24",
+      "date_label": "Publicado: 24 nov 2026",
+      "organization": "Cámara de Diputadas y Diputados",
+      "summary": "Oficio de fiscalización del 24 de noviembre solicita copia oficial del memorándum y antecedentes sobre protección de datos, supervisión de pilotos y eventuales contrataciones.",
+      "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=343380"
+    },
+    {
       "slug": "ae3299b0d793680feb748354",
       "title": "Ley número 21.855.- Modifica la ley N° 21.719, que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales, en el sentido que indica",
       "official_title": "Ley número 21.855.- Modifica la ley N° 21.719, que regula la protección y el tratamiento de los datos personales y crea la Agencia de Protección de Datos Personales, en el sentido que indica",
@@ -78,6 +100,17 @@
       "organization": "MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA",
       "summary": "Ley N° 21855. Autoridad: MINISTERIO SECRETARÍA GENERAL DE LA PRESIDENCIA. Promulgación: 2026-11-19. Publicación en el Diario Oficial: 2026-11-23. Vigencia informada por BCN desde 2026-11-23. Texto: LEY NÚM. 21.855 MODIFICA LA LEY N° 21.719, QUE REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES, EN EL SENTIDO QUE INDICA Teniendo presente que el Congreso Nacional ha dado su aprobación al siguiente Proyecto de ley: \"Artículo único.-",
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520"
+    },
+    {
+      "slug": "b98f62691bd2c14432d536a4",
+      "title": "Cámara solicita a Contraloría pronunciamiento sobre juridicidad del memorándum OpenAI",
+      "official_title": "Cámara solicita a Contraloría pronunciamiento sobre juridicidad del memorándum OpenAI",
+      "type": "oficio",
+      "date": "2026-11-23",
+      "date_label": "Publicado: 23 nov 2026",
+      "organization": "Cámara de Diputadas y Diputados",
+      "summary": "Oficio de fiscalización publicado el 23 de noviembre: solicita examinar atribuciones, contratación pública y resguardos de información estatal y datos personales. La solicitud no constituye un pronunciamiento de Contraloría.",
+      "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=343130"
     },
     {
       "slug": "d6e1a8f1583364cd010d1ac9",

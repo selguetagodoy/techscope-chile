@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:49-03:00",
+  "generated_at": "2026-11-30T15:52-03:00",
   "items": [
     {
       "id": "agenda-93c56cb580118d05",
@@ -757,15 +757,15 @@
       "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
       "start_time": "10:00",
       "end_time": null,
-      "status": "Pendiente de confirmación",
-      "date_basis": "candidate",
-      "verified_on": null,
-      "evidence": "Candidato de agenda; verificar en fuente original.",
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-11-30",
+      "evidence": "Citaciones oficiales de la Cámara: 3 diciembre 10:00, boletín 17795-19, segundo trámite reglamentario hasta total despacho.",
       "event_category": "agenda",
       "timezone": "America/Santiago",
       "priority": "alta",
       "region": null,
-      "confidence": "pendiente"
+      "confidence": "alta"
     },
     {
       "id": "uai-ciber-20261203",
@@ -2054,6 +2054,33 @@
       "confidence": "alta"
     },
     {
+      "id": "agenda-be3ae3ff2cc29ade",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "title": "Cierre recepción de estudios sobre costos incrementales directos del SFA",
+      "original_title": "Cierre recepción de estudios sobre costos incrementales directos del SFA",
+      "organization": "CMF",
+      "category": "Consultas públicas",
+      "kind": "Consultas públicas",
+      "sector": "Fintech;Economía digital",
+      "observatories": [
+        "Fintech",
+        "Economía digital"
+      ],
+      "url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html",
+      "start_time": null,
+      "end_time": null,
+      "status": "Pendiente de confirmación",
+      "date_basis": "candidate",
+      "verified_on": null,
+      "evidence": "Fecha informada por Diario Estrategia el 30/11; verificar condiciones del comunicado original.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "pendiente"
+    },
+    {
       "id": "agenda-5463a3a721ef89a1",
       "date": null,
       "end_date": null,
@@ -2236,7 +2263,7 @@
       "confidence": "pendiente"
     }
   ],
-  "item_count": 85,
+  "item_count": 86,
   "duplicates_removed": 2,
   "method": "Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."
 }

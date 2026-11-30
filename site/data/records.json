@@ -27553,5 +27553,160 @@
     "capture_method": "manual_source_index",
     "editorial_status": "pending_review",
     "detail_url": "registro/4759194147e46cdbbe68eefe/"
+  },
+  {
+    "id": "press-manual-veredictum:curated:openai-camara-20261130",
+    "source_id": "press-manual-veredictum",
+    "external_id": "openai-camara-20261130",
+    "record_type": "noticia",
+    "title": "Cámara debate memorándum de inteligencia artificial entre MinCiencia y OpenAI",
+    "summary": "Según Veredictum (30/11), que remite a la Cámara, la ministra Ximena Lincolao explicó que el memorándum explora pilotos y capacitación, sin compromisos de compra ni exclusividad. Parlamentarios plantearon dudas sobre soberanía digital y protección de datos. La fecha de la sesión no se confunde con la de publicación.",
+    "url": "https://veredictum.cl/memorandum-con-open-ai-debate-en-comision-de-futuro/",
+    "organization": "Veredictum, según Cámara de Diputadas y Diputados",
+    "published_at": "2026-11-30",
+    "category_ids": [
+      "c02",
+      "c03",
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "datos personales",
+      "política digital"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_change_at": "2026-11-30T18:50:31.056700+00:00",
+    "updated_at": "2026-11-30T18:50:31.056700+00:00",
+    "capture_method": "manual_source_index",
+    "content_hash": "23ea2fa68f565aadfa2b7f40e700fe7cd2d92c653089448d2fab1afcb6d97b7c",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/8b5475098c4405d598ccbf4f/"
+  },
+  {
+    "id": "press-general-df:curated:entel-peru-venta-20261130",
+    "source_id": "press-general-df",
+    "external_id": "entel-peru-venta-20261130",
+    "record_type": "noticia",
+    "title": "Accionistas de Entel aprueban venta de operación peruana a Millicom por US$1.714 millones",
+    "summary": "Según Diario Financiero, la junta extraordinaria del 30 de noviembre aprobó la venta de Entel Perú y Americatel Perú. El monto corresponde al valor empresa; la aprobación no equivale al cierre de la operación. Relevancia para la estrategia de telecomunicaciones de Entel en Chile.",
+    "url": "https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por",
+    "organization": "Diario Financiero",
+    "published_at": "2026-11-30T17:04:00Z",
+    "category_ids": [
+      "c01",
+      "c07",
+      "c08"
+    ],
+    "tags": [
+      "telecomunicaciones",
+      "inversión",
+      "Millicom"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_change_at": "2026-11-30T18:50:31.056700+00:00",
+    "updated_at": "2026-11-30T18:50:31.056700+00:00",
+    "capture_method": "manual_source_index",
+    "content_hash": "6c3df8e2307e6ae9dcb705be5962fd78d65b203be013b7af269c3d1b0b6aeded",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/350f8f241c8ef5b7bcbf47a7/"
+  },
+  {
+    "id": "press-manual-energiaestrategica:curated:dc-energia-20261130",
+    "source_id": "press-manual-energiaestrategica",
+    "external_id": "dc-energia-20261130",
+    "record_type": "noticia",
+    "title": "Industria advierte desfase entre conexión eléctrica de data centers y obras de transmisión",
+    "summary": "Según Energía Estratégica, declaraciones de Grupo Saesa en Future Energy Summit señalan que los desarrolladores buscan conexiones en unos 24 meses y las nuevas obras de transmisión pueden tardar entre cinco y ocho años. Generadora Metropolitana analiza emplazamientos conectados y generación dedicada. Son estimaciones sectoriales, no nuevos plazos regulatorios.",
+    "url": "https://www.energiaestrategica.com/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
+    "organization": "Energía Estratégica",
+    "published_at": "2026-11-30",
+    "category_ids": [
+      "c01",
+      "c07",
+      "c08"
+    ],
+    "tags": [
+      "data center",
+      "infraestructura digital",
+      "energía"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_change_at": "2026-11-30T18:50:31.056700+00:00",
+    "updated_at": "2026-11-30T18:50:31.056700+00:00",
+    "capture_method": "manual_source_index",
+    "content_hash": "3a844ba2a82dd002a8606adf3c3ec9557376cfe5dd85ef91667e0a3ab0f2a040",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/d8923b456b66753a98c2fe3c/"
+  },
+  {
+    "id": "camara-fiscalizacion-manual:curated:openai-oficio-343130",
+    "source_id": "camara-fiscalizacion-manual",
+    "external_id": "openai-oficio-343130",
+    "record_type": "oficio",
+    "title": "Cámara solicita a Contraloría pronunciamiento sobre juridicidad del memorándum OpenAI",
+    "summary": "Oficio de fiscalización publicado el 23 de noviembre: solicita examinar atribuciones, contratación pública y resguardos de información estatal y datos personales. La solicitud no constituye un pronunciamiento de Contraloría.",
+    "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=343130",
+    "organization": "Cámara de Diputadas y Diputados",
+    "published_at": "2026-11-23",
+    "category_ids": [
+      "c02",
+      "c03",
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "datos personales",
+      "fiscalización"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_change_at": "2026-11-30T18:50:31.056700+00:00",
+    "updated_at": "2026-11-30T18:50:31.056700+00:00",
+    "capture_method": "manual_source_index",
+    "content_hash": "836e69131e0043ab419b1f406141c8de7d449346825740a1a3079aba538736b0",
+    "editorial_status": "reviewed",
+    "detail_url": "registro/b98f62691bd2c14432d536a4/"
+  },
+  {
+    "id": "camara-fiscalizacion-manual:curated:openai-oficio-343380",
+    "source_id": "camara-fiscalizacion-manual",
+    "external_id": "openai-oficio-343380",
+    "record_type": "oficio",
+    "title": "Cámara pide antecedentes sobre protección de datos y pilotos del memorándum OpenAI",
+    "summary": "Oficio de fiscalización del 24 de noviembre solicita copia oficial del memorándum y antecedentes sobre protección de datos, supervisión de pilotos y eventuales contrataciones.",
+    "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=343380",
+    "organization": "Cámara de Diputadas y Diputados",
+    "published_at": "2026-11-24",
+    "category_ids": [
+      "c02",
+      "c03",
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "datos personales",
+      "fiscalización"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_seen_at": "2026-11-30T18:50:31.056700+00:00",
+    "last_change_at": "2026-11-30T18:50:31.056700+00:00",
+    "updated_at": "2026-11-30T18:50:31.056700+00:00",
+    "capture_method": "manual_source_index",
+    "content_hash": "f2221f8dd324420f2be303a931332956791182614959c3acfc1ab079723b8f6d",
+    "editorial_status": "reviewed",
+    "detail_url": "registro/cc9a7aef7d3b1597fb0d4f69/"
   }
 ]
