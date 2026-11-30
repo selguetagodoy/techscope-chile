@@ -8,7 +8,7 @@ GROUPS = (
     ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?type=dictamen"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-type=Consulta+p%C3%BAblica"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
     ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Homologaciones", "homologaciones/"))),
     ("Histórico y datos", (("Histórico consultable", "radar/"), ("Congreso", "radar/#agenda"), ("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
-    ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"))),
+    ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"), ("Diccionario de datos", "metodologia/"))),
 )
 DIRECT_LINKS = (("Telecomunicaciones", "telecomunicaciones/"), ("Data Centers", "data-centers/"))
 BASE = "https://selguetagodoy.github.io/techscope-chile/"

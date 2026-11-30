@@ -72,3 +72,24 @@ def partition(records, approvals):
             indexed.append({**r,"editorial_status":"reviewed" if approved else ("source_validated" if validated else "pending_review")})
     assert all(not rejection(r) for r in indexed)
     return indexed,pending
+
+def weekly_identity(record):
+    """Group only explicitly identified laws, never same-title alerts or distinct acts."""
+    title=normalized(record.get("title"))
+    number=str(record.get("instrument_number") or record.get("norm_number") or "")
+    kind=normalized(record.get("instrument_type") or record.get("norm_type"))
+    if record.get("record_type")=="norma":
+        if kind=="ley" and re.fullmatch(r"\d{2}[. ]?\d{3}",number.strip()):
+            return ("law",re.sub(r"\D","",number))
+        match=re.match(r"(?:ley\s*(?:numero|n[°ºo.]*)?\s*|ley-)(\d{2}[. ]?\d{3})(?!\d)",title)
+        if match:return ("law",re.sub(r"\D","",match.group(1)))
+    return ("id",str(record.get("id") or record.get("url") or title))
+
+def unique_weekly(records):
+    """Prefer a curated legal synopsis, then a dated original; retain all archive records."""
+    grouped={}
+    for r in records:
+        key=weekly_identity(r)
+        if key not in grouped or (r.get("regulatory_item") and not grouped[key].get("regulatory_item")):
+            grouped[key]=r
+    return sorted(grouped.values(),key=lambda r:str(r.get("published_at") or ""),reverse=True)

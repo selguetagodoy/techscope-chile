@@ -446,7 +446,8 @@ def build_site():
                 "source_id": "bcn-leychile",
                 "regulatory_item": True,
             })
-    weekly_items.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
+    from .editorial import unique_weekly
+    weekly_items = unique_weekly(weekly_items)
     status_rows = {row.get("id"): row for row in status.get("sources", [])}
     coverage_errors = []
     for source in config.get("sources", []):
@@ -481,6 +482,8 @@ def build_site():
     build_regulatory()
     from .public_signals import build_public_signals
     build_public_signals(records, status)
+    from .data_dictionary import build_dictionary
+    build_dictionary(SITE, records, stats_doc, status)
     from .navigation import normalize
     normalize()
     from .home_snapshot import build_home

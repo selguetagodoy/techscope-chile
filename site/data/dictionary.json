@@ -1,0 +1,644 @@
+{
+  "schema": 1,
+  "cut": "2026-11-30T00:23:19Z",
+  "record_count": 685,
+  "record_types": {
+    "evento": 8,
+    "dictamen": 22,
+    "consulta": 37,
+    "proyecto": 48,
+    "norma": 63,
+    "alerta": 100,
+    "noticia": 360,
+    "licitacion": 47
+  },
+  "fields": [
+    {
+      "field": "id",
+      "definition": "Identificador estable del registro",
+      "type": "texto",
+      "caution": "No es el número de ley ni de boletín.",
+      "present": 685
+    },
+    {
+      "field": "source_id",
+      "definition": "Identificador del conector",
+      "type": "texto",
+      "caution": "Relaciona el registro con sources.json.",
+      "present": 685
+    },
+    {
+      "field": "external_id",
+      "definition": "Identificador de la fuente original",
+      "type": "texto",
+      "caution": "Puede faltar; no se inventa.",
+      "present": 685
+    },
+    {
+      "field": "title",
+      "definition": "Título original o editorial",
+      "type": "texto",
+      "caution": "Conservar el sentido del documento.",
+      "present": 685
+    },
+    {
+      "field": "summary",
+      "definition": "Extracto o síntesis",
+      "type": "texto",
+      "caution": "No reemplaza el original.",
+      "present": 652
+    },
+    {
+      "field": "record_type",
+      "definition": "Tipo documental",
+      "type": "texto",
+      "caution": "Norma, proyecto, consulta, alerta, noticia, evento, licitación o dictamen.",
+      "present": 685
+    },
+    {
+      "field": "organization",
+      "definition": "Organismo o entidad emisora",
+      "type": "texto",
+      "caution": "No necesariamente coincide con el medio de publicación.",
+      "present": 685
+    },
+    {
+      "field": "published_at",
+      "definition": "Fecha de publicación confirmada",
+      "type": "ISO 8601",
+      "caution": "Nulo si no se acredita. No equivale a fecha de emisión.",
+      "present": 599
+    },
+    {
+      "field": "document_date",
+      "definition": "Fecha del documento o acto",
+      "type": "ISO 8601",
+      "caution": "No implica publicación ni vigencia.",
+      "present": 22
+    },
+    {
+      "field": "date_basis",
+      "definition": "Evidencia o criterio de datación",
+      "type": "texto",
+      "caution": "Explica la fecha cuando la fuente la declara.",
+      "present": 91
+    },
+    {
+      "field": "first_seen_at",
+      "definition": "Primera detección por TechScope",
+      "type": "ISO 8601",
+      "caution": "Fecha de captura, no de publicación.",
+      "present": 685
+    },
+    {
+      "field": "last_seen_at",
+      "definition": "Última detección",
+      "type": "ISO 8601",
+      "caution": "No confirma cambios materiales.",
+      "present": 685
+    },
+    {
+      "field": "last_change_at",
+      "definition": "Último cambio detectado",
+      "type": "ISO 8601",
+      "caution": "No es una fecha legal.",
+      "present": 685
+    },
+    {
+      "field": "event_date",
+      "definition": "Fecha de actividad institucional",
+      "type": "ISO 8601",
+      "caution": "Puede ser futura; confirmar en la fuente.",
+      "present": 41
+    },
+    {
+      "field": "closing_at",
+      "definition": "Fecha de cierre",
+      "type": "ISO 8601",
+      "caution": "Confirmar hora y condiciones oficiales.",
+      "present": 47
+    },
+    {
+      "field": "validity_start",
+      "definition": "Inicio de vigencia informado",
+      "type": "ISO 8601",
+      "caution": "No deducirlo de la fecha de publicación.",
+      "present": 7
+    },
+    {
+      "field": "url",
+      "definition": "Enlace al original",
+      "type": "URL",
+      "caution": "Consultar el texto oficial.",
+      "present": 685
+    },
+    {
+      "field": "detail_url",
+      "definition": "Ficha interna",
+      "type": "URL relativa",
+      "caution": "Ruta permanente del registro.",
+      "present": 685
+    },
+    {
+      "field": "editorial_status",
+      "definition": "Estado de revisión",
+      "type": "texto",
+      "caution": "reviewed: revisión editorial; source_validated: validación documental automática; pending_review: revisión pendiente.",
+      "present": 685
+    },
+    {
+      "field": "content_hash",
+      "definition": "Huella del contenido",
+      "type": "texto",
+      "caution": "Permite detectar cambios; no certifica autenticidad.",
+      "present": 678
+    },
+    {
+      "field": "capture_method",
+      "definition": "Método de captura",
+      "type": "texto",
+      "caution": "Identifica el mecanismo cuando está informado.",
+      "present": 127
+    },
+    {
+      "field": "bulletin",
+      "definition": "Boletín legislativo",
+      "type": "texto",
+      "caution": "Referencias del mismo expediente pueden coexistir.",
+      "present": 54
+    },
+    {
+      "field": "instrument_number",
+      "definition": "Número de instrumento",
+      "type": "texto",
+      "caution": "Interpretar junto con tipo y organismo.",
+      "present": 23
+    },
+    {
+      "field": "cve",
+      "definition": "Código de verificación del Diario Oficial",
+      "type": "texto",
+      "caution": "Identificador documental cuando existe.",
+      "present": 2
+    },
+    {
+      "field": "procurement_code",
+      "definition": "Código de compra pública",
+      "type": "texto",
+      "caution": "Verificar etapa y vigencia en Mercado Público.",
+      "present": 47
+    },
+    {
+      "field": "category_ids",
+      "definition": "Categorías temáticas",
+      "type": "lista",
+      "caution": "Clasificación del observatorio, no oficial salvo indicación.",
+      "present": 521
+    }
+  ],
+  "other_fields": [
+    "agenda_active",
+    "agenda_retired_at",
+    "amount",
+    "api_category",
+    "api_license",
+    "api_source_url",
+    "api_tags",
+    "attachments",
+    "authority",
+    "awarded_at",
+    "bcn_derogado",
+    "bcn_lawchile_service_url",
+    "bcn_norma_id",
+    "bcn_publication_date",
+    "bcn_resource_uri",
+    "browser_capture_at",
+    "buyer",
+    "citation",
+    "commission",
+    "commune",
+    "consultation_start",
+    "criterion",
+    "currency",
+    "data_format",
+    "document_kind",
+    "edition",
+    "edition_url",
+    "end_time",
+    "event_type",
+    "gazette_section",
+    "initiative",
+    "instrument",
+    "instrument_type",
+    "invited",
+    "issuing_power",
+    "last_action",
+    "law_id",
+    "norm_number",
+    "norm_type",
+    "ocds_release_at",
+    "ocid",
+    "official_descriptors",
+    "official_identifier",
+    "official_index_url",
+    "official_tramitacion_url",
+    "origin_chamber",
+    "promulgation_date",
+    "publication_date_basis",
+    "published_at_text",
+    "purchase_type",
+    "regulatory_sector",
+    "related_bulletins",
+    "related_documents",
+    "related_links",
+    "retrieved_from",
+    "search_topic",
+    "source_state",
+    "stage",
+    "start_time",
+    "status",
+    "tags",
+    "territory",
+    "updated_at",
+    "urgency",
+    "venue",
+    "version_url"
+  ],
+  "datasets": [
+    {
+      "file": "records.json",
+      "title": "Archivo documental",
+      "scope": "Registro individual; conserva referencias y versiones."
+    },
+    {
+      "file": "statistics.json",
+      "title": "Series y datos territoriales",
+      "scope": "Indicador, unidad, frecuencia, fuente, período y observaciones; sin imputación."
+    },
+    {
+      "file": "source_status.json",
+      "title": "Estado de capturas",
+      "scope": "Fuente y resultado del último intento; no implica cobertura exhaustiva."
+    },
+    {
+      "file": "regulatory-library.json",
+      "title": "Biblioteca normativa",
+      "scope": "Instrumentos y antecedentes jurídicos."
+    },
+    {
+      "file": "cyber-obligations.json",
+      "title": "Obligaciones de ciberseguridad",
+      "scope": "Obligación, sujeto, base jurídica y plazo."
+    },
+    {
+      "file": "oiv-register.json",
+      "title": "Operadores de importancia vital",
+      "scope": "Entradas y resoluciones registradas; consultar actos originales."
+    },
+    {
+      "file": "regulatory-calendar.json",
+      "title": "Calendario",
+      "scope": "Hitos y fechas con evidencia y distinción de estado."
+    },
+    {
+      "file": "data-centers-seia.json",
+      "title": "Proyectos de centros de datos",
+      "scope": "Expedientes ambientales registrados; no equivale a capacidad instalada."
+    },
+    {
+      "file": "purchases.json",
+      "title": "Compras públicas",
+      "scope": "Registros de licitación y estado conocido al corte."
+    },
+    {
+      "file": "events.json",
+      "title": "Agenda",
+      "scope": "Actividades y consultas futuras registradas."
+    },
+    {
+      "file": "home.json",
+      "title": "Portada ligera",
+      "scope": "Selección editorial y métricas resumidas; no es el archivo completo."
+    },
+    {
+      "file": "weekly.json",
+      "title": "Selección semanal",
+      "scope": "Publicaciones de la ventana temporal indicada."
+    },
+    {
+      "file": "digital-inclusion.json",
+      "title": "Atlas integrado",
+      "scope": "Indicadores comunales de fuentes y años distintos; no sustituye cobertura medida."
+    }
+  ],
+  "indicators": [
+    {
+      "id": "subtel-fixed-internet",
+      "title": "Conexiones de Internet fija",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "period_start": "2000-12",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-fiber",
+      "title": "Conexiones fijas de fibra óptica FTTx",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "period_start": "2010-01",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-residential-fiber",
+      "title": "Conexiones residenciales de fibra óptica FTTx",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "period_start": "2010-01",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-mobile-internet",
+      "title": "Conexiones de Internet móvil",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "period_start": "2009-12",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-5g-connections",
+      "title": "Conexiones móviles 5G",
+      "unit": "conexiones",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "period_start": "2021-12",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-traffic-fixed",
+      "title": "Tráfico mensual de Internet fija",
+      "unit": "TB",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
+      "period_start": "2019-01",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-traffic-mobile",
+      "title": "Tráfico mensual de Internet móvil",
+      "unit": "TB",
+      "frequency": "mensual",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",
+      "period_start": "2017-06",
+      "period_end": "2026-06",
+      "territorial_level": "país"
+    },
+    {
+      "id": "BX.GSR.CCIS.CD",
+      "title": "Exportaciones de servicios TIC",
+      "unit": "USD corrientes",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/BX.GSR.CCIS.CD?format=json&per_page=100",
+      "period_start": "1975",
+      "period_end": "2025",
+      "territorial_level": "país"
+    },
+    {
+      "id": "BX.GSR.CCIS.ZS",
+      "title": "Servicios TIC en las exportaciones de servicios",
+      "unit": "% de exportaciones de servicios",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/BX.GSR.CCIS.ZS?format=json&per_page=100",
+      "period_start": "1975",
+      "period_end": "2025",
+      "territorial_level": "país"
+    },
+    {
+      "id": "TX.VAL.ICTG.ZS.UN",
+      "title": "Bienes TIC en las exportaciones de bienes",
+      "unit": "% de exportaciones de bienes",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/TX.VAL.ICTG.ZS.UN?format=json&per_page=100",
+      "period_start": "2000",
+      "period_end": "2024",
+      "territorial_level": "país"
+    },
+    {
+      "id": "IT.NET.USER.ZS",
+      "title": "Personas que usan Internet",
+      "unit": "% de la población",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=100",
+      "period_start": "1990",
+      "period_end": "2024",
+      "territorial_level": "país"
+    },
+    {
+      "id": "IT.NET.BBND.P2",
+      "title": "Suscripciones de banda ancha fija",
+      "unit": "suscripciones por cada 100 personas",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.BBND.P2?format=json&per_page=100",
+      "period_start": "2000",
+      "period_end": "2024",
+      "territorial_level": "país"
+    },
+    {
+      "id": "IT.CEL.SETS.P2",
+      "title": "Suscripciones móviles celulares",
+      "unit": "suscripciones por cada 100 personas",
+      "frequency": "anual",
+      "source": "Banco Mundial · World Development Indicators",
+      "source_url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.CEL.SETS.P2?format=json&per_page=100",
+      "period_start": "1960",
+      "period_end": "2024",
+      "territorial_level": "país"
+    },
+    {
+      "id": "bcch-online-share",
+      "title": "Participación de ventas online en comercio minorista formal",
+      "unit": "%",
+      "frequency": "anual",
+      "source": "Banco Central · estadísticas experimentales IVOCM",
+      "source_url": "https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_ESTADIST_EXPERIM/MN_EXPERIM01/EST_EXP_008/",
+      "period_start": "2018",
+      "period_end": "2025",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-2da9b023-cantidad",
+      "title": "Activaciones ClaveÚnica",
+      "unit": "activaciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2017-12",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-f0f9ec2f-cantidad",
+      "title": "Autenticaciones ClaveÚnica",
+      "unit": "autenticaciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-8b8fce4f-cantidad",
+      "title": "Comunicaciones enviadas por DocDigital",
+      "unit": "comunicaciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2020-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-3a4cd5af-cantidad",
+      "title": "Comunicaciones recibidas por DocDigital",
+      "unit": "comunicaciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2020-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-4acda61a-cantidad",
+      "title": "Documentos firmados mediante FirmaGob",
+      "unit": "documentos",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2021-03",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-6c084e76-cantidad_exitosa",
+      "title": "Transacciones exitosas PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-6c084e76-cantidad_fallida",
+      "title": "Transacciones fallidas PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-6c084e76-total",
+      "title": "Transacciones totales PISEE",
+      "unit": "transacciones",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-01",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-53d31e52-cantidad_iniciado",
+      "title": "Trámites iniciados en SIMPLE",
+      "unit": "trámites",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-11",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "sgd-53d31e52-cantidad_finalizado",
+      "title": "Trámites finalizados en SIMPLE",
+      "unit": "trámites",
+      "frequency": "mensual",
+      "source": "Secretaría de Gobierno Digital",
+      "source_url": "https://datos.gob.cl/dataset/estadisticas-productos-dgd",
+      "period_start": "2018-11",
+      "period_end": "2026-01",
+      "territorial_level": "país"
+    },
+    {
+      "id": "nic-cl-domains-stock",
+      "title": "Nombres de dominio .CL asignados",
+      "unit": "dominios",
+      "frequency": "mensual",
+      "source": "NIC Chile · estadísticas de nombres de dominio",
+      "source_url": "https://www.nic.cl/estadisticas/numDominios.json",
+      "period_start": "1997-09",
+      "period_end": "2026-10",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-portability-total",
+      "title": "Portaciones trimestrales fijas y móviles",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-portability-mobile",
+      "title": "Portaciones móviles trimestrales",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "territorial_level": "país"
+    },
+    {
+      "id": "subtel-portability-fixed",
+      "title": "Portaciones fijas trimestrales",
+      "unit": "portaciones",
+      "frequency": "trimestral",
+      "source": "SUBTEL · informes trimestrales",
+      "source_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/",
+      "period_start": "2026-T1",
+      "period_end": "2026-T3",
+      "territorial_level": "país"
+    }
+  ]
+}
