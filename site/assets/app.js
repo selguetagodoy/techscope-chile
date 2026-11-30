@@ -150,12 +150,14 @@
     $('radar-preview').innerHTML=items.length?items.map(r=>'<article class="weekly-card source-'+sourceKind(r)+'"><div class="weekly-meta"><span class="source-badge">'+sourceLabel(r)+'</span> '+fmtDate(r.published_at)+' · '+esc(r.organization||'')+'</div><a href="'+esc(r.detail_url||r.url)+'">'+esc(r.title)+'</a></article>').join(''):'<p class="empty-state">No hay documentos institucionales disponibles.</p>';
   }
   function renderDeadlines(){
+    const openList=$('open-deadlines'),closedList=$('closed-deadlines');
+    if(!openList&&!closedList)return;
     const today=chileDay(new Date()),day=Date.parse(today+'T00:00:00Z');
     const rows=deadlineData.map(r=>({...r,remaining:Math.round((Date.parse(r.closing_date+'T00:00:00Z')-day)/86400000)})).filter(r=>Number.isFinite(r.remaining));
     const html=r=>'<article class="deadline-card"><span class="source-badge">'+esc(r.organization)+'</span><strong>'+esc(r.title)+'</strong><span class="deadline-date">'+esc(fmtDate(r.closing_date))+' · '+esc(r.date_basis==='calculated'?'Fecha calculada':r.kind)+'</span><span class="deadline-count '+(r.remaining<3?'urgent':r.remaining<10?'soon':'')+'">'+(r.remaining<0?'Vencido':r.remaining===0?'Cierra hoy':r.remaining+' días restantes')+'</span><small>'+esc(r.evidence||'')+'</small><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Ir a la convocatoria ↗</a></article>';
     const upcoming=rows.filter(r=>r.remaining>=0).sort((a,b)=>a.remaining-b.remaining),past=rows.filter(r=>r.remaining<0).sort((a,b)=>b.remaining-a.remaining);
-    $('open-deadlines').innerHTML=upcoming.length?upcoming.map(html).join(''):'<p class="empty-state">No hay plazos abiertos confirmados en las fuentes consultadas.</p>';
-    $('closed-deadlines').innerHTML=past.length?past.map(html).join(''):'<p>Sin plazos históricos disponibles.</p>';
+    if(openList)openList.innerHTML=upcoming.length?upcoming.map(html).join(''):'<p class="empty-state">No hay plazos abiertos confirmados en las fuentes consultadas.</p>';
+    if(closedList)closedList.innerHTML=past.length?past.map(html).join(''):'<p>Sin plazos históricos disponibles.</p>';
   }
   function renderPipeline(){
     const stages=['Ingreso','Primer trámite','Segundo trámite','Publicado / vigente'];
