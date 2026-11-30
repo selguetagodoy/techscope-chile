@@ -70,7 +70,7 @@ def premium_home(text):
         root=not stack
         if root:
             keep='class="hero"' in tag
-            if 'id="homepage-brief"' in tag and not brief_seen:keep=True;brief_seen=True
+            if ('id="homepage-brief"' in tag or 'id="editorial-home"' in tag) and not brief_seen:keep=True;brief_seen=True
         else:keep=True
         should_remove=(stack[-1][0] if stack else not keep)
         stack.append((should_remove,token.start(),root))
