@@ -1,4 +1,5 @@
 from .common import get_url, FetchError
+from ..storage import DATA,read_json
 import json
 def fetch(source,state,now,previous=None):
     url=source["url"].rstrip("/")+"/query"
@@ -9,4 +10,5 @@ def fetch(source,state,now,previous=None):
     if len(fs)<300 or obj.get("error"):raise FetchError("Cobertura cartográfica incompleta")
     for f in fs:
         if not f.get("geometry") or not f.get("properties",{}).get("cut_com"):raise FetchError("Geometría sin código comunal")
-    return {"type":"FeatureCollection","features":fs,"metadata":{"source_id":source["id"],"source_url":source["url"],"captured_at":now.isoformat(),"reference_year":2020,"attribution":"DPA 2020 · IDE Chile / SUBDERE, servicio MINVU. Límites referenciales."}}
+    map_config=read_json(DATA.parent/"config/map.json",{})
+    return {"type":"FeatureCollection","features":fs,"metadata":{"source_id":source["id"],"source_url":source["url"],"captured_at":now.isoformat(),**map_config}}

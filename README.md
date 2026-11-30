@@ -15,7 +15,7 @@ Observatorio estático de información pública sobre tecnología, regulación y
 - Portada editorial con destaques semanales, buscador, taxonomía y filtros reutilizables por industria.
 - Radar regulatorio, proyectos legislativos, comunicados y prensa con enlace a la publicación original.
 - Estadísticas de SUBTEL y Banco Mundial; capa territorial de hogares del Censo 2024.
-- Atlas Leaflet con polígonos comunales del servicio DPA del MOP, tabla territorial y atribución visible.
+- Atlas territorial con cartografía comunal DPA 2020 de IDE Chile / SUBDERE, mediante el servicio GeoIDE MINVU. La licencia se declara como no especificada en los metadatos públicos consultados.
 - Licitaciones TIC de Mercado Público y agenda de comisiones de la Cámara como conectores independientes.
 - Reportes diarios, semanales y mensuales en Markdown, HTML, texto y CSV; feed RSS en `site/feed.xml`.
 - Catastro de fuentes con clasificación A (incorporación inmediata), B (extracción adicional) y C (incorporación futura) en `config/research_sources.json`.
@@ -54,7 +54,7 @@ En Windows, activa `.venv\\Scripts\\activate` y configura `PYTHONPATH=src` en CM
 
 ## Fuentes activas y accesos
 
-La configuración de `config/sources.json` incluye Cámara, Senado, Diario Oficial, BCN LeyChile, ANCI, feeds RSS de SUBTEL y FNE, Pisapapeles, agenda de comisiones de la Cámara, series SUBTEL, Censo 2024, Banco Mundial y límites comunales DPA del MOP.
+La configuración de `config/sources.json` incluye Cámara, Senado, Diario Oficial, BCN LeyChile, ANCI, feeds RSS de SUBTEL y FNE, Pisapapeles, agenda de comisiones de la Cámara, series SUBTEL, Censo 2024, Banco Mundial y límites comunales DPA 2020 de IDE Chile / SUBDERE servidos por GeoIDE MINVU.
 
 ChileCompra requiere un ticket gratuito de API, obtenido según el procedimiento oficial de Mercado Público. El ticket se guarda en **Settings → Secrets and variables → Actions** con el nombre `CHILECOMPRA_API_TICKET`. Mientras no exista, TechScope conserva los datos previos y muestra “requiere clave”; no expone el valor en el sitio ni en los logs.
 

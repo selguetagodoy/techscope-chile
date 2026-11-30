@@ -7,7 +7,10 @@
       "verified_date": "2026-11-10",
       "verified_status": "Segundo trámite constitucional · primer informe de comisión",
       "verified_url": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmID=17429",
-      "verified_on": "2026-11-28",
+      "verified_on": "2026-11-29",
+      "urgency": "Simple · último registro oficial consultado: 1 sep 2026",
+      "committee": "Comisión del Senado: no confirmada en el último movimiento disponible",
+      "next_milestone": "Continuación del trámite en segundo informe; sin fecha de votación publicada",
       "organization": "Congreso Nacional",
       "date": "2026-11-10",
       "date_label": "Último hito verificado",
@@ -38,17 +41,6 @@
       "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18704"
     },
     {
-      "bulletin": "18623-07",
-      "title": "Modificación de la Ley de Datos Personales",
-      "organization": "Cámara de Diputadas y Diputados",
-      "date": "2026-09-01T00:00:00Z",
-      "date_label": "Ingreso registrado",
-      "stage": 1,
-      "status": "Ingreso registrado; tramitación por completar",
-      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18623-07",
-      "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18623"
-    },
-    {
       "bulletin": "18765-07",
       "title": "Uso malicioso de IA en fraudes y estafas",
       "organization": "Cámara de Diputadas y Diputados",
@@ -69,6 +61,42 @@
       "status": "Ingreso registrado; tramitación por completar",
       "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18582-07",
       "source_url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18582"
+    },
+    {
+      "bulletin": "17153-08",
+      "title": "Soterramiento de redes eléctricas y de telecomunicaciones",
+      "verified_stage": 1,
+      "verified_date": "2026-01-14",
+      "verified_status": "Primer trámite constitucional · Senado · continúa estudio en comisión",
+      "verified_url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17153-08&prmID=17777",
+      "verified_on": "2026-11-29",
+      "urgency": "No informada en la ficha consultada",
+      "committee": "Comisión de Minería y Energía del Senado",
+      "next_milestone": "Pendiente; la última sesión localizada dejó el acuerdo pendiente",
+      "organization": "Congreso Nacional",
+      "date": "2026-01-14",
+      "date_label": "Último hito verificado",
+      "stage": 1,
+      "status": "Primer trámite constitucional · Senado · continúa estudio en comisión",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17153-08&prmID=17777"
+    },
+    {
+      "bulletin": "18669-06",
+      "title": "IA y cuentas automatizadas en procesos electorales",
+      "verified_stage": 1,
+      "verified_date": "2026-09-02",
+      "verified_status": "Primer trámite constitucional · ingreso en la Cámara de Diputadas y Diputados",
+      "verified_url": "https://camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18669-06&prmID=19347",
+      "verified_on": "2026-11-29",
+      "urgency": "No informada en la ficha consultada",
+      "committee": "No informada en el último movimiento localizado",
+      "next_milestone": "No publicado en la ficha consultada",
+      "organization": "Congreso Nacional",
+      "date": "2026-09-02",
+      "date_label": "Último hito verificado",
+      "stage": 1,
+      "status": "Primer trámite constitucional · ingreso en la Cámara de Diputadas y Diputados",
+      "url": "https://camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18669-06&prmID=19347"
     }
   ],
   "method": "Etapas documentadas, no estimación de avance. La fecha de ingreso no equivale a último movimiento; consultar expediente."

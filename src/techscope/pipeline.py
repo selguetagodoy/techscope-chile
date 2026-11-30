@@ -372,6 +372,26 @@ def build_site():
             seed_indicators.append({"id": "subtel-5g-connections", "title": "Conexiones móviles 5G", "unit": "conexiones", "frequency": "mensual", "territorial_level": "país", "source": "SUBTEL", "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/", "period_start": fiveg_obs[0]["period"], "period_end": fiveg_obs[-1]["period"], "observations": fiveg_obs, "as_of": seed.get("as_of"), "snapshot": True})
     live_indicators.extend(item for item in seed_indicators if item["id"] not in live_ids)
 
+    # Show large data volumes at a readable decimal scale while retaining the
+    # source unit in metadata for traceability and CSV consumers.
+    for indicator in live_indicators:
+        if str(indicator.get("unit", "")).strip().casefold() != "tb":
+            continue
+        values = [float(row["value"]) for row in indicator.get("observations", []) if row.get("value") is not None]
+        peak = max((abs(value) for value in values), default=0)
+        if peak >= 1_000_000:
+            divisor, unit = 1_000_000, "EB"
+        elif peak >= 1_000:
+            divisor, unit = 1_000, "PB"
+        else:
+            continue
+        indicator["source_unit"] = "TB"
+        indicator["unit_conversion"] = f"TB decimal → {unit}"
+        indicator["unit"] = unit
+        for row in indicator.get("observations", []):
+            if row.get("value") is not None:
+                row["value"] = round(float(row["value"]) / divisor, 4)
+
     census = dataset_docs.get("censo-2024-internet") or {}
     census_regions = census.get("regions", [])
     census_communes = census.get("communes", [])
@@ -395,7 +415,11 @@ def build_site():
         "territories": {"reference_period": census.get("reference_period", facts.get("census_year", "2024")), "regions": census_regions, "communes": census_communes, "source": census.get("source", "INE · Censo 2024"), "source_url": census.get("source_url", "https://censo2024.ine.gob.cl/"), "snapshot": not bool(census.get("regions")), "as_of": seed.get("as_of") if not census.get("regions") else None, "captured_at": census.get("captured_at")},
     }
     atomic_json(SITE / "data/statistics.json", stats_doc)
-    geojson = dataset_docs.get("mop-dpa") or {"type": "FeatureCollection", "features": [], "metadata": {"source_url": "https://rest-sit.mop.gob.cl/arcgis/rest/services/INTEROP/SERVICIO_DPA/MapServer", "reference_year": 2018, "attribution": "DPA IDE Chile / SUBDERE 2018, MOP; la cartografía derivada requiere revisión de DIFROL."}}
+    from .series import write_series_svgs
+    write_series_svgs(stats_doc["indicators"], SITE / "data/series")
+    map_config = read_json(ROOT / "config/map.json", {})
+    geojson = dataset_docs.get("mop-dpa") or {"type": "FeatureCollection", "features": [], "metadata": {}}
+    geojson = {**geojson, "metadata": {**geojson.get("metadata", {}), **map_config}}
     # Keep the original dataset for provenance. Use a versioned simplified reference for the web.
     compact = read_json(DATA / "static/dpa-2020-simplified.geojson", {})
     original_codes = {str(x.get("properties",{}).get("cut_com")) for x in geojson.get("features",[])}
@@ -460,7 +484,9 @@ def build_site():
             coverage_errors.append(source["name"])
         elif last_success is None or now - last_success > stale_after:
             coverage_errors.append(source["name"])
-    coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {len(coverage_errors)} fuentes pendientes o desactualizadas" if coverage_errors else "correcta")
+    count = len(coverage_errors)
+    pending_label = "fuente pendiente o desactualizada" if count == 1 else "fuentes pendientes o desactualizadas"
+    coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {count} {pending_label}" if coverage_errors else "correcta")
     message = "No hay destacados con validación documental y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión." if not weekly_items else "Selección documental automática de documentos publicados durante los últimos siete días."
     atomic_json(SITE / "data/weekly.json", {
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
