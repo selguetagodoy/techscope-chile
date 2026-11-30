@@ -1,0 +1,53 @@
+name: TechScope - Web Quality Engine
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ['site/**', 'src/**', 'tools/web-quality/**', '.github/workflows/web-quality.yml']
+  push:
+    branches: [main]
+    paths: ['site/**', 'src/**', 'tools/web-quality/**', '.github/workflows/web-quality.yml']
+permissions:
+  contents: read
+concurrency:
+  group: web-quality-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install exact audit tools
+        working-directory: tools/web-quality
+        run: npm install --ignore-scripts --no-fund --no-audit
+      - name: Install Chromium
+        working-directory: tools/web-quality
+        run: npx playwright install --with-deps chromium
+      - name: Audit checked-out website
+        env:
+          QUALITY_MAX_PAGES: '24'
+          QUALITY_OUTPUT: '${{ github.workspace }}/quality-reports'
+          CHROME_PATH: /usr/bin/google-chrome
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory site > /tmp/web-quality-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do curl -fsS http://127.0.0.1:8765/ >/dev/null && break; sleep 1; done
+          cd tools/web-quality
+          node quality.cjs http://127.0.0.1:8765/
+          npx lhci collect --url=http://127.0.0.1:8765/ --url=http://127.0.0.1:8765/datos/ --numberOfRuns=1 --settings.chromeFlags="--headless --no-sandbox"
+          mkdir -p "$QUALITY_OUTPUT/lighthouse"
+          cp .lighthouseci/lhr-*.json "$QUALITY_OUTPUT/lighthouse/"
+      - name: Publish summary
+        if: always()
+        run: |
+          if test -f quality-reports/summary.md; then cat quality-reports/summary.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: web-quality-report
+          path: quality-reports/
+          retention-days: 14

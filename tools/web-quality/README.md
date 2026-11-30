@@ -1,0 +1,2 @@
+﻿# Web Quality Engine
+Audits generated site using Playwright, axe-core and Lighthouse. Run from this directory after npm install and npx playwright install chromium. On Windows the script uses installed Chrome; in CI it uses Chromium. Run node quality.cjs URL. QUALITY_MAX_PAGES controls crawl limit. Findings are diagnostic; failed navigation is a blocking failure. Existing functional smoke tests remain independent. Lighthouse collects metrics; no artificial pass threshold until a baseline is established. Screenshots are artifacts for review, not an automated pixel diff.
