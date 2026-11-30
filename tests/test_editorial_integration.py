@@ -64,3 +64,9 @@ class EditorialIntegration(unittest.TestCase):
         out=weekly_highlights(rows,10)
         self.assertEqual(len(out),5)
         self.assertEqual(sum(r["record_type"]=="alerta" for r in out),1)
+
+    def test_political_relevance_requires_digital_policy(self):
+        from techscope.editorial_home import political_relevance
+        self.assertGreater(political_relevance({"title":"Gobierno anuncia reglamento de inteligencia artificial","source_id":"gobierno-noticias","record_type":"noticia"}),0)
+        self.assertGreater(political_relevance({"title":"Votacion sobre datos personales","record_type":"votacion"}),0)
+        self.assertEqual(political_relevance({"title":"Gobierno anuncia actividad deportiva","source_id":"gobierno-noticias","record_type":"noticia"}),0)

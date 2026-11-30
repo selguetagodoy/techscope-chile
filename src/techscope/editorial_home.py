@@ -3,7 +3,7 @@ from datetime import timedelta, date
 from html import escape
 from pathlib import Path
 import re
-from .editorial import editorial_eligible, ranked_editorial, publication_time, editorial_excerpt, exclude_covered, normalized
+from .editorial import editorial_eligible, ranked_editorial, publication_time, editorial_excerpt, exclude_covered, normalized, editorial_score
 from .storage import atomic_text
 
 def e(v):
@@ -43,8 +43,8 @@ def card(r):
     title=display_title(editorial_title(r))
     summary=str(r.get("summary") or "").strip()
     excerpt,truncated=editorial_excerpt(summary)
-    follow_label="Seguir en la fuente original" if truncated or not summary else "Fuente original"
-    detail=(f'<p class="footnote">Extracto parcial.</p>' if truncated else "") if summary else '<p>Extracto no disponible.</p>'
+    follow_label="Fuente original"
+    detail=(f'<p class="footnote">Extracto parcial.</p>' if truncated else "") if summary else ""
     return f'<article class="ts-editorial-item"><p class="ts-meta">{e(kind)} · {e(date_label)} · {e(source)}</p><h3><a href="{link}" target="_blank" rel="noopener noreferrer">{e(title)}</a></h3>{("<p>"+e(excerpt)+"</p>") if summary else ""}{detail}<p class="ts-follow-source"><a href="{link}" target="_blank" rel="noopener noreferrer">{follow_label} ↗</a></p></article>'
 
 def agenda_rows(events,calendar,start,end,today):
@@ -70,7 +70,7 @@ def agenda_html(events,calendar,start,today):
             count=sum(x["_day"]==r["_day"] for x in rows)
             result.append(f'<h3 class="agenda-day">{weekdays[day.weekday()]} {day:%d/%m} <span>· {count} actividad{"es" if count!=1 else ""}</span></h3>')
             previous=day
-        meta=" · ".join(str(x) for x in (r.get("start_time"),r.get("commission") or r.get("organization")) if x)
+        meta=" · ".join(str(x) for x in (r.get("start_time"),re.sub(r"^de\s+", "", str(r.get("commission") or r.get("organization") or ""), flags=re.I)) if x)
         matter=r.get("citation") or r.get("summary") or r.get("evidence")
         details=[("Boletín",r.get("bulletin")),("Invitados",r.get("invited")),("Estado",r.get("status")),("Materia",matter)]
         detail="".join(f'<p><strong>{e(label)}:</strong> {e(value)}</p>' for label,value in details if value)
@@ -78,7 +78,7 @@ def agenda_html(events,calendar,start,today):
         bulletin=str(r.get("bulletin") or "")
         if re.fullmatch(r"\d{4,5}-\d{2}",bulletin):
             project=f' · <a href="https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN={e(bulletin)}" target="_blank" rel="noopener noreferrer">Ver proyecto</a>'
-        result.append(f'<details class="weekly-card"><summary><span class="weekly-meta">{e(meta)}</span><br><strong>{e(r.get("title"))}</strong></summary>{detail}<p><a href="{href(r.get("url"))}" target="_blank" rel="noopener noreferrer">Consultar fuente oficial</a>{project}</p></details>')
+        result.append(f'<details class="weekly-card"><summary><span class="weekly-meta">{e(meta)}</span><br><strong>{e(str(r.get("title") or "").replace("· de ", "· "))}</strong></summary>{detail}<p><a href="{href(r.get("url"))}" target="_blank" rel="noopener noreferrer">Consultar fuente oficial</a>{project}</p></details>')
     return f'<p class="weekly-meta agenda-day">{start:%d/%m}-{end:%d/%m} · {len(rows)} actividades registradas · sujetas a cambios</p>'+("".join(result) or '<p class="empty-state">No hay actividades futuras registradas para este período. Consulta las agendas oficiales.</p>')
 
 def media_rows(records,local,exclude=()):
@@ -111,8 +111,24 @@ def highlight_event(row):
     return None
 
 
-def weekly_highlights(rows, limit=10):
+def political_relevance(row):
+    """Relevance of a documented policy event, never an assessment of an actor or party."""
+    title=normalized(row.get("title"))
+    source=row.get("source_id") or ""
+    kind=row.get("record_type")
+    digital=any(t in title for t in ("digital","inteligencia artificial","datos personales","proteccion de datos","telecomunic","conectividad","internet","5g","espectro","data center","ciberseguridad","finanzas abiertas","plataformas","tecnolog"))
+    if not digital:return 0
+    if kind in {"votacion","indicacion","informe_legislativo","proyecto"}:return 30
+    if kind=="norma" and ("ley " in title or "decreto" in title):return 26
+    government=source in {"gobierno-noticias","segpres-noticias","segegob-noticias","minciencia-news","hacienda-noticias","economia-noticias","subtel-rss"}
+    action=any(t in title for t in ("president","ministro","ministra","subsecretar","gobierno","ejecutivo","congreso","senado","camara","comision","presupuesto","urgencia","reglamento","consulta publica","postulacion","acuerdo","inaugura","anuncia"))
+    return 24 if government and action else 16 if action else 0
+
+
+def weekly_highlights(rows, limit=10, now=None):
     """Balanced selection from the ranked, verified seven-day corpus."""
+    if now is not None:
+        rows=sorted(rows,key=lambda r:editorial_score(r,now)+political_relevance(r),reverse=True)
     chosen=[];remaining=[];topics=set();events=set();alerts=0
     for row in rows:
         title=normalized(row.get("title"))
@@ -150,10 +166,12 @@ def update_home(site,records,weekly,events,calendar,local):
     bulletin_rows=ranked_editorial(list(bulletin.values()),local)
     official_rows=bulletin_rows[:4]
     # Highlights are always a rolling seven-day selection, even on busy days.
-    remaining=exclude_covered(recent,official_rows)
-    chosen=weekly_highlights(remaining,10)
+    # Important policy decisions may lead the edition, including official laws.
+    remaining=exclude_covered(recent,[r for r in official_rows if not political_relevance(r)])
+    chosen=weekly_highlights(remaining,10,local)
+    official_rows=exclude_covered(official_rows,chosen)
     title="Lo destacado de la semana"
-    period=f"{week_start:%d/%m} al {today:%d/%m/%Y} | Principales decisiones regulatorias, legislativas y novedades del ecosistema digital."
+    period=f"{week_start:%d/%m} al {today:%d/%m/%Y} | Agenda política, decisiones regulatorias, actividad legislativa y novedades del ecosistema digital."
     daily="".join(card(r) for r in chosen) or '<p class="empty-state">Sin novedades verificables en los últimos siete días. Consulta el histórico.</p>'
     covered=official_rows+chosen
     covered_events={highlight_event(r) for r in chosen if highlight_event(r)}

@@ -1219,3 +1219,25 @@ body,h1,h2,h3,.section-heading h2,.regulatory-hero h1,.sector-intro h1{font-fami
 #editorial-home .weekly-highlights .ts-editorial-item h3{line-height:1.35}
 #editorial-home .weekly-highlights .ts-editorial-item .ts-follow-source{margin-top:auto}
 @media(max-width:650px){#editorial-home .weekly-highlights{grid-template-columns:minmax(0,1fr)}#editorial-home .weekly-highlights .ts-editorial-item:first-child{padding:15px}}
+
+/* Shared controls and compact footer. */
+.header-row .ts-original-search{display:none!important}
+.ts-page-search{display:flex!important;width:100%;max-width:100%;margin:12px 0;box-sizing:border-box}
+.ts-page-search input{flex:1;min-width:0;width:100%;box-shadow:none}
+.ts-dialog[open]{display:flex;flex-direction:column;overflow:hidden;max-height:min(85vh,760px)}
+.ts-dialog .ts-search-results{flex:1 1 auto;min-height:0;overflow-y:auto;max-height:none}
+.page-footer .theme-toggle{align-self:center;justify-self:end;min-height:36px;height:auto;width:auto;flex:0 0 auto}
+.home-month-toolbar label{flex:0 1 220px}
+#editorial-home .premium-agenda details.weekly-card>summary{display:grid;grid-template-columns:14px minmax(0,1fr);column-gap:6px;align-items:start;list-style:none}
+#editorial-home .premium-agenda details.weekly-card>summary::before{content:"▸";grid-column:1;grid-row:1/3}
+#editorial-home .premium-agenda details.weekly-card[open]>summary::before{content:"▾"}
+#editorial-home .premium-agenda details.weekly-card>summary>*{grid-column:2}
+#editorial-home .premium-agenda details.weekly-card>summary br{display:none}
+.creator-contact a{white-space:nowrap}
+@media(max-width:650px){.page-footer .theme-toggle{justify-self:start;margin-left:0}.home-month-toolbar label{flex:1 1 140px}}
+
+.dashboard-bars{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
+.dashboard-bars li{display:grid!important;grid-template-columns:minmax(64px,auto) minmax(60px,1fr) 28px;gap:10px;align-items:center;font-size:13px}
+.dashboard-bars meter{width:100%;height:16px;accent-color:var(--teal)}
+.dashboard-bars meter::-webkit-meter-optimum-value{background:var(--teal)}
+.dashboard-bars strong{text-align:right}
