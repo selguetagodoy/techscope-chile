@@ -640,3 +640,7 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
   #estadisticas .subsection-heading a{white-space:normal}
   #estadisticas .subsection-heading #download-regions{margin-left:auto}
 }
+
+
+/* Keep long official titles readable in the homepage spotlight. */
+.ts-feature > .ts-module:first-child .ts-item h3 a{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
