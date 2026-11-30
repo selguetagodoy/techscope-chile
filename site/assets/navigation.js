@@ -223,5 +223,8 @@ function editorialPhotography(){
  const cap=document.createElement('figcaption');const description=document.createElement('span');description.textContent=photo[1];const credits=document.createElement('small');const source=document.createElement('a');source.href=photo[3];source.textContent=photo[2];const license=document.createElement('a');license.href=photo[5];license.textContent=photo[4];credits.append(source,document.createTextNode(' \u00b7 '),license,document.createTextNode(' \u00b7 Redimensionada y convertida a WebP.'));cap.append(description,credits);figure.append(img,cap);anchor.after(figure);
 }
 editorialPhotography();
+// Give keyboard-scrollable table landmarks distinct accessible names.
+const scrollRegions=[...document.querySelectorAll('[role="region"][aria-label="Tabla desplazable"]')];
+scrollRegions.forEach((region,i)=>{const table=region.querySelector("table");const caption=table?.querySelector("caption")?.textContent.trim();const headers=[...(table?.querySelectorAll("thead th")||[])].slice(0,2).map(h=>h.textContent.trim()).filter(Boolean).join(" / ");region.setAttribute("aria-label","Tabla "+(i+1)+(caption?": "+caption:headers?": "+headers:""));});
 
 })();
