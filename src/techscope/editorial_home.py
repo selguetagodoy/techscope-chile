@@ -16,7 +16,7 @@ def display_title(value):
     """Remove duplicated lead-in dates and appended article text, preserving the source record."""
     title = str(value or "").strip()
     title = re.sub(r"^\d{2}/\d{2}/\d{4}\s+", "", title)
-    match = re.search(r"\s+El \d{1,2} de [a-z]+ de \d{4},", title, flags=re.I)
+    match = re.search(r"\s+(?:El \d{1,2} de [a-záéíóú]+ de \d{4},|En los autos Rol\b)", title, flags=re.I)
     if match and match.start() > 35:
         title = title[:match.start()].strip()
     return title or str(value or "")
@@ -28,7 +28,7 @@ def card(r):
     from zoneinfo import ZoneInfo
     source=r.get("organization") or r.get("authority") or "Organismo no identificado"
     media=str(r.get("source_id") or "").startswith(("press-","guild-","pisapapeles")) or r.get("editorial_status")=="attributed_media"
-    labels={"norma":"Norma","dictamen":"Dictamen","proyecto":"Proyecto","consulta":"Consulta","noticia":"Prensa","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Hito"}
+    labels={"norma":"Norma","dictamen":"Dictamen","proyecto":"Proyecto","consulta":"Consulta","noticia":"Comunicado","alerta":"Alerta técnica","licitacion":"Compra pública","evento":"Hito"}
     kind="Prensa" if media else labels.get(str(r.get("record_type") or "").casefold(),"Documento")
     stamp=publication_time(r)
     if stamp:
@@ -101,7 +101,9 @@ def update_home(site,records,weekly,events,calendar,local):
     period="Últimas 24 horas" if ranked else "Sin novedades confirmadas en las últimas 24 horas. Selección de los siete días anteriores, con sus fechas originales."
     daily="".join(card(r) for r in chosen) or '<p class="empty-state">Sin registros elegibles en los últimos siete días. Consulta el histórico.</p>'
     seen={r.get("id") for r in chosen}
-    weekly_cards="".join(card(r) for r in [x for x in recent if x.get("id") not in seen][:6])
+    media_selected=media_rows(records,local,seen)
+    media_ids={r.get("id") for r in media_selected}
+    weekly_cards="".join(card(r) for r in [x for x in recent if x.get("id") not in seen|media_ids][:6])
     bulletin={}
     for r in records:
         if r.get("source_id")=="diario-oficial" or "diariooficial.interior.gob.cl" in str(r.get("url") or "").casefold():
@@ -111,7 +113,7 @@ def update_home(site,records,weekly,events,calendar,local):
     bulletin_rows=sorted(bulletin.values(),key=lambda r:publication_time(r),reverse=True)
     official="".join(card(r) for r in bulletin_rows[:4]) or '<p class="empty-state">Sin documentos identificados en este corte de siete días.</p>'
     coverage=f"Diario Oficial: cobertura parcial; {len(bulletin)} documentos identificados en los últimos siete días."
-    media="".join(card(r) for r in media_rows(records,local,seen)) or '<p class="empty-state">Sin nuevas noticias atribuidas a medios en este corte.</p>'
+    media="".join(card(r) for r in media_selected) or '<p class="empty-state">Sin nuevas noticias atribuidas a medios en este corte.</p>'
     communication_ids={"minciencia-news","subtel-rss","anci-news","cplt-noticias","cmf-comunicados","contraloria-noticias","sernac-noticias","cne-prensa","segegob-noticias","economia-noticias","hacienda-noticias","gobierno-noticias","segpres-noticias"}
     communications=[r for r in recent if r.get("source_id") in communication_ids and r.get("id") not in seen and r.get("record_type")=="noticia"][:4]
     statements="".join(card(r) for r in communications) or '<p class="empty-state">Consulta los comunicados y declaraciones ya indexados en Voces del ecosistema.</p>'
