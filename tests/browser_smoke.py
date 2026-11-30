@@ -13,7 +13,7 @@ with sync_playwright() as p:
         context.route(re.compile(r"https://(?:[^/]+\.)?tile\.openstreetmap\.org/"),lambda route:route.abort())
         page=context.new_page()
         errors=[]
-        page.on("pageerror",lambda error:errors.append(str(error)))
+        page.on("pageerror",lambda error:errors.append(error.stack or str(error)))
         for route in ROUTES:
             response=page.goto(ROOT+route,wait_until="domcontentloaded",timeout=30000)
             assert response and response.ok,(route,response.status if response else None)
