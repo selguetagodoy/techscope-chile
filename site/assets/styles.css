@@ -658,3 +658,10 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
 .optional-coverage[open]>section{padding-inline:18px}
 .optional-coverage[open]>section:last-of-type{padding-bottom:18px}
 @media(max-width:650px){.optional-coverage{margin:20px 0}.optional-coverage>summary{padding:14px}.optional-coverage>summary small{line-height:1.35}}
+
+/* UX: search is an actionable page, not a header-only field. */
+body[data-default-view]:not([data-default-view="resumen"]) #optional-coverage{display:none!important}
+.ts-page-search{display:flex!important;position:relative;width:100%;max-width:760px;margin:18px 0 22px;min-height:48px;align-items:center;box-sizing:border-box}
+.ts-page-search input{width:100%;min-width:0;font-size:16px}
+.ts-page-search:focus-within{outline:2px solid var(--teal);outline-offset:2px}
+@media(max-width:650px){.ts-page-search{margin:12px 0 18px;min-height:46px}}
