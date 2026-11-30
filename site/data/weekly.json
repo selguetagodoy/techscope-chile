@@ -1,15 +1,12 @@
 {
-  "generated_at": "2026-11-30T02:13:16Z",
-  "period_start": "2026-11-23T02:13:16Z",
-  "period_end": "2026-11-30T02:13:16Z",
-  "coverage": "parcial · 6 fuentes pendientes o desactualizadas",
+  "generated_at": "2026-11-30T02:24:45Z",
+  "period_start": "2026-11-23T02:24:45Z",
+  "period_end": "2026-11-30T02:24:45Z",
+  "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
-    "Observacom · Chile",
-    "SEC · consultas públicas de protocolos",
-    "ACTI",
-    "Chile Data Centers",
-    "Chile Telcos",
-    "SEGEGOB"
+    "SEGEGOB",
+    "ITSitio",
+    "Ministerio de Hacienda"
   ],
   "item_count": 17,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
@@ -26,7 +23,7 @@
       "record_type": "noticia",
       "source_id": "tdlc-news",
       "regulatory_item": null,
-      "editorial_score": 92.81
+      "editorial_score": 92.8
     },
     {
       "id": "diario-oficial:CVE-2909658",
@@ -40,7 +37,7 @@
       "record_type": "norma",
       "source_id": "diario-oficial",
       "regulatory_item": null,
-      "editorial_score": 86.81
+      "editorial_score": 86.8
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
@@ -54,7 +51,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 81.68
+      "editorial_score": 81.67
     },
     {
       "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -68,7 +65,7 @@
       "record_type": "noticia",
       "source_id": "tdlc-news",
       "regulatory_item": null,
-      "editorial_score": 78.81
+      "editorial_score": 78.8
     },
     {
       "id": "regulatory-Ley 21.855",
@@ -82,7 +79,7 @@
       "record_type": "norma",
       "source_id": "bcn-leychile",
       "regulatory_item": true,
-      "editorial_score": 74.06
+      "editorial_score": 74.05
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
@@ -96,7 +93,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 73.59
+      "editorial_score": 73.58
     },
     {
       "id": "economia-noticias:https://www.economia.gob.cl/?p=92844",
@@ -110,7 +107,7 @@
       "record_type": "noticia",
       "source_id": "economia-noticias",
       "regulatory_item": null,
-      "editorial_score": 70.91
+      "editorial_score": 70.9
     },
     {
       "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29426",
@@ -124,7 +121,7 @@
       "record_type": "noticia",
       "source_id": "cplt-noticias",
       "regulatory_item": null,
-      "editorial_score": 69.6
+      "editorial_score": 69.58
     }
   ]
 }
