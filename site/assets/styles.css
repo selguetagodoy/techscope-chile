@@ -1162,3 +1162,36 @@ body,h1,h2,h3,.section-heading h2,.regulatory-hero h1,.sector-intro h1{font-fami
 #editorial-home .ts-home-items .ts-editorial-item h3{overflow-wrap:anywhere}
 @media(max-width:900px){.home-intel-sector-grid,.home-intel-stat-grid,.home-intel-overview{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.home-intel-overview{gap:6px;margin:10px 0 20px}.home-intel-metric{padding:10px}.home-intel-metric strong{font-size:20px}.home-intel-metric span{font-size:12px}.home-intel-sector-grid,.home-intel-stat-grid,.home-intel-pair,.home-intel-deadlines{grid-template-columns:1fr}.home-intel-section{margin:24px 0}.home-intel-deadlines article{grid-template-columns:82px minmax(0,1fr);padding:12px}.home-intel-stat,.home-intel-sector,.home-intel-pair>article{padding:13px}.home-intel-pair>article h3{font-size:16px}}
+
+/* Homepage calendar, legal status and interactive territorial map */
+.home-month-toolbar,.home-map-controls{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin-bottom:14px}
+.home-month-toolbar>strong{min-width:125px;text-align:center;text-transform:capitalize;padding:10px}
+.home-month-toolbar label,.home-map-controls label{display:grid;gap:5px;font-size:12px;color:var(--muted);flex:1;min-width:130px}
+.home-month-toolbar button,.home-month-day{min-height:44px}
+.home-month-layout,.home-map-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.home-month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;min-width:0;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.home-month-dayname{text-align:center;font-size:11px;font-weight:600;color:var(--muted);padding:5px 0}
+.home-month-day{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:5px;padding:3px;font-size:13px;cursor:pointer}
+.home-month-day.has-events{border-color:var(--teal);color:var(--teal)}
+.home-month-day small{font-size:10px;background:var(--brand-accent-soft);color:var(--teal);padding:1px 6px;border-radius:8px}
+.home-month-day[aria-pressed="true"]{background:var(--teal);color:var(--surface);border-color:var(--teal)}
+.home-month-day[aria-current="date"]{outline:2px solid var(--champagne,#C3A16B);outline-offset:-2px}
+.home-month-events{max-height:480px;overflow:auto;padding:14px;border:1px solid var(--line);background:var(--surface);border-radius:8px}
+.home-month-events>h3{margin:0 0 9px;font-size:17px}
+.home-rule-status{display:inline-flex;align-self:flex-start;font-size:11px;line-height:1.4;font-weight:650;padding:5px 8px;border:1px solid var(--line);border-radius:4px;background:var(--paper);color:var(--ink)}
+.home-rule-status.pending{border-left:3px solid #A07B43}.home-rule-status.published{border-left:3px solid #278267}.home-rule-status.neutral{border-left:3px solid #58677C}
+.home-map-canvas{display:grid;grid-template-columns:minmax(0,1fr) minmax(85px,125px);gap:10px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px}
+.home-map-canvas svg{width:100%;height:460px;min-width:0}
+.home-map-canvas path{cursor:pointer;outline:none;transition:stroke-width 120ms}
+.home-map-canvas path:focus-visible,.home-map-canvas path:hover{stroke:#C3A16B;stroke-width:2.4}
+.home-map-legend{display:grid;gap:9px;font-size:11px;color:var(--muted)}
+.home-map-legend span{display:flex;align-items:center;gap:7px}
+.home-map-legend i{width:14px;height:14px;border:1px solid #718896;border-radius:2px;flex:none}
+.home-map-detail{min-height:200px}.home-map-value{font-size:clamp(27px,5vw,45px);color:var(--teal);line-height:1.1}
+.home-related-sources{font-size:12px;margin-top:12px;border-top:1px solid var(--line);padding-top:8px}
+.home-related-sources summary{cursor:pointer;font-weight:650}
+.home-related-duplicate{border-left:3px solid var(--line)}
+[data-theme="dark"] .home-month-day small{background:#20364D;color:#A8DCD8}
+[data-theme="dark"] .home-month-day[aria-pressed="true"]{color:#0B192C}
+@media(max-width:650px){.home-month-layout,.home-map-layout{grid-template-columns:1fr}.home-month-grid{padding:7px;gap:3px}.home-month-toolbar>strong{min-width:100px}.home-month-events{max-height:350px}.home-map-canvas svg{height:350px}.home-map-detail{min-height:0}}
+@media(prefers-reduced-motion:reduce){.home-map-canvas path{transition:none}}
