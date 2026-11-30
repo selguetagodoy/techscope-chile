@@ -1,7 +1,40 @@
 {
   "sector": "inteligencia-empresarial",
-  "count": 5,
+  "count": 4,
   "items": [
+    {
+      "slug": "b786c623803eabc9d212ef3d",
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "official_title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "type": "noticia",
+      "date": "2026-11-27",
+      "date_label": "Publicado: 27 nov 2026, 19:15 h de Chile",
+      "organization": "Diario Financiero",
+      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
+      "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi"
+    },
+    {
+      "slug": "24b202f71ca06d0da73dce06",
+      "title": "Chile Data Centers conmemora su segundo aniversario superando el centenar de socios",
+      "official_title": "Chile Data Centers conmemora su segundo aniversario superando el centenar de socios",
+      "type": "noticia",
+      "date": "2026-11-23",
+      "date_label": "Publicado: 23 nov 2026, 08:53 h de Chile",
+      "organization": "Chile Data Centers",
+      "summary": "Cordillera Corp, Imelsa Energía, Krelo, Luxiom, oEnergy y Securitas son las últimas incorporaciones que suman nuevas competencias especializadas en energía, construcción, inteligencia artificial y seguridad.",
+      "url": "https://www.chiledatacenters.com/chile-data-centers-conmemora-su-segundo-aniversario-superando-el-centenar-de-socios/"
+    },
+    {
+      "slug": "f51a360c15d0ff560e9afd80",
+      "title": "Amazon Web Services pone en marcha sus data center en Chile",
+      "official_title": "Amazon Web Services pone en marcha sus data center en Chile",
+      "type": "noticia",
+      "date": "2026-11-16",
+      "date_label": "Publicado: 16 nov 2026, 09:30 h de Chile",
+      "organization": "InvestChile",
+      "summary": "La tecnológica estadounidense proyecta US$ 7.500 millones de aporte al PIB y el respaldo de 4.100 empleos, gracias a la instalación de su primera región de infraestructura de nube en el país.",
+      "url": "https://blog.investchile.gob.cl/amazon-web-services-data-center-chile"
+    },
     {
       "slug": "8ce787b6703fe7fb39090f99",
       "title": "Natalia López: gerente de Chile Data Centers detalla proyección de inversión por US$1.616 millones",
@@ -12,50 +45,6 @@
       "organization": "Chile Data Centers",
       "summary": "",
       "url": "https://www.chiledatacenters.com/natalia-lopez-gerente-de-chile-data-centers-detalla-proyeccion-de-inversion-por-us1-616-millones/"
-    },
-    {
-      "slug": "f6fb7465b008188bdb81ef83",
-      "title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "official_title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "type": "indicacion",
-      "date": "2026-07-22",
-      "date_label": "Publicado: 22 jul 2026, 08:00 h de Chile",
-      "organization": "Senado de Chile",
-      "summary": "Comunica a la Comisión de Futuro, Ciencias, Tecnología, Conocimiento e Innovación que la Sala aprobó en general el proyecto. Por haber sido objeto de indicaciones, que se adjuntan, se remiten los antecedentes para segundo informe reglamentario.,",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=36922&tipodoc=ofic"
-    },
-    {
-      "slug": "418360f9360a066dacc04571",
-      "title": "Votación general (aprobado): Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "official_title": "Votación general (aprobado): Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "type": "votacion",
-      "date": "2026-07-22",
-      "date_label": "Publicado: 22 jul 2026, 08:00 h de Chile",
-      "organization": "Cámara de Diputadas y Diputados",
-      "summary": "Aprobado. 128 a favor, 2 en contra, 5 abstenciones, 0 dispensados. General; Primer Trámite; Primer Informe.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionDetalle?prmVotacionId=89524"
-    },
-    {
-      "slug": "2eb5f98f074f4136c7b7882d",
-      "title": "Informe de comision: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "official_title": "Informe de comision: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "type": "informe_legislativo",
-      "date": "2026-04-06",
-      "date_label": "Publicado: 6 abr 2026, 08:00 h de Chile",
-      "organization": "Senado de Chile",
-      "summary": "Primer informe de comisión de Ciencias y Tecnología",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=27940&tipodoc=info"
-    },
-    {
-      "slug": "87b49a23bb84988548615d1e",
-      "title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "official_title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "type": "indicacion",
-      "date": "2026-01-12",
-      "date_label": "Publicado: 12 ene 2026, 09:00 h de Chile",
-      "organization": "Senado de Chile",
-      "summary": "Oficio del Presidente de la República (N° 287-373), mediante el cual formula indicación al proyecto. Se adjunta informe financiero N° 16/12.01.2026.",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=35670&tipodoc=ofic"
     }
   ]
 }

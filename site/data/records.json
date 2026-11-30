@@ -6452,7 +6452,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "63ea93fc3596cd9398ccb8b2c00b1ce24457174e49dc437eb48de8bfe807ab2c",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/52d8274c5fd1a37bfcbc11a1/"
   },
   {
@@ -6482,7 +6482,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "2800bf0b0a88e40ba766b5f3e04c594ba9092e35783af4cbd434c9989076ce4a",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/492607ceaa7c4896ca4c16cd/"
   },
   {
@@ -6681,7 +6681,7 @@
     "instrument_number": null,
     "edition_url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=27-11-2026&edition=44610",
     "first_seen_at": "2026-11-29T00:10:23Z",
-    "last_seen_at": "2026-11-30T17:18:35Z",
+    "last_seen_at": "2026-11-30T17:30:23Z",
     "updated_at": "2026-11-29T20:39:31Z",
     "last_change_at": "2026-11-29T20:39:31Z",
     "content_hash": "326d892735e8fb899be743851a743493a3485317a4ba9e1517562a571db3a872",
@@ -6908,7 +6908,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "fb7349453b3d4090b739d625fe3e59e7eb01b4efba20b10b5adca6e58d9c8643",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f93a88c2697e91c788ee43e8/"
   },
   {
@@ -7042,7 +7042,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "f0f310e5fd0b9149dc9a119b94c633a6d6bc9f891d450141f18e0ccfe6aec629",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/b4789b5e4b6c90e26bf5075e/"
   },
   {
@@ -7247,8 +7247,37 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "2001ea143c0b4d6f4be4639ba7be56a9b3beda226dce2bccf2923f15cebd3a5a",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/67fe5ca054de89caec560408/"
+  },
+  {
+    "id": "diario-oficial:CVE-2906034",
+    "source_id": "diario-oficial",
+    "external_id": "CVE-2906034",
+    "record_type": "norma",
+    "title": "Decreto exento número 998, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada, para la localidad de San Antonio",
+    "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+    "published_at": "2026-11-24T12:00:00Z",
+    "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+    "category_ids": [],
+    "tags": [],
+    "url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf",
+    "status": "publicado",
+    "source_state": "ok",
+    "cve": "CVE-2906034",
+    "gazette_section": "Normas particulares",
+    "edition": "44607",
+    "issuing_power": "PODER EJECUTIVO",
+    "instrument_type": "Decreto exento",
+    "instrument_number": "998",
+    "edition_url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/normas_particulares.php?date=24-11-2026&edition=44607&v=1",
+    "first_seen_at": "2026-11-30T17:30:23Z",
+    "updated_at": "2026-11-30T17:30:23Z",
+    "last_change_at": "2026-11-30T17:30:23Z",
+    "last_seen_at": "2026-11-30T17:30:23Z",
+    "content_hash": "d93e27a01cb44721a1fabab5de5fef894c0a9030cb492bd72363b0711adc8836",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/25add755f8e45fa19471882e/"
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
@@ -7277,7 +7306,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "045fe0b4f120edb8dd89222d0777fd48bb676022ba0d03a002e82222b22ef35d",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f1224f490ec5fcf21e56f240/"
   },
   {
@@ -7643,7 +7672,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "8406014d4270d447865a4bf928b3daf4006dc384ddd256a6bfe39003c33e7dca",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c74e1465cd00487c7c63fdf7/"
   },
   {
@@ -7700,7 +7729,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "25583c2a9c096e1bcdbcf825b05b5b390c8db788c6f53a71a67253dcbd3d2612",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/55d666f066d1a354bfc46c49/"
   },
   {
@@ -8281,7 +8310,7 @@
     "updated_at": "2026-11-30T10:49:05Z",
     "last_change_at": "2026-11-30T10:49:05Z",
     "content_hash": "e377cc74f64c65fad3f86336598bb579a0ca442c647e5aeddefd81c0c22d9014",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f51a360c15d0ff560e9afd80/"
   },
   {
@@ -8577,7 +8606,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "58e1ab1d4f7c990e4ee4df1ae1846378cd17daf7b5cbddcadeabebbbacc5d401",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/7a02611c15b12180ff3ae3f4/"
   },
   {
@@ -8759,7 +8788,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "0e7285c071bb191e8b1d6d7d9060212252c987c83603fdc3ed0de163c3934319",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/5ba5102dd7aee5c685c21945/"
   },
   {
@@ -8914,7 +8943,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "1a83967a6df1aea815dc14bdf7e3c7ee4065de1059fe6d91334ea6c400f19a14",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/6dc6096284b7495e22ec0917/"
   },
   {
@@ -9046,7 +9075,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "d039312c64cc681ace7146f669cfe2f2e9808d1b88c29df77e380aab4e54b54c",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c451cf0dd7a94a4a08018b6f/"
   },
   {
@@ -9174,7 +9203,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "563e7e9b57295610cc5ab72350864328329bea9854981dc7630587a371f8568b",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/06812b910400d0d795c8a2af/"
   },
   {
@@ -9272,7 +9301,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "16282dff989aab8a396328d0571dfac054967659a9f5d69482f0b6d556ad58bf",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/204dfeee89cc9f9cf6c25822/"
   },
   {
@@ -9302,7 +9331,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "5b95b8a5fc6fb5c00232039890561209fc468a4d3d383ba538187541b8280adf",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/1032bf9c6668863772167a2d/"
   },
   {
@@ -9563,7 +9592,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "edd59aedc2bb700a681bdd18d0e5ea224ade5e9fd5eedd8d5dcaed8c73d7cab9",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/63bd91a8c91f17e47ceeca39/"
   },
   {
@@ -9695,7 +9724,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "9b5bdc138eb472b8b66df4f7f278ed89cef34b5fb1f94e385d143e624a05f339",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f80e73d38c16c4cf2572ec3a/"
   },
   {
@@ -9793,7 +9822,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "5e78b6f4371065385157213f74b6cdb70b8cbead691e97e36a31b802910c29de",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/950e0d05087b36c44a320d51/"
   },
   {
@@ -10317,7 +10346,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "9406180f41b8d6079aec72b7ccb7908d0e025f097ac39ee9c5f1de7875784b0a",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/7802e27035bff32c25a7d33f/"
   },
   {
@@ -10347,7 +10376,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "a0019660ceda466c9233b7095fdb79d540baa402677b19112ad2e7d87d410e98",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/6e021c830a5651490e41aef2/"
   },
   {
@@ -10377,7 +10406,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "0b3795255cc6221b1365b1ba8f41fb89e77dba02130a54cade745e0a8760ac2b",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/8150faa6a38f2fc6cd377aac/"
   },
   {
@@ -10433,7 +10462,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "15d65a70c88055e529af7016edaa2236bb22f37b140cda782acfd70464d0c039",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/d0e63aa0210db7c2311400c8/"
   },
   {
@@ -10463,7 +10492,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "162698f1696b0180d34cc15aceefb16e2c8de0e137f3a44252d18dcff3988b04",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/b3750ddd9fadeadd21458a71/"
   },
   {
@@ -10493,7 +10522,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "62eaf63f4f2ff644eb53199f906de0e970182e42a578c7f6e4529e3a1bfa6094",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f8b43d28949d9cdf46995043/"
   },
   {
@@ -10694,7 +10723,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "cc698145d8f633abca7faad3c3960b71346ebd7b480bd4aa5aead813e365b9ea",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/81e7a5b3553ef3f595f9d632/"
   },
   {
@@ -10724,7 +10753,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "49d61f4bbe34541d08b62db03e1258e232b75172c44e35ba406d7cfacc493b9c",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/e58c113b658f4e17200aaa82/"
   },
   {
@@ -10754,7 +10783,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "de4a7695b80182c99cb5f15265e92e2270a8907e2858ad30db7d0f87c443f3e6",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/153bc2ba1b0739349812f294/"
   },
   {
@@ -10784,7 +10813,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "3c974bc698b0c2cbd0bb9f57b3e5cfddac68a68341992242f76c76b50f879589",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/62dc4d0cb31b05251010a745/"
   },
   {
@@ -10814,7 +10843,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "2e32c2112e4d1aa3af52f5b879508b79a60f8ad243d4346127fcae2e815e4187",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/2494953e581a7b9c6ad399ff/"
   },
   {
@@ -10844,7 +10873,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "e5ce6c598d905f9a9014b0a78c681daa2ac2d41e3f845ae32f0a04c340db20e1",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/d2fedf0df84b8ac4b8228b7c/"
   },
   {
@@ -10874,7 +10903,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "69f7031a2dcdc591ff768d8fb36f5e51ddfbc179c6d958669b5e2a32eb3bd956",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/25ea5cad59a08bb66892cb54/"
   },
   {
@@ -10904,7 +10933,7 @@
     "updated_at": "2026-11-29T19:49:50Z",
     "last_change_at": "2026-11-29T19:49:50Z",
     "content_hash": "bce88ed9b66182c5028f6991492698c4d719e8d8fbaed5678d315ba300768fe0",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/a3bee6165c2a551961f9c44b/"
   },
   {
@@ -11061,7 +11090,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c547dafe656032c2756c0a94b2da50e71da480abcd40d417b0cca401c228f830",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/a93bf26d5bed8175ace6c005/"
   },
   {
@@ -11091,7 +11120,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "964b39ec4ae23801a557594bba567d9cc0efafa268f82aa6aed4187d360b291d",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/406898e385654eb9bd37b30b/"
   },
   {
@@ -11121,7 +11150,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c4760a1afd09f20dacf5a2d5496c5d9f1357ab33f874d4ca125dbf21067db17e",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/599ca0a621fcc494ccc62fda/"
   },
   {
@@ -11177,7 +11206,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "cd21232e790d7d2c423caf3726d292b6ae0ceb863e1834e550baabec4e51f9d9",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/93a50637f3d19df05f9c6fa2/"
   },
   {
@@ -11267,7 +11296,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "976d0e8c1e92408f4b338dc15c037c5e0b73ccb7d6c4224c5c2dbbe47a716293",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/937e169185fdd611d8a009dc/"
   },
   {
@@ -11297,7 +11326,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "b8c687c8f2aca3e1c9c9131067e3a74333abf4628de40eb3768c4535f0bcd2d6",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/d3ea8077517fa6600364d472/"
   },
   {
@@ -11327,7 +11356,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "9add61bbe5ff89e1af8bbde379532b9389ac97fe0b1c78f04b87cb9fcec09cd1",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/729c0bab7e473a0d4f44e547/"
   },
   {
@@ -11357,7 +11386,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "34e7ac34fba9c9d0b2222021b065a54da01c067d9200a3f0b068298771385b23",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c83ffbc9c1011c91ac02846e/"
   },
   {
@@ -11387,7 +11416,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "1047c92a108bc10ba56837a472bd42071ca80e1025ec66cf4521bde4f37ecc95",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/3b9662e17f582639d17cec5a/"
   },
   {
@@ -11417,7 +11446,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "a223393b10f00fe6751a1fa9947952f04d9e39fd3cfcf68fd660a2f68dc011e9",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/4ca3ca433cf367c88efb0b37/"
   },
   {
@@ -11447,7 +11476,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "2ae30a2aebf92d93ee2bbe0056ed4d621d55202b5568e5528c9432d5196206c2",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/35d0ed91ca25467f7630f5c0/"
   },
   {
@@ -11477,7 +11506,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "2850aadcf54fd19b7e203e2ac47f25b6a2a9606cd24bba1088d6c906cc5e180c",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c959aa0bc35fb239216f2ba2/"
   },
   {
@@ -11567,7 +11596,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "3e8aa3374423454161bd7995370c022db0fe8717fa8c5877c683947c72e05adb",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/eed8b8fe5d84e20ce7286022/"
   },
   {
@@ -11625,7 +11654,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "467e97b6718963d8ec62047abf20a1fea662ab4c08f9834d69d798edd8fc1edd",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/4a900aff6d5b5d39b93c1480/"
   },
   {
@@ -11655,7 +11684,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "b199713e47f774b7350e897c9a2d072beb52fa3b8828b8de97d762ccf9d9c42b",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/e2e06d6d7b7cb9ba8b000b2a/"
   },
   {
@@ -11685,7 +11714,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "38f28c5428bff730e6731f13cb42f9c108ea6d81cdbb317d78bffbe5b7a2f704",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/09b473d2eec4c4882a10b0d8/"
   },
   {
@@ -11715,7 +11744,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "02a1d1e484e0589743fe2b7942817aead78ca911e5e28faa843e70b8711d1de4",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/03aaf6add8bbeb668f462a1d/"
   },
   {
@@ -11960,7 +11989,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "fad3221ffaf27ade5a5b910a70896efd19e201c92678111f8d1463d0c54977ac",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/22532f78bbc03d788ce37c4f/"
   },
   {
@@ -12100,7 +12129,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "71f28fcdcd057a0cca8367f21512e6349cff8d4dbc1138f986f8aabdde600cfd",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/fa4a8c383a167a3c50cabdd8/"
   },
   {
@@ -12130,7 +12159,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "5b736d16211d8c3d504c4e3049a02e6c6dac0894e466426ed1ae400fef28d335",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/6cecff330af62e313ab086f6/"
   },
   {
@@ -12160,7 +12189,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "580db151361958f61b3bd01828efd47457d1960ef35ab55116f5a1f978b0b8c7",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/370d5ec0632d61b4f527c1b3/"
   },
   {
@@ -12190,7 +12219,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "cf09161c2ba15788817cdf5a9bedd0a51fe41e5ff56a0e0350a0788db5352613",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/d65bdef3d387631bc2539a35/"
   },
   {
@@ -12220,7 +12249,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "d3c649059d9645d90b640888682ae839e19ee2b0e107e5445a33911c8a44d8de",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/cc3460b856859f84835d89dd/"
   },
   {
@@ -12250,7 +12279,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c6c8b32a7aeea50630d84aa65ae336b5fdf4ae78c88d41e60b031e7be8900b7b",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/8812f1ef657a10fffebe0663/"
   },
   {
@@ -12280,7 +12309,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "980a48327f2f39497a4c0d9f8efd87ebe6e4eacd92c3a0a322382c7bd779a509",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/455fc01bb6d9365580476663/"
   },
   {
@@ -12310,7 +12339,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "a327e2133435f284f820facb586bd8d7c8dabad44d3b524fd145c9153412c464",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/dcdd6c046657fdd69237bdd0/"
   },
   {
@@ -12340,7 +12369,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "b6e1f902001630f03a5ba04fde5d2632bda024d295f2162e4a1b50cf7d828fc9",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/203f1f2b592a3b3eee2999e4/"
   },
   {
@@ -12370,7 +12399,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "ac73e809bac3e7676dcf632281ce2c14fdc1a6aab4bb666e43285b1f9fe18c9e",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/5416e8a3ab3c1f27dd58e993/"
   },
   {
@@ -12400,7 +12429,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "647069353264252d07ce8cb075a92d9b30d1263dc725a3916b69f2422e0a178f",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/167ebd022bafdb5f9899f80f/"
   },
   {
@@ -12430,7 +12459,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "f5011aa5d69215aacf781f5fdf4697ecd9142b31478207c64f10ce5f877b9a49",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/6e9116bb6b31e94b4506b62b/"
   },
   {
@@ -12460,7 +12489,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "abfb6a235125a5d8503910bc45d00bfcd037fb2504cdda0615f31ae2d2633208",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/90dbbbf1020904e6ff073c8f/"
   },
   {
@@ -12490,7 +12519,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "e92bbd599ce6c6fd6adec4cc49d13bb6e83c7d36615061d21397665972e9817e",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/426209e20998c566d408d97e/"
   },
   {
@@ -12520,7 +12549,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "bbbfd4474bfabc594907de3b83d2f9cd1e1172a3e3379b4d955c6a1e19a0f909",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f04fb61b5998f577a6fe103e/"
   },
   {
@@ -12550,7 +12579,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "aa837f8c3ac5d82e34e740b20124a07d9e41731922da1ea6c676a3659c5e0302",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/5943f54909fac7b882703c6f/"
   },
   {
@@ -12580,7 +12609,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c77ef3cdf590838807c3f2a99932b33f7254e2ddd11ca8712933b2526a18273f",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/6739cadc5596464e2ddbe1bd/"
   },
   {
@@ -12610,7 +12639,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "8921efc3f80ff7baec1e1d9df438ede78598033fd7c07913250f3656b9d135d1",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/9a294cb2d24c6d933e45eb67/"
   },
   {
@@ -12640,7 +12669,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "fa32948c9dccc9f4cdad64fb5b9b25013d60569c9ca125407707c196d3983c4f",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/7adb602455c6b6330aaca882/"
   },
   {
@@ -12670,7 +12699,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "6b1982572c88667b1bf64dc05005f79987bd7a9609d4b6b206056a29d4671b06",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/4535a9da71bbe501c5249b40/"
   },
   {
@@ -12826,7 +12855,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c6fde9c35ed5901e047b37d31850514004a69255607c1312509de77a28092e81",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/53458ceed06a2d56244f2dcc/"
   },
   {
@@ -12883,7 +12912,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "d63b7e799ecac3866060cd325816700001e0c7405297ac3990e2d3ada4f862a5",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c666fe9cb612170f547c721a/"
   },
   {
@@ -12913,7 +12942,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "058cd9cc696aa734abbdd651dc55bf2c5239db15487fecf15a2d96602af5217b",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/68e404155e66f4e6cc3a7236/"
   },
   {
@@ -12975,7 +13004,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "c1c23b869fcb6a5860d4557d282cb9fb5b63da343209727545fb9ed86be48625",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/a65e3f3adde08881c4fe816b/"
   },
   {
@@ -13005,7 +13034,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "f7289c4b707ecde37cb584f2dd82812bb05e2307458950548ef6875ac0edad7f",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/16683e0296a2eadf0267a7fc/"
   },
   {
@@ -13061,7 +13090,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "b53048c4cbffc6f260b3c0fbca2bdc7c1a7e13498b5d79907d3b4c84e8762b62",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/db58548b2e257bdc19d5c739/"
   },
   {
@@ -13091,7 +13120,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "b49c23d2747a00282c45c3400c963c9b9a6bf816968ecb4e10247be6d219b198",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/d5aa549e7620355ccb638afb/"
   },
   {
@@ -13121,7 +13150,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "32ea1afa6dd121bfd87f26277b7f869ab629d58a896895ef2a0631bd588a3797",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/7757814429a839342ae6f1bb/"
   },
   {
@@ -13151,7 +13180,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "bfbd0157ae59787c4755c4f4d8ce78011c212e7a93e3008ad61c48c3f19144fe",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/47578c12d6042f1369293387/"
   },
   {
@@ -13181,7 +13210,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "47ab676cfdf2da61d41a56ce6ca755841e961b139e9b8ba04c98af27d25850ed",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/a3957eb24df8aaa6fd6e7eb3/"
   },
   {
@@ -13211,7 +13240,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "068ecbcb29f76e19abe45e35b4ede7276dee7d9bae963dcbeab86e4d7113b022",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/8fd59b23eb06b9a391b4a4d1/"
   },
   {
@@ -13241,7 +13270,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "dd43f9ae46030b8566a0adcb694892dd5599105f44a42c27132b4f022d498c6a",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/205a0b49284d1e730deb9d9b/"
   },
   {
@@ -13294,7 +13323,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "591a1200224689c222c35e77a2ce3dd44f1fa4c3dcbc084a024f88f4b697f3f1",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/4d6870f7d4d9bf9adc919f67/"
   },
   {
@@ -13324,7 +13353,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "8fa5be7719add65a4a176f86ad7adec7febd862a58819a25b37e43253cdf7db8",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/ef3df0bd994df06414a3d8ba/"
   },
   {
@@ -13377,7 +13406,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "bc9eea43cbbaf0896aeb585fc7a2d6bda93c9fe14bb207cce39155e82ad06bf2",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/c32a31a3c97b1fa2cc3a18db/"
   },
   {
@@ -13437,7 +13466,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "50c2611e3ecd95431e31fcb21b7bf3181da722a00a48c1ed9ba968ba6f4b531f",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f49c6d190b595752ae3992ec/"
   },
   {
@@ -13547,7 +13576,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "ec2f5a18a67fa2dd775d42bbbb0dcefcc98d4e70699544d05e71b29196021e79",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/74d0c6b09e9b335327d1bfaa/"
   },
   {
@@ -13577,7 +13606,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "acc6412b3b9f355680795fa6ba60b75b88f3da62239099d6c75e4f91602d0884",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/4a4d79b86d7ade930d7486a9/"
   },
   {
@@ -13638,7 +13667,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "14d75d593b154668691b8137a88f85e0c6aa23745aa067a576cbcdfe2e924cbf",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/3289e13765129c9ce8e26191/"
   },
   {
@@ -13668,7 +13697,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "834df72d133d6a0e094a6d166e89295701bbc371ba2d7f926794a349cee43564",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/e1cf12cf1fb99d4f70acfba7/"
   },
   {
@@ -13698,7 +13727,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "d7229f9960854d42013960ae829b01c9c468b3df62fa93fa971b4dbd5ef5d245",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/a4b306f480ec660a1d361e66/"
   },
   {
@@ -13728,7 +13757,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "1354c5be522c92d677387db633b867b4b68adde1a5c82a90240038c9d0358421",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/1efc890f87f5ccc1debb10a6/"
   },
   {
@@ -13758,7 +13787,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "4b10cdd8e4cc9d96b913f237005d09bb18b3f7dc7c3231ad9f505d8d14863fe8",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/850bc3267469228db5863959/"
   },
   {
@@ -13788,7 +13817,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "fc8b22920473d58716bc9904c5a157cfb0c5034eb2856d6f2ca3d73a69bf7415",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/f93fd821c553acb283923956/"
   },
   {
@@ -13818,7 +13847,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "08ada7b694e65e52dbfdcb3ad69c9aee6a6971985d486ad392df199ba7904eae",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/badadcf76ac21a5fe4cb3dc1/"
   },
   {
@@ -13881,7 +13910,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "2bccd2b279fc3ab1dad15e3630ddb38fe6d0a2314d5e2f7ceed3410184805808",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/1e9e6cde133b1ed960ddbb8f/"
   },
   {
@@ -13911,7 +13940,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "f7b166a3f6e1b2171451a0b56d8a70a0363b3f127b0856a89596213bbf738667",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/b6bf29aadc9b1ea5b0f59e25/"
   },
   {
@@ -13964,7 +13993,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "ca941f78194b9b34f34ae3413c7a7fe8a4bbd55f4c925fc699d6f460005cb97d",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/933ddd0dd2cf8ebb9b2241db/"
   },
   {
@@ -13994,7 +14023,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "d3186fba6ef12e02ff0ef598e52a58f79729c36df2a9debf32a31f9642c07ed5",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/b7a9c9a92dd41ca07328ac14/"
   },
   {
@@ -14987,7 +15016,7 @@
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
     "content_hash": "cbbc715de6a112959fb75c57dc82fcdc01dec670b836594fe2c95e51a5b19346",
-    "editorial_status": "pending_review",
+    "editorial_status": "source_validated",
     "detail_url": "registro/b6e16784131be7087ff979e1/"
   },
   {

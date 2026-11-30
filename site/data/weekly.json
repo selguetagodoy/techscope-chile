@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T17:22:47Z",
-  "period_start": "2026-11-23T17:22:47Z",
-  "period_end": "2026-11-30T17:22:47Z",
+  "generated_at": "2026-11-30T17:30:52Z",
+  "period_start": "2026-11-23T17:30:52Z",
+  "period_end": "2026-11-30T17:30:52Z",
   "coverage": "parcial",
-  "item_count": 21,
+  "item_count": 26,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,18 +55,6 @@
       "regulatory_item": null
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
-      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
-      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
-      "url": "http://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-11-30T11:14:16Z",
-      "last_change_at": "2026-11-30T13:14:43Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "press-general-cnn:https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
       "title": "FNE presenta requerimiento contra Apple por abuso de posición dominante y pide multa de más de US$ 80 millones",
       "summary": "Es la segunda multa individual más alta que la Fiscalía Nacional Económica ha solicitado ante el TDLC por abuso de posición dominante.",
@@ -74,6 +62,18 @@
       "organization": "CNN Chile",
       "published_at": "2026-11-27T01:29:13Z",
       "last_change_at": "2026-11-30T02:58:40Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
+      "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "organization": "Diario Financiero",
+      "published_at": "2026-11-27T22:15:36Z",
+      "last_change_at": "2026-11-30T09:44:19Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

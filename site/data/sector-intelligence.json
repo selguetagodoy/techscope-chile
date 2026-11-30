@@ -1131,6 +1131,14 @@
   ],
   "business_records": [
     {
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "published_at": "2026-11-27T22:15:36Z",
+      "organization": "Diario Financiero",
+      "record_type": "noticia",
+      "editorial_status": "attributed_media"
+    },
+    {
       "title": "Natalia López: gerente de Chile Data Centers detalla proyección de inversión por US$1.616 millones",
       "url": "https://www.chiledatacenters.com/natalia-lopez-gerente-de-chile-data-centers-detalla-proyeccion-de-inversion-por-us1-616-millones/",
       "published_at": "2026-10-19T14:12:15Z",
@@ -1139,36 +1147,20 @@
       "editorial_status": "attributed_media"
     },
     {
-      "title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=36922&tipodoc=ofic",
-      "published_at": "2026-07-22T12:00:00Z",
-      "organization": "Senado de Chile",
-      "record_type": "indicacion",
+      "title": "Amazon Web Services pone en marcha sus data center en Chile",
+      "url": "https://blog.investchile.gob.cl/amazon-web-services-data-center-chile",
+      "published_at": "2026-11-16T12:30:00Z",
+      "organization": "InvestChile",
+      "record_type": "noticia",
       "editorial_status": "source_validated"
     },
     {
-      "title": "Votación general (aprobado): Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionDetalle?prmVotacionId=89524",
-      "published_at": "2026-07-22T12:00:00Z",
-      "organization": "Cámara de Diputadas y Diputados",
-      "record_type": "votacion",
-      "editorial_status": "source_validated"
-    },
-    {
-      "title": "Informe de comision: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=27940&tipodoc=info",
-      "published_at": "2026-04-06T12:00:00Z",
-      "organization": "Senado de Chile",
-      "record_type": "informe_legislativo",
-      "editorial_status": "source_validated"
-    },
-    {
-      "title": "Oficio relativo a indicaciones: Regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas, generadas mediante inteligencia artificial",
-      "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=35670&tipodoc=ofic",
-      "published_at": "2026-01-12T12:00:00Z",
-      "organization": "Senado de Chile",
-      "record_type": "indicacion",
-      "editorial_status": "source_validated"
+      "title": "Chile Data Centers conmemora su segundo aniversario superando el centenar de socios",
+      "url": "https://www.chiledatacenters.com/chile-data-centers-conmemora-su-segundo-aniversario-superando-el-centenar-de-socios/",
+      "published_at": "2026-11-23T11:53:55Z",
+      "organization": "Chile Data Centers",
+      "record_type": "noticia",
+      "editorial_status": "attributed_media"
     }
   ],
   "market_indicators": {
@@ -7305,6 +7297,74 @@
         }
       ]
     }
+  },
+  "documentary_indicators": {
+    "cyber_alerts": [
+      {
+        "period": "2026-06",
+        "value": 1
+      },
+      {
+        "period": "2026-08",
+        "value": 11
+      },
+      {
+        "period": "2026-09",
+        "value": 39
+      },
+      {
+        "period": "2026-10",
+        "value": 31
+      },
+      {
+        "period": "2026-11",
+        "value": 18
+      }
+    ],
+    "ai_regulation": [
+      {
+        "period": "2026-01",
+        "value": 2
+      },
+      {
+        "period": "2026-03",
+        "value": 1
+      },
+      {
+        "period": "2026-04",
+        "value": 1
+      },
+      {
+        "period": "2026-07",
+        "value": 4
+      },
+      {
+        "period": "2026-08",
+        "value": 1
+      },
+      {
+        "period": "2026-09",
+        "value": 1
+      },
+      {
+        "period": "2026-10",
+        "value": 2
+      },
+      {
+        "period": "2026-11",
+        "value": 3
+      }
+    ],
+    "business": [
+      {
+        "period": "2026-10",
+        "value": 1
+      },
+      {
+        "period": "2026-11",
+        "value": 3
+      }
+    ]
   },
   "employment_series": {
     "source_id": "ine-employment-ict",
