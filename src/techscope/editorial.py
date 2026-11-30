@@ -71,7 +71,9 @@ def canonical_url(record):
     u = urlsplit(record.get("url") or "")
     query = urlencode(sorted((k,v) for k,v in parse_qsl(u.query)
         if not k.lower().startswith("utm_") and k.lower() not in {"fbclid","gclid"}))
-    return (u.netloc.lower().removeprefix("www."), u.path.rstrip("/"), query)
+    host=u.netloc.lower().removeprefix("www."); path=u.path.rstrip("/")
+    if host=="energiaestrategica.com" and path.startswith("/energiaestrategica/es/notes/"):path=path.removeprefix("/energiaestrategica")
+    return (host,path,query)
 
 
 def overlaps(a, b):
