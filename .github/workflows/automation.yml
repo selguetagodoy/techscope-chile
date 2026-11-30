@@ -90,6 +90,12 @@ jobs:
         env:
           PYTHONPATH: src
         run: python -m techscope.agenda_discovery
+      - name: Capture CGR regulation tracking
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          PYTHONPATH: src
+        run: python -m techscope.cgr_regulations
       - name: Run scheduled operation
         env:
           PYTHONPATH: src

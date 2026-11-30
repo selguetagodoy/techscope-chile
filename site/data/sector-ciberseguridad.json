@@ -20,9 +20,9 @@
       "type": "alerta",
       "date": "2026-11-27",
       "date_label": "Publicado: 27 nov 2026, 11:35 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01238/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Se trata de una modalidad de fraude en la que se suplanta a la Universidad Viña del Mar, donde se solicita el supuesto cobro de un derecho administrativo oblig…",
+      "url": "http://csirt.gob.cl/alertas/acf26-01238/"
     },
     {
       "slug": "492607ceaa7c4896ca4c16cd",
@@ -31,9 +31,9 @@
       "type": "alerta",
       "date": "2026-11-27",
       "date_label": "Publicado: 27 nov 2026, 11:07 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01239/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Se trata de una modalidad de fraude en la que se muestra un supuesto sitio web de apuestas llamada Orobet, diseñado para sustraer datos de usuarios.Recuerda si…",
+      "url": "http://csirt.gob.cl/alertas/acf26-01239/"
     },
     {
       "slug": "f93a88c2697e91c788ee43e8",
@@ -42,9 +42,9 @@
       "type": "alerta",
       "date": "2026-11-26",
       "date_label": "Publicado: 26 nov 2026, 09:07 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01237/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Se trata de un caso de suplantación de una institución pública (el Servicio de Impuestos Internos) en emails destinados a difundir el malware Mispadu, también …",
+      "url": "http://csirt.gob.cl/alertas/acf26-01237/"
     },
     {
       "slug": "b4789b5e4b6c90e26bf5075e",
@@ -53,9 +53,9 @@
       "type": "alerta",
       "date": "2026-11-25",
       "date_label": "Publicado: 25 nov 2026, 11:15 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00754/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "La Agencia de Ciberseguridad de Estados Unidos (CISA) incorporó a su listado de vulnerabilidades actualmente en explotación (KEV, que recomendamos a todos visi…",
+      "url": "http://csirt.gob.cl/alertas/avc26-00754/"
     },
     {
       "slug": "67fe5ca054de89caec560408",
@@ -64,9 +64,9 @@
       "type": "alerta",
       "date": "2026-11-24",
       "date_label": "Publicado: 24 nov 2026, 12:33 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00753/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "VMware informó de varias nuevas vulnerabilidades que afectan a sus productos, incluyendo una calificada como crítica (CVSS de 9.8) e identificada como CVE-2026…",
+      "url": "http://csirt.gob.cl/alertas/avc26-00753/"
     },
     {
       "slug": "f1224f490ec5fcf21e56f240",
@@ -75,9 +75,9 @@
       "type": "alerta",
       "date": "2026-11-23",
       "date_label": "Publicado: 23 nov 2026, 12:25 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/afd26-00002/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Microsoft comunicó, a diversas entidades afectadas, que sufrió una filtración de datos luego de la explotación, por parte de atacantes, de una vulnerabilidad e…",
+      "url": "http://csirt.gob.cl/alertas/afd26-00002/"
     },
     {
       "slug": "781d834c6e59423fce7c9891",
@@ -97,9 +97,9 @@
       "type": "alerta",
       "date": "2026-11-19",
       "date_label": "Publicado: 19 nov 2026, 09:44 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00752/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Se han dado a conocer 5 vulnerabilidades que afectan a NGINX de F5, las que han sido apodadas \"nginx2root\". Cada una puede permitir, de manera independiente, l…",
+      "url": "http://csirt.gob.cl/alertas/avc26-00752/"
     },
     {
       "slug": "55d666f066d1a354bfc46c49",
@@ -108,9 +108,9 @@
       "type": "alerta",
       "date": "2026-11-18",
       "date_label": "Publicado: 18 nov 2026, 09:13 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00751/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Como parte de su publicación mensual de actualizaciones de seguridad correspondiente a noviembre de 2026, Oracle informó de la vulnerabilidad de corrupción de …",
+      "url": "http://csirt.gob.cl/alertas/avc26-00751/"
     },
     {
       "slug": "13639aaea39d9d20a735d09d",
@@ -130,9 +130,9 @@
       "type": "alerta",
       "date": "2026-11-13",
       "date_label": "Publicado: 13 nov 2026, 10:49 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01236/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Se trata de una modalidad de fraude en la que se suplanta a la tienda de botas Ariat para sustraer datos de usuarios.El fraude logra su credibilidad utilizando…",
+      "url": "http://csirt.gob.cl/alertas/acf26-01236/"
     },
     {
       "slug": "5ba5102dd7aee5c685c21945",
@@ -427,9 +427,9 @@
       "type": "alerta",
       "date": "2026-10-21",
       "date_label": "Publicado: 21 oct 2026, 12:47 h de Chile",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00740/"
+      "organization": "CSIRT Nacional / ANCI",
+      "summary": "Compartimos información publicada por el equipo de desarrollo de PHP sobre dos vulnerabilidades críticas, identificadas como CVE-2026-109618 y CVE-2026-109619,…",
+      "url": "http://csirt.gob.cl/alertas/avc26-00740/"
     },
     {
       "slug": "a93bf26d5bed8175ace6c005",

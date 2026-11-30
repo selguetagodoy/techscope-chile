@@ -520,6 +520,8 @@ def build_site():
     from .navigation import normalize
     from .dashboard import build_dashboard
     build_dashboard(SITE, now)
+    from .cgr_regulations import build as build_cgr
+    build_cgr()
     normalize()
     from .home_snapshot import build_home
     build_home(SITE, records, now, timezone_name)

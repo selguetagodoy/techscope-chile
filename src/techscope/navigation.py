@@ -5,7 +5,7 @@ from html import escape
 from .storage import SITE, atomic_text
 
 GROUPS = (
-    ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?type=dictamen"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-type=Consulta+p%C3%BAblica"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
+    ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?type=dictamen"), ("Reglamentos en Contraloría", "contraloria-reglamentos/"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-type=Consulta+p%C3%BAblica"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
     ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Inteligencia empresarial", "inteligencia-empresarial/"), ("Homologaciones", "homologaciones/"))),
     ("Histórico y datos", (("Dashboard ejecutivo", "dashboard/"), ("Histórico consultable", "radar/"), ("Congreso", "radar/#agenda"), ("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
     ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"), ("Diccionario de datos", "metodologia/"))),
