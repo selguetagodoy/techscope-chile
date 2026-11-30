@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:32:51Z",
-  "period_start": "2026-11-23T02:32:51Z",
-  "period_end": "2026-11-30T02:32:51Z",
+  "generated_at": "2026-11-30T02:34:33Z",
+  "period_start": "2026-11-23T02:34:33Z",
+  "period_end": "2026-11-30T02:34:33Z",
   "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "SEGEGOB",
@@ -51,7 +51,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 81.66
+      "editorial_score": 81.65
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/11/27/como-el-proyecto-de-1-millon-de-satelites-de-spacex-amenaza-el-cielo-del-desierto-de-atacama-en-chile.shtml",
@@ -107,7 +107,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 73.57
+      "editorial_score": 73.56
     },
     {
       "id": "economia-noticias:https://www.economia.gob.cl/?p=92844",
@@ -121,7 +121,7 @@
       "record_type": "noticia",
       "source_id": "economia-noticias",
       "regulatory_item": null,
-      "editorial_score": 70.89
+      "editorial_score": 70.88
     }
   ]
 }

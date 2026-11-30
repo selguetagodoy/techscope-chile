@@ -836,3 +836,6 @@ input:not([type="hidden"]),select{min-height:44px}
 #editorial-home .agenda-day span{font-size:12px;font-weight:400;color:var(--muted)}
 #editorial-home details.weekly-card summary{cursor:pointer;line-height:1.5}
 #editorial-home details.weekly-card p{overflow-wrap:anywhere}
+
+/* Calendar accessibility: contrast on light surfaces. */
+:root:not([data-theme="dark"]) :is(.breadcrumb,.calendar-event small){color:#526479}
