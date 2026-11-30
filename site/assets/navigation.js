@@ -113,6 +113,11 @@ if(document.body.dataset.defaultView==='radar'){
 }
 }
 document.body.dataset.tsTopic=location.pathname.split("/").filter(Boolean).at(-1)||"";setupHeader();setupAccessibility();organizeViews();organizeSector();home();
+const main=document.querySelector('main'),pathParts=location.pathname.slice(root.pathname.length).split('/').filter(Boolean);
+if(main&&pathParts.length&&!main.querySelector('.breadcrumb')&&document.querySelector('.site-header')){
+ const labels={'radar':'Radar regulatorio','boletin-oficial':'Boletín Oficial','biblioteca':'Biblioteca normativa','calendario':'Calendario','ciberseguridad':'Ciberseguridad','ia-datos':'IA y datos personales','economia-digital':'Economía digital','telecomunicaciones':'Telecomunicaciones','data-centers':'Data Centers','datos':'Estadísticas y atlas','territorio':'Territorio','buscar':'Buscar','reportes':'Reportes','fuentes':'Fuentes y metodología','comparador':'Comparador','homologaciones':'Homologaciones','obligaciones':'Obligaciones','oiv':'Registro OIV','licitaciones':'Compras públicas','voces':'Voces del ecosistema'};
+ const crumb=document.createElement('nav');crumb.className='breadcrumb premium-breadcrumb';crumb.setAttribute('aria-label','Ruta de navegación');const a=document.createElement('a');a.href=root.href;a.textContent='Inicio';crumb.append(a,document.createTextNode(' / '));const current=document.createElement('span');current.setAttribute('aria-current','page');current.textContent=labels[pathParts[0]]||main.querySelector('h1')?.textContent||pathParts[0];crumb.append(current);main.prepend(crumb);
+}
 const sectorIntro=document.querySelector('.sector-intro');if(sectorIntro){for(const el of sectorIntro.querySelectorAll('p,small,.sector-summary')){if(/0 series estad.sticas disponibles/.test(el.textContent)){el.innerHTML=el.innerHTML.replace(/\s*[·|]\s*<strong>0<\/strong>\s*series estad.sticas disponibles/g,'')}}}
 const searchHeading=document.querySelector('section[data-view="buscar"] .section-heading p');if(searchHeading)searchHeading.hidden=true;
 
