@@ -41,6 +41,9 @@ def parse_edition(body, source, day, page_url, section):
                 continue
             if (urlsplit(href).hostname or "").lower() not in {"www.diariooficial.interior.gob.cl","diariooficial.interior.gob.cl"}:
                 continue
+            # The official index also emits HTTP PDF links; HTTPS serves the same path.
+            if href.startswith("http://"):
+                href = "https://" + href[len("http://"):]
             cells = row.xpath("./td")
             if not cells:
                 continue

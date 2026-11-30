@@ -2137,7 +2137,7 @@
       "record_type": "norma",
       "bulletin": null,
       "tags": [],
-      "url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf",
       "detail_url": "registro/25add755f8e45fa19471882e/"
     },
     {
@@ -2241,6 +2241,154 @@
       "detail_url": "registro/db89604c0cfd9aa3a729a143/"
     },
     {
+      "id": "diario-oficial:CVE-2905517",
+      "title": "Decreto exento número 1.301, de 2026.- Rectifica concesión de servicio público de telefonía móvil digital a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905517.pdf",
+      "detail_url": "registro/9d73c736660c4740ea838f1f/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905515",
+      "title": "Decreto exento número 1.294, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905515.pdf",
+      "detail_url": "registro/b8335e3d8628deb6756e6389/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905514",
+      "title": "Decreto exento número 1.194, de 2026.- Rectifica concesión de servicio público de telefonía móvil celular a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905514.pdf",
+      "detail_url": "registro/fd6daf2b45f5991c3cd29c52/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905513",
+      "title": "Decreto exento número 1.311, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905513.pdf",
+      "detail_url": "registro/6baa743a2aaa4578a343fe78/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905512",
+      "title": "Decreto exento número 1.235, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905512.pdf",
+      "detail_url": "registro/6c4ea9dc87828ac0a9f9e9aa/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905493",
+      "title": "Decreto exento número 1.241, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Rancagua",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905493.pdf",
+      "detail_url": "registro/ee505549e61df7f729d314b7/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905491",
+      "title": "Decreto exento número 1.246, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de San José de Maipo",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905491.pdf",
+      "detail_url": "registro/7cb05708dfdc1b0fa60d8fcd/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905490",
+      "title": "Decreto exento número 1.239, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Tomé",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905490.pdf",
+      "detail_url": "registro/7ede00e15f99d93481c08933/"
+    },
+    {
+      "id": "diario-oficial:CVE-2905064",
+      "title": "Decreto exento número 1.237, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905064.pdf",
+      "detail_url": "registro/9a2440a5e389145f639f4052/"
+    },
+    {
+      "id": "diario-oficial:CVE-2904884",
+      "title": "Decreto exento número 523, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Huasco",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2904884.pdf",
+      "detail_url": "registro/d44fe9390be3f560ee1efe19/"
+    },
+    {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=49934",
       "title": "Subtel recibe Sello de Excelencia Energética por mejoras implementadas en sus instalaciones",
       "summary": "La distinción destaca el trabajo de los equipos de la subsecretaria para promover buenas prácticas y fortalecer una cultura de […]",
@@ -2253,6 +2401,64 @@
       "tags": [],
       "url": "https://www.subtel.gob.cl/subtel-recibe-sello-de-excelencia-energetica-por-mejoras-implementadas-en-sus-instalaciones/",
       "detail_url": "registro/a06a5e9f7939431eee1d9af6/"
+    },
+    {
+      "id": "diario-oficial:CVE-2904359",
+      "title": "Decreto exento número 783, de 2025.- Modifica concesión de servicio público de transmisión de datos a la empresa Inetworks SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-20T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2904359.pdf",
+      "detail_url": "registro/1a73ff220cb34ab665783fc7/"
+    },
+    {
+      "id": "diario-oficial:CVE-2904354",
+      "title": "Decreto exento número 1.303, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa Phoenix Tower International Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-20T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2904354.pdf",
+      "detail_url": "registro/c08f6d2cdd2705d4a5bff757/"
+    },
+    {
+      "id": "diario-oficial:CVE-2903833",
+      "title": "Decreto exento número 1.284, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Llanquihue",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-20T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903833.pdf",
+      "detail_url": "registro/8239c03c38d3fbc29f0b842e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2903750",
+      "title": "Decreto exento número 1.289, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Iquique",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-20T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903750.pdf",
+      "detail_url": "registro/3ee5561a7d86449e5bfb3c28/"
     },
     {
       "id": "minciencia-news:https://minctci.gob.cl/noticias/ministra-lincolao-y-sam-altman-ceo-de-openai-se-unenpara-capacitar-en-inteligencia-artificial-y-modernizar-losservicios-del-estado",
@@ -2362,6 +2568,23 @@
       ],
       "url": "https://csirt.gob.cl/alertas/avc26-00752/",
       "detail_url": "registro/c74e1465cd00487c7c63fdf7/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901817",
+      "title": "Resolución exenta número 290, de 2026.- Aprueba y somete a consulta pública el primer estándar de cumplimiento de la Agencia Nacional de Ciberseguridad",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE SEGURIDAD PÚBLICA",
+      "published_at": "2026-11-19T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "agencia nacional de ciberseguridad",
+        "ciberseguridad"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/19/44603/01/2901817.pdf",
+      "detail_url": "registro/c3e2289f1a4b8c7a1a47a3ea/"
     },
     {
       "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29295",
@@ -2519,6 +2742,274 @@
       ],
       "url": "https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile",
       "detail_url": "registro/4b1bc5fe668ed8af08061381/"
+    },
+    {
+      "id": "diario-oficial:CVE-2902551",
+      "title": "Decreto exento número 1.218, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Valdivia",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902551.pdf",
+      "detail_url": "registro/0cf1e2f519bb7890c3ede973/"
+    },
+    {
+      "id": "diario-oficial:CVE-2902184",
+      "title": "Decreto exento número 1.290, de 2026.- Certifica extinción de concesión de radiodifusión sonora en frecuencia modulada para la localidad de Lonquimay",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902184.pdf",
+      "detail_url": "registro/b6331e2160d5a7378058cc88/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901468",
+      "title": "Decreto exento número 1.199, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901468.pdf",
+      "detail_url": "registro/f6b96d81686f7cabb07a4082/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901465",
+      "title": "Decreto exento número 1.198, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901465.pdf",
+      "detail_url": "registro/feed63aeee8d6da1e39a5d0e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901461",
+      "title": "Decreto exento número 1.193, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901461.pdf",
+      "detail_url": "registro/e9c0c491a72ccdb7fb2ad354/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901432",
+      "title": "Decreto exento número 1.167, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901432.pdf",
+      "detail_url": "registro/60a1060c7e176359ba9cd179/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901428",
+      "title": "Decreto exento número 1.138, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901428.pdf",
+      "detail_url": "registro/c9b694c9ac6eff05a4b7ceb7/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901347",
+      "title": "Decreto exento número 1.181, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901347.pdf",
+      "detail_url": "registro/72aec607f58a173ca66cd856/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901337",
+      "title": "Decreto exento número 1.180, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901337.pdf",
+      "detail_url": "registro/ced477ffa79d27f3278c4269/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901324",
+      "title": "Decreto exento número 1.188, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901324.pdf",
+      "detail_url": "registro/dc3f5dea2d14c0fd10ebda3d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901320",
+      "title": "Decreto exento número 1.171, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901320.pdf",
+      "detail_url": "registro/f0f4a289932d988d8c50cacd/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901317",
+      "title": "Decreto exento número 1.174, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901317.pdf",
+      "detail_url": "registro/51a01438e600382eb916a0cb/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901308",
+      "title": "Decreto exento número 1.172, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la Empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901308.pdf",
+      "detail_url": "registro/26fb7266fff1949de6d2d6b1/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901274",
+      "title": "Decreto exento número 1.169, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901274.pdf",
+      "detail_url": "registro/4da276ee43be5a821b1f34f8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901260",
+      "title": "Decreto exento número 1.165, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901260.pdf",
+      "detail_url": "registro/ff0133e6920da692a299dcc3/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901253",
+      "title": "Decreto exento número 1.157, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901253.pdf",
+      "detail_url": "registro/113d1e658b58c65b3797a1e4/"
+    },
+    {
+      "id": "diario-oficial:CVE-2901245",
+      "title": "Decreto exento número 1.154, de 2026.- Rectifica concesión de servicio público de Telecomunicaciones a la Empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901245.pdf",
+      "detail_url": "registro/84c66bcafa124fc450d84096/"
     },
     {
       "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/",
@@ -2847,6 +3338,180 @@
       "detail_url": "registro/3e1848747ead27e5c93d019f/"
     },
     {
+      "id": "diario-oficial:CVE-2900773",
+      "title": "Decreto exento número 1.144, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900773.pdf",
+      "detail_url": "registro/fcb7a338aa7e1e567ec6c5d6/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900601",
+      "title": "Decreto exento número 1.101, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900601.pdf",
+      "detail_url": "registro/380ba0e806d5eee8047e1366/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900596",
+      "title": "Decreto exento número 1.182, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900596.pdf",
+      "detail_url": "registro/0a07fd3f3ae7e3d471625520/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900586",
+      "title": "Decreto exento número 1.096, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900586.pdf",
+      "detail_url": "registro/161ef1e8758e31c3ead1def5/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900583",
+      "title": "Decreto exento número 1.093, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900583.pdf",
+      "detail_url": "registro/086394b1c3a28b9b76fdaab2/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900451",
+      "title": "Decreto exento número 1.086, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900451.pdf",
+      "detail_url": "registro/1df3304207ab6f9397b8f578/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900444",
+      "title": "Decreto exento número 1.079, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900444.pdf",
+      "detail_url": "registro/01280396de980096484f2aff/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900438",
+      "title": "Decreto exento número 1.077, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900438.pdf",
+      "detail_url": "registro/bf8f859ac74c673f57c96c4a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900382",
+      "title": "Decreto exento número 1.092, de 2026.- Modifica concesión de servicio público de Telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900382.pdf",
+      "detail_url": "registro/76e41f03ffd6877a99703f68/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900378",
+      "title": "Decreto exento número 1.090, de 2026.- Modifica concesiones de servicio público de telefonía móvil digital avanzado Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900378.pdf",
+      "detail_url": "registro/1c8705b2fb0279516e742262/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900375",
+      "title": "Decreto exento número 1.080, de 2026.- Modifica concesión de servicio público de Telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-13T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900375.pdf",
+      "detail_url": "registro/60c73c905c05d50cc7d795cf/"
+    },
+    {
       "id": "chilecompra-licitaciones:1084156-55-LE26",
       "title": "ADQUISICIÓN PRODUCTOS PROYECTO TP",
       "summary": "E1O2RT9 El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
@@ -2952,6 +3617,54 @@
       ],
       "url": "https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/",
       "detail_url": "registro/557459d2fbb393acb978fa21/"
+    },
+    {
+      "id": "diario-oficial:CVE-2900028",
+      "title": "Decreto exento número 1.113, de 2026.- Modifica concesiones de servicio público de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-12T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2900028.pdf",
+      "detail_url": "registro/c2521123b648729a2fb82836/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899364",
+      "title": "Decreto exento número 1.184, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-12T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2899364.pdf",
+      "detail_url": "registro/54a7295e10d60e37d9b7b349/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899363",
+      "title": "Decreto exento número 1.189, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa American Tower Chile II S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-12T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2899363.pdf",
+      "detail_url": "registro/0017195731aac92eceb10591/"
     },
     {
       "id": "chilecompra-licitaciones:1461054-62-LE26",
@@ -3090,6 +3803,198 @@
       "detail_url": "registro/35021bd700f5fdcb1c8b00ca/"
     },
     {
+      "id": "diario-oficial:CVE-2899218",
+      "title": "Decreto exento número 991, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa American Tower Chile II S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899218.pdf",
+      "detail_url": "registro/b26636e65df840652977d76a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899217",
+      "title": "Decreto exento número 1.217, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899217.pdf",
+      "detail_url": "registro/7064cb73a35bc11e93a0e7e0/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899216",
+      "title": "Decreto exento número 1.221, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899216.pdf",
+      "detail_url": "registro/4580625d3b5c5469ff9a2812/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899215",
+      "title": "Decreto exento número 1.222, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899215.pdf",
+      "detail_url": "registro/001253744d3755b5ee58fc6d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899214",
+      "title": "Decreto exento número 1.236, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899214.pdf",
+      "detail_url": "registro/d658e10be07b0c7e6bc4a19a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899213",
+      "title": "Decreto exento número 1.185, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899213.pdf",
+      "detail_url": "registro/b8e321384a2fab2cdab628a8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899212",
+      "title": "Decreto exento número 1.186, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899212.pdf",
+      "detail_url": "registro/838270681252dc4d204b2590/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899211",
+      "title": "Decreto exento número 1.219, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899211.pdf",
+      "detail_url": "registro/9c53ccf855842bd88aa6a1b3/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899210",
+      "title": "Decreto exento número 1.190, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899210.pdf",
+      "detail_url": "registro/4cabb2d7d559bebb9bc2eee4/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899209",
+      "title": "Decreto exento número 1.212, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899209.pdf",
+      "detail_url": "registro/6964b195890fe81fbaec7cfa/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899208",
+      "title": "Decreto exento número 1.216, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899208.pdf",
+      "detail_url": "registro/4e1c0a788e65bcf9e3571c7f/"
+    },
+    {
+      "id": "diario-oficial:CVE-2899147",
+      "title": "Acuerdo número 14-04, de 2026.- Acuerdo tarifa alternativa para servicios de puesta a disposición de contenidos audiovisuales ofrecidos a través de internet y otras redes digitales de empresas asociadas Anatel",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "SOCIEDAD CHILENA DE AUTORES E INTÉRPRETES MUSICALES",
+      "published_at": "2026-11-11T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "internet"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/01/2899147.pdf",
+      "detail_url": "registro/6fb86bed410f5db8b070b939/"
+    },
+    {
       "id": "csirt-alerts:AVC26-00749",
       "title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica - Vulnerabilidad Crítica",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -3183,6 +4088,22 @@
       "detail_url": "registro/e28547f26d8fe01918554485/"
     },
     {
+      "id": "diario-oficial:CVE-2898403",
+      "title": "Decreto número 44, de 2026.- Designa en comisión de servicio a doña Ximena Lincolao Pilquian, Ministra de Ciencia, Tecnología, Conocimiento e Innovación, a las ciudades de Ginebra en Suiza y Múnich en Alemania",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-11-10T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/10/44595/01/2898403.pdf",
+      "detail_url": "registro/7eb2ea7852deaf6b6e5ae2b8/"
+    },
+    {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=49715",
       "title": "“El proyecto es factible”: Subtel presenta en Madrid avances del Cable Antártico para que Chile lidere la conectividad científica global",
       "summary": "En el marco de un encuentro internacional organizado por CAF, la subsecretaria de Telecomunicaciones, Romina Garrido, expuso la viabilidad técnica […]",
@@ -3212,6 +4133,116 @@
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5052-35-LE26",
       "detail_url": "registro/6f68ef7a668ed5bb01e3286a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897438",
+      "title": "Decreto exento número 1.277, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provee infraestructura física para telecomunicaciones, a la empresa Sites Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897438.pdf",
+      "detail_url": "registro/89bc66ed8aa2b0b7bdc33b78/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897394",
+      "title": "Decreto exento número 1.002, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897394.pdf",
+      "detail_url": "registro/62adff621d6bcf648052208a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897390",
+      "title": "Decreto exento número 989, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897390.pdf",
+      "detail_url": "registro/820b37af1a72a4701ef09a32/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897386",
+      "title": "Decreto exento número 988, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897386.pdf",
+      "detail_url": "registro/be87e90d164cda5b952e66af/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897385",
+      "title": "Decreto exento número 987, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897385.pdf",
+      "detail_url": "registro/667c269b134029045b5e9b60/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897383",
+      "title": "Decreto exento número 982, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897383.pdf",
+      "detail_url": "registro/9bf412bb87d61072dc944e6e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2897229",
+      "title": "Decreto exento número 1.268, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Mejillones",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-07T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897229.pdf",
+      "detail_url": "registro/27d6851aefef036118034043/"
     },
     {
       "id": "chilecompra-licitaciones:858-95-LE26",
@@ -3554,6 +4585,70 @@
       "detail_url": "registro/360c5b320c1d57f36eb0df6c/"
     },
     {
+      "id": "diario-oficial:CVE-2894021",
+      "title": "Decreto exento número 1.023, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2894021.pdf",
+      "detail_url": "registro/1e6a11cd90ca806a0fc7bde1/"
+    },
+    {
+      "id": "diario-oficial:CVE-2894014",
+      "title": "Decreto exento número 985, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2894014.pdf",
+      "detail_url": "registro/e49e759203d287e1500b8a5a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2892004",
+      "title": "Decreto exento número 1.000, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2892004.pdf",
+      "detail_url": "registro/b853f575b3f10499b8739429/"
+    },
+    {
+      "id": "diario-oficial:CVE-2891983",
+      "title": "Decreto exento número 1.017, de 2026.- Rectifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-11-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2891983.pdf",
+      "detail_url": "registro/3b0ce5719e77f6c7b6d40ae0/"
+    },
+    {
       "id": "chilecompra-licitaciones:1079445-55-LE26",
       "title": "ADQ. SERV SUSCRIP. CELLEBRITE ONLINE UNLOCKS 40",
       "summary": "ADQ. SERVICIO DE SUSCRIPCION CELLEBRITE ONLINE UNLOCKS 40 POR 12 MESES PARA LABORATORIO DE INFORMATICA FORENSE DE LA SECCION CRIMINALISTICA PUNTA ARENAS El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
@@ -3793,6 +4888,210 @@
       "detail_url": "registro/d5b5635995beebab0a25fe83/"
     },
     {
+      "id": "diario-oficial:CVE-2891441",
+      "title": "Decreto exento número 1.032, de 2026.- Modifica concesión de servicio público telefónico a la empresa GTD Manquehue S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2891441.pdf",
+      "detail_url": "registro/820dfeb280198f60df0efd92/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890672",
+      "title": "Decreto exento número 999, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890672.pdf",
+      "detail_url": "registro/b24af0cfa03a9401e11b70c8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890671",
+      "title": "Decreto exento número 1.004, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890671.pdf",
+      "detail_url": "registro/3fed6c957bf4c50614b86ed4/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890669",
+      "title": "Decreto exento número 1.005, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890669.pdf",
+      "detail_url": "registro/b30a8c6238629efef8df9d1c/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890667",
+      "title": "Decreto exento número 1.008, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890667.pdf",
+      "detail_url": "registro/79ae55d943455acaa32d4c2d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890666",
+      "title": "Decreto exento número 1.013, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890666.pdf",
+      "detail_url": "registro/8840dd8eb67170570c4d889d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890665",
+      "title": "Decreto exento número 1.018, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890665.pdf",
+      "detail_url": "registro/dfa96c0c12d7c4d00d9f5dbf/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890664",
+      "title": "Decreto exento número 1.021, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890664.pdf",
+      "detail_url": "registro/f9e7fd51d4d32679c9e95ddb/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890663",
+      "title": "Decreto exento número 1.022, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890663.pdf",
+      "detail_url": "registro/02de6dbbde6774c5caa747bf/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890662",
+      "title": "Decreto exento número 1.049, de 2026.- Modifica la concesión de servicio intermedio de telecomunicaciones a la empresa Claro Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890662.pdf",
+      "detail_url": "registro/a4cb088fb96e898f45681ed8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890641",
+      "title": "Decreto número 1.224, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Ancud",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890641.pdf",
+      "detail_url": "registro/4fab92ce5a1cc10843920bd8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2890569",
+      "title": "Decreto número 43, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa DB Terra Chile Holdco SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890569.pdf",
+      "detail_url": "registro/4c100d44ec68913104b0dd05/"
+    },
+    {
+      "id": "diario-oficial:CVE-2888508",
+      "title": "Decreto número 46, de 2026.- Acepta renuncia que indica y designa nuevo integrante del Consejo Asesor Ministerial de Ciencia, Tecnología, Conocimiento e Innovación",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-10-27T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/01/2888508.pdf",
+      "detail_url": "registro/e962a712c4218f89c593b5d0/"
+    },
+    {
       "id": "anci-news:https://csirt.gob.cl/articulo/guia-para-mitigar-vulnerabilidades-en-aplicaciones-con-php/",
       "title": "Guía para mitigar vulnerabilidades en aplicaciones con PHP",
       "summary": "SíntesisPHP reveló la existencia de dos vulnerabilidades críticas el pasado 21 de octubre y publicó parches para corregir las vulnerabilidades. Todos los sistemas que usan versiones de PHP 8.1 o inferiores son vulnerables: no tienen soporte y no serán parchadas, por tanto deben ser subidas lo más pronto posible a PHP 8.2 o superior. Hay muchas aplicaciones (p.ej., Wordpress, Joomla y Drupal) y frameworks web (p.ej., Laravel) construidos sobre PHP. Si dentro de tu organización utilizan alguna aplicación web que use:PHP 8.1 o inferior: deben planificar subir la versión de PHP en esas aplicaciones porque no hay ni h",
@@ -3933,6 +5232,22 @@
       "detail_url": "registro/25ea5cad59a08bb66892cb54/"
     },
     {
+      "id": "diario-oficial:CVE-2888174",
+      "title": "Decreto exento número 1.064, de 2026.- Otorga concesión de servicio público de telecomunicaciones a la empresa TV Cable Color S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-22T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/22/44580/02/2888174.pdf",
+      "detail_url": "registro/5a88ea2332436eab58f8c539/"
+    },
+    {
       "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00740/",
       "title": "PHP - Vulnerabilidad Crítica",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -3949,6 +5264,22 @@
       "detail_url": "registro/a3bee6165c2a551961f9c44b/"
     },
     {
+      "id": "diario-oficial:CVE-2888778",
+      "title": "Decreto exento número 289, de 2026.- Modifica decreto Nº 113 exento de 2026, de los Ministerios de Hacienda y de Transportes y Telecomunicaciones, que regula los requisitos, el procedimiento y plazos del pago para acceder al bono a transportistas establecido en el artículo tercero transitorio de la ley Nº 20.378, modificado por la ley Nº 21.811, que adopta medidas transitorias para contener el precio del kerosene doméstico en el contexto de la emergencia energética internacional, y otras medidas",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE HACIENDA",
+      "published_at": "2026-10-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/21/44579/01/2888778.pdf",
+      "detail_url": "registro/5ec71406fcc670414a0f3350/"
+    },
+    {
       "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
       "title": "Resolución Exenta SII N° 142 del 20 de Octubre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
       "summary": "Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
@@ -3961,6 +5292,22 @@
       "tags": [],
       "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso142.pdf",
       "detail_url": "registro/e59062ec7af3268dc48f158e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2887126",
+      "title": "Decreto exento número 2.812, de 2026.- Deja sin efecto decreto N° 875 exento, de 2024, y establece nuevo orden de subrogación del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de La Araucanía",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-20T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/20/44578/01/2887126.pdf",
+      "detail_url": "registro/2bf0b8ff16c440865f6e1c9b/"
     },
     {
       "id": "guild-chiledata:https://www.chiledatacenters.com/?p=21985",
@@ -4025,6 +5372,310 @@
       ],
       "url": "https://www.chiledatacenters.com/estudiantes-de-duoc-uc-conocen-en-terreno-la-operacion-de-los-centros-de-datos-de-cirion/",
       "detail_url": "registro/fab0ef24935f903e78e16438/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886929",
+      "title": "Decreto número 152, de 2026.- Acepta renuncia voluntaria de don Patricio Guillermo Löhr Tapia al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Arica y Parinacota",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-19T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/19/44577/01/2886929.pdf",
+      "detail_url": "registro/6a8445cc78169ece08cbb064/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886485",
+      "title": "Decreto exento número 1.068, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886485.pdf",
+      "detail_url": "registro/c19fc3786a0c8ef985dd8517/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886484",
+      "title": "Decreto exento número 1.065, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886484.pdf",
+      "detail_url": "registro/883e16bec30c3a049804f0c6/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886483",
+      "title": "Decreto exento número 1.055, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886483.pdf",
+      "detail_url": "registro/270ce44632cae592e270a2d4/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886482",
+      "title": "Decreto exento número 990, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886482.pdf",
+      "detail_url": "registro/e304aebe6198d3a61c079c93/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886481",
+      "title": "Decreto exento número 1.125, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886481.pdf",
+      "detail_url": "registro/86d6fa211ad3a6235620b45a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886480",
+      "title": "Decreto exento número 1.106, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886480.pdf",
+      "detail_url": "registro/fbd48eafddc37a2629a7d95e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886479",
+      "title": "Decreto exento número 1.100 , de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886479.pdf",
+      "detail_url": "registro/879b187aa12f21e22e7fc870/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886478",
+      "title": "Decreto exento número 1.099, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886478.pdf",
+      "detail_url": "registro/37e90133e5e5c38f26d88f1a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886477",
+      "title": "Decreto exento número 1.095, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886477.pdf",
+      "detail_url": "registro/f6d06ffbd742806b7be409b8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886475",
+      "title": "Decreto exento número 1.087, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886475.pdf",
+      "detail_url": "registro/11e026170793d3135aa71672/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886474",
+      "title": "Decreto exento número 1.063, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones a la empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886474.pdf",
+      "detail_url": "registro/6a65ae4ce396fc5144f688b0/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886473",
+      "title": "Decreto exento número 995, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la Empresa ATC Sitios de Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886473.pdf",
+      "detail_url": "registro/d73fefec313163e556fcd67a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886423",
+      "title": "Decreto exento número 1.129, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la Empresa Nacional de Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886423.pdf",
+      "detail_url": "registro/b2da3c224b1cbb95bff07770/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886420",
+      "title": "Decreto exento número 1.126, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la Empresa Nacional de Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886420.pdf",
+      "detail_url": "registro/e004963889f893ff821e44f4/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886414",
+      "title": "Decreto exento número 1.098, de 2026.- Modifica concesiones de servicio público de telefonía móvil digital 1900 a la empresa Entel PCS Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886414.pdf",
+      "detail_url": "registro/4cc9c1640034d008cbdd2e3e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886410",
+      "title": "Decreto exento número 1.094, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la Empresa Nacional de Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886410.pdf",
+      "detail_url": "registro/edfbfc77f15c49009524bebc/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886403",
+      "title": "Solicitud número 26-SP131968.- Entel PCS Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886403.pdf",
+      "detail_url": "registro/fc18cc509f5ddf5a7c2c6aa3/"
+    },
+    {
+      "id": "diario-oficial:CVE-2886387",
+      "title": "Solicitud número 26-SP126142.- Entel PCS Telecomunicaciones S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-17T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/17/44576/02/2886387.pdf",
+      "detail_url": "registro/c6c1830ab68b8230fb13c7a6/"
     },
     {
       "id": "csirt-alerts:ACF26-01223",
@@ -4167,6 +5818,284 @@
       "detail_url": "registro/d3ea8077517fa6600364d472/"
     },
     {
+      "id": "diario-oficial:CVE-2884928",
+      "title": "Decreto exento número 962, de 2026.- Modifica concesiones de servicio público de telefonía móvil digital avanzado a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884928.pdf",
+      "detail_url": "registro/acb019ece05d464fb24b25ec/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884927",
+      "title": "Decreto exento número 965, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884927.pdf",
+      "detail_url": "registro/3387750be9f7cced383b5a49/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884923",
+      "title": "Decreto exento número 958, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884923.pdf",
+      "detail_url": "registro/64bbc2f5bc9fdbc571727a8f/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884920",
+      "title": "Decreto exento número 970, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884920.pdf",
+      "detail_url": "registro/87107353bf349075f238a095/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884916",
+      "title": "Decreto exento número 960, de 2026.- Modificación de concesiones de servicio público de telefonía móvil digital avanzado a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884916.pdf",
+      "detail_url": "registro/f08408b7fca90aee3b8e43d1/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884900",
+      "title": "Decreto exento número 949, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884900.pdf",
+      "detail_url": "registro/01c7c9b2d08bc0c812ac919e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884885",
+      "title": "Decreto exento número 975, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884885.pdf",
+      "detail_url": "registro/fbcf5230adbffb85f088a83e/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884882",
+      "title": "Decreto exento número 939, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884882.pdf",
+      "detail_url": "registro/bcd904d97c3bfa18c056a478/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884864",
+      "title": "Decreto exento número 954, de 2026.- Modificación de concesiones de servicio público de telefonía móvil digital avanzado a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884864.pdf",
+      "detail_url": "registro/76af5b110726bad5871c1de0/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884861",
+      "title": "Decreto exento número 948, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884861.pdf",
+      "detail_url": "registro/daa6669874368a7713e873cd/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884856",
+      "title": "Decreto exento número 955, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884856.pdf",
+      "detail_url": "registro/b1cfbfd6deb2e2ec9d88dde6/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884853",
+      "title": "Decreto exento número 972, de 2026.- Modifica concesión de servicio público de telefonía móvil digital avanzado a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884853.pdf",
+      "detail_url": "registro/0b782876b3bd78d2a31145bf/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884843",
+      "title": "Decreto exento número 968, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884843.pdf",
+      "detail_url": "registro/1ac0c9bcd1eaaf3097f20afd/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884836",
+      "title": "Decreto exento número 938, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884836.pdf",
+      "detail_url": "registro/f1c354f7276441ae0ac0f391/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884833",
+      "title": "Decreto exento número 961, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884833.pdf",
+      "detail_url": "registro/dbd78123d2465190a0417e7d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884831",
+      "title": "Decreto exento número 946, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones a la empresa Conect SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884831.pdf",
+      "detail_url": "registro/e7de1010b82bc335dd73a956/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884820",
+      "title": "Decreto exento número 966, de 2026.- Modifica concesión de servicio público de telecomunicaciones a la empresa Wom SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/02/2884820.pdf",
+      "detail_url": "registro/e9b8e50c12d43f8a773c1a52/"
+    },
+    {
+      "id": "diario-oficial:CVE-2884231",
+      "title": "Resolución exenta número 1.962, de 2026.- Excluye del concurso público correspondiente al tercer cuatrimestre de 2026, las frecuencias de radiodifusión sonora para las localidades y comunas que indica",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-15T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/01/2884231.pdf",
+      "detail_url": "registro/18634e75acf6c514b9c219d7/"
+    },
+    {
       "id": "csirt-alerts:ACF26-01218",
       "title": "Lotto - Campaña Fraudulenta",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -4263,6 +6192,34 @@
       "detail_url": "registro/c959aa0bc35fb239216f2ba2/"
     },
     {
+      "id": "diario-oficial:CVE-2882428",
+      "title": "Decreto exento número 986, de 2026.- Otorga concesión de radiodifusión sonora en frecuencia modulada para la localidad de Cochrane",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-09T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/09/44570/02/2882428.pdf",
+      "detail_url": "registro/ea8b0bcf93305abd47865def/"
+    },
+    {
+      "id": "diario-oficial:CVE-2882404",
+      "title": "Decreto exento número 872, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Cauquenes",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-09T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/09/44570/02/2882404.pdf",
+      "detail_url": "registro/9f54608edc45c4f09471e34b/"
+    },
+    {
       "id": "anci-news:https://anci.gob.cl/noticias/anci-noveno-seminario-de-ciberseguridad-de-la-pdi/",
       "title": "ANCI participó del noveno Seminario de Ciberseguridad de la PDI",
       "summary": "",
@@ -4293,6 +6250,22 @@
       ],
       "url": "https://anci.gob.cl/noticias/anci-summit-pais-digital-2026/",
       "detail_url": "registro/bbf59ee707f278e6061b7dbe/"
+    },
+    {
+      "id": "diario-oficial:CVE-2882244",
+      "title": "Decreto exento número 1.137, de 2026.- Certifica extinción de concesión de servicio intermedio de telecomunicaciones a la empresa Muñoz y Madariaga Limitada",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-08T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/08/44569/02/2882244.pdf",
+      "detail_url": "registro/718f2226b09b90297e9dc6bc/"
     },
     {
       "id": "csirt-alerts:ACF26-01213",
@@ -4391,6 +6364,20 @@
       "detail_url": "registro/03aaf6add8bbeb668f462a1d/"
     },
     {
+      "id": "diario-oficial:CVE-2881106",
+      "title": "Extracto de resolución exenta número 1.890, de 2026.- Rectifica de oficio llamado a concurso público para el otorgamiento de concesiones de radiodifusión sonora, correspondiente al tercer cuatrimestre de 2026",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-06T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/06/44567/01/2881106.pdf",
+      "detail_url": "registro/743b3e2334f33f9a4af17431/"
+    },
+    {
       "id": "camara-open-data:18765-07",
       "title": "Modifica cuerpos legales que indica para prevenir y sancionar la utilización maliciosa de sistemas de inteligencia artificial en la comisión de fraudes y estafas",
       "summary": "Moción. Ingreso: 2026-10-05. Cámara de origen: Cámara de Diputados.",
@@ -4469,6 +6456,112 @@
       ],
       "url": "https://anci.gob.cl/noticias/anci-mes-de-la-ciberseguridad-2026/",
       "detail_url": "registro/4ecc4cdd07cfc231078dd18c/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879714",
+      "title": "Decreto exento número 1.085, de 2026.- Certifica extinción de concesión de radiodifusión comunitaria ciudadana para la comuna de Algarrobo",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879714.pdf",
+      "detail_url": "registro/ea90cd6df119b00d1d10d811/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879664",
+      "title": "Decreto exento número 934, de 2026.- Modifica concesión de radiodifusión comunitaria ciudadana para la comuna de Pelarco",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879664.pdf",
+      "detail_url": "registro/e85ed2d0afcc94004e38d6ce/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879218",
+      "title": "Decreto exento número 942, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa Andean Telecom Partners Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879218.pdf",
+      "detail_url": "registro/66c0cf07bec1b893cdb54e4a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879144",
+      "title": "Decreto exento número 964, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATP Fiber Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879144.pdf",
+      "detail_url": "registro/e50fe1fd2b2631153bb4db48/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879142",
+      "title": "Decreto exento número 952, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATP Fiber Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879142.pdf",
+      "detail_url": "registro/fb4e26aab77b2a870bddb589/"
+    },
+    {
+      "id": "diario-oficial:CVE-2879136",
+      "title": "Decreto exento número 944, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones, que únicamente provea infraestructura física para telecomunicaciones, a la empresa ATP Fiber Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879136.pdf",
+      "detail_url": "registro/1713617c9b98f9e9795d3136/"
+    },
+    {
+      "id": "diario-oficial:CVE-2878995",
+      "title": "Decreto exento número 877, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Aysén",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-10-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2878995.pdf",
+      "detail_url": "registro/23df5c106299ff9dd774f620/"
     },
     {
       "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-113897.html",

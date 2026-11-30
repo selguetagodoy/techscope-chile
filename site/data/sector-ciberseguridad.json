@@ -1,6 +1,6 @@
 {
   "sector": "ciberseguridad",
-  "count": 284,
+  "count": 285,
   "items": [
     {
       "slug": "eeb5cdb87255905e85b23f44",
@@ -100,6 +100,17 @@
       "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
       "url": "https://csirt.gob.cl/alertas/avc26-00752/"
+    },
+    {
+      "slug": "c3e2289f1a4b8c7a1a47a3ea",
+      "title": "Resolución exenta número 290, de 2026.- Aprueba y somete a consulta pública el primer estándar de cumplimiento de la Agencia Nacional de Ciberseguridad",
+      "official_title": "Resolución exenta número 290, de 2026.- Aprueba y somete a consulta pública el primer estándar de cumplimiento de la Agencia Nacional de Ciberseguridad",
+      "type": "norma",
+      "date": "2026-11-19",
+      "date_label": "Publicado: 19 nov 2026, 09:00 h de Chile",
+      "organization": "MINISTERIO DE SEGURIDAD PÚBLICA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/19/44603/01/2901817.pdf"
     },
     {
       "slug": "55d666f066d1a354bfc46c49",

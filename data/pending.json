@@ -2648,8 +2648,8 @@
   {
     "id": "diario-oficial:CVE-2906034",
     "title": "Decreto exento número 998, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada, para la localidad de San Antonio",
-    "url": "http://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf",
-    "content_hash": "d93e27a01cb44721a1fabab5de5fef894c0a9030cb492bd72363b0711adc8836",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf",
+    "content_hash": "7db6b975d7a12ec501fdb57f2c3e96ac0c8c5e32b553067d6ddd16a355f774d3",
     "reason": "editorial_review_required"
   },
   {
@@ -2678,6 +2678,62 @@
     "title": "MODIFICA LA LEY N° 21.719, QUE REGULA LA PROTECCIÓN Y EL TRATAMIENTO DE LOS DATOS PERSONALES Y CREA LA AGENCIA DE PROTECCIÓN DE DATOS PERSONALES, EN EL SENTIDO QUE INDICA",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "content_hash": "93829a6e30fdb04d076c22446af36b943d17b91eb67c20e6fe0cd17f0f9d0bd4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2905514",
+    "title": "Decreto exento número 1.194, de 2026.- Rectifica concesión de servicio público de telefonía móvil celular a la empresa Claro Chile SpA",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905514.pdf",
+    "content_hash": "d41ab09cfa9112ca34353ae2ced698290b74dfa614a27abecdd891f1263a0147",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2905493",
+    "title": "Decreto exento número 1.241, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Rancagua",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905493.pdf",
+    "content_hash": "25cca1b34cfe762f141cbde071ba2d606ab4cd74804d3ae3a97e9bbdbcea8199",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2905491",
+    "title": "Decreto exento número 1.246, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de San José de Maipo",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905491.pdf",
+    "content_hash": "f0a4b33889d75e4ffa38bf45e2a4ca4d43a2b3010ff2b4a6a19f241b0e95ac95",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2905490",
+    "title": "Decreto exento número 1.239, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Tomé",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905490.pdf",
+    "content_hash": "5513bcb8e0a776b2b389bdf7131790df52ca41e5780c9e5eac816e04af280974",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2904884",
+    "title": "Decreto exento número 523, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Huasco",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2904884.pdf",
+    "content_hash": "321905bd188a1162ca0ee8ca5c6b2a7d8df0e58b16349e26e483dbd09b541afc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2904359",
+    "title": "Decreto exento número 783, de 2025.- Modifica concesión de servicio público de transmisión de datos a la empresa Inetworks SpA",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2904359.pdf",
+    "content_hash": "c5d218fd6e023108af39a39fee4dc0c721f54f0786cc02374f347e6692e96a57",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2903833",
+    "title": "Decreto exento número 1.284, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Llanquihue",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903833.pdf",
+    "content_hash": "b39c90a5061ebfc46380038b55427d0115423e00537fa1de60713b1bb7ef0c92",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2903750",
+    "title": "Decreto exento número 1.289, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Iquique",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903750.pdf",
+    "content_hash": "e9891093df5f1e1162c7b849ee2dfe355a8812cefbf1e8d3c223458eceef6745",
     "reason": "editorial_review_required"
   },
   {
@@ -2734,6 +2790,20 @@
     "title": "INSUMOS Y EQUIPOS PGMA. MAIS 2026",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4238-102-L126",
     "content_hash": "8fbe3becacd437f99b6cc317aba5a089bfa7011019a198c33f16139349371a55",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2902551",
+    "title": "Decreto exento número 1.218, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Valdivia",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902551.pdf",
+    "content_hash": "e7761d8fe1c5d18a7a81bbc7bf640de69c0b86ca7f2fb8303e1f9d29d0fc51e2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2902184",
+    "title": "Decreto exento número 1.290, de 2026.- Certifica extinción de concesión de radiodifusión sonora en frecuencia modulada para la localidad de Lonquimay",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902184.pdf",
+    "content_hash": "799b07bac21a01767a300f2b5fe2af85621737bbd1ce86332f533170bf1c7568",
     "reason": "editorial_review_required"
   },
   {
@@ -2982,10 +3052,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "diario-oficial:CVE-2898403",
+    "title": "Decreto número 44, de 2026.- Designa en comisión de servicio a doña Ximena Lincolao Pilquian, Ministra de Ciencia, Tecnología, Conocimiento e Innovación, a las ciudades de Ginebra en Suiza y Múnich en Alemania",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/10/44595/01/2898403.pdf",
+    "content_hash": "0dbf5a742f5ef2faa5d92cc45fdec613aafeea495b5fb11b7cbf0c58e535d0d2",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:5052-35-LE26",
     "title": "ADQUISICIÓN DE PITILLA PILAS BRAZALETES Y OTROS",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5052-35-LE26",
     "content_hash": "d2e32bc73b0052a8fb0a0397ac3bd21fcb9c9e32f52ac842d348140ab86b3897",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2897229",
+    "title": "Decreto exento número 1.268, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Mejillones",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897229.pdf",
+    "content_hash": "7c418eec925b67b6a05c6d66eae232bc3d41d8df466da08bd032a98cd7961b99",
     "reason": "editorial_review_required"
   },
   {
@@ -3129,6 +3213,27 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "diario-oficial:CVE-2891441",
+    "title": "Decreto exento número 1.032, de 2026.- Modifica concesión de servicio público telefónico a la empresa GTD Manquehue S.A.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2891441.pdf",
+    "content_hash": "5793277b9eabf2d0dd98c6f31a929fcdcf325d420245fab9f774ed935fc885fc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2890641",
+    "title": "Decreto número 1.224, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Ancud",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890641.pdf",
+    "content_hash": "355def219d27c1d40564b812f301047b6aac4081232ac3b4bbd93493caf70ef0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2888508",
+    "title": "Decreto número 46, de 2026.- Acepta renuncia que indica y designa nuevo integrante del Consejo Asesor Ministerial de Ciencia, Tecnología, Conocimiento e Innovación",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/01/2888508.pdf",
+    "content_hash": "9f4343988e8ad20e2acc2b34731ae4a0076d056de589cef4683345acfef2a6ef",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "anci-news:https://csirt.gob.cl/articulo/guia-para-mitigar-vulnerabilidades-en-aplicaciones-con-php/",
     "title": "Guía para mitigar vulnerabilidades en aplicaciones con PHP",
     "url": "https://csirt.gob.cl/articulo/guia-para-mitigar-vulnerabilidades-en-aplicaciones-con-php/",
@@ -3154,6 +3259,55 @@
     "title": "Conexiones más seguras dentro del Estado: RCSE incorpora ASPA",
     "url": "https://anci.gob.cl/noticias/rcse-suma-aspa-lider-en-chile/",
     "content_hash": "37503feb3c2eed59352b246ed7f2d77c80c540e8bde0932b63c1bdf573afcf5f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2884231",
+    "title": "Resolución exenta número 1.962, de 2026.- Excluye del concurso público correspondiente al tercer cuatrimestre de 2026, las frecuencias de radiodifusión sonora para las localidades y comunas que indica",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/15/44574/01/2884231.pdf",
+    "content_hash": "df5e1f433b5cc57d0c95a328cb3b05c12603b25eefc040777f30e268e554b01e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2882428",
+    "title": "Decreto exento número 986, de 2026.- Otorga concesión de radiodifusión sonora en frecuencia modulada para la localidad de Cochrane",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/09/44570/02/2882428.pdf",
+    "content_hash": "c07334673a6f2ea57fe7a8d464101a8d2a7d858e903a26fe7380550044c9ad5f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2882404",
+    "title": "Decreto exento número 872, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Cauquenes",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/09/44570/02/2882404.pdf",
+    "content_hash": "832924f81df3e72ef165d4c6888928e2239aca86679eee71b29bbf53717ee9a6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2881106",
+    "title": "Extracto de resolución exenta número 1.890, de 2026.- Rectifica de oficio llamado a concurso público para el otorgamiento de concesiones de radiodifusión sonora, correspondiente al tercer cuatrimestre de 2026",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/06/44567/01/2881106.pdf",
+    "content_hash": "fb36aef22518b415b1d2ea703af7e10db885d230960b0cda8ff1e1b9ff5a9655",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2879714",
+    "title": "Decreto exento número 1.085, de 2026.- Certifica extinción de concesión de radiodifusión comunitaria ciudadana para la comuna de Algarrobo",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879714.pdf",
+    "content_hash": "688b49ed8d8bc913b7eea05b9dab9d3ee030ba35c5bf92bd2681ba3d374b19df",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2879664",
+    "title": "Decreto exento número 934, de 2026.- Modifica concesión de radiodifusión comunitaria ciudadana para la comuna de Pelarco",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2879664.pdf",
+    "content_hash": "26eeb7fdf2f63a1ef85dd2f1ea6b5dadea1817eb0d0e36e776fd4598cd5037bf",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2878995",
+    "title": "Decreto exento número 877, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Aysén",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/02/44564/02/2878995.pdf",
+    "content_hash": "ed5a9361a929c4e06d0158865ae9c18516fecdd9dde88b0c848f4e5f1c898dbc",
     "reason": "editorial_review_required"
   },
   {
