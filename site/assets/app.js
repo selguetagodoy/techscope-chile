@@ -419,13 +419,22 @@
     }
   }
   function renderReports(items) {
-    const target = $('report-list'); target.replaceChildren();$('rss-link').hidden=!items.length;
-    if (!items.length) { target.innerHTML='<p class="empty-state">Aún no hay reportes generados.</p>'; return; }
+    const target = $('report-list'); if(!target)return;
+    const hasStaticEdition=!!target.querySelector('.report-edition');
+    const rssLink=$('rss-link'); if(rssLink)rssLink.hidden=!items.length&&!hasStaticEdition;
+    if (!items.length) {
+      if(hasStaticEdition)return;
+      target.innerHTML='<p class="empty-state">No hay novedades verificadas en este corte. El RSS incluye únicamente cortes diarios con novedades confirmadas.</p>';
+      return;
+    }
+    target.replaceChildren();
     const rows=items.slice().sort((a,b)=>String(b.generated_at).localeCompare(String(a.generated_at)));
     const kinds={daily:'Diario',weekly:'Semanal',monthly:'Mensual'};const cutLabel=v=>fmtDate(v);
     const make=(r,featured=false)=>{const card=document.createElement('article');card.className='report-card report-edition'+(featured?' report-featured':'');
       const links=[['pdf_url','PDF'],['html_url','HTML'],['csv_url','CSV'],['text_url','Texto'],['markdown_url','Markdown']].filter(([k])=>r[k]).map(([k,label])=>'<a class="report-format '+(k==='pdf_url'?'primary':'')+'" href="'+esc(r[k])+'">'+label+'</a>').join('');
-      card.innerHTML='<div class="report-edition-meta"><span>'+esc(kinds[r.kind]||r.kind||'Reporte')+'</span><time>'+esc(cutLabel(r.generated_at))+'</time></div><h3>'+esc(r.title||'Reporte regulatorio')+'</h3><p>'+esc(fmtNum(r.item_count||0))+' novedades · '+esc(r.coverage||'Cobertura no declarada')+'</p><div class="report-links">'+links+'</div>'+(r.text_url?'<button class="copy-report quiet-button" type="button" data-url="'+esc(r.text_url)+'">Copiar texto</button>':'');return card};
+      const count=Number(r.item_count||0),coverage=/parcial/i.test(String(r.coverage||''))?'Cobertura parcial':'Cobertura reportada';
+      const statusText=r.kind==='daily'&&count===0?'Sin novedades verificadas en las últimas 24 horas':fmtNum(count)+' novedades · '+coverage.toLowerCase();
+      card.innerHTML='<div class="report-edition-meta"><span>'+esc(kinds[r.kind]||r.kind||'Reporte')+'</span><time>'+esc(cutLabel(r.generated_at))+'</time></div><h3>'+esc(r.title||'Reporte regulatorio')+'</h3><p>'+esc(statusText)+'</p><div class="report-links">'+links+'</div>'+(r.text_url?'<button class="copy-report quiet-button" type="button" data-url="'+esc(r.text_url)+'">Copiar texto</button>':'');return card};
     const lead=document.createElement('div');lead.className='report-lead';lead.innerHTML='<h2>Últimos reportes publicados</h2>';const leadGrid=document.createElement('div');leadGrid.className='report-lead-grid';for(const k of ['daily','weekly','monthly']){const r=rows.find(x=>x.kind===k);if(r)leadGrid.append(make(r,true))}lead.append(leadGrid);target.append(lead);
     const archive=document.createElement('section');archive.className='report-archive';archive.innerHTML='<div class="section-heading"><h2>Archivo de reportes</h2><label>Periodicidad <select aria-label="Periodicidad del reporte"><option value="">Todos</option><option value="daily">Diarios</option><option value="weekly">Semanales</option><option value="monthly">Mensuales</option></select></label><label>Mes <input type="month" aria-label="Mes del reporte"></label></div><p class="report-count" aria-live="polite"></p><div class="report-archive-grid"></div><button type="button" class="quiet-button report-more">Ver más reportes</button>';target.append(archive);
     const select=archive.querySelector('select'),month=archive.querySelector('input'),more=archive.querySelector('.report-more');let shown=12;const draw=()=>{const matched=rows.filter(r=>(!select.value||r.kind===select.value)&&(!month.value||String(r.generated_at).slice(0,7)===month.value));archive.querySelector('.report-count').textContent=Math.min(shown,matched.length)+' de '+matched.length+' reportes';archive.querySelector('.report-archive-grid').replaceChildren(...matched.slice(0,shown).map(r=>make(r)));more.hidden=shown>=matched.length};select.onchange=month.onchange=()=>{shown=12;draw()};more.onclick=()=>{shown+=12;draw()};draw();
