@@ -48,6 +48,8 @@ def build_home(site, records, now, timezone_name):
         weekly = read_json(site / "data/weekly.json", {}) or {}
         events = read_json(site / "data/events.json", {}) or {}
         calendar = read_json(site / "data/regulatory-calendar.json", {}) or {}
-        update_home(site, records, weekly.get("items", []), events.get("items", []), calendar.get("items", []), local)
+        extra = read_json(site / "data/monthly-events.json", {}) or {}
+        confirmed = [r for r in extra.get("items", []) if r.get("date") and r.get("status") in {"Confirmado","Programado","Plazo legal"} and r.get("priority")=="alta"]
+        update_home(site, records, weekly.get("items", []), events.get("items", []), calendar.get("items", []) + confirmed, local)
     atomic_text(path, json.dumps(home, ensure_ascii=False, separators=(",", ":")))
     return home

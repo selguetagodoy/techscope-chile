@@ -1251,3 +1251,5 @@ body,h1,h2,h3,.section-heading h2,.regulatory-hero h1,.sector-intro h1{font-fami
 .monthly-event-date strong{display:block;font-size:25px;line-height:1.1}.monthly-event-date small{font-size:11px}
 .monthly-event-card h3{font-size:16px;line-height:1.4;margin:6px 0}.monthly-event-card p{font-size:12px;line-height:1.55;margin:5px 0}
 @media(max-width:650px){.monthly-event-grid{grid-template-columns:minmax(0,1fr)}.monthly-event-card{padding:12px;gap:10px}}
+
+.agenda-undated{display:grid;gap:12px}.agenda-undated article{padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.agenda-undated article p{margin:5px 0;font-size:13px}

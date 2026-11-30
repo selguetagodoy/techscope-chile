@@ -83,6 +83,13 @@ jobs:
             echo '### ANCI: captura web no renovada; se utilizará la alternativa oficial o la última captura válida' >> "$GITHUB_STEP_SUMMARY"
             echo '::warning::No se renovó la captura ANCI. Consultar el resultado del paso Playwright.'
           fi
+      - name: Discover public sector calendar candidates
+        if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '43 4 * * *' }}
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          PYTHONPATH: src
+        run: python -m techscope.agenda_discovery
       - name: Run scheduled operation
         env:
           PYTHONPATH: src
