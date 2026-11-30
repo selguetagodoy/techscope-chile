@@ -113,7 +113,7 @@ def normalize(site=SITE):
         text=re.sub(r'<span class="brand-mark" aria-hidden="true">.*?</span>',lambda _:f'<span class="brand-mark" aria-hidden="true"><img src="{prefix}assets/brand.svg" alt="" width="44" height="44"></span>',text,count=1,flags=re.S)
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
-        text=re.sub(r'(assets/styles\.css)(?:\?[^\"]*)?', r'\1?v=20261130-audit5',text)
+        text=re.sub(r'(assets/styles\.css)(?:\?[^\"]*)?', r'\1?v=20261130-audit6',text)
         text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?', r'\1?v=20261130-audit4',text)
         if 'assets/navigation.js' in text:
             text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-audit4',text)
