@@ -27,7 +27,7 @@ def _diagnostic_code(row):
         return "access_required"
     if row.get("status") != "error":
         return None
-    if re.search(r"\\b(?:401|403)\\b", error):
+    if re.search(r"\b(?:401|403)\b", error):
         return "access_restricted"
     if any(token in error for token in ("timed out", "timeout", "readtimeout", "connecttimeout")):
         return "timeout"
