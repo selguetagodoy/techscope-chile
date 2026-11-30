@@ -382,5 +382,17 @@
     "name": "CNN Chile - Negocios",
     "url": "https://www.cnnchile.com/negocios/",
     "frequency_hours": 6
+  },
+  {
+    "id": "ine-employment-ict",
+    "name": "INE · empleo en información y comunicaciones",
+    "url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
+    "frequency_hours": 24
+  },
+  {
+    "id": "investchile-blog",
+    "name": "InvestChile · actualidad de inversiones",
+    "url": "https://blog.investchile.gob.cl/rss.xml",
+    "frequency_hours": 12
   }
 ]
