@@ -332,13 +332,13 @@ def build_site():
     atomic_json(SITE / "data/sources.json", public_sources)
     atomic_json(SITE / "data/taxonomy.json", taxonomy)
     catalog = []
+    status_lookup = {r.get("id"): r for r in status.get("sources", [])}
     for item in research.get("sources", []):
-        public_item = dict(item)
-        priority = str(item.get("priority", "C"))
-        public_item["automation_class"] = priority[0] if priority[:1] in {"A", "B", "C"} else "C"
-        ids = item.get("connector_ids", [])
-        configured = [s for s in config.get("sources", []) if s["id"] in ids]
-        public_item["integration_status"] = ("Configurada · consultar cobertura efectiva" if any(s.get("enabled", True) for s in configured) else "Deshabilitada" if configured else "Catastro · sin captura automática")
+        # Publish a conservative allowlist, not the internal connector design.
+        public_item = {k: item.get(k) for k in ("name", "url", "category", "format", "granularity", "cadence", "historical", "checked")}
+        configured = [s for s in config.get("sources", []) if s["id"] in item.get("connector_ids", []) and s.get("enabled", True)]
+        active = all(status_lookup.get(s["id"], {}).get("status") == "ok" for s in configured)
+        public_item["integration_status"] = ("Activa" if active else "Parcial") if configured else "Manual"
         catalog.append(public_item)
     atomic_json(SITE / "data/source-catalog.json", {"captured_design_date": research.get("captured_design_date"), "items": catalog})
 
@@ -488,5 +488,7 @@ def build_site():
     normalize()
     from .home_snapshot import build_home
     build_home(SITE, records, now, timezone_name)
+    from .public_metadata import finalize_metadata
+    finalize_metadata(SITE, records)
     return SITE
 

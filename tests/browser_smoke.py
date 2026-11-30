@@ -7,7 +7,7 @@ ROOT=os.environ.get("TECHSCOPE_TEST_URL","http://127.0.0.1:8765/").rstrip("/")+"
 ROUTES=["","radar/","buscar/?q=21.855","datos/","comparador/","calendario/","biblioteca/","obligaciones/","oiv/","ciberseguridad/","ia-datos/","economia-digital/","telecomunicaciones/","data-centers/","homologaciones/","territorio/","licitaciones/","reportes/","fuentes/","voces/","boletin-oficial/","metodologia/"]
 with sync_playwright() as p:
     browser=p.chromium.launch(channel=os.environ.get("TECHSCOPE_BROWSER_CHANNEL") or None)
-    for width in (390,1440):
+    for width in (360,390,768,1440):
         context=browser.new_context(viewport={"width":width,"height":900},accept_downloads=True)
         # Do not depend on third-party map tiles or fonts for site smoke tests.
         context.route(re.compile(r"https://(?:[^/]+\.)?tile\.openstreetmap\.org/"),lambda route:route.abort())

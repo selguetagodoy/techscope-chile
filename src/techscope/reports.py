@@ -196,7 +196,7 @@ def generate(kind: str = "daily"):
         safe = __import__("re").sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r'<a href="\2" rel="noopener noreferrer">\1</a>', safe)
         return safe
     html_body = "\n".join(f"<p>{html_line(line)}</p>" for line in md if line.strip())
-    atomic_text(html_path, f"<!doctype html><html lang=\"es\"><meta charset=\"utf-8\"><title>{html.escape(titles[kind])}</title><main><h1>{html.escape(titles[kind])}</h1>{html_body}</main></html>\n")
+    atomic_text(html_path, f"<!doctype html><html lang=\"es-CL\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><title>{html.escape(titles[kind])} | TechScope Chile</title></head><body><main><h1>{html.escape(titles[kind])}</h1>{html_body}</main></body></html>\n")
     # Generate a printable, text-searchable PDF from the same verified report.
     from reportlab.lib import colors
     from reportlab.lib.styles import getSampleStyleSheet, ParagraphStyle

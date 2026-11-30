@@ -377,9 +377,9 @@
     const q=normalize($('source-catalog-search').value), klass=$('source-catalog-class').value;
     const rows=sourceCatalog.filter(s=>{
       const hay=normalize([s.name,s.category,s.detail,s.format,s.cadence,s.historical,s.granularity,s.method,s.access,s.restrictions,s.integration_status].join(' '));
-      return (!q||hay.includes(q))&&(!klass||s.automation_class===klass);
+      return (!q||hay.includes(q))&&(!klass||s.integration_status===klass);
     });
-    $('source-catalog-list').innerHTML=rows.length?rows.map(s=>`<tr><td><span class="class-badge class-${esc(s.automation_class)}">${esc(s.automation_class)}</span><small>${esc(s.priority||'')}</small></td><td><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a><small>${esc(s.category||'')} · ${esc(s.integration_status||'Consultar cobertura')} · revisión ${esc(s.checked||'')}</small><p>${esc(s.detail||'')}</p></td><td>${esc(s.format||'No declarado')}<p>${esc(s.granularity||'')}</p></td><td>${esc(s.cadence||'Sin frecuencia declarada')}<p>${esc(s.historical||'')}</p></td><td>${esc(s.method||'')}<p>${esc(s.access||'')}</p></td><td>${esc(s.restrictions||'')}</td></tr>`).join(''):'<tr><td colspan="6">No hay fuentes que coincidan con el filtro.</td></tr>';
+    $('source-catalog-list').innerHTML=rows.length?rows.map(s=>`<tr><td><strong>${esc(s.integration_status||'Manual')}</strong></td><td><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a><small>${esc(s.category||'')} · ${esc(s.integration_status||'Consultar cobertura')} · revisión ${esc(s.checked||'')}</small><p></p></td><td>${esc(s.format||'No declarado')}<p>${esc(s.granularity||'')}</p></td><td>${esc(s.cadence||'Sin frecuencia declarada')}<p>${esc(s.historical||'')}</p></td><td><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a></td><td>Según organismo</td></tr>`).join(''):'<tr><td colspan="6">No hay fuentes que coincidan con el filtro.</td></tr>';
   }
   function renderWeekly(weekly) {
     featuredIds=new Set((weekly.items||[]).map(r=>r.id));

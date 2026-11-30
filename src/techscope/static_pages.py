@@ -32,10 +32,10 @@ def replace_block(text,id,content):
 
 def catalog_rows(items):
     return "".join(
-        f'<tr><td><span class="class-badge class-{e(s.get("automation_class"))}">{e(s.get("automation_class"))}</span><small>{e(s.get("priority"))}</small></td>'
-        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">{e(s.get("name"))} ↗</a><small>{e(s.get("category"))} · {e(s.get("integration_status") or "Consultar cobertura")}</small><p>{e(s.get("detail"))}</p></td>'
+        f'<tr><td><strong>{e(s.get("integration_status"))}</strong></td>'
+        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">{e(s.get("name"))} ↗</a><small>{e(s.get("category"))} · {e(s.get("integration_status") or "Consultar cobertura")}</small> </td>'
         f'<td>{e(s.get("format"))}<p>{e(s.get("granularity"))}</p></td><td>{e(s.get("cadence"))}<p>{e(s.get("historical"))}</p></td>'
-        f'<td>{e(s.get("method"))}<p>{e(s.get("access"))}</p></td><td>{e(s.get("restrictions"))}</td></tr>'
+        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a></td><td>Según organismo</td></tr>'
         for s in items
     )
 
@@ -56,6 +56,7 @@ def build_pages(records, weekly, status, stats):
     template=(SITE/"index.html").read_text(encoding="utf8")
     from .storage import read_json
     items=read_json(SITE/"data/source-catalog.json",{}).get("items",[])
+    template=template.replace("Ver catastro de fuentes públicas y clasificación A / B / C (incluye fuentes no automatizadas)","Catálogo de fuentes públicas").replace("Automatización<select","Estado<select").replace('<option value="A">A · inmediata</option><option value="B">B · extracción adicional</option><option value="C">C · futura</option>','<option value="Activa">Activa</option><option value="Parcial">Parcial</option><option value="Manual">Manual</option>')
     if items:
         template=re.sub(r'(<tbody id="source-catalog-list">).*?(</tbody>)',lambda m:m[1]+catalog_rows(items)+m[2],template,count=1,flags=re.S)
     records=sorted(records,key=lambda r:str(r.get("published_at") or ""),reverse=True)
