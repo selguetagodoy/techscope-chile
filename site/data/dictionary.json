@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "cut": "2026-11-30T18:40:14Z",
+  "cut": "2026-11-30T18:45:36Z",
   "record_count": 783,
   "record_types": {
     "noticia": 406,
@@ -196,7 +196,7 @@
       "definition": "Categorías temáticas",
       "type": "lista",
       "caution": "Clasificación del observatorio, no oficial salvo indicación.",
-      "present": 565
+      "present": 574
     }
   ],
   "other_fields": [

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:43-03:00",
+  "generated_at": "2026-11-30T15:45-03:00",
   "sources": [
     {
       "source": "ICARE",
@@ -58,7 +58,8 @@
     {
       "source": "ANCI",
       "url": "https://anci.gob.cl/eventos/",
-      "state": "ok",
+      "state": "error",
+      "reason": "HTTPError",
       "count": 0
     },
     {
