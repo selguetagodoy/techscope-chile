@@ -826,6 +826,7 @@ button,.quiet-button,.button,.header-demo,summary,.main-nav a,.unified-nav .nav-
 .stats-source-group h3{font:600 17px/1.3 var(--font-serif);margin:0 0 9px;color:var(--navy)}
 .stats-source-group .metric-rail{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
 .deadline-urgent{color:#b3443c}
+[data-theme="dark"] .deadline-urgent{color:#FFB4A9}
 @media(max-width:650px){.stats-source-group .metric-rail{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:8px}.stats-source-group .metric-card{min-width:76vw;scroll-snap-align:start}}
 input:not([type="hidden"]),select{min-height:44px}
 .home-key-source,.home-deadlines a,.identity-footer nav a,.sector-jump a,.report-format,.data-table tbody a{min-height:44px;display:inline-flex;align-items:center}
