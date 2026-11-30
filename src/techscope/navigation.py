@@ -113,9 +113,9 @@ def normalize(site=SITE):
         if 'rel="icon"' not in text:
             text=text.replace("</head>",f'<link rel="icon" type="image/svg+xml" href="{prefix}assets/brand.svg"></head>',1)
         if 'assets/navigation.js' in text:
-            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-premium2',text)
+            text=re.sub(r'(assets/navigation\.js)(?:\?[^\"]*)?', r'\1?v=20261130-premium3',text)
         else:
-            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-premium2" defer></script></body>',1)
+            text=text.replace("</body>",f'<script src="{prefix}assets/navigation.js?v=20261130-premium3" defer></script></body>',1)
         if route=="":
             text=re.sub(r'<script\b[^>]*src="(?:\./)?assets/(?:app\.js|digital-inclusion\.js)(?:\?[^"]*)?"[^>]*>\s*</script>', '', text)
         footer=(f'<footer class="page-footer identity-footer" aria-label="Acerca de TechScope"><div><strong>TechScope Chile · Inteligencia regulatoria digital</strong><p>Proyecto independiente creado por Sebastián Elgueta Godoy. Información pública con trazabilidad documental.</p><p>Zona horaria: America/Santiago · La información no sustituye la consulta a la fuente oficial.</p></div><nav aria-label="Enlaces del proyecto"><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:e.elguetagodoy@gmail.com">e.elguetagodoy@gmail.com</a><a href="mailto:e.elguetagodoy@gmail.com?subject=Aviso%20de%20norma%20o%20noticia%20TechScope%20Chile">Sugerir una norma o noticia</a><a href="https://selguetagodoy.github.io/bio-en.html" target="_blank" rel="noopener noreferrer">Perfil del creador ↗</a><a href="{prefix}fuentes/">Fuentes y metodología</a><a href="https://github.com/selguetagodoy/techscope-chile">Repositorio</a><a href="{prefix}reportes/">Reportes</a></nav></footer>')
@@ -129,7 +129,7 @@ def normalize(site=SITE):
             tile_html="".join(f'<a href="{path}"><strong>{escape(title)}</strong><span>{escape(desc)}</span></a>' for title,desc,path in tiles)
             text=re.sub(r'(<section data-view="resumen" class="section sector-entry">.*?<div class="sector-tiles">).*?(</div>)',lambda m:m[1]+tile_html+m[2],text,count=1,flags=re.S)
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)
-        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=20261130-premium2',text)
+        text=re.sub(r'(assets/app\.js)(?:\?[^\"]*)?',r'\1?v=20261130-premium3',text)
         text=re.sub(r'(assets/sector\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         text=re.sub(r'(assets/regulatory\.js)(?:\?[^\"]*)?',r'\1?v=master11',text)
         if not route:
@@ -148,7 +148,7 @@ def normalize(site=SITE):
             text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
         elif route in VIEW_ROUTES:
             text=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{BASE}{route}/">',text,count=1)
-        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-premium2"',text)
+        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-premium3"',text)
         if not route:
             text=premium_home(text)
         text=re.sub(r'[ \t]+(?=\n)','',text)
