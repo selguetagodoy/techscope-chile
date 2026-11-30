@@ -74,7 +74,7 @@ def _page(slug, title, description, content):
   <meta name="description" content="{_e(description)}">
   <link rel="canonical" href="{BASE}{slug}/">
   <link rel="stylesheet" href="assets/styles.css?v=20261129-regulatory">
-  <script src="assets/regulatory.js?v=20261129-data4" defer></script>
+  <script src="assets/regulatory.js?v=20261130-premium33" defer></script>
 </head>
 <body data-regulatory-view="{_e(slug)}">
   <a class="skip-link" href="#main">Saltar al contenido</a>

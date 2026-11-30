@@ -1064,3 +1064,8 @@ html[data-theme="dark"]{--bg-canvas:#0B192C;--bg-surface:#142840;--surface:#1428
 .atlas-toolbar{flex-wrap:wrap}
 .atlas-toolbar label{min-width:0}
 @media(max-width:650px){.obs-editorial-photo{grid-template-columns:1fr}.obs-editorial-photo img{height:112px}.obs-editorial-photo figcaption{padding:10px}.atlas-toolbar{grid-template-columns:1fr 1fr!important}.atlas-toolbar>*{min-width:0}.atlas-toolbar label:last-child{grid-column:auto}}
+
+/* Accessibility follow-up: visible inline link affordances and contrast. */
+.breadcrumb a,.premium-breadcrumb a,.obs-editorial-photo figcaption a,.data-note a,#indicator-note a,.source-row small a{text-decoration:underline;text-underline-offset:2px}
+.report-count{color:#526479}.report-lead>h2,.report-archive .section-heading>h2{font-size:20px;margin:10px 0}.record-card h2.record-title{font-size:inherit;line-height:inherit;margin:0}
+[data-theme="dark"] .report-count{color:#B8C9D9}
