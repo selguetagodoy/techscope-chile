@@ -115,6 +115,7 @@ def prune_view_sections(page, view):
 
 def build_pages(records, weekly, status, stats):
     template=(SITE.parent/"src/techscope/templates/index.html").read_text(encoding="utf8")
+    template=re.sub(r'<aside class="hero-aside executive-metrics"[^>]*>.*?</aside>', "", template, count=1, flags=re.S)
     template=template.replace("Observatorios regulatorios prioritarios","Áreas de seguimiento regulatorio")
     template=template.replace("Ver catastro de fuentes públicas y clasificación A / B / C (incluye fuentes no automatizadas)","Fuentes públicas y estado de cobertura")
     template=template.replace("Organismo, API, formato…","Organismo o materia")
