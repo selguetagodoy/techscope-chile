@@ -191,6 +191,12 @@
     $('record-list').addEventListener('click',e=>{const link=e.target.closest('[data-doc]');if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openDocument(link.dataset.doc,link);});
   }
   let legalSearchPromise=null, legalSearchReady=false,legalSearchFailed=false;
+  function canonicalOrg(value){
+    const raw=String(value||'').trim();const key=normalize(raw).replace(/\s+/g,' ');
+    if(/^(agencia nacional de ciberseguridad|anci)(?:\s*(?:[·|–-]\s*)?noticias)?$/.test(key))return 'Agencia Nacional de Ciberseguridad';
+    if(/^(subtel|subsecretaria de telecomunicaciones(?: de chile)?)(?:\s*(?:[·|–-]\s*)?noticias)?$/.test(key))return 'Subsecretaría de Telecomunicaciones';
+    return raw;
+  }
   function renderGlobalSearch(){
     const q=searchTerm(), target=$('global-results');if(!target)return;
     if(!q){target.innerHTML='<p class="empty-state">Escribe una ley, resolución, obligación, entidad, materia o palabra clave.</p>';return;}
@@ -207,18 +213,23 @@
     const calendarRows=matches(regulatoryCalendar.items||[],['title','organization','kind','sector','evidence','related_instruments']).map(r=>[r.title+' · '+r.date,'calendario/?reg-query='+encodeURIComponent(q)]);
     const radarRows=[];
     const radarByTitle=new Map(),radarByBulletin=new Map();
-    for(const r of matches(records,['title','summary','organization','bulletin'])){
+    for(const r of matches(records,['title','summary','organization','bulletin','instrument_number','official_identifier']).sort((a,b)=>Number(b.source_id==='diario-oficial')-Number(a.source_id==='diario-oficial'))){
       const type=r.record_type||'documento';
       const titleKey=normalize(r.title||'').replace(/[^a-z0-9]+/g,' ').trim();
       const bulletin=String(r.bulletin||'').replace(/[^0-9]/g,'');
-      const titleId=[type,titleKey].join('|'),bulletinId=bulletin?[type,bulletin].join('|'):'';
+      const typedLaw=normalize(r.instrument_type||'')==='ley';
+      const explicitLaw=String(r.official_identifier||'').match(/^ley\s+(\d{2}\.?\d{3})\b/i);
+      const titleLaw=titleKey.match(/^ley (?:numero |n o |n )?(\d{2}) (\d{3})\b/);
+      const rawLaw=typedLaw?String(r.instrument_number||r.official_identifier||'').match(/^\d{2}\.?\d{3}$/)?.[0]:null;
+      const law=type==='norma'?(rawLaw||explicitLaw?.[1]||(titleLaw?titleLaw[1]+titleLaw[2]:null)):null;
+      const titleId=law?'ley:'+law.replace(/\D/g,''):[type,titleKey].join('|'),bulletinId=bulletin?[type,bulletin].join('|'):'';
       const existing=(bulletinId&&radarByBulletin.get(bulletinId))||radarByTitle.get(titleId);
       if(existing){
-        existing.references+=1;
+        existing.references+=1;existing.alternates.push([r.title,r.detail_url||r.url,r.source_id==='bcn-leychile'?'BCN · LeyChile':r.source_id==='bcn-open-data'?'BCN · Datos abiertos':r.organization]);
         radarByTitle.set(titleId,existing);
         if(bulletinId)radarByBulletin.set(bulletinId,existing);
       }else{
-        const item={title:r.title||'Documento sin título',url:r.detail_url||r.url,references:1};
+        const item={title:r.title||'Documento sin título',url:r.detail_url||r.url,references:1,alternates:[]};
         radarRows.push(item);radarByTitle.set(titleId,item);
         if(bulletinId)radarByBulletin.set(bulletinId,item);
       }
@@ -228,7 +239,7 @@
       ['Obligaciones de ciberseguridad',obligationRows],
       ['Operadores de importancia vital',oivRows],
       ['Calendario regulatorio',calendarRows],
-      ['Radar documental',radarRows.map(r=>[r.title,r.url,r.references])],
+      ['Radar documental',radarRows.map(r=>[r.title,r.url,r.references,r.alternates])],
       ['Series estadísticas',matches(statistics.indicators||[],['title','source']).map(r=>[r.title,'datos/'])],
       [purchasesReady?'Compras públicas':'Compras públicas · índice pendiente',matches(purchases,['title','organization','procurement_code']).map(r=>[r.title,r.url])],
       ['Agenda',matches(events,['title','organization']).map(r=>[r.title,r.url])]
@@ -244,7 +255,7 @@
       :(!legalSearchReady&&!legalSearchFailed
         ?'<p class="data-note">La búsqueda sigue consultando los índices jurídicos disponibles.</p>'
         :'<div class="empty-state"><strong>No hay resultados para “'+esc($('search').value.trim())+'”.</strong><p>Prueba con otra materia o busca el número oficial con y sin puntos o guiones.</p></div>');
-    const groupsHtml=resultGroups.map(([label,rows])=>'<section class="search-group"><h3>'+label+' · '+rows.length+'</h3>'+rows.slice(0,25).map(([title,url,references=1])=>'<p><a href="'+esc(url)+'">'+esc(title)+'</a>'+(references>1?'<small class="search-reference-note">'+fmtNum(references)+' referencias agrupadas</small>':'')+'</p>').join('')+'</section>').join('');
+    const groupsHtml=resultGroups.map(([label,rows])=>'<section class="search-group"><h3>'+label+' · '+rows.length+'</h3>'+rows.slice(0,25).map(([title,url,references=1,alternates=[]])=>'<div class="search-result-item"><p><a href="'+esc(url)+'">'+esc(title)+'</a></p>'+(references>1?'<details class="search-reference-note"><summary>'+fmtNum(references)+' versiones documentales</summary>'+alternates.map(([t,u,o])=>'<p><a href="'+esc(u)+'">'+esc(o||t)+'</a></p>').join('')+'</details>':'')+'</div>').join('')+'</section>').join('');
     target.innerHTML=statusHtml+summaryHtml+groupsHtml;
   }
   function renderChips(){
@@ -283,7 +294,7 @@
     return records.filter(r => {
       const hay = normalize([r.title,r.summary,r.organization,(r.tags||[]).join(' '),r.bulletin,r.cve,r.procurement_code].join(' '));
       const date = (r.published_at || r.document_date || '').slice(0,10);
-      return (radarScope==='media'?(isMedia(r)&&(!mediaFilter||mediaGroup(r)===mediaFilter)):!isMedia(r)) && (!organization || r.organization===organization) && (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || (date && date >= from)) && (!to || (date && date <= to));
+      return (radarScope==='media'?(isMedia(r)&&(!mediaFilter||mediaGroup(r)===mediaFilter)):!isMedia(r)) && (!organization || canonicalOrg(r.organization)===canonicalOrg(organization)) && (!q || hay.includes(q)) && (!cat || (r.category_ids||[]).includes(cat)) && (!industryCats.length || (r.category_ids||[]).some(c => industryCats.includes(c))) && r.record_type !== 'evento' && (!type || r.record_type === type) && (!from || (date && date >= from)) && (!to || (date && date <= to));
     }).sort((a,b) => String(b.published_at || b.document_date || '').localeCompare(String(a.published_at || a.document_date || '')));
   }
   // Group only matching legislative projects, never individual alerts, sessions or laws.
@@ -670,7 +681,7 @@
       getJSON('data/records.json', []),getJSON('data/sources.json', []),getJSON('data/taxonomy.json', {categories:[],industry_presets:[]}),getJSON('data/source_status.json', {overall:'not_run',sources:[]}),getJSON('reportes/index.json', []),getJSON('data/weekly.json', {items:[],message:'Consulta el radar documental y las fuentes disponibles.'}),getJSON('data/statistics.json',{indicators:[],territories:{regions:[],communes:[]}}),Promise.resolve({type:'FeatureCollection',features:[]}),Promise.resolve({items:[]}),getJSON('data/events.json',{items:[]}),Promise.resolve({items:[]}),getJSON('data/deadlines.json',{items:[]}),getJSON('data/pipeline_normativo.json',{items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]}),Promise.resolve({items:[]})
     ]);
     records=r;sources=s;taxonomy=t;status=st;statistics=stats;regulatoryLibrary=regDocs;cyberObligations=obligationData;oivRegistry=oivData;regulatoryCalendar=calendarData;window.territoryGeo=geo;purchases=purchaseData.items||[];events=eventData.items||[];sourceCatalog=catalog.items||[];deadlineData=deadlines.items||[];pipelineData=pipeline.items||[];setupDrawer();renderDeadlines();renderPipeline();
-    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>x.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
+    setStatus();renderTopics();const orgSelect=document.createElement('select');orgSelect.id='record-org';orgSelect.setAttribute('aria-label','Organismo');orgSelect.append(new Option('Todos los organismos',''));[...new Set(records.map(x=>canonicalOrg(x.organization)).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')).forEach(x=>orgSelect.append(new Option(x,x)));const orgLabel=document.createElement('label');orgLabel.textContent='Organismo';orgLabel.append(orgSelect);$('record-type').closest('label').after(orgLabel);orgSelect.onchange=()=>{radarPage=1;renderRecords();updateURL()};renderRecords();renderSources();renderSourceCatalog();renderReports(reports);renderWeekly(weekly);renderStatistics();populateRegions();renderPurchases();renderAgenda();renderExecutive();renderHomeCoverage();if(location.hash.startsWith('#doc=')){const initial=location.hash;history.replaceState(null,'',location.pathname+location.search);route();history.replaceState(null,'',location.pathname+location.search+initial);}route();window.addEventListener('hashchange',route);
     $('search').addEventListener('input',()=>{radarPage=1;if(location.hash!=='#buscar' && $('search').value.trim())location.hash='buscar';renderGlobalSearch();renderRecords();renderAgenda();renderPurchases();renderSearchMeta();updateURL();});
     $('category').addEventListener('change',e=>{radarPage=1;selectedCategory=e.target.value;updateTopics();renderRecords();updateURL();});
     $('industry').addEventListener('change',e=>{radarPage=1;selectedIndustry=e.target.value;renderRecords();renderPurchases();updateURL();});
@@ -686,7 +697,7 @@
     $('source-catalog-search').addEventListener('input',renderSourceCatalog);$('source-catalog-class').addEventListener('change',renderSourceCatalog);
     const params=new URLSearchParams(location.search);
     if(params.get('scope')==='media'){radarScope='media';mediaSelect.hidden=false;mediaFilter=['general','special','guild'].includes(params.get('group'))?params.get('group'):'';mediaSelect.value=mediaFilter;$('radar-official').setAttribute('aria-pressed','false');$('radar-media').setAttribute('aria-pressed','true');}
-    if(params.has('q'))$('search').value=params.get('q');for(const [k,id] of [['org','record-org'],['from','date-from'],['to','date-to'],['type','record-type']])if(params.has(k)&&$(id))$(id).value=params.get(k);
+    if(params.has('q'))$('search').value=params.get('q');for(const [k,id] of [['org','record-org'],['from','date-from'],['to','date-to'],['type','record-type']])if(params.has(k)&&$(id))$(id).value=k==='org'?canonicalOrg(params.get(k)):params.get(k);
     if(params.has('category')){$('category').value=params.get('category');selectedCategory=params.get('category');updateTopics();}
     if(params.has('industry')){$('industry').value=params.get('industry');selectedIndustry=params.get('industry');}
     renderRecords();renderAgenda();renderPurchases();renderSearchMeta();renderGlobalSearch();

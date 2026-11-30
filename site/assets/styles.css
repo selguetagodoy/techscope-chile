@@ -665,3 +665,19 @@ body[data-default-view]:not([data-default-view="resumen"]) #optional-coverage{di
 .ts-page-search input{width:100%;min-width:0;font-size:16px}
 .ts-page-search:focus-within{outline:2px solid var(--teal);outline-offset:2px}
 @media(max-width:650px){.ts-page-search{margin:12px 0 18px;min-height:46px}}
+
+/* UX: show freshness once in the header, retain audit details under sources. */
+.hero .executive-metric:nth-child(n+3){display:none}
+.ts-mobile-nav-toggle{display:none}
+.search-reference-note{margin-top:5px;font-size:12px;color:var(--muted)}
+.search-reference-note summary{cursor:pointer}
+.search-reference-note p{margin:6px 0 6px 12px}
+@media(max-width:650px){
+ .ts-mobile-nav-toggle:not([hidden]){display:flex;align-items:center;justify-content:space-between;width:calc(100% - 28px);margin:0 auto 7px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;color:var(--navy);background:var(--surface);font:600 13px/1.25 var(--font-sans);cursor:pointer}
+ .ts-mobile-nav-toggle::after{content:'+';font-size:17px}
+ .ts-mobile-nav-toggle[aria-expanded=true]::after{content:'−'}
+ .site-header .unified-nav.ts-mobile-nav-collapsed{display:none!important}
+}
+[data-theme=dark] .ts-mobile-nav-toggle{background:#1A2938;color:#E6EEF7;border-color:#3B5066}
+
+.search-result-item{padding:3px 0}.search-result-item>p{margin:0}.search-reference-note{margin-bottom:6px}
