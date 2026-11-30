@@ -308,6 +308,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-chocale:https://chocale.cl/?p=327888",
+    "title": "Susana Jiménez, presidenta de la CPC: \"Es el sector privado el llamado a redinamizar la economía\"",
+    "url": "https://chocale.cl/2026/11/susana-jimenez-presidenta-de-la-cpc-es-el-sector-privado-el-llamado-a-redinamizar-la-economia/",
+    "content_hash": "448ab001e37e094926f39e1b8312d0a82935e68581010875cdf67ccaf16fff75",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "anci-normativa:https://www.leychile.cl/Navegar?idNorma=1059778",
     "title": "Decreto Supremo N°14, de 2014: Modifica decreto n°181, de 2002, que aprueba reglamento de la ley 19.799 sobre documentos electrónicos, firma electrónica y la certificación de dicha firma, y deroga los decretos que indica.",
     "url": "https://www.leychile.cl/Navegar?idNorma=1059778",
@@ -2464,13 +2471,6 @@
     "reason": "out_of_scope"
   },
   {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
-    "title": "Nuevo proyecto para levantar un data center, ahora en la zona de Puchuncaví",
-    "url": "http://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
-    "content_hash": "9967f8b056b5cb2ef16e268fdcbb010955c4e936a2a31d04f3fd0351701539a5",
-    "reason": "editorial_review_required"
-  },
-  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=278761",
     "title": "Google Chrome y la extensión de Adobe Acrobat estarían acelerando el desgaste de tu SSD",
     "url": "https://pisapapeles.net/google-chrome-y-la-extension-de-adobe-acrobat-estarian-acelerando-el-desgaste-de-tu-ssd/",
@@ -2523,7 +2523,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "78b7fabfea40c8219fabb20a689f721cacab0107c3fc44434763eac12a6bf433",
+    "content_hash": "4f16525f69ecaa986badac04cdff142ef0719a3c1d57f53e52c8abcb7edbadc3",
     "reason": "editorial_review_required"
   },
   {
@@ -3111,7 +3111,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "661d036127d859bb5c4d7df829f944095f7d3b176071df707fb5c36e390463f8",
+    "content_hash": "4ce6df1452d318f260cd905939c94e280d8b4d1855898fe6e1da5c8ef9ed5733",
     "reason": "editorial_review_required"
   },
   {

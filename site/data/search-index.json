@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T09:18:12Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "http://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "detail_url": "registro/f504eb13b12b3534886c38f1/"
+    },
+    {
       "id": "camara-agenda:html:2026-49:2026-12-03:futuro ciencias tecnologia conocimiento e innovacion:10:00",
       "title": "Discusión y votación del proyecto sobre imitaciones digitales realistas generadas por IA (Boletín 17.795-19)",
       "summary": "La Comisión celebrará sesión especial el jueves 3 de diciembre, a partir de las 10:00 horas, para la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas generadas mediante inteligencia artificial (Boletín N°17795-19).",
@@ -1388,20 +1404,20 @@
       "detail_url": "registro/a560b9dd3e96ea2c455bab63/"
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
-      "title": "Nuevo proyecto para levantar un data center, ahora en la zona de Puchuncaví",
-      "summary": "",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-11-27T22:16:51Z",
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
+      "organization": "Diario Financiero",
+      "published_at": "2026-11-27T22:15:36Z",
       "document_date": null,
-      "source_id": "press-general-df",
+      "source_id": "press-general-df-index",
       "record_type": "noticia",
       "bulletin": null,
       "tags": [
         "data center"
       ],
-      "url": "http://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
-      "detail_url": "registro/f504eb13b12b3534886c38f1/"
+      "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "detail_url": "registro/b786c623803eabc9d212ef3d/"
     },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=278771",

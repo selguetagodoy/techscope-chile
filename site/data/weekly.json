@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T08:04:48Z",
-  "period_start": "2026-11-23T08:04:48Z",
-  "period_end": "2026-11-30T08:04:48Z",
+  "generated_at": "2026-11-30T09:47:33Z",
+  "period_start": "2026-11-23T09:47:33Z",
+  "period_end": "2026-11-30T09:47:33Z",
   "coverage": "parcial",
-  "item_count": 20,
+  "item_count": 21,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,6 +55,18 @@
       "regulatory_item": null
     },
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
+      "title": "Grupo argentino presenta proyecto para levantar un data center en la zona de Puchuncaví en la Región de Valparaíso",
+      "summary": "En medio del boom de los data centers a nivel mundial, se sumó una nueva iniciativa en Chile.",
+      "url": "http://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T09:18:12Z",
+      "last_change_at": "2026-11-30T09:44:19Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "press-general-cnn:https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
       "title": "FNE presenta requerimiento contra Apple por abuso de posición dominante y pide multa de más de US$ 80 millones",
       "summary": "Es la segunda multa individual más alta que la Fiscalía Nacional Económica ha solicitado ante el TDLC por abuso de posición dominante.",
@@ -89,18 +101,6 @@
       "editorial_status": "source_validated",
       "record_type": "noticia",
       "regulatory_item": null
-    },
-    {
-      "id": "regulatory-Ley 21.855",
-      "title": "Ley 21.855 · Modificación de la Ley 21.719",
-      "summary": "Posterga la vigencia al 15 de octubre de 2027; amplía el Consejo Directivo a cinco integrantes.",
-      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
-      "organization": "Congreso Nacional / Presidencia",
-      "published_at": "2026-11-23",
-      "last_change_at": null,
-      "editorial_status": null,
-      "record_type": "norma",
-      "regulatory_item": true
     }
   ]
 }
