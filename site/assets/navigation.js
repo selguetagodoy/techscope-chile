@@ -8,7 +8,7 @@ const safe=s=>{if(!s)return '#';try{let u=new URL(s,root);return ['https:','http
 const day=v=>{if(!v)return '';if(/^\d{4}-\d\d-\d\d$/.test(v))return v;const d=new Date(v);return isNaN(d)?'':new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(d)};
 const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date()), dateLabel=v=>{if(!v)return 'Sin fecha confirmada';const raw=String(v);const monthOnly=/^(\d{4})-(\d{2})$/.exec(raw);const iso=monthOnly?raw:day(v);if(!iso)return 'Sin fecha confirmada';const parts=iso.split('-');const date=monthOnly?new Date(monthOnly[1]+'-'+monthOnly[2]+'-15T12:00:00Z'):new Date(iso+'T12:00:00Z');const label=new Intl.DateTimeFormat('es-CL',{day:monthOnly?undefined:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(date).replace(/\./g,'');if(/[T ]\d{2}:\d{2}/.test(raw)){const stamp=new Date(raw);if(!Number.isNaN(stamp.getTime()))return label+', '+new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(stamp)+' h de Chile'}return label};
 const fmt=new Intl.NumberFormat('es-CL');
-const read=async p=>{let r=await fetch(url(p),{cache:'no-store'});if(!r.ok)throw Error(p+' '+r.status);return r.json()};
+const read=async p=>{const target=new URL(url(p));const fresh=new URL(location.href).searchParams.get('actualizar');if(fresh)target.searchParams.set('actualizar',fresh);let r=await fetch(target.href,{cache:'no-store'});if(!r.ok)throw Error(p+' '+r.status);return r.json()};
 const cache={};function load(p){return cache[p]??=((window.TechScopeReadJSON?window.TechScopeReadJSON(p):read(p)).catch(err=>{delete cache[p];throw err}))}
 const list=x=>Array.isArray(x)?x:x?.items||[];
 const id=x=>String(x.id||x.bulletin||x.instrument_number||x.url||x.title), org=x=>x.organization||x.authority||x.source||'Fuente no identificada';
@@ -245,20 +245,20 @@ function enrichHomepage(){
  const make=(id,title,desc,path,label)=>{const section=document.createElement('section');section.id=id;section.className='home-intel-section';section.innerHTML='<div class="section-heading"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div><a href="'+url(path)+'">'+e(label)+'</a></div><div class="home-intel-body"><p class="data-note" role="status">Consultando datos disponibles...</p></div>';return section;};
  const render=(section,fn)=>{const body=section.querySelector('.home-intel-body');Promise.resolve().then(fn).then(html=>{body.innerHTML=html;}).catch(()=>{body.innerHTML='<p class="data-note">No se pudo cargar este resumen. Consulta el enlace del módulo para acceder a su contenido.</p>';});};
  const lazy=(section,fn)=>{if(!('IntersectionObserver' in window)){render(section,fn);return}const io=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting)){io.disconnect();render(section,fn)}},{rootMargin:'450px'});io.observe(section);};
- const getPage=async path=>{const res=await fetch(url(path));if(!res.ok)throw Error('HTTP '+res.status);return new DOMParser().parseFromString(await res.text(),'text/html')};
+ const getPage=async path=>{const res=await fetch(url(path),{cache:'no-store'});if(!res.ok)throw Error('HTTP '+res.status);return new DOMParser().parseFromString(await res.text(),'text/html')};
  const clean=t=>String(t||'').replace(/^\d{2}\/\d{2}\/\d{4}\s+/,'').replace(/\s+(?:El|En los autos) (?:\d{1,2} de [a-záéíóú]+ de \d{4}|Rol\b).*$/i,'').trim();
  const line=(title,meta,href)=>'<article class="home-intel-line"><p>'+e(meta)+'</p><h3><a href="'+e(safe(href))+'">'+e(clean(title))+'</a></h3></article>';
- const metric=(v,label,note)=>'<div class="home-intel-metric"><strong>'+e(v)+'</strong><span>'+e(label)+'</span><small>'+e(note||'')+'</small></div>';
- const status=document.createElement('div');status.className='home-intel-overview';status.setAttribute('aria-label','Cobertura y datos disponibles');hero?.after(status);
- Promise.allSettled([load('data/source_status.json'),load('data/events.json'),load('data/regulatory-calendar.json'),load('data/data-centers-seia.json')]).then(res=>{
-  const val=i=>res[i].status==='fulfilled'?res[i].value:null;
-  const sources=val(0),events=val(1),cal=val(2),dc=val(3),parts=[];
-  if(sources){const rows=sources.sources||[];parts.push(metric(num(rows.length),'Fuentes configuradas',num(rows.filter(x=>x.status==='active').length)+' con estado activo'));}
-  if(events&&cal){const upcoming=[...events.items||[],...cal.items||[]].filter(x=>(x.event_date||x.date||'').slice(0,10)>=today&&!/cancelad|suspendid|vencid/i.test(x.status||'')&&x.agenda_active!==false);const count=new Set(upcoming.map(x=>(x.event_date||x.date)+'|'+x.title)).size;parts.push(metric(num(count),'Hitos futuros registrados','Agenda y plazos')); }
-  if(dc)parts.push(metric(num(dc.items?.length||0),'Expedientes ambientales','No equivale a instalaciones operativas'));
-  if(sources?.generated_at)parts.push(metric(dateLabel(sources.generated_at),'Último corte de fuentes',new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(sources.generated_at))+' h Chile'));
-  status.innerHTML=parts.join('');
- });
+ // A compact update control replaces technical coverage counters on the landing page.
+ const update=document.createElement('div');update.className='home-refresh-bar';
+ const details=document.createElement('div');details.className='home-refresh-info';
+ const stamp=document.createElement('span');stamp.className='home-refresh-date';stamp.setAttribute('role','status');stamp.textContent='Consultando fecha del último corte...';
+ const help=document.createElement('small');help.textContent='Actualiza la página para consultar los datos publicados más recientes.';
+ details.append(stamp,help);
+ const refresh=document.createElement('button');refresh.type='button';refresh.className='home-refresh-button quiet-button';
+ refresh.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M6 8a7 7 0 0 1 12-2l2 3M4 15l2 3a7 7 0 0 0 12-2"/></svg><span>Actualizar datos</span>';
+ refresh.onclick=()=>{refresh.disabled=true;refresh.querySelector('span').textContent='Actualizando...';const next=new URL(location.href);next.searchParams.set('actualizar',String(Date.now()));location.replace(next.href);};
+ update.append(details,refresh);hero?.after(update);
+ load('data/source_status.json').then(data=>{stamp.textContent=data.generated_at?'Último corte: '+dateLabel(data.generated_at):'Fecha del corte no disponible';}).catch(()=>{stamp.textContent='Fecha del corte no disponible';});
  const sectors=[['ciberseguridad','Ciberseguridad','#315CA8'],['ia-datos','IA y datos personales','#7956AC'],['economia-digital','Economía digital','#278267'],['telecomunicaciones','Telecomunicaciones','#087F80'],['data-centers','Data Centers','#416480'],['inteligencia-empresarial','Inteligencia empresarial','#89602C']];
  const sector=make('home-sector-monitor','Actualidad por observatorio','Últimos documentos disponibles en cada área, con fecha y fuente.','radar/','Explorar archivo');
  const explore=editorial.querySelector('.premium-explore');if(explore)explore.after(sector);else editorial.append(sector);
@@ -294,9 +294,6 @@ function enrichHomepage(){
  const procurement=make('home-public-procurement','Compras públicas tecnológicas','Procesos con plazo posterior al momento de consulta y activos en el último corte; confirmar estado en Mercado Público.','licitaciones/','Ver licitaciones');
  editorial.append(procurement);
  lazy(procurement,async()=>{const j=await load('data/purchases.json'),rows=(j.items||[]).filter(x=>x.active_at_last_cut===true&&Date.parse(x.closing_at)>Date.now()).sort((a,b)=>Date.parse(a.closing_at)-Date.parse(b.closing_at));return '<div class="home-intel-pair">'+(rows.slice(0,6).map(x=>line(x.title,(x.procurement_code||'')+' · '+(x.organization||'')+' · Cierre '+dateLabel(x.closing_at),x.url)).join('')||'<p>Sin procesos con cierre futuro identificados en el último corte.</p>')+'</div>';});
- const reports=make('home-reports-library','Últimos reportes y biblioteca','Cortes diarios, semanales y mensuales.','reportes/','Centro de reportes');
- editorial.append(reports);
- lazy(reports,async()=>{const doc=await getPage('reportes/'),cards=[...doc.querySelectorAll('.report-lead-grid .report-edition')];const html=cards.map(c=>'<article class="home-intel-sector"><p class="home-intel-note">'+e(c.querySelector('.report-edition-meta')?.textContent.trim()||'')+'</p><h3>'+e(c.querySelector('h3')?.textContent||'Reporte')+'</h3><p>'+e(c.querySelector('p')?.textContent||'')+'</p><div class="report-links">'+[...c.querySelectorAll('.report-links a')].map(a=>'<a class="report-format" href="'+e(safe(a.getAttribute('href')))+'">'+e(a.textContent)+'</a>').join('')+'</div></article>').join('');return '<div class="home-intel-stat-grid">'+html+'</div><p class="ts-home-links"><a href="'+url('biblioteca/')+'">Biblioteca normativa</a><a href="'+url('feed.xml')+'">RSS de reportes</a></p>';});
  // Keep the interactive archive accessible without downloading all records on the initial view.
  const panel=document.querySelector('#panel-ejecutivo');if(panel)sector.after(panel);
 }
