@@ -5,7 +5,7 @@ class DocumentPageTest(unittest.TestCase):
     def test_metadata_and_source(self):
         r={"title":"Ley de prueba <texto>","organization":"Organismo","record_type":"norma","url":"https://example.org/doc","first_seen_at":"2026-11-29T10:00:00Z","editorial_status":"source_validated","attachments":[{"title":"Archivo","url":"https://example.org/a"},{"title":"Duplicado","url":"https://example.org/a"}],"bulletin":"12345-06"}
         html=render_record(r,"abcd","https://example.org/")
-        for text in ("Ley de prueba &lt;texto&gt;","Sin fecha confirmada","2026-11-29","12345-06","Documento detectado automáticamente","https://example.org/registro/abcd/","unified-nav"):
+        for text in ("Ley de prueba &lt;texto&gt;","Sin fecha confirmada","29 nov 2026","12345-06","Fuente validada automáticamente","https://example.org/registro/abcd/","unified-nav"):
             self.assertIn(text,html)
         self.assertEqual(html.count('href="https://example.org/a"'),1)
         self.assertNotIn("Duplicado",html)

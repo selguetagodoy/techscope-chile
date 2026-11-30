@@ -26,7 +26,7 @@ def render_record(r,key,base,overrides=None):
     media=source.startswith(("press-","guild-")) or source=="pisapapeles-rss"
     scope="Prensa y mercado" if media else "Registro institucional"
     state=r.get("editorial_status")
-    status={"reviewed":"Revisión editorial completada","source_validated":"Fuente validada automáticamente","pending_review":"Pendiente de revisión editorial"}.get(state,"Estado de revisión no informado")
+    status={"reviewed":"Revisión editorial completada","source_validated":"Fuente validada automáticamente","pending_review":"Pendiente de revisión editorial","attributed_media":"Información atribuida a su medio; no equivale a verificación del hecho"}.get(state,"Estado de revisión no informado")
     pub=readable_date(r.get("published_at")) if r.get("published_at") else ""
     seen=readable_date(r.get("first_seen_at")) if r.get("first_seen_at") else ""
     dates=row("Publicación",pub or "Sin fecha confirmada")+row("Primera detección",seen)+row("Última detección",readable_date(r.get("last_seen_at")) if r.get("last_seen_at") else "")

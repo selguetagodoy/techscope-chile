@@ -18,8 +18,9 @@ def bulletin_card(r):
 
 def signal_card(r):
     from .static_pages import readable_date
-    stamp="Publicado: "+readable_date(r["published_date"])
-    return f'<article class="weekly-card"><p class="weekly-meta">{e(r["sector"])} · {e(stamp)}</p><h3>{e(r["title"])}</h3><p><strong>{e(r["speaker"])}</strong> · {e(r["publisher"])}</p><blockquote>{e(r["quote"])}</blockquote><a href="{e(r["url"])}" target="_blank" rel="noopener noreferrer">Publicación original ↗</a></article>'
+    stamp=("Publicado: "+readable_date(r["published_date"])) if r.get("published_date") else ("Localizado: "+str(r.get("observed_on") or "sin fecha"))
+    quote=("<blockquote>"+e(r["quote"])+"</blockquote>") if r.get("quote") else ("<p>"+e(r.get("summary"))+"</p>" if r.get("summary") else "")
+    return f'<article class="weekly-card"><p class="weekly-meta">{e(r["sector"])} · {e(stamp)}</p><h3>{e(r["title"])}</h3><p><strong>{e(r["speaker"])}</strong> · {e(r["publisher"])}</p>{quote}<a href="{e(r["url"])}" target="_blank" rel="noopener noreferrer">Publicación original ↗</a></article>'
 
 def page(title,description,body,route):
     image="radar.png"
