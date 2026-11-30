@@ -65,6 +65,46 @@ def card(r, overrides=None):
     summary = f'<p>{e(str(r.get("summary") or "")[:240])}</p>' if r.get("summary") else ""
     return f'<article class="weekly-card"><div class="weekly-meta">{e(date_label(r))} · {e(r.get("organization"))}</div><a href="{e(href)}"{external}>{e(label)}</a>{official}{summary}{badge}</article>'
 
+def report_cards(rows):
+    """Render a useful first view even before client-side report hydration."""
+    rows = sorted(rows or [], key=lambda row: str(row.get("generated_at") or ""), reverse=True)
+    selected = []
+    for kind in ("daily", "weekly", "monthly"):
+        row = next((item for item in rows if item.get("kind") == kind), None)
+        if row:
+            selected.append(row)
+    if not selected:
+        return '<p class="empty-state">No hay novedades verificadas en este corte. El RSS incluye únicamente cortes diarios con novedades confirmadas.</p>'
+    labels = {"daily": "Diario", "weekly": "Semanal", "monthly": "Mensual"}
+    cards = []
+    for row in selected:
+        kind = row.get("kind")
+        try:
+            count = int(row.get("item_count") or 0)
+        except (TypeError, ValueError):
+            count = 0
+        partial = "parcial" in str(row.get("coverage") or "").casefold()
+        coverage = "Cobertura parcial" if partial else "Cobertura reportada"
+        if kind == "daily" and count == 0:
+            summary = "Sin novedades verificadas en la ventana de 24 horas. " + coverage + "."
+        else:
+            noun = "novedad" if count == 1 else "novedades"
+            summary = f"{count} {noun} verificadas · {coverage.lower()}."
+        formats = (("pdf_url", "PDF"), ("html_url", "HTML"), ("csv_url", "CSV"),
+                   ("text_url", "Texto"), ("markdown_url", "Markdown"))
+        links = "".join(
+            f'<a class="report-format{" primary" if key == "pdf_url" else ""}" href="{e(row.get(key))}">{label}</a>'
+            for key, label in formats if row.get(key)
+        )
+        cards.append(
+            '<article class="report-card report-edition report-featured">'
+            f'<div class="report-edition-meta"><span>{e(labels.get(kind, "Reporte"))}</span>'
+            f'<time>{e(readable_date(row.get("generated_at")))}</time></div>'
+            f'<h3>{e(row.get("title") or "Reporte regulatorio")}</h3>'
+            f'<p>{e(summary)}</p><div class="report-links">{links}</div></article>'
+        )
+    return '<section class="report-lead"><h2>Últimos reportes publicados</h2><div class="report-lead-grid">' + "".join(cards) + '</div></section>'
+
 def replace_block(text,id,content):
     pattern=rf'(<div id="{id}"[^>]*>).*?(</div>\s*<!-- static:{id} -->)'
     if re.search(pattern,text,re.S): return re.sub(pattern,lambda m:m[1]+content+m[2],text,count=1,flags=re.S)
@@ -227,6 +267,11 @@ def build_pages(records, weekly, status, stats):
         route_titles={"radar":"Radar regulatorio y novedades | TechScope Chile","datos":"Inclusión y desconexión digital en Chile | TechScope Chile","licitaciones":"Compras públicas y licitaciones | TechScope Chile","reportes":"Reportes de inteligencia regulatoria | TechScope Chile","fuentes":"Fuentes y cobertura | TechScope Chile","buscar":"Buscar en TechScope Chile"}
         page=re.sub(r"<title>.*?</title>",f"<title>{route_titles.get(view, 'TechScope Chile')}</title>",page,count=1,flags=re.S)
         page=prune_view_sections(page,view)
+        if view == "reportes":
+            reports = read_json(SITE / "reportes/index.json", [])
+            markup = report_cards(reports)
+            empty_report_list = '<div id="report-list" class="report-list"><p class="empty-state">Aún no hay reportes generados.</p></div>'
+            page = page.replace(empty_report_list, '<div id="report-list" class="report-list">' + markup + '</div>', 1)
         atomic_text(SITE/path/"index.html",page)
 
 
