@@ -1,7 +1,7 @@
 """Discover public editorial links and validate publication dates from public metadata only."""
 from datetime import timedelta
 from urllib.parse import urljoin,urlsplit
-import re
+import re,json
 from lxml import html
 from .common import get_url,make_record,FetchError,parse_date
 from ..editorial import normalized,publication_time
@@ -18,6 +18,22 @@ def metadata(body,source,url,now):
     meta={str(x.get("property") or x.get("name") or "").lower():x.get("content") for x in d.xpath("//meta[@content]")}
     date=next((meta.get(k.lower()) for k in source["publication_fields"] if meta.get(k.lower())),None)
     title=(meta.get("og:title") or "").strip()
+    if source.get("official_heading"):
+        heads=d.xpath("//h1")
+        title=" ".join(heads[0].text_content().split()) if len(heads)==1 else ""
+        from .official_dated import MONTHS
+        nodes=d.xpath("//*[contains(concat(' ',normalize-space(@class),' '),' date ')]")
+        if len(nodes)==1:
+            m=re.match(r"([a-z]+) ([0-9]{1,2}), (20[0-9]{2})",normalized(nodes[0].text_content()))
+            if m and m[1] in MONTHS:date=f"{m[3]}-{MONTHS[m[1]]:02d}-{int(m[2]):02d}"
+    if not date and source.get("jsonld_date"):
+        for script in d.xpath("//script[@type='application/ld+json']"):
+            try:payload=json.loads(script.text or "")
+            except (ValueError,TypeError):continue
+            for item in payload.get("@graph",[payload]) if isinstance(payload,dict) else []:
+                if isinstance(item,dict) and item.get("@type") in ("NewsArticle","Article") and item.get("datePublished"):
+                    date=item["datePublished"];break
+            if date:break
     for suffix in source.get("title_suffixes",[]):
         if title.endswith(suffix):title=title[:-len(suffix)].strip()
     published=parse_date(date)
@@ -28,7 +44,7 @@ def metadata(body,source,url,now):
         candidate=urljoin(url,canonical[0])
         if not same_host(candidate,source["host"]) or not re.search(source["link_pattern"],urlsplit(candidate).path):return None
         url=candidate
-    summary=(meta.get("og:description") or meta.get("description") or "").strip()[:180]
+    summary="" if source.get("official_heading") else (meta.get("og:description") or meta.get("description") or "").strip()[:180]
     if not any(normalized(t) in normalized(title+" "+summary) for t in source["terms"]):return None
     return make_record(source=source,external_id=url,title=title,url=url,published_at=published,summary=summary,organization=source["organization"],record_type="noticia",extra={"date_basis":"Metadato de publicacion declarado por el medio","retrieved_from":source["url"]})
 

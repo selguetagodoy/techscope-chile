@@ -95,7 +95,7 @@ const intro=main.querySelector('.sector-intro');if(!intro)return;
 const route=location.pathname.split('/').filter(Boolean).at(-1);
 const labels={'ciberseguridad':'Seguridad digital','ia-datos':'Inteligencia artificial y privacidad','economia-digital':'Mercados y plataformas','telecomunicaciones':'Conectividad y espectro','data-centers':'Infraestructura y ambiente','homologaciones':'Equipos y certificaciones'};
 if(labels[route])intro.querySelector('.eyebrow').textContent=labels[route];
-const headings=[...main.querySelectorAll(':scope > h2')];const nav=document.createElement('nav');nav.className='sector-jump';nav.setAttribute('aria-label','Contenido del observatorio');
+const headings=[...main.querySelectorAll(':scope > h2, :scope > .sector-latest > h2')];const nav=document.createElement('nav');nav.className='sector-jump';nav.setAttribute('aria-label','Contenido del observatorio');
 headings.forEach((h,i)=>{h.id=h.id||'sector-seccion-'+(i+1);const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;nav.append(a)});
 intro.after(nav);
  if(route==='data-centers'){const register=headings.find(h=>h.textContent.includes('Registro de expedientes'));if(register)dataCenterMap(main,register,nav);}
