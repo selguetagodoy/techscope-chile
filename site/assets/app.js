@@ -123,10 +123,11 @@
   function ensurePurchases(){
     if(!purchaseRequest)purchaseRequest=getJSON('data/purchases.json',null).then(data=>{
       if(!data){purchaseRequest=null;$('purchases-meta').textContent='No fue posible consultar las compras públicas.';return false}
-      purchases=data.items||[];purchasesReady=true;const select=$('purchase-status'),previous=select.value;
-      select.replaceChildren(new Option('Todos los estados',''));
-      for(const v of [...new Set(purchases.map(x=>x.status).filter(Boolean))].sort())select.append(new Option(v,v));
-      select.value=previous;renderPurchases();if(searchTerm())renderGlobalSearch();return true;
+      purchases=data.items||[];purchasesReady=true;const select=$('purchase-status');
+      if(select){const previous=select.value;select.replaceChildren(new Option('Todos los estados',''));
+        for(const v of [...new Set(purchases.map(x=>x.status).filter(Boolean))].sort())select.append(new Option(v,v));
+        select.value=previous;}
+      renderPurchases();if(searchTerm())renderGlobalSearch();return true;
     });return purchaseRequest;
   }
   function ensureCatalog(){
