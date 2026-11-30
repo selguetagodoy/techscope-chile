@@ -11,6 +11,8 @@
     return new Intl.DateTimeFormat('es-CL', { timeZone:'America/Santiago', day:'2-digit', month:'short', year:'numeric' }).format(d);
   };
   const fmtNum = (v, digits=0) => v == null || Number.isNaN(Number(v)) ? '—' : new Intl.NumberFormat('es-CL', { maximumFractionDigits:digits }).format(Number(v));
+  const fmtValue = (v, unit, digits=1) => v == null || Number.isNaN(Number(v)) ? '—' : new Intl.NumberFormat('es-CL', /%/.test(String(unit||'')) ? {minimumFractionDigits:1,maximumFractionDigits:1} : {maximumFractionDigits:digits}).format(Number(v));
+  const fmtPercent = v => fmtValue(v,'%')+'%';
   const csvCell = (value) => { const text=String(value??'');const safe=/^[=+\-@]/.test(text.trimStart())?`'${text}`:text;return `"${safe.replaceAll('"','""')}"`; };
   const labelType = (v) => ({ norma:'Norma', dictamen:'Dictamen de Contraloría', proyecto:'Proyecto legislativo', noticia:'Noticia / comunicado', evento:'Agenda', consulta:'Consulta pública', estadistica:'Estadística', licitacion:'Licitación' }[v] || 'Documento');
   let records = [], sources = [], sourceCatalog = [], taxonomy = { categories:[], industry_presets:[] }, status = {};
@@ -434,7 +436,7 @@
     const current = indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
     $('statistics-meta').textContent=`${indicators.length} series · datos con período y fuente identificados`;
     const blocks=[['Chile · SUBTEL',indicators.filter(item=>seriesGroup(item)==='Chile · SUBTEL')],['Comparación internacional · UIT / Banco Mundial',indicators.filter(item=>seriesGroup(item).startsWith('Comparación internacional'))],['Otras fuentes',indicators.filter(item=>seriesGroup(item).startsWith('Chile ·')&&seriesGroup(item)!=='Chile · SUBTEL')]];
-    const card=item=>{const latest=latestIndicator(item),change=yearChange(item);return '<article class="metric-card"><span>'+esc(item.title)+'</span><strong>'+fmtNum(latest?.value,1)+'</strong><small>'+esc(item.unit||'unidad no declarada')+' · '+esc(latest?.period||'sin período')+(change==null?'':' · '+(change>=0?'+':'')+fmtNum(change,1)+'% a 12 meses')+'</small></article>'};
+    const card=item=>{const latest=latestIndicator(item),change=yearChange(item);return '<article class="metric-card"><span>'+esc(item.title)+'</span><strong>'+fmtValue(latest?.value,item.unit,1)+'</strong><small>'+esc(item.unit||'unidad no declarada')+' · '+esc(latest?.period||'sin período')+(change==null?'':' · '+(change>=0?'+':'')+fmtPercent(change)+' a 12 meses')+'</small></article>'};
     $('key-metrics').innerHTML=blocks.filter(([,rows])=>rows.length).map(([label,rows])=>'<section class="stats-source-group"><h3>'+esc(label)+'</h3><div class="metric-rail">'+rows.slice(0,3).map(card).join('')+'</div></section>').join('');
     select.onchange=()=>drawChart(select.value);
     $('download-series').onclick=()=>downloadSelectedSeries(select.value);
@@ -478,7 +480,7 @@
     let min=Math.min(...points.map(x=>Number(x.value))),max=Math.max(...points.map(x=>Number(x.value)));
     if(min===max){const pad=Math.max(1,Math.abs(min)*0.05);min-=pad;max+=pad;}
     const pos=(i,v)=>[L+(W-L-R)*(points.length===1?.5:i/(points.length-1)),H-B-(H-B-T)*(v-min)/(max-min)];
-    for(let j=0;j<=4;j++){const value=min+(max-min)*j/4,y=pos(0,value)[1];svg.append(node('line',{x1:L,x2:W-R,y1:y,y2:y,stroke:'#CBD5E1','stroke-dasharray':'3 4'}),txt(L-8,y+4,fmtNum(value,2),11,'end'));}
+    for(let j=0;j<=4;j++){const value=min+(max-min)*j/4,y=pos(0,value)[1];svg.append(node('line',{x1:L,x2:W-R,y1:y,y2:y,stroke:'#CBD5E1','stroke-dasharray':'3 4'}),txt(L-8,y+4,fmtValue(value,item.unit,2),11,'end'));}
     svg.append(txt(L,T-12,item.unit||'Unidad no declarada',11));
     svg.append(node('polyline',{points:points.map((p,i)=>pos(i,Number(p.value)).join(',')).join(' '),fill:'none',stroke:'#0B4C81','stroke-width':2.5,'stroke-linejoin':'round'}));
     if(points.length<=12)points.forEach((p,i)=>{const [cx,cy]=pos(i,Number(p.value));svg.append(node('circle',{cx,cy,r:3.5,fill:'#0B4C81'}));});
@@ -512,14 +514,14 @@
     $('indicator-note').innerHTML=esc(item.source||'Fuente no declarada')+' · '+esc(item.frequency||'frecuencia no declarada')+' · '+esc(periodLabel(begin))+' a '+esc(periodLabel(end))+' · <a href="'+esc(item.source_url||'#')+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>'+(item.snapshot?' · instantánea '+esc(item.as_of||''):'');
     $('download-series').disabled=!points.length;
     const unit=item.unit||'Unidad no informada',last=points.at(-1),first=points[0],change=yearChange(item);
-    const display=value=>value==null?'Sin dato':fmtNum(value,2);
+    const display=value=>fmtValue(value,unit,2);
     let facts=$('series-facts'),table=$('series-observations');
     if(!facts){facts=document.createElement('div');facts.id='series-facts';facts.className='series-facts';facts.setAttribute('aria-live','polite');$('series-summary').after(facts);table=document.createElement('details');table.id='series-observations';table.className='series-observations';frame.after(table);}
     const factRows=[['Último valor',display(last?.value),unit+' · '+periodLabel(last?.period)],['Primer dato',display(first?.value),periodLabel(first?.period)],['Observaciones',String(points.length),item.frequency||'Frecuencia no informada']];
-    if(change!==null)factRows.push(['Variación a 12 meses',(change>=0?'+':'')+fmtNum(change,1)+'%','Comparación con el mismo período del año anterior']);
-    if(points.length>1&&points.length<8){const prev=Number(points.at(-2).value),current=Number(last.value);if(prev!==0)factRows.push(['Variación del último período',(current>=prev?'+':'')+fmtNum(100*(current/prev-1),1)+'%','Comparación con la observación inmediatamente anterior']);}
+    if(change!==null)factRows.push(['Variación a 12 meses',(change>=0?'+':'')+fmtPercent(change),'Comparación con el mismo período del año anterior']);
+    if(points.length>1&&points.length<8){const prev=Number(points.at(-2).value),current=Number(last.value);if(prev!==0)factRows.push(['Variación del último período',(current>=prev?'+':'')+fmtPercent(100*(current/prev-1)),'Comparación con la observación inmediatamente anterior']);}
     facts.innerHTML=factRows.map(([name,value,note])=>'<div><span>'+esc(name)+'</span><strong>'+esc(value)+'</strong><small>'+esc(note)+'</small></div>').join('');
-    const rows=points.slice().reverse().map(point=>{const i=points.indexOf(point),prior=i>0?Number(points[i-1].value):null,value=Number(point.value),variation=prior===null||prior===0?'—':((value>=prior?'+':'')+fmtNum(100*(value/prior-1),1)+'%');return '<tr><th scope="row">'+esc(periodLabel(point.period))+'</th><td class="num">'+esc(display(point.value))+'</td><td class="num">'+esc(variation)+'</td></tr>';}).join('');
+    const rows=points.slice().reverse().map(point=>{const i=points.indexOf(point),prior=i>0?Number(points[i-1].value):null,value=Number(point.value),variation=prior===null||prior===0?'—':((value>=prior?'+':'')+fmtPercent(100*(value/prior-1)));return '<tr><th scope="row">'+esc(periodLabel(point.period))+'</th><td class="num">'+esc(display(point.value))+'</td><td class="num">'+esc(variation)+'</td></tr>';}).join('');
     table.innerHTML='<summary>Consultar valores y cambios por período ('+points.length+')</summary><div class="table-scroll" role="region" aria-label="Observaciones de la serie" tabindex="0"><table class="data-table"><caption>'+esc(item.title)+' · '+esc(unit)+'</caption><thead><tr><th scope="col">Período</th><th scope="col">Valor</th><th scope="col">Cambio</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
     const short=points.length<8;
     $('series-summary').textContent=!points.length?'Sin observaciones disponibles.':short?'Serie corta: se muestra el cambio entre períodos; no se interpreta como tendencia.':item.snapshot?'Instantánea de referencia. No implica una serie continua.':'La variación anual compara períodos equivalentes; los intervalos sin datos no se imputan.';
@@ -540,7 +542,7 @@
     if(chart)chart.destroy();canvas.hidden=false;if(staticChart)staticChart.hidden=true;
     const markers=item.annotations||(item.id==='subtel-5g-connections'?[{year:'2021',label:'Inicio del despliegue 5G'}]:[]);
     const markerPlugin={id:'techscopeMarkers',afterDraw(instance){if(!markers.length)return;const x=instance.scales.x,area=instance.chartArea,ctx=instance.ctx;markers.forEach(marker=>{const index=points.findIndex(point=>String(point.period).startsWith(String(marker.year||marker.period||'')));if(index<0)return;const px=x.getPixelForValue(index);ctx.save();ctx.strokeStyle='#a55f37';ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(px,area.top);ctx.lineTo(px,area.bottom);ctx.stroke();ctx.fillStyle='#8b4b2d';ctx.font='12px Inter,Arial,sans-serif';ctx.fillText(marker.label||'Hito',Math.min(px+5,area.right-150),area.top+14);ctx.restore();});}};
-    chart=new Chart(canvas,{type:'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:'#0b746b',backgroundColor:'rgba(11,116,107,.08)',borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:'#0b746b',pointBorderColor:'#fff',pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#172b3d',bodyColor:'#172b3d',borderColor:'#dbe2e5',borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtNum(context.raw,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#526168',font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit},beginAtZero:false,ticks:{color:'#526168',font:{family:'Inter'}},border:{display:false,dash:[3,4]},grid:{color:'#dbe2e5',tickBorderDash:[3,4]}}}}});
+    chart=new Chart(canvas,{type:'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:'#0b746b',backgroundColor:'rgba(11,116,107,.08)',borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:'#0b746b',pointBorderColor:'#fff',pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:'#fff',titleColor:'#172b3d',bodyColor:'#172b3d',borderColor:'#dbe2e5',borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtValue(context.raw,unit,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:'#526168',font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit},beginAtZero:false,ticks:{color:'#526168',font:{family:'Inter'},callback:value=>fmtValue(value,unit,1)},border:{display:false,dash:[3,4]},grid:{color:'#dbe2e5',tickBorderDash:[3,4]}}}}});
   }
   function downloadSelectedSeries(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;
@@ -557,7 +559,7 @@
   }
   function renderRegions() {
     const rows=(statistics.territories?.regions||[]).slice().sort((a,b)=>String(a.region).localeCompare(String(b.region),'es'));
-    const bar=(v)=>v==null?'—':'<div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,Number(v)))+'%"></span><b>'+fmtNum(v,1)+'%</b></div>';
+    const bar=(v)=>v==null?'—':'<div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,Number(v)))+'%"></span><b>'+fmtPercent(v)+'</b></div>';
     $('region-table').innerHTML=rows.length?rows.map(r=>'<tr><td>'+esc(r.region||'')+'</td><td>'+bar(r.services?.fixed?.percent)+'</td><td>'+bar(r.services?.mobile?.percent)+'</td><td>'+bar(r.services?.satellite?.percent)+'</td></tr>').join(''):'<tr><td colspan="4">Información regional no disponible.</td></tr>';
     $('regional-meta').textContent=`${statistics.territories?.reference_period||'2024'} · INE · hogares que declaran el servicio`;
     if(rows.length){
@@ -569,13 +571,13 @@
   }
   let thresholds=[25,50,75];
   function mapUnit(){return window.TechScopeInclusion?.metric($('map-service').value)?.unit||'%';}
-  function mapValue(v){return v==null?'Sin dato':`${fmtNum(v,1)} ${mapUnit()}`;}
+  function mapValue(v){return v==null?'Sin dato':`${fmtValue(v,mapUnit(),1)} ${mapUnit()}`;}
   function updateLegend(rows){
     const vals=rows.map(r=>r.pct).filter(v=>v!=null&&Number.isFinite(Number(v))).map(Number).sort((a,b)=>a-b);
     const q=p=>{const i=(vals.length-1)*p, lo=Math.floor(i);return vals[lo]+(vals[Math.ceil(i)]-vals[lo])*(i-lo);};
     thresholds=vals.length?[q(.25),q(.5),q(.75)]:[25,50,75];
     const edges=[vals.length?vals[0]:0,...thresholds,vals.length?vals.at(-1):100];
-    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador ('+esc(mapUnit())+')':'Sin datos para el indicador')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtNum(v,1)+'–'+fmtNum(edges[i+1],1)+'</span>').join('')+'<span>Gris: sin dato</span>';
+    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador ('+esc(mapUnit())+')':'Sin datos para el indicador')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtValue(v,mapUnit(),1)+'–'+fmtValue(edges[i+1],mapUnit(),1)+'</span>').join('')+'<span>Gris: sin dato</span>';
   }
   function pctColor(value) {if(value==null)return '#E2E8F0';return value<thresholds[0]?'#DCE7F5':value<thresholds[1]?'#93B4DF':value<thresholds[2]?'#3B6EB5':'#0B2545';}
   function renderMap() {
@@ -623,7 +625,7 @@
     }
     renderTerritoryTable();
   }
-  function showTerritory(data) { const m=window.TechScopeInclusion?.metric($('map-service').value);if(m){$('map-note').textContent=`${data.name}: ${mapValue(data.pct)}${data.yes!=null?' · '+fmtNum(data.yes)+' hogares':''}. ${m.period} · ${m.source}`;window.TechScopeInclusion?.selectCommune(data.code);return;} $('map-note').textContent=`${data.name}: ${fmtNum(data.pct,1)}% de hogares (${fmtNum(data.yes)} de ${fmtNum(data.total)}). Período de referencia ${statistics.territories?.reference_period||'2024'}.`; }
+  function showTerritory(data) { const m=window.TechScopeInclusion?.metric($('map-service').value);if(m){$('map-note').textContent=`${data.name}: ${mapValue(data.pct)}${data.yes!=null?' · '+fmtNum(data.yes)+' hogares':''}. ${m.period} · ${m.source}`;window.TechScopeInclusion?.selectCommune(data.code);return;} $('map-note').textContent=`${data.name}: ${fmtPercent(data.pct)} de hogares (${fmtNum(data.yes)} de ${fmtNum(data.total)}). Período de referencia ${statistics.territories?.reference_period||'2024'}.`; }
   function renderTerritoryTable() {
     const level=$('map-level').value, service=$('map-service').value, regionCode=$('territory-region').value;
     const rows=territoryRows(level,service,regionCode).sort((a,b)=>(b.pct??-1)-(a.pct??-1));

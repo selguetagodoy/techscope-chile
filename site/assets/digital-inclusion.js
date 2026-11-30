@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   let data=null, chart=null, initialized=false;
-  const $=id=>document.getElementById(id), fmt=(n,u)=>n==null?'—':new Intl.NumberFormat('es-CL',{maximumFractionDigits:2}).format(n)+' '+u;
+  const $=id=>document.getElementById(id), fmt=(n,u)=>n==null?'—':new Intl.NumberFormat('es-CL',u==='%'?{minimumFractionDigits:1,maximumFractionDigits:1}:{maximumFractionDigits:2}).format(n)+' '+u;
   const norm=s=>String(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
   const metric=id=>data?.metrics.find(m=>m.id===id);
   const value=(r,m)=>r.values[m.key]??null;
