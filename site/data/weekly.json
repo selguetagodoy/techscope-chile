@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:34:33Z",
-  "period_start": "2026-11-23T02:34:33Z",
-  "period_end": "2026-11-30T02:34:33Z",
+  "generated_at": "2026-11-30T02:46:29Z",
+  "period_start": "2026-11-23T02:46:29Z",
+  "period_end": "2026-11-30T02:46:29Z",
   "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "SEGEGOB",
@@ -23,7 +23,7 @@
       "record_type": "noticia",
       "source_id": "tdlc-news",
       "regulatory_item": null,
-      "editorial_score": 92.79
+      "editorial_score": 92.77
     },
     {
       "id": "diario-oficial:CVE-2909658",
@@ -37,7 +37,7 @@
       "record_type": "norma",
       "source_id": "diario-oficial",
       "regulatory_item": null,
-      "editorial_score": 86.79
+      "editorial_score": 86.77
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
@@ -51,7 +51,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 81.65
+      "editorial_score": 81.64
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/11/27/como-el-proyecto-de-1-millon-de-satelites-de-spacex-amenaza-el-cielo-del-desierto-de-atacama-en-chile.shtml",
@@ -65,7 +65,7 @@
       "record_type": "noticia",
       "source_id": "press-general-biobio",
       "regulatory_item": null,
-      "editorial_score": 80.79
+      "editorial_score": 80.77
     },
     {
       "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -79,7 +79,7 @@
       "record_type": "noticia",
       "source_id": "tdlc-news",
       "regulatory_item": null,
-      "editorial_score": 78.79
+      "editorial_score": 78.77
     },
     {
       "id": "regulatory-Ley 21.855",
@@ -93,7 +93,7 @@
       "record_type": "norma",
       "source_id": "bcn-leychile",
       "regulatory_item": true,
-      "editorial_score": 74.04
+      "editorial_score": 74.02
     },
     {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
@@ -107,7 +107,7 @@
       "record_type": "noticia",
       "source_id": "fne-rss",
       "regulatory_item": null,
-      "editorial_score": 73.56
+      "editorial_score": 73.55
     },
     {
       "id": "economia-noticias:https://www.economia.gob.cl/?p=92844",
@@ -121,7 +121,7 @@
       "record_type": "noticia",
       "source_id": "economia-noticias",
       "regulatory_item": null,
-      "editorial_score": 70.88
+      "editorial_score": 70.87
     }
   ]
 }

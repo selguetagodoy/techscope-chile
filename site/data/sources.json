@@ -602,5 +602,25 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "press-general-latercera",
+    "name": "La Tercera - tecnologia",
+    "url": "https://www.latercera.com/canal/tecnologia/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-general-df-index",
+    "name": "Diario Financiero - indice publico",
+    "url": "https://www.df.cl/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

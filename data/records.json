@@ -1048,6 +1048,32 @@
     "content_hash": "10e82c99fe87836c33b4fcc22fc9bfeed97d24e12db2e47e62c862d21e7f6922"
   },
   {
+    "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
+    "source_id": "press-general-latercera",
+    "external_id": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
+    "record_type": "noticia",
+    "title": "Ciberseguridad: qué son los ataques a la cadena de suministro y qué pueden hacer las empresas para evitarlos",
+    "summary": "El Senior Security Researcher de Kaspersky, Anderson Leite, explica cómo los cibercriminales realizan este tipo de operaciones maliciosas, que además de presentar riesgos para las",
+    "published_at": "2026-11-29T18:03:56Z",
+    "organization": "La Tercera",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad"
+    ],
+    "url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.latercera.com/canal/tecnologia/",
+    "first_seen_at": "2026-11-30T02:46:15Z",
+    "updated_at": "2026-11-30T02:46:15Z",
+    "last_change_at": "2026-11-30T02:46:15Z",
+    "last_seen_at": "2026-11-30T02:46:15Z",
+    "content_hash": "ad8bc941e6fa50fb131898dec72667192913f9ebb386312b92fe8754418d85c0"
+  },
+  {
     "id": "senado-agenda:94a6979d1ed47b85716b9f91",
     "source_id": "senado-agenda",
     "external_id": "94a6979d1ed47b85716b9f91",
@@ -12054,6 +12080,32 @@
     "content_hash": "5161f823ddba1a776497a5a64b9b61111e3cfea7eed7a2296fc9f67addd63b67"
   },
   {
+    "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
+    "source_id": "press-general-df-index",
+    "external_id": "https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
+    "record_type": "noticia",
+    "title": "Arteaga Gorziglia nombra a nueva directora de derecho corporativo y protección de datos",
+    "summary": "",
+    "published_at": "2026-11-27T15:01:16Z",
+    "organization": "Diario Financiero",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "protección de datos"
+    ],
+    "url": "https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.df.cl/",
+    "first_seen_at": "2026-11-30T02:46:28Z",
+    "updated_at": "2026-11-30T02:46:28Z",
+    "last_change_at": "2026-11-30T02:46:28Z",
+    "last_seen_at": "2026-11-30T02:46:28Z",
+    "content_hash": "a9b7c9af5415411132a9519e033dbfc66b6992be1b89788ca7657d0f8bba1411"
+  },
+  {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
     "source_id": "csirt-alerts",
     "external_id": "ACF26-01238",
@@ -12332,6 +12384,32 @@
     "updated_at": "2026-11-30T02:22:08Z",
     "last_change_at": "2026-11-30T02:22:08Z",
     "content_hash": "06b4dc4455b386f185be178aaf1e1bdd67a1db7eef6d3fee9c6491da09aa81dd"
+  },
+  {
+    "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
+    "source_id": "press-general-df-index",
+    "external_id": "https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
+    "record_type": "noticia",
+    "title": "CEPD Abogados formaliza equipo especializado en data centers",
+    "summary": "",
+    "published_at": "2026-11-26T23:09:32Z",
+    "organization": "Diario Financiero",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.df.cl/",
+    "first_seen_at": "2026-11-30T02:46:28Z",
+    "updated_at": "2026-11-30T02:46:28Z",
+    "last_change_at": "2026-11-30T02:46:28Z",
+    "last_seen_at": "2026-11-30T02:46:28Z",
+    "content_hash": "b2a59ad068d678df090073e979fe2430579c37adb529b5e5472152ff67f759bf"
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
@@ -12622,6 +12700,28 @@
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
     "content_hash": "4d84173c7bcc5a21525630c241265b94b833855c2d8711b4ba77def4d21c2b48"
+  },
+  {
+    "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
+    "source_id": "press-general-latercera",
+    "external_id": "https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
+    "record_type": "noticia",
+    "title": "OpenAI: liberan al exingeniero acusado de grabar reuniones en secreto",
+    "summary": "Abdulrahman Alfozan, acusado de ocultar una grabadora en una sala de reuniones ejecutivas de la compañía, saldrá de prisión este miércoles con una fianza de US$ 1 millón. Según la",
+    "published_at": "2026-11-25T12:03:40Z",
+    "organization": "La Tercera",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.latercera.com/canal/tecnologia/",
+    "first_seen_at": "2026-11-30T02:46:15Z",
+    "updated_at": "2026-11-30T02:46:15Z",
+    "last_change_at": "2026-11-30T02:46:15Z",
+    "last_seen_at": "2026-11-30T02:46:15Z",
+    "content_hash": "dda83b2be1879363e26a9b5a921ac261a3f7aec705375dea63eefe6ce20b0d34"
   },
   {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",

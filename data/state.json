@@ -1113,7 +1113,26 @@
     "senado-documentos:18669-06": {},
     "senado-documentos:18704-19": {},
     "senado-documentos:18765-07": {},
-    "senado-documentos:18820-19": {}
+    "senado-documentos:18820-19": {},
+    "press-general-latercera:index": {
+      "etag": "W/\"15a9de-8uvi/UtqP4eYg3j232/Dv+4O48k\"",
+      "last_modified": "Mon, 30 Nov 2026 02:44:55 GMT"
+    },
+    "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/": {
+      "etag": "W/\"758da-eclugvJJzAzbwcHCn+gVvsqaJ8I\"",
+      "last_modified": "Mon, 30 Nov 2026 02:33:00 GMT"
+    },
+    "press-general-latercera:https://www.latercera.com/tendencias/noticia/guia-para-detectar-una-imagen-falsa-hecha-con-inteligencia-artificial/": {
+      "etag": "W/\"73649-9NXURpU97WQa0ziY7eOaW4dZ1c4\"",
+      "last_modified": "Mon, 30 Nov 2026 02:42:40 GMT"
+    },
+    "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/": {
+      "etag": "W/\"72123-eFij6jBNZbFRXqAsK9HryuG/oGk\"",
+      "last_modified": "Mon, 30 Nov 2026 02:42:42 GMT"
+    },
+    "press-general-df-index:index": {},
+    "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y": {},
+    "press-general-df-index:https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers": {}
   },
   "sources": {
     "camara-open-data": {
@@ -2010,6 +2029,34 @@
       "items_seen": 59,
       "rss_diagnostics": null,
       "items_new": 59,
+      "items_updated": 0,
+      "error": null
+    },
+    "press-general-latercera": {
+      "last_attempt_at": "2026-11-30T02:46:15Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:46:15Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 2,
+      "rss_diagnostics": null,
+      "items_new": 2,
+      "items_updated": 0,
+      "error": null
+    },
+    "press-general-df-index": {
+      "last_attempt_at": "2026-11-30T02:46:28Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:46:28Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 2,
+      "rss_diagnostics": null,
+      "items_new": 2,
       "items_updated": 0,
       "error": null
     }

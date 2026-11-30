@@ -196,6 +196,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
+    "title": "Ciberseguridad: qué son los ataques a la cadena de suministro y qué pueden hacer las empresas para evitarlos",
+    "url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
+    "content_hash": "ad8bc941e6fa50fb131898dec72667192913f9ebb386312b92fe8754418d85c0",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "senado-agenda:94a6979d1ed47b85716b9f91",
     "title": "Sesión de comisión del Senado · de Obras Públicas",
     "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
@@ -2471,6 +2478,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
+    "title": "Arteaga Gorziglia nombra a nueva directora de derecho corporativo y protección de datos",
+    "url": "https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
+    "content_hash": "a9b7c9af5415411132a9519e033dbfc66b6992be1b89788ca7657d0f8bba1411",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
     "title": "Falsa factura de la Universidad del Mar - Campaña Fraudulenta",
     "url": "https://csirt.gob.cl/alertas/acf26-01238/",
@@ -2506,6 +2520,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
+    "title": "CEPD Abogados formaliza equipo especializado en data centers",
+    "url": "https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
+    "content_hash": "b2a59ad068d678df090073e979fe2430579c37adb529b5e5472152ff67f759bf",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106648",
     "title": "FNE analizó los 10 años de los Estudios de Mercado en su 23° Día de la Competencia",
     "url": "https://www.fne.gob.cl/fne-analizo-los-10-anos-de-los-estudios-de-mercado-en-su-23-dia-de-la-competencia/",
@@ -2538,6 +2559,13 @@
     "title": "\"Fail2Install\" (Drupal) - Vulnerabilidad Crítica",
     "url": "https://csirt.gob.cl/alertas/avc26-00754/",
     "content_hash": "f0f310e5fd0b9149dc9a119b94c633a6d6bc9f891d450141f18e0ccfe6aec629",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
+    "title": "OpenAI: liberan al exingeniero acusado de grabar reuniones en secreto",
+    "url": "https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
+    "content_hash": "dda83b2be1879363e26a9b5a921ac261a3f7aec705375dea63eefe6ce20b0d34",
     "reason": "editorial_review_required"
   },
   {
