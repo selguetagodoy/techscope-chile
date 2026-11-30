@@ -109,7 +109,7 @@ def normalize(site=SITE):
             text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
         elif route in VIEW_ROUTES:
             text=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="{BASE}{route}/">',text,count=1)
-        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261129-provenance13"',text)
+        text=re.sub(r'(href="(?:\.\./)*assets/styles\.css)(?:\?[^"]*)?"',r'\1?v=20261130-ux-mobile2"',text)
         if text!=old: atomic_text(page,text)
 
 if __name__ == "__main__":
