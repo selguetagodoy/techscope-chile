@@ -15,7 +15,7 @@ function table(headers,rows,facets,searchIndexes){let box=el('div'),filters=el('
 function trendCard(series,opts={}){
  const obs=(series?.observations||[]).filter(x=>valid(x.value)),last=obs.at(-1);if(!last)return null;
  const prev=obs.find(x=>{let m=String(last.period).match(/^(\d{4})(-\d{2})?$/);return m&&x.period===String(Number(m[1])-1)+(m[2]||'')});
- const fmt=v=>opts.usd?'US$ '+num(v/1000000)+' M':num(v)+(series.unit==='%'?'%':'');
+ const fmt=v=>opts.usd?'US$ '+num(v/1000000)+' M':num(v)+(series.unit==='%'?'%':series.unit?' '+series.unit:'');
  const card=metric(series.title,fmt(last.value),last.period+' · '+(series.source||'Cálculo con series SUBTEL'),series.source_url);
  if(prev){let pp=series.unit==='%',delta=pp?last.value-prev.value:prev.value>0?(last.value/prev.value-1)*100:null;if(valid(delta))card.append(note('Variación interanual: '+(delta>0?'+':'')+num(delta)+(pp?' puntos porcentuales':'%')+' · frente a '+prev.period));}
  if(series.denominator_source_url)card.append(link('Fuente del denominador',series.denominator_source_url));
