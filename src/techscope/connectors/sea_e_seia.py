@@ -19,7 +19,9 @@ FIELDS = (
 WHERE = (
     "UPPER(NOMBRE_PROYECTO) LIKE '%DATA%CENTER%' "
     "OR UPPER(NOMBRE_PROYECTO) LIKE '%CENTRO%DE%DATOS%' "
-    "OR UPPER(NOMBRE_PROYECTO) LIKE '%CENTRO%DATOS%'"
+    "OR UPPER(NOMBRE_PROYECTO) LIKE '%CENTRO%DATOS%' "
+    "OR UPPER(NOMBRE_PROYECTO) LIKE '%CAMPO%DE%DATOS%' "
+    "OR UPPER(NOMBRE_PROYECTO) LIKE '%CENTROS%DE%DATOS%'"
 )
 REGIONS = {
     "RM": "Metropolitana", "I": "Tarapacá", "II": "Antofagasta",
@@ -70,7 +72,7 @@ def _record(feature: dict, layer: int) -> dict | None:
         return None
     title = " ".join(str(attrs.get("NOMBRE_PROYECTO") or "").split())
     compact = normalized(title).replace(" ", "")
-    if not title or not ("datacenter" in compact or "centrodedatos" in compact):
+    if not title or not any(term in compact for term in ("datacenter", "centrodedatos", "centrodatos", "centrosdedatos", "campodedatos", "camposdedatos")):
         return None
     project_id = _project_id(attrs.get("ID_EXPEDIENTE"))
     if not project_id:
@@ -105,6 +107,8 @@ def _record(feature: dict, layer: int) -> dict | None:
         "owner": owner,
         "milestone": milestone,
         "date": day,
+        "submitted_at": presented,
+        "qualified_at": qualified,
         "region": region,
         "commune": commune,
         "presentation": presentation,
@@ -196,6 +200,6 @@ def fetch(source: dict, state: dict, now: datetime, previous: dict | None = None
         "items": ordered,
         "note": (
             "Búsqueda por nombre en el servicio público ProyectosSEIA (capas EIA y DIA). "
-            "Selección de proyectos de data centers; no es un catastro exhaustivo."
+            "Selección de proyectos de data centers; no es un catastro exhaustivo. Conserva por separado presentación y calificación."
         ),
     }
