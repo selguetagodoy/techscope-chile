@@ -507,10 +507,10 @@
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download=`${item.id}.csv`;a.click();URL.revokeObjectURL(a.href);
   }
   function territoryRows(level, service, regionCode='') {
-    const extended=window.TechScopeInclusion?.rows(level,service,regionCode);if(extended)return extended;
+    const extended=window.TechScopeInclusion?.rows(level,service,regionCode);if(extended)return regionCode?extended.filter(r=>String(r.regionCode||r.code).padStart(2,'0')===regionCode):extended;
     const dataset=statistics.territories||{};
     let rows=level==='commune'&&dataset.communes?.length?dataset.communes:dataset.regions||[];
-    if(level==='commune'&&regionCode) rows=rows.filter(x=>String(x.region_code).padStart(2,'0')===regionCode);
+    if(regionCode) rows=rows.filter(x=>String(x.region_code).padStart(2,'0')===regionCode);
     return rows.map(r=>({name:r.commune||r.region,code:r.territory_code||r.region_code,regionCode:String(r.region_code||r.territory_code||'').padStart(2,'0'),level:r.level||'region',yes:r.services?.[service]?.yes,total:r.services?.[service]?.total,pct:r.services?.[service]?.percent}));
   }
   function renderRegions() {
@@ -560,7 +560,7 @@
     const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
     updateLegend(statsRows);
     const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
-    mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía MOP / IDE Chile',style:feature=>{
+    mapLayer=window.L.geoJSON({type:'FeatureCollection',features:regionCode?features.filter(f=>String(f.properties?.cut_reg).padStart(2,'0')===String(regionCode).padStart(2,'0')):features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía MOP / IDE Chile',style:feature=>{
       const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
       return {color:'#748985',weight:.55,fillColor:pctColor(data?.pct),fillOpacity:.78};
     },onEachFeature:(feature,layer)=>{
@@ -589,7 +589,13 @@
     const level=$('map-level').value, service=$('map-service').value, regionCode=$('territory-region').value;
     const rows=territoryRows(level,service,regionCode).sort((a,b)=>(b.pct??-1)-(a.pct??-1));
     const visible=rows;const header=$('territory-table').closest('table').querySelectorAll('th');header[1].textContent='Hogares (n)';header[2].textContent=mapUnit()==='%'?'Porcentaje':'Valor ('+mapUnit()+')';
-    $('territory-table').innerHTML=visible.length?visible.map(r=>`<tr><td>${esc(r.name||'')}</td><td>${r.yes==null?'—':fmtNum(r.yes)}</td><td>${r.pct==null?'—':esc(mapValue(r.pct))}</td></tr>`).join(''):'<tr><td colspan="3">Sin datos para este nivel territorial.</td></tr>';
+    $('territory-table').innerHTML=visible.length?visible.map(r=>`<tr><td><button type="button" class="quiet-button territory-select" data-territory="${esc(String(r.code))}" aria-label="Consultar ${esc(r.name||"territorio")}">${esc(r.name||"")}</button></td><td>${r.yes==null?"—":fmtNum(r.yes)}</td><td>${r.pct==null?"—":esc(mapValue(r.pct))}</td></tr>`).join(''):'<tr><td colspan="3">Sin datos para este nivel territorial.</td></tr>';
+    $('territory-table').querySelectorAll('button[data-territory]').forEach(btn=>btn.addEventListener('click',()=>{
+      const row=rows.find(r=>String(r.code)===btn.dataset.territory);if(!row)return;
+      if(level==='region'){$('territory-region').value=String(row.regionCode||row.code).padStart(2,'0');renderMap();}
+      showTerritory(row);
+      $('map-note').setAttribute('aria-live','polite');
+    }));
   }
   function populateRegions() {
     const select=$('territory-region'), purchase=$('purchase-region');
@@ -608,15 +614,15 @@
       const region=String(r.territory_code||r.territory||'');
       return (!query||hay.includes(query))&&(!globalQuery||hay.includes(globalQuery))&&(!industryCats.length||(r.category_ids||[]).some(c=>industryCats.includes(c)))&&(!statusFilter||String(r.status||'')===statusFilter)&&(!regionFilter||normalize(region).includes(normalize(selectedRegion||regionFilter)));
     }).sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||'')));
-    const active=purchases.filter(r=>r.active_at_last_cut===true);
+    const active=rows.filter(r=>r.active_at_last_cut===true);
     const amounts=active.filter(r=>String(r.currency||'').toUpperCase()==='CLP'&&r.amount!=null&&Number.isFinite(Number(r.amount)));
-    $('purchase-kpis').innerHTML='<div><span>Licitaciones activas</span><strong>'+ (purchases.length?fmtNum(active.length):'No disponible')+'</strong></div><div><span>Monto estimado CLP informado</span><strong>'+(amounts.length?fmtNum(amounts.reduce((n,r)=>n+Number(r.amount),0)):'No disponible')+'</strong></div>';
+    $('purchase-kpis').innerHTML='<div><span>Licitaciones activas (selección)</span><strong>'+ (purchases.length?fmtNum(active.length):'No disponible')+'</strong></div><div><span>Monto estimado CLP (selección)</span><strong>'+(amounts.length?fmtNum(amounts.reduce((n,r)=>n+Number(r.amount),0)):'No disponible')+'</strong></div>';
     const body=$('purchase-table');
     const emptyMessage=purchases.length?'No hay licitaciones que coincidan con estos filtros.':'No hay información de compras disponible. Consulta Mercado Público para verificar oportunidades vigentes.';
     body.innerHTML=rows.length?rows.slice(0,150).map(r=>'<tr><td>'+fmtDate(r.published_at)+'</td><td><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">'+esc(r.title)+'</a><small class="procurement-id">'+esc(r.procurement_code||'')+'</small></td><td>'+esc(r.buyer||r.organization||'—')+'</td><td>'+esc(r.status||'—')+'</td><td>'+esc(r.closing_at?fmtDate(r.closing_at):(r.awarded_at?fmtDate(r.awarded_at):'—'))+'</td><td class="num">'+(r.amount==null?'—':fmtNum(r.amount)+' '+esc(r.currency||'Moneda no informada'))+'</td></tr>').join(''):'<tr><td colspan="6">'+esc(emptyMessage)+' <a href="https://www.mercadopublico.cl/" target="_blank" rel="noopener noreferrer">Mercado Público ↗</a></td></tr>';
     document.querySelector('#licitaciones .filters').hidden=!purchases.length;
     const purchaseTable=$('purchase-table').closest('.table-scroll');purchaseTable.classList.toggle('empty-purchase',!purchases.length);
-    $('purchases-meta').textContent=`${fmtNum(purchases.length)} licitaciones recopiladas · origen Mercado Público`;
+    $('purchases-meta').textContent=`${fmtNum(rows.length)} de ${fmtNum(purchases.length)} licitaciones recopiladas · origen Mercado Público`;
   }
   function renderAgenda() {
     const q=searchTerm(), rows=events.filter(r=>!q||normalize([r.title,r.summary,r.organization].join(' ')).includes(q)).sort((a,b)=>String(a.event_date||'').localeCompare(String(b.event_date||'')));

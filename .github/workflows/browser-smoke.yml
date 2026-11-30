@@ -1,0 +1,42 @@
+name: TechScope - pruebas de navegador
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/assets/**'
+      - 'src/**'
+      - 'tests/browser_smoke.py'
+      - '.github/workflows/browser-smoke.yml'
+  pull_request:
+    paths:
+      - 'site/assets/**'
+      - 'src/**'
+      - 'tests/browser_smoke.py'
+      - '.github/workflows/browser-smoke.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  browser-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Serve generated site and run browser smoke tests
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory site > /tmp/techscope-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/ > /dev/null; then break; fi
+            sleep 1
+          done
+          python tests/browser_smoke.py
