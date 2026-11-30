@@ -394,5 +394,23 @@
     "name": "InvestChile · actualidad de inversiones",
     "url": "https://blog.investchile.gob.cl/rss.xml",
     "frequency_hours": 12
+  },
+  {
+    "id": "press-special-veredictum",
+    "name": "Veredictum · regulación y justicia",
+    "url": "https://veredictum.cl/feed/",
+    "frequency_hours": 3
+  },
+  {
+    "id": "press-special-revistaei",
+    "name": "Revista Electricidad · infraestructura digital",
+    "url": "https://www.revistaei.cl/feed/",
+    "frequency_hours": 6
+  },
+  {
+    "id": "press-special-energiaestrategica",
+    "name": "Energía Estratégica · infraestructura digital",
+    "url": "https://www.energiaestrategica.com/es",
+    "frequency_hours": 3
   }
 ]

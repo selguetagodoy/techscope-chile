@@ -77,3 +77,13 @@ class EditorialIntegration(unittest.TestCase):
         self.assertTrue(attributed_media(r))
         self.assertTrue(is_relevant({"source_id":"press-special-revistaei","title":"Coordinador Eléctrico Nacional analiza conexiones de data centers"}))
         self.assertFalse(is_relevant({"source_id":"press-special-revistaei","title":"Coordinador Eléctrico Nacional analiza licitaciones de transmisión"}))
+
+    def test_strategic_weekly_topics_separate_company_policy_and_transactions(self):
+        from techscope.editorial_home import highlight_topic,strategic_relevance,weekly_highlights
+        from datetime import datetime,timezone
+        a={"title":"Accionistas de Entel aprueban venta de operación peruana a Millicom","record_type":"noticia","published_at":"2026-11-30","editorial_status":"attributed_media"}
+        b={"title":"CEO de Millicom se reunirá con el Presidente Kast","record_type":"noticia","published_at":"2026-11-30","editorial_status":"attributed_media"}
+        c={"title":"Desfase de conexión eléctrica complica inversiones en data centers de Chile","record_type":"noticia","published_at":"2026-11-30","editorial_status":"attributed_media"}
+        self.assertEqual(len({highlight_topic(r) for r in [a,b,c]}),3)
+        self.assertTrue(all(strategic_relevance(r)>0 for r in [a,b,c]))
+        self.assertEqual(len(weekly_highlights([a,b,c],3,datetime(2026,11,30,20,tzinfo=timezone.utc))),3)

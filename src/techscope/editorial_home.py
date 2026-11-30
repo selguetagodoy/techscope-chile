@@ -88,7 +88,12 @@ def media_rows(records,local,exclude=()):
     return ranked_editorial(rows,local)[:4]
 
 def highlight_topic(row):
+    from .editorial import telecom_business
     title=normalized(row.get("title"))
+    subject=normalized(title+" "+str(row.get("summary") or ""))
+    if telecom_business(subject) and any(t in title for t in ("presidente","ministro","subsecretar","kast","gobierno")):return "business-policy"
+    if telecom_business(subject) and any(t in title for t in ("venta","compra","adquisicion","accionistas","fusion","inversion")):return "business-transactions"
+    if any(t in title for t in ("data center","centro de datos","datacenter")) and any(t in subject for t in ("transmision","conexion electrica","energia","suministro electrico")):return "digital-infrastructure-energy"
     for key,terms in (
         ("datacenters",("data center","centro de datos","datacenter")),
         ("privacy",("datos personales","proteccion de datos","privacidad")),
@@ -116,7 +121,8 @@ def political_relevance(row):
     title=normalized(row.get("title"))
     source=row.get("source_id") or ""
     kind=row.get("record_type")
-    digital=any(t in title for t in ("digital","inteligencia artificial","datos personales","proteccion de datos","telecomunic","conectividad","internet","5g","espectro","data center","ciberseguridad","finanzas abiertas","plataformas","tecnolog"))
+    from .editorial import telecom_business
+    digital=telecom_business(normalized(title+" "+str(row.get("summary") or ""))) or any(t in title for t in ("digital","inteligencia artificial","datos personales","proteccion de datos","telecomunic","conectividad","internet","5g","espectro","data center","ciberseguridad","finanzas abiertas","plataformas","tecnolog"))
     if not digital:return 0
     if kind in {"votacion","indicacion","informe_legislativo","proyecto"}:return 30
     if kind=="norma" and ("ley " in title or "decreto" in title):return 26
@@ -125,10 +131,22 @@ def political_relevance(row):
     return 24 if government and action else 16 if action else 0
 
 
+def strategic_relevance(row):
+    """Elevate consequential business decisions and infrastructure bottlenecks."""
+    topic=highlight_topic(row)
+    title=normalized(row.get("title"))
+    if topic=="business-transactions" and any(t in title for t in ("aprueba","acuerda","adquisicion","venta","fusion")):return 22
+    if topic=="business-policy":return 18
+    if topic=="digital-infrastructure-energy":return 18
+    if row.get("record_type")=="alerta":return -14
+    if "black friday" in title and row.get("record_type")=="noticia":return -12
+    return 0
+
+
 def weekly_highlights(rows, limit=10, now=None):
     """Balanced selection from the ranked, verified seven-day corpus."""
     if now is not None:
-        rows=sorted(rows,key=lambda r:editorial_score(r,now)+political_relevance(r),reverse=True)
+        rows=sorted(rows,key=lambda r:editorial_score(r,now)+political_relevance(r)+strategic_relevance(r),reverse=True)
     chosen=[];remaining=[];topics=set();events=set();alerts=0
     for row in rows:
         title=normalized(row.get("title"))
@@ -168,7 +186,7 @@ def update_home(site,records,weekly,events,calendar,local):
     # Highlights are always a rolling seven-day selection, even on busy days.
     # Important policy decisions may lead the edition, including official laws.
     remaining=exclude_covered(recent,[r for r in official_rows if not political_relevance(r)])
-    chosen=weekly_highlights(remaining,10,local)
+    chosen=weekly_highlights(remaining,12,local)
     official_rows=exclude_covered(official_rows,chosen)
     title="Lo destacado de la semana"
     period=f"{week_start:%d/%m} al {today:%d/%m/%Y} | Agenda política, decisiones regulatorias, actividad legislativa y novedades del ecosistema digital."
