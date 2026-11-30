@@ -31,9 +31,9 @@ def _diagnostic_code(row):
         return "access_restricted"
     if any(token in error for token in ("timed out", "timeout", "readtimeout", "connecttimeout")):
         return "timeout"
-    if re.search(r"\\b50[0-9]\\b", error):
+    if re.search(r"\b50[0-9]\b", error):
         return "upstream_error"
-    if re.search(r"\\b429\\b", error):
+    if re.search(r"\b429\b", error):
         return "rate_limited"
     return "capture_failed"
 
