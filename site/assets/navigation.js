@@ -233,4 +233,73 @@ function executivePanel(){
 }
 executivePanel();
 
+
+
+function enrichHomepage(){
+ if(location.pathname!==root.pathname||document.body.dataset.defaultView)return;
+ const editorial=document.querySelector('#editorial-home');if(!editorial||document.querySelector('#home-sector-monitor'))return;
+ const hero=document.querySelector('.hero');const title=hero?.querySelector('h1');
+ const setTitle=()=>{if(title)title.textContent='La agenda digital de Chile';};
+ setTitle();load('data/home.json').then(setTitle).catch(()=>{});
+ const num=v=>new Intl.NumberFormat('es-CL',{maximumFractionDigits:2}).format(v);
+ const make=(id,title,desc,path,label)=>{const section=document.createElement('section');section.id=id;section.className='home-intel-section';section.innerHTML='<div class="section-heading"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div><a href="'+url(path)+'">'+e(label)+'</a></div><div class="home-intel-body"><p class="data-note" role="status">Consultando datos disponibles...</p></div>';return section;};
+ const render=(section,fn)=>{const body=section.querySelector('.home-intel-body');Promise.resolve().then(fn).then(html=>{body.innerHTML=html;}).catch(()=>{body.innerHTML='<p class="data-note">No se pudo cargar este resumen. Consulta el enlace del módulo para acceder a su contenido.</p>';});};
+ const lazy=(section,fn)=>{if(!('IntersectionObserver' in window)){render(section,fn);return}const io=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting)){io.disconnect();render(section,fn)}},{rootMargin:'450px'});io.observe(section);};
+ const getPage=async path=>{const res=await fetch(url(path));if(!res.ok)throw Error('HTTP '+res.status);return new DOMParser().parseFromString(await res.text(),'text/html')};
+ const clean=t=>String(t||'').replace(/^\d{2}\/\d{2}\/\d{4}\s+/,'').replace(/\s+(?:El|En los autos) (?:\d{1,2} de [a-záéíóú]+ de \d{4}|Rol\b).*$/i,'').trim();
+ const line=(title,meta,href)=>'<article class="home-intel-line"><p>'+e(meta)+'</p><h3><a href="'+e(safe(href))+'">'+e(clean(title))+'</a></h3></article>';
+ const metric=(v,label,note)=>'<div class="home-intel-metric"><strong>'+e(v)+'</strong><span>'+e(label)+'</span><small>'+e(note||'')+'</small></div>';
+ const status=document.createElement('div');status.className='home-intel-overview';status.setAttribute('aria-label','Cobertura y datos disponibles');hero?.after(status);
+ Promise.allSettled([load('data/source_status.json'),load('data/events.json'),load('data/regulatory-calendar.json'),load('data/data-centers-seia.json')]).then(res=>{
+  const val=i=>res[i].status==='fulfilled'?res[i].value:null;
+  const sources=val(0),events=val(1),cal=val(2),dc=val(3),parts=[];
+  if(sources){const rows=sources.sources||[];parts.push(metric(num(rows.length),'Fuentes configuradas',num(rows.filter(x=>x.status==='active').length)+' con estado activo'));}
+  if(events&&cal){const upcoming=[...events.items||[],...cal.items||[]].filter(x=>(x.event_date||x.date||'').slice(0,10)>=today&&!/cancelad|suspendid|vencid/i.test(x.status||'')&&x.agenda_active!==false);const count=new Set(upcoming.map(x=>(x.event_date||x.date)+'|'+x.title)).size;parts.push(metric(num(count),'Hitos futuros registrados','Agenda y plazos')); }
+  if(dc)parts.push(metric(num(dc.items?.length||0),'Expedientes ambientales','No equivale a instalaciones operativas'));
+  if(sources?.generated_at)parts.push(metric(dateLabel(sources.generated_at),'Último corte de fuentes',new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(sources.generated_at))+' h Chile'));
+  status.innerHTML=parts.join('');
+ });
+ const sectors=[['ciberseguridad','Ciberseguridad','#315CA8'],['ia-datos','IA y datos personales','#7956AC'],['economia-digital','Economía digital','#278267'],['telecomunicaciones','Telecomunicaciones','#087F80'],['data-centers','Data Centers','#416480'],['inteligencia-empresarial','Inteligencia empresarial','#89602C']];
+ const sector=make('home-sector-monitor','Actualidad por observatorio','Últimos documentos disponibles en cada área, con fecha y fuente.','radar/','Explorar archivo');
+ const explore=editorial.querySelector('.premium-explore');if(explore)explore.after(sector);else editorial.append(sector);
+ render(sector,async()=>{
+  const cards=await Promise.all(sectors.map(async([path,name,color])=>{let body='';
+   try{const doc=await getPage(path+'/');const summary=doc.querySelector('.sector-summary')?.textContent.trim()||'';const items=[...doc.querySelectorAll('#sector-latest .weekly-card')].slice(0,3);
+   body=(summary?'<p class="home-intel-sector-summary">'+e(summary)+'</p>':'')+items.map(x=>{const a=x.querySelector('h3 a, a');if(!a)return '';return line(a.textContent,x.querySelector('.weekly-meta')?.textContent.trim()||'',new URL(a.getAttribute('href'),url(path+'/')).href)}).join('');
+   if(!items.length)body+='<p class="home-intel-note">Sin novedades verificables en la ventana del observatorio. Consulta sus documentos, obligaciones y fuentes.</p>';
+   }catch{body='<p class="home-intel-note">Resumen no disponible. Consulta directamente el observatorio.</p>';}
+   return '<article class="home-intel-sector" style="--home-sector-accent:'+color+'"><h3><a href="'+url(path+'/')+'">'+e(name)+'</a></h3>'+body+'<a class="home-intel-more" href="'+url(path+'/')+'">Explorar observatorio →</a></article>';
+  }));return '<div class="home-intel-sector-grid">'+cards.join('')+'</div>';
+ });
+ const deadlines=make('home-deadlines-monitor','Próximos hitos y obligaciones','Fechas registradas; distingue sesiones, audiencias y plazos legales.','calendario/','Calendario completo');
+ const grid=editorial.querySelector('.premium-editorial-grid');if(grid)grid.after(deadlines);else editorial.prepend(deadlines);
+ render(deadlines,async()=>{const cal=await load('data/regulatory-calendar.json');const rows=(cal.items||[]).filter(x=>x.date>=today&&!/cancelad|suspendid|vencid/i.test(x.status||'')).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,7);return '<div class="home-intel-deadlines">'+(rows.map(x=>'<article><time datetime="'+e(x.date)+'">'+e(dateLabel(x.date))+'</time><div><small>'+e(x.kind||'Hito')+' · '+e(x.organization||'')+'</small><h3><a href="'+e(safe(x.url))+'">'+e(x.title)+'</a></h3><p>'+e(x.date_basis==='calculated'?'Fecha calculada; verificar cumplimiento.':x.status||'Fecha registrada')+'</p></div></article>').join('')||'<p>Sin próximos hitos identificados en este corte.</p>')+'</div>';});
+ const data=make('home-digital-data','Chile digital en cifras','Último período de cada serie, con fuente original. Los gráficos no son proyecciones.','datos/','Explorar estadísticas');
+ editorial.append(data);
+ const stats=()=>load('data/statistics.json');
+ lazy(data,async()=>{const j=await stats();const ids=['subtel-fixed-internet','subtel-5g-connections','IT.NET.USER.ZS','bcch-online-share','BX.GSR.CCIS.CD','nic-cl-domains-stock'];const cards=ids.map(id=>(j.indicators||[]).find(x=>x.id===id)).filter(Boolean).map(x=>{
+  const obs=(x.observations||[]).filter(v=>typeof v.value==='number'&&Number.isFinite(v.value)).slice(-12);if(!obs.length)return '';const last=obs.at(-1),lo=Math.min(...obs.map(v=>v.value)),hi=Math.max(...obs.map(v=>v.value)),points=obs.map((v,i)=>((i/Math.max(1,obs.length-1))*148+6).toFixed(1)+','+(42-(hi===lo?.5:(v.value-lo)/(hi-lo))*34).toFixed(1)).join(' ');
+  const val=x.unit.startsWith('%')?num(last.value)+' %':num(last.value);
+  const graph=obs.length>1?'<svg class="home-spark" viewBox="0 0 160 48" role="img" aria-label="'+e('Evolución de '+obs[0].period+' a '+last.period)+'"><polyline points="'+points+'" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg>':'';
+  return '<article class="home-intel-stat"><h3>'+e(x.title)+'</h3><strong>'+e(val)+'</strong><p>'+e(x.unit)+' · '+e(last.period)+'</p>'+graph+'<small><a href="'+e(safe(last.source_url||x.source_url))+'">'+e(x.source||'Fuente original')+'</a> · <a href="'+url('datos/')+'">Serie completa</a></small></article>';
+ });return '<div class="home-intel-stat-grid">'+cards.join('')+'</div>';});
+ const infrastructure=make('home-infrastructure','Infraestructura digital y territorio','Expedientes ambientales registrados y conectividad de hogares.','data-centers/','Ver Data Centers');
+ editorial.append(infrastructure);
+ lazy(infrastructure,async()=>{const [dc,j]=await Promise.all([load('data/data-centers-seia.json'),stats()]);const rows=dc.items||[],counts={};for(const x of rows)counts[x.status||'Sin estado']=(counts[x.status||'Sin estado']||0)+1;
+  const bars=Object.entries(counts).sort((a,b)=>b[1]-a[1]).map(([k,v])=>'<div class="home-intel-bar"><span>'+e(k)+'</span><strong>'+num(v)+'</strong><span class="obs-share-rail" aria-hidden="true"><i style="width:'+v/Math.max(rows.length,1)*100+'%"></i></span></div>').join('');
+  const territories=j.territories||{},regions=(territories.regions||[]).filter(x=>typeof x.services?.fixed?.percent==='number').sort((a,b)=>b.services.fixed.percent-a.services.fixed.percent);
+  const territoryRows=regions.map(x=>'<tr><td>'+e(x.region)+'</td><td>'+num(x.services.fixed.percent)+' %</td></tr>').join('');
+  return '<div class="home-intel-pair"><article><h3>Expedientes por estado ambiental</h3><p class="home-intel-note">'+num(rows.length)+' expedientes · corte '+e(dateLabel(dc.captured_at))+' · no acredita operación ni inicio de obras.</p>'+bars+'<p><a href="'+url('data-centers/#dc-territorio')+'">Mapa de expedientes</a> · <a href="https://sig.sea.gob.cl/mapadeproyectos/">Fuente SEA</a></p></article><article><h3>Hogares con Internet fijo por región</h3><p class="home-intel-note">Disponibilidad declarada · '+e(territories.reference_period||'')+' · no equivale a cobertura de red.</p><div class="home-region-scroll" tabindex="0" role="region" aria-label="Comparación de Internet fijo por región"><table class="data-table"><thead><tr><th scope="col">Región</th><th scope="col">Hogares</th></tr></thead><tbody>'+territoryRows+'</tbody></table></div><p><a href="'+url('datos/#atlas')+'">Abrir atlas interactivo</a> · <a href="'+e(safe(territories.source_url))+'">'+e(territories.source||'Fuente')+'</a></p></article></div>';
+ });
+ const procurement=make('home-public-procurement','Compras públicas tecnológicas','Procesos con plazo posterior al momento de consulta y activos en el último corte; confirmar estado en Mercado Público.','licitaciones/','Ver licitaciones');
+ editorial.append(procurement);
+ lazy(procurement,async()=>{const j=await load('data/purchases.json'),rows=(j.items||[]).filter(x=>x.active_at_last_cut===true&&Date.parse(x.closing_at)>Date.now()).sort((a,b)=>Date.parse(a.closing_at)-Date.parse(b.closing_at));return '<div class="home-intel-pair">'+(rows.slice(0,6).map(x=>line(x.title,(x.procurement_code||'')+' · '+(x.organization||'')+' · Cierre '+dateLabel(x.closing_at),x.url)).join('')||'<p>Sin procesos con cierre futuro identificados en el último corte.</p>')+'</div>';});
+ const reports=make('home-reports-library','Últimos reportes y biblioteca','Cortes diarios, semanales y mensuales.','reportes/','Centro de reportes');
+ editorial.append(reports);
+ lazy(reports,async()=>{const doc=await getPage('reportes/'),cards=[...doc.querySelectorAll('.report-lead-grid .report-edition')];const html=cards.map(c=>'<article class="home-intel-sector"><p class="home-intel-note">'+e(c.querySelector('.report-edition-meta')?.textContent.trim()||'')+'</p><h3>'+e(c.querySelector('h3')?.textContent||'Reporte')+'</h3><p>'+e(c.querySelector('p')?.textContent||'')+'</p><div class="report-links">'+[...c.querySelectorAll('.report-links a')].map(a=>'<a class="report-format" href="'+e(safe(a.getAttribute('href')))+'">'+e(a.textContent)+'</a>').join('')+'</div></article>').join('');return '<div class="home-intel-stat-grid">'+html+'</div><p class="ts-home-links"><a href="'+url('biblioteca/')+'">Biblioteca normativa</a><a href="'+url('feed.xml')+'">RSS de reportes</a></p>';});
+ // Keep the interactive archive accessible without downloading all records on the initial view.
+ const panel=document.querySelector('#panel-ejecutivo');if(panel)sector.after(panel);
+}
+enrichHomepage();
+
 })();
