@@ -142,6 +142,7 @@ def build_pages(records, weekly, status, stats):
     }
     atomic_json(SITE / "data/home.json", home_doc)
     template=replace_block(template,"record-list","".join(card(row,title_overrides) for row in official[:25]))
+    from .editorial_home import display_title
     key_cards=[]
     for index,row in enumerate(home_doc["keys"]):
         meta=" · ".join(x for x in ("Prensa atribuida" if row.get("editorial_status")=="attributed_media" else "",readable_date(row.get("published_at")), row.get("organization")) if x)
@@ -152,7 +153,7 @@ def build_pages(records, weekly, status, stats):
         analysis_label='<span class="home-analysis-label">LECTURA</span> ' if analysis else ''
         official_title=row.get("official_title")
         official_markup=('<small class="official-title">Título de la fuente: '+e(official_title)+'</small>') if official_title and official_title!=row.get("title") else ""
-        key_cards.append(f'<article class="home-key{featured_class}"><p class="weekly-meta">{e(meta)}</p><h3><a href="{e(href)}">{e(row.get("title"))}</a></h3>{official_markup}<p class="home-analysis">{analysis_label}{e(summary)}</p><a class="home-key-source" href="{e(row.get("url") or href)}">Fuente y ficha ↗</a></article>')
+        key_cards.append(f'<article class="home-key{featured_class}"><p class="weekly-meta">{e(meta)}</p><h3><a href="{e(href)}">{e(display_title(row.get("title")))}</a></h3>{official_markup}<p class="home-analysis">{analysis_label}{e(summary)}</p><a class="home-key-source" href="{e(row.get("url") or href)}">Fuente y ficha ↗</a></article>')
     from datetime import date as date_type
     def deadline_row(row):
         try:days=(date_type.fromisoformat(str(row.get("closing_date")))-date_type.fromisoformat(today)).days

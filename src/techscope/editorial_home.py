@@ -12,6 +12,15 @@ def e(v):
 def href(v):
     return e(v) if str(v or "").startswith(("https://","http://")) else ""
 
+def display_title(value):
+    """Remove duplicated lead-in dates and appended article text, preserving the source record."""
+    title = str(value or "").strip()
+    title = re.sub(r"^\d{2}/\d{2}/\d{4}\s+", "", title)
+    match = re.search(r"\s+El \d{1,2} de [a-z]+ de \d{4},", title, flags=re.I)
+    if match and match.start() > 35:
+        title = title[:match.start()].strip()
+    return title or str(value or "")
+
 def card(r):
     link=href(r.get("url"))
     if not link:return ""
@@ -19,7 +28,7 @@ def card(r):
     kind="Prensa / posición atribuida" if r.get("editorial_status")=="attributed_media" else "Selección editorial de prensa" if r.get("capture_method")=="manual_source_index" else "Fuente institucional"
     related="".join(f'<li><a href="{href(x.get("url"))}">{e(x.get("organization") or x.get("title"))}</a></li>' for x in r.get("related_coverage",[]) if href(x.get("url")))
     related=f'<details><summary>Otras fuentes</summary><ul>{related}</ul></details>' if related else ""
-    return f'<article class="weekly-card"><p class="weekly-meta">{e(kind)} · {e(source)} · {e(str(r.get("published_at") or "")[:10])}</p><h3><a href="{link}" target="_blank" rel="noopener noreferrer">{e(r.get("title"))}</a></h3><p>{e(str(r.get("summary") or "")[:250])}</p>{related}</article>'
+    return f'<article class="weekly-card"><p class="weekly-meta">{e(kind)} · {e(source)} · {e(str(r.get("published_at") or "")[:10])}</p><h3><a href="{link}" target="_blank" rel="noopener noreferrer">{e(display_title(r.get("title")))}</a></h3><p>{e(str(r.get("summary") or "")[:250])}</p>{related}</article>'
 
 def agenda_rows(events,calendar,start,end,today):
     selected={}

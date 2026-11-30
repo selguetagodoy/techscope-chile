@@ -128,4 +128,100 @@ if(document.body.dataset.defaultView==='buscar'){
 }
 const optional=document.getElementById('optional-coverage');if(optional&&document.body.dataset.defaultView&&document.body.dataset.defaultView!=='resumen')optional.hidden=true;
 
+
+function enhanceObservatories(){
+ const main=document.querySelector('main');if(!main)return;
+ const route=location.pathname.slice(root.pathname.length).split('/').filter(Boolean)[0]||'';
+ const themes={
+ 'ciberseguridad':['#315CA8','M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z M9 12l2 2 4-4'],
+ 'ia-datos':['#7956AC','M6 6h12v12H6z M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3 M10 10h4v4h-4z'],
+ 'economia-digital':['#278267','M3 3v18h18 M7 16l4-5 4 3 6-8'],
+ 'telecomunicaciones':['#087F80','M12 8v13m-5 0h10M8 14a6 6 0 0 1 0-8m8 0a6 6 0 0 1 0 8'],
+ 'data-centers':['#416480','M3 3h18v8H3z M3 13h18v8H3z M7 7h.01M7 17h.01M11 7h6m-6 10h6'],
+ 'homologaciones':['#89602C','M6 3h12v18H6z M9 8h6m-6 4h6m-6 4 2 2 4-4'],
+ 'territorio':['#407F79','M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z M9 3v15m6-12v15'],
+ 'datos':['#407F79','M3 3v18h18 M7 17v-5m5 5V7m5 10V4']};
+ const conf=themes[route];if(!conf)return;main.classList.add('premium-observatory');main.dataset.observatory=route;main.style.setProperty('--obs-accent',conf[0]);
+ const intro=main.querySelector('.sector-intro');
+ if(intro){
+  intro.classList.add('obs-hero');
+  const mark=document.createElement('div');mark.className='obs-hero-mark';mark.setAttribute('aria-hidden','true');mark.innerHTML='<svg viewBox="0 0 24 24"><path d="'+conf[1]+'"/></svg>';intro.append(mark);
+  const summary=intro.querySelector('.sector-summary');
+  if(summary){const metrics=document.createElement('div');metrics.className='obs-metrics';for(const strong of summary.querySelectorAll('strong')){let next=strong.nextSibling;let label=next?.nodeType===3?next.textContent.split('\u00b7')[0].trim():'';if(!label||(!Number(strong.textContent)&&/series/.test(label)))continue;const card=document.createElement('div');card.className='obs-metric';const value=document.createElement('strong');value.textContent=strong.textContent;const small=document.createElement('span');small.textContent=label;card.append(value,small);metrics.append(card);}if(metrics.children.length){summary.after(metrics);summary.hidden=true;}}
+ }
+ const jump=main.querySelector('.sector-jump');
+ if(jump){for(const [i,h] of [...main.querySelectorAll(':scope > section > h2')].entries()){h.id=h.id||'obs-nested-'+(i+1);if(!h.closest('#dc-territorio')&&!jump.querySelector('a[href="#'+h.id+'"]')){const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;jump.prepend(a);}}
+ const sorted=[...jump.querySelectorAll('a[href^="#"]')].sort((a,b)=>{const x=document.getElementById(a.hash.slice(1)),y=document.getElementById(b.hash.slice(1));return x&&y?(x.compareDocumentPosition(y)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1):0;});sorted.forEach(a=>jump.append(a));jump.classList.add('obs-jump');if(jump.children.length){const label=document.createElement('span');label.className='obs-jump-label';label.textContent='En este observatorio';jump.prepend(label);const links=[...jump.querySelectorAll('a[href^="#"]')];if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)for(const a of links)a.toggleAttribute('data-current',a.hash==='#'+en.target.id)},{rootMargin:'-12% 0px -68% 0px'});links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).forEach(t=>io.observe(t));}}}
+ for(const h of main.querySelectorAll(':scope > h2, :scope > section > h2'))h.classList.add('obs-section-title');
+ const framework=main.querySelector('.reg-framework');if(framework){framework.classList.add('obs-framework');for(const card of framework.querySelectorAll('.reg-item')){const status=card.querySelector('p > strong');if(status&&status.parentElement.childElementCount===1&&status.parentElement.textContent.trim()===status.textContent.trim())status.parentElement.classList.add('obs-reg-status');card.querySelector('.data-note')?.classList.add('obs-reg-meta');}}
+ for(const t of main.querySelectorAll('table.reg-calendar')){t.classList.add('obs-timeline');for(const r of t.tBodies[0]?.rows||[]){r.cells[0]?.classList.add('obs-date-cell');r.cells[2]?.classList.add('obs-status-cell');}}
+ for(const t of main.querySelectorAll('.legislative-pipeline table')){t.classList.add('obs-pipeline');for(const r of t.tBodies[0]?.rows||[]){r.cells[1]?.classList.add('obs-status-cell');r.cells[2]?.classList.add('obs-urgency-cell');}}
+ if(route==='telecomunicaciones'){for(const t of main.querySelectorAll('.telecom-panel table')){const heads=[...t.querySelectorAll('thead th')].map(x=>x.textContent.trim());if(heads[1]!=='Participaci\u00f3n')continue;t.classList.add('obs-share-table');for(const row of t.tBodies[0]?.rows||[]){const cell=row.cells[1],match=cell?.textContent.trim().match(/^([\d,\.]+)\s*%$/);if(!match)continue;const v=Number(match[1].replace(/\./g,'').replace(',','.'));if(!Number.isFinite(v)||v<0||v>100)continue;const rail=document.createElement('span');rail.className='obs-share-rail';rail.setAttribute('aria-hidden','true');const fill=document.createElement('i');fill.style.width=v+'%';rail.append(fill);cell.prepend(rail);cell.classList.add('obs-share-cell');}}}
+ if(route==='economia-digital'||route==='telecomunicaciones'){for(const card of main.querySelectorAll('.sector-series')){card.classList.add('obs-series-card');const img=card.querySelector('.series-svg');if(img){img.loading='lazy';img.decoding='async';}card.querySelector(':scope > strong')?.classList.add('obs-series-value');}}
+ if(route==='data-centers'){const t=[...main.querySelectorAll('table')].find(t=>[...t.querySelectorAll('thead th')].some(x=>x.textContent.includes('Estado ambiental')));if(t){const idx=[...t.querySelectorAll('thead th')].findIndex(x=>x.textContent.includes('Estado ambiental'));const counts=new Map();for(const r of t.tBodies[0]?.rows||[]){const key=r.cells[idx]?.textContent.trim();if(key)counts.set(key,(counts.get(key)||0)+1);}const total=[...counts.values()].reduce((a,b)=>a+b,0);if(total){const overview=document.createElement('section');overview.className='obs-seia-status';const h=document.createElement('h3');h.textContent='Expedientes por estado ambiental registrado';const note=document.createElement('p');note.className='data-note';note.textContent='Distribuci\u00f3n de '+total+' filas del registro visible, no de instalaciones operativas.';const list=document.createElement('div');list.className='obs-status-bars';for(const [label,n] of [...counts].sort((a,b)=>b[1]-a[1])){const item=document.createElement('div');const title=document.createElement('span');title.textContent=label;const count=document.createElement('strong');count.textContent=n;const bar=document.createElement('span');bar.className='obs-share-rail';bar.setAttribute('aria-hidden','true');const fill=document.createElement('i');fill.style.width=n/total*100+'%';bar.append(fill);item.append(title,count,bar);list.append(item);}overview.append(h,note,list);(t.closest('.table-scroll')||t).before(overview);}}}
+ if(route==='homologaciones'){main.querySelector('.sector-filter')?.classList.add('obs-technical-filter');for(const t of main.querySelectorAll('table.data-table'))t.classList.add('obs-technical-table');}
+ if(route==='territorio'&&!location.pathname.slice(root.pathname.length).split('/').filter(Boolean)[1]){const grid=main.querySelector(':scope > .sector-links');if(grid){grid.classList.add('obs-region-grid');const links=[...grid.querySelectorAll('a')];const label=document.createElement('label');label.className='obs-region-search';label.textContent='Buscar regi\u00f3n';const input=document.createElement('input');input.type='search';input.placeholder='Nombre de la regi\u00f3n';label.append(input);const status=document.createElement('p');status.className='data-note';status.setAttribute('role','status');grid.before(label,status);const update=()=>{let count=0;for(const a of links){a.hidden=!fold(a.textContent).includes(fold(input.value));if(!a.hidden)count++;}status.textContent=count+' de '+links.length+' regiones';};input.addEventListener('input',update);update();}}
+ if(route==='datos'){for(const h of main.querySelectorAll('section[data-view="estadisticas"] h2,section[data-view="datos"] h2'))h.classList.add('obs-section-title');}
+ for(const f of main.querySelectorAll('.sector-filter'))f.classList.add('obs-filter');
+ for(const t of main.querySelectorAll('.table-scroll,.sector-series-table')){if(!t.hasAttribute('tabindex'))t.tabIndex=0;if(!t.hasAttribute('role'))t.setAttribute('role','region');if(!t.hasAttribute('aria-label'))t.setAttribute('aria-label','Tabla desplazable');}
+}
+enhanceObservatories();
+
+
+function executivePanel(){
+ if(location.pathname!==root.pathname||document.body.dataset.defaultView)return;
+ const anchor=document.getElementById('editorial-home');if(!anchor)return;
+ const panel=document.createElement('section');panel.className='executive-panel section';panel.id='panel-ejecutivo';
+ panel.innerHTML='<div class="section-heading"><div><h2>Panel ejecutivo</h2><p>Exploraci\u00f3n del archivo documental indexado, no una medici\u00f3n exhaustiva de actividad nacional.</p></div><a href="'+url('radar/')+'">Ver radar completo</a></div><details class="exec-details"><summary>Explorar actividad por per\u00edodo, materia y organismo</summary><div class="exec-body"><p role="status" class="exec-status">Abre el panel para consultar los datos.</p></div></details>';
+ const brief=document.getElementById('homepage-brief');(brief||anchor).after(panel);const action=document.querySelector('.hero-actions');if(action){const a=document.createElement('a');a.href='#panel-ejecutivo';a.className='hero-secondary';a.textContent='Panel ejecutivo';a.addEventListener('click',()=>{panel.querySelector('details').open=true;});action.append(a);}
+ const details=panel.querySelector('details'),body=panel.querySelector('.exec-body');let loaded=false;
+ details.addEventListener('toggle',async()=>{if(!details.open||loaded)return;loaded=true;body.textContent='Cargando registros\u2026';
+ try{const [records,tax]=await Promise.all([load('data/records.json'),load('data/taxonomy.json')]);const rows=Array.isArray(records)?records:(records.items||[]);const categories=tax.categories||[];const categoryNames=new Map(categories.map(x=>[x.id,x.name]));
+ const typeLabels={norma:'Norma',noticia:'Noticia',evento:'Evento',consulta:'Consulta',proyecto_ley:'Proyecto de ley',votacion:'Votaci\u00f3n',indicacion:'Indicaci\u00f3n',informe_legislativo:'Informe legislativo',dictamen:'Dictamen'};
+ body.innerHTML='<div class="exec-filters"><label>Per\u00edodo <select id="exec-period"><option value="7">7 d\u00edas</option><option value="30">30 d\u00edas</option><option value="90">90 d\u00edas</option><option value="all">Todo el archivo</option></select></label><label>Materia <select id="exec-category"><option value="">Todas</option></select></label><label>Tipo <select id="exec-type"><option value="">Todos</option></select></label><label>Organismo <select id="exec-org"><option value="">Todos</option></select></label><button type="button" class="quiet-button" id="exec-reset">Restablecer</button><button type="button" class="quiet-button" id="exec-csv">CSV</button></div><p class="data-note" id="exec-date"></p><div class="exec-metrics" aria-live="polite"></div><div class="exec-visuals"><div><h3>Registros por materia</h3><p class="data-note">Un registro puede pertenecer a m\u00e1s de una materia.</p><div id="exec-categories" class="exec-bars"></div></div><div><h3>Registros por tipo</h3><div id="exec-types" class="exec-bars"></div></div></div><h3>\u00daltimos registros de la selecci\u00f3n</h3><div id="exec-recent"></div>';
+ const q=id=>panel.querySelector('#exec-'+id);for(const x of categories)q('category').add(new Option(x.name,x.id));for(const x of [...new Set(rows.map(r=>r.record_type).filter(Boolean))].sort())q('type').add(new Option(typeLabels[x]||x,x));for(const x of [...new Set(rows.map(r=>r.organization).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'es')))q('org').add(new Option(x,x));
+ const today=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());let filtered=[];
+ const bars=(el,counts,labels,select)=>{el.replaceChildren();const entries=[...counts].sort((a,b)=>b[1]-a[1]).slice(0,10),max=Math.max(1,...entries.map(x=>x[1]));if(!entries.length){el.textContent='Sin registros en esta selecci\u00f3n.';return;}for(const [key,n] of entries){const button=document.createElement('button');button.type='button';button.className='exec-bar';button.setAttribute('aria-label',(labels.get?.(key)||labels[key]||key)+': '+n+' registros; filtrar');const label=document.createElement('span');label.textContent=labels.get?.(key)||labels[key]||key;const num=document.createElement('strong');num.textContent=n;const rail=document.createElement('span');rail.className='obs-share-rail';rail.setAttribute('aria-hidden','true');const fill=document.createElement('i');fill.style.width=n/max*100+'%';rail.append(fill);button.append(label,num,rail);button.onclick=()=>{q(select).value=key;render()};el.append(button);}};
+ function render(){const period=q('period').value;const start=period==='all'?'':new Date(Date.parse(today+'T12:00:00Z')-(Number(period)-1)*86400000).toISOString().slice(0,10);
+ filtered=rows.filter(r=>{const date=day(r.published_at);return (period==='all'||(date&&date>=start&&date<=today))&&(!q('category').value||(r.category_ids||[]).includes(q('category').value))&&(!q('type').value||r.record_type===q('type').value)&&(!q('org').value||r.organization===q('org').value);});
+ q('date').textContent=period==='all'?'Archivo completo, incluye registros sin fecha de publicaci\u00f3n.':'Fecha de publicaci\u00f3n, '+start+' a '+today+' (Chile). Se excluyen registros sin fecha y futuros.';
+ const cc=new Map(),tt=new Map();for(const r of filtered){for(const c of new Set(r.category_ids||[]))cc.set(c,(cc.get(c)||0)+1);const t=r.record_type||'sin tipo';tt.set(t,(tt.get(t)||0)+1);}
+ const m=panel.querySelector('.exec-metrics');m.replaceChildren();for(const [label,v] of [['Registros indexados',filtered.length],['Organismos distintos',new Set(filtered.map(r=>r.organization).filter(Boolean)).size],['Materias presentes',cc.size]]){const card=document.createElement('div');const strong=document.createElement('strong');strong.textContent=v.toLocaleString('es-CL');const span=document.createElement('span');span.textContent=label;card.append(strong,span);m.append(card);}
+ bars(q('categories'),cc,categoryNames,'category');bars(q('types'),tt,typeLabels,'type');
+ const recent=q('recent');recent.replaceChildren();for(const r of [...filtered].sort((a,b)=>String(b.published_at||'').localeCompare(String(a.published_at||''))).slice(0,6)){const item=document.createElement('article');const linkEl=document.createElement('a');linkEl.href=safe(r.detail_url||r.url);linkEl.textContent=r.title||'Documento';const meta=document.createElement('small');meta.textContent=[day(r.published_at),r.organization].filter(Boolean).join(' \u00b7 ');item.append(meta,linkEl);recent.append(item);}if(!filtered.length)recent.textContent='No hay coincidencias.';
+ }
+ for(const id of ['period','category','type','org'])q(id).addEventListener('change',render);q('reset').onclick=()=>{q('period').value='7';for(const id of ['category','type','org'])q(id).value='';render()};
+ q('csv').onclick=()=>{const csv=v=>'"'+String(v??'').replace(/^[=+\-@]/,"'$&").replaceAll('"','""')+'"';const data=[['fecha','titulo','organismo','tipo','fuente'],...filtered.map(r=>[day(r.published_at),r.title,r.organization,r.record_type,r.url])].map(r=>r.map(csv).join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',data],{type:'text/csv;charset=utf-8'}));a.download='techscope-panel.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);};render();
+ }catch(error){loaded=false;body.textContent='No se pudo cargar el panel. Cierra y vuelve a abrir para reintentar.';console.error(error);}});
+}
+executivePanel();
+function refineDocumentFilters(){
+ const rootEl=document.querySelector('#sector-records'),type=document.querySelector('#sector-type'),query=document.querySelector('#sector-query');if(!rootEl||!type||!query)return;
+ const container=query.closest('.sector-filter');if(!container)return;
+ const label=document.createElement('label');label.textContent='Desde';const from=document.createElement('input');from.type='date';label.append(from);
+ const label2=document.createElement('label');label2.textContent='Hasta';const to=document.createElement('input');to.type='date';label2.append(to);
+ const reset=document.createElement('button');reset.type='button';reset.className='quiet-button';reset.textContent='Restablecer';
+ container.append(label,label2,reset);
+ // Additional date constraints are consumed by sector.js, including CSV export.
+ for(const input of [from,to])input.addEventListener('change',()=>{rootEl.dataset.dateFrom=from.value;rootEl.dataset.dateTo=to.value;query.dispatchEvent(new Event('input'));});
+ reset.onclick=()=>{query.value='';type.value='';from.value='';to.value='';rootEl.dataset.dateFrom='';rootEl.dataset.dateTo='';query.dispatchEvent(new Event('input'));};
+}
+refineDocumentFilters();
+
+
+function editorialPhotography(){
+ const route=location.pathname.slice(root.pathname.length).split('/').filter(Boolean)[0]||'';
+ const photos={
+  'economia-digital':['santiago','Santiago de Chile','Skyline of Santiago, Chile','https://commons.wikimedia.org/wiki/File:Skyline_of_Santiago,_Chile.jpg','CC0 1.0','https://creativecommons.org/publicdomain/zero/1.0/'],
+  'telecomunicaciones':['telecom','Antenas en Puerto Montt, Chile','Ivotoledo45','https://commons.wikimedia.org/wiki/File:Antenas_PtoMontt.jpg','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/'],
+  'data-centers':['data-center','Racks en un centro de datos en Sydney, Australia. Imagen referencial; no corresponde a un expediente chileno.','Lgate74','https://commons.wikimedia.org/wiki/File:Dcentre_racks.jpg','CC BY 3.0','https://creativecommons.org/licenses/by/3.0/'],
+  'calendario':['congreso','Congreso Nacional en Valpara\u00edso','ShootingStarMax','https://commons.wikimedia.org/wiki/File:Edificio_del_Congreso_Nacional_de_Chile_(Valpara%C3%ADso).jpg','CC BY-SA 4.0','https://creativecommons.org/licenses/by-sa/4.0/']
+ };
+ const photo=photos[route];if(!photo)return;
+ const main=document.querySelector('main');const anchor=main?.querySelector('.sector-jump')||main?.querySelector('.regulatory-hero')||main?.querySelector('.premium-breadcrumb,.breadcrumb');if(!anchor)return;
+ const figure=document.createElement('figure');figure.className='obs-editorial-photo';const img=document.createElement('img');img.src=url('assets/editorial/'+photo[0]+'.webp');img.alt=photo[1];img.loading='lazy';img.decoding='async';img.width=1100;img.height=500;
+ const cap=document.createElement('figcaption');const description=document.createElement('span');description.textContent=photo[1];const credits=document.createElement('small');const source=document.createElement('a');source.href=photo[3];source.textContent=photo[2];const license=document.createElement('a');license.href=photo[5];license.textContent=photo[4];credits.append(source,document.createTextNode(' \u00b7 '),license,document.createTextNode(' \u00b7 Redimensionada y convertida a WebP.'));cap.append(description,credits);figure.append(img,cap);anchor.after(figure);
+}
+editorialPhotography();
+
 })();

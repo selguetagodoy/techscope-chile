@@ -592,13 +592,13 @@
   function updateLegend(rows){
     const vals=rows.map(r=>r.pct).filter(v=>v!=null&&Number.isFinite(Number(v))).map(Number).sort((a,b)=>a-b);
     const q=p=>{const i=(vals.length-1)*p, lo=Math.floor(i);return vals[lo]+(vals[Math.ceil(i)]-vals[lo])*(i-lo);};
-    thresholds=vals.length?[q(.25),q(.5),q(.75)]:[25,50,75];
-    const edges=[vals.length?vals[0]:0,...thresholds,vals.length?vals.at(-1):100];
-    $('map-legend').innerHTML='<strong>'+(vals.length?'Cuartiles del indicador ('+esc(mapUnit())+')':'Sin datos para el indicador')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtValue(v,mapUnit(),1)+'–'+fmtValue(edges[i+1],mapUnit(),1)+'</span>').join('')+'<span>Gris: sin dato</span>';
+    const fixed=$('map-scale')?.value==='fixed'&&mapUnit()==='%';thresholds=fixed?[25,50,75]:vals.length?[q(.25),q(.5),q(.75)]:[25,50,75];
+    const edges=fixed?[0,25,50,75,100]:[vals.length?vals[0]:0,...thresholds,vals.length?vals.at(-1):100];
+    $('map-legend').innerHTML='<strong>'+(vals.length?(fixed?'Intervalos fijos':'Cuartiles del indicador')+' ('+esc(mapUnit())+')':'Sin datos para el indicador')+'</strong>'+edges.slice(0,4).map((v,i)=>'<span><i class="legend-swatch l'+(i+1)+'"></i>'+fmtValue(v,mapUnit(),1)+'–'+fmtValue(edges[i+1],mapUnit(),1)+'</span>').join('')+'<span><i class="legend-swatch" style="background:#E2E8F0"></i>Sin dato</span>';
   }
   function pctColor(value) {if(value==null)return '#E2E8F0';return value<thresholds[0]?'#DCE7F5':value<thresholds[1]?'#93B4DF':value<thresholds[2]?'#3B6EB5':'#0B2545';}
   function renderMap() {
-    const features=window.territoryGeo?.features||[];
+    const allFeatures=window.territoryGeo?.features||[];const selectedRegion=$('territory-region')?.value;const features=selectedRegion?allFeatures.filter(f=>String(f.properties?.cut_reg).padStart(2,'0')===String(selectedRegion).padStart(2,'0')):allFeatures;
     const hasCommunes=(statistics.territories?.communes||[]).length>0||!!window.TechScopeInclusion?.loaded();
     const communeOption=$('map-level').querySelector('option[value="commune"]');communeOption.disabled=!hasCommunes;
     if(!hasCommunes&&$('map-level').value==='commune')$('map-level').value='region';
@@ -628,7 +628,7 @@
       const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
       const name=useCommune?(p.comuna||data?.name):(p.region||data?.name);
       layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
-      layer.on('click',()=>{if(data)showTerritory(data);});
+      layer.on('click',()=>{if(data)showTerritory(data);});layer.on('mouseover',()=>layer.setStyle({weight:2,color:'#087F80',fillOpacity:.9}));layer.on('mouseout',()=>mapLayer?.resetStyle(layer));
     }}).addTo(map);
     const bounds=mapLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
     const mapYear=window.territoryGeo?.metadata?.reference_year||'referencial';
@@ -734,6 +734,13 @@
     for(const [id,scope] of [['radar-official','official'],['radar-media','media']])$(id).addEventListener('click',()=>{radarScope=scope;mediaSelect.hidden=scope!=='media';radarPage=1;for(const [i,v] of [['radar-official','official'],['radar-media','media']])$(i).setAttribute('aria-pressed',String(v===scope));renderRecords();});
     $('radar-sort').addEventListener('change',()=>{radarPage=1;renderRecords();});
     $('download-json').addEventListener('click',()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(matchingRecords(),null,2)],{type:'application/json'}));a.download='techscope-radar.json';a.click();URL.revokeObjectURL(a.href);});
+    const atlasToolbar=document.querySelector('.atlas-toolbar');
+    if(atlasToolbar&&!$('map-scale')){
+      const scaleLabel=document.createElement('label');scaleLabel.textContent='Escala cartogr\u00e1fica';const scale=document.createElement('select');scale.id='map-scale';scale.add(new Option('Cuartiles de la selecci\u00f3n','quantile'));scale.add(new Option('Intervalos fijos (0-100%)','fixed'));scaleLabel.append(scale);atlasToolbar.append(scaleLabel);
+      const syncScale=()=>{const fixed=scale.options[1];fixed.disabled=mapUnit()!=='%';if(fixed.disabled&&scale.value==='fixed')scale.value='quantile';};scale.addEventListener('change',()=>{syncScale();ensureAtlas().then(()=>renderMap())});$('map-service').addEventListener('change',syncScale);syncScale();
+      const reset=document.createElement('button');reset.type='button';reset.className='quiet-button';reset.textContent='Vista nacional';reset.onclick=()=>{$('territory-region').value='';renderTerritoryTable();ensureAtlas().then(()=>renderMap());};atlasToolbar.append(reset);
+      const download=document.createElement('button');download.type='button';download.className='quiet-button';download.textContent='Descargar tabla CSV';download.onclick=()=>{const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value);const metric=window.TechScopeInclusion?.metric($('map-service').value);const source=metric?.source||'INE / Censo 2024';const period=metric?.period||statistics.territories?.reference_period||'2024';const csv=[['territorio','codigo','valor','unidad','periodo','fuente'],...rows.map(r=>[r.name,r.code,r.pct,mapUnit(),period,source])].map(r=>r.map(csvCell).join(',')).join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download='techscope-atlas.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);};atlasToolbar.append(download);
+    }
     for(const id of ['map-service','map-level','territory-region'])$(id).addEventListener('change',()=>{renderTerritoryTable();ensureAtlas().then(()=>renderMap());});
     $('purchase-search').addEventListener('input',renderPurchases);$('purchase-status').addEventListener('change',renderPurchases);$('purchase-region').addEventListener('change',renderPurchases);
     $('source-catalog-search').addEventListener('input',renderSourceCatalog);$('source-catalog-class').addEventListener('change',renderSourceCatalog);
