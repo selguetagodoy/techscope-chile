@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "cut": "2026-11-30T00:23:19Z",
+  "cut": "2026-11-30T00:45:06Z",
   "record_count": 685,
   "record_types": {
     "evento": 8,
@@ -197,6 +197,7 @@
     }
   ],
   "other_fields": [
+    "active_at_last_cut",
     "agenda_active",
     "agenda_retired_at",
     "amount",
