@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:09:28Z",
+  "generated_at": "2026-11-30T20:31:48Z",
   "items": [
     {
       "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
@@ -29,6 +29,12 @@
       "updated_at": "2026-11-30T17:18:35Z",
       "last_change_at": "2026-11-30T17:18:35Z",
       "content_hash": "7c792783f39dc0de3bde63e21807203d85a8c4e47b9ae3b7b969c9d3901c7735",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/ee5af5658a58aa3e7275ad3a/"
     },
@@ -67,6 +73,12 @@
       "updated_at": "2026-11-29T22:43:07Z",
       "last_change_at": "2026-11-29T22:43:07Z",
       "content_hash": "10ea03060c554dd17ba049ad96484605eedd04da3d4977378705d6e801bcbd48",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/c3e65c6393bc397ccba6cd35/"
     },
@@ -101,6 +113,12 @@
       "updated_at": "2026-11-29T22:43:07Z",
       "last_change_at": "2026-11-29T22:43:07Z",
       "content_hash": "073c8c1d7b99dc9b34b7a8460982f9c01edf278a4cd77c6f6571092d36784971",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/440baabec7786d6ffaa11edb/"
     },
@@ -140,6 +158,12 @@
       "updated_at": "2026-11-29T22:43:07Z",
       "last_change_at": "2026-11-29T22:43:07Z",
       "content_hash": "2368bbe301bfc152d13fb757839124562e3ee9c596bfb04cc4293b534e0ff4b8",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/1fcf0e62b04e8c3b193107cf/"
     },
@@ -173,6 +197,12 @@
       "updated_at": "2026-11-29T22:43:07Z",
       "last_change_at": "2026-11-29T22:43:07Z",
       "content_hash": "6a505cc474ee53a8e98ca5b348aebfd872e4fa65bf2dfac393560791481ab9c9",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/1e04e5b6d85b94a1e74d60af/"
     },
@@ -209,6 +239,12 @@
       "updated_at": "2026-11-29T20:39:31Z",
       "last_change_at": "2026-11-29T20:39:31Z",
       "content_hash": "28eeb971ae1698db61ae3699b8c645eaef7289f538a370f1e79b9b533fcd8ef4",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/2b7e69636cbc823020580c80/"
     },
@@ -245,6 +281,12 @@
       "updated_at": "2026-11-29T20:39:31Z",
       "last_change_at": "2026-11-29T20:39:31Z",
       "content_hash": "fcfce1a1710388b6843d6ed1de4831830024d694239c02407b0083124809c7e8",
+      "link_check": {
+        "checked_at": "2026-11-30T20:30:38Z",
+        "status_code": 403,
+        "status": "http_error",
+        "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/d51f6a661c692134212e7e67/"
     }

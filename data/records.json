@@ -21,7 +21,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T18:26:00Z",
     "last_change_at": "2026-11-30T18:26:00Z",
-    "content_hash": "89c86f8d3d0741980ac7483bb559c7f4b5af6a50ce9d83cdda89d354f6764e0f"
+    "content_hash": "89c86f8d3d0741980ac7483bb559c7f4b5af6a50ce9d83cdda89d354f6764e0f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar"
+    }
   },
   {
     "id": "press-general-df-index:https://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
@@ -47,7 +53,13 @@
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
     "last_seen_at": "2026-11-30T19:05:33Z",
-    "content_hash": "0ac7ddae59069b1db7d279c78655ec594a0a101ad26d488ea06f49d3a9877828"
+    "content_hash": "0ac7ddae59069b1db7d279c78655ec594a0a101ad26d488ea06f49d3a9877828",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar"
+    }
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130140714.html",
@@ -67,7 +79,13 @@
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
     "last_seen_at": "2026-11-30T19:05:33Z",
-    "content_hash": "37b622cca5d4dad5b1d522db06af62d54740884eafbcd5615a2bbcc2dae950d4"
+    "content_hash": "37b622cca5d4dad5b1d522db06af62d54740884eafbcd5615a2bbcc2dae950d4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por"
+    }
   },
   {
     "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
@@ -96,7 +114,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "7c792783f39dc0de3bde63e21807203d85a8c4e47b9ae3b7b969c9d3901c7735"
+    "content_hash": "7c792783f39dc0de3bde63e21807203d85a8c4e47b9ae3b7b969c9d3901c7735",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "senado-agenda:1cb0168be04f89402be40ae7",
@@ -134,7 +158,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "46f40fd46b5fb75dd8bc81d601adb8c1903df22077dc441e7548c918f3efe3c9"
+    "content_hash": "46f40fd46b5fb75dd8bc81d601adb8c1903df22077dc441e7548c918f3efe3c9",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "cgr-dictamenes:OF224495N26",
@@ -173,7 +203,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "606875c13f4bc72d3530afd91acb0aece4d8b4a8cb2e4f4e6d346541c2c8d2ff"
+    "content_hash": "606875c13f4bc72d3530afd91acb0aece4d8b4a8cb2e4f4e6d346541c2c8d2ff",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF224495N26/html"
+    }
   },
   {
     "id": "press-general-df-index:https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por",
@@ -195,7 +231,13 @@
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
     "last_seen_at": "2026-11-30T19:05:33Z",
-    "content_hash": "e118738d91471dbaed6d9ac42254e7189bd1ef8110f7f613ca54fd135ead90f5"
+    "content_hash": "e118738d91471dbaed6d9ac42254e7189bd1ef8110f7f613ca54fd135ead90f5",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por"
+    }
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=325425",
@@ -215,7 +257,13 @@
     "last_seen_at": "2026-11-30T18:26:00Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "5e1c46a181b226e0766ed33da2cec3026cd89b82e7e749bbf7ab166ee18e6741"
+    "content_hash": "5e1c46a181b226e0766ed33da2cec3026cd89b82e7e749bbf7ab166ee18e6741",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://chocale.cl/2026/11/samsung-galaxy-tab-s12-ultra-una-tablet-que-parece-notebook/"
+    }
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127164204.html",
@@ -235,7 +283,13 @@
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
     "last_seen_at": "2026-11-30T19:05:33Z",
-    "content_hash": "9da15dc0633162a43b44b2e706d20725c528130a709098e90fa96869924c3c51"
+    "content_hash": "9da15dc0633162a43b44b2e706d20725c528130a709098e90fa96869924c3c51",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/industria/movistar-chile-eleva-su-ebitda-32-en-el-tercer-trimestre-pero-amplia-su"
+    }
   },
   {
     "id": "cgr-dictamenes:D502N26",
@@ -274,7 +328,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T13:14:43Z",
     "last_change_at": "2026-11-30T13:14:43Z",
-    "content_hash": "a0064c08b26bc8a7f7382d4f3d28f4c8610592882f21162568068f370ee7aa5b"
+    "content_hash": "a0064c08b26bc8a7f7382d4f3d28f4c8610592882f21162568068f370ee7aa5b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D502N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D481N26",
@@ -313,7 +373,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T13:14:43Z",
     "last_change_at": "2026-11-30T13:14:43Z",
-    "content_hash": "3e9ac8d1ae0d1c960ec7c205ba54e8b3b9ceda729605260982f77c7fb67a859f"
+    "content_hash": "3e9ac8d1ae0d1c960ec7c205ba54e8b3b9ceda729605260982f77c7fb67a859f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D481N26/html"
+    }
   },
   {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=278830",
@@ -333,7 +399,13 @@
     "last_seen_at": "2026-11-30T17:18:35Z",
     "updated_at": "2026-11-30T13:14:43Z",
     "last_change_at": "2026-11-30T13:14:43Z",
-    "content_hash": "61cb7bee27bdce4874c70829d79fd5ec2985607362cbb89184e9d89679945a44"
+    "content_hash": "61cb7bee27bdce4874c70829d79fd5ec2985607362cbb89184e9d89679945a44",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://pisapapeles.net/chatgpt-para-android-podria-hacer-llamadas-y-enviar-sms-desde-el-telefono/"
+    }
   },
   {
     "id": "press-special-energiaestrategica:https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
@@ -359,7 +431,13 @@
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
     "last_seen_at": "2026-11-30T19:05:33Z",
-    "content_hash": "62546e5a5138abc6c2326152747994311320cb56fae2b55a5411fd2d2c09466c"
+    "content_hash": "62546e5a5138abc6c2326152747994311320cb56fae2b55a5411fd2d2c09466c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile"
+    }
   },
   {
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
@@ -392,7 +470,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T19:05:33Z",
     "last_change_at": "2026-11-30T19:05:33Z",
-    "content_hash": "5c51de88a601b59adc7f9b516009241f01da536e3be3572c00384f5fa3a8a274"
+    "content_hash": "5c51de88a601b59adc7f9b516009241f01da536e3be3572c00384f5fa3a8a274",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf"
+    }
   },
   {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html",
@@ -417,7 +501,13 @@
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
     "last_seen_at": "2026-11-30T17:18:35Z",
-    "content_hash": "3e443cf04ae9910384151583de298ce20d157045e0373aa93412bd90a9b97b64"
+    "content_hash": "3e443cf04ae9910384151583de298ce20d157045e0373aa93412bd90a9b97b64",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-115287.html"
+    }
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261127/pags/20261127191536.html",
@@ -441,7 +531,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T13:14:43Z",
     "last_change_at": "2026-11-30T13:14:43Z",
-    "content_hash": "e8abfda847e3f2ada978153307016fe9f9a5b5031c9f8e93d67aa013f4436e5c"
+    "content_hash": "e8abfda847e3f2ada978153307016fe9f9a5b5031c9f8e93d67aa013f4436e5c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi"
+    }
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=328405",
@@ -461,7 +557,13 @@
     "last_seen_at": "2026-11-30T18:26:00Z",
     "updated_at": "2026-11-30T11:03:40Z",
     "last_change_at": "2026-11-30T11:03:40Z",
-    "content_hash": "d69ff1e05a5774ba81e59f1db0a8e23070548d435e628a3f0d3514f400cc6889"
+    "content_hash": "d69ff1e05a5774ba81e59f1db0a8e23070548d435e628a3f0d3514f400cc6889",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://chocale.cl/2026/11/tdlc-aprueba-que-otras-tarjetas-de-prepago-puedan-recargarse-en-estaciones-de-metro/"
+    }
   },
   {
     "id": "camara-agenda:html:2026-49:2026-12-03:futuro ciencias tecnologia conocimiento e innovacion:10:00",
@@ -497,7 +599,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "10ea03060c554dd17ba049ad96484605eedd04da3d4977378705d6e801bcbd48"
+    "content_hash": "10ea03060c554dd17ba049ad96484605eedd04da3d4977378705d6e801bcbd48",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+    }
   },
   {
     "id": "camara-agenda:html:2026-49:2026-12-02:mujeres y equidad de genero:15:00",
@@ -529,7 +637,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "073c8c1d7b99dc9b34b7a8460982f9c01edf278a4cd77c6f6571092d36784971"
+    "content_hash": "073c8c1d7b99dc9b34b7a8460982f9c01edf278a4cd77c6f6571092d36784971",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+    }
   },
   {
     "id": "camara-agenda:html:2026-49:2026-12-01:obras publicas transportes y telecomunicaciones:17:30",
@@ -566,7 +680,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "2368bbe301bfc152d13fb757839124562e3ee9c596bfb04cc4293b534e0ff4b8"
+    "content_hash": "2368bbe301bfc152d13fb757839124562e3ee9c596bfb04cc4293b534e0ff4b8",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+    }
   },
   {
     "id": "camara-agenda:html:2026-49:2026-12-01:cei 13 relativa a desinformacion, manipulacion algoritmica de plataformas:08:30",
@@ -597,7 +717,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "6a505cc474ee53a8e98ca5b348aebfd872e4fa65bf2dfac393560791481ab9c9"
+    "content_hash": "6a505cc474ee53a8e98ca5b348aebfd872e4fa65bf2dfac393560791481ab9c9",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
+    }
   },
   {
     "id": "senado-agenda:f0120fc9105dbc41002d4965",
@@ -631,7 +757,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T20:39:31Z",
     "last_change_at": "2026-11-29T20:39:31Z",
-    "content_hash": "28eeb971ae1698db61ae3699b8c645eaef7289f538a370f1e79b9b533fcd8ef4"
+    "content_hash": "28eeb971ae1698db61ae3699b8c645eaef7289f538a370f1e79b9b533fcd8ef4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "senado-agenda:2d651127e070f3e1dc4f2470",
@@ -665,7 +797,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T20:39:31Z",
     "last_change_at": "2026-11-29T20:39:31Z",
-    "content_hash": "fcfce1a1710388b6843d6ed1de4831830024d694239c02407b0083124809c7e8"
+    "content_hash": "fcfce1a1710388b6843d6ed1de4831830024d694239c02407b0083124809c7e8",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "cgr-dictamenes:OF219223N26",
@@ -704,7 +842,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "9ff41354f803ee1893a219fa0ee67d4e3c9af77a5fb86d1bda57040b1a96fc91"
+    "content_hash": "9ff41354f803ee1893a219fa0ee67d4e3c9af77a5fb86d1bda57040b1a96fc91",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF219223N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF217166N26",
@@ -743,7 +887,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "1e5988e54e441eb1297e3842aeee2f232f9144994a771c678ffd9465fa234eaa"
+    "content_hash": "1e5988e54e441eb1297e3842aeee2f232f9144994a771c678ffd9465fa234eaa",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF217166N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF216968N26",
@@ -782,7 +932,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "924e15dae9f772081fc10a7121d9ac4e998b30c7fd99f1dea9a629457e47b922"
+    "content_hash": "924e15dae9f772081fc10a7121d9ac4e998b30c7fd99f1dea9a629457e47b922",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF216968N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF216532N26",
@@ -821,7 +977,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "c37cf01623e184c2201f6d44025a5c35649c1dd06d34462cc43421ce05bb34a3"
+    "content_hash": "c37cf01623e184c2201f6d44025a5c35649c1dd06d34462cc43421ce05bb34a3",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF216532N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF211625N26",
@@ -860,7 +1022,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "d4f71c472e21eda1bac4b34644a5aea7900aa47e8cb5b94bf9ae751d64729f2c"
+    "content_hash": "d4f71c472e21eda1bac4b34644a5aea7900aa47e8cb5b94bf9ae751d64729f2c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF211625N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF206333N26",
@@ -899,7 +1067,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "c0ddf6c006c6e553d2bad4272d388db8e4074e318be36d57e0e915e742816bb3"
+    "content_hash": "c0ddf6c006c6e553d2bad4272d388db8e4074e318be36d57e0e915e742816bb3",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF206333N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF205177N26",
@@ -938,7 +1112,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "a0b963be9b5dbe708e812f11d9a7f957ae95a039a6e9b6433c3e7b872e9161bb"
+    "content_hash": "a0b963be9b5dbe708e812f11d9a7f957ae95a039a6e9b6433c3e7b872e9161bb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF205177N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF199425N26",
@@ -977,7 +1157,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "c841cccfad4b6ca418ef23da99fb468dd30f1160e15aa35d587eecd24409560e"
+    "content_hash": "c841cccfad4b6ca418ef23da99fb468dd30f1160e15aa35d587eecd24409560e",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF199425N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF198294N26",
@@ -1016,7 +1202,13 @@
     "last_seen_at": "2026-11-30T13:14:43Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "2e8a74354c64df896fed58fdca68e0e3c1c0e77c49cf7f73ee536f16275f6a5f"
+    "content_hash": "2e8a74354c64df896fed58fdca68e0e3c1c0e77c49cf7f73ee536f16275f6a5f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF198294N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF192297N26",
@@ -1055,7 +1247,13 @@
     "last_seen_at": "2026-11-30T11:08:53Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "4fe21c1680c63f5a75b69103a2f731ab79aeac31703ec1d128799a7e41732dc8"
+    "content_hash": "4fe21c1680c63f5a75b69103a2f731ab79aeac31703ec1d128799a7e41732dc8",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF192297N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF187341N26",
@@ -1093,7 +1291,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "193c168d0de8ca372e24d973838032f41ff78d747d00ade3fee7e727e270ac93"
+    "content_hash": "193c168d0de8ca372e24d973838032f41ff78d747d00ade3fee7e727e270ac93",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF187341N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:OF186540N26",
@@ -1132,7 +1336,13 @@
     "last_seen_at": "2026-11-30T11:08:53Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "eff94c34fc6c3fe4ae56424a430f9bf604f9f113d725a003c0680c24dbec2404"
+    "content_hash": "eff94c34fc6c3fe4ae56424a430f9bf604f9f113d725a003c0680c24dbec2404",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF186540N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:E582569N24",
@@ -1168,7 +1378,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "e9b113a8399faddae27e29c8697cb83f31ab30f020b4f84ca3e872d378768948"
+    "content_hash": "e9b113a8399faddae27e29c8697cb83f31ab30f020b4f84ca3e872d378768948",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/E582569N24/html"
+    }
   },
   {
     "id": "cgr-dictamenes:E552288N24",
@@ -1204,7 +1420,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "6b326fe206d3a16ed9c43f51db4243452e186220a6a0c34415dc92bf957a288b"
+    "content_hash": "6b326fe206d3a16ed9c43f51db4243452e186220a6a0c34415dc92bf957a288b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/E552288N24/html"
+    }
   },
   {
     "id": "cgr-dictamenes:E146321N25",
@@ -1243,7 +1465,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "7a08fb6d38f2945f6d812c519b120088dd3900ace5ec899af288dd297f0181a4"
+    "content_hash": "7a08fb6d38f2945f6d812c519b120088dd3900ace5ec899af288dd297f0181a4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/E146321N25/html"
+    }
   },
   {
     "id": "cgr-dictamenes:E111750N25",
@@ -1279,7 +1507,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "9bbe40808b4ec042b9311e80ff916c946987f255f3dbb29899dc3d17e7665496"
+    "content_hash": "9bbe40808b4ec042b9311e80ff916c946987f255f3dbb29899dc3d17e7665496",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/E111750N25/html"
+    }
   },
   {
     "id": "cgr-dictamenes:E106866N25",
@@ -1318,7 +1552,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "e7f59c419c74038c7c0abdf7e6e5064e1b288c0ad789ca393f0ee374b686656c"
+    "content_hash": "e7f59c419c74038c7c0abdf7e6e5064e1b288c0ad789ca393f0ee374b686656c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/E106866N25/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D449N26",
@@ -1357,7 +1597,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "10510a720d90e25cf7231318df8085493732b84bf5289f9cb3235e14996cda60"
+    "content_hash": "10510a720d90e25cf7231318df8085493732b84bf5289f9cb3235e14996cda60",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D449N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D429N26",
@@ -1395,7 +1641,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "b56a057fcf2c70da61ab1b705bd7801d1a7039796001bf312e8c64c3b443f101"
+    "content_hash": "b56a057fcf2c70da61ab1b705bd7801d1a7039796001bf312e8c64c3b443f101",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D429N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D352N26",
@@ -1433,7 +1685,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "d71609ae1ebca3ef482130dbf761c6c55a37e17cc63a9170f5846b964120d7ee"
+    "content_hash": "d71609ae1ebca3ef482130dbf761c6c55a37e17cc63a9170f5846b964120d7ee",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D352N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D32N26",
@@ -1471,7 +1729,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "8197283300f8e584d9b7b36cd4cad2a0cc52d080cc244b24f6ccea70f071fe59"
+    "content_hash": "8197283300f8e584d9b7b36cd4cad2a0cc52d080cc244b24f6ccea70f071fe59",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D32N26/html"
+    }
   },
   {
     "id": "cgr-dictamenes:D198N26",
@@ -1509,7 +1773,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
-    "content_hash": "10e82c99fe87836c33b4fcc22fc9bfeed97d24e12db2e47e62c862d21e7f6922"
+    "content_hash": "10e82c99fe87836c33b4fcc22fc9bfeed97d24e12db2e47e62c862d21e7f6922",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D198N26/html"
+    }
   },
   {
     "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/",
@@ -1535,7 +1805,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T02:46:15Z",
     "last_change_at": "2026-11-30T02:46:15Z",
-    "content_hash": "ad8bc941e6fa50fb131898dec72667192913f9ebb386312b92fe8754418d85c0"
+    "content_hash": "ad8bc941e6fa50fb131898dec72667192913f9ebb386312b92fe8754418d85c0",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/"
+    }
   },
   {
     "id": "senado-agenda:94a6979d1ed47b85716b9f91",
@@ -1567,7 +1843,13 @@
     "last_change_at": "2026-11-29T20:39:31Z",
     "content_hash": "410ac041d70135d0b3b0f194c9891a0defaf8a7a2e52226ac7c4d0c2a5484603",
     "agenda_active": false,
-    "agenda_retired_at": "2026-11-29T20:39:31Z"
+    "agenda_retired_at": "2026-11-29T20:39:31Z",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "senado-agenda:89f3c35f57d9830a227ffcfa",
@@ -1606,7 +1888,13 @@
     "last_change_at": "2026-11-29T20:39:31Z",
     "content_hash": "6e6f92edffa05e62ffe11bfc1a01b9c04aef3c1c904627813c1ee3b145cc9b31",
     "agenda_active": false,
-    "agenda_retired_at": "2026-11-29T20:39:31Z"
+    "agenda_retired_at": "2026-11-29T20:39:31Z",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+    }
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=327738",
@@ -1626,7 +1914,13 @@
     "last_seen_at": "2026-11-30T17:18:35Z",
     "updated_at": "2026-11-29T15:34:08Z",
     "last_change_at": "2026-11-29T15:34:08Z",
-    "content_hash": "e56f6780be3fe90c8fde306164f4f00cba87a9002609eb08f5b7550440e9b7d7"
+    "content_hash": "e56f6780be3fe90c8fde306164f4f00cba87a9002609eb08f5b7550440e9b7d7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://chocale.cl/2026/11/pedidosya-ofrecera-tres-meses-gratis-de-membresia-plus-a-clientes-mastercard/"
+    }
   },
   {
     "id": "sec-protocol-consultations:https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf",
@@ -1657,7 +1951,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T14:33:11Z",
     "last_change_at": "2026-11-29T14:33:11Z",
-    "content_hash": "d384c3ba7fb6a39141f472492ac1cdd3803adf32108a4e53cb8dc4e555c93a61"
+    "content_hash": "d384c3ba7fb6a39141f472492ac1cdd3803adf32108a4e53cb8dc4e555c93a61",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.sec.cl/sitio-web/wp-content/uploads/2026/05/PE-N-8-12_2026-Estacion-de-Energia-Portatil.pdf"
+    }
   },
   {
     "id": "senado-tramitacion:18858-04",
@@ -1686,7 +1986,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "3cfba75d4f295df51e75e9dc31f5537ea58f5ad1f51661eca7dfef04fdb48ecb"
+    "content_hash": "3cfba75d4f295df51e75e9dc31f5537ea58f5ad1f51661eca7dfef04fdb48ecb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18858"
+    }
   },
   {
     "id": "senado-tramitacion:18829-15",
@@ -1711,7 +2017,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "41f8b8708e59f492770fc4c64240218fbde80c3bb7a7811702225c6586fa6996"
+    "content_hash": "41f8b8708e59f492770fc4c64240218fbde80c3bb7a7811702225c6586fa6996",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18829"
+    }
   },
   {
     "id": "senado-tramitacion:18820-19",
@@ -1742,7 +2054,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "418fd584d148ead188ed5277a99c4f643ca947f334df67f64369e469a011b32b"
+    "content_hash": "418fd584d148ead188ed5277a99c4f643ca947f334df67f64369e469a011b32b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18820"
+    }
   },
   {
     "id": "senado-tramitacion:18765-07",
@@ -1771,7 +2089,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "5f0047926271f58b32bc53e45be6de2d4aff49c1d4d6fbce403a0a439a4105ee"
+    "content_hash": "5f0047926271f58b32bc53e45be6de2d4aff49c1d4d6fbce403a0a439a4105ee",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18765"
+    }
   },
   {
     "id": "senado-tramitacion:18758-15",
@@ -1800,7 +2124,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "d6ef6e2472595c9e233ef7f952b29b9b90994a9d16d905c1eb2b5a6386fd072c"
+    "content_hash": "d6ef6e2472595c9e233ef7f952b29b9b90994a9d16d905c1eb2b5a6386fd072c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18758"
+    }
   },
   {
     "id": "senado-tramitacion:18704-19",
@@ -1825,7 +2155,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "c184e80c618763340a11369a6f8a02fc9b70e1118f96464e6f67e0d5d3495768"
+    "content_hash": "c184e80c618763340a11369a6f8a02fc9b70e1118f96464e6f67e0d5d3495768",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18704"
+    }
   },
   {
     "id": "senado-tramitacion:18699-07",
@@ -1850,7 +2186,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "16e5d9324bce2d7b3b5f3e3c43777f224355d74519846104edf3663a0eaca5d6"
+    "content_hash": "16e5d9324bce2d7b3b5f3e3c43777f224355d74519846104edf3663a0eaca5d6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18699"
+    }
   },
   {
     "id": "senado-tramitacion:18696-07",
@@ -1875,7 +2217,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "3233985ac93d144e36d63bf507458aa09d3ef8610a2fe1b00d5cf0b1d821af06"
+    "content_hash": "3233985ac93d144e36d63bf507458aa09d3ef8610a2fe1b00d5cf0b1d821af06",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18696"
+    }
   },
   {
     "id": "senado-tramitacion:18669-06",
@@ -1904,7 +2252,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "4e885f0b7ced7c6fc1a61e0aaa398552dfd320759771b867ad615faf2cd01bcc"
+    "content_hash": "4e885f0b7ced7c6fc1a61e0aaa398552dfd320759771b867ad615faf2cd01bcc",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18669"
+    }
   },
   {
     "id": "senado-tramitacion:18667-07",
@@ -1929,7 +2283,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "da02b5b1f14becab35de39ea5273858a1c66d1165df14487cd5cbe991f60a19b"
+    "content_hash": "da02b5b1f14becab35de39ea5273858a1c66d1165df14487cd5cbe991f60a19b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18667"
+    }
   },
   {
     "id": "senado-tramitacion:18642-07",
@@ -1954,7 +2314,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "cea47e5271fe24a2232ee346e62bcb7fa592db68d2293379df7baa7cb993862d"
+    "content_hash": "cea47e5271fe24a2232ee346e62bcb7fa592db68d2293379df7baa7cb993862d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18642"
+    }
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=327888",
@@ -1974,7 +2340,13 @@
     "last_seen_at": "2026-11-30T11:03:40Z",
     "updated_at": "2026-11-30T09:44:19Z",
     "last_change_at": "2026-11-30T09:44:19Z",
-    "content_hash": "448ab001e37e094926f39e1b8312d0a82935e68581010875cdf67ccaf16fff75"
+    "content_hash": "448ab001e37e094926f39e1b8312d0a82935e68581010875cdf67ccaf16fff75",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://chocale.cl/2026/11/susana-jimenez-presidenta-de-la-cpc-es-el-sector-privado-el-llamado-a-redinamizar-la-economia/"
+    }
   },
   {
     "id": "anci-normativa:https://www.leychile.cl/Navegar?idNorma=1059778",
@@ -2001,7 +2373,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "6aa40cec55fcdda1f07f1dadc45e87268b16cd16ea77d6257e3b9a47a558eac1"
+    "content_hash": "6aa40cec55fcdda1f07f1dadc45e87268b16cd16ea77d6257e3b9a47a558eac1",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl:443/leychile/Navegar?idNorma=1059778"
+    }
   },
   {
     "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1198702;;;",
@@ -2028,7 +2406,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "03d8cec2faa75fe69423f72dddc5ffd77fae1e8747fa4fa5d5eb5a6421ce1182"
+    "content_hash": "03d8cec2faa75fe69423f72dddc5ffd77fae1e8747fa4fa5d5eb5a6421ce1182",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1198702%3B%3B%3B"
+    }
   },
   {
     "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1185563",
@@ -2055,7 +2439,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "ab0237b057b46d13de9e157b057ce12317d3833505a87a54fcb624008eb79dc6"
+    "content_hash": "ab0237b057b46d13de9e157b057ce12317d3833505a87a54fcb624008eb79dc6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1185563"
+    }
   },
   {
     "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1169585",
@@ -2078,7 +2468,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "de3706b014627a4cd3cc1c2f94c2a999e13e16e3b33cae36bed898efc1209a2c"
+    "content_hash": "de3706b014627a4cd3cc1c2f94c2a999e13e16e3b33cae36bed898efc1209a2c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1169585"
+    }
   },
   {
     "id": "anci-normativa:https://www.bcn.cl/leychile/navegar?idNorma=1106936",
@@ -2101,7 +2497,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "62d3e9084a55855af78f654251efcb206ce6366a70e9dab5058d83c26f5cf677"
+    "content_hash": "62d3e9084a55855af78f654251efcb206ce6366a70e9dab5058d83c26f5cf677",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1106936"
+    }
   },
   {
     "id": "anci-normativa:https://anci.gob.cl/documents/4811/DD_3849250_251128_P.pdf",
@@ -2129,7 +2531,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "9d18aec73433ca06ca02b9dd8653d29e7d13c3947dccdfe16107d27ff1972f03"
+    "content_hash": "9d18aec73433ca06ca02b9dd8653d29e7d13c3947dccdfe16107d27ff1972f03",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/documents/4811/DD_3849250_251128_P.pdf"
+    }
   },
   {
     "id": "anci-normativa:https://anci.gob.cl/documents/4734/PLAN_DE_ACCI%C3%93N_DE_LA_POL%C3%8DTICA_NACIONAL_DE_CIBERSEGURIDAD.pdf",
@@ -2157,7 +2565,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "79481c1d1767338c0d504faa12e4c8721d88d9026bfac4b014a7b5bbfb628736"
+    "content_hash": "79481c1d1767338c0d504faa12e4c8721d88d9026bfac4b014a7b5bbfb628736",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/documents/4734/PLAN_DE_ACCI%C3%93N_DE_LA_POL%C3%8DTICA_NACIONAL_DE_CIBERSEGURIDAD.pdf"
+    }
   },
   {
     "id": "anci-normativa:https://anci.gob.cl/documents/4712/DD_2777819_250603_P.pdf",
@@ -2185,7 +2599,13 @@
     "updated_at": "2026-11-29T01:29:44Z",
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
-    "content_hash": "159ca7c60bc9649d59c6980160ea56c29097d012bbf816839e6b6beb84d51486"
+    "content_hash": "159ca7c60bc9649d59c6980160ea56c29097d012bbf816839e6b6beb84d51486",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/documents/4712/DD_2777819_250603_P.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-f517796a7a8ef174ccbecb4e",
@@ -2255,7 +2675,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "9115eac8eb223f2485bb7b640e234e3803cb7535f360cbd5ab07c70f58aa9593"
+    "content_hash": "9115eac8eb223f2485bb7b640e234e3803cb7535f360cbd5ab07c70f58aa9593",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/07/NT_Suspension_v_final.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-f293828fb0709c962b0e0d4c",
@@ -2345,7 +2771,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "77b24bcb1534b311630649bb05145ceffef7807c6f82bcd6ab83be3767fff6bb"
+    "content_hash": "77b24bcb1534b311630649bb05145ceffef7807c6f82bcd6ab83be3767fff6bb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/09/20250923_RE_bloqueo_equipos.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-ec46b38e21327b9f68d0ac9d",
@@ -2427,7 +2859,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "20d214fd6cd00581f4626fd44da183fd05daed09fefcd1acfa06400dcccdc2eb"
+    "content_hash": "20d214fd6cd00581f4626fd44da183fd05daed09fefcd1acfa06400dcccdc2eb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/12/Textos_para_Consulta_MC.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-ea307b5c11f440adeb849a87",
@@ -2489,7 +2927,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "2753e786102c3cc942f604f9c0956ac894eeeb08caf4c171f7221c27374997df"
+    "content_hash": "2753e786102c3cc942f604f9c0956ac894eeeb08caf4c171f7221c27374997df",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/08/Minuta_justifica_Consulta_Publica_eliminacion_de_LDI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-df9d5069fdcee08d950a8ad2",
@@ -2579,7 +3023,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "9df025ac26215d782f527aebfb0abfc57ea0fe2182df55b6028567f44ebccc5d"
+    "content_hash": "9df025ac26215d782f527aebfb0abfc57ea0fe2182df55b6028567f44ebccc5d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Renovacion_Concesiones_ver_Consulta.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-d4fe32cc48b8a09db359d610",
@@ -2766,7 +3216,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "7afbb2b2d9bbd38a7a3bee9716319ee5afe722e3ef3771880ee498ef67462bab"
+    "content_hash": "7afbb2b2d9bbd38a7a3bee9716319ee5afe722e3ef3771880ee498ef67462bab",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/01/20200113_Texto_Ficha_Tecnica_consulta_ciudadana_5G.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-cd5af579cde8da291a95fc25",
@@ -2828,7 +3284,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "cea5e2a9ba778f65892fd2437362fb7ed50bfddad47b59126b108c77cba144dc"
+    "content_hash": "cea5e2a9ba778f65892fd2437362fb7ed50bfddad47b59126b108c77cba144dc",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2015/03/PTF_encaminamiento_Limpio.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-cc98f502aca73c9a241e6815",
@@ -2974,7 +3436,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "4144b99db55ad3b3716881c07541a2a23913ed08f44b015f59224fae56939517"
+    "content_hash": "4144b99db55ad3b3716881c07541a2a23913ed08f44b015f59224fae56939517",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/02/Texto_completo_Consulta_Anteproyecto_Regimen_Autorizatorio_19022024.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-c420935b962da29678a10afc",
@@ -3180,7 +3648,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "4b2cba0232dcaa6b5a42e19bac65890e9b5e7c0fd7726a68ff98e637a9caefad"
+    "content_hash": "4b2cba0232dcaa6b5a42e19bac65890e9b5e7c0fd7726a68ff98e637a9caefad",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2019/05/Consulta_Publica_Concurso_5G.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-b325f5d5be71e0bf57293af0",
@@ -3310,7 +3784,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "ac544b47a7b09b7909d5541f26ba30feff963f605a36d1a779290e5df1fb58ba"
+    "content_hash": "ac544b47a7b09b7909d5541f26ba30feff963f605a36d1a779290e5df1fb58ba",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/plan_tecnico_fundamental/ptf_de_qos_010813_v1.pdf (Caused by ConnectTimeoutErr"
+    }
   },
   {
     "id": "subtel-consultations:consulta-abe53455cb3652473d1f263f",
@@ -3420,7 +3899,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "23dedf8126bdd6910814532194f163567c9289fc40439673dafd5abb87067633"
+    "content_hash": "23dedf8126bdd6910814532194f163567c9289fc40439673dafd5abb87067633",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/Texto_documento_de_consulta.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-ab6011cd773bf1667b6a3a09",
@@ -3634,7 +4119,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "dc7fc3e0407f261534363c8fc04c6a3f062016776a4679efde8688f8014bc029"
+    "content_hash": "dc7fc3e0407f261534363c8fc04c6a3f062016776a4679efde8688f8014bc029",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/05/15052019_consulta_ciudadana_ciberseguridad.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-a34cff4debe8238454ab8ff7",
@@ -3864,7 +4355,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "3257643f440c1e1cc0c047979e15aeefe2005e5196e102a6b2ec3d1ddb6baa71"
+    "content_hash": "3257643f440c1e1cc0c047979e15aeefe2005e5196e102a6b2ec3d1ddb6baa71",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Consulta_ciudadana_banda_600_MHz_publicada.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-90ef13f75ed3e7ef8f4d289a",
@@ -3938,7 +4435,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "181ea9a8c26fe141c14775f963d2bd0879e851b540f1f7589a9bbe5f0d4668fb"
+    "content_hash": "181ea9a8c26fe141c14775f963d2bd0879e851b540f1f7589a9bbe5f0d4668fb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Propuesta_de_Procedimiento_Imprescindibilidad.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-8fdad61b4db47b0744904cc4",
@@ -4080,7 +4583,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "ab5d470f6b37f4c5b7bc3ad4e4713baed9a6d656ef3cfc643dcc11d4b39a4669"
+    "content_hash": "ab5d470f6b37f4c5b7bc3ad4e4713baed9a6d656ef3cfc643dcc11d4b39a4669",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/06/Modifica_Res_N1985_Consulta_Ciudadana.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-8c54bbcc81d45f803d6544d7",
@@ -4234,7 +4743,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "de4f24a1a3927184dab28d2797c27d03f5ae1f0674a7f1e2ee3f47b14e083adc"
+    "content_hash": "de4f24a1a3927184dab28d2797c27d03f5ae1f0674a7f1e2ee3f47b14e083adc",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/plan_tvd/consulta_publica_dec_modifica_ptvd_final.doc (Caused by ConnectTimeou"
+    }
   },
   {
     "id": "subtel-consultations:consulta-82f7dc56c9dd3cf497b8c11b",
@@ -4340,7 +4854,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "e286edc1158884bc2c92e565fa5f2f7ac2f869f1921229153f495ea0c24aae9a"
+    "content_hash": "e286edc1158884bc2c92e565fa5f2f7ac2f869f1921229153f495ea0c24aae9a",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/07/20260707_VMG_Texto_y_Consulta_Ciudadana_V6_AGV_RGI_VF.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-7779af42cf25dbc63c1081ef",
@@ -4442,7 +4962,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "35aa23b4ddd5753e1d79a7c6d7c2948e1e84f1c39bc654234ede591330842b80"
+    "content_hash": "35aa23b4ddd5753e1d79a7c6d7c2948e1e84f1c39bc654234ede591330842b80",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/reglamento_telecomunicaciones/reglamento_servicios_telecomunicaciones.pdf (Cau"
+    }
   },
   {
     "id": "subtel-consultations:consulta-73126eb613875bce7dca2a3d",
@@ -4588,7 +5113,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "3c82d25587e0ed6ef98d99f706d049d495b17693f70027fe4bb584f457e4b087"
+    "content_hash": "3c82d25587e0ed6ef98d99f706d049d495b17693f70027fe4bb584f457e4b087",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/03/PTF_Gestion_Mantencion_de_Redes.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-6eca3332fb74cea6dc27e32b",
@@ -4810,7 +5341,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "ac1bd94f0e0a7983aed7d91d8f24f43340aded27d5334f894fd4b50a7e6b2659"
+    "content_hash": "ac1bd94f0e0a7983aed7d91d8f24f43340aded27d5334f894fd4b50a7e6b2659",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2019/03/1_CONSULTA_PUBLICA_VMG.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-63df677fea61592290ff2f53",
@@ -4880,7 +5417,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "00f717d2d23b441790117f105bce8f80d02cff508497e29c01b349f527f0fe0d"
+    "content_hash": "00f717d2d23b441790117f105bce8f80d02cff508497e29c01b349f527f0fe0d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Propuesta_de_Norma_Tecnica_instalacion_y_el_uso_de_amplificadores_o_repetidores.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-60ac4e826bcfec62ba80c39b",
@@ -4958,7 +5501,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "1de0df36d9f4aa8ad8f8f4d1e5d11ccfff5f8fc2c83a2893f58d04cb0711d1b7"
+    "content_hash": "1de0df36d9f4aa8ad8f8f4d1e5d11ccfff5f8fc2c83a2893f58d04cb0711d1b7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2015/03/Reglamento_OMV.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -5024,7 +5573,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "839064e264ab722056c53b4d72f5f8d48d1fb4365dd83abc026d6bd8b2112676"
+    "content_hash": "839064e264ab722056c53b4d72f5f8d48d1fb4365dd83abc026d6bd8b2112676",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/abreviacion_numeracion/resumen_proyecto_abreviacion_numeracion.pdf (Caused by "
+    }
   },
   {
     "id": "subtel-consultations:consulta-5c3f97d91daf02b70e926289",
@@ -5102,7 +5656,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "6d57f156f1fb23a84faa2ac9872f55051721f4313d7eba0cbc797476ceff1c8a"
+    "content_hash": "6d57f156f1fb23a84faa2ac9872f55051721f4313d7eba0cbc797476ceff1c8a",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/03/Consulta_Comunidades_Telecomunicaciones.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-546e6f3f453816de6713f5df",
@@ -5148,7 +5708,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "0d57ac1f32016e1d7bee7debee0d337fc85902c3c877e4f550fcc843e7121754"
+    "content_hash": "0d57ac1f32016e1d7bee7debee0d337fc85902c3c877e4f550fcc843e7121754",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2021/12/Consulta_Publica_Reordenamiento.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-4bac1d513bf1cb902cbb96b9",
@@ -5222,7 +5788,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "b65b9ae4bee22411c29ff12eae42cd8cd701e2be0452db710910b303445557fb"
+    "content_hash": "b65b9ae4bee22411c29ff12eae42cd8cd701e2be0452db710910b303445557fb",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/reglamento_omv/reglamento_de_omv_version_010714.docx (Caused by ConnectTimeout"
+    }
   },
   {
     "id": "subtel-consultations:consulta-43c830defc189029db2afa35",
@@ -5332,7 +5903,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "469cfa8b75fb8394193a0eb4827883d0dccf6752312773bf06ea8c99237efa74"
+    "content_hash": "469cfa8b75fb8394193a0eb4827883d0dccf6752312773bf06ea8c99237efa74",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /images/stories/apoyo_articulos/consultas_ciudadanas/politica_nacional_espacial/politica_nacional_espacial_2013_2020.doc (Caused by"
+    }
   },
   {
     "id": "subtel-consultations:consulta-3bf6af835c1e0f19f5a9df00",
@@ -5442,7 +6018,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "30538b0533dd29f13b83ed3903a82df493624015827e7988061626a2b14152fe"
+    "content_hash": "30538b0533dd29f13b83ed3903a82df493624015827e7988061626a2b14152fe",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/09/Consulta_ciudadana_RGT.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-382125160942a9be6a313b27",
@@ -5612,7 +6194,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "dff6d9433e3e1413cee1ab6e2b3daf9a860f7291f26048bfd857a418ce0936e3"
+    "content_hash": "dff6d9433e3e1413cee1ab6e2b3daf9a860f7291f26048bfd857a418ce0936e3",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Fundamento_Consulta_publica_3er_concurso_5G.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-2a60935b0dc4a219ff05ae96",
@@ -5818,7 +6406,12 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "9d65e6bd3e42c69a80b050687c0b5ebfaee6ece1cba922c5244d77b94f7485b7"
+    "content_hash": "9d65e6bd3e42c69a80b050687c0b5ebfaee6ece1cba922c5244d77b94f7485b7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=9443): Max retries exceeded with url: /wp-content/uploads/2018/07/Consulta_Publica_Plan_5G.pdf (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.subtel.gob.cl', "
+    }
   },
   {
     "id": "subtel-consultations:consulta-255db8f1df92d9ff0b15d023",
@@ -5856,7 +6449,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "895c22c4cca28ba8ea6db3d33590bc8f7bc648555b397861cedb53b7eeedae0d"
+    "content_hash": "895c22c4cca28ba8ea6db3d33590bc8f7bc648555b397861cedb53b7eeedae0d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/04/Resumen_fundamentos_consulta_IMEI_clonados.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-221df286b6687c2eb9d9e49f",
@@ -5926,7 +6525,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "e9246265b89b282d28dde9ff740142370c66048bb6ac5bf94469c973d5f4f3e4"
+    "content_hash": "e9246265b89b282d28dde9ff740142370c66048bb6ac5bf94469c973d5f4f3e4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Texto_Ficha_Tecnica_Consulta_Ciudadana_Normativa_de_Roaming.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-1712b4cbf94e1d7fdfd35050",
@@ -6101,7 +6706,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "01fbc088e13fab7c2e2cad11d934fa1fa11b030657a1f861bdaf73393e1148c6"
+    "content_hash": "01fbc088e13fab7c2e2cad11d934fa1fa11b030657a1f861bdaf73393e1148c6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2019/10/Texto_completo_consulta_ciudadana_SSLL_5G.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-1010c4ee1ce79c6971171d28",
@@ -6171,7 +6782,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "261bfdc0e74b0ed88d89c3b747b9477c7800b98ed86865d40fa5849740071dff"
+    "content_hash": "261bfdc0e74b0ed88d89c3b747b9477c7800b98ed86865d40fa5849740071dff",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/07/20250718_Borrador_Registro_Usuarios_FINAL_CONSULTA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:consulta-0be2b62c731a1e7222729746",
@@ -6257,7 +6874,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "04309ac473384b038ca500624c7a1cbc69506b7e02dc62b7d78fd0b23f9ef703"
+    "content_hash": "04309ac473384b038ca500624c7a1cbc69506b7e02dc62b7d78fd0b23f9ef703",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/01/20250115_CP_Comparticion_Infraestructura.docx"
+    }
   },
   {
     "id": "subtel-consultations:consulta-0261105a6d78297fb151c3d9",
@@ -6335,7 +6958,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T00:45:19Z",
     "last_change_at": "2026-11-29T00:45:19Z",
-    "content_hash": "1012eccb2b5a31576e68ed45a4ebdd7c01b81c3a02eb13ae0e731fa363de98b0"
+    "content_hash": "1012eccb2b5a31576e68ed45a4ebdd7c01b81c3a02eb13ae0e731fa363de98b0",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2019/09/DS_25_Reemplaza_DS60_CGR_09_2019.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/07/Texto_Consulta_Ciudadana_VF.pdf",
@@ -6358,7 +6987,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "12c65b37712300f31f654caa1a3078bbe6bd9ab209b250c3b8e79301cbb61b77"
+    "content_hash": "12c65b37712300f31f654caa1a3078bbe6bd9ab209b250c3b8e79301cbb61b77",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/07/Texto_Consulta_Ciudadana_VF.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/07/20260707_VMG_Texto_y_Consulta_Ciudadana_V6_AGV_RGI_VF.pdf",
@@ -6381,7 +7016,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "8b004c7651d2fbd53f70cedbfce89639e8528b813843fccb632d2cc68e819509"
+    "content_hash": "8b004c7651d2fbd53f70cedbfce89639e8528b813843fccb632d2cc68e819509",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/07/20260707_VMG_Texto_y_Consulta_Ciudadana_V6_AGV_RGI_VF.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/04/Sintesis_Consulta_Publica_Publicacion_Imprescindibilidad.pdf",
@@ -6404,7 +7045,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ed469e89ce1d7ea21844f63c93612a823fbcf694f3873288814adf294c33576e"
+    "content_hash": "ed469e89ce1d7ea21844f63c93612a823fbcf694f3873288814adf294c33576e",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Sintesis_Consulta_Publica_Publicacion_Imprescindibilidad.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/04/Resumen_respuestas_Consulta_600MHz.pdf",
@@ -6427,7 +7074,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "5407ce5c5c95b28df2143b778bfc8e8e6fe7dca0ae4734bd25c914a7d236528c"
+    "content_hash": "5407ce5c5c95b28df2143b778bfc8e8e6fe7dca0ae4734bd25c914a7d236528c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Resumen_respuestas_Consulta_600MHz.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/Resumen_y_Minuta_Consulta_Ciudadana_Instalacion_y_Uso_Amp_y_Rep_Celulares.pdf",
@@ -6450,7 +7103,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d4442ee648e1417ad59cbe2aa91d070af5631b884d009672256e269be1783d6d"
+    "content_hash": "d4442ee648e1417ad59cbe2aa91d070af5631b884d009672256e269be1783d6d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Resumen_y_Minuta_Consulta_Ciudadana_Instalacion_y_Uso_Amp_y_Rep_Celulares.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/Resumen_consulta_ciudadana_banda_600_MHz.pdf",
@@ -6473,7 +7132,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "b1eef8a4b8da83627bd18b0b56408f3aa5404d8d049180ba05e69879180a73cf"
+    "content_hash": "b1eef8a4b8da83627bd18b0b56408f3aa5404d8d049180ba05e69879180a73cf",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Resumen_consulta_ciudadana_banda_600_MHz.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/RE_N624_2026_Convoca_Consulta_Ciudadana_Instalacion_y_uso_Amp_y_Rep_Celulares_090326.pdf",
@@ -6496,7 +7161,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "fb19624b71569b0ee2f8bce62d16140b79444191ecbfa93e6231266010419a6c"
+    "content_hash": "fb19624b71569b0ee2f8bce62d16140b79444191ecbfa93e6231266010419a6c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/RE_N624_2026_Convoca_Consulta_Ciudadana_Instalacion_y_uso_Amp_y_Rep_Celulares_090326.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/RE_N618_2026_Convoca_Consulta_Imprescindibilidad.pdf",
@@ -6519,7 +7190,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "25b52174ba4a032b7bb77efb18669d77449651bf49fbad636c4f3d624353b1fe"
+    "content_hash": "25b52174ba4a032b7bb77efb18669d77449651bf49fbad636c4f3d624353b1fe",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/RE_N618_2026_Convoca_Consulta_Imprescindibilidad.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/RESEX_N626_convoca-consulta-600MHz.pdf",
@@ -6542,7 +7219,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "eb331ebf12bbffab8d62e5e6b98cd7c14f4fef7b8336785c4c43dc0be490ca61"
+    "content_hash": "eb331ebf12bbffab8d62e5e6b98cd7c14f4fef7b8336785c4c43dc0be490ca61",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/RESEX_N626_convoca-consulta-600MHz.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2026/03/Consulta_ciudadana_banda_600_MHz_publicada.pdf",
@@ -6565,7 +7248,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "5f6c9957670abac105861120da058347332d934037b0a7db8a664f4cf95e40cd"
+    "content_hash": "5f6c9957670abac105861120da058347332d934037b0a7db8a664f4cf95e40cd",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/03/Consulta_ciudadana_banda_600_MHz_publicada.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Renovacion_Concesiones_y_Permisos_20251127.pdf",
@@ -6588,7 +7277,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "58d3afb135802da44d67c3039264e4b2e7020354c11da52257272ea9c2ac6742"
+    "content_hash": "58d3afb135802da44d67c3039264e4b2e7020354c11da52257272ea9c2ac6742",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Renovacion_Concesiones_y_Permisos_20251127.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Publica_sobre_un_Tercer_Concurso_5G.pdf",
@@ -6611,7 +7306,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "e95743188d76ed263f91829c2ca221f3b5bc2315ecfb17d6ac6ccf7de5bb17fe"
+    "content_hash": "e95743188d76ed263f91829c2ca221f3b5bc2315ecfb17d6ac6ccf7de5bb17fe",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Publica_sobre_un_Tercer_Concurso_5G.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/11/Renovacion_Concesiones_ver_Consulta.pdf",
@@ -6638,7 +7339,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "571d6eddd2282e640d6241aa2e588a3eb0d539d493daa07af4f29495623b3c7c"
+    "content_hash": "571d6eddd2282e640d6241aa2e588a3eb0d539d493daa07af4f29495623b3c7c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Renovacion_Concesiones_ver_Consulta.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/11/RE_que_aprueba_Consulta_Renov_Concesiones.pdf",
@@ -6661,7 +7368,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "c5c4d9c5af7c27b0800c98ff0ddae612f58c0878336710847bba5fad82568e13"
+    "content_hash": "c5c4d9c5af7c27b0800c98ff0ddae612f58c0878336710847bba5fad82568e13",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/RE_que_aprueba_Consulta_Renov_Concesiones.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/11/Fundamento_Consulta_publica_3er_concurso_5G.pdf",
@@ -6688,7 +7401,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ec830067acc0e31eff1d74fbbf207ef5a6dad3588bb0a984bc2394c3893dba8d"
+    "content_hash": "ec830067acc0e31eff1d74fbbf207ef5a6dad3588bb0a984bc2394c3893dba8d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Fundamento_Consulta_publica_3er_concurso_5G.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/09/RESEX_N1710_de_2025_Convoca_consulta_Ciudadana_Dspositivos_robados_hurtados_o_extraviados.pdf",
@@ -6711,7 +7430,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "f9e87f99517f326cc4f093f4ef67ac6790088fc85a564f22fed9b9bd4f14ef4f"
+    "content_hash": "f9e87f99517f326cc4f093f4ef67ac6790088fc85a564f22fed9b9bd4f14ef4f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/09/RESEX_N1710_de_2025_Convoca_consulta_Ciudadana_Dspositivos_robados_hurtados_o_extraviados.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/09/Minuta_Respuestas_Consulta_Publica_ComTelco_VWeb.pdf",
@@ -6734,7 +7459,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "4aada01d5b289fe144a71dcbbc7decaa235c4f8ed94861139f1d455787053600"
+    "content_hash": "4aada01d5b289fe144a71dcbbc7decaa235c4f8ed94861139f1d455787053600",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/09/Minuta_Respuestas_Consulta_Publica_ComTelco_VWeb.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/09/20250922_Resumen_Consulta.docx",
@@ -6757,7 +7488,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "00e24f0ead0587d9cbf9da4128e52c6d83e9d38b151cf46d8ce73118e157ef68"
+    "content_hash": "00e24f0ead0587d9cbf9da4128e52c6d83e9d38b151cf46d8ce73118e157ef68",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/09/20250922_Resumen_Consulta.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/08/RESUMEN_CONSULTA_CIUDADANA_LDI.pdf",
@@ -6780,7 +7517,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "49112c5c641bd583ee1fe4e1a386b85b88d3866a1b575b2837e357d6d8b706f6"
+    "content_hash": "49112c5c641bd583ee1fe4e1a386b85b88d3866a1b575b2837e357d6d8b706f6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/08/RESUMEN_CONSULTA_CIUDADANA_LDI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/08/RESEX_N1508_CONSULTA_CIUDADANA_LDI.pdf",
@@ -6803,7 +7546,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "dc944e1f9fb920b6f6cd2ec81726bf15bf3a28da5848587e620349eee006cfa8"
+    "content_hash": "dc944e1f9fb920b6f6cd2ec81726bf15bf3a28da5848587e620349eee006cfa8",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/08/RESEX_N1508_CONSULTA_CIUDADANA_LDI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/08/Minuta_justifica_Consulta_Publica_eliminacion_de_LDI.pdf",
@@ -6826,7 +7575,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "934661f434998106b6e1ea3bbc75f32fba85d18c3f9fc0dc8ef256618b6466d7"
+    "content_hash": "934661f434998106b6e1ea3bbc75f32fba85d18c3f9fc0dc8ef256618b6466d7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/08/Minuta_justifica_Consulta_Publica_eliminacion_de_LDI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/07/Resumen_Consulta_VF_PRE.pdf",
@@ -6849,7 +7604,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ca33458fd3552910dcb964a7625a839d591caa4b3319c94e7e2683e6f49092a4"
+    "content_hash": "ca33458fd3552910dcb964a7625a839d591caa4b3319c94e7e2683e6f49092a4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/07/Resumen_Consulta_VF_PRE.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/07/RESEX_N1183_Aprueba_Consulta_Reg_Usuarios_Firmada.pdf",
@@ -6872,7 +7633,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "b6a293fdd338be0f3f67be4da59a72abedc060c52c6737e44de35b0578df4c60"
+    "content_hash": "b6a293fdd338be0f3f67be4da59a72abedc060c52c6737e44de35b0578df4c60",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/07/RESEX_N1183_Aprueba_Consulta_Reg_Usuarios_Firmada.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/07/20250718_Borrador_Registro_Usuarios_FINAL_CONSULTA.pdf",
@@ -6895,7 +7662,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ecd2489002b22e0bfe2b58d8357c532e53ea2221ce1dd4ec170a3e36dea22da5"
+    "content_hash": "ecd2489002b22e0bfe2b58d8357c532e53ea2221ce1dd4ec170a3e36dea22da5",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/07/20250718_Borrador_Registro_Usuarios_FINAL_CONSULTA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/03/Resumen_Consulta_Comunidades_Telecomunicaciones.docx",
@@ -6918,7 +7691,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "2da29289b0db8af18499c8de317b50e725013005b0bd954f4b222cabd922957f"
+    "content_hash": "2da29289b0db8af18499c8de317b50e725013005b0bd954f4b222cabd922957f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/03/Resumen_Consulta_Comunidades_Telecomunicaciones.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/03/RESEX_N512_2025_Convoca_Consulta_Comunidades_Telecomunicaciones.pdf",
@@ -6941,7 +7720,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "2af65aa3e0a30f4fda2124985046c1e0dc66fc54fec865d5b0a90c2ef28a0a85"
+    "content_hash": "2af65aa3e0a30f4fda2124985046c1e0dc66fc54fec865d5b0a90c2ef28a0a85",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/03/RESEX_N512_2025_Convoca_Consulta_Comunidades_Telecomunicaciones.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/03/Consulta_Comunidades_Telecomunicaciones.docx",
@@ -6968,7 +7753,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ea54711fd8d397a889d76d42e60b5021bec2cbe6dfa38e671b187592b255525b"
+    "content_hash": "ea54711fd8d397a889d76d42e60b5021bec2cbe6dfa38e671b187592b255525b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/03/Consulta_Comunidades_Telecomunicaciones.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2025/01/20250115_CP_Resumen_Consulta_Comparticion_Infraestructura.docx",
@@ -6991,7 +7782,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "58821b004e0338058a8144008182993ccf67fcbf4e943242143def6a3dc0bb95"
+    "content_hash": "58821b004e0338058a8144008182993ccf67fcbf4e943242143def6a3dc0bb95",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/01/20250115_CP_Resumen_Consulta_Comparticion_Infraestructura.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Xiaomi_Chile_SpA.pdf",
@@ -7014,7 +7811,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "89f5cc75345c73b0702a9f4c55961a91f4a18022db1266cb5207336dbd2273a3"
+    "content_hash": "89f5cc75345c73b0702a9f4c55961a91f4a18022db1266cb5207336dbd2273a3",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Xiaomi_Chile_SpA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telefonica_Moviles_Chile_SA.pdf",
@@ -7037,7 +7840,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "a4aeba95700dd3a83d41e483ff2a16c9ac86acb42c0cf07b636eb79eee46dca7"
+    "content_hash": "a4aeba95700dd3a83d41e483ff2a16c9ac86acb42c0cf07b636eb79eee46dca7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telefonica_Moviles_Chile_SA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telecom_ConsultingCompliance.pdf",
@@ -7064,7 +7873,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "eca9f63019f945637015a4a227ca2049f2d5c6d7f58595d2270862ff9beb8104"
+    "content_hash": "eca9f63019f945637015a4a227ca2049f2d5c6d7f58595d2270862ff9beb8104",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telecom_ConsultingCompliance.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telconsur_Ltda.pdf",
@@ -7087,7 +7902,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "a1ff18f75358a1f0b42221c1ce1e27aee8626971bc5f5fd7153b2645e661bfb6"
+    "content_hash": "a1ff18f75358a1f0b42221c1ce1e27aee8626971bc5f5fd7153b2645e661bfb6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Telconsur_Ltda.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Sony_Chile_Ltda.pdf",
@@ -7110,7 +7931,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d7b4f1acf6957ec5e61f7d61f84acd158a1a2fd5fc6bb684f72fd4d1d93ad34f"
+    "content_hash": "d7b4f1acf6957ec5e61f7d61f84acd158a1a2fd5fc6bb684f72fd4d1d93ad34f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Sony_Chile_Ltda.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Sebastian_Gomez_Marchesse.pdf",
@@ -7133,7 +7960,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "aa502b4aea4dfd48f05c7712f171a32a9de3e7b9556440d7b385a9adcffc02c9"
+    "content_hash": "aa502b4aea4dfd48f05c7712f171a32a9de3e7b9556440d7b385a9adcffc02c9",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Sebastian_Gomez_Marchesse.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Samsung_Electronics_Chile.pdf",
@@ -7156,7 +7989,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "c58e6ceaad48bc8fe25df45a407644d94614a872639450d27492e86e77dabfb7"
+    "content_hash": "c58e6ceaad48bc8fe25df45a407644d94614a872639450d27492e86e77dabfb7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Samsung_Electronics_Chile.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Robert_Bosch_SA.pdf",
@@ -7179,7 +8018,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d479b7e9c68c0a087a01bdb91a88677318bb7355d47899254d931d8317fdbc38"
+    "content_hash": "d479b7e9c68c0a087a01bdb91a88677318bb7355d47899254d931d8317fdbc38",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Robert_Bosch_SA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_QETKRA_SRL.pdf",
@@ -7202,7 +8047,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "94a5be6d3464004bb7a3436816227deb0fd8670a529d807c6c3c303d068e1684"
+    "content_hash": "94a5be6d3464004bb7a3436816227deb0fd8670a529d807c6c3c303d068e1684",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_QETKRA_SRL.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_QAD_Consultancy_Services_Ltda.pdf",
@@ -7225,7 +8076,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d303cef3bfd1bf06a9c2bed00a3735cb7398cdc7b3b4a2687003b3b8abc0755a"
+    "content_hash": "d303cef3bfd1bf06a9c2bed00a3735cb7398cdc7b3b4a2687003b3b8abc0755a",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_QAD_Consultancy_Services_Ltda.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Orbis_Compliance_LLC.pdf",
@@ -7248,7 +8105,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "cb9cac9c35667494458067a5c7de40a3f7f4c14d442480152ea719b8d88362f2"
+    "content_hash": "cb9cac9c35667494458067a5c7de40a3f7f4c14d442480152ea719b8d88362f2",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Orbis_Compliance_LLC.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Openbits_SpA.pdf",
@@ -7271,7 +8134,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "4e0923248e2f4afe3d693ec13d4f25e9ebdb20fcdb4946a9c1e8437ddebbcaca"
+    "content_hash": "4e0923248e2f4afe3d693ec13d4f25e9ebdb20fcdb4946a9c1e8437ddebbcaca",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Openbits_SpA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Openbits.pdf",
@@ -7294,7 +8163,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "b8736d1ecc2204d913cfc11b05fe03193b089b28ed399f7e3a99e4d77898be67"
+    "content_hash": "b8736d1ecc2204d913cfc11b05fe03193b089b28ed399f7e3a99e4d77898be67",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Openbits.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_OKS_Spa.pdf",
@@ -7317,7 +8192,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "7d8793314ea5c1811ab3f7e605973939b789f28d476854840fc52d9dfb30b354"
+    "content_hash": "7d8793314ea5c1811ab3f7e605973939b789f28d476854840fc52d9dfb30b354",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_OKS_Spa.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Marcelo_Espinoza_Zuarez.pdf",
@@ -7340,7 +8221,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "2d331303832a5c92dc04a74cb19285c834bbdbe2f52c7fbe7d578e1c5fa46e7a"
+    "content_hash": "2d331303832a5c92dc04a74cb19285c834bbdbe2f52c7fbe7d578e1c5fa46e7a",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Marcelo_Espinoza_Zuarez.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Makita_Chile_Ltda.pdf",
@@ -7363,7 +8250,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "83436c7aab3967d6ddf6e2cf9eb6cd96d97be0e0e995c64d4b6405efc39c6dfa"
+    "content_hash": "83436c7aab3967d6ddf6e2cf9eb6cd96d97be0e0e995c64d4b6405efc39c6dfa",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Makita_Chile_Ltda.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Lenovo_Motorola.pdf",
@@ -7386,7 +8279,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "e45070f58fbe26633fb1ee4f7ee3b0b234621fa6d31299b77b68f91c259aae8e"
+    "content_hash": "e45070f58fbe26633fb1ee4f7ee3b0b234621fa6d31299b77b68f91c259aae8e",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Lenovo_Motorola.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Ingenieros_y_Auditores_Asociados_Ltda.pdf",
@@ -7409,7 +8308,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ce5eaa0a1129fcdaaf1a8a106b0cc0a67567c202d479474b361d1f15fbf0317e"
+    "content_hash": "ce5eaa0a1129fcdaaf1a8a106b0cc0a67567c202d479474b361d1f15fbf0317e",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Ingenieros_y_Auditores_Asociados_Ltda.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Hewlett_Packard_Enterprise.pdf",
@@ -7432,7 +8337,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "75ec56933087ec0c436e87ff0193885cf9c0dbb421a414bbc2e65418495d7452"
+    "content_hash": "75ec56933087ec0c436e87ff0193885cf9c0dbb421a414bbc2e65418495d7452",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Hewlett_Packard_Enterprise.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_HUAWEI.pdf",
@@ -7455,7 +8366,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "78697a2607b1306aba16d7d12da530d6c112912e56330cd22679a25af17b0643"
+    "content_hash": "78697a2607b1306aba16d7d12da530d6c112912e56330cd22679a25af17b0643",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_HUAWEI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_HP_Inc.pdf",
@@ -7478,7 +8395,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "aee894d22ad997c3a9d04d13446ca495b434e580bd4c621d4c087272ebe727b6"
+    "content_hash": "aee894d22ad997c3a9d04d13446ca495b434e580bd4c621d4c087272ebe727b6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_HP_Inc.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_CowManager_BV.pdf",
@@ -7501,7 +8424,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ef87c4309c5176036c8bc170c12a7b07ca7aff421d7814ba08a11d66b3dfc4a0"
+    "content_hash": "ef87c4309c5176036c8bc170c12a7b07ca7aff421d7814ba08a11d66b3dfc4a0",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_CowManager_BV.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Apple.pdf",
@@ -7524,7 +8453,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "4e0ca36180cdbf74400b49491f47fb3e0662fd86043a5fe5eed22b60860369c2"
+    "content_hash": "4e0ca36180cdbf74400b49491f47fb3e0662fd86043a5fe5eed22b60860369c2",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Apple.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Anthony_Hernandez.pdf",
@@ -7547,7 +8482,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "65a09d12148fd65b1783e7db898d27a90e28be22908dc208bddf45f32632d3e5"
+    "content_hash": "65a09d12148fd65b1783e7db898d27a90e28be22908dc208bddf45f32632d3e5",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Anthony_Hernandez.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Andre_BR.pdf",
@@ -7570,7 +8511,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "46d8b250e0c8ea79633caaac504936d505399e993ca74c02bfa60ee5d57bcb18"
+    "content_hash": "46d8b250e0c8ea79633caaac504936d505399e993ca74c02bfa60ee5d57bcb18",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_Andre_BR.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_ACTI_AG.pdf",
@@ -7593,7 +8540,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "0674f2a441ed6dac5ff0900b7de3b2fde675e1abd95d4d283ddbb82254579502"
+    "content_hash": "0674f2a441ed6dac5ff0900b7de3b2fde675e1abd95d4d283ddbb82254579502",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/08/Consulta_Publica_Comentarios_ACTI_AG.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/06/Resumen_Normativa_Consulta_Certficacion_equipo.docx",
@@ -7616,7 +8569,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "007d96732ed247d0a1fdbc205511d4a017ed7a88903fd0568a98fbb10ea30522"
+    "content_hash": "007d96732ed247d0a1fdbc205511d4a017ed7a88903fd0568a98fbb10ea30522",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/06/Resumen_Normativa_Consulta_Certficacion_equipo.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/06/RESEX_N1092_2024_Convoca_consulta_ciudadana_certificacion_equipos.pdf",
@@ -7639,7 +8598,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "35816f59cee8d5290c06045a1d94c68e20857af59772c9dc1035e01c5d6ec910"
+    "content_hash": "35816f59cee8d5290c06045a1d94c68e20857af59772c9dc1035e01c5d6ec910",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/06/RESEX_N1092_2024_Convoca_consulta_ciudadana_certificacion_equipos.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/06/Modifica_Res_N1985_Consulta_Ciudadana.docx",
@@ -7662,7 +8627,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "dfb9f41a5428778133df724c567b3a9ebacd5e44ea454b6dd858b6163677c288"
+    "content_hash": "dfb9f41a5428778133df724c567b3a9ebacd5e44ea454b6dd858b6163677c288",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/06/Modifica_Res_N1985_Consulta_Ciudadana.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/04/Texto_de_cierre_de_Consulta_.pdf",
@@ -7685,7 +8656,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "54637b4ddba55791607b8d6f1feefa7c741f2d77e5746dcea3c733205bf837ee"
+    "content_hash": "54637b4ddba55791607b8d6f1feefa7c741f2d77e5746dcea3c733205bf837ee",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/04/Texto_de_cierre_de_Consulta_.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/02/Texto_completo_Consulta_Anteproyecto_Regimen_Autorizatorio_19022024.docx",
@@ -7712,7 +8689,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "23eed932c34984040a07bd5c262b454ba1249f874952d77c53f8f26750542704"
+    "content_hash": "23eed932c34984040a07bd5c262b454ba1249f874952d77c53f8f26750542704",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/02/Texto_completo_Consulta_Anteproyecto_Regimen_Autorizatorio_19022024.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/02/Resumen_Consulta_Anteproyecto_Regimen_Autorizatorio_19022024.docx",
@@ -7735,7 +8718,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "a705fd9e81fced566c6edc53231d9ad02b22ee5f3239d3d6bd50bd6d0b387127"
+    "content_hash": "a705fd9e81fced566c6edc53231d9ad02b22ee5f3239d3d6bd50bd6d0b387127",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/02/Resumen_Consulta_Anteproyecto_Regimen_Autorizatorio_19022024.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/02/RESEX_N289_2024_Convoca_Consulta_Ciudadana.pdf",
@@ -7758,7 +8747,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "73e8511b10045d9c40a7814faf067a45e4675b7cbe831784413185fe6978f533"
+    "content_hash": "73e8511b10045d9c40a7814faf067a45e4675b7cbe831784413185fe6978f533",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/02/RESEX_N289_2024_Convoca_Consulta_Ciudadana.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2024/02/20240219_Texto_de_cierre_de_Consulta_Agrega.docx",
@@ -7781,7 +8776,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "935d8412be7f9f8490be91e49c04d7fa04414bad6f0407064cd20c7b0a51a6fe"
+    "content_hash": "935d8412be7f9f8490be91e49c04d7fa04414bad6f0407064cd20c7b0a51a6fe",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2024/02/20240219_Texto_de_cierre_de_Consulta_Agrega.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2023/12/Textos_para_Consulta_MC.pdf",
@@ -7808,7 +8809,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "eade75e2cb7bc388712a7a2d47774270744078d74058447ed5d5322383992e71"
+    "content_hash": "eade75e2cb7bc388712a7a2d47774270744078d74058447ed5d5322383992e71",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/12/Textos_para_Consulta_MC.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2023/06/Resultado-de-Consulta-Ciudadana-Adulteracion-de-IMEI.pdf",
@@ -7831,7 +8838,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "e281f47176b9803d6bf33ba469317ee6da3713c6c04883adccda44320a700732"
+    "content_hash": "e281f47176b9803d6bf33ba469317ee6da3713c6c04883adccda44320a700732",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/06/Resultado-de-Consulta-Ciudadana-Adulteracion-de-IMEI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2023/06/CONSULTA-CIUDADANA-RECABA-ANTECEDENTES-SOBRE-IDENTIFICACION-Y-BLOQUEO-DE-IMEI-IRREGULARES-Respuestas.xlsx",
@@ -7854,7 +8867,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "82b792eb660aeb24b8f236692412c3876b78c4bef4603cd7eca7572b6d9690e7"
+    "content_hash": "82b792eb660aeb24b8f236692412c3876b78c4bef4603cd7eca7572b6d9690e7",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/06/CONSULTA-CIUDADANA-RECABA-ANTECEDENTES-SOBRE-IDENTIFICACION-Y-BLOQUEO-DE-IMEI-IRREGULARES-Respuestas.xlsx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2023/04/Resumen_fundamentos_consulta_IMEI_clonados.pdf",
@@ -7877,7 +8896,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "cae644a1b048ab4d0f481283dbf941e1e4d585d17ab9f1d2bc7b4e8778ed7c8f"
+    "content_hash": "cae644a1b048ab4d0f481283dbf941e1e4d585d17ab9f1d2bc7b4e8778ed7c8f",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/04/Resumen_fundamentos_consulta_IMEI_clonados.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2023/04/RESEX_N786_2023_Consulta_Publica_IMEI.pdf",
@@ -7900,7 +8925,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "6164ba8e6259bb68ec38cbe591f041e8fe78f39d51a210be398e6e46d5135eee"
+    "content_hash": "6164ba8e6259bb68ec38cbe591f041e8fe78f39d51a210be398e6e46d5135eee",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2023/04/RESEX_N786_2023_Consulta_Publica_IMEI.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2022/02/Consulta_Ciudadana_SUBTEL_Espectro_2022.xls",
@@ -7923,7 +8954,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "af8343153decc21c73dad241b21f10027cb8b80864e9a9a7c975affcfb51aebf"
+    "content_hash": "af8343153decc21c73dad241b21f10027cb8b80864e9a9a7c975affcfb51aebf",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2022/02/Consulta_Ciudadana_SUBTEL_Espectro_2022.xls"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2021/12/Descripcion_Consulta_Reordenamiento.docx",
@@ -7946,7 +8983,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "62a39cb98814b1570cdf729cc2a44e165a6fdd329641f4d6b85ff53e46c20e82"
+    "content_hash": "62a39cb98814b1570cdf729cc2a44e165a6fdd329641f4d6b85ff53e46c20e82",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2021/12/Descripcion_Consulta_Reordenamiento.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2021/12/Consulta_Publica_Reordenamiento.pdf",
@@ -7973,7 +9016,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "2bb533d177b78b8c8da669bd8bf5e5023d65aa7800b1417a3f03f0ce80294c23"
+    "content_hash": "2bb533d177b78b8c8da669bd8bf5e5023d65aa7800b1417a3f03f0ce80294c23",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2021/12/Consulta_Publica_Reordenamiento.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/09/resumen-consulta-rgt.doc",
@@ -7996,7 +9045,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "02cb66dd0a6581ac549a38e509d7f2874717830c8ca71bb9322f91e0262b19d9"
+    "content_hash": "02cb66dd0a6581ac549a38e509d7f2874717830c8ca71bb9322f91e0262b19d9",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/09/resumen-consulta-rgt.doc"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/09/ResEx_N1689_2020_consulta_ciudadana_RGT.pdf",
@@ -8019,7 +9074,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ccdb08e5060d13f8ea5ef86f448647552c71e92a5485989cb677fb616dab43af"
+    "content_hash": "ccdb08e5060d13f8ea5ef86f448647552c71e92a5485989cb677fb616dab43af",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/09/ResEx_N1689_2020_consulta_ciudadana_RGT.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/09/Consulta_ciudadana_RGT.pdf",
@@ -8046,7 +9107,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "94cfc2359a88195da9595439b41cec60c399c10b48ec6cd8d04360fb9ef1da86"
+    "content_hash": "94cfc2359a88195da9595439b41cec60c399c10b48ec6cd8d04360fb9ef1da86",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/09/Consulta_ciudadana_RGT.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/07/resex_n5077_define_consulta.pdf",
@@ -8069,7 +9136,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "f6ba4d6b2109ec7cfc6fa927b93365ae26d8e1ae5427f98950502521e12d540a"
+    "content_hash": "f6ba4d6b2109ec7cfc6fa927b93365ae26d8e1ae5427f98950502521e12d540a",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/resex_n5077_define_consulta.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/07/Texto_documento_de_consulta.docx",
@@ -8096,7 +9169,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "324ce62dec2a95bebd451b87eac67be2075ea839165e5d7e463a24489e89214e"
+    "content_hash": "324ce62dec2a95bebd451b87eac67be2075ea839165e5d7e463a24489e89214e",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/Texto_documento_de_consulta.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/07/ResEx_N987_Modifica_Consulta_Ciudadana_2020_final.pdf",
@@ -8119,7 +9198,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "39358f0ed7c4db4036ae01b54cdff98f0dc2d749d2abc11b332e77ae17a51c15"
+    "content_hash": "39358f0ed7c4db4036ae01b54cdff98f0dc2d749d2abc11b332e77ae17a51c15",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/ResEx_N987_Modifica_Consulta_Ciudadana_2020_final.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/07/RESEX_N1159_consulta_reglamento_usuarios.pdf",
@@ -8142,7 +9227,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "5f12b0b83735a6b3c182f76dc094bce76906536393142502f8a407db92e936d2"
+    "content_hash": "5f12b0b83735a6b3c182f76dc094bce76906536393142502f8a407db92e936d2",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/RESEX_N1159_consulta_reglamento_usuarios.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/07/Descripcion_consulta_DS_18.docx",
@@ -8165,7 +9256,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "08f020f37358a1d7603510f9b8d7b4d42caafd3867efa8c5065ba0b1eb53ace4"
+    "content_hash": "08f020f37358a1d7603510f9b8d7b4d42caafd3867efa8c5065ba0b1eb53ace4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/07/Descripcion_consulta_DS_18.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/06/RESEXT_892_Ampliacion_plazo_consulta_ciberseguridad.pdf",
@@ -8188,7 +9285,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "8ff91621fde465f94168fdd28a204fadc1f3f6523e2865ea9b9c652c88b4f08b"
+    "content_hash": "8ff91621fde465f94168fdd28a204fadc1f3f6523e2865ea9b9c652c88b4f08b",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/06/RESEXT_892_Ampliacion_plazo_consulta_ciberseguridad.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/05/ResEx_N828_consulta_ciudadana_ciberseguridad.pdf",
@@ -8211,7 +9314,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "b6a2459a3b4e3214b1df72e5018e99836526c0fcc3a5099a066591f8ef8f8c22"
+    "content_hash": "b6a2459a3b4e3214b1df72e5018e99836526c0fcc3a5099a066591f8ef8f8c22",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/05/ResEx_N828_consulta_ciudadana_ciberseguridad.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/05/20200519_Descripcion_web_consulta_ciberseguridad.docx",
@@ -8234,7 +9343,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "a000a901abdf6d3deb23c949c3c457eb73abf42fd519045fcf70bb774cccccb0"
+    "content_hash": "a000a901abdf6d3deb23c949c3c457eb73abf42fd519045fcf70bb774cccccb0",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/05/20200519_Descripcion_web_consulta_ciberseguridad.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/05/15052019_consulta_ciudadana_ciberseguridad.docx",
@@ -8263,7 +9378,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "b1bf22713f57c20ef16466d4fd9086821f727aeee9c802be5d80b5d37a0002e3"
+    "content_hash": "b1bf22713f57c20ef16466d4fd9086821f727aeee9c802be5d80b5d37a0002e3",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/05/15052019_consulta_ciudadana_ciberseguridad.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Texto_Ficha_Tecnica_Consulta_Ciudadana_Normativa_de_Roaming.docx",
@@ -8286,7 +9407,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "81ad7c9a10109cbba3371edfac7a396f85d77a1df62ef279c1914b3a53972227"
+    "content_hash": "81ad7c9a10109cbba3371edfac7a396f85d77a1df62ef279c1914b3a53972227",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Texto_Ficha_Tecnica_Consulta_Ciudadana_Normativa_de_Roaming.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/RESEX_N563_Consulta_Ciudadana_Norma_Uso_Razonable_Roaming.pdf",
@@ -8309,7 +9436,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "dff4e26c2c8e635d247a1c41e89ff60ec7938957308931e3289ada265654f2f5"
+    "content_hash": "dff4e26c2c8e635d247a1c41e89ff60ec7938957308931e3289ada265654f2f5",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/RESEX_N563_Consulta_Ciudadana_Norma_Uso_Razonable_Roaming.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Descripcion_web_consulta_ciudadana_Norma_Roaming.docx",
@@ -8332,7 +9465,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "794d1d8a9fd6f3a4c36b963693ba5117d22efa25de2be4ee4732fc53d9b8145c"
+    "content_hash": "794d1d8a9fd6f3a4c36b963693ba5117d22efa25de2be4ee4732fc53d9b8145c",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Descripcion_web_consulta_ciudadana_Norma_Roaming.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_WOM_SA.pdf",
@@ -8355,7 +9494,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "68628c5d2906a158dc2ad90b7bde3ce3be828149a1a2747001504c07ffa5f97d"
+    "content_hash": "68628c5d2906a158dc2ad90b7bde3ce3be828149a1a2747001504c07ffa5f97d",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_WOM_SA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_VTR_Comunicaciones_SPA.pdf",
@@ -8378,7 +9523,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d4f1e32961ad531a2188a74aea6b482eea35a1fc6b7986081eff10f42fcba6a4"
+    "content_hash": "d4f1e32961ad531a2188a74aea6b482eea35a1fc6b7986081eff10f42fcba6a4",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_VTR_Comunicaciones_SPA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Telefonica_Moviles_Chile_SA.pdf",
@@ -8401,7 +9552,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "baef71c1e3c50171d916f26224c0854da74bb443e6d6ad311ee15d04b739c104"
+    "content_hash": "baef71c1e3c50171d916f26224c0854da74bb443e6d6ad311ee15d04b739c104",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Telefonica_Moviles_Chile_SA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Grupo_GTD.pdf",
@@ -8424,7 +9581,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "76ca14885756f1f43631cff9f766d98c2eae64b91111a2a65650c3483bbe4668"
+    "content_hash": "76ca14885756f1f43631cff9f766d98c2eae64b91111a2a65650c3483bbe4668",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Grupo_GTD.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_GSMA.pdf",
@@ -8447,7 +9610,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "0034e8af3abb8ecf39e7ac4d612da0036d9f33e69f5110fe65b9a81599be49f6"
+    "content_hash": "0034e8af3abb8ecf39e7ac4d612da0036d9f33e69f5110fe65b9a81599be49f6",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_GSMA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Entel_PCS_Telecomunicaciones_SA.pdf",
@@ -8474,7 +9643,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "dd80ded550a7882365e6fe5837d940e39bbbbf73dd78bcc7d7d919d1dd5720db"
+    "content_hash": "dd80ded550a7882365e6fe5837d940e39bbbbf73dd78bcc7d7d919d1dd5720db",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Entel_PCS_Telecomunicaciones_SA.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Claro.pdf",
@@ -8497,7 +9672,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "5dd39c3c46f1bf657a21c8c665b8e31625efcac51c8185bc3cc97e415801b3f5"
+    "content_hash": "5dd39c3c46f1bf657a21c8c665b8e31625efcac51c8185bc3cc97e415801b3f5",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_Claro.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_ASIET.pdf",
@@ -8520,7 +9701,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d07894c5a8034e468f535a5aeb9b6d2abebb2737149dad57ecdda43f6cd9e422"
+    "content_hash": "d07894c5a8034e468f535a5aeb9b6d2abebb2737149dad57ecdda43f6cd9e422",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/04/Consulta_Roaming_Chile_Argentina_ASIET.pdf"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/03/Resumen_Consulta_PTF_Redes_v2.docx",
@@ -8543,7 +9730,13 @@
     "last_seen_at": "2026-11-29T00:12:27Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "2afd549da4e5ee92ed55aa6a9dfe45ddee4e615bceeb6473841bada7504c7366"
+    "content_hash": "2afd549da4e5ee92ed55aa6a9dfe45ddee4e615bceeb6473841bada7504c7366",
+    "link_check": {
+      "checked_at": "2026-11-30T20:30:38Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2020/03/Resumen_Consulta_PTF_Redes_v2.docx"
+    }
   },
   {
     "id": "subtel-consultations:https://www.subtel.gob.cl/wp-content/uploads/2020/03/Resolucion_Convoca_Consulta_PTF.pdf",
