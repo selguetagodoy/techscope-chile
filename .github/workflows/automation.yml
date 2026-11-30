@@ -39,6 +39,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 concurrency:
   group: techscope-automation
@@ -107,6 +108,16 @@ jobs:
         run: |
           python -m unittest discover -s tests -p "test_*.py"
           python -m techscope.link_audit --site site
+      - name: Publish GitHub Actions status snapshot
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -e
+          gh api "repos/$GH_REPO/actions/workflows/automation.yml/runs?per_page=5" --jq '{generated_at: (now | todateiso8601), runs: [.workflow_runs[] | {id,status,conclusion,created_at,updated_at,html_url}]}' > /tmp/techscope-workflow-runs.json
+          python -m json.tool /tmp/techscope-workflow-runs.json > /tmp/techscope-workflow-runs-validated.json
+          mv /tmp/techscope-workflow-runs-validated.json site/data/workflow-runs.json
       - name: Commit changed data and reports
         run: |
           git config user.name "github-actions[bot]"

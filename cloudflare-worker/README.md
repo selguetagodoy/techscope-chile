@@ -4,7 +4,7 @@ Production service: https://techscope-status.selguetagodoy.workers.dev
 
 - GET /health: availability and whether authenticated dispatch is configured.
 - GET /status: public source status from GitHub Pages.
-- GET /runs: recent runs from the fixed GitHub Actions workflow.
+- GET /runs: recent real runs published by GitHub Actions as a timestamped snapshot, not live execution progress.
 - GET /refresh: redirects to the native GitHub Actions workflow, where authorized administrators can execute it.
 - POST /refresh: authenticated API dispatch to the fixed workflow on main; disabled unless both secrets are configured.
 
