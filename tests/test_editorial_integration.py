@@ -47,3 +47,11 @@ class EditorialIntegration(unittest.TestCase):
         self.assertLessEqual(len(excerpt),81)
         self.assertTrue(excerpt.endswith(("\u2026",".")))
         self.assertEqual(editorial_excerpt("Frase completa."),("Frase completa.",False))
+
+    def test_official_csirt_and_investchile(self):
+        from techscope.editorial import automatic_documentary
+        a={"source_id":"csirt-alerts","record_type":"alerta","title":"Campana fraudulenta","published_at":"2026-11-27","url":"https://csirt.gob.cl/alertas/acf26-1/","source_state":"ok"}
+        self.assertTrue(automatic_documentary(a))
+        self.assertFalse(automatic_documentary({**a,"url":"https://example.com/alertas/acf26-1/"}))
+        b={**a,"source_id":"investchile-blog","record_type":"noticia","title":"Amazon Web Services pone en marcha sus data center en Chile","url":"https://blog.investchile.gob.cl/aws"}
+        self.assertTrue(automatic_documentary(b))

@@ -1,11 +1,11 @@
 """Small, auditable sector data export for the specialized public panels."""
 from .storage import DATA, SITE, read_json, atomic_json
-from .editorial import normalized, editorial_eligible
+from .editorial import normalized, editorial_eligible, ranked_editorial, publication_time
 
 KEYS = {"inteligencia-empresarial","data-centers","telecomunicaciones","economia-digital","ia-datos","ciberseguridad"}
 FIELDS = ("project_id","title","owner","region","commune","status","date","investment_usd","electrical_capacity_mw","water_volume_m3","water_source","url")
-SECTOR_TERMS = ("data center","telecomunic","tecnolog","digital","inteligencia artificial","fintech")
-BUSINESS_TERMS = ("adquisici","fusion","inversi","asociaci","alianza","concentracion","financiamiento","expansion","capital")
+SECTOR_TERMS = ("centro de datos","servicios globales","data center","telecomunic","tecnolog","digital","inteligencia artificial","fintech")
+BUSINESS_TERMS = ("adquisici","fusion","inversi","asociaci","alianza","concentracion","financiamiento","expansion","capital","levantar","instala","inaugur","nuevos socios","amplia su red","centenar de socios","pone en marcha")
 def business_record(record):
     title=normalized(record.get("title") or "")
     if record.get("record_type") not in {"noticia","norma","dictamen"}:
@@ -59,6 +59,31 @@ def datacenter_geography(items, features):
         out.append({"type":"Feature","properties":{"name":p.get("comuna"),"region":p.get("region"),"code":p.get("cut_com"),"project_ids":sorted(set(ids))},"geometry":feature.get("geometry")})
     return {"type":"FeatureCollection","features":out,"method":"Límites comunales MOP/DPA; coincidencia por nombre, no ubicación puntual."}
 
+def documentary_series(records, predicate, now, months=12):
+    """Monthly indexed publications, not an estimate of underlying real-world events."""
+    from collections import Counter
+    from zoneinfo import ZoneInfo
+    local=now.astimezone(ZoneInfo("America/Santiago"))
+    keys=[]
+    for offset in reversed(range(months)):
+        year,month=divmod(local.year*12+local.month-1-offset,12)
+        keys.append(f"{year:04d}-{month+1:02d}")
+    rows=ranked_editorial([r for r in records if predicate(r) and publication_time(r) and publication_time(r)<=now],now)
+    counts=Counter(publication_time(r).astimezone(ZoneInfo("America/Santiago")).strftime("%Y-%m") for r in rows)
+    return [{"period":k,"value":counts[k]} for k in keys if counts[k]>0]
+
+
+def documentary_indicators(records, now):
+    def cyber(r):
+        return r.get("source_id")=="csirt-alerts" and r.get("record_type")=="alerta" and editorial_eligible(r)
+    def ai(r):
+        subject=normalized(r.get("title"))
+        return editorial_eligible(r) and r.get("record_type") in {"norma","proyecto","votacion","indicacion","informe_legislativo","consulta"} and any(t in subject for t in ("inteligencia artificial","datos personales","proteccion de datos","imitaciones digitales"))
+    return {"cyber_alerts":documentary_series(records,cyber,now),
+            "ai_regulation":documentary_series(records,ai,now),
+            "business":documentary_series(records,business_record,now)}
+
+
 def build_snapshot(records,stats=None):
     curated=read_json(DATA/"curated/sector_intelligence.json",{})
     seia=read_json(DATA/"datasets/sea-e-seia-datacenters.json",{})
@@ -66,9 +91,11 @@ def build_snapshot(records,stats=None):
     pub=read_json(DATA/"curated/public_signals.json",{})
     framework=read_json(DATA/"curated/regulatory_framework.json",[])
     commerce=next((x for x in read_json(DATA/"datasets/bcch-online.json",{}).get("indicators",[]) if x.get("id")=="bcch-online-share"),{})
-    recent=sorted((r for r in records if business_record(r)),key=lambda x:x.get("published_at") or "",reverse=True)[:30]
+    from datetime import datetime, timezone
+    recent=ranked_editorial([r for r in records if business_record(r)],datetime.now(timezone.utc))[:30]
     result={**curated,"seia":{"captured_at":seia.get("captured_at"),"source_url":seia.get("source_url"),"items":[{k:r.get(k) for k in FIELDS} for r in items.values()]},"telecom":read_json(DATA/"curated/telecom_dashboard.json",{}),"commerce":commerce,"associations":[x for x in pub.get("accounts",[]) if x.get("kind")=="Gremial"],"obligations":read_json(DATA/"curated/cyber_obligations.json",{}).get("items",[]),"ai_framework":[x for x in framework if x.get("sector")=="ia-datos"],"business_records":[{k:r.get(k) for k in ("title","url","published_at","organization","record_type","editorial_status")} for r in recent]}
     result["market_indicators"]=sector_indicators(stats)
+    result["documentary_indicators"]=documentary_indicators(records,datetime.now(timezone.utc))
     employment=read_json(DATA/"datasets/ine-employment-ict.json",{})
     result["employment_series"]=employment
     values=employment.get("observations",[])

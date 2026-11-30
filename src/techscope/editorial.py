@@ -140,6 +140,8 @@ def is_relevant(record):
         subject=title.replace("ministerio de transportes y telecomunicaciones","")
         return any(t in subject for t in POSITIVE) or "apuestas en linea" in subject
     if source in DOMAIN_SOURCES:return True
+    if source=="diario-oficial" and record.get("cve") and record.get("gazette_section") and record.get("source_state")=="ok":
+        return True  # validated by the gazette connector subject filter and official PDF path
     if source=="camara-agenda" and record.get("record_type")=="evento" and record.get("commission_id"):return True
     if source in {"camara-open-data","senado-tramitacion","fne-rss","diario-oficial","bcn-leychile","camara-agenda"}:
         title=title.replace("ministerios de transportes y telecomunicaciones","").replace("ministerio de transportes y telecomunicaciones","")
@@ -175,8 +177,13 @@ def automatic_documentary(record):
     from urllib.parse import urlparse
     host=(urlparse(record.get("url","")).hostname or "").lower()
     allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl","tdlc-news":"tdlc.cl","cmf-comunicados":"cmfchile.cl","contraloria-noticias":"contraloria.cl","cplt-noticias":"consejotransparencia.cl","cne-prensa":"cne.cl","sernac-noticias":"sernac.cl","segegob-noticias":"msgg.gob.cl","economia-noticias":"economia.gob.cl","hacienda-noticias":"hacienda.cl","gobierno-noticias":"gob.cl","segpres-noticias":"minsegpres.gob.cl","camara-votaciones":"camara.cl","senado-documentos":"senado.cl"}
+    allowed.update({"csirt-alerts":"csirt.gob.cl","investchile-blog":"investchile.gob.cl"})
     domain=allowed.get(source)
     if not domain or not (host==domain or host.endswith("."+domain) or (source=="sernac-noticias" and host in {"economia.gob.cl","www.economia.gob.cl"})):return False
+    if source=="csirt-alerts":
+        return record.get("record_type")=="alerta" and bool(re.search(r"/alertas/[^/]+",record.get("url") or "")) and record.get("source_state")=="ok"
+    if source=="investchile-blog":
+        return record.get("record_type")=="noticia" and any(t in title for t in ("data center","centro de datos","tecnolog","servicios globales","inteligencia artificial","fintech","software","telecomunic","nube"))
     if source=="senado-documentos":return record.get("record_type") in {"indicacion","informe_legislativo"} and bool(record.get("bulletin") and record.get("document_kind") and record.get("official_identifier"))
     if source=="camara-votaciones":return record.get("record_type")=="votacion" and bool(record.get("vote_totals") and record.get("official_identifier") and record.get("bulletin"))
     terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai","medios de pago","tarjetas de pago","finanzas abiertas","fintech","fintec","violencia digital","seguridad de la informacion","economia digital","derechos digitales")

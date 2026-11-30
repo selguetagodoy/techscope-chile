@@ -519,6 +519,8 @@ def build_site():
     normalize()
     from .home_snapshot import build_home
     build_home(SITE, records, now, timezone_name)
+    from .dashboard import build_dashboard
+    build_dashboard(SITE, now)
     from .public_metadata import finalize_metadata
     finalize_metadata(SITE, records)
     return SITE

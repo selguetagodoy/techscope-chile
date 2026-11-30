@@ -25,3 +25,12 @@ class SectorIntelligenceTests(unittest.TestCase):
         row={"title":"Proyecto de ley sobre inversiones tecnologicas","editorial_status":"source_validated","record_type":"proyecto"}
         self.assertFalse(business_record(row))
         self.assertTrue(business_record({**row,"record_type":"noticia","title":"Empresa anuncia inversion en data center"}))
+
+    def test_documentary_series_is_not_incident_count(self):
+        from techscope.sector_intelligence import documentary_indicators
+        from datetime import datetime, timezone
+        a={"id":"a","source_id":"csirt-alerts","record_type":"alerta","editorial_status":"source_validated","title":"Alerta","published_at":"2026-11-21T12:00:00Z","url":"https://csirt.gob.cl/alertas/a/"}
+        b={**a,"id":"b","url":a["url"]+"?utm_source=rss"}
+        result=documentary_indicators([a,b],datetime(2026,11,30,12,tzinfo=timezone.utc))
+        self.assertEqual(result["cyber_alerts"],[{"period":"2026-11","value":1}])
+        self.assertEqual(result["ai_regulation"],[])
