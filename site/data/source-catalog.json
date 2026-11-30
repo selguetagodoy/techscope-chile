@@ -17,7 +17,7 @@
       "name": "BCN · Datos abiertos y LeyChile",
       "url": "https://datos.bcn.cl/sparql",
       "category": "Legislativo/Regulatorio",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "Diario Oficial de la República de Chile",
@@ -95,7 +95,7 @@
       "name": "CMF · normas y normativa en consulta",
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa.php?tpl=alt",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Banco Central · API BDE e informes de pagos",
@@ -329,7 +329,7 @@
       "name": "Cámara · citaciones de comisiones",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSComision.asmx",
       "category": "Agenda",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "TDLC · noticias y actuaciones",
@@ -341,7 +341,7 @@
       "name": "CMF · normativa en consulta",
       "url": "https://www.cmfchile.cl/portal/normativa/624/w4-propertyvalue-49317.html",
       "category": "Economía digital / Ciberseguridad",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Secretaría de Gobierno Digital · WikiGuías",
@@ -485,7 +485,7 @@
       "name": "Observacom",
       "url": "https://www.observacom.org/",
       "category": "Especializada TIC y Telco",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "TrendTIC",
@@ -569,7 +569,7 @@
       "name": "SEC · Consulta pública de protocolos",
       "url": "https://www.sec.cl/consulta-publica/",
       "category": "Homologaciones y certificaciones",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "FCC · Equipment Authorization",
