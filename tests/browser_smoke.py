@@ -29,8 +29,13 @@ with sync_playwright() as p:
             agenda.first.locator("summary").click()
             expect(agenda.first).to_have_attribute("open","")
             expect(agenda.first.locator("a").first).to_be_visible()
+        atlas_requests=[]
+        def track_atlas(request):
+            if any(x in request.url for x in ("territories.topojson","digital-inclusion.json","leaflet.js")):atlas_requests.append(request.url)
+        page.on("request",track_atlas)
         page.goto(ROOT+"datos/",wait_until="domcontentloaded")
         expect(page.locator("#series-from option").first).to_be_attached(timeout=20000)
+        assert not atlas_requests, ("atlas loaded before navigation",atlas_requests)
         count=page.locator("#series-from option").count()
         assert count>=1
         page.locator("#series-from").select_option(index=max(0,count-3))
@@ -48,6 +53,10 @@ with sync_playwright() as p:
         expect(page.locator("#series-svg")).to_be_enabled(timeout=15000)
         with page.expect_download() as event:page.locator("#series-svg").click()
         assert event.value.suggested_filename.endswith(".svg")
+        page.locator("#atlas").scroll_into_view_if_needed()
+        expect(page.locator("#digital-map .leaflet-pane").first).to_be_attached(timeout=20000)
+        expect(page.locator("#inclusion-a option")).to_have_count(346,timeout=20000)
+        page.remove_listener("request",track_atlas)
         page.locator("#map-service").select_option("fixed")
         page.locator("#map-level").select_option("region")
         expect(page.locator("#territory-table button").first).to_be_visible(timeout=20000)
