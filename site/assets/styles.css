@@ -627,7 +627,10 @@ html[data-theme="dark"]{color-scheme:dark;--bg-canvas:#111C29;--bg-surface:#1A29
 .search-group p{display:flex;flex-wrap:wrap;align-items:baseline;gap:.12rem .65rem}.search-group p a{min-width:0}.search-reference-note{display:inline-block;color:var(--muted);font-size:.78em;white-space:nowrap}
 
 .ts-visual-pulse .pulse-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media(max-width:850px){.ts-visual-pulse .pulse-grid{grid-template-columns:1fr}}
-\n.section-heading .route-page-title{font:600 26px/1.2 var(--font-display,var(--font-sans));letter-spacing:-.035em;color:var(--navy);margin:0}\n@media(max-width:650px){.section-heading .route-page-title{font-size:23px}}\n
+
+.section-heading .route-page-title{font:600 26px/1.2 var(--font-display,var(--font-sans));letter-spacing:-.035em;color:var(--navy);margin:0}
+@media(max-width:650px){.section-heading .route-page-title{font-size:23px}}
+
 
 /* Keep regional statistics controls visible on narrow screens. */
 @media(max-width:650px){
