@@ -21,12 +21,31 @@ with sync_playwright() as p:
             expect(page.locator("main")).to_be_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(width,route,"overflow")
             print("PASS",width,route or "/",flush=True)
+        page.goto(ROOT,wait_until="domcontentloaded")
+        expect(page.locator("#editorial-home")).to_be_visible()
+        agenda=page.locator("#editorial-home details.weekly-card")
+        if agenda.count():
+            expect(page.locator("#editorial-home h3.agenda-day").first).to_be_visible()
+            agenda.first.locator("summary").click()
+            expect(agenda.first).to_have_attribute("open","")
+            expect(agenda.first.locator("a").first).to_be_visible()
         page.goto(ROOT+"datos/",wait_until="domcontentloaded")
         expect(page.locator("#series-from option").first).to_be_attached(timeout=20000)
         count=page.locator("#series-from option").count()
         assert count>=1
         page.locator("#series-from").select_option(index=max(0,count-3))
         expect(page.locator("#series-observations tbody tr")).to_have_count(min(3,count))
+        expect(page.locator("#series-svg")).to_be_disabled()
+        with page.expect_download() as event:page.locator("#download-series").click()
+        assert event.value.suggested_filename.endswith(".csv")
+        page.locator("#series-reset").click()
+        if count<8:
+            # Find an indicator with enough observations for graphical export.
+            for option in page.locator("#indicator-select option").all():
+                page.locator("#indicator-select").select_option(option.get_attribute("value"))
+                if page.locator("#series-from option").count()>=8:
+                    break
+        expect(page.locator("#series-svg")).to_be_enabled(timeout=15000)
         with page.expect_download() as event:page.locator("#series-svg").click()
         assert event.value.suggested_filename.endswith(".svg")
         page.locator("#map-service").select_option("fixed")
