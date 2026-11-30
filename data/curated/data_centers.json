@@ -1,5 +1,126 @@
 [
   {
+    "title": "Data Center Puchuncaví",
+    "owner": "DC Puchuncaví SpA / Flexen Global",
+    "region": "Valparaíso",
+    "commune": "Puchuncaví",
+    "pertinence_id": "PERTI-2026-12080",
+    "submitted_at": "2026-11-26",
+    "response_at": null,
+    "pertinence_status": "En análisis",
+    "date": "2026-11-26",
+    "milestone": "Consulta de pertinencia · En análisis",
+    "investment_usd": 2000000000,
+    "url": "https://ambihub.cl/seia/pertinencias",
+    "source_url": "https://ambihub.cl/seia/pertinencias",
+    "note": "Fecha y estado según índice público secundario de expedientes; inversión estimada informada por prensa (Diario Financiero, 30-11-2026). No equivale a ingreso DIA/EIA ni a RCA. Expediente oficial no legible en esta revisión.",
+    "investment_source_url": "https://www.elciudadano.com/chile/ingresan-proyecto-para-instalar-centro-de-datos-en-puchuncavi-us-2-mil-millones-de-inversion-y-100-empleos-cuando-empiece-a-operar/11/30/"
+  },
+  {
+    "title": "Campo de Datos Lampa",
+    "owner": "CI GMF II Chile DevCo I SpA",
+    "region": "Metropolitana",
+    "commune": "Lampa",
+    "pertinence_id": "PERTI-2026-4755",
+    "submitted_at": "2026-07-13",
+    "response_at": "2026-11-09",
+    "pertinence_status": "Resuelta: no requiere ingreso al SEIA",
+    "date": "2026-11-09",
+    "milestone": "Consulta de pertinencia · Resuelta: no requiere ingreso al SEIA",
+    "investment_usd": 850000000,
+    "url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-4755",
+    "source_url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-4755",
+    "note": "Resultado e inversión según índice secundario del expediente; no acredita RCA ni operación."
+  },
+  {
+    "title": "Data Center Alto Jahuel Campus Sur",
+    "owner": "GR Huiña SpA",
+    "region": "Metropolitana",
+    "commune": "Buin",
+    "pertinence_id": "PERTI-2026-7066",
+    "submitted_at": "2026-05-29",
+    "response_at": "2026-10-29",
+    "pertinence_status": "Resuelta: no requiere ingreso al SEIA",
+    "date": "2026-10-29",
+    "milestone": "Consulta de pertinencia · Resuelta: no requiere ingreso al SEIA",
+    "investment_usd": 20000000,
+    "url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-7066",
+    "source_url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-7066",
+    "note": "Resultado e inversión según índice secundario del expediente; no confundir con Habilitación Data Center Alto Jahuel."
+  },
+  {
+    "title": "Data Center La Pólvora",
+    "owner": "DCI La Polvora SpA",
+    "region": "Valparaíso",
+    "commune": "Valparaíso",
+    "pertinence_id": "PERTI-2026-9361",
+    "submitted_at": "2026-07-30",
+    "response_at": "2026-10-16",
+    "pertinence_status": "Resuelta: no requiere ingreso al SEIA",
+    "date": "2026-10-16",
+    "milestone": "Consulta de pertinencia · Resuelta: no requiere ingreso al SEIA",
+    "investment_usd": 25000000,
+    "url": "https://pertinencia.sea.gob.cl/api/public/expediente/PERTI-2026-9361",
+    "source_url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-9361",
+    "note": "Resultado e inversión según índice secundario del expediente; no acredita RCA ni operación."
+  },
+  {
+    "title": "Data Center Cerrillos",
+    "owner": "Inversiones y Servicios Dataluna Ltda.",
+    "region": "Metropolitana",
+    "commune": "Cerrillos",
+    "pertinence_id": "PERTI-2026-7923",
+    "submitted_at": "2026-07-29",
+    "response_at": "2026-10-16",
+    "pertinence_status": "Resuelta: no requiere ingreso al SEIA",
+    "date": "2026-10-16",
+    "milestone": "Consulta de pertinencia · Resuelta: no requiere ingreso al SEIA",
+    "investment_usd": 200000000,
+    "url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
+    "source_url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-7923",
+    "note": "Resolución SEA del 16-10-2026; inversión según ficha secundaria. No acredita RCA ni operación."
+  },
+  {
+    "title": "Data Center Polpaico Campus Norte",
+    "owner": "GR Culle SpA",
+    "region": "Metropolitana",
+    "commune": "Tiltil",
+    "pertinence_id": "PERTI-2026-10732",
+    "submitted_at": "2026-09-17",
+    "response_at": null,
+    "pertinence_status": "En análisis",
+    "date": "2026-09-17",
+    "milestone": "Consulta de pertinencia · En análisis",
+    "investment_usd": 25000000,
+    "url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-10732",
+    "source_url": "https://ambihub.cl/seia/pertinencia/PERTI-2026-10732",
+    "note": "Datos de ficha secundaria de expediente SEA; no equivale a ingreso DIA/EIA."
+  },
+  {
+    "title": "Proyecto de centro de datos en Puente Alto",
+    "owner": "Inmobiliaria STPA SpA",
+    "region": "Metropolitana",
+    "commune": "Puente Alto",
+    "pertinence_id": "PERTI-2026-10381",
+    "submitted_at": "2026-08-31",
+    "response_at": null,
+    "pertinence_status": "Consulta presentada; resultado no verificado",
+    "date": "2026-08-31",
+    "milestone": "Consulta de pertinencia · Consulta presentada; resultado no verificado",
+    "investment_usd": null,
+    "url": "https://www.camara.cl/verdoc.aspx?DESTINOID=300339&prmID=343411&prmTIPO=OFICIO",
+    "source_url": "https://www.camara.cl/verdoc.aspx?DESTINOID=300339&prmID=343411&prmTIPO=OFICIO",
+    "note": "Ingreso de consulta informado en oficio parlamentario; no se ha verificado resolución ni inversión."
+  },
+  {
+    "title": "Habilitación Data Center Alto Jahuel",
+    "owner": "DC Terranova SpA",
+    "milestone": "Consulta de pertinencia de ingreso al SEIA",
+    "date": "2026-05-05",
+    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2026%2F05%2F05%2Faaf0-5d7c-4f7a-9163-f58684ca2a4a",
+    "note": "Presentación de consulta; no acredita aprobación ni operación."
+  },
+  {
     "title": "Datacenter ST5",
     "owner": "Equinix Chile SpA",
     "milestone": "Informe consolidado de evaluación",
@@ -8,12 +129,61 @@
     "note": "Expediente ambiental; no acredita situación operacional actual."
   },
   {
+    "title": "Ampliación Data Center Campus Scala Huechuraba",
+    "owner": "Consultar expediente",
+    "milestone": "Calificación ambiental favorable · DIA",
+    "date": "2025-02-17",
+    "url": "https://seia.sea.gob.cl/expediente/expedientesEvaluacion.php?id_expediente=2162968448&modo=normal",
+    "region": "Metropolitana",
+    "project_id": "2162968448",
+    "investment_usd": 145200000,
+    "note": "Resultado COEVA e inversión declarada según reporte SEA de febrero de 2025. No acredita operación ni vigencia actual.",
+    "source_url": "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-16-proyectos-durante-febrero-nivel"
+  },
+  {
+    "title": "Ampliación Scala Data Center Curauma",
+    "owner": "Scala Chile Data Centers SpA",
+    "milestone": "Calificación ambiental favorable · DIA",
+    "date": "2024-12-10",
+    "url": "https://seia.sea.gob.cl/expediente/ficha/fichaPrincipal.php?id_expediente=2160536868&modo=ficha",
+    "region": "Valparaíso",
+    "project_id": "2160536868",
+    "investment_usd": 290000000,
+    "note": "Resultado COEVA e inversión declarada según reporte SEA de diciembre de 2024. No acredita operación ni vigencia actual.",
+    "source_url": "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-28-proyectos-durante-diciembre-nivel"
+  },
+  {
+    "title": "Ampliación Scala Data Center Curauma",
+    "owner": "Scala Chile Data Centers SpA",
+    "milestone": "Declaración de Impacto Ambiental",
+    "date": "2023-11-17",
+    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F11%2F17%2F576b-baba-4a2a-9cb7-e4e3190ad610",
+    "note": "Incluye subestación y línea de transmisión. Fecha documental, no de operación."
+  },
+  {
     "title": "Data Center SCL04",
     "owner": "Edgeconnex Chile VII SpA",
     "milestone": "Declaración de Impacto Ambiental",
     "date": "2023-08-14",
     "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F08%2F14%2Fcc27-6181-4a31-8c5c-8a7e6a0bea89",
     "note": "Documento de ingreso; estado actual no verificado."
+  },
+  {
+    "title": "Data Center Cirion",
+    "owner": "Cirion Technologies Chile S.A.",
+    "milestone": "Declaración de Impacto Ambiental",
+    "date": "2023-05-24",
+    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F05%2F24%2Fcecb-c2f6-40e9-a2fd-cb30bcdbafb1",
+    "note": "Fecha de documento; verificar estado actual en expediente."
+  },
+  {
+    "title": "Modificación RCA 494/2011 · Data Center Nabiax",
+    "owner": "Digital Holdings Chile SpA",
+    "milestone": "Consulta de pertinencia de modificación",
+    "date": "2023-05-19",
+    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F05%2F22%2F1830-ddcd-43fc-ae3a-7402bc88a2f0",
+    "investment_usd": 31000000,
+    "note": "Inversión declarada para la modificación; no equivale a inversión ejecutada."
   },
   {
     "title": "Microsoft SCL03",
@@ -38,70 +208,5 @@
     "date": null,
     "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=19%2F07%2F338a09601698ecbb6ba0cdddc48bc5749912",
     "note": "Hito histórico; vigencia y estado operacional requieren verificación."
-  },
-  {
-    "title": "Habilitación Data Center Alto Jahuel",
-    "owner": "DC Terranova SpA",
-    "milestone": "Consulta de pertinencia de ingreso al SEIA",
-    "date": "2026-05-05",
-    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2026%2F05%2F05%2Faaf0-5d7c-4f7a-9163-f58684ca2a4a",
-    "note": "Presentación de consulta; no acredita aprobación ni operación."
-  },
-  {
-    "title": "Modificación RCA 494/2011 · Data Center Nabiax",
-    "owner": "Digital Holdings Chile SpA",
-    "milestone": "Consulta de pertinencia de modificación",
-    "date": "2023-05-19",
-    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F05%2F22%2F1830-ddcd-43fc-ae3a-7402bc88a2f0",
-    "investment_usd": 31000000,
-    "note": "Inversión declarada para la modificación; no equivale a inversión ejecutada."
-  },
-  {
-    "title": "Data Center Cirion",
-    "owner": "Cirion Technologies Chile S.A.",
-    "milestone": "Declaración de Impacto Ambiental",
-    "date": "2023-05-24",
-    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F05%2F24%2Fcecb-c2f6-40e9-a2fd-cb30bcdbafb1",
-    "note": "Fecha de documento; verificar estado actual en expediente."
-  },
-  {
-    "title": "Ampliación Scala Data Center Curauma",
-    "owner": "Scala Chile Data Centers SpA",
-    "milestone": "Declaración de Impacto Ambiental",
-    "date": "2023-11-17",
-    "url": "https://infofirma.sea.gob.cl/DocumentosSEA/MostrarDocumento?docId=2023%2F11%2F17%2F576b-baba-4a2a-9cb7-e4e3190ad610",
-    "note": "Incluye subestación y línea de transmisión. Fecha documental, no de operación."
-  },
-  {
-    "title": "Data Center Cerrillos",
-    "owner": "Inversiones y Servicios Dataluna Ltda.",
-    "milestone": "Documento SEA relativo a consulta de pertinencia",
-    "date": "2026-10-16",
-    "url": "https://firma.sea.gob.cl/publicaciones/2026/10/16/1792184183_398EDC04-5B5E-4158-9D27-FFA37D459947",
-    "note": "Consulta presentada el 29 de julio de 2026. Fecha documental; no acredita RCA, inicio de obras ni operación."
-  },
-  {
-    "title": "Ampliación Scala Data Center Curauma",
-    "owner": "Scala Chile Data Centers SpA",
-    "milestone": "Calificación ambiental favorable · DIA",
-    "date": "2024-12-10",
-    "url": "https://seia.sea.gob.cl/expediente/ficha/fichaPrincipal.php?id_expediente=2160536868&modo=ficha",
-    "region": "Valparaíso",
-    "project_id": "2160536868",
-    "investment_usd": 290000000,
-    "note": "Resultado COEVA e inversión declarada según reporte SEA de diciembre de 2024. No acredita operación ni vigencia actual.",
-    "source_url": "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-28-proyectos-durante-diciembre-nivel"
-  },
-  {
-    "title": "Ampliación Data Center Campus Scala Huechuraba",
-    "owner": "Consultar expediente",
-    "milestone": "Calificación ambiental favorable · DIA",
-    "date": "2025-02-17",
-    "url": "https://seia.sea.gob.cl/expediente/expedientesEvaluacion.php?id_expediente=2162968448&modo=normal",
-    "region": "Metropolitana",
-    "project_id": "2162968448",
-    "investment_usd": 145200000,
-    "note": "Resultado COEVA e inversión declarada según reporte SEA de febrero de 2025. No acredita operación ni vigencia actual.",
-    "source_url": "https://www.sea.gob.cl/noticias/comisiones-de-evaluacion-ambiental-coeva-calificaron-16-proyectos-durante-febrero-nivel"
   }
 ]
