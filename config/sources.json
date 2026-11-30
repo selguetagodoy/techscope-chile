@@ -1316,7 +1316,13 @@
         "inversión tecnológica",
         "OpenAI",
         "Starlink",
-        "autenticación multifactor"
+        "autenticación multifactor",
+        "Millicom",
+        "Movistar",
+        "Entel",
+        "WOM",
+        "Claro Chile",
+        "telefonía móvil"
       ],
       "summary_limit": 180
     },
@@ -1764,7 +1770,13 @@
         "robo de cables",
         "talento digital",
         "evento digital",
-        "compras online"
+        "compras online",
+        "Millicom",
+        "Movistar",
+        "Entel",
+        "WOM",
+        "Claro Chile",
+        "telefonía móvil"
       ],
       "summary_limit": 240,
       "record_type": "noticia",
@@ -2731,7 +2743,13 @@
         "era digital",
         "deep web",
         "datos de acceso",
-        "satelites"
+        "satelites",
+        "Millicom",
+        "Movistar",
+        "Entel",
+        "WOM",
+        "Claro Chile",
+        "telefonía móvil"
       ],
       "max_articles": 8
     },
@@ -2891,7 +2909,13 @@
         "satelites",
         "apple",
         "fne",
-        "vumar"
+        "vumar",
+        "Millicom",
+        "Movistar",
+        "Entel",
+        "WOM",
+        "Claro Chile",
+        "telefonía móvil"
       ],
       "max_articles": 8
     },
@@ -2928,6 +2952,90 @@
       "record_type": "noticia",
       "record_types": [
         "noticia"
+      ]
+    },
+    {
+      "id": "press-special-veredictum",
+      "name": "Veredictum · regulación y justicia",
+      "organization": "Veredictum",
+      "url": "https://veredictum.cl/feed/",
+      "connector": "rss",
+      "frequency_hours": 3,
+      "enabled": true,
+      "record_type": "noticia",
+      "terms": [
+        "inteligencia artificial",
+        "OpenAI",
+        "datos personales",
+        "ciberseguridad",
+        "gobierno digital",
+        "soberanía digital",
+        "telecomunicaciones",
+        "data center",
+        "centro de datos",
+        "centros de datos",
+        "infraestructura digital",
+        "fintech",
+        "finanzas abiertas",
+        "plataformas digitales",
+        "conectividad",
+        "portabilidad",
+        "espectro",
+        "Millicom",
+        "Movistar",
+        "Entel",
+        "WOM",
+        "Claro Chile",
+        "Starlink",
+        "5G"
+      ],
+      "summary_limit": 220
+    },
+    {
+      "id": "press-special-revistaei",
+      "name": "Revista Electricidad · infraestructura digital",
+      "organization": "Revista Electricidad",
+      "url": "https://www.revistaei.cl/feed/",
+      "connector": "rss",
+      "frequency_hours": 6,
+      "enabled": true,
+      "record_type": "noticia",
+      "terms": [
+        "data center",
+        "centro de datos",
+        "centros de datos",
+        "infraestructura digital",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "telecomunicaciones"
+      ],
+      "summary_limit": 220
+    },
+    {
+      "id": "press-special-energiaestrategica",
+      "name": "Energía Estratégica · infraestructura digital",
+      "organization": "Energía Estratégica",
+      "url": "https://www.energiaestrategica.com/es",
+      "host": "energiaestrategica.com",
+      "connector": "media_metadata",
+      "headline_class": "block",
+      "link_pattern": "/(?:energiaestrategica/)?es/notes/[^/]+/?$",
+      "publication_fields": [
+        "article:published_time"
+      ],
+      "jsonld_date": true,
+      "frequency_hours": 3,
+      "enabled": true,
+      "record_type": "noticia",
+      "max_articles": 10,
+      "terms": [
+        "data center",
+        "centro de datos",
+        "centros de datos",
+        "infraestructura digital",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "telecomunicaciones"
       ]
     }
   ]

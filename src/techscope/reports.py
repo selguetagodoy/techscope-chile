@@ -164,10 +164,11 @@ def generate(kind: str = "daily"):
     cursor = state["report_cursors"].get(cursor_key)
     start, end, _ = _range_for(kind, now, cursor, timezone_name)
     records = read_json(DATA / "records.json", [])
-    existing_urls = {str(r.get("url","")).rstrip("/") for r in records}
+    from .editorial import canonical_url
+    existing_urls = {canonical_url(r) for r in records}
     for r in read_json(DATA / "curated/media_seed.json", []):
-        url = str(r.get("url","")).rstrip("/")
-        if url and url not in existing_urls:
+        url = canonical_url(r)
+        if url[0] and url not in existing_urls:
             records.append(r); existing_urls.add(url)
     status = read_json(DATA / "source_status.json", {"generated_at": None, "overall": "not_run", "sources": []})
     records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))

@@ -70,3 +70,10 @@ class EditorialIntegration(unittest.TestCase):
         self.assertGreater(political_relevance({"title":"Gobierno anuncia reglamento de inteligencia artificial","source_id":"gobierno-noticias","record_type":"noticia"}),0)
         self.assertGreater(political_relevance({"title":"Votacion sobre datos personales","record_type":"votacion"}),0)
         self.assertEqual(political_relevance({"title":"Gobierno anuncia actividad deportiva","source_id":"gobierno-noticias","record_type":"noticia"}),0)
+
+    def test_telecom_business_and_energy_relevance(self):
+        from techscope.editorial import is_relevant, attributed_media
+        r={"source_id":"press-general-df","title":"CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar","summary":"Reunión sobre la operación en Chile","published_at":"2026-11-30","url":"https://www.df.cl/empresas/industria/millicom","record_type":"noticia","source_state":"ok"}
+        self.assertTrue(attributed_media(r))
+        self.assertTrue(is_relevant({"source_id":"press-special-revistaei","title":"Coordinador Eléctrico Nacional analiza conexiones de data centers"}))
+        self.assertFalse(is_relevant({"source_id":"press-special-revistaei","title":"Coordinador Eléctrico Nacional analiza licitaciones de transmisión"}))

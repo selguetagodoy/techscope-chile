@@ -56,7 +56,7 @@ def fetch(source,state,now,records):
     for a in d.xpath("//a[@href]"):
         url=urljoin(res.url,a.get("href"))
         if not same_host(url,source["host"]) or not re.search(source["link_pattern"],urlsplit(url).path):continue
-        if not any(source["headline_class"] in (p.get("class") or "").split() for p in a.iterancestors()):continue
+        if not any(source["headline_class"] in (p.get("class") or "").split() for p in [a,*a.iterancestors()]):continue
         title=" ".join(a.text_content().split())
         if len(title)<25:continue
         links[url.split("#")[0].split("?")[0]]=title

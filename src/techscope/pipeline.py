@@ -316,10 +316,11 @@ def build_site():
     status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
     public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours")} for s in config.get("sources", [])]
     # Persistent manually indexed media coverage; live capture takes precedence by URL.
-    existing_urls = {str(r.get("url", "")).rstrip("/") for r in records}
+    from .editorial import canonical_url
+    existing_urls = {canonical_url(r) for r in records}
     for item in read_json(DATA / "curated/media_seed.json", []):
-        url = str(item.get("url", "")).rstrip("/")
-        if url and url not in existing_urls:
+        url = canonical_url(item)
+        if url[0] and url not in existing_urls:
             records.append(item)
             existing_urls.add(url)
     records, pending = partition(records, read_json(DATA / "editorial_approvals.json", {}))

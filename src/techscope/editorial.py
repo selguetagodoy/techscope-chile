@@ -16,9 +16,13 @@ MEDIA_DOMAINS = {"pisapapeles-rss":"pisapapeles.net","press-general-ciper":"cipe
 
 MEDIA_DOMAINS.update({"press-general-exante":"ex-ante.cl","guild-acti":"acti.cl","guild-chiledata":"chiledatacenters.com","guild-chiletelcos":"chiletelcos.cl","guild-sofofa":"sofofa.cl","press-special-itsitio":"itsitio.com","press-general-mostrador":"elmostrador.cl","press-general-biobio":"biobiochile.cl","press-general-latercera":"latercera.com","press-general-df-index":"df.cl","press-general-cnn":"cnnchile.com"})
 
+MEDIA_DOMAINS.update({"press-special-veredictum":"veredictum.cl","press-special-revistaei":"revistaei.cl","press-special-energiaestrategica":"energiaestrategica.com"})
+def telecom_business(subject):
+    return bool(re.search(r"\b(?:millicom|movistar|entel|wom|claro chile)\b",subject) and re.search(r"\b(?:compra|venta|vende|adquisicion|fusion|inversion|accionistas|operacion|presidente|reunion|ceo|redes|telefonia|telecomunicaciones)\b",subject))
+
 def chile_context(record):
     subject=normalized(str(record.get("title") or "")+" "+str(record.get("summary") or ""))
-    return bool(re.search(r"\b(chile|chilen[oa]s?|subtel|anci|cplt|sernac|entel|wom|santiago|valparaiso|araucania|tarapaca|antofagasta|atacama|coquimbo|biobio|magallanes|nuble|minciencia|cmf|fne|tdlc|segpres)\b",subject))
+    return bool(re.search(r"\b(chile|chilen[oa]s?|subtel|anci|cplt|sernac|entel|wom|santiago|valparaiso|araucania|tarapaca|antofagasta|atacama|coquimbo|biobio|magallanes|nuble|minciencia|cmf|fne|tdlc|segpres)\b",subject) or (telecom_business(subject) and "kast" in subject))
 
 def attributed_media(record):
     """Accept dated, in-scope captured articles as attributed reporting, not confirmed facts."""
@@ -130,11 +134,11 @@ def is_relevant(record):
     source=record.get("source_id","")
     title=normalized(record.get("title"))
     # Match the actual subject, not the name of a ministry cited in a legal instrument.
-    if any(term in title for term in NEGATIVE):return False
+    if any(term in title for term in NEGATIVE) and not ("coordinador electrico nacional" in title and any(t in title for t in ("data center","centro de datos","centros de datos","infraestructura digital")) and not any(t in title for t in NEGATIVE if t!="coordinador electrico nacional")):return False
     if source=="pisapapeles-rss" or source.startswith(("press-", "guild-")):
         media_terms = MEDIA_TERMS
         subject = normalized(f"{record.get('title','')} {record.get('summary','')}")
-        return any(normalized(term) in subject for term in media_terms)
+        return any(normalized(term) in subject for term in media_terms) or telecom_business(subject)
     if source in {"camara-votaciones","senado-documentos"}:
         # A digital committee can hear unrelated projects. Validate subject, not committee name.
         subject=title.replace("ministerio de transportes y telecomunicaciones","")
