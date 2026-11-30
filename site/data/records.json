@@ -6064,6 +6064,28 @@
     "detail_url": "registro/492607ceaa7c4896ca4c16cd/"
   },
   {
+    "id": "economia-noticias:https://www.economia.gob.cl/?p=92844",
+    "source_id": "economia-noticias",
+    "external_id": "https://www.economia.gob.cl/?p=92844",
+    "record_type": "noticia",
+    "title": "SERNAC RECUERDA DERECHOS ANTE NUEVO EVENTO DIGITAL DE OFERTAS “BLACK FRIDAY 2026”",
+    "summary": "En el marco de una nueva edición del evento digital de ofertas Black Friday, que se desarrolla desde este viernes 27 hasta el lunes 30 de noviembre, el Servicio Nacional […] La entrada SERNAC RECUERDA DERECHOS ANTE NUEVO EVENTO DIGITAL DE O",
+    "published_at": "2026-11-27T13:11:17Z",
+    "organization": "Ministerio de Economia",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.economia.gob.cl/2026/11/27/sernac-recuerda-derechos-ante-nuevo-evento-digital-de-ofertas-black-friday-2026.htm",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:24Z",
+    "updated_at": "2026-11-30T02:03:24Z",
+    "last_change_at": "2026-11-30T02:03:24Z",
+    "last_seen_at": "2026-11-30T02:03:24Z",
+    "content_hash": "f69d74ebd802755be7b7b353f159335d51628e4e03ca86f731c25d4726eafe87",
+    "editorial_status": "source_validated",
+    "detail_url": "registro/7a67c700ec6b8582a6cd4015/"
+  },
+  {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
     "source_id": "tdlc-news",
     "external_id": "https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
@@ -6368,6 +6390,32 @@
     "detail_url": "registro/b4789b5e4b6c90e26bf5075e/"
   },
   {
+    "id": "guild-acti:https://acti.cl/?p=4396",
+    "source_id": "guild-acti",
+    "external_id": "https://acti.cl/?p=4396",
+    "record_type": "noticia",
+    "title": "Cumbre IA Tarapacá reunió a empresas, academia y sector público para impulsar la inteligencia artificial en los sectores productivos de la región",
+    "summary": "Iquique fue escenario de la primera Cumbre IA Tarapacá 2026, encuentro que reunió a representantes del sector público, privado, la academia y el ecosistema tecnológico para analizar cómo la inteligencia artificial puede contribuir a mejorar",
+    "published_at": "2026-11-25T12:50:37Z",
+    "organization": "ACTI",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://acti.cl/cumbre-ia-tarapaca-reunio-a-empresas-academia-y-sector-publico-para-impulsar-la-inteligencia-artificial-en-los-sectores-productivos-de-la-region/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:02:23Z",
+    "updated_at": "2026-11-30T02:02:23Z",
+    "last_change_at": "2026-11-30T02:02:23Z",
+    "last_seen_at": "2026-11-30T02:02:23Z",
+    "content_hash": "4d84173c7bcc5a21525630c241265b94b833855c2d8711b4ba77def4d21c2b48",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/c5dc76fff9a9b4e3fed1095f/"
+  },
+  {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
     "source_id": "tdlc-news",
     "external_id": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -6549,6 +6597,60 @@
     "detail_url": "registro/de9305554d6ae6bb2665dae1/"
   },
   {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22040",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=22040",
+    "record_type": "noticia",
+    "title": "Chile Data Centers conmemora su segundo aniversario superando el centenar de socios",
+    "summary": "Cordillera Corp, Imelsa Energía, Krelo, Luxiom, oEnergy y Securitas son las últimas incorporaciones que suman nuevas competencias especializadas en energía, construcción, inteligencia artificial y seguridad.",
+    "published_at": "2026-11-23T11:53:55Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01",
+      "c04"
+    ],
+    "tags": [
+      "data center",
+      "inteligencia artificial"
+    ],
+    "url": "https://www.chiledatacenters.com/chile-data-centers-conmemora-su-segundo-aniversario-superando-el-centenar-de-socios/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "2d273b70c332a50c7f0f6e030eff2d4225c71a9426dd70381de6d3d6ae4bffb8",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/24b202f71ca06d0da73dce06/"
+  },
+  {
+    "id": "guild-acti:https://acti.cl/?p=4390",
+    "source_id": "guild-acti",
+    "external_id": "https://acti.cl/?p=4390",
+    "record_type": "noticia",
+    "title": "ACTI en ETM 2026: IA y talento digital abren nuevas oportunidades para emprender y exportar desde las regiones",
+    "summary": "El potencial de la inteligencia artificial (IA) para transformar los negocios, mejorar la productividad y abrir nuevas oportunidades de crecimiento para las empresas chilenas fue el eje central de la conversación “Del territorio al mundo: I",
+    "published_at": "2026-11-22T22:31:25Z",
+    "organization": "ACTI",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://acti.cl/acti-en-etm-2026-inteligencia-artificial-y-talento-digital-abren-nuevas-oportunidades-para-emprender-y-exportar-desde-las-regiones/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:02:23Z",
+    "updated_at": "2026-11-30T02:02:23Z",
+    "last_change_at": "2026-11-30T02:02:23Z",
+    "last_seen_at": "2026-11-30T02:02:23Z",
+    "content_hash": "843defc7600507dfa513d1d28977f6532fecedf0549a449c87eabf2bd144010b",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/db89604c0cfd9aa3a729a143/"
+  },
+  {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49934",
     "source_id": "subtel-rss",
     "external_id": "https://www.subtel.gob.cl/?p=49934",
@@ -6627,6 +6729,54 @@
     "content_hash": "269139e539b5bf6999199b06dc661e3cd2ca52286f6cd0ae7a064b0ddbd8a330",
     "editorial_status": "pending_review",
     "detail_url": "registro/781d834c6e59423fce7c9891/"
+  },
+  {
+    "id": "guild-acti:https://acti.cl/?p=4384",
+    "source_id": "guild-acti",
+    "external_id": "https://acti.cl/?p=4384",
+    "record_type": "noticia",
+    "title": "ACTI llama a fortalecer la alianza entre empresas y educación técnico-profesional para preparar el talento que Chile necesita",
+    "summary": "La transformación tecnológica y el avance de la inteligencia artificial están modificando las competencias que requiere el mundo laboral. Frente a este escenario, la formación técnico-profesional tiene un papel clave para preparar y actuali",
+    "published_at": "2026-11-19T18:37:49Z",
+    "organization": "ACTI",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://acti.cl/acti-llama-a-fortalecer-la-alianza-entre-empresas-y-educacion-tecnico-profesional-para-preparar-el-talento-que-chile-necesita/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:02:23Z",
+    "updated_at": "2026-11-30T02:02:23Z",
+    "last_change_at": "2026-11-30T02:02:23Z",
+    "last_seen_at": "2026-11-30T02:02:23Z",
+    "content_hash": "ad2df81972a0ee346d5f9726c1306271813b4c464d3a133efe90621df1005cf7",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/6905ba99b28484383ed49cb5/"
+  },
+  {
+    "id": "guild-acti:https://acti.cl/?p=4379",
+    "source_id": "guild-acti",
+    "external_id": "https://acti.cl/?p=4379",
+    "record_type": "noticia",
+    "title": "En encuentro CDO LATAM: ACTI aborda los desafíos de la soberanía digital de Chile",
+    "summary": "En el marco del encuentro CDO LATAM, realizado este jueves 19 de noviembre, Luz María García, gerenta general de la Asociación Chilena de Empresas de Tecnologías de Información ACTI, moderó el panel “Soberanía Digital: Infraestructura, Mode",
+    "published_at": "2026-11-19T18:26:56Z",
+    "organization": "ACTI",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://acti.cl/en-encuentro-cdo-latam-acti-aborda-los-desafios-de-la-soberania-digital-de-chile/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:02:23Z",
+    "updated_at": "2026-11-30T02:02:23Z",
+    "last_change_at": "2026-11-30T02:02:23Z",
+    "last_seen_at": "2026-11-30T02:02:23Z",
+    "content_hash": "db3175513849639aeb857bb366cd229ce962dc0b78b47be2d92bf6faf9d9678f",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/8a37ee5b40911a4269a3585e/"
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
@@ -7205,6 +7355,58 @@
     "content_hash": "94432ef5d863caebeb2282b3f059f1ff9ce05ed9fb339d4de59cdc5dc92a4792",
     "editorial_status": "pending_review",
     "detail_url": "registro/362e84e66024885ae6ad90a7/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22028",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=22028",
+    "record_type": "noticia",
+    "title": "Natalia López: “La Mesa Permanente de Data Centers será clave para concretar la ambición digital de Chile”",
+    "summary": "La instancia sesionará semanalmente desde el lunes 16 de noviembre para impulsar el desarrollo de nuevos proyectos. Entre otras materias, abordará los plazos de permisos y exigencias ambientales, con el propósito de facilitar la inversión t",
+    "published_at": "2026-11-16T20:08:02Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.chiledatacenters.com/natalia-lopez-la-mesa-permanente-de-data-centers-sera-clavepara-concretar-la-ambicion-digital-de-chile/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "23c505793d3769cdd4fe386d5d5943d79c8aa2204efc0d59c754558d2b462964",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/e7abe980c24bfcc53060823f/"
+  },
+  {
+    "id": "guild-acti:https://acti.cl/?p=4367",
+    "source_id": "guild-acti",
+    "external_id": "https://acti.cl/?p=4367",
+    "record_type": "noticia",
+    "title": "ACTI aborda el impacto de la inteligencia artificial en el liderazgo y las decisiones estratégicas de las empresas",
+    "summary": "¿Cómo aprovechar la inteligencia artificial para mejorar las decisiones empresariales sin renunciar al criterio humano y la responsabilidad directiva? Esa fue una de las principales preguntas que marcó la participación de Francisco Guzmán M",
+    "published_at": "2026-11-16T13:41:57Z",
+    "organization": "ACTI",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://acti.cl/v-forum-de-empleabilidad-acti-aborda-el-impacto-de-la-inteligencia-artificial-en-el-liderazgo-y-las-decisiones-estrategicas-de-las-empresas/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:02:23Z",
+    "updated_at": "2026-11-30T02:02:23Z",
+    "last_change_at": "2026-11-30T02:02:23Z",
+    "last_seen_at": "2026-11-30T02:02:23Z",
+    "content_hash": "2d26de67b27c8c26359f3d3958ee17a1a077d78355bd2047a41a546028d206fb",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/7e3fc83ec0a55edbe77f48ef/"
   },
   {
     "id": "chilecompra-licitaciones:3934-70-E226",
@@ -9426,6 +9628,61 @@
     "detail_url": "registro/7bcc9065bd062a55a584507f/"
   },
   {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22018",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=22018",
+    "record_type": "noticia",
+    "title": "Gremio de data centers amplía su red con tres nuevos socios",
+    "summary": "Logística internacional, softwares para optimizar las obras y tableros eléctricos a medida forman parte de las experiencias que llegan a la asociación.",
+    "published_at": "2026-10-27T15:47:19Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01",
+      "c07"
+    ],
+    "tags": [
+      "data center",
+      "software"
+    ],
+    "url": "https://www.chiledatacenters.com/gremio-de-data-centers-amplia-su-red-con-tres-nuevos-socios/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "555b1cfeef1f127bfb5f0d7a8dc55f8061530f8b717eb3f439cf8189f051c1c5",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/876fcea193b9d54a3a578903/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22015",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=22015",
+    "record_type": "noticia",
+    "title": "Masterclass reúne a estudiantes de INACAP con la industria de data centers",
+    "summary": "En una masterclass organizada por la mesa de Talento de Chile Data Centers e INACAP, alumnos de telecomunicaciones, electricidad, climatización e informática conocieron los perfiles y competencias que demanda una industria en expansión.",
+    "published_at": "2026-10-27T15:35:04Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center",
+      "telecom"
+    ],
+    "url": "https://www.chiledatacenters.com/masterclass-reune-a-estudiantes-de-inacap-con-la-industria-de-data-centers/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "1977d4a2083d7ca99b78fe4a1e8b3ac77999126fb04f6542d037b5fe2e6b285c",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/f92df098ee2ac219229a1773/"
+  },
+  {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49503",
     "source_id": "subtel-rss",
     "external_id": "https://www.subtel.gob.cl/?p=49503",
@@ -9741,6 +9998,110 @@
     "content_hash": "11a6cb8339e036d65ccd81d7155d3f7f9aadbf4e0888fbea2057f97fc6455284",
     "editorial_status": "pending_review",
     "detail_url": "registro/e59062ec7af3268dc48f158e/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=21985",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=21985",
+    "record_type": "noticia",
+    "title": "Natalia López: gerente de Chile Data Centers detalla proyección de inversión por US$1.616 millones",
+    "summary": "",
+    "published_at": "2026-10-19T14:12:15Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.chiledatacenters.com/natalia-lopez-gerente-de-chile-data-centers-detalla-proyeccion-de-inversion-por-us1-616-millones/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "bb5875ec7f0e08370cd2942c928598389640377aa06be3aee055b4e81704a63e",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/8ce787b6703fe7fb39090f99/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=21981",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=21981",
+    "record_type": "noticia",
+    "title": "Qué hace atractivo a Chile para data centers, y sus desafíos",
+    "summary": "",
+    "published_at": "2026-10-19T14:11:12Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.chiledatacenters.com/que-hace-atractivo-a-chile-para-data-centers-y-sus-desafios/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "c15deef9a861de9da34f00b64bb08685b021c3299d94fed622f9fe771b736a24",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/d6f5f3d7594edf30fbd78056/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=21979",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=21979",
+    "record_type": "noticia",
+    "title": "Entrevista a Natalia López, Gerente General de Chile Data Centers",
+    "summary": "",
+    "published_at": "2026-10-19T14:10:42Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.chiledatacenters.com/entrevista-a-natalia-lopez-gerente-general-de-chile-data-centers/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "dbd4e0cad501fe1bdbd1ddf161743ad78d4fd1b2cc2b59af2446d4ac69af05c9",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/c66f90aaaa6ec2dc32aaaa69/"
+  },
+  {
+    "id": "guild-chiledata:https://www.chiledatacenters.com/?p=21976",
+    "source_id": "guild-chiledata",
+    "external_id": "https://www.chiledatacenters.com/?p=21976",
+    "record_type": "noticia",
+    "title": "Estudiantes de Duoc UC conocen en terreno la operación de los centros de datos de Cirion",
+    "summary": "La visita acercó a futuros profesionales a la operación y oportunidades laborales del sector, como parte del trabajo de Chile Data Centers para fortalecer el vínculo entre academia e industria.",
+    "published_at": "2026-10-19T12:06:23Z",
+    "organization": "Chile Data Centers",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "data center"
+    ],
+    "url": "https://www.chiledatacenters.com/estudiantes-de-duoc-uc-conocen-en-terreno-la-operacion-de-los-centros-de-datos-de-cirion/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-30T02:03:11Z",
+    "updated_at": "2026-11-30T02:03:11Z",
+    "last_change_at": "2026-11-30T02:03:11Z",
+    "last_seen_at": "2026-11-30T02:03:11Z",
+    "content_hash": "605be7c42bfeea91556bbb4fe2ebd84131f134ecfac7a949ecec8ee6237bd9e8",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/fab0ef24935f903e78e16438/"
   },
   {
     "id": "csirt-alerts:ACF26-01223",

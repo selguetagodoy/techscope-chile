@@ -1040,7 +1040,19 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129221932:2345-181-LP26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129221932:4401-69-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129221932:812261-85-LP26": {},
-    "senado-agenda:citaciones-v3": {}
+    "senado-agenda:citaciones-v3": {},
+    "guild-acti": {
+      "etag": "\"036b88c177c8b6e323436f06782453c3\"",
+      "last_modified": "Fri, 27 Nov 2026 23:04:16 GMT"
+    },
+    "guild-chiledata": {
+      "etag": "\"c43b908be94cb2ef842850c07a8cad52\"",
+      "last_modified": "Mon, 23 Nov 2026 15:53:01 GMT"
+    },
+    "economia-noticias": {
+      "etag": "\"39046a31a381f46bdbb3dbbf958fe0d6-gzip\"",
+      "last_modified": "Fri, 27 Nov 2026 13:11:17 GMT"
+    }
   },
   "sources": {
     "camara-open-data": {
@@ -1632,6 +1644,66 @@
       "items_new": 0,
       "items_updated": 0,
       "error": null
+    },
+    "guild-acti": {
+      "last_attempt_at": "2026-11-30T02:02:23Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:02:23Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 5,
+      "rss_diagnostics": {
+        "received": 10,
+        "topic_discarded": 5,
+        "country_discarded": 0,
+        "invalid": 0,
+        "accepted": 5
+      },
+      "items_new": 5,
+      "items_updated": 0,
+      "error": null
+    },
+    "guild-chiledata": {
+      "last_attempt_at": "2026-11-30T02:03:11Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:03:11Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 8,
+      "rss_diagnostics": {
+        "received": 10,
+        "topic_discarded": 2,
+        "country_discarded": 0,
+        "invalid": 0,
+        "accepted": 8
+      },
+      "items_new": 8,
+      "items_updated": 0,
+      "error": null
+    },
+    "economia-noticias": {
+      "last_attempt_at": "2026-11-30T02:03:24Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:03:24Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 1,
+      "rss_diagnostics": {
+        "received": 10,
+        "topic_discarded": 9,
+        "country_discarded": 0,
+        "invalid": 0,
+        "accepted": 1
+      },
+      "items_new": 1,
+      "items_updated": 0,
+      "error": null
     }
   },
   "report_cursors": {
@@ -2205,6 +2277,29 @@
       "http": {
         "sernac-noticias:2026": {}
       }
+    }
+  },
+  "rss_diagnostics": {
+    "guild-acti": {
+      "received": 10,
+      "topic_discarded": 5,
+      "country_discarded": 0,
+      "invalid": 0,
+      "accepted": 5
+    },
+    "guild-chiledata": {
+      "received": 10,
+      "topic_discarded": 2,
+      "country_discarded": 0,
+      "invalid": 0,
+      "accepted": 8
+    },
+    "economia-noticias": {
+      "received": 10,
+      "topic_discarded": 9,
+      "country_discarded": 0,
+      "invalid": 0,
+      "accepted": 1
     }
   }
 }

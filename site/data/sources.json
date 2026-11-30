@@ -366,7 +366,7 @@
   {
     "id": "press-special-observacom",
     "name": "Observacom · Chile",
-    "url": "https://www.observacom.org/seccion/actualidad/actualidadchile/feed/",
+    "url": "https://www.observacom.org/feed/",
     "frequency_hours": 3,
     "priority": null,
     "enabled": true,
@@ -459,6 +459,86 @@
     "url": "https://www.contraloria.cl/apibusca/search/dictamenes",
     "frequency_hours": 12,
     "priority": "A",
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-general-exante",
+    "name": "Ex-Ante",
+    "url": "https://www.ex-ante.cl/feed/",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "guild-acti",
+    "name": "ACTI",
+    "url": "https://acti.cl/feed/",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "guild-chiledata",
+    "name": "Chile Data Centers",
+    "url": "https://www.chiledatacenters.com/feed/",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "guild-chiletelcos",
+    "name": "Chile Telcos",
+    "url": "https://chiletelcos.cl/feed/",
+    "frequency_hours": 12,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "guild-sofofa",
+    "name": "SOFOFA",
+    "url": "https://www.sofofa.cl/feed/",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "segegob-noticias",
+    "name": "SEGEGOB",
+    "url": "https://msgg.gob.cl/wp/feed/",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "economia-noticias",
+    "name": "Ministerio de Economia",
+    "url": "https://www.economia.gob.cl/feed",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-special-itsitio",
+    "name": "ITSitio",
+    "url": "https://www.itsitio.com/feed/",
+    "frequency_hours": 6,
+    "priority": null,
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
