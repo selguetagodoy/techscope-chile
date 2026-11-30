@@ -6004,6 +6004,32 @@
     "detail_url": "registro/737dab4a91c612f10c9c862f/"
   },
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278771",
+    "source_id": "pisapapeles-rss",
+    "external_id": "https://pisapapeles.net/?p=278771",
+    "record_type": "noticia",
+    "title": "OPPO amplía su catálogo de smartphones en Chile con el A7 Pro 5G",
+    "summary": "Lee la nota original en el siguiente link: OPPO amplía su catálogo de smartphones en Chile con el A7 Pro 5G OPPO en Chile suma al Reno16 F y A7 Pro 5G, muestra el Find X10 Pro Max, ampliando su catálogo en el país sudamericano. Lee la nota original en el siguiente link: OPPO amplía su catálogo de smartphones en Chile con el A7 Pro 5G Pisapapeles",
+    "published_at": "2026-11-27T22:08:13Z",
+    "organization": "Pisapapeles",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "5g"
+    ],
+    "url": "https://pisapapeles.net/oppo-amplia-su-catalogo-de-smartphones-en-chile-con-el-a7-pro-5g/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T00:10:23Z",
+    "last_seen_at": "2026-11-29T03:50:28Z",
+    "updated_at": "2026-11-29T00:10:23Z",
+    "last_change_at": "2026-11-29T00:10:23Z",
+    "content_hash": "05f4a8283c2fd837ffd8aaed4f10d62bcfb8b16f93ca23f1fffe5b090fa5b4fa",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/d8073885b743ff66cc3ea58b/"
+  },
+  {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01238/",
     "source_id": "csirt-alerts",
     "external_id": "ACF26-01238",
@@ -6131,6 +6157,29 @@
     "content_hash": "13cdd64a6d0d3c239de52a668e53f9ba2d57c2a0e196aa100746b5b1120be75b",
     "editorial_status": "source_validated",
     "detail_url": "registro/f01ef9a2f9090c7be92f417b/"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/27/proteger-la-infancia-en-la-era-digital-prohibir-o-educar/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/27/proteger-la-infancia-en-la-era-digital-prohibir-o-educar/",
+    "record_type": "noticia",
+    "title": "Proteger la infancia en la era digital: ¿prohibir o educar?",
+    "summary": "",
+    "published_at": "2026-11-27T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/27/proteger-la-infancia-en-la-era-digital-prohibir-o-educar/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "2289c88e4af6933a087b2d4147d42019bf7ae81195e603e7547a270f262faf94",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/6be789f9c9e44a228777c33f/"
   },
   {
     "id": "diario-oficial:CVE-2909658",
@@ -6338,6 +6387,34 @@
     "detail_url": "registro/f93a88c2697e91c788ee43e8/"
   },
   {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/26/la-araucania-inauguran-primera-conexion-5g-en-la-localidad-cordillerana-de-liucura/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/26/la-araucania-inauguran-primera-conexion-5g-en-la-localidad-cordillerana-de-liucura/",
+    "record_type": "noticia",
+    "title": "La Araucanía: inauguran primera conexión 5G en la localidad cordillerana de Liucura",
+    "summary": "La nueva antena 5G forma parte del despliegue de localidades obligatorias de Claro en sectores rurales y fronterizos, cuyas obras fueron recepcionadas por Subtel. En la instancia s",
+    "published_at": "2026-11-26T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "5g",
+      "antena"
+    ],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/26/la-araucania-inauguran-primera-conexion-5g-en-la-localidad-cordillerana-de-liucura/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "3036a662fbbbe0cf24d2c429a299309eb12a69a08728a28932330bcac7ab76da",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/a008fe28f5d6339624733ff4/"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106644",
     "source_id": "fne-rss",
     "external_id": "https://www.fne.gob.cl/?p=106644",
@@ -6438,6 +6515,83 @@
     "detail_url": "registro/8387c7593552b64f30163cbc/"
   },
   {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
+    "record_type": "noticia",
+    "title": "Reputación algorítmica: las empresas que están adaptando su estrategia a la inteligencia artificial",
+    "summary": "La inteligencia artificial está transformando la manera en que los consumidores buscan información y construyen opiniones sobre las empresas. Sumar la reputación algorítmica a la e",
+    "published_at": "2026-11-25T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "54d5340baccabc17a324823caaa15a59eba67b0f081e48c8487c21f62513e874",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/c25634557097c073b36d3c62/"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/pese-al-avance-del-streaming-el-televisor-concentra-el-87-del-consumo-de-video-en-chile/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/pese-al-avance-del-streaming-el-televisor-concentra-el-87-del-consumo-de-video-en-chile/",
+    "record_type": "noticia",
+    "title": "Pese al avance del streaming, el televisor concentra el 87% del consumo de video en Chile",
+    "summary": "Un estudio de Ibope revela que, pese al crecimiento de las plataformas digitales, el televisor concentra la mayor parte del consumo audiovisual en Chile. Además, el 52% utiliza otr",
+    "published_at": "2026-11-25T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/pese-al-avance-del-streaming-el-televisor-concentra-el-87-del-consumo-de-video-en-chile/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "8bd24c0a281152c7b995a81d41f6f71db95f540135eeb77feccb34fae792e92d",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/73b0a60153ffd659f8f11a28/"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/ia-en-el-trabajo-siete-de-cada-diez-trabajadores-ya-la-utilizan-pero-pocos-se-sienten-preparados/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/ia-en-el-trabajo-siete-de-cada-diez-trabajadores-ya-la-utilizan-pero-pocos-se-sienten-preparados/",
+    "record_type": "noticia",
+    "title": "IA en el trabajo: siete de cada diez trabajadores ya la utilizan, pero pocos se sienten preparados",
+    "summary": "El último Indicador de Talento Achs-Cadem revela que el 70% de los trabajadores en Chile utiliza inteligencia artificial, pero solo un 34% se siente preparado para trabajar con ell",
+    "published_at": "2026-11-25T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial"
+    ],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/ia-en-el-trabajo-siete-de-cada-diez-trabajadores-ya-la-utilizan-pero-pocos-se-sienten-preparados/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "0e002ed5fd6be23dad4ff806edd25e3f1eae5460947a05d98128a32c510d6bb2",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/f8bb266f7399935f63199833/"
+  },
+  {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49960",
     "source_id": "subtel-rss",
     "external_id": "https://www.subtel.gob.cl/?p=49960",
@@ -6522,6 +6676,35 @@
     "content_hash": "045fe0b4f120edb8dd89222d0777fd48bb676022ba0d03a002e82222b22ef35d",
     "editorial_status": "pending_review",
     "detail_url": "registro/f1224f490ec5fcf21e56f240/"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
+    "record_type": "noticia",
+    "title": "De la nube al computador: ¿el fin de la IA online?",
+    "summary": "Las AI PC buscan llevar parte del procesamiento de inteligencia artificial al propio computador, reduciendo la dependencia de la nube y abriendo nuevas posibilidades en privacidad,",
+    "published_at": "2026-11-23T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [
+      "c01",
+      "c04"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "nube"
+    ],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "2d714228a15b22af48ed90091aebc205d91168078c0cc393c240faac5872470e",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/1d4082b240617242e6781224/"
   },
   {
     "id": "diario-oficial:CVE-2907953",
@@ -7760,6 +7943,29 @@
     "content_hash": "da70314e15133b35bcc1311f5ffab2170a73032cbbfcd7d8c1d8e1ae9716bfd6",
     "editorial_status": "pending_review",
     "detail_url": "registro/f522109a43adaba4589b1761/"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
+    "source_id": "press-general-mostrador",
+    "external_id": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
+    "record_type": "noticia",
+    "title": "Qué se sabe sobre la falla global que afecta Outlook y otros servicios de Microsoft",
+    "summary": "La interrupción global de Microsoft afectó a Outlook, Teams y Copilot, además de generar problemas en servicios de OpenAI y Anthropic. La compañía descartó un ciberataque y atribuy",
+    "published_at": "2026-11-13T12:00:00Z",
+    "organization": "El Mostrador",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Fecha de publicación en listado institucional",
+    "first_seen_at": "2026-11-30T02:13:15Z",
+    "updated_at": "2026-11-30T02:13:15Z",
+    "last_change_at": "2026-11-30T02:13:15Z",
+    "last_seen_at": "2026-11-30T02:13:15Z",
+    "content_hash": "68cf47f32f90bec21da55206247c18b9fa5a7a1ba963cd3a0cc238a30a506598",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/3e1848747ead27e5c93d019f/"
   },
   {
     "id": "chilecompra-licitaciones:1084156-55-LE26",

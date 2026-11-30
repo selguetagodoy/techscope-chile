@@ -1072,7 +1072,9 @@
     "press-special-itsitio": {
       "etag": "W/\"e27f67b67f5f004f663777e70464368f\"",
       "last_modified": "Fri, 27 Nov 2026 19:13:05 GMT"
-    }
+    },
+    "hacienda-noticias:2026": {},
+    "press-general-mostrador:2026": {}
   },
   "sources": {
     "camara-open-data": {
@@ -1884,6 +1886,34 @@
         "accepted": 0
       },
       "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "hacienda-noticias": {
+      "last_attempt_at": "2026-11-30T02:13:00Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:13:00Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 0,
+      "rss_diagnostics": null,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "press-general-mostrador": {
+      "last_attempt_at": "2026-11-30T02:13:15Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:13:15Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 7,
+      "rss_diagnostics": null,
+      "items_new": 7,
       "items_updated": 0,
       "error": null
     }

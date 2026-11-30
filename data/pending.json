@@ -2457,13 +2457,6 @@
     "reason": "out_of_scope"
   },
   {
-    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278771",
-    "title": "OPPO amplía su catálogo de smartphones en Chile con el A7 Pro 5G",
-    "url": "https://pisapapeles.net/oppo-amplia-su-catalogo-de-smartphones-en-chile-con-el-a7-pro-5g/",
-    "content_hash": "05f4a8283c2fd837ffd8aaed4f10d62bcfb8b16f93ca23f1fffe5b090fa5b4fa",
-    "reason": "out_of_scope"
-  },
-  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=278761",
     "title": "Google Chrome y la extensión de Adobe Acrobat estarían acelerando el desgaste de tu SSD",
     "url": "https://pisapapeles.net/google-chrome-y-la-extension-de-adobe-acrobat-estarian-acelerando-el-desgaste-de-tu-ssd/",
@@ -2489,6 +2482,13 @@
     "title": "Sitio fraudulento de apuestas online - Campaña Fraudulenta",
     "url": "https://csirt.gob.cl/alertas/acf26-01239/",
     "content_hash": "2800bf0b0a88e40ba766b5f3e04c594ba9092e35783af4cbd434c9989076ce4a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/27/proteger-la-infancia-en-la-era-digital-prohibir-o-educar/",
+    "title": "Proteger la infancia en la era digital: ¿prohibir o educar?",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/27/proteger-la-infancia-en-la-era-digital-prohibir-o-educar/",
+    "content_hash": "2289c88e4af6933a087b2d4147d42019bf7ae81195e603e7547a270f262faf94",
     "reason": "editorial_review_required"
   },
   {
@@ -2527,6 +2527,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
+    "title": "Reputación algorítmica: las empresas que están adaptando su estrategia a la inteligencia artificial",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
+    "content_hash": "54d5340baccabc17a324823caaa15a59eba67b0f081e48c8487c21f62513e874",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "camara-open-data:18917-15",
     "title": "Modifica el decreto con fuerza de ley N° 1, de 2007, de los ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley del Tránsito, en materia de obtención y control de licencias de conductor",
     "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18917",
@@ -2552,6 +2559,13 @@
     "title": "Microsoft Entra Connect Health - Filtración de Datos",
     "url": "https://csirt.gob.cl/alertas/afd26-00002/",
     "content_hash": "045fe0b4f120edb8dd89222d0777fd48bb676022ba0d03a002e82222b22ef35d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
+    "title": "De la nube al computador: ¿el fin de la IA online?",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
+    "content_hash": "2d714228a15b22af48ed90091aebc205d91168078c0cc393c240faac5872470e",
     "reason": "editorial_review_required"
   },
   {
@@ -2783,6 +2797,13 @@
     "title": "Resolución Exenta SII N° 156 del 13 de Noviembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
     "content_hash": "da70314e15133b35bcc1311f5ffab2170a73032cbbfcd7d8c1d8e1ae9716bfd6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
+    "title": "Qué se sabe sobre la falla global que afecta Outlook y otros servicios de Microsoft",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
+    "content_hash": "68cf47f32f90bec21da55206247c18b9fa5a7a1ba963cd3a0cc238a30a506598",
     "reason": "editorial_review_required"
   },
   {

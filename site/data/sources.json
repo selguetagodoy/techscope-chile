@@ -542,5 +542,25 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "hacienda-noticias",
+    "name": "Ministerio de Hacienda",
+    "url": "https://www.hacienda.cl/noticias-y-eventos/noticias",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
+  },
+  {
+    "id": "press-general-mostrador",
+    "name": "El Mostrador - Agenda Digital",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/",
+    "frequency_hours": 3,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]
