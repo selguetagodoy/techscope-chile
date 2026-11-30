@@ -224,7 +224,8 @@
     dialog.addEventListener('close',()=>{if(dialog.open)return;drawerTrigger?.focus();});
     dialog.addEventListener('click',e=>{if(e.target===dialog){const rect=dialog.getBoundingClientRect();if(e.clientX<rect.left)closeDocument();}});
     $('drawer-copy').onclick=async()=>{const r=drawerRecord;if(!r)return;const date=r.published_at?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'long',day:'numeric'}).format(new Date(r.published_at)):'s. f.';const citation=(r.organization||'Fuente institucional')+'. ('+date+'). '+r.title+'. '+r.url;try{await navigator.clipboard.writeText(citation);$('drawer-feedback').textContent='Cita copiada.';}catch{const field=document.createElement('textarea');field.value=citation;$('drawer-feedback').replaceChildren(field);field.select();}};
-    $('record-list').addEventListener('click',e=>{const link=e.target.closest('[data-doc]');if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openDocument(link.dataset.doc,link);});
+    const recordList=$('record-list');
+    if(recordList)recordList.addEventListener('click',e=>{const link=e.target.closest('[data-doc]');if(!link||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();openDocument(link.dataset.doc,link);});
   }
   let legalSearchPromise=null, legalSearchReady=false,legalSearchFailed=false;
   function canonicalOrg(value){
@@ -674,7 +675,8 @@
     for(const value of [...new Set(purchases.map(x=>x.status).filter(Boolean))].sort()){const opt=document.createElement('option');opt.value=value;opt.textContent=value;statusSelect.appendChild(opt);}
   }
   function renderPurchases() {
-    if(!purchasesReady){$('purchases-meta').textContent='Consulta de compras públicas pendiente.';return;}
+    const meta=$('purchases-meta');if(!meta)return;
+    if(!purchasesReady){meta.textContent='Consulta de compras públicas pendiente.';return;}
     const query=normalize($('purchase-search').value), globalQuery=searchTerm(), statusFilter=$('purchase-status').value, regionFilter=$('purchase-region').value;
     const selectedRegion=(statistics.territories?.regions||[]).find(r=>String(r.region_code||r.territory_code).padStart(2,'0')===regionFilter)?.region;
     const industry=currentIndustry(), industryCats=(industry?.categories||[]).filter(x=>String(x).startsWith('c'));
@@ -694,9 +696,10 @@
     $('purchases-meta').textContent=`${fmtNum(rows.length)} de ${fmtNum(purchases.length)} licitaciones recopiladas · origen Mercado Público`;
   }
   function renderAgenda() {
+    const target=$('agenda-list'),meta=$('agenda-meta');if(!target||!meta)return;
     const q=searchTerm(), rows=events.filter(r=>!q||normalize([r.title,r.summary,r.organization].join(' ')).includes(q)).sort((a,b)=>String(a.event_date||'').localeCompare(String(b.event_date||'')));
-    $('agenda-meta').textContent=`${rows.length} próximos eventos registrados`;
-    const target=$('agenda-list');target.replaceChildren();
+    meta.textContent=`${rows.length} próximos eventos registrados`;
+    target.replaceChildren();
     const unavailable=(status.sources||[]).some(x=>x.id==='camara-agenda'&&x.status!=='ok');
     const chamberNote='<p class="empty-state">La captura de la agenda de comisiones de la Cámara no estuvo disponible en el último corte. <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx" target="_blank" rel="noopener noreferrer">Consultar citaciones oficiales</a>. Como respaldo histórico, <a href="https://www.votovisible.cl/comisiones" target="_blank" rel="noopener noreferrer">Voto Visible</a> muestra sesiones registradas; sus datos son incompletos y no confirman próximas sesiones.</p>';
     if(!rows.length){target.innerHTML=unavailable?chamberNote:'<p class="empty-state">No hay eventos registrados en las fuentes consultadas.</p>';return;}
