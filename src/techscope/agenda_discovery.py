@@ -27,6 +27,13 @@ SOURCES=[
 ("StartupJobs","https://www.startupjobs.cl/eventos"),
 ("Corfo","https://www.corfo.cl/"),
 ("InvestChile","https://www.investchile.gob.cl/"),
+("Ecosistema Biobío","https://ecosistemabiobio.cl/eventos"),
+("UCN","https://www.ucn.cl/eventos/"),
+("SalaresLab Antofagasta","https://salareslab.cl/agenda/"),
+("SET USM","https://set.usm.cl/"),
+("OPIA FIA","https://opia.fia.cl/601/w3-propertyvalue-13909.html"),
+("StartupJobs Concepción","https://www.startupjobs.cl/eventos/concepcion"),
+("Congreso Futuro","https://congresofuturo.cl/"),
 ]
 KEYWORDS={"Inteligencia artificial":("inteligencia artificial","artificial intelligence","robotica","machine learning"),"Protección de datos personales":("datos personales","privacidad","proteccion de datos","data privacy"),"Ciberseguridad":("ciberseguridad","cybersecurity","seguridad de la informacion"),"Telecomunicaciones":("telecomunic","5g","conectividad"),"Data centers":("data center","centro de datos","datacenter"),"Infraestructura digital":("infraestructura digital","cloud computing","nube privada"),"Economía digital":("economia digital","comercio electronico","transformacion digital","digitalizacion"),"Fintech":("fintech","finanzas abiertas","pagos digitales"),"GovTech":("govtech","innovacion publica","gobierno digital"),"Energía":("energia","transicion energetica"),"Innovación":("innovacion tecnologica","emprendimiento tecnologico"),"Libre competencia":("libre competencia","antitrust"),"Salud digital":("salud digital","healthtech")}
 TZ=ZoneInfo("America/Santiago")

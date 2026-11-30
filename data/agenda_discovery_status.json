@@ -1,10 +1,11 @@
 {
-  "generated_at": "2026-11-30T15:13-03:00",
+  "generated_at": "2026-11-30T15:22-03:00",
   "sources": [
     {
       "source": "ICARE",
       "url": "https://www.icare.cl/agenda",
-      "state": "ok",
+      "state": "error",
+      "reason": "ConnectionError",
       "count": 0
     },
     {
@@ -58,8 +59,7 @@
     {
       "source": "ANCI",
       "url": "https://anci.gob.cl/eventos/",
-      "state": "error",
-      "reason": "HTTPError",
+      "state": "ok",
       "count": 0
     },
     {
@@ -95,6 +95,48 @@
     {
       "source": "InvestChile",
       "url": "https://www.investchile.gob.cl/",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "Ecosistema Biobío",
+      "url": "https://ecosistemabiobio.cl/eventos",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "UCN",
+      "url": "https://www.ucn.cl/eventos/",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "SalaresLab Antofagasta",
+      "url": "https://salareslab.cl/agenda/",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "SET USM",
+      "url": "https://set.usm.cl/",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "OPIA FIA",
+      "url": "https://opia.fia.cl/601/w3-propertyvalue-13909.html",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "StartupJobs Concepción",
+      "url": "https://www.startupjobs.cl/eventos/concepcion",
+      "state": "ok",
+      "count": 0
+    },
+    {
+      "source": "Congreso Futuro",
+      "url": "https://congresofuturo.cl/",
       "state": "ok",
       "count": 0
     }

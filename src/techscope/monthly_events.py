@@ -40,10 +40,13 @@ def build_monthly_events():
     seen=set();out=[]
     for r in rows:
         key=(r.get("date"),normalized(r.get("organization")),normalized(r.get("title")))
-        if key in seen:continue
+        # Merge only same-day individual event URLs with one confirmed counterpart.
+        match=next((x for x in out if x.get("date")==r.get("date") and x.get("url")==r.get("url") and r.get("id","").startswith("discover-") and x.get("status")=="Confirmado"),None)
+        if key in seen or match:continue
         seen.add(key);out.append(r)
     rows=sorted(out,key=lambda r:(r.get("date") or "9999",r.get("start_time") or "99:99",r["id"]))
     atomic_json(SITE/"data/monthly-events.json",{"generated_at":datetime.now(ZoneInfo("America/Santiago")).isoformat(timespec="minutes"),"items":rows,"item_count":len(rows),"duplicates_removed":len(previous)+len(candidates())+len(read_json(DATA/"curated/discovered_events.json",[]))-len(rows),"method":"Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."})
+    write_event_feeds(rows)
 
 
 SECTOR_TOPICS={
@@ -71,4 +74,30 @@ def sector_agenda_html(key):
         dt=r["date"]
         url="../calendario/?"+urlencode({"event-month":dt[:7],"reg-query":r["title"]})
         content.append(f'<article class="weekly-card"><p class="weekly-meta">{e(dt[8:10]+"/"+dt[5:7]+"/"+dt[:4])} · {e(r.get("organization"))} · {e(r.get("status"))}</p><h3><a href="{e(url)}">{e(r["title"])}</a></h3></article>')
-    return '<section class="sector-latest" id="sector-agenda"><h2>Próxima agenda del observatorio</h2><p class="data-note">Actividades y plazos de los próximos 90 días. Los candidatos pendientes se distinguen de fechas confirmadas.</p><div class="weekly-list">'+("".join(content) or '<p class="empty-state">Sin actividades próximas registradas.</p>')+'</div><p><a href="../calendario/">Consultar agenda completa</a></p></section>'
+    return '<section class="sector-latest" id="sector-agenda"><h2>Próxima agenda del observatorio</h2><p class="data-note">Actividades y plazos de los próximos 90 días. Los candidatos pendientes se distinguen de fechas confirmadas.</p><div class="weekly-list">'+("".join(content) or '<p class="empty-state">Sin actividades próximas registradas.</p>')+'</div><p><a href="../calendario/">Consultar agenda completa</a> · <a href="../agenda-rss/'+key+'.xml">RSS de eventos</a></p></section>'
+
+def upcoming_confirmed(rows,today,days=7):
+    from datetime import timedelta
+    end=(date.fromisoformat(today)+timedelta(days=days)).isoformat()
+    return [r for r in rows if r.get("date") and today<=r["date"]<end and r.get("status") in {"Confirmado","Programado","Plazo legal"}]
+
+def write_event_feeds(rows):
+    from xml.etree import ElementTree as ET
+    from .storage import atomic_text
+    from urllib.parse import urlencode
+    base="https://selguetagodoy.github.io/techscope-chile/"
+    today=datetime.now(ZoneInfo("America/Santiago")).date().isoformat()
+    upcoming=upcoming_confirmed(rows,today,90)
+    for key in ("todos",*SECTOR_TOPICS):
+        selected=upcoming if key=="todos" else sector_agenda(upcoming,key,today)
+        rss=ET.Element("rss",version="2.0");ch=ET.SubElement(rss,"channel")
+        ET.SubElement(ch,"title").text="TechScope Chile | Agenda "+key
+        ET.SubElement(ch,"link").text=base+"calendario/"
+        ET.SubElement(ch,"description").text="Próximas actividades confirmadas; fechas de realización, no noticias nuevas."
+        for r in selected:
+            item=ET.SubElement(ch,"item")
+            ET.SubElement(item,"title").text=r["date"]+" | "+r["title"]
+            ET.SubElement(item,"link").text=r["url"]
+            ET.SubElement(item,"guid",isPermaLink="false").text=r["id"]
+            ET.SubElement(item,"description").text=" · ".join(str(x) for x in (r.get("organization"),r.get("start_time"),r.get("status"),r.get("evidence")) if x)
+        atomic_text(SITE/"agenda-rss"/(key+".xml"),ET.tostring(rss,encoding="unicode",xml_declaration=True))

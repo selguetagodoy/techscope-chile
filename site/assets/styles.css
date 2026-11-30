@@ -1253,3 +1253,5 @@ body,h1,h2,h3,.section-heading h2,.regulatory-hero h1,.sector-intro h1{font-fami
 @media(max-width:650px){.monthly-event-grid{grid-template-columns:minmax(0,1fr)}.monthly-event-card{padding:12px;gap:10px}}
 
 .agenda-undated{display:grid;gap:12px}.agenda-undated article{padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}.agenda-undated article p{margin:5px 0;font-size:13px}
+
+.agenda-view-switch{display:flex;align-items:end;flex-wrap:wrap;gap:12px;margin:16px 0}.agenda-view-switch label{display:grid;gap:4px;font-size:13px}.agenda-view-switch input,.agenda-view-switch select{min-height:44px;padding:8px}.month-view[hidden]{display:none!important}

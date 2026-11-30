@@ -231,6 +231,12 @@ def generate(kind: str = "daily"):
             md.append(f"- **[{number} · {display_name}]({item.get('url')})** — {authority} · publicado {item.get('publication_date')}.")
             md.append(f"  {item.get('summary') or ''} Estado de referencia: {item.get('status') or 'Estado no informado'}.")
             md.append("")
+    from .monthly_events import upcoming_confirmed
+    agenda=upcoming_confirmed(read_json(SITE/"data/monthly-events.json",{}).get("items",[]),generated_local.date().isoformat(),7 if kind!="monthly" else 30)
+    md += ["","## Próxima agenda confirmada (no contabilizada como novedad publicada)",""]
+    for r in agenda:
+        md.append(f"- **[{r['title']}]({r['url']})** - {r['date']} {r.get('start_time') or ''} · {r.get('organization')} · {r.get('status')}")
+    if not agenda:md.append("Sin actividades confirmadas en la ventana consultada.")
     markdown = "\n".join(md).rstrip() + "\n"
     plain = markdown.replace("**", "").replace("# ", "").replace("[", "").replace("](", " — ").replace(")", "")
     root = SITE / "reportes" / generated_local.strftime("%Y/%m")
@@ -246,6 +252,8 @@ def generate(kind: str = "daily"):
         "coverage": coverage_label,
         "record_ids": [r["id"] for r in changed],
         "regulatory_item_ids": [r.get("id") for r in regulatory_items],
+        "agenda_item_count": len(agenda),
+        "agenda_ids": [r["id"] for r in agenda],
         "record_item_count": len(changed),
         "regulatory_item_count": len(regulatory_items),
         "item_count": len(changed) + len(regulatory_items),
@@ -306,6 +314,7 @@ def generate(kind: str = "daily"):
         "date_basis": item.get("source_date_basis"),
         "url": item.get("url"),
     } for item in regulatory_items)
+    csv_rows.extend({"source_class":"Agenda futura","id":r["id"],"record_type":r.get("category"),"title":r["title"],"organization":r.get("organization"),"status":r.get("status"),"summary":"Fecha de actividad: "+r["date"],"date_basis":r.get("date_basis"),"url":r["url"]} for r in agenda)
     writer.writerows({key: csv_safe(record.get(key)) for key in fields} for record in csv_rows)
     atomic_text(csv_path, "\ufeff" + csv_buffer.getvalue())
     atomic_json(root / f"{report_id}.json", summary)
