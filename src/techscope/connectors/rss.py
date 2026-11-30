@@ -25,7 +25,9 @@ def _value(node, keys: set[str]) -> str | None:
 
 def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list[dict]:
     body, response = get_url(source["url"], state, source["id"])
+    diagnostics=state.setdefault("rss_diagnostics",{})
     if body is None:
+        diagnostics[source["id"]]={"not_modified":True}
         return []
     try:
         root = etree.fromstring(body)
@@ -34,6 +36,7 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
     channel_title = _value(root, {"title"}) or source["name"]
     entries = [n for n in root.iter() if local_name(n) in {"item", "entry"}]
     output = []
+    counters={"received":len(entries),"topic_discarded":0,"country_discarded":0,"invalid":0,"accepted":0}
     for entry in entries:
         title = _value(entry, {"title"})
         url = _value(entry, {"link"})
@@ -54,9 +57,11 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         text = _fold(f"{title or ''} {clean_html(desc)} {categories}")
         terms = source.get("terms", [])
         if terms and not any(_fold(t) in text for t in terms):
+            counters["topic_discarded"]+=1
             continue
         country_terms = source.get("country_terms", [])
         if country_terms and not any(_fold(t) in text for t in country_terms):
+            counters["country_discarded"]+=1
             continue
         guid = _value(entry, {"guid", "id"}) or url
         if source["id"] == "anci-news" and guid and guid.startswith("http://anci.gob.cl/"):
@@ -75,5 +80,9 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         )
         if record:
             output.append(record)
+        else:
+            counters["invalid"]+=1
+    counters["accepted"]=len(output)
+    diagnostics[source["id"]]=counters
     return output
 

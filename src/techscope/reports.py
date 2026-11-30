@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from .editorial import partition, publication_time
+from .editorial import partition, publication_time, ranked_editorial
 from .pipeline import iso, now_utc, parse_instant
 from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
 from email.utils import format_datetime
@@ -112,15 +112,17 @@ def generate(kind: str = "daily"):
     status = read_json(DATA / "source_status.json", {"generated_at": None, "overall": "not_run", "sources": []})
     records, _ = partition(records, read_json(DATA / "editorial_approvals.json", {}))
     changed = [r for r in records if r.get("editorial_status") in {"reviewed", "source_validated", "attributed_media"} and (t := publication_time(r)) and start < t <= end]
-    changed.sort(key=publication_time)
+    changed = ranked_editorial(changed, now)
     regulatory_items = _regulatory_in_window(
         read_json(DATA / "curated/regulatory_framework.json", []), start, end, timezone_name
     )
+    if not changed and not regulatory_items:
+        return {"kind":kind,"item_count":0,"published":False,"reason":"sin novedades verificables"}
     coverage_errors = _coverage(status, source_cfg, now)
     local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     local_end = end.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     generated_local = now.astimezone(ZoneInfo(timezone_name))
-    report_id = f"{generated_local.strftime('%Y%m%d')}-{kind}" if kind == "daily" else f"{generated_local.strftime('%Y%m%d-%H%M')}-{kind}"
+    report_id = f"{generated_local.strftime('%Y%m%d')}-{kind}" if kind == "daily" else (f"{generated_local.strftime('%G-W%V')}-weekly" if kind=="weekly" else f"{start.astimezone(ZoneInfo(timezone_name)).strftime('%Y%m')}-monthly")
     if coverage_errors:
         coverage_label = f"parcial · {len(coverage_errors)} " + ("fuente pendiente" if len(coverage_errors) == 1 else "fuentes pendientes")
     else:
@@ -257,7 +259,7 @@ def generate(kind: str = "daily"):
                 "source_id": "bcn-leychile",
                 "regulatory_item": True,
             })
-        weekly_items.sort(key=lambda r: str(r.get("published_at") or ""), reverse=True)
+        weekly_items = ranked_editorial(weekly_items, now)
         atomic_json(SITE / "data/weekly.json", {
             "generated_at": iso(now),
             "period_start": iso(start),
@@ -269,10 +271,10 @@ def generate(kind: str = "daily"):
             "regulatory_item_ids": [r.get("id") for r in regulatory_items],
             "item_count": len(changed) + len(regulatory_items),
             "message": "No se detectaron novedades durante los últimos siete días." if not changed and not regulatory_items and not coverage_errors else ("No hay novedades registradas; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not changed and not regulatory_items else "Novedades registradas durante los últimos siete días."),
-            "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at")} for r in weekly_items[:8]],
+            "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "source_id", "record_type", "regulatory_item", "editorial_score")} for r in weekly_items[:8]],
         })
     index = read_json(SITE / "reportes/index.json", [])
-    index = canonical_editions([summary] + index, timezone_name)
+    index = canonical_editions([summary] + [r for r in index if r.get("item_count",0)>0], timezone_name)
     atomic_json(SITE / "reportes/index.json", index[:120])
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")

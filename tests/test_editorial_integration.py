@@ -13,6 +13,7 @@ class EditorialIntegration(unittest.TestCase):
         self.assertFalse(attributed_media({**r,"url":"https://example.org/noticia"}))
         self.assertFalse(attributed_media({**r,"capture_method":"manual_source_index"}))
         self.assertFalse(attributed_media({**r,"published_at":None}))
+        self.assertFalse(attributed_media({**r,"title":"ChatGPT integra nuevas funciones de IA en Android"}))
     def test_rank_and_deduplicate(self):
         r=self.record()
         rows=ranked_editorial([r,{**r,"id":"copy"}],datetime(2026,11,29,15,tzinfo=timezone.utc))

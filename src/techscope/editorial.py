@@ -14,6 +14,10 @@ DOMAIN_SOURCES = {"csirt-alerts", "subtel-rss","subtel-consultations","anci-news
 MEDIA_TERMS = ("subtel","telecomunicaciones","espectro radioelectrico","fibra optica","portabilidad","conectividad","data center","centro de datos","centros de datos","ciberseguridad","ciberataque","proteccion de datos","datos personales","regulacion digital","inteligencia artificial","fintech","finanzas abiertas","medios de pago","comercio electronico","plataformas digitales","gobierno digital","licitaciones tecnologicas","contratacion tecnologica","neutralidad de red","homologacion multibanda","operadores moviles","infraestructura digital","5g privado","internet satelital","compras publicas de tecnologia","derechos digitales","gobernanza de internet","regulacion de plataformas","economia digital","soberania digital","transformacion digital","identidad digital","interoperabilidad","servicios digitales","violencia digital","desinformacion digital","algoritmos","inversion tecnologica","openai","starlink","autenticacion multifactor")
 MEDIA_DOMAINS = {"pisapapeles-rss":"pisapapeles.net","press-general-ciper":"ciperchile.cl","press-special-dpl":"dplnews.com","press-special-telesemana":"telesemana.com","press-general-chocale":"chocale.cl","press-general-df":"df.cl","press-special-observacom":"observacom.org","guild-derechos-digitales":"derechosdigitales.org"}
 
+def chile_context(record):
+    subject=normalized(str(record.get("title") or "")+" "+str(record.get("summary") or ""))
+    return bool(re.search(r"\b(chile|chilen[oa]s?|subtel|anci|cplt|sernac|entel|wom|santiago|valparaiso|araucania|minciencia|cmf)\b",subject))
+
 def attributed_media(record):
     """Accept dated, in-scope captured articles as attributed reporting, not confirmed facts."""
     from urllib.parse import urlparse
@@ -22,7 +26,7 @@ def attributed_media(record):
     return bool(domain and (host==domain or host.endswith("."+domain))
         and record.get("capture_method")!="manual_source_index"
         and record.get("source_state")=="ok" and record.get("record_type")=="noticia"
-        and publication_time(record) and not rejection(record))
+        and publication_time(record) and chile_context(record) and not rejection(record))
 
 def editorial_eligible(record):
     return record.get("editorial_status") in {"reviewed","source_validated","attributed_media"} or bool(record.get("regulatory_item"))
@@ -98,10 +102,10 @@ def automatic_documentary(record):
     title=normalized(record.get("title"))
     from urllib.parse import urlparse
     host=(urlparse(record.get("url","")).hostname or "").lower()
-    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl"}
+    allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl","tdlc-news":"tdlc.cl","cmf-comunicados":"cmfchile.cl","contraloria-noticias":"contraloria.cl","cplt-noticias":"consejotransparencia.cl","cne-prensa":"cne.cl","sernac-noticias":"sernac.cl"}
     domain=allowed.get(source)
-    if not domain or not (host==domain or host.endswith("."+domain)):return False
-    terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai")
+    if not domain or not (host==domain or host.endswith("."+domain) or (source=="sernac-noticias" and host in {"economia.gob.cl","www.economia.gob.cl"})):return False
+    terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai","medios de pago","tarjetas de pago","finanzas abiertas","fintech","fintec","violencia digital","seguridad de la informacion","economia digital","derechos digitales")
     return any(t in title for t in terms) and len(title)>24
 
 def partition(records, approvals):
