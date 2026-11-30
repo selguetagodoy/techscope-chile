@@ -830,3 +830,9 @@ button,.quiet-button,.button,.header-demo,summary,.main-nav a,.unified-nav .nav-
 input:not([type="hidden"]),select{min-height:44px}
 .home-key-source,.home-deadlines a,.identity-footer nav a,.sector-jump a,.report-format,.data-table tbody a{min-height:44px;display:inline-flex;align-items:center}
 .home-key h3 a,.record-title a,.agenda-card>a,.weekly-card>a{min-height:44px;display:inline-flex;align-items:center}
+
+/* Editorial weekly agenda: explicit date groups */
+#editorial-home .agenda-day{grid-column:1/-1;margin:12px 0 0;font-size:15px;font-weight:650;color:var(--navy)}
+#editorial-home .agenda-day span{font-size:12px;font-weight:400;color:var(--muted)}
+#editorial-home details.weekly-card summary{cursor:pointer;line-height:1.5}
+#editorial-home details.weekly-card p{overflow-wrap:anywhere}

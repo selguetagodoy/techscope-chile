@@ -46,7 +46,20 @@ def parse_index(body,base,source,now,encoding=None):
         host=urlsplit(url).hostname or ""
         if not (host==source["host"] or host.endswith("."+source["host"])) or not re.search(source["link_pattern"],url,re.I):continue
         if len(title)<12:continue
-        if source["mode"]=="sii":
+        if source["mode"]=="media_index":
+            # Only explicit dated article URLs and actual headline links, not navigation or teaser links.
+            if "d-main-card__permalink" not in (a.get("class") or "").split():continue
+            m=re.search(r"/(20\d{2})/(\d{2})/(\d{2})/",urlsplit(url).path)
+            if not m:continue
+            try:ds={date(*map(int,m.groups())).isoformat()}
+            except ValueError:continue
+            caption=next((p for p in a.iterancestors() if p.tag=="figcaption"),None)
+            desc=""
+            if caption is not None:
+                desc=next((txt(x) for x in caption.xpath(".//a[@href]") if x is not a and urljoin(base,x.get("href"))==url and txt(x)!=title),"")
+            desc=desc[:source.get("summary_limit",180)]
+            label=title
+        elif source["mode"]=="sii":
             if not re.match(r"(?i)(circular|resoluci[oó]n)\b",title):continue
             ds=dates_in(title)
             if len(ds)!=1:continue

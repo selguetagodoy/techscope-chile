@@ -1,7 +1,7 @@
 ﻿import unittest
 from datetime import datetime, timezone, date
 from techscope.editorial import attributed_media, partition, ranked_editorial
-from techscope.editorial_home import agenda_rows
+from techscope.editorial_home import agenda_rows, agenda_html
 
 class EditorialIntegration(unittest.TestCase):
     def record(self, **kw):
@@ -24,3 +24,11 @@ class EditorialIntegration(unittest.TestCase):
         rows=agenda_rows([r,{**r,"agenda_active":False},{**r,"event_date":"2026-12-15"}],[],date(2026,11,30),date(2026,12,6),date(2026,11,29))
         self.assertEqual(len(rows),1)
 
+
+    def test_agenda_displays_senate_subject_and_project(self):
+        row=dict(title="Sesion",event_date="2026-12-01",url="https://www.senado.cl/",commission="Ciencia",summary="Inteligencia artificial",bulletin="17795-19",start_time="10:00")
+        output=agenda_html([row],[],date(2026,11,30),date(2026,11,29))
+        self.assertIn("Martes 01/12",output)
+        self.assertIn("Inteligencia artificial",output)
+        self.assertIn("prmBOLETIN=17795-19",output)
+        self.assertEqual(len(agenda_rows([row,{**row,"commission":"Economia"}],[],date(2026,11,30),date(2026,12,6),date(2026,11,29))),2)
