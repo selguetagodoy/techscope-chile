@@ -85,13 +85,30 @@ def capture(source,today):
         return rows,dict(source=label,url=url,state="ok",count=len(rows))
     except (requests.RequestException,ValueError) as exc:
         return [],dict(source=label,url=url,state="error",reason=type(exc).__name__,count=0)
+def merge_discovered(archive,rows,today):
+    # Same organizer and individual URL plus exact normalized title identifies an event.
+    # Do not infer cancellation from a missing page or merge recurring editions by title alone.
+    for row in rows:
+        old=archive.get(row["id"])
+        if old is None and row.get("status") in {"Reprogramado","Cancelado","Postergado"}:
+            matches=[x for x in archive.values() if x.get("url")==row.get("url") and normalized(x.get("title"))==normalized(row.get("title")) and normalized(x.get("organization"))==normalized(row.get("organization"))]
+            if len(matches)==1:old=matches[0]
+        if old:
+            fields=("date","start_time","status")
+            before={k:old.get(k) for k in fields};after={k:row.get(k) for k in fields}
+            history=list(old.get("history",[]))
+            if before!=after:history.append({"observed_on":today.isoformat(),"before":before,"after":after})
+            row={**row,"id":old["id"],"discovered_on":old.get("discovered_on") or today.isoformat(),"history":history}
+        archive[row["id"]]={**row,"last_observed_on":today.isoformat()}
+    return archive
+
 def main():
     today=datetime.now(TZ).date();p=DATA/"curated/discovered_events.json"
     archive={x["id"]:x for x in read_json(p,[]) if x.get("id")}
     with ThreadPoolExecutor(max_workers=6) as pool:
         results=list(pool.map(lambda s:capture(s,today),SOURCES))
     for rows,_ in results:
-        for row in rows:archive[row["id"]]=row
+        merge_discovered(archive,rows,today)
     atomic_json(p,sorted(archive.values(),key=lambda x:(x["date"],x["id"])))
     atomic_json(DATA/"agenda_discovery_status.json",{"generated_at":datetime.now(TZ).isoformat(timespec="minutes"),"sources":[s for _,s in results],"candidates":len(archive)})
     print("Agenda discovery:",len(archive),"candidates;",sum(s["state"]=="ok" for _,s in results),"sources reached")

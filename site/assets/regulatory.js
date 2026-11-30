@@ -38,15 +38,16 @@
   };
   const persistFilters = () => {
     const params = new URLSearchParams(location.search);
-    for (const id of ["reg-query","reg-type","reg-sector","reg-status","reg-group","reg-resolution","reg-stage","reg-period","reg-month"]) {
+    for (const id of ["reg-query","reg-type","reg-sector","reg-status","reg-group","reg-resolution","reg-stage","reg-period","reg-month","agenda-category","agenda-observatory","agenda-region","agenda-org","agenda-status"]) {
       const element = $(id); if (!element) continue;
       if (element.value) params.set(id, element.value); else params.delete(id);
     }
+    if($( "reg-month"))params.delete("event-month");
     history.replaceState(null, "", location.pathname + (params.size ? "?" + params.toString() : ""));
   };
   const restoreFilters = () => {
     const params = new URLSearchParams(location.search);
-    for (const id of ["reg-query","reg-type","reg-sector","reg-status","reg-group","reg-resolution","reg-stage","reg-period","reg-month"]) {
+    for (const id of ["reg-query","reg-type","reg-sector","reg-status","reg-group","reg-resolution","reg-stage","reg-period","reg-month","agenda-category","agenda-observatory","agenda-region","agenda-org","agenda-status"]) {
       const element = $(id); if (element && params.has(id)) element.value = params.get(id);
     }
   };
@@ -176,10 +177,10 @@
     function drawMonth(){
       const month=$("reg-month").value||today().slice(0,7),[y,m]=month.split('-').map(Number),offset=(new Date(Date.UTC(y,m-1,1)).getUTCDay()+6)%7,last=new Date(Date.UTC(y,m,0)).getUTCDate(),q=normalize($("reg-query").value),type=$("reg-type").value;
       const monthRows=items.filter(x=>include(x)&&String(x.date||"").slice(0,7)===month&&matches(x,["title","organization","kind","sector","evidence"],q)&&(!type||x.kind===type));
-      const byDay=new Map();monthRows.forEach(x=>{const n=Number(String(x.date).slice(8,10));if(!byDay.has(n))byDay.set(n,[]);byDay.get(n).push(x)});
+      const byDay=new Map();monthRows.forEach(x=>{const n=Number(String(x.date).slice(8,10));const lastDay=x.end_date&&x.end_date.startsWith(month)?Math.min(last,Number(x.end_date.slice(8,10))):n;for(let k=n;k<=lastDay;k++){if(!byDay.has(k))byDay.set(k,[]);byDay.get(k).push(x)}});
       monthView.innerHTML='<div class="month-toolbar"><button type="button" class="quiet-button month-prev" aria-label="Mes anterior">‹</button><h3>'+escapeHTML(monthName(month))+'</h3><button type="button" class="quiet-button month-next" aria-label="Mes siguiente">›</button><button type="button" class="quiet-button month-today">Hoy</button></div><div class="month-grid">'+['Lun','Mar','Mié','Jue','Vie','Sáb','Dom'].map(x=>'<span class="month-weekday">'+x+'</span>').join('')+'<span class="month-blank"></span>'.repeat(offset)+Array.from({length:last},(_,i)=>{const n=i+1,ds=month+'-'+String(n).padStart(2,'0'),events=byDay.get(n)||[];return '<button type="button" class="month-day'+(ds===today()?' month-current':'')+(events.length?' month-has-events':'')+'" data-day="'+ds+'" aria-label="'+n+' '+(events.length?events.length+' hito'+(events.length===1?'':'s')+' ':'')+dateLabel(ds)+'" '+(!events.length?'disabled':'')+'><strong>'+n+'</strong>'+(events.length?'<small>'+events.length+' hito'+(events.length===1?'':'s')+'</small>':'')+'</button>'}).join('')+'</div><p class="month-note">'+monthRows.length+' hitos registrados en '+escapeHTML(monthName(month))+' · selecciona un día con registros para ver sus detalles. El listado inferior mantiene sus propios filtros de período.</p><div class="month-selection" aria-live="polite"></div>';
       monthView.querySelector('.month-prev').onclick=()=>shiftMonth(-1);monthView.querySelector('.month-next').onclick=()=>shiftMonth(1);monthView.querySelector('.month-today').onclick=()=>{$("reg-month").value=today().slice(0,7);$("reg-period").value='month';persistFilters();render()};
-      monthView.querySelectorAll('[data-day]:not(:disabled)').forEach(b=>b.onclick=()=>{monthView.querySelectorAll('[data-day]').forEach(z=>z.removeAttribute('aria-pressed'));b.setAttribute('aria-pressed','true');const ev=byDay.get(Number(b.dataset.day.slice(-2)));monthView.querySelector('.month-selection').innerHTML='<h4>'+escapeHTML(dateLabel(b.dataset.day))+'</h4>'+ev.map(x=>'<article><span class="source-badge">'+escapeHTML(x.category||x.kind||'Hito')+'</span><strong>'+escapeHTML(x.title)+'</strong><small>'+escapeHTML(x.organization||'')+' · '+escapeHTML(basis(x.date_basis))+' · '+escapeHTML(x.status||'')+'</small>'+link(x.url,x.event_category==='sectorial'?'Convocatoria':'Fuente oficial')+'</article>').join('')});
+      monthView.querySelectorAll('[data-day]:not(:disabled)').forEach(b=>b.onclick=()=>{monthView.querySelectorAll('[data-day]').forEach(z=>z.removeAttribute('aria-pressed'));b.setAttribute('aria-pressed','true');const ev=byDay.get(Number(b.dataset.day.slice(-2)));monthView.querySelector('.month-selection').innerHTML='<h4>'+escapeHTML(dateLabel(b.dataset.day))+'</h4>'+ev.map(x=>'<article><span class="source-badge">'+escapeHTML(x.category||x.kind||'Hito')+'</span><strong>'+escapeHTML(x.title)+'</strong><small>'+escapeHTML(x.organization||'')+' · '+escapeHTML(basis(x.date_basis))+' · '+escapeHTML(x.status||'')+'</small>'+link(x.url,x.event_category==='sectorial'?'Convocatoria':'Fuente oficial')+icsButton(x)+'</article>').join('')});
     }
     const filtered=()=>{
       const q=normalize($("reg-query").value),period=$("reg-period").value||"7",now=today();
@@ -197,14 +198,31 @@
         return true;
       }).sort((a,b)=>String(a.date).localeCompare(String(b.date))||String(a.title||"").localeCompare(String(b.title||""),"es"));
     };
+    function icsButton(x){
+      if(!x.date||!["Confirmado","Programado","Plazo legal"].includes(x.status))return "";
+      return '<button type="button" class="quiet-button agenda-ics" data-event="'+escapeHTML(x.id||x.date+"|"+x.title)+'">Añadir a calendario (.ics)</button>';
+    }
+    function downloadEvent(x){
+      const enc=v=>String(v||"").replaceAll("\\","\\\\").replace(/\r?\n/g,"\\n").replaceAll(";","\\;").replaceAll(",","\\,");
+      const day=x.date.replaceAll("-",""),end=x.end_date||x.date;
+      const allDay=!/^\d{2}:\d{2}$/.test(x.start_time||"");
+      const stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+      const lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//TechScope Chile//Agenda//ES","CALSCALE:GREGORIAN","BEGIN:VEVENT","UID:"+enc(x.id||day+"-"+x.title)+"@techscope-chile","DTSTAMP:"+stamp,"SUMMARY:"+enc(x.title),"DESCRIPTION:"+enc([x.organization,x.status,x.evidence,x.url].filter(Boolean).join(" | "))];
+      if(allDay){const next=new Date(end+"T12:00:00Z");next.setUTCDate(next.getUTCDate()+1);lines.push("DTSTART;VALUE=DATE:"+day,"DTEND;VALUE=DATE:"+next.toISOString().slice(0,10).replaceAll("-",""));}
+      else {lines.push("DTSTART;TZID=America/Santiago:"+day+"T"+x.start_time.replace(":","")+"00");if(/^\d{2}:\d{2}$/.test(x.end_time||""))lines.push("DTEND;TZID=America/Santiago:"+end.replaceAll("-","")+"T"+x.end_time.replace(":","")+"00");}
+      if(x.venue)lines.push("LOCATION:"+enc(x.venue));if(x.url)lines.push("URL:"+enc(x.url));
+      lines.push("END:VEVENT","END:VCALENDAR");
+      const a=document.createElement("a"),url=URL.createObjectURL(new Blob([lines.join("\r\n")+"\r\n"],{type:"text/calendar;charset=utf-8"}));a.href=url;a.download="techscope-evento.ics";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    }
+    document.addEventListener("click",ev=>{const b=ev.target.closest(".agenda-ics");if(!b)return;const x=items.find(r=>(r.id||r.date+"|"+r.title)===b.dataset.event);if(x)downloadEvent(x);});
     const basis=x=>({candidate:"Fecha pendiente de confirmación",organizer:"Fecha anunciada por organizador",explicit:"Fecha explícita",extracted:"Fecha extraída del aviso",calculated:"Fecha calculada",publication:"Publicación",effective:"Entrada en vigencia"}[x]||x||"Fecha identificada");
     const render=()=>{
       drawMonth();
       const rows=filtered();$("reg-meta").textContent=rows.length+" hitos en el período · "+(doc.item_count||items.length)+" fechas registradas";
       const groups=new Map();for(const row of rows){const key=String(row.date).slice(0,7);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(row);}
-      $("reg-results").innerHTML=rows.length?[...groups.entries()].map(([month,events])=>'<section class="calendar-month"><h3>'+escapeHTML(new Intl.DateTimeFormat("es-CL",{month:"long",year:"numeric",timeZone:"America/Santiago"}).format(new Date(month+"-15T12:00:00Z")) )+'</h3>'+events.map(x=>'<article class="calendar-event"><time datetime="'+escapeHTML(x.date)+'">'+dateLabel(x.date)+'</time><div><span class="source-badge">'+escapeHTML(x.category||x.kind||"Hito")+' · '+escapeHTML(basis(x.date_basis))+'</span><h4>'+escapeHTML(x.title||"Hito regulatorio")+'</h4><p>'+escapeHTML([x.organization||"Organismo no informado",x.sector||"Regulación digital",x.start_time?x.start_time+" h":null,x.venue].filter(Boolean).join(" · "))+'</p><p>'+escapeHTML(x.evidence||"Fecha identificada en la fuente.")+'</p>'+(x.related_instruments?.length?'<small>Relacionado: '+escapeHTML(x.related_instruments.join(" · "))+'</small>':'')+'</div><div>'+link(x.url,"Fuente")+'<small>'+escapeHTML(x.status||"Estado por verificar")+'</small></div></article>').join("")+'</section>').join(""):'<p class="empty-state">No hay fechas para este período y filtros. Revisa el historial o consulta el calendario ICS.</p>';
+      $("reg-results").innerHTML=rows.length?[...groups.entries()].map(([month,events])=>'<section class="calendar-month"><h3>'+escapeHTML(new Intl.DateTimeFormat("es-CL",{month:"long",year:"numeric",timeZone:"America/Santiago"}).format(new Date(month+"-15T12:00:00Z")) )+'</h3>'+events.map(x=>'<article class="calendar-event"><time datetime="'+escapeHTML(x.date)+'">'+dateLabel(x.date)+'</time><div><span class="source-badge">'+escapeHTML(x.category||x.kind||"Hito")+' · '+escapeHTML(basis(x.date_basis))+'</span><h4>'+escapeHTML(x.title||"Hito regulatorio")+'</h4><p>'+escapeHTML([x.organization||"Organismo no informado",x.sector||"Regulación digital",x.start_time?x.start_time+" h":null,x.venue].filter(Boolean).join(" · "))+'</p><p>'+escapeHTML(x.evidence||"Fecha identificada en la fuente.")+'</p>'+(x.related_instruments?.length?'<small>Relacionado: '+escapeHTML(x.related_instruments.join(" · "))+'</small>':'')+'</div><div>'+link(x.url,"Fuente")+icsButton(x)+'<small>'+escapeHTML(x.status||"Estado por verificar")+'</small></div></article>').join("")+'</section>').join(""):'<p class="empty-state">No hay fechas para este período y filtros. Revisa el historial o consulta el calendario ICS.</p>';
     };
-    wire(["reg-query","reg-period","reg-month","reg-type"],render);[cat,obs,region,org,state].forEach(x=>x.addEventListener("change",render));
+    wire(["reg-query","reg-period","reg-month","reg-type"],render);[cat,obs,region,org,state].forEach(x=>x.addEventListener("change",()=>{persistFilters();render();}));
     $("reg-export").onclick=()=>downloadCSV("techscope-calendario-regulatorio.csv",["fecha","hito","tipo","organismo","sector","base_fecha","estado","instrumentos_relacionados","fuente"],filtered().map(x=>[x.date,x.title,x.kind,x.organization,x.sector,basis(x.date_basis),x.status,(x.related_instruments||[]).join(" | "),x.url]));
     render();
   }

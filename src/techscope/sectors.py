@@ -231,8 +231,10 @@ def build_sectors(records,stats):
         body=f'<main id="main" class="wrap sector-main premium-sector" data-observatory="{e(key)}"><div class="sector-intro"><div class="eyebrow">Observatorio sectorial</div><h1>{e(name)}</h1><p>{e(desc)}</p><div class="sector-summary">{summary_metrics}</div></div>'
         now=datetime.now(timezone.utc)
         recent=ranked_editorial([r for r in relevant if editorial_eligible(r) and (stamp:=publication_time(r)) and now-timedelta(days=14)<=stamp<=now],now)[:4]
-        body+='<nav class="sector-local-nav" aria-label="Explorar este observatorio"><a href="#sector-latest">Actualidad</a><a href="#intel-heading">Indicadores</a><a href="#sector-archive">Archivo documental</a><a href="../dashboard/">Dashboard ejecutivo</a></nav>'
+        body+='<nav class="sector-local-nav" aria-label="Explorar este observatorio"><a href="#sector-latest">Actualidad</a><a href="#intel-heading">Indicadores</a><a href="#sector-agenda">Agenda</a><a href="#sector-archive">Archivo documental</a><a href="../dashboard/">Dashboard ejecutivo</a></nav>'
         body+='<section id="sector-latest" class="sector-latest"><h2 id="sector-latest-heading">Actualidad del observatorio</h2><p class="data-note">Novedades verificables de los últimos 14 días. Prensa atribuida, distinta de los actos oficiales.</p><div class="weekly-list">'+("".join(f'<article class="weekly-card"><p class="weekly-meta">{e(date_label(r))} | {e(r.get("organization"))} | {"Prensa atribuida" if r.get("editorial_status")=="attributed_media" else "Fuente documental"}</p><h3><a href="../registro/{slug(r)}/">{e(editorial_title(r,title_overrides))}</a></h3></article>' for r in recent) or '<p class="empty-state">No se incorporaron novedades verificables en los últimos 14 días. Consulta el archivo.</p>')+'</div></section>'
+        from .monthly_events import sector_agenda_html
+        body+=sector_agenda_html(key)
         body+=panel(key)
         framework=[x for x in read_json(DATA/"curated/regulatory_framework.json",[]) if x["sector"]==key]
         if framework:

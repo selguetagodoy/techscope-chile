@@ -44,3 +44,31 @@ def build_monthly_events():
         seen.add(key);out.append(r)
     rows=sorted(out,key=lambda r:(r.get("date") or "9999",r.get("start_time") or "99:99",r["id"]))
     atomic_json(SITE/"data/monthly-events.json",{"generated_at":datetime.now(ZoneInfo("America/Santiago")).isoformat(timespec="minutes"),"items":rows,"item_count":len(rows),"duplicates_removed":len(previous)+len(candidates())+len(read_json(DATA/"curated/discovered_events.json",[]))-len(rows),"method":"Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."})
+
+
+SECTOR_TOPICS={
+ "ia-datos":("inteligencia artificial","proteccion de datos","govtech","ia "),
+ "ciberseguridad":("ciberseguridad","seguridad digital"),
+ "telecomunicaciones":("telecomunicaciones","conectividad","espectro"),
+ "data-centers":("data center","infraestructura digital"),
+ "economia-digital":("economia digital","fintech","libre competencia"),
+ "inteligencia-empresarial":("inteligencia empresarial","inversiones","fintech","innovacion"),
+}
+def sector_agenda(rows,key,today,days=90):
+    from datetime import timedelta
+    terms=SECTOR_TOPICS.get(key,())
+    end=(date.fromisoformat(today)+timedelta(days=days)).isoformat()
+    return [r for r in rows if r.get("date") and today<=r["date"]<=end and r.get("status") not in {"Cancelado","Postergado","Realizado"} and any(term in normalized(" ".join(r.get("observatories") or [r.get("sector") or ""])) for term in terms)]
+
+def sector_agenda_html(key):
+    from html import escape
+    from urllib.parse import urlencode
+    rows=sector_agenda(read_json(SITE/"data/monthly-events.json",{}).get("items",[]),key,datetime.now(ZoneInfo("America/Santiago")).date().isoformat())
+    rows.sort(key=lambda r:(r.get("status") not in {"Confirmado","Programado","Plazo legal"},r["date"],r.get("start_time") or "99"))
+    def e(x):return escape(str(x or ""),quote=True)
+    content=[]
+    for r in rows[:6]:
+        dt=r["date"]
+        url="../calendario/?"+urlencode({"event-month":dt[:7],"reg-query":r["title"]})
+        content.append(f'<article class="weekly-card"><p class="weekly-meta">{e(dt[8:10]+"/"+dt[5:7]+"/"+dt[:4])} · {e(r.get("organization"))} · {e(r.get("status"))}</p><h3><a href="{e(url)}">{e(r["title"])}</a></h3></article>')
+    return '<section class="sector-latest" id="sector-agenda"><h2>Próxima agenda del observatorio</h2><p class="data-note">Actividades y plazos de los próximos 90 días. Los candidatos pendientes se distinguen de fechas confirmadas.</p><div class="weekly-list">'+("".join(content) or '<p class="empty-state">Sin actividades próximas registradas.</p>')+'</div><p><a href="../calendario/">Consultar agenda completa</a></p></section>'
