@@ -26,8 +26,8 @@
     },
     "subtel-consultations:index": {},
     "fne-rss": {
-      "etag": "\"30195a4d00f59fdb36c99860b9df45bb-gzip\"",
-      "last_modified": "Mon, 30 Nov 2026 18:14:37 GMT"
+      "etag": "\"ff00529def95da4e62d946c8aae0dc70-gzip\"",
+      "last_modified": "Mon, 30 Nov 2026 18:46:35 GMT"
     },
     "pisapapeles-rss": {
       "etag": "\"826c8db12d61b9cb0a7718dbffefc525\"",
@@ -822,31 +822,31 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129170521:812261-85-LP26": {},
     "senado-agenda:citaciones-v2": {},
     "diario-oficial:v3:normas_particulares.php:29-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:55 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:12 -03"
     },
     "diario-oficial:v3:normas_particulares.php:28-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:59 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:15 -03"
     },
     "diario-oficial:v3:normas_particulares.php:27-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:03 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:19 -03"
     },
     "diario-oficial:v3:normas_particulares.php:26-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:08 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:23 -03"
     },
     "diario-oficial:v3:normas_particulares.php:25-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:12 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:26 -03"
     },
     "diario-oficial:v3:index.php:24-11-2026:44607": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:15 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:29 -03"
     },
     "diario-oficial:v3:normas_particulares.php:24-11-2026:44607": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:17 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:30 -03"
     },
     "diario-oficial:v3:index.php:24-11-2026:44607-B": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:18 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:31 -03"
     },
     "diario-oficial:v3:normas_particulares.php:24-11-2026:44607-B": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:19 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:32 -03"
     },
     "diario-oficial:v3:normas_particulares.php:23-11-2026:default": {
       "last_modified": "Sun, 29 Nov 2026 23:53:08 -03"
@@ -1093,8 +1093,8 @@
     "senado-documentos:18765-07": {},
     "senado-documentos:18820-19": {},
     "press-general-latercera:index": {
-      "etag": "W/\"159acb-h9PSWB1VMaMOswgXJLNz3GPZa98\"",
-      "last_modified": "Mon, 30 Nov 2026 18:47:56 GMT"
+      "etag": "W/\"159bdd-h4oVhb3FTNJyFVU2bANzTTveHbg\"",
+      "last_modified": "Mon, 30 Nov 2026 18:56:32 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/": {
       "etag": "W/\"74e7c-aT/ufzr9mWCRcH9kgT25xGrGGZM\"",
@@ -1105,8 +1105,8 @@
       "last_modified": "Mon, 30 Nov 2026 18:42:34 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/": {
-      "etag": "W/\"716ca-yCrmSgovg22nWP6ns63TdlPhHqQ\"",
-      "last_modified": "Mon, 30 Nov 2026 18:49:31 GMT"
+      "etag": "W/\"716ca-nSNK89wm+DnIi2xj6+B7Ok7gP5A\"",
+      "last_modified": "Mon, 30 Nov 2026 18:50:47 GMT"
     },
     "press-general-df-index:index": {},
     "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y": {},
@@ -1127,7 +1127,7 @@
     "press-general-cnn:index": {},
     "press-general-cnn:https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/": {},
     "diario-oficial:v3:normas_particulares.php:30-11-2026:default": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:53 -03"
+      "last_modified": "Mon, 30 Nov 2026 15:54:10 -03"
     },
     "chilecompra-licitaciones:ocds-list:2026-11:20261130000412:incremental": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130000412:1425525-6-LR26": {},
@@ -1267,41 +1267,47 @@
       "etag": "\"2d320fb33f46586efbf4820c447cb39d\"",
       "last_modified": "Wed, 25 Nov 2026 19:16:37 GMT"
     },
-    "diario-oficial:v3:index:30-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:51 -03"
-    },
-    "diario-oficial:v3:index:29-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:54 -03"
-    },
-    "diario-oficial:v3:index:28-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:45:57 -03"
-    },
-    "diario-oficial:v3:index:27-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:01 -03"
-    },
-    "diario-oficial:v3:index:26-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:06 -03"
-    },
-    "diario-oficial:v3:index:25-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:10 -03"
-    },
-    "diario-oficial:v3:index:24-11-2026": {
-      "last_modified": "Mon, 30 Nov 2026 15:46:14 -03"
-    },
     "chilecompra-licitaciones:ocds-list:2026-11:20261130154536:incremental": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130154536:1425525-6-LR26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130154536:1456837-9-LP26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130154536:2345-181-LP26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130154536:4401-69-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261130154536:812261-85-LP26": {},
+    "diario-oficial:v3:index:30-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:08 -03"
+    },
+    "diario-oficial:v3:index:29-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:11 -03"
+    },
+    "diario-oficial:v3:index:28-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:13 -03"
+    },
+    "diario-oficial:v3:index:27-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:17 -03"
+    },
+    "diario-oficial:v3:index:26-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:21 -03"
+    },
+    "diario-oficial:v3:index:25-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:24 -03"
+    },
+    "diario-oficial:v3:index:24-11-2026": {
+      "last_modified": "Mon, 30 Nov 2026 15:54:28 -03"
+    },
+    "chilecompra-licitaciones:ocds-list:2026-11:20261130155352:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261130155352:1425525-6-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261130155352:1456837-9-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261130155352:2345-181-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261130155352:4401-69-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-11:20261130155352:812261-85-LP26": {},
     "senado-agenda:citaciones-v3": {}
   },
   "sources": {
     "camara-open-data": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1312,10 +1318,10 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1326,10 +1332,10 @@
       "error": null
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1349,7 +1355,7 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-30T17:17:24Z",
@@ -1363,10 +1369,10 @@
       "error": null
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1383,10 +1389,10 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1397,10 +1403,10 @@
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1417,10 +1423,10 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1433,7 +1439,7 @@
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-29T22:17:55Z",
@@ -1447,10 +1453,10 @@
       "error": null
     },
     "subtel-internet-statistics": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1461,10 +1467,10 @@
       "error": null
     },
     "censo-2024-internet": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1475,10 +1481,10 @@
       "error": null
     },
     "world-bank-digital-indicators": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1489,10 +1495,10 @@
       "error": null
     },
     "mop-dpa": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1503,10 +1509,10 @@
       "error": null
     },
     "minciencia-news": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1517,10 +1523,10 @@
       "error": null
     },
     "subtel-traffic": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1540,10 +1546,10 @@
       "error": "FetchError: GET https://anci.gob.cl/normativa/decretos/: HTTP 403; no se reintenta"
     },
     "bcch-online": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1554,10 +1560,10 @@
       "error": null
     },
     "bcn-open-data": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1568,10 +1574,10 @@
       "error": null
     },
     "gobierno-digital-products": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1582,10 +1588,10 @@
       "error": null
     },
     "tdlc-news": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1596,10 +1602,10 @@
       "error": null
     },
     "press-general-ciper": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1612,10 +1618,10 @@
       "error": null
     },
     "nic-cl-domains": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1626,10 +1632,10 @@
       "error": null
     },
     "press-special-dpl": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1646,10 +1652,10 @@
       "error": null
     },
     "press-special-telesemana": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1662,10 +1668,10 @@
       "error": null
     },
     "press-general-chocale": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1678,10 +1684,10 @@
       "error": null
     },
     "sii-circulares": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1692,10 +1698,10 @@
       "error": null
     },
     "sii-resoluciones": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1706,10 +1712,10 @@
       "error": null
     },
     "cmf-comunicados": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1720,10 +1726,10 @@
       "error": null
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1734,10 +1740,10 @@
       "error": null
     },
     "cne-prensa": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1748,24 +1754,24 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 100,
       "rss_diagnostics": null,
       "items_new": 0,
-      "items_updated": 10,
+      "items_updated": 0,
       "error": null
     },
     "cplt-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1782,10 +1788,10 @@
       "error": null
     },
     "press-general-df": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1802,10 +1808,10 @@
       "error": null
     },
     "press-special-observacom": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1818,10 +1824,10 @@
       "error": null
     },
     "guild-derechos-digitales": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1838,10 +1844,10 @@
       "error": null
     },
     "sec-protocol-consultations": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1852,10 +1858,10 @@
       "error": null
     },
     "sea-coeva-datacenters": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1866,10 +1872,10 @@
       "error": null
     },
     "cen-presentaciones": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1880,10 +1886,10 @@
       "error": null
     },
     "cmf-open-consultations": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1894,10 +1900,10 @@
       "error": null
     },
     "cmf-recent-normative": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1908,10 +1914,10 @@
       "error": null
     },
     "contraloria-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1922,10 +1928,10 @@
       "error": null
     },
     "sea-e-seia-datacenters": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1936,10 +1942,10 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1950,10 +1956,10 @@
       "error": null
     },
     "senado-agenda": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1964,10 +1970,10 @@
       "error": null
     },
     "cgr-dictamenes": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1978,10 +1984,10 @@
       "error": null
     },
     "guild-acti": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1994,10 +2000,10 @@
       "error": null
     },
     "guild-chiledata": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2010,10 +2016,10 @@
       "error": null
     },
     "economia-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2030,10 +2036,10 @@
       "error": null
     },
     "press-general-exante": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2046,10 +2052,10 @@
       "error": null
     },
     "guild-chiletelcos": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2062,10 +2068,10 @@
       "error": null
     },
     "guild-sofofa": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2082,7 +2088,7 @@
       "error": null
     },
     "segegob-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2092,10 +2098,10 @@
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: GET https://msgg.gob.cl/wp/feed/: HTTPSConnectionPool(host='msgg.gob.cl', port=443): Max retries exceeded with url: /wp/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msgg.gob.cl', port=443) at 0x7f763778bda0>, 'Connection to msgg.gob.cl timed out. (connect timeout=8)'))"
+      "error": "FetchError: GET https://msgg.gob.cl/wp/feed/: HTTPSConnectionPool(host='msgg.gob.cl', port=443): Max retries exceeded with url: /wp/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msgg.gob.cl', port=443) at 0x7f67c69da7e0>, 'Connection to msgg.gob.cl timed out. (connect timeout=8)'))"
     },
     "press-special-itsitio": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2108,7 +2114,7 @@
       "error": "FetchError: GET https://www.itsitio.com/feed/: HTTP 403; no se reintenta"
     },
     "hacienda-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2121,10 +2127,10 @@
       "error": "FetchError: GET https://www.hacienda.cl/noticias-y-eventos/noticias: 429 Client Error: Too Many Requests for url: https://www.hacienda.cl/noticias-y-eventos/noticias"
     },
     "press-general-mostrador": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2135,10 +2141,10 @@
       "error": null
     },
     "camara-votaciones": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2149,10 +2155,10 @@
       "error": null
     },
     "press-general-biobio": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2163,7 +2169,7 @@
       "error": null
     },
     "gobierno-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2176,10 +2182,10 @@
       "error": "FetchError: GET https://www.gob.cl/noticias/: HTTP 403; no se reintenta"
     },
     "senado-documentos": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2190,10 +2196,10 @@
       "error": null
     },
     "press-general-latercera": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2204,10 +2210,10 @@
       "error": null
     },
     "press-general-df-index": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2218,7 +2224,7 @@
       "error": null
     },
     "segpres-noticias": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2231,10 +2237,10 @@
       "error": "FetchError: GET https://www.minsegpres.gob.cl/noticias: HTTP 403; no se reintenta"
     },
     "press-general-cnn": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2245,10 +2251,10 @@
       "error": null
     },
     "ine-employment-ict": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2259,10 +2265,10 @@
       "error": null
     },
     "investchile-blog": {
-      "last_attempt_at": "2026-11-30T18:45:36Z",
+      "last_attempt_at": "2026-11-30T18:53:52Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-11-30T18:45:36Z",
+      "last_success_at": "2026-11-30T18:53:52Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2281,7 +2287,7 @@
   },
   "report_cursors": {
     "weekly": "2026-11-29T01:06:34Z",
-    "daily": "2026-11-30T18:49:40Z",
+    "daily": "2026-11-30T18:57:07Z",
     "monthly": "2026-11-29T00:47:14Z"
   },
   "chilecompra_ocds": {
