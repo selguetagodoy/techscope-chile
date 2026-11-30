@@ -1,5 +1,33 @@
 [
   {
+    "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
+    "title": "Sesión de comisión del Senado · de Defensa Nacional",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "content_hash": "7c792783f39dc0de3bde63e21807203d85a8c4e47b9ae3b7b969c9d3901c7735",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-agenda:1cb0168be04f89402be40ae7",
+    "title": "Sesión de comisión del Senado · de Intereses Marítimos, Pesca y Acuicultura",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+    "content_hash": "46f40fd46b5fb75dd8bc81d601adb8c1903df22077dc441e7548c918f3efe3c9",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "cgr-dictamenes:OF224495N26",
+    "title": "Dictamen OF224495N26 · No se advierte que concurra un conflicto de intereses respecto del Ministro de Transportes y Telecomunicaciones, en relación con el estudio y la emisión de los actos administrativos que se indican, sin perjuicio de la observancia del deber legal de abstención, de corresponder.",
+    "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF224495N26/html",
+    "content_hash": "606875c13f4bc72d3530afd91acb0aece4d8b4a8cb2e4f4e6d346541c2c8d2ff",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=325425",
+    "title": "Samsung Galaxy Tab S12 Ultra: Una tablet que parece notebook",
+    "url": "https://chocale.cl/2026/11/samsung-galaxy-tab-s12-ultra-una-tablet-que-parece-notebook/",
+    "content_hash": "5e1c46a181b226e0766ed33da2cec3026cd89b82e7e749bbf7ab166ee18e6741",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "cgr-dictamenes:D502N26",
     "title": "Dictamen D502N26 · No se advierten reparos que formular al rechazo de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de Los Lagos del informe de mitigación de impacto vial que indica.",
     "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D502N26/html",
@@ -18,6 +46,13 @@
     "title": "ChatGPT para Android podría hacer llamadas y enviar SMS desde el teléfono",
     "url": "https://pisapapeles.net/chatgpt-para-android-podria-hacer-llamadas-y-enviar-sms-desde-el-telefono/",
     "content_hash": "61cb7bee27bdce4874c70829d79fd5ec2985607362cbb89184e9d89679945a44",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-recent-normative:NCG-584-2026-11-30",
+    "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
+    "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
+    "content_hash": "9d70454d355a3cb67b1a53410baea4328d6575d277d4a444f02134e2c7f7b3d8",
     "reason": "editorial_review_required"
   },
   {
@@ -2551,7 +2586,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "a1b84debd28607a113b43eadf1657bae78c0ffd1ca6f2ac11b16ce8fe6f172a8",
+    "content_hash": "82cdb3ba0e5a4c3f8635cceb1ef34d1c69378b8ca6fc5efcf1499771bf4b7286",
     "reason": "editorial_review_required"
   },
   {
@@ -2859,7 +2894,7 @@
     "id": "chilecompra-licitaciones:2173-36-LE26",
     "title": "PROVISIÓN E INSTALACIÓN DE CENTRAL TELEFÓNICA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2173-36-LE26",
-    "content_hash": "1983360b7f0088afef6bbef78a0ba3132621a097f0b06df41fce38295413c72c",
+    "content_hash": "308409ae0587afe3f822664e55a8c144f1116bd6298b14037f0ecfffc026c0e1",
     "reason": "editorial_review_required"
   },
   {
@@ -2950,7 +2985,7 @@
     "id": "chilecompra-licitaciones:1461054-62-LE26",
     "title": "Modernización Laboratorio Enlaces y Redes Colegio",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1461054-62-LE26",
-    "content_hash": "c11987c1ba5cab84b8a86f0f50bc4c70a81a6980ef8f84d9da2f402c12cc60b2",
+    "content_hash": "4b90b2be8f1f82c985390e336868e67feff63eed11473a86e6d2d28bd8efd4b5",
     "reason": "editorial_review_required"
   },
   {
@@ -3146,7 +3181,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "a067bd0fd97325215dc10dbc84a0bface4499d79a4c1f070d880a2e0619fa579",
+    "content_hash": "d1f721975bb772f94bc160cd774ddea3e7db62a2c7593290a35ecc7ecbc05025",
     "reason": "editorial_review_required"
   },
   {
@@ -3738,6 +3773,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "senado-documentos:5980f2cbc7809da72a286f9e",
+    "title": "Indicaciones - documento: Modifica diversos cuerpos legales, con el objeto de fortalecer la seguridad portuaria ante acciones promovidas por el crimen organizado",
+    "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=3273&tipodoc=indi",
+    "content_hash": "f49a32367d456cc24efa46f1be46809cdff9a90304e7edccc882711d74c96059",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
     "title": "Resolución Exenta SII N° 121 del 04 de Septiembre del 2026 — Implementa nuevas validaciones aplicables a los archivos de los documentos tributarios electronicos en los procesos de facturacion electronica.",
     "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso121.pdf",
@@ -3897,6 +3939,13 @@
     "url": "https://csirt.gob.cl/articulo/boletin-de-investigacion-de-amenazas-t2-2026/",
     "content_hash": "392cd39e7fe8c78e46a34654df80fb78a2dfb735c4b637530aab0541fa5c2057",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "senado-documentos:4509801d59ffaf63d60e3e6e",
+    "title": "Informe de comision: Modifica diversos cuerpos legales, con el objeto de fortalecer la seguridad portuaria ante acciones promovidas por el crimen organizado",
+    "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=28135&tipodoc=info",
+    "content_hash": "7521bb105de712237dba10bb1d52280927b92cbfeecd09f310bcdd95cfe42945",
+    "reason": "out_of_scope"
   },
   {
     "id": "senado-documentos:2e446c0b9056ed0322659d5e",
