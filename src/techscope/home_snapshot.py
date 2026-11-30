@@ -32,7 +32,7 @@ def build_home(site, records, now, timezone_name):
     home = {
         "schema": 1,
         "generated_at": status.get("generated_at") or previous.get("generated_at") or now.astimezone(ZoneInfo(timezone_name)).isoformat(),
-        "headline": "¿Qué cambió hoy?",
+        "headline": "La agenda digital de Chile",
         "dek": "Normas, dictámenes, consultas y publicaciones recientes sobre regulación digital en Chile.",
         "keys": keys,
         "source_health": {"state": state, "available": active, "total": len(rows)},
