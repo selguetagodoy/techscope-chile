@@ -11,7 +11,7 @@ from zoneinfo import ZoneInfo
 
 from .editorial import partition, publication_time, ranked_editorial
 from .pipeline import iso, now_utc, parse_instant
-from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json
+from .storage import DATA, ROOT, SITE, atomic_json, atomic_text, read_json\nfrom .static_pages import editorial_title
 from email.utils import format_datetime
 from urllib.parse import urljoin
 
@@ -20,7 +20,7 @@ def _range_for(kind: str, now: datetime, previous_cursor: str | None, timezone_n
     local = now.astimezone(ZoneInfo(timezone_name))
     if kind == "daily":
         # Every run updates the same local-day edition, never an incremental fragment.
-        start = local.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+        start = now - timedelta(hours=24)
         return start, now, "daily"
     if kind == "weekly":
         return now - timedelta(days=7), now, "weekly"
@@ -98,6 +98,27 @@ def canonical_editions(items, timezone_name="America/Santiago"):
             editions[key] = item
     return sorted(editions.values(), key=lambda r: str(r.get("generated_at") or ""), reverse=True)
 
+def _write_feed(index, now, timezone_name):
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "TechScope Chile · Reportes"
+    ET.SubElement(channel, "description").text = "Cortes editoriales con novedades verificables de regulación y economía digital de Chile."
+    base_url = "https://selguetagodoy.github.io/techscope-chile/"
+    ET.SubElement(channel, "link").text = base_url
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(now.astimezone(ZoneInfo(timezone_name)))
+    latest_daily = next((row for row in index if row.get("kind") == "daily" and int(row.get("item_count") or 0) > 0), None)
+    if latest_daily:
+        entry = ET.SubElement(channel, "item")
+        stamp = parse_instant(latest_daily.get("generated_at"))
+        label = stamp.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y") if stamp else ""
+        ET.SubElement(entry, "title").text = latest_daily.get("title") or f"Corte del {label}"
+        ET.SubElement(entry, "link").text = urljoin(base_url, latest_daily.get("html_url") or latest_daily.get("markdown_url") or "")
+        ET.SubElement(entry, "guid", isPermaLink="false").text = latest_daily.get("report_id", "")
+        ET.SubElement(entry, "description").text = f"{latest_daily.get('item_count', 0)} novedades · cobertura {latest_daily.get('coverage', 'no declarada')}"
+        item_time = parse_instant(latest_daily.get("generated_at"))
+        ET.SubElement(entry, "pubDate").text = format_datetime(item_time.astimezone(ZoneInfo(timezone_name))) if item_time else ""
+    atomic_text(SITE / "feed.xml", ET.tostring(rss, encoding="unicode", xml_declaration=True))
+
 
 def generate(kind: str = "daily"):
     now = now_utc()
@@ -117,23 +138,32 @@ def generate(kind: str = "daily"):
         read_json(DATA / "curated/regulatory_framework.json", []), start, end, timezone_name
     )
     if not changed and not regulatory_items:
+        existing = read_json(SITE / "reportes/index.json", [])
+        visible = canonical_editions([row for row in existing if int(row.get("item_count") or 0) > 0], timezone_name)
+        atomic_json(SITE / "reportes/index.json", visible[:120])
+        _write_feed(visible, now, timezone_name)
         return {"kind":kind,"item_count":0,"published":False,"reason":"sin novedades verificables"}
     coverage_errors = _coverage(status, source_cfg, now)
-    local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
-    local_end = end.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     generated_local = now.astimezone(ZoneInfo(timezone_name))
     report_id = f"{generated_local.strftime('%Y%m%d')}-{kind}" if kind == "daily" else (f"{generated_local.strftime('%G-W%V')}-weekly" if kind=="weekly" else f"{start.astimezone(ZoneInfo(timezone_name)).strftime('%Y%m')}-monthly")
-    if coverage_errors:
-        coverage_label = f"parcial · {len(coverage_errors)} " + ("fuente pendiente" if len(coverage_errors) == 1 else "fuentes pendientes")
-    else:
-        coverage_label = "correcta · conectores activos dentro de sus frecuencias"
+    coverage_label = "cobertura parcial" if coverage_errors else "cobertura activa"
+    month_abbreviations = ("ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic")
+    def display_stamp(value):
+        parsed = parse_instant(value)
+        if not parsed:
+            return str(value or "Fecha no confirmada")
+        local = parsed.astimezone(ZoneInfo(timezone_name))
+        return f"{local.day} {month_abbreviations[local.month - 1]} {local.year}, {local.hour:02d}:{local.minute:02d} h de Chile"
+    local_start_label = display_stamp(start.isoformat())
+    local_end_label = display_stamp(end.isoformat())
     titles = {"daily": "Reporte diario", "weekly": "Destaques semanales", "monthly": "Compendio mensual"}
     if kind == "daily":
-        titles[kind] = f"Corte del {generated_local.strftime('%d/%m/%Y')}"
+        months = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+        titles[kind] = f"Corte del {generated_local.day} de {months[generated_local.month - 1]}"
     md = [
         f"# {titles[kind]}",
         "",
-        f"**Ventana consultada:** {local_start} – {local_end}",
+        f"**Ventana consultada:** {local_start_label} – {local_end_label}",
         f"**Cobertura:** {coverage_label}",
         "",
     ]
@@ -148,10 +178,10 @@ def generate(kind: str = "daily"):
         md.append(f"Documentos oficiales y cobertura sectorial atribuida: **{len(changed)}**.")
         md.append("")
         for record in changed:
-            date = record.get("published_at") or "Fecha de publicación no declarada"
+            date = display_stamp(record.get("published_at")) if record.get("published_at") else "Fecha de publicación no declarada"
             org = record.get("organization") or "Organismo no identificado"
             if record.get("editorial_status") == "attributed_media": org = "Prensa / posición atribuida: " + org
-            md.append(f"- **[{record['title']}]({record['url']})** — {org} · {date}")
+            md.append(f"- **[{editorial_title(record)}]({record['url']})** — {org} · {date}")
             if record.get("summary"):
                 md.append(f"  {record['summary']}")
             if record.get("bulletin"):
@@ -163,8 +193,9 @@ def generate(kind: str = "daily"):
         for item in regulatory_items:
             authority = item.get("authority") or "Organismo no identificado"
             number = item.get("instrument_number") or item.get("id") or "Instrumento"
-            md.append(f"- **[{number} · {item.get('title')}]({item.get('url')})** — {authority} · publicado {item.get('publication_date')}.")
-            md.append(f"  {item.get('summary') or ''} Estado de referencia: {item.get('status') or 'por verificar'}.")
+            display_name = editorial_title(item)
+            md.append(f"- **[{number} · {display_name}]({item.get('url')})** — {authority} · publicado {item.get('publication_date')}.")
+            md.append(f"  {item.get('summary') or ''} Estado de referencia: {item.get('status') or 'Estado no informado'}.")
             md.append("")
     markdown = "\n".join(md).rstrip() + "\n"
     plain = markdown.replace("**", "").replace("# ", "").replace("[", "").replace("](", " — ").replace(")", "")
@@ -179,7 +210,6 @@ def generate(kind: str = "daily"):
         "generated_at": iso(now), "timezone": timezone_name,
         "period_start": iso(start), "period_end": iso(end),
         "coverage": coverage_label,
-        "coverage_errors": coverage_errors,
         "record_ids": [r["id"] for r in changed],
         "regulatory_item_ids": [r.get("id") for r in regulatory_items],
         "record_item_count": len(changed),
@@ -265,35 +295,17 @@ def generate(kind: str = "daily"):
             "period_start": iso(start),
             "period_end": iso(end),
             "coverage": coverage_label,
-            "coverage_errors": coverage_errors,
             "record_item_count": len(changed),
             "regulatory_item_count": len(regulatory_items),
             "regulatory_item_ids": [r.get("id") for r in regulatory_items],
             "item_count": len(changed) + len(regulatory_items),
-            "message": "No se detectaron novedades durante los últimos siete días." if not changed and not regulatory_items and not coverage_errors else ("No hay novedades registradas; la cobertura fue parcial y no permite confirmar ausencia de novedades." if not changed and not regulatory_items else "Novedades registradas durante los últimos siete días."),
-            "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "source_id", "record_type", "regulatory_item", "editorial_score")} for r in weekly_items[:8]],
+            "message": "No hay novedades confirmadas para este período. Consulta el radar y las fuentes originales." if not changed and not regulatory_items else "Novedades registradas durante los últimos siete días.",
+            "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "regulatory_item")} for r in weekly_items[:8]],
         })
     index = read_json(SITE / "reportes/index.json", [])
     index = canonical_editions([summary] + [r for r in index if r.get("item_count",0)>0], timezone_name)
     atomic_json(SITE / "reportes/index.json", index[:120])
-    rss = ET.Element("rss", version="2.0")
-    channel = ET.SubElement(rss, "channel")
-    ET.SubElement(channel, "title").text = "TechScope Chile · Reportes"
-    ET.SubElement(channel, "description").text = "Reportes automáticos sobre tecnología, regulación y economía digital de Chile."
-    base_url="https://selguetagodoy.github.io/techscope-chile/"
-    ET.SubElement(channel, "link").text = base_url
-    ET.SubElement(channel, "lastBuildDate").text = format_datetime(generated_local)
-    for item in [row for row in index if row.get("item_count", 0) > 0][:30]:
-        entry = ET.SubElement(channel, "item")
-        stamp = parse_instant(item.get("generated_at"))
-        label = stamp.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y") if stamp else ""
-        ET.SubElement(entry, "title").text = f"Corte del {label}" if item.get("kind") == "daily" else f"{item.get('title', 'Reporte')} · {label}"
-        ET.SubElement(entry, "link").text = urljoin(base_url,item.get("html_url") or item.get("markdown_url") or "")
-        ET.SubElement(entry, "guid", isPermaLink="false").text = item.get("report_id", "")
-        ET.SubElement(entry, "description").text = f"{item.get('item_count', 0)} novedades · cobertura {item.get('coverage', 'no declarada')}"
-        item_time = parse_instant(item.get("generated_at"))
-        ET.SubElement(entry, "pubDate").text = format_datetime(item_time.astimezone(ZoneInfo(timezone_name))) if item_time else ""
-    atomic_text(SITE / "feed.xml", ET.tostring(rss, encoding="unicode", xml_declaration=True))
+    _write_feed(index, now, timezone_name)
     state["report_cursors"][cursor_key] = iso(now)
     atomic_json(DATA / "state.json", state)
     return summary

@@ -1,24 +1,40 @@
-"""Public diagnostic codes without leaking request URLs, credentials or stack traces."""
-import re
-from copy import deepcopy
+"""Expose only the three reader-facing source coverage states."""
+from datetime import datetime, timedelta, timezone
+
+def _instant(value):
+    if not value:
+        return None
+    try:
+        parsed = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+def _state(row, now):
+    if row.get("status") == "unconfigured":
+        return "manual"
+    if row.get("status") != "ok":
+        return "partial"
+    last = _instant(row.get("last_success_at"))
+    interval = max(1, int(row.get("frequency_hours") or 24))
+    age_limit = timedelta(hours=max(2 * interval, 6))
+    return "active" if last and now - last <= age_limit else "partial"
 
 def public_source_status(status):
-    public=deepcopy(status)
-    for row in public.get("sources", []):
-        error=str(row.pop("error",None) or "").lower()
-        if row.get("status")=="unconfigured":
-            code="access_required"
-        elif row.get("status")!="error":
-            code=None
-        elif re.search(r"\b(?:401|403)\b",error):
-            code="access_restricted"
-        elif any(x in error for x in ("timed out","timeout","readtimeout","connecttimeout")):
-            code="timeout"
-        elif re.search(r"\b50[0-9]\b",error):
-            code="upstream_error"
-        elif re.search(r"\b429\b",error):
-            code="rate_limited"
-        else:
-            code="capture_failed"
-        row["diagnostic_code"]=code
-    return public
+    now = datetime.now(timezone.utc)
+    rows = []
+    for row in status.get("sources", []):
+        public_row = {
+            key: row.get(key)
+            for key in ("id", "name", "url", "frequency_hours", "last_success_at")
+            if key in row
+        }
+        public_row["status"] = _state(row, now)
+        rows.append(public_row)
+    overall = "active" if rows and all(x["status"] == "active" for x in rows) else ("manual" if not rows or all(x["status"] == "manual" for x in rows) else "partial")
+    return {
+        "generated_at": status.get("generated_at"),
+        "timezone": status.get("timezone"),
+        "overall": overall,
+        "sources": rows,
+    }

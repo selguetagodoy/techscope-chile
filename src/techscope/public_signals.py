@@ -13,8 +13,8 @@ def bulletin_records(records):
     return sorted([r for r in records if r.get("source_id")=="diario-oficial" and r.get("published_at") and valid_url(r.get("url"))], key=lambda r:r["published_at"],reverse=True)
 
 def bulletin_card(r):
-    from .static_pages import readable_date
-    return f'<article class="weekly-card"><p class="weekly-meta">{e(readable_date(r["published_at"]))} · {e(r.get("cve") or "Diario Oficial")}</p><a href="{e(r["url"])}" target="_blank" rel="noopener noreferrer">{e(r["title"])}</a></article>'
+    from .static_pages import readable_date, editorial_title
+    return f'<article class="weekly-card"><p class="weekly-meta">{e(readable_date(r["published_at"]))} · {e(r.get("cve") or "Diario Oficial")}</p><a href="{e(r["url"])}" target="_blank" rel="noopener noreferrer">{e(editorial_title(r))}</a></article>'
 
 def signal_card(r):
     from .static_pages import readable_date
@@ -30,7 +30,7 @@ def page(title,description,body,route):
 def build_public_signals(records,status):
     official=bulletin_records(records)
     src=next((r for r in status.get("sources",[]) if r.get("id")=="diario-oficial"),{})
-    info=f'Última consulta exitosa: {str(src.get("last_success_at") or "sin confirmación")} · {len(official)} documentos indexados. Cobertura selectiva, no exhaustiva.'
+    info="Cobertura parcial del Diario Oficial: esta selección incluye los actos y normas identificados en el registro disponible y no constituye un índice exhaustivo. Consulta la edición oficial para revisar la publicación completa."
     source_links='<p><a href="https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php">Edición oficial</a> · <a href="https://www.bcn.cl/leychile/">LeyChile</a> · <a href="https://www.senado.cl/actividad-legislativa/comisiones/citaciones">Citaciones del Senado</a> · <a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Citaciones de la Cámara (acceso automatizado restringido)</a> · <a href="../calendario/">Calendario regulatorio</a></p>'
     atomic_text(SITE/"boletin-oficial"/"index.html",page("Boletín Oficial y novedades regulatorias","Publicaciones indexadas del Diario Oficial. Verifique vigencia, modificaciones y texto en el documento original.",f'<p>{e(info)}</p>{source_links}<div class="weekly-list">'+("".join(map(bulletin_card,official)) or "<p>No hay publicaciones indexadas.</p>")+"</div>","boletin-oficial"))
     doc=read_json(DATA/"curated/public_signals.json",{})

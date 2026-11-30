@@ -46,7 +46,7 @@ def _framework_rows(framework):
             "reference_date": date_value,
             "effective_date": item.get("effective_date"),
             "date_label": date_basis or "Fecha de referencia documental",
-            "status": item.get("status") or "Estado por verificar",
+            "status": item.get("status") or "Manual",
             "sector": item.get("sector") or "Regulación digital",
             "subjects": item.get("subjects") or ([item.get("scope")] if item.get("scope") else []),
             "scope": item.get("scope"),
@@ -74,7 +74,7 @@ def _page(slug, title, description, content):
   <meta name="description" content="{_e(description)}">
   <link rel="canonical" href="{BASE}{slug}/">
   <link rel="stylesheet" href="assets/styles.css?v=20261129-regulatory">
-  <script src="assets/regulatory.js?v=20261130-premium34" defer></script>
+  <script src="assets/regulatory.js?v=20261130-audit4" defer></script>
 </head>
 <body data-regulatory-view="{_e(slug)}">
   <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -130,28 +130,36 @@ def build_regulatory():
         "items": oiv,
         "method": "Transcripción de nóminas finales publicadas por ANCI. Los registros conservan su resolución, etapa, página y posición de origen; las repeticiones entre procedimientos se mantienen como registros documentales.",
     })
-    deadlines = read_json(SITE / "data/deadlines.json", {}).get("items", [])
-    calendar = []
-    seen = set()
-    for row in deadlines:
-        date = row.get("closing_date") or row.get("date")
-        if not date or not row.get("id") or row["id"] in seen:
-            continue
-        seen.add(row["id"])
-        calendar.append({
-            "id": row["id"], "date": str(date)[:10], "title": row.get("title"),
-            "organization": row.get("organization") or row.get("authority"),
-            "kind": row.get("kind") or row.get("type") or "Hito regulatorio",
-            "sector": row.get("sector") or "Regulación digital",
-            "date_basis": row.get("date_basis") or "extracted",
-            "status": row.get("status") or ("Fecha vencida" if str(date)[:10] < datetime.now(ZoneInfo("America/Santiago")).date().isoformat() else "Fecha identificada"),
-            "evidence": row.get("evidence") or row.get("summary"),
-            "related_instruments": row.get("related_instruments") or [],
-            "url": row.get("url"),
-        })
-    calendar.sort(key=lambda x: (x["date"], x["title"] or ""))
+    def calendar_rows(rows):
+        calendar = []
+        seen = set()
+        for row in rows:
+            date = row.get("closing_date") or row.get("date")
+            if not date or not row.get("id") or row["id"] in seen:
+                continue
+            seen.add(row["id"])
+            calendar.append({
+                "id": row["id"], "date": str(date)[:10], "title": row.get("title"),
+                "organization": row.get("organization") or row.get("authority"),
+                "kind": row.get("kind") or row.get("type") or "Hito regulatorio",
+                "sector": row.get("sector") or "Regulación digital",
+                "date_basis": row.get("date_basis") or "extracted",
+                "status": row.get("status") or "Fecha identificada",
+                "evidence": row.get("evidence") or row.get("summary"),
+                "related_instruments": row.get("related_instruments") or [],
+                "url": row.get("url"),
+            })
+        return sorted(calendar, key=lambda x: (x["date"], x["title"] or ""))
+
+    active_deadlines = read_json(SITE / "data/deadlines.json", {}).get("items", [])
+    history_deadlines = read_json(SITE / "data/deadlines-history.json", {}).get("items", [])
+    calendar = calendar_rows(active_deadlines)
+    history_calendar = calendar_rows(history_deadlines)
     atomic_json(SITE / "data/regulatory-calendar.json", {
         "generated_at": captured, "item_count": len(calendar), "items": calendar,
+    })
+    atomic_json(SITE / "data/regulatory-calendar-history.json", {
+        "generated_at": captured, "item_count": len(history_calendar), "items": history_calendar,
     })
 
     library_markup = """
@@ -175,7 +183,7 @@ def build_regulatory():
     <p class="footnote">Las 1.154 filas corresponden a menciones documentales en dos procedimientos finales; se mantienen los registros repetidos entre nóminas. El nombre no equivale a una razón social validada en el SII. No se publica RUT ni domicilio.</p></section>
     """
     calendar_markup = """
-    <section class="regulatory-hero"><p class="eyebrow">TRES OBSERVATORIOS · HITOS Y FECHAS</p><h1>Calendario regulatorio</h1><p>Plazos, consultas, fechas de entrada en vigencia e hitos detectados en las fuentes oficiales. El tipo de fecha aclara si fue publicada, extraída o calculada.</p><div class="regulatory-shortcuts"><a href="biblioteca/">Biblioteca normativa</a><a href="obligaciones/">Obligaciones</a><a href="oiv/">Registro de OIV</a><a href="plazos.ics" download>Descargar calendario ICS</a></div></section>
+    <section class="regulatory-hero"><p class="eyebrow">AGENDA REGULATORIA · HITOS Y FECHAS</p><h1>Calendario regulatorio</h1><p>Plazos, consultas, fechas de entrada en vigencia e hitos detectados en las fuentes oficiales. El tipo de fecha aclara si fue publicada, extraída o calculada.</p><div class="regulatory-shortcuts"><a href="biblioteca/">Biblioteca normativa</a><a href="obligaciones/">Obligaciones</a><a href="oiv/">Registro de OIV</a><a href="plazos.ics" download>Descargar calendario ICS</a></div></section>
     <section class="section regulatory-panel"><div class="section-heading"><div><h2>Fechas regulatorias</h2><p id="reg-meta" aria-live="polite">Cargando calendario…</p></div><button class="quiet-button" id="reg-export" type="button">Descargar CSV</button></div>
     <form class="filters reg-filters" onsubmit="return false"><label>Buscar<input id="reg-query" type="search" placeholder="Materia, entidad o norma"></label><label>Período<select id="reg-period"><option value="7">Próximos 7 días</option><option value="30">Próximos 30 días</option><option value="90">Próximos 90 días</option><option value="month">Mes seleccionado</option><option value="history">Historial vencido</option><option value="all">Todas las fechas</option></select></label><label>Mes<input id="reg-month" type="month"></label><label>Tipo<select id="reg-type"><option value="">Todos</option></select></label></form>
     <div id="reg-results" class="calendar-list"><p class="empty-state">Cargando…</p></div><p class="footnote">Las fechas calculadas se distinguen de cierres confirmados por una autoridad. La fecha no acredita cumplimiento ni aprobación.</p></section>

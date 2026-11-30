@@ -1,7 +1,7 @@
 """Conservative deadline and legislative snapshots, with provenance."""
 from .storage import DATA,SITE,read_json,atomic_json
 from .editorial import normalized
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta
 import re
 from difflib import SequenceMatcher
 from .editorial import publication_time
@@ -82,7 +82,27 @@ def build_operational(records):
         if any(_same_deadline(candidate,existing) for existing in unique_deadlines):
             continue
         unique_deadlines.append(candidate)
-    atomic_json(SITE/"data/deadlines.json",{"items":sorted(unique_deadlines,key=lambda r:r["closing_date"])})
+    local_today=datetime.now(ZoneInfo("America/Santiago")).date()
+    def is_open(item):
+        state=normalized(item.get("status") or "")
+        if re.search(r"\b(no vigente|no activa|inactiva|cerrad[oa]s?|vencid[oa]s?|finalizad[oa]s?|concluid[oa]s?|closed|expired|ended|cancelled)\b",state):
+            return False
+        return bool(re.search(r"\b(abiert[oa]s?|vigente|activa|activo|en curso|open)\b",state))
+    active=[]; history=[]
+    for item in unique_deadlines:
+        try:
+            closing=date.fromisoformat(str(item.get("closing_date") or "")[:10])
+        except ValueError:
+            history.append({**item,"history_reason":"Fecha no interpretable"})
+            continue
+        state=normalized(item.get("status") or "")
+        explicitly_closed=bool(re.search(r"\b(no vigente|no activa|inactiva|cerrad[oa]s?|vencid[oa]s?|finalizad[oa]s?|concluid[oa]s?|closed|expired|ended|cancelled)\b",state))
+        if not explicitly_closed and (closing>=local_today or is_open(item)):
+            active.append(item)
+        else:
+            history.append({**item,"history_reason":"Plazo vencido" if closing<local_today else "Estado cerrado o no vigente"})
+    atomic_json(SITE/"data/deadlines.json",{"items":sorted(active,key=lambda r:r["closing_date"])})
+    atomic_json(SITE/"data/deadlines-history.json",{"generated_at":local_today.isoformat(),"item_count":len(history),"items":sorted(history,key=lambda r:r["closing_date"],reverse=True)})
     candidates={r.get("bulletin"):r for r in records if r.get("record_type")=="proyecto" and r.get("bulletin")}
     rows=[]
     for item in read_json(DATA/"curated/pipeline_normativo.json",[]):

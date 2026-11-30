@@ -314,7 +314,7 @@ def build_site():
     research = read_json(ROOT / "config/research_sources.json", {"sources": []})
     records = read_json(DATA / "records.json", [])
     status = read_json(DATA / "source_status.json", {"generated_at": None, "timezone": "America/Santiago", "overall": "not_run", "sources": []})
-    public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours", "priority", "enabled", "disabled_reason", "alternative_sources")} for s in config.get("sources", [])]
+    public_sources = [{k: s.get(k) for k in ("id", "name", "url", "frequency_hours")} for s in config.get("sources", [])]
     # Persistent manually indexed media coverage; live capture takes precedence by URL.
     existing_urls = {str(r.get("url", "")).rstrip("/") for r in records}
     for item in read_json(DATA / "curated/media_seed.json", []):
@@ -337,9 +337,14 @@ def build_site():
     status_lookup = {r.get("id"): r for r in status.get("sources", [])}
     for item in research.get("sources", []):
         # Publish a conservative allowlist, not the internal connector design.
-        public_item = {k: item.get(k) for k in ("name", "url", "category", "format", "granularity", "cadence", "historical", "checked")}
+        public_item = {k: item.get(k) for k in ("name", "url", "category")}
         configured = [s for s in config.get("sources", []) if s["id"] in item.get("connector_ids", []) and s.get("enabled", True)]
-        active = all(status_lookup.get(s["id"], {}).get("status") == "ok" for s in configured)
+        def current_success(source):
+            row = status_lookup.get(source["id"], {})
+            last_success = parse_instant(row.get("last_success_at"))
+            interval = max(1, int(source.get("frequency_hours", 24)))
+            return row.get("status") == "ok" and last_success is not None and now_utc() - last_success <= timedelta(hours=max(2 * interval, 6))
+        active = bool(configured) and all(current_success(source) for source in configured)
         public_item["integration_status"] = ("Activa" if active else "Parcial") if configured else "Manual"
         catalog.append(public_item)
     atomic_json(SITE / "data/source-catalog.json", {"captured_design_date": research.get("captured_design_date"), "items": catalog})
@@ -486,15 +491,13 @@ def build_site():
             coverage_errors.append(source["name"])
         elif last_success is None or now - last_success > stale_after:
             coverage_errors.append(source["name"])
-    count = len(coverage_errors)
-    pending_label = "fuente pendiente o desactualizada" if count == 1 else "fuentes pendientes o desactualizadas"
-    coverage = "sin captura" if status.get("overall") == "not_run" else (f"parcial · {count} {pending_label}" if coverage_errors else "correcta")
-    message = "No hay destacados con validación documental y fecha de publicación confirmada en este período. Consulta el radar documental, que distingue los registros pendientes de revisión." if not weekly_items else "Selección documental automática de documentos publicados durante los últimos siete días."
+    coverage = "manual" if not any(s.get("enabled", True) for s in config.get("sources", [])) else ("parcial" if coverage_errors else "activa")
+    message = "No hay novedades confirmadas para este período. Consulta el radar y los documentos de origen." if not weekly_items else "Selección de documentos publicados durante los últimos siete días."
     atomic_json(SITE / "data/weekly.json", {
         "generated_at": iso(now), "period_start": iso(week_start), "period_end": iso(now),
-        "coverage": coverage, "coverage_errors": coverage_errors, "item_count": len(weekly_items),
+        "coverage": coverage, "item_count": len(weekly_items),
         "message": message,
-        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "source_id", "regulatory_item", "editorial_score")} for r in weekly_items[:8]],
+        "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at", "editorial_status", "record_type", "regulatory_item")} for r in weekly_items[:8]],
     })
     if not (SITE / "reportes/index.json").exists():
         atomic_json(SITE / "reportes/index.json", [])

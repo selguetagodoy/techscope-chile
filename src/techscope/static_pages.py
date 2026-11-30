@@ -31,7 +31,8 @@ def readable_date(value):
         if date.tzinfo is not None:
             from zoneinfo import ZoneInfo
             date=date.astimezone(ZoneInfo("America/Santiago"))
-        return f"{date.day} {('ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic')[date.month - 1]} {date.year}"
+        label=f"{date.day} {('ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic')[date.month - 1]} {date.year}"
+        return f"{label}, {date:%H:%M} h de Chile" if re.search(r"[T ]\d{2}:\d{2}",raw) else label
     except ValueError:
         return raw
 
@@ -72,10 +73,8 @@ def replace_block(text,id,content):
 
 def catalog_rows(items):
     return "".join(
-        f'<tr><td><strong>{e(s.get("integration_status"))}</strong></td>'
-        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">{e(s.get("name"))} ↗</a><small>{e(s.get("category"))} · {e(s.get("integration_status") or "Consultar cobertura")}</small> </td>'
-        f'<td>{e(s.get("format"))}<p>{e(s.get("granularity"))}</p></td><td>{e(s.get("cadence"))}<p>{e(s.get("historical"))}</p></td>'
-        f'<td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">Consultar fuente ↗</a></td><td>Según organismo</td></tr>'
+        f'<tr><td><a href="{e(s.get("url"))}" target="_blank" rel="noopener noreferrer">{e(s.get("name"))} ↗</a><small>{e(s.get("category"))}</small></td>'
+        f'<td><span class="semantic-status">{e(s.get("integration_status") or "Manual")}</span></td></tr>'
         for s in items
     )
 
@@ -87,11 +86,43 @@ def route_heading(page,view):
         return re.sub(r'<h2(\s*)>Buscar en TechScope</h2>',r'<h1 class="route-page-title">Buscar en TechScope</h1>',page,count=1)
     if view in ROUTE_HEADING_IDS:
         pattern=r'<h2(\s+id="'+ROUTE_HEADING_IDS[view]+r'"[^>]*)>(.*?)</h2>'
-        return re.sub(pattern,r'<h1\1 class="route-page-title">\2</h1>',page,count=1,flags=re.S)
+        page=re.sub(pattern,r'<h1\1 class="route-page-title">\2</h1>',page,count=1,flags=re.S)
+        if view=="datos":
+            page=re.sub(r'(<h1\b[^>]*id="inclusion-title"[^>]*>)(.*?)(</h1>)',r'\1Inclusión y desconexión digital en Chile\3',page,count=1,flags=re.S)
+        return page
     return page
+
+def prune_view_sections(page, view):
+    """Keep only sections for the requested route; shared header and footer stay in place."""
+    tokens=list(re.finditer(r'</?section\b[^>]*>',page,re.I))
+    depth=0; root_start=0; root_keep=False; remove=[]
+    for token in tokens:
+        tag=token.group(0)
+        if tag.startswith('</'):
+            depth-=1
+            if depth==0 and not root_keep:
+                remove.append((root_start,token.end()))
+        else:
+            if depth==0:
+                root_start=token.start()
+                match=re.search(r'\bdata-view="([^"]+)"',tag)
+                root_keep=bool(match and match.group(1)==view)
+            depth+=1
+    for start,end in reversed(remove):
+        page=page[:start]+page[end:]
+    return page
+
 
 def build_pages(records, weekly, status, stats):
     template=(SITE.parent/"src/techscope/templates/index.html").read_text(encoding="utf8")
+    template=template.replace("Observatorios regulatorios prioritarios","Áreas de seguimiento regulatorio")
+    template=template.replace("Ver catastro de fuentes públicas y clasificación A / B / C (incluye fuentes no automatizadas)","Fuentes públicas y estado de cobertura")
+    template=template.replace("Organismo, API, formato…","Organismo o materia")
+    template=template.replace("Automatización<select","Estado de cobertura<select")
+    template=template.replace('<option value="A">A · inmediata</option><option value="B">B · extracción adicional</option><option value="C">C · futura</option>',
+                              '<option value="Activa">Activa</option><option value="Parcial">Parcial</option><option value="Manual">Manual</option>')
+    template=re.sub(r'(<table class="data-table source-catalog-table"><thead><tr>).*?(</tr></thead>)',
+                    r'\1<th>Fuente</th><th>Estado de cobertura</th>\2',template,count=1,flags=re.S)
     from .storage import read_json
     title_overrides = read_json(SITE.parent / "data/curated/editorial_titles.json", {})
     home_editorial = read_json(SITE.parent / "data/curated/home_editorial.json", {})
@@ -129,8 +160,8 @@ def build_pages(records, weekly, status, stats):
     home_doc = {
         "schema": 1,
         "generated_at": cut,
-        "headline": "La agenda digital de Chile, explicada con evidencia",
-        "dek": "Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios.",
+        "headline": "¿Qué cambió hoy?",
+        "dek": "Normas, dictámenes, consultas y publicaciones recientes, con fecha, organismo y fuente original.",
         "editorial_headline": home_editorial.get("headline", ""),
         "keys": [compact_home_record(row) for row in homepage_weekly[:3]],
         "deadlines": [{"title": row.get("title"), "organization": row.get("organization"),
@@ -181,7 +212,7 @@ def build_pages(records, weekly, status, stats):
     template=re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="TechScope Chile · Inteligencia regulatoria digital">',template,count=1)
     template=re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios de Chile.">',template,count=1)
     template=re.sub(r'<h1 id="hero-title">.*?</h1>', '<h1 id="hero-title">'+e(home_doc["headline"])+'</h1>', template, count=1, flags=re.S)
-    template=re.sub(r'<p class="hero-copy">.*?</p>', '<p class="hero-copy">Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios.</p>', template, count=1, flags=re.S)
+    template=re.sub(r'<p class="hero-copy">.*?</p>', '<p class="hero-copy">Normas, dictámenes, consultas y publicaciones recientes, con fecha, organismo y fuente original.</p>', template, count=1, flags=re.S)
     template=re.sub(r'<div class="hero-actions">.*?</div>', '<div class="hero-actions"><a class="button" href="radar/">Explorar el radar →</a></div>', template, count=1, flags=re.S)
     if 'property="og:image"' not in template:
         template=template.replace('</head>','<meta property="og:image" content="'+BASE+'assets/og/home.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="TechScope Chile · Inteligencia regulatoria digital"><meta name="twitter:description" content="Qué cambió, qué se discute y cuáles son los próximos hitos regulatorios de Chile."><meta name="twitter:image" content="'+BASE+'assets/og/home.png"></head>',1)
@@ -192,7 +223,15 @@ def build_pages(records, weekly, status, stats):
         page=page.replace("<body>","<body data-default-view=\x22"+view+"\x22>")
         page=re.sub(r'<section([^>]*data-view="([^"]+)"[^>]*)>',lambda m:'<section'+re.sub(r'\s+hidden\b','',m[1])+(' hidden' if m[2]!=view else '')+'>',page)
         page=route_heading(page,view)
+        route_titles={"radar":"Radar regulatorio y novedades | TechScope Chile","datos":"Inclusión y desconexión digital en Chile | TechScope Chile","licitaciones":"Compras públicas y licitaciones | TechScope Chile","reportes":"Reportes de inteligencia regulatoria | TechScope Chile","fuentes":"Fuentes y cobertura | TechScope Chile","buscar":"Buscar en TechScope Chile"}
+        page=re.sub(r"<title>.*?</title>",f"<title>{route_titles.get(view, 'TechScope Chile')}</title>",page,count=1,flags=re.S)
+        page=prune_view_sections(page,view)
         atomic_text(SITE/path/"index.html",page)
+
+
+    about = '''<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Acerca de TechScope Chile</title><meta name="description" content="Propósito, método y contacto de TechScope Chile, observatorio independiente de regulación digital en Chile."><link rel="canonical" href="''' + BASE + '''acerca/"><link rel="stylesheet" href="../assets/styles.css?v=20261130-audit4"><link rel="stylesheet" href="../assets/fonts.css"></head><body><main id="main" class="wrap sector-main"><section class="section"><p class="eyebrow">PROYECTO</p><h1>Acerca de TechScope Chile</h1><p>Observatorio independiente de regulación, tecnología y economía digital en Chile. Organiza información pública con trazabilidad hacia documentos y fuentes originales.</p><h2>Fuentes y metodología</h2><p>Las fichas distinguen normas, dictámenes, proyectos, consultas, compras públicas y publicaciones de prensa. Las fechas y estados se vinculan con su fuente; la herramienta no sustituye la revisión del documento oficial ni determina su vigencia jurídica.</p><p>El sistema combina publicaciones institucionales, boletines oficiales, expedientes legislativos y fuentes sectoriales. La cobertura es selectiva y puede ser parcial; cada ficha enlaza el material original disponible.</p><h2>Contacto</h2><p><a href="https://cl.linkedin.com/in/sebastian-elgueta-godoy" target="_blank" rel="noopener noreferrer">LinkedIn del creador ↗</a></p><p><a href="mailto:e.elguetagodoy@gmail.com">e.elguetagodoy@gmail.com</a></p><p><a class="button" href="mailto:e.elguetagodoy@gmail.com?subject=Solicitud%20de%20demo%20TechScope%20Chile">Solicitar demo</a></p></section></main></body></html>'''
+    atomic_text(SITE/"acerca"/"index.html",about)
+
     from .document_page import render_record
     for r in records:
         key=slug(r)
