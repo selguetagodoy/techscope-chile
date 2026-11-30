@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130173530.html",
+      "title": "Plan de retiro de cables supera 50% de avance en Puerto Montt y acumula ocho toneladas en Los Lagos",
+      "summary": "El despliegue coordinado entre autoridades sectoriales, municipios y empresas de telecomunicaciones ya suma 248 puntos intervenidos en la capital regional y proyecta extender sus f",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T21:13:04Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "http://www.df.cl/regiones/los-lagos/empresas/plan-de-retiro-de-cables-supera-el-50-de-avance-en-puerto-montt-y-acumula",
+      "detail_url": "registro/15e10e67714a3d6ec091a6f1/"
+    },
+    {
+      "id": "press-general-exante:https://www.ex-ante.cl/?p=392055",
+      "title": "Data centers ¿en mi patio no?",
+      "summary": "Será determinante para la posición de Chile en el conflicto el primer data center para entrenamiento de IA. ¿Será una compañía China o una compañía…",
+      "organization": "Ex-Ante",
+      "published_at": "2026-11-30T20:28:15Z",
+      "document_date": null,
+      "source_id": "press-general-exante",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.ex-ante.cl/afteroffice/data-centers-en-mi-patio-no/",
+      "detail_url": "registro/4e45b711e285c08d157874a8/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130145141.html",
       "title": "CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar",
       "summary": "El ejecutivo paraguayo se presentará ante las autoridades este miércoles, junto a los subsecretarios de Economía y Telecomunicaciones. Mientras tanto, la empresa ejecuta su \"playbo",
@@ -154,6 +186,22 @@
       ],
       "url": "https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
       "detail_url": "registro/bc0588d945778b42abcca08a/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
+      "title": "ChatGPT, inteligencia artificial de OpenAI, cofirma fallas en sus conversaciones",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-11-30T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
+      "detail_url": "registro/9be7a0fb4c1a24ab00e33693/"
     },
     {
       "id": "cmf-recent-normative:NCG-584-2026-11-30",

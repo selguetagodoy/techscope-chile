@@ -5,13 +5,13 @@
       "name": "Cámara de Diputadas y Diputados · OpenData",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
       "category": "Legislativo",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "Senado · tramitación de proyectos",
       "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821-19",
       "category": "Legislativo",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "BCN · Datos abiertos y LeyChile",
@@ -599,7 +599,7 @@
       "name": "Senado · citaciones de comisiones",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
       "category": "Legislativo",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     }
   ]
 }

@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130173530.html",
+    "title": "Plan de retiro de cables supera 50% de avance en Puerto Montt y acumula ocho toneladas en Los Lagos",
+    "url": "http://www.df.cl/regiones/los-lagos/empresas/plan-de-retiro-de-cables-supera-el-50-de-avance-en-puerto-montt-y-acumula",
+    "content_hash": "0fd8d46c295c6d6cda769da14f04323e45957677d0f2ce7ab9589743f419573e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130160156.html",
+    "title": "Para el olvido: el cobre cierra en noviembre su peor mes en más de 15 años y el fortalecimiento del dólar añade presión al metal",
+    "url": "http://www.df.cl/mercados/commodities/para-el-olvido-el-cobre-cierra-en-octubre-su-peor-mes-en-mas-de-15-anos-y",
+    "content_hash": "42cf170947d49e1c489ac16f593281a7513805ac53c025f0bfba389fcf550149",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
     "title": "Sesión de comisión del Senado · de Defensa Nacional",
     "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
@@ -56,10 +70,17 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
+    "title": "ChatGPT, inteligencia artificial de OpenAI, cofirma fallas en sus conversaciones",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
+    "content_hash": "7f21a46f2be00dd14e3808cdecd9dfd30c34a485a8fed327ce8fa2c6a5ee654b",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "5c51de88a601b59adc7f9b516009241f01da536e3be3572c00384f5fa3a8a274",
+    "content_hash": "816c6f28d5d08cfc3929cec20fdb39bd2d83123dc8f347a9be8f95cbc926da1a",
     "reason": "editorial_review_required"
   },
   {
@@ -2586,7 +2607,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "71a4981fd858394e3a8a396a827da5e1dcc6001511351794f0fa102f6e494818",
+    "content_hash": "52a08b47d63c1f948bf51b8ebf9f4bb01beb424c795c8b2dcf24a0e84310167e",
     "reason": "editorial_review_required"
   },
   {
@@ -3153,7 +3174,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "f5d4bedd0ccabd8a8fc910a8f1af6c7da02d4b58f780cbd379ea549b74ff7f46",
+    "content_hash": "ce9199cf0dd975e25bdebbd7d510b8f99ef7378c2d0265d2bc722b75ca74672e",
     "reason": "editorial_review_required"
   },
   {

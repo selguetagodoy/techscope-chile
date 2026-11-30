@@ -59,7 +59,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-11-30T16:05:33-03:00",
+    "captured_at": "2026-11-30T18:19:46-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -7377,7 +7377,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-11-30T16:05:33-03:00",
+    "captured_at": "2026-11-30T18:19:46-03:00",
     "observations": [
       {
         "period": "2026-08",

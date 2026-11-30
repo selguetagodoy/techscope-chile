@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 18,
+  "count": 19,
   "items": [
+    {
+      "slug": "4e45b711e285c08d157874a8",
+      "title": "Data centers ¿en mi patio no?",
+      "official_title": "Data centers ¿en mi patio no?",
+      "type": "noticia",
+      "date": "2026-11-30",
+      "date_label": "Publicado: 30 nov 2026, 17:28 h de Chile",
+      "organization": "Ex-Ante",
+      "summary": "Será determinante para la posición de Chile en el conflicto el primer data center para entrenamiento de IA. ¿Será una compañía China o una compañía…",
+      "url": "https://www.ex-ante.cl/afteroffice/data-centers-en-mi-patio-no/"
+    },
     {
       "slug": "bc0588d945778b42abcca08a",
       "title": "\"Desfase\" entre conexiones de 24 meses y obras de hasta 8 años complica inversiones en data centers de Chile",
