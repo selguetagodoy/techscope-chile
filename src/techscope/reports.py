@@ -19,9 +19,8 @@ from urllib.parse import urljoin
 def _range_for(kind: str, now: datetime, previous_cursor: str | None, timezone_name: str):
     local = now.astimezone(ZoneInfo(timezone_name))
     if kind == "daily":
-        start = parse_instant(previous_cursor)
-        if start is None:
-            start = local.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
+        # Every run updates the same local-day edition, never an incremental fragment.
+        start = local.replace(hour=0, minute=0, second=0, microsecond=0).astimezone(timezone.utc)
         return start, now, "daily"
     if kind == "weekly":
         return now - timedelta(days=7), now, "weekly"
@@ -83,6 +82,23 @@ def _coverage(status_doc: dict, sources_config: dict, now: datetime):
     return errors
 
 
+def canonical_editions(items, timezone_name="America/Santiago"):
+    """Expose one daily edition per local day; retain historical files on disk."""
+    editions = {}
+    for item in items:
+        stamp = parse_instant(item.get("generated_at"))
+        if item.get("kind") == "daily" and stamp:
+            key = ("daily", stamp.astimezone(ZoneInfo(timezone_name)).date().isoformat())
+        else:
+            key = ("other", item.get("report_id"))
+        old = editions.get(key)
+        stable = lambda r: r.get("kind") == "daily" and len(str(r.get("report_id", ""))) == 14
+        score = lambda r: (stable(r), bool(r.get("item_count", 0)), str(r.get("generated_at") or ""))
+        if old is None or score(item) > score(old):
+            editions[key] = item
+    return sorted(editions.values(), key=lambda r: str(r.get("generated_at") or ""), reverse=True)
+
+
 def generate(kind: str = "daily"):
     now = now_utc()
     source_cfg = read_json(ROOT / "config/sources.json", {"timezone": "America/Santiago", "sources": []})
@@ -104,23 +120,23 @@ def generate(kind: str = "daily"):
     local_start = start.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     local_end = end.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y %H:%M")
     generated_local = now.astimezone(ZoneInfo(timezone_name))
-    report_id = f"{generated_local.strftime('%Y%m%d-%H%M')}-{kind}"
+    report_id = f"{generated_local.strftime('%Y%m%d')}-{kind}" if kind == "daily" else f"{generated_local.strftime('%Y%m%d-%H%M')}-{kind}"
     if coverage_errors:
-        coverage_label = f"parcial · {len(coverage_errors)} fuentes con error, sin captura o desactualizadas"
+        coverage_label = f"parcial · {len(coverage_errors)} " + ("fuente pendiente" if len(coverage_errors) == 1 else "fuentes pendientes")
     else:
         coverage_label = "correcta · conectores activos dentro de sus frecuencias"
     titles = {"daily": "Reporte diario", "weekly": "Destaques semanales", "monthly": "Compendio mensual"}
+    if kind == "daily":
+        titles[kind] = f"Corte del {generated_local.strftime('%d/%m/%Y')}"
     md = [
-        f"# {titles[kind]} · {generated_local.strftime('%d/%m/%Y %H:%M')} (America/Santiago)",
+        f"# {titles[kind]}",
         "",
         f"**Ventana consultada:** {local_start} – {local_end}",
         f"**Cobertura:** {coverage_label}",
         "",
     ]
     if coverage_errors:
-        md += ["**Fuentes con cobertura pendiente o error**", ""]
-        md.extend(f"- {name}" for name in coverage_errors)
-        md.append("")
+        md += ["La cobertura es parcial. Consulte el catálogo de fuentes para conocer su disponibilidad.", ""]
     if not changed and not regulatory_items:
         if coverage_errors:
             md.append("No hay registros validados con fecha de publicación confirmada en este período. La cobertura fue parcial.")
@@ -255,8 +271,7 @@ def generate(kind: str = "daily"):
             "items": [{k: r.get(k) for k in ("id", "title", "summary", "url", "organization", "published_at", "last_change_at")} for r in weekly_items[:8]],
         })
     index = read_json(SITE / "reportes/index.json", [])
-    index = [item for item in index if item.get("report_id") != report_id]
-    index.insert(0, summary)
+    index = canonical_editions([summary] + index, timezone_name)
     atomic_json(SITE / "reportes/index.json", index[:120])
     rss = ET.Element("rss", version="2.0")
     channel = ET.SubElement(rss, "channel")
@@ -265,9 +280,11 @@ def generate(kind: str = "daily"):
     base_url="https://selguetagodoy.github.io/techscope-chile/"
     ET.SubElement(channel, "link").text = base_url
     ET.SubElement(channel, "lastBuildDate").text = format_datetime(generated_local)
-    for item in index[:30]:
+    for item in [row for row in index if row.get("item_count", 0) > 0][:30]:
         entry = ET.SubElement(channel, "item")
-        ET.SubElement(entry, "title").text = f"{item.get('title', 'Reporte')} · {item.get('generated_at', '')}"
+        stamp = parse_instant(item.get("generated_at"))
+        label = stamp.astimezone(ZoneInfo(timezone_name)).strftime("%d/%m/%Y") if stamp else ""
+        ET.SubElement(entry, "title").text = f"Corte del {label}" if item.get("kind") == "daily" else f"{item.get('title', 'Reporte')} · {label}"
         ET.SubElement(entry, "link").text = urljoin(base_url,item.get("html_url") or item.get("markdown_url") or "")
         ET.SubElement(entry, "guid", isPermaLink="false").text = item.get("report_id", "")
         ET.SubElement(entry, "description").text = f"{item.get('item_count', 0)} novedades · cobertura {item.get('coverage', 'no declarada')}"

@@ -681,3 +681,20 @@ body[data-default-view]:not([data-default-view="resumen"]) #optional-coverage{di
 [data-theme=dark] .ts-mobile-nav-toggle{background:#1A2938;color:#E6EEF7;border-color:#3B5066}
 
 .search-result-item{padding:3px 0}.search-result-item>p{margin:0}.search-reference-note{margin-bottom:6px}
+
+/* Editorial QA: readable metadata, intrinsic card height, compact mobile header. */
+.header-row [hidden]{display:none!important}
+.brand small{font-size:12px!important;line-height:1.3;white-space:normal}
+.weekly-list{align-items:start}
+.weekly-card{min-height:0!important;height:auto!important;overflow-wrap:anywhere}
+.weekly-card .weekly-meta{font-size:12px;line-height:1.4;white-space:normal;overflow:visible}
+.hero-actions .button,.hero-actions .quiet-button{white-space:normal!important;max-width:100%;height:auto;text-align:center}
+@media(max-width:650px){
+ .header-row{display:flex!important;flex-wrap:wrap;gap:8px;align-items:center}
+ .header-row .brand{flex:1 1 190px;min-width:0}
+ .header-row .brand small{font-size:12px!important}
+ .header-row .source-link{flex:1 1 100%;font-size:12px!important;white-space:normal;order:10}
+ .header-row .ts-search-button kbd{display:none}
+ .weekly-list{grid-template-columns:minmax(0,1fr)}
+ .hero-actions .button,.hero-actions .quiet-button{font-size:13px;line-height:1.35}
+}

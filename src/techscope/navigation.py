@@ -43,9 +43,9 @@ def home_order(text):
     def rank(m):
         s=m[0]
         if 'class="hero"' in s: return 0
-        if 'id="home-official-bulletin"' in s: return 1
+        if 'id="home-official-bulletin"' in s: return 4
         if 'id="home-public-voices"' in s: return 3
-        if 'id="destacados"' in s: return 2
+        if 'id="destacados"' in s: return 1
         if 'sector-entry' in s: return 2
         if 'id="radar-preview"' in s: return 3
         if 'id="pulso-sectorial"' in s: return 4
@@ -105,6 +105,14 @@ def normalize(site=SITE):
             title=f"{TITLES[route]} | TechScope Chile"
             text=re.sub(r'<title>.*?</title>',f'<title>{escape(title)}</title>',text,count=1,flags=re.S)
             text=re.sub(r'<meta property="og:title" content="[^"]*">',f'<meta property="og:title" content="{escape(title)}">',text,count=1)
+        text=text.replace("TRES OBSERVATORIOS", "ÁREAS DE SEGUIMIENTO").replace("Explorar biblioteca normativa →","Biblioteca normativa →")
+        if route in {"radar","datos","fuentes","reportes","boletin-oficial","voces","homologaciones","territorio"}:
+            descriptions={"radar":"Radar de documentos, decisiones y actividad legislativa del ecosistema digital chileno.","datos":"Estadísticas de inclusión, conectividad y economía digital de Chile, con datos regionales y comunales.","fuentes":"Catálogo de organismos y fuentes públicas, cobertura y metodología de TechScope Chile.","reportes":"Archivo de cortes diarios y reportes semanales de regulación digital chilena.","boletin-oficial":"Selección de actos oficiales indexados sobre regulación digital chilena y enlaces a su texto original.","voces":"Publicaciones y declaraciones del ecosistema digital, separadas de los actos oficiales.","homologaciones":"Normas técnicas, certificaciones y homologaciones en Chile.","territorio":"Fichas regionales y comunales de conectividad e inclusión digital de Chile."}
+            meta=f'<meta name="description" content="{escape(descriptions[route])}">'
+            if re.search(r'<meta name="description"[^>]*>',text): text=re.sub(r'<meta name="description"[^>]*>',lambda _:meta,text,count=1)
+            else: text=text.replace("</head>",meta+"</head>",1)
+        if route == "datos":
+            text=re.sub(r'<title>.*?</title>','<title>Inclusión y desconexión digital | TechScope Chile</title>',text,count=1,flags=re.S)
         if not re.search(r'<link rel="canonical"',text):
             text=text.replace("</head>",f'<link rel="canonical" href="{BASE}{route+"/" if route else ""}"></head>',1)
         elif route in VIEW_ROUTES:

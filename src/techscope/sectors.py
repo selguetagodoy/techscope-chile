@@ -3,6 +3,7 @@ from .storage import DATA,SITE,atomic_text,read_json
 from .editorial import normalized
 from .static_pages import e,slug,BASE,date_label
 from datetime import datetime,timezone
+from zoneinfo import ZoneInfo
 from xml.etree import ElementTree as ET
 
 SECTORS=[
@@ -106,8 +107,12 @@ def build_sectors(records,stats):
     deadlines=read_json(SITE/"data/deadlines.json",{}).get("items",[])
     def ical(s):return str(s or "").replace(chr(92),chr(92)*2).replace(";","\\;").replace(",","\\,").replace("\n","\\n").replace("\r","")
     lines=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//TechScope Chile//Plazos regulatorios//ES","CALSCALE:GREGORIAN"]
+    today = datetime.now(ZoneInfo("America/Santiago")).date().isoformat()
     for r in deadlines:
-        date=str(r.get("closing_date") or "").replace("-","")
+        raw_date = str(r.get("closing_date") or "")[:10]
+        if raw_date < today or str(r.get("status") or "").casefold() in {"cerrada", "cerrado", "vencida", "vencido", "cancelada", "cancelado"}:
+            continue
+        date=raw_date.replace("-","")
         if len(date)!=8:continue
         lines+=["BEGIN:VEVENT","UID:"+ical(r["id"])+"@techscope-chile","DTSTAMP:"+datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),"DTSTART;VALUE=DATE:"+date,"SUMMARY:"+ical(r["title"]+(" (fecha calculada)" if r.get("date_basis")=="calculated" else "")),"DESCRIPTION:"+ical(r.get("evidence")),"URL:"+ical(r.get("url")),"END:VEVENT"]
     atomic_text(SITE/"plazos.ics","\r\n".join(lines+["END:VCALENDAR",""]))
