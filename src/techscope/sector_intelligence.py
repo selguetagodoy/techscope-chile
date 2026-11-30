@@ -8,6 +8,10 @@ SECTOR_TERMS = ("data center","telecomunic","tecnolog","digital","inteligencia a
 BUSINESS_TERMS = ("adquisici","fusion","inversi","asociaci","alianza","concentracion","financiamiento","expansion","capital")
 def business_record(record):
     title=normalized(record.get("title") or "")
+    if record.get("record_type") not in {"noticia","norma","dictamen"}:
+        return False
+    if any(x in title for x in ("imitaciones digitales","proyecto de ley","oficio relativo","votacion general")):
+        return False
     return editorial_eligible(record) and any(x in title for x in SECTOR_TERMS) and (any(x in title for x in BUSINESS_TERMS) or (record.get("source_id")=="investchile-blog" and any(x in title for x in ("pone en marcha","inaugur","instal","lanzamiento"))))
 
 def paired_share(indicators, numerator_id, denominator_id, title):

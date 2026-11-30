@@ -15,8 +15,8 @@ def build_home(site, records, now, timezone_name):
     keys = []
     for row in (previous.get("keys") or [])[:5]:
         summary = str(row.get("summary") or "").strip()
-        if len(summary) > 220:
-            summary = summary[:217].rstrip() + "…"
+        from .editorial import editorial_excerpt
+        summary, _ = editorial_excerpt(summary, 220)
         keys.append({
             key: value for key, value in {
                 "id": row.get("id"),

@@ -62,18 +62,62 @@ def same_news_event(a,b):
     shared=len(wa&wb)
     return shared>=6 and shared/len(wa|wb)>=0.65 and shared/min(len(wa),len(wb))>=0.85
 
+def canonical_url(record):
+    from urllib.parse import urlsplit, parse_qsl, urlencode
+    u = urlsplit(record.get("url") or "")
+    query = urlencode(sorted((k,v) for k,v in parse_qsl(u.query)
+        if not k.lower().startswith("utm_") and k.lower() not in {"fbclid","gclid"}))
+    return (u.netloc.lower().removeprefix("www."), u.path.rstrip("/"), query)
+
+
+def overlaps(a, b):
+    if a.get("id") and a.get("id") == b.get("id"):
+        return True
+    ka, kb = canonical_url(a), canonical_url(b)
+    if ka[0] and ka[1] and ka == kb:
+        return True
+    ia, ib = weekly_identity(a), weekly_identity(b)
+    return (ia[0] == "law" and ia == ib) or same_news_event(a, b)
+
+
+def exclude_covered(records, covered):
+    return [r for r in records if not any(overlaps(r, x) for x in covered)]
+
+
+def editorial_excerpt(value, limit=360):
+    text = " ".join(str(value or "").split())
+    if len(text) <= limit:
+        return text, text.endswith(("...", "[.]", "[...]", "\u2026"))
+    prefix = text[:limit]
+    # Prefer a sentence boundary, but avoid discarding most of the excerpt.
+    boundaries = list(re.finditer(r"[.!?](?=\s|$)", prefix))
+    if boundaries and boundaries[-1].end() >= limit * 0.55:
+        return prefix[:boundaries[-1].end()], True
+    return prefix.rsplit(" ", 1)[0].rstrip(" ,;:") + "\u2026", True
+
+
 def ranked_editorial(records, now):
     """Deduplicate exact canonical article URLs and identified laws, preserving archive."""
     unique=unique_weekly(records)
     seen=set()
     out=[]
-    from urllib.parse import urlsplit
-    for r in sorted(unique,key=lambda r:(editorial_score(r,now),str(r.get("published_at") or "")),reverse=True):
-        u=urlsplit(r.get("url") or "")
-        from urllib.parse import parse_qsl,urlencode
-        query=urlencode(sorted((k,v) for k,v in parse_qsl(u.query) if not k.lower().startswith("utm_") and k.lower() not in {"fbclid","gclid"}))
-        key=(u.netloc.lower().removeprefix("www."),u.path.rstrip("/"),query)
-        if key in seen and key[1]:continue
+    # Collapse RSS/index copies of a single article; prefer the earliest known
+    # publication date, not the latest time an index happened to capture it.
+    by_url = {}
+    candidates = []
+    for r in unique:
+        key = canonical_url(r)
+        if r.get("record_type") == "noticia" and key[0] and key[1]:
+            old = by_url.get(key)
+            if old is None or (publication_time(r) is not None and
+                    (publication_time(old) is None or publication_time(r) < publication_time(old))):
+                by_url[key] = r
+        else:
+            candidates.append(r)
+    candidates.extend(by_url.values())
+    for r in sorted(candidates,key=lambda r:(editorial_score(r,now),str(r.get("published_at") or "")),reverse=True):
+        key=canonical_url(r)
+        if key in seen and key[0] and key[1]:continue
         seen.add(key)
         duplicate=next((existing for existing in out if same_news_event(existing,r)),None)
         if duplicate is not None:

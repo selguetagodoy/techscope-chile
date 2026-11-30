@@ -3,7 +3,7 @@ from datetime import timedelta, date
 from html import escape
 from pathlib import Path
 import re
-from .editorial import editorial_eligible, ranked_editorial, publication_time
+from .editorial import editorial_eligible, ranked_editorial, publication_time, editorial_excerpt, exclude_covered
 from .storage import atomic_text
 
 def e(v):
@@ -42,8 +42,7 @@ def card(r):
     from .static_pages import editorial_title
     title=display_title(editorial_title(r))
     summary=str(r.get("summary") or "").strip()
-    excerpt=summary[:360]
-    truncated=len(summary)>360 or summary.endswith(("…","...","[…]","[...]"))
+    excerpt,truncated=editorial_excerpt(summary)
     follow_label="Seguir en la fuente original" if truncated or not summary else "Fuente original"
     detail=(f'<p class="footnote">Extracto parcial.</p>' if truncated else "") if summary else '<p>Extracto no disponible.</p>'
     return f'<article class="ts-editorial-item"><p class="ts-meta">{e(kind)} · {e(date_label)} · {e(source)}</p><h3><a href="{link}" target="_blank" rel="noopener noreferrer">{e(title)}</a></h3>{("<p>"+e(excerpt)+"</p>") if summary else ""}{detail}<p class="ts-follow-source"><a href="{link}" target="_blank" rel="noopener noreferrer">{follow_label} ↗</a></p></article>'
@@ -96,26 +95,32 @@ def update_home(site,records,weekly,events,calendar,local):
     selected=[r for r in records if editorial_eligible(r) and (stamp:=publication_time(r)) and start<=stamp<=local and href(r.get("url"))]
     ranked=ranked_editorial(selected,local)
     recent=ranked_editorial([r for r in records if editorial_eligible(r) and (stamp:=publication_time(r)) and week_start<=stamp<=local and href(r.get("url"))],local)
-    chosen=ranked[:5] or recent[:5]
-    title="Cambios recientes" if ranked else "Actualidad de los últimos siete días"
-    period="Últimas 24 horas" if ranked else "Sin novedades confirmadas en las últimas 24 horas. Selección de los siete días anteriores, con sus fechas originales."
-    daily="".join(card(r) for r in chosen) or '<p class="empty-state">Sin registros elegibles en los últimos siete días. Consulta el histórico.</p>'
-    seen={r.get("id") for r in chosen}
-    media_selected=media_rows(records,local,seen)
-    media_ids={r.get("id") for r in media_selected}
-    weekly_cards="".join(card(r) for r in [x for x in recent if x.get("id") not in seen|media_ids][:6])
     bulletin={}
     for r in records:
         if r.get("source_id")=="diario-oficial" or "diariooficial.interior.gob.cl" in str(r.get("url") or "").casefold():
             stamp=publication_time(r)
             if stamp and week_start<=stamp<=local and href(r.get("url")):
                 bulletin[str(r.get("id") or r.get("url"))]=r
-    bulletin_rows=sorted(bulletin.values(),key=lambda r:publication_time(r),reverse=True)
-    official="".join(card(r) for r in bulletin_rows[:4]) or '<p class="empty-state">Sin documentos identificados en este corte de siete días.</p>'
+    bulletin_rows=ranked_editorial(list(bulletin.values()),local)
+    official_rows=bulletin_rows[:4]
+    # Resolve identity across the complete seven-day window before the 24h split.
+    ranked=[r for r in recent if publication_time(r)>=start]
+    ranked=exclude_covered(ranked,official_rows)
+    remaining=exclude_covered(recent,official_rows)
+    chosen=ranked[:5] or remaining[:5]
+    title="Cambios recientes" if ranked else "Actualidad de los \u00faltimos siete d\u00edas"
+    period="\u00daltimas 24 horas" if ranked else "Selecci\u00f3n de los siete d\u00edas anteriores, con sus fechas originales; las normas del Diario Oficial se muestran por separado."
+    daily="".join(card(r) for r in chosen) or '<p class="empty-state">Consulta el Bolet\u00edn Oficial y el hist\u00f3rico.</p>'
+    covered=official_rows+chosen
+    media_selected=media_rows(exclude_covered(records,covered),local)
+    covered+=media_selected
+    official="".join(card(r) for r in official_rows) or '<p class="empty-state">Sin documentos identificados en este corte de siete días.</p>'
     coverage=f"Diario Oficial: cobertura parcial; {len(bulletin)} documentos identificados en los últimos siete días."
     media="".join(card(r) for r in media_selected) or '<p class="empty-state">Sin nuevas noticias atribuidas a medios en este corte.</p>'
     communication_ids={"minciencia-news","subtel-rss","anci-news","cplt-noticias","cmf-comunicados","contraloria-noticias","sernac-noticias","cne-prensa","segegob-noticias","economia-noticias","hacienda-noticias","gobierno-noticias","segpres-noticias"}
-    communications=[r for r in recent if r.get("source_id") in communication_ids and r.get("id") not in seen and r.get("record_type")=="noticia"][:4]
+    communications=exclude_covered([r for r in recent if r.get("source_id") in communication_ids and r.get("record_type")=="noticia"],covered)[:4]
+    covered+=communications
+    weekly_cards="".join(card(r) for r in exclude_covered(recent,covered)[:6])
     statements="".join(card(r) for r in communications) or '<p class="empty-state">Consulta los comunicados y declaraciones ya indexados en Voces del ecosistema.</p>'
     updated=f"{today:%d/%m/%Y}, {local:%H:%M} h de Chile"
     explore="<nav class=\"premium-explore\" aria-label=\"Explorar TechScope\"><h2>Explorar observatorios</h2><div class=\"premium-explore-grid\"><a href=\"radar/\" class=\"premium-explore-item\" style=\"--item-accent:#087F80\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"m12 12 7-7\"/></svg></span><span><strong>Radar regulatorio</strong><small>Normas y proyectos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"calendario/\" class=\"premium-explore-item\" style=\"--item-accent:#A07B43\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4m10-4v4M3 10h18\"/></svg></span><span><strong>Agenda</strong><small>Sesiones y plazos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"ciberseguridad/\" class=\"premium-explore-item\" style=\"--item-accent:#315CA8\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z\"/><path d=\"m9 12 2 2 4-4\"/></svg></span><span><strong>Ciberseguridad</strong><small>Seguridad digital</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"ia-datos/\" class=\"premium-explore-item\" style=\"--item-accent:#7956AC\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3\"/></svg></span><span><strong>IA y datos</strong><small>Gobernanza y privacidad</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"economia-digital/\" class=\"premium-explore-item\" style=\"--item-accent:#278267\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 16l4-5 4 3 6-8\"/></svg></span><span><strong>Economía digital</strong><small>Mercados y plataformas</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"telecomunicaciones/\" class=\"premium-explore-item\" style=\"--item-accent:#087F80\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 8v13m-5 0h10M8 14a6 6 0 0 1 0-8m8 0a6 6 0 0 1 0 8\"/><circle cx=\"12\" cy=\"10\" r=\"2\"/></svg></span><span><strong>Telecomunicaciones</strong><small>Conectividad y espectro</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"inteligencia-empresarial/\" class=\"premium-explore-item\" style=\"--item-accent:#A07B43\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M8 7V3h8v4M3 12h18\"/></svg></span><span><strong>Inteligencia empresarial</strong><small>Capital y movimientos corporativos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"data-centers/\" class=\"premium-explore-item\" style=\"--item-accent:#416480\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"8\" rx=\"2\"/><rect x=\"3\" y=\"13\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M7 7h.01M7 17h.01M11 7h6m-6 10h6\"/></svg></span><span><strong>Data Centers</strong><small>Infraestructura digital</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"datos/\" class=\"premium-explore-item\" style=\"--item-accent:#407F79\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15\"/></svg></span><span><strong>Datos y atlas</strong><small>Estadísticas y territorio</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a></div></nav>"

@@ -32,3 +32,18 @@ class EditorialIntegration(unittest.TestCase):
         self.assertIn("Inteligencia artificial",output)
         self.assertIn("prmBOLETIN=17795-19",output)
         self.assertEqual(len(agenda_rows([row,{**row,"commission":"Economia"}],[],date(2026,11,30),date(2026,12,6),date(2026,11,29))),2)
+
+    def test_canonical_cross_section(self):
+        from techscope.editorial import overlaps, exclude_covered, editorial_excerpt
+        a=self.record()
+        b={**a,"id":"other","url":a["url"].replace("https:","http:")+"?utm_source=rss","published_at":"2026-11-27T12:00:00Z"}
+        self.assertTrue(overlaps(a,b))
+        self.assertEqual(exclude_covered([b],[a]),[])
+        result=ranked_editorial([a,b],datetime(2026,11,30,15,tzinfo=timezone.utc))
+        self.assertEqual(len(result),1)
+        self.assertEqual(result[0]["published_at"],b["published_at"])
+        excerpt,partial=editorial_excerpt("Primera frase completa. "+"palabra "*60,80)
+        self.assertTrue(partial)
+        self.assertLessEqual(len(excerpt),81)
+        self.assertTrue(excerpt.endswith(("\u2026",".")))
+        self.assertEqual(editorial_excerpt("Frase completa."),("Frase completa.",False))

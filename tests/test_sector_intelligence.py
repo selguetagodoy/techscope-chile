@@ -20,3 +20,8 @@ class SectorIntelligenceTests(unittest.TestCase):
     def test_empty_stats(self):
         self.assertEqual(sector_indicators({})["fixed"],{})
         self.assertEqual(sector_indicators({})["fiveg_share"]["observations"],[])
+
+    def test_business_excludes_legislative_documents(self):
+        row={"title":"Proyecto de ley sobre inversiones tecnologicas","editorial_status":"source_validated","record_type":"proyecto"}
+        self.assertFalse(business_record(row))
+        self.assertTrue(business_record({**row,"record_type":"noticia","title":"Empresa anuncia inversion en data center"}))
