@@ -199,7 +199,7 @@ def partition(records, approvals):
         if reason or not approved and not validated and not media:
             pending.append({"id":r.get("id"),"title":r.get("title"),"url":r.get("url"),"content_hash":r.get("content_hash"),"reason":reason or "editorial_review_required"})
         if not reason:
-            indexed.append({**r,"editorial_status":"reviewed" if approved else ("source_validated" if validated else ("attributed_media" if media else "pending_review"))})
+            indexed.append({**r,"editorial_status":"attributed_media" if approved and r.get("source_id","").startswith("press-") else ("reviewed" if approved else ("source_validated" if validated else ("attributed_media" if media else "pending_review")))})
     assert all(not rejection(r) for r in indexed)
     return indexed,pending
 
