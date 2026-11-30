@@ -670,9 +670,9 @@
   function populateRegions() {
     const select=$('territory-region'), purchase=$('purchase-region');
     const regions=(statistics.territories?.regions||[]).slice().sort((a,b)=>String(a.region).localeCompare(String(b.region),'es'));
-    for(const r of regions){const code=String(r.region_code||r.territory_code).padStart(2,'0');for(const target of [select,purchase]){const opt=document.createElement('option');opt.value=code;opt.textContent=r.region;target.appendChild(opt);}}
+    for(const r of regions){const code=String(r.region_code||r.territory_code).padStart(2,'0');for(const target of [select,purchase]){if(!target)continue;const opt=document.createElement('option');opt.value=code;opt.textContent=r.region;target.appendChild(opt);}}
     const statusSelect=$('purchase-status');
-    for(const value of [...new Set(purchases.map(x=>x.status).filter(Boolean))].sort()){const opt=document.createElement('option');opt.value=value;opt.textContent=value;statusSelect.appendChild(opt);}
+    if(statusSelect)for(const value of [...new Set(purchases.map(x=>x.status).filter(Boolean))].sort()){const opt=document.createElement('option');opt.value=value;opt.textContent=value;statusSelect.appendChild(opt);}
   }
   function renderPurchases() {
     const meta=$('purchases-meta');if(!meta)return;
