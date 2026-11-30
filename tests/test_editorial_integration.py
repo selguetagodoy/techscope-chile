@@ -55,3 +55,12 @@ class EditorialIntegration(unittest.TestCase):
         self.assertFalse(automatic_documentary({**a,"url":"https://example.com/alertas/acf26-1/"}))
         b={**a,"source_id":"investchile-blog","record_type":"noticia","title":"Amazon Web Services pone en marcha sus data center en Chile","url":"https://blog.investchile.gob.cl/aws"}
         self.assertTrue(automatic_documentary(b))
+
+    def test_weekly_highlights_diverse_and_deduplicated(self):
+        from techscope.editorial_home import weekly_highlights
+        def row(t,typ="noticia"):
+            return {"title":t,"record_type":typ,"source_id":"test"}
+        rows=[row("FNE acusa a Apple por abuso de posicion dominante"),row("FNE presenta requerimiento contra Apple por posicion dominante"),row("Proyecto de data center"),row("Ley de datos personales"),row("Cumbre IA regional"),row("Alerta de vulnerabilidad","alerta"),row("Malware","alerta")]
+        out=weekly_highlights(rows,10)
+        self.assertEqual(len(out),5)
+        self.assertEqual(sum(r["record_type"]=="alerta" for r in out),1)
