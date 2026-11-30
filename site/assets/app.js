@@ -87,8 +87,13 @@
   }
   function updateURL() {
     const p = new URLSearchParams(location.search);
-    const values = {q:$('search').value.trim(),category:$('category').value,industry:$('industry').value,org:$('record-org')?.value,from:$('date-from').value,to:$('date-to').value,type:$('record-type').value};
-    for (const [key,value] of Object.entries(values)) value ? p.set(key,value) : p.delete(key);
+    const fields = {q:'search',category:'category',industry:'industry',org:'record-org',from:'date-from',to:'date-to',type:'record-type'};
+    for (const [key,id] of Object.entries(fields)) {
+      const field = $(id);
+      if (!field) continue;
+      const value = String(field.value || '').trim();
+      value ? p.set(key,value) : p.delete(key);
+    }
     history.replaceState(null,'',`${location.pathname}${p.size ? `?${p}` : ''}${location.hash}`);
   }
   const chileDateTime=v=>v?new Intl.DateTimeFormat('es-CL',{timeZone:'America/Santiago',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(v)):'—';
