@@ -1,11 +1,73 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130190218.html",
+      "title": "Bolsa Nacional de Empleo 2.0: Ministerio de Trabajo actualiza canal de búsqueda laboral",
+      "summary": "La nueva versión incorpora inteligencia artificial y herramientas digitales al sitio web para facilitar la búsqueda de empleo.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T22:50:51Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/economia-y-politica/laboral-personas/ministerio-del-trabajo-lanza-actualizacion-de-bolsa-nacional-de-empleo",
+      "detail_url": "registro/9b61b71e734eaef0cba0de52/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130145141.html",
+      "title": "CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar",
+      "summary": "El ejecutivo paraguayo se presentará ante las autoridades este miércoles, junto a los subsecretarios de Economía y Telecomunicaciones. Mientras tanto, la empresa ejecuta su \"playbo",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T22:16:10Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "http://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
+      "detail_url": "registro/83f038d3d576af30fa671b0a/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130140714.html",
+      "title": "Accionistas de Entel aprueban la venta de su filial peruana a Millicom por US$ 1.714 millones",
+      "summary": "La junta respaldó la operación con el 85,76% de las acciones emitidas y aprobó un dividendo de $ 2.100 por acción. Ahora, la telco espera recibir en los próximos días el primer pag",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-11-30T22:13:25Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por",
+      "detail_url": "registro/20d506d119b1422582c7f3e4/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=278886",
+      "title": "Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048",
+      "summary": "Lee la nota original en el siguiente link: Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048 Alemania revisa el rumor de que un laboratorio de IA rompió el cifrado RSA-2048, que protege bancos, sitios web y VPN, pero no hay pruebas. Lee la nota original en el siguie",
+      "organization": "Pisapapeles",
+      "published_at": "2026-11-30T22:05:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://pisapapeles.net/cifrado-rsa-2048-alemania-examina-supuesta-ruptura/",
+      "detail_url": "registro/aa1537146a2c60326e3b2c7b/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130173530.html",
       "title": "Plan de retiro de cables supera 50% de avance en Puerto Montt y acumula ocho toneladas en Los Lagos",
       "summary": "El despliegue coordinado entre autoridades sectoriales, municipios y empresas de telecomunicaciones ya suma 248 puntos intervenidos en la capital regional y proyecta extender sus f",
       "organization": "Diario Financiero Online",
-      "published_at": "2026-11-30T21:13:04Z",
+      "published_at": "2026-11-30T22:01:37Z",
       "document_date": null,
       "source_id": "press-general-df",
       "record_type": "noticia",
@@ -15,6 +77,37 @@
       ],
       "url": "http://www.df.cl/regiones/los-lagos/empresas/plan-de-retiro-de-cables-supera-el-50-de-avance-en-puerto-montt-y-acumula",
       "detail_url": "registro/15e10e67714a3d6ec091a6f1/"
+    },
+    {
+      "id": "press-special-dpl:https://dplnews.com/?p=338900",
+      "title": "Chile | Cobertura satelital directa al celular de Entel consolida conectividad marítima y suma más de 3 mil usuarios en Rapa Nui",
+      "summary": "Información corporativa Entel Entre senderos y caminos no pavimentados, accesibles únicamente a pie o a caballo, visitantes recorren cada semana la costa norte de Rapa Nui, un sector históricamente sin cobertura móvil tradicional, para cono",
+      "organization": "DPL News",
+      "published_at": "2026-11-30T21:37:17Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "conectividad",
+        "satelital"
+      ],
+      "url": "https://dplnews.com/chile-cobertura-satelital-directa-al-celular-de-entel-consolida-conectividad-maritima-y-suma-mas-de-3-mil-usuarios-en-rapa-nui/",
+      "detail_url": "registro/4fc64000debdfd190eaead91/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106723",
+      "title": "Requerimiento FNE en contra de Apple Inc",
+      "summary": "",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-11-30T21:21:12Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.fne.gob.cl/requerimiento-fne-en-contra-de-apple-inc/",
+      "detail_url": "registro/040649631594ac816c570e5e/"
     },
     {
       "id": "press-general-exante:https://www.ex-ante.cl/?p=392055",
@@ -33,22 +126,6 @@
       "detail_url": "registro/4e45b711e285c08d157874a8/"
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130145141.html",
-      "title": "CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar",
-      "summary": "El ejecutivo paraguayo se presentará ante las autoridades este miércoles, junto a los subsecretarios de Economía y Telecomunicaciones. Mientras tanto, la empresa ejecuta su \"playbo",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-11-30T18:18:59Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "telecom"
-      ],
-      "url": "http://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
-      "detail_url": "registro/83f038d3d576af30fa671b0a/"
-    },
-    {
       "id": "press-general-df-index:https://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
       "title": "CEO de Millicom se reunirá con el Presidente Kast a nueve meses de comprar Movistar",
       "summary": "El ejecutivo paraguayo se presentará ante las autoridades este miércoles, junto a los subsecretarios de Economía y Telecomunicaciones. Mientras tanto, la empresa ejecuta su \"playbo",
@@ -63,20 +140,6 @@
       ],
       "url": "https://www.df.cl/empresas/industria/ceo-de-millicom-se-reunira-con-el-presidente-kast-a-nueve-meses-de-comprar",
       "detail_url": "registro/d5a491655b645a7019ea3d30/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130140714.html",
-      "title": "Accionistas de Entel aprueban la venta de su filial peruana a Millicom por US$ 1.714 millones",
-      "summary": "La junta respaldó la operación con el 94,96% de las acciones emitidas y aprobó un dividendo de $ 2.100 por acción. Ahora, la telco espera recibir en los próximos días el primer pag",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-11-30T17:28:18Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [],
-      "url": "http://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por",
-      "detail_url": "registro/20d506d119b1422582c7f3e4/"
     },
     {
       "id": "senado-agenda:e7918f420c2cdd0b2cb6991b",
@@ -112,7 +175,7 @@
     {
       "id": "press-general-df-index:https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por",
       "title": "Accionistas de Entel aprueban la venta de su filial peruana a Millicom por US$ 1.714 millones",
-      "summary": "La junta respaldó la operación con el 94,96% de las acciones emitidas y aprobó un dividendo de $ 2.100 por acción. Ahora, la telco espera recibir en los próximos días el primer pag",
+      "summary": "La junta respaldó la operación con el 85,76% de las acciones emitidas y aprobó un dividendo de $ 2.100 por acción. Ahora, la telco espera recibir en los próximos días el primer pag",
       "organization": "Diario Financiero",
       "published_at": "2026-11-30T17:07:14Z",
       "document_date": null,
@@ -189,7 +252,7 @@
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
-      "title": "ChatGPT, inteligencia artificial de OpenAI, cofirma fallas en sus conversaciones",
+      "title": "ChatGPT, inteligencia artificial de OpenAI, confirma fallas en sus conversaciones",
       "summary": "",
       "organization": "BioBioChile",
       "published_at": "2026-11-30T12:00:00Z",

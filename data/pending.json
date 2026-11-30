@@ -1,9 +1,23 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130190218.html",
+    "title": "Bolsa Nacional de Empleo 2.0: Ministerio de Trabajo actualiza canal de búsqueda laboral",
+    "url": "http://www.df.cl/economia-y-politica/laboral-personas/ministerio-del-trabajo-lanza-actualizacion-de-bolsa-nacional-de-empleo",
+    "content_hash": "c70fffe98ec26ed3358151eafad16c391886dcbc65645d43c510236c0cb53f54",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278886",
+    "title": "Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048",
+    "url": "https://pisapapeles.net/cifrado-rsa-2048-alemania-examina-supuesta-ruptura/",
+    "content_hash": "f2b7f7fce3f4bd0143e4178378dd98dd0dc2007ee1e9459e3af2db531ffb8ca9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130173530.html",
     "title": "Plan de retiro de cables supera 50% de avance en Puerto Montt y acumula ocho toneladas en Los Lagos",
     "url": "http://www.df.cl/regiones/los-lagos/empresas/plan-de-retiro-de-cables-supera-el-50-de-avance-en-puerto-montt-y-acumula",
-    "content_hash": "0fd8d46c295c6d6cda769da14f04323e45957677d0f2ce7ab9589743f419573e",
+    "content_hash": "d2ad486ecbc3f2d442e4fe7ab1df5ba0e68ee588095762cef6d2b92c9723d33e",
     "reason": "editorial_review_required"
   },
   {
@@ -71,16 +85,16 @@
   },
   {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
-    "title": "ChatGPT, inteligencia artificial de OpenAI, cofirma fallas en sus conversaciones",
+    "title": "ChatGPT, inteligencia artificial de OpenAI, confirma fallas en sus conversaciones",
     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/usuarios-repartan-caida-de-chatgpt-la-inteligencia-artificial-de-openai.shtml",
-    "content_hash": "7f21a46f2be00dd14e3808cdecd9dfd30c34a485a8fed327ce8fa2c6a5ee654b",
+    "content_hash": "14012ffc87f295b1c5a74d3bdb46dcbae5d72eeb47d186867bb15ea9dd0c7756",
     "reason": "editorial_review_required"
   },
   {
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "816c6f28d5d08cfc3929cec20fdb39bd2d83123dc8f347a9be8f95cbc926da1a",
+    "content_hash": "074da18bae49f53210fa900ef95cd6b1c87a9a728e7b2cf3f63fbe3d11743184",
     "reason": "editorial_review_required"
   },
   {
@@ -2607,7 +2621,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "52a08b47d63c1f948bf51b8ebf9f4bb01beb424c795c8b2dcf24a0e84310167e",
+    "content_hash": "9367c884206d52bfe57b4731e6cbbc7ae5553a4528fd48982f71b2c8657777cb",
     "reason": "editorial_review_required"
   },
   {
@@ -3174,7 +3188,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "ce9199cf0dd975e25bdebbd7d510b8f99ef7378c2d0265d2bc722b75ca74672e",
+    "content_hash": "eae91e5a8ac6983a4a981141e02790d6372b41139475bd8c912d757b5e310d34",
     "reason": "editorial_review_required"
   },
   {

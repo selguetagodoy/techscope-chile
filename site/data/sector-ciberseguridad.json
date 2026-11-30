@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 285,
+  "count": 286,
   "items": [
+    {
+      "slug": "aa1537146a2c60326e3b2c7b",
+      "title": "Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048",
+      "official_title": "Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048",
+      "type": "noticia",
+      "date": "2026-11-30",
+      "date_label": "Publicado: 30 nov 2026, 19:05 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048 Alemania revisa el rumor de que un laboratorio de IA rompió el cifrado RSA-2048, que protege bancos, sitios web y VPN, pero no hay pruebas. Lee la nota original en el siguie",
+      "url": "https://pisapapeles.net/cifrado-rsa-2048-alemania-examina-supuesta-ruptura/"
+    },
     {
       "slug": "eeb5cdb87255905e85b23f44",
       "title": "Ciberseguridad: qué son los ataques a la cadena de suministro y qué pueden hacer las empresas para evitarlos",
