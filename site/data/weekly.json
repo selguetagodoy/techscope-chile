@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T02:57:15Z",
-  "period_start": "2026-11-23T02:57:15Z",
-  "period_end": "2026-11-30T02:57:15Z",
+  "generated_at": "2026-11-30T02:58:42Z",
+  "period_start": "2026-11-23T02:58:42Z",
+  "period_end": "2026-11-30T02:58:42Z",
   "coverage": "parcial · 5 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "BCN · Datos abiertos y LeyChile",
@@ -10,7 +10,7 @@
     "Ministerio de Hacienda",
     "Gobierno de Chile - noticias oficiales"
   ],
-  "item_count": 18,
+  "item_count": 19,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -28,6 +28,20 @@
       "editorial_score": 92.75
     },
     {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
+      "title": "FNE acusa a Apple por abuso de posición dominante y pide al TDLC multa de US$ 80 millones",
+      "summary": "La Fiscalía Nacional Económica (FNE) presentó ante el Tribunal de Defensa de la Libre Competencia (TDLC) un requerimiento por abuso de posición dominante en contra de Apple Inc., acusándola de imponer restricciones a la libre competencia en el sistema operativo iOS en los mercados de distribución de aplicaciones y de distribución de bienes digitales de […]",
+      "url": "https://www.fne.gob.cl/fne-acusa-a-apple-por-abuso-de-posicion-dominante-y-pide-al-tdlc-multa-de-us-80-millones/",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-11-26T22:25:48Z",
+      "last_change_at": "2026-11-29T00:10:23Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "source_id": "fne-rss",
+      "regulatory_item": null,
+      "editorial_score": 91.62
+    },
+    {
       "id": "diario-oficial:CVE-2909658",
       "title": "Extracto de Notificación Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución Nº 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
       "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
@@ -42,18 +56,18 @@
       "editorial_score": 86.75
     },
     {
-      "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
-      "title": "FNE acusa a Apple por abuso de posición dominante y pide al TDLC multa de US$ 80 millones",
-      "summary": "La Fiscalía Nacional Económica (FNE) presentó ante el Tribunal de Defensa de la Libre Competencia (TDLC) un requerimiento por abuso de posición dominante en contra de Apple Inc., acusándola de imponer restricciones a la libre competencia en el sistema operativo iOS en los mercados de distribución de aplicaciones y de distribución de bienes digitales de […]",
-      "url": "https://www.fne.gob.cl/fne-acusa-a-apple-por-abuso-de-posicion-dominante-y-pide-al-tdlc-multa-de-us-80-millones/",
-      "organization": "Fiscalía Nacional Económica",
-      "published_at": "2026-11-26T22:25:48Z",
-      "last_change_at": "2026-11-29T00:10:23Z",
-      "editorial_status": "source_validated",
+      "id": "press-general-cnn:https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
+      "title": "FNE presenta requerimiento contra Apple por abuso de posición dominante y pide multa de más de US$ 80 millones",
+      "summary": "Es la segunda multa individual más alta que la Fiscalía Nacional Económica ha solicitado ante el TDLC por abuso de posición dominante.",
+      "url": "https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
+      "organization": "CNN Chile",
+      "published_at": "2026-11-27T01:29:13Z",
+      "last_change_at": "2026-11-30T02:58:40Z",
+      "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "source_id": "fne-rss",
+      "source_id": "press-general-cnn",
       "regulatory_item": null,
-      "editorial_score": 81.62
+      "editorial_score": 85.88
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/11/27/como-el-proyecto-de-1-millon-de-satelites-de-spacex-amenaza-el-cielo-del-desierto-de-atacama-en-chile.shtml",
@@ -110,20 +124,6 @@
       "source_id": "fne-rss",
       "regulatory_item": null,
       "editorial_score": 73.53
-    },
-    {
-      "id": "economia-noticias:https://www.economia.gob.cl/?p=92844",
-      "title": "SERNAC RECUERDA DERECHOS ANTE NUEVO EVENTO DIGITAL DE OFERTAS “BLACK FRIDAY 2026”",
-      "summary": "En el marco de una nueva edición del evento digital de ofertas Black Friday, que se desarrolla desde este viernes 27 hasta el lunes 30 de noviembre, el Servicio Nacional […] La entrada SERNAC RECUERDA DERECHOS ANTE NUEVO EVENTO DIGITAL DE O",
-      "url": "https://www.economia.gob.cl/2026/11/27/sernac-recuerda-derechos-ante-nuevo-evento-digital-de-ofertas-black-friday-2026.htm",
-      "organization": "Ministerio de Economia",
-      "published_at": "2026-11-27T13:11:17Z",
-      "last_change_at": "2026-11-30T02:03:24Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "source_id": "economia-noticias",
-      "regulatory_item": null,
-      "editorial_score": 70.85
     }
   ]
 }

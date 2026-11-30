@@ -6058,6 +6058,28 @@
     "detail_url": "registro/d8073885b743ff66cc3ea58b/"
   },
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278705",
+    "source_id": "pisapapeles-rss",
+    "external_id": "https://pisapapeles.net/?p=278705",
+    "record_type": "noticia",
+    "title": "EE.UU. planea nuevos aranceles a China y 13 socios comerciales, con impacto para Apple",
+    "summary": "Lee la nota original en el siguiente link: EE.UU. planea nuevos aranceles a China y 13 socios comerciales, con impacto para Apple La administración de Donald Trump propone aranceles bajo la Sección 301 para 14 socios comerciales. China enfrentaría hasta 20% adicional, lo que afectaría a los productos de Apple fabricados allí. Lee la nota original en el siguiente link: EE.UU. planea nuevos aranceles a China y 13 socios comerciales, con impacto para Apple Pisapapeles",
+    "published_at": "2026-11-27T21:00:00Z",
+    "organization": "Pisapapeles",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://pisapapeles.net/ee-uu-planea-nuevos-aranceles-a-china-y-13-socios-comerciales-con-impacto-para-apple/",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-11-29T00:10:23Z",
+    "last_seen_at": "2026-11-29T03:50:28Z",
+    "updated_at": "2026-11-29T00:10:23Z",
+    "last_change_at": "2026-11-29T00:10:23Z",
+    "content_hash": "5161f823ddba1a776497a5a64b9b61111e3cfea7eed7a2296fc9f67addd63b67",
+    "editorial_status": "pending_review",
+    "detail_url": "registro/37c5f51be65b7473c6899b3a/"
+  },
+  {
     "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
     "source_id": "press-general-df-index",
     "external_id": "https://www.df.cl/empresas/entre-codigos/arteaga-gorziglia-nombra-a-nueva-directora-de-derecho-corporativo-y",
@@ -6386,6 +6408,30 @@
     "content_hash": "5e107e46bb04f4abadfcd9b0dce4ca2018e132963147d471e0a42c9bc1a84287",
     "editorial_status": "pending_review",
     "detail_url": "registro/d42ae0408503c6294d3801ea/"
+  },
+  {
+    "id": "press-general-cnn:https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
+    "source_id": "press-general-cnn",
+    "external_id": "https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
+    "record_type": "noticia",
+    "title": "FNE presenta requerimiento contra Apple por abuso de posición dominante y pide multa de más de US$ 80 millones",
+    "summary": "Es la segunda multa individual más alta que la Fiscalía Nacional Económica ha solicitado ante el TDLC por abuso de posición dominante.",
+    "published_at": "2026-11-27T01:29:13Z",
+    "organization": "CNN Chile",
+    "category_ids": [],
+    "tags": [],
+    "url": "https://www.cnnchile.com/negocios/fne-presenta-requerimiento-contra-apple-por-abuso-de-posicion-dominante-y-pide-multa-de-mas-de-us-80-millones/",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.cnnchile.com/negocios/",
+    "first_seen_at": "2026-11-30T02:58:40Z",
+    "updated_at": "2026-11-30T02:58:40Z",
+    "last_change_at": "2026-11-30T02:58:40Z",
+    "last_seen_at": "2026-11-30T02:58:40Z",
+    "content_hash": "3a66115df17f94a44d2dcaeba7447051957b473b7189b957dcd0e597f8556f8b",
+    "editorial_status": "attributed_media",
+    "detail_url": "registro/4b24f4f47ad0e4621c9bc25c/"
   },
   {
     "id": "press-general-df-index:https://www.df.cl/empresas/entre-codigos/cepd-abogados-formaliza-equipo-especializado-en-data-centers",
@@ -7569,6 +7615,35 @@
     "content_hash": "8fbe3becacd437f99b6cc317aba5a089bfa7011019a198c33f16139349371a55",
     "editorial_status": "pending_review",
     "detail_url": "registro/143b7c5cf3a9ce09efac01ec/"
+  },
+  {
+    "id": "segpres-noticias:https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile",
+    "source_id": "segpres-noticias",
+    "external_id": "https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile",
+    "record_type": "noticia",
+    "title": "¡A ley proyecto que fortalece la protección de datos personales en Chile!",
+    "summary": "",
+    "published_at": "2026-11-17T12:00:00Z",
+    "organization": "Ministerio Secretaria General de la Presidencia",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "datos personales",
+      "protección de datos"
+    ],
+    "url": "https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile",
+    "status": null,
+    "source_state": "ok",
+    "date_basis": "Metadato de publicacion declarado por el medio",
+    "retrieved_from": "https://www.minsegpres.gob.cl/noticias",
+    "first_seen_at": "2026-11-30T02:58:25Z",
+    "updated_at": "2026-11-30T02:58:25Z",
+    "last_change_at": "2026-11-30T02:58:25Z",
+    "last_seen_at": "2026-11-30T02:58:25Z",
+    "content_hash": "8cd82ccdb76bdf2a17e0171fa7aa7c624d0abe9795fb1f83b10a9c0f45eaed47",
+    "editorial_status": "source_validated",
+    "detail_url": "registro/4b1bc5fe668ed8af08061381/"
   },
   {
     "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/",
