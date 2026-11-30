@@ -9,3 +9,8 @@ class SenateDocumentsTest(unittest.TestCase):
         self.assertEqual(len(rows),3)
         self.assertEqual(sum(x["record_type"]=="indicacion" for x in rows),2)
         self.assertTrue(all(automatic_documentary(x) for x in rows))
+
+    def test_exclude_unrelated_road_bill(self):
+        from techscope.editorial import is_relevant
+        self.assertFalse(is_relevant({"source_id":"senado-documentos","title":"Indicaciones: sanciona la conduccion temeraria de vehiculos"}))
+        self.assertTrue(is_relevant({"source_id":"senado-documentos","title":"Indicaciones: regula plataformas de apuestas en linea"}))

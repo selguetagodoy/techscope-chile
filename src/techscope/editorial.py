@@ -89,6 +89,10 @@ def is_relevant(record):
         media_terms = MEDIA_TERMS
         subject = normalized(f"{record.get('title','')} {record.get('summary','')}")
         return any(normalized(term) in subject for term in media_terms)
+    if source in {"camara-votaciones","senado-documentos"}:
+        # A digital committee can hear unrelated projects. Validate subject, not committee name.
+        subject=title.replace("ministerio de transportes y telecomunicaciones","")
+        return any(t in subject for t in POSITIVE) or "apuestas en linea" in subject
     if source in DOMAIN_SOURCES:return True
     if source=="camara-agenda" and record.get("record_type")=="evento" and record.get("commission_id"):return True
     if source in {"camara-open-data","senado-tramitacion","fne-rss","diario-oficial","bcn-leychile","camara-agenda"}:
