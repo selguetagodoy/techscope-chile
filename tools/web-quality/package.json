@@ -1,0 +1,10 @@
+﻿{
+  "name": "techscope-web-quality",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@axe-core/playwright": "4.14.1",
+    "@lhci/cli": "0.16.1"
+  }
+}
