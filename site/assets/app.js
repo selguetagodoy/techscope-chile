@@ -412,9 +412,65 @@
     renderRegions();
     $('download-regions').onclick=()=>{const fields=['region','servicio','hogares_si','hogares_total','porcentaje'];const rows=[fields];for(const r of statistics.territories?.regions||[])for(const k of ['fixed','mobile','satellite']){const x=r.services?.[k]||{};rows.push([r.region,k,x.yes,x.total,x.percent]);}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',rows.map(r=>r.map(csvCell).join(',')).join('\n')],{type:'text/csv;charset=utf-8'}));a.download='censo-2024-regiones.csv';a.click();URL.revokeObjectURL(a.href);};
   }
+  let seriesRangeId='',seriesSelection=[],seriesExportSVG=null;
+  function seriesControls(item,all){
+    let controls=$('series-controls');
+    if(!controls){
+      controls=document.createElement('div');controls.id='series-controls';controls.className='sector-filter';
+      controls.innerHTML='<label>Desde<select id="series-from"></select></label><label>Hasta<select id="series-to"></select></label><button type="button" class="quiet-button" id="series-reset">Restablecer período</button><button type="button" class="quiet-button" id="series-svg">Descargar SVG</button><button type="button" class="quiet-button" id="series-png">Descargar PNG</button>';
+      $('statistics-chart').closest('.chart-frame').before(controls);
+      const redraw=()=>drawChart($('indicator-select').value);
+      $('series-from').onchange=()=>{if($('series-from').value>$('series-to').value)$('series-to').value=$('series-from').value;redraw();};
+      $('series-to').onchange=()=>{if($('series-to').value<$('series-from').value)$('series-from').value=$('series-to').value;redraw();};
+      $('series-reset').onclick=()=>{seriesRangeId='';redraw();};
+      $('series-svg').onclick=()=>saveSeriesImage(false);
+      $('series-png').onclick=()=>saveSeriesImage(true);
+    }
+    const from=$('series-from'),to=$('series-to');
+    if(seriesRangeId!==item.id){
+      from.replaceChildren(...all.map(x=>new Option(x.period,x.period)));to.replaceChildren(...all.map(x=>new Option(x.period,x.period)));
+      from.selectedIndex=0;to.selectedIndex=all.length-1;seriesRangeId=item.id;
+    }
+    for(const id of ['series-from','series-to','series-reset','series-svg','series-png'])$(id).disabled=!all.length;
+    return all.filter(x=>x.period>=from.value&&x.period<=to.value);
+  }
+  function seriesSVG(item,points){
+    const ns='http://www.w3.org/2000/svg';
+    const node=(tag,attrs={},text)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;};
+    const svg=node('svg',{xmlns:ns,viewBox:'0 0 900 470',width:900,height:470,role:'img','aria-label':item.title,style:'width:100%;height:auto;display:block;'});
+    svg.append(node('rect',{width:900,height:470,fill:'#fff'}));
+    const txt=(x,y,t,size=13,anchor='start',color='#334155')=>node('text',{x,y,'font-size':size,'text-anchor':anchor,fill:color,'font-family':'Arial,sans-serif'},t);
+    const wrap=(value,max=92)=>{const words=String(value||'').split(/\s+/),lines=[];let line='';for(const word of words){if(line&&(line+' '+word).length>max){lines.push(line);line=word;}else line+=(line?' ':'')+word;}if(line)lines.push(line);return lines;};
+    svg.append(txt(24,25,'TechScope Chile · Estadísticas oficiales',13,'start','#0F766E'));
+    wrap(item.title,90).slice(0,2).forEach((line,j)=>svg.append(txt(24,48+j*18,line,16,'start','#0B2545')));
+    if(!points.length){svg.append(txt(450,230,'Sin observaciones disponibles',18,'middle'));return svg;}
+    const L=92,R=25,T=94,B=105,W=900,H=470;
+    let min=Math.min(...points.map(x=>Number(x.value))),max=Math.max(...points.map(x=>Number(x.value)));
+    if(min===max){const pad=Math.max(1,Math.abs(min)*0.05);min-=pad;max+=pad;}
+    const pos=(i,v)=>[L+(W-L-R)*(points.length===1?.5:i/(points.length-1)),H-B-(H-B-T)*(v-min)/(max-min)];
+    for(let j=0;j<=4;j++){const value=min+(max-min)*j/4,y=pos(0,value)[1];svg.append(node('line',{x1:L,x2:W-R,y1:y,y2:y,stroke:'#CBD5E1','stroke-dasharray':'3 4'}),txt(L-8,y+4,fmtNum(value,2),11,'end'));}
+    svg.append(txt(L,T-12,item.unit||'Unidad no declarada',11));
+    svg.append(node('polyline',{points:points.map((p,i)=>pos(i,Number(p.value)).join(',')).join(' '),fill:'none',stroke:'#0B4C81','stroke-width':2.5,'stroke-linejoin':'round'}));
+    if(points.length<=12)points.forEach((p,i)=>{const [cx,cy]=pos(i,Number(p.value));svg.append(node('circle',{cx,cy,r:3.5,fill:'#0B4C81'}));});
+    for(const i of [...new Set([0,Math.floor((points.length-1)/2),points.length-1])])svg.append(txt(pos(i,min)[0],H-B+20,points[i].period,11,i===0?'start':i===points.length-1?'end':'middle'));
+    svg.append(txt(24,411,points.length+' observaciones · '+points[0].period+' a '+points.at(-1).period+' · '+(item.frequency||''),12));
+    wrap('Fuente: '+(item.source||'Fuente no declarada'),114).slice(0,2).forEach((line,j)=>svg.append(txt(24,430+j*14,line,11)));
+    svg.append(txt(24,462,'Sin imputación de valores faltantes · selguetagodoy.github.io/techscope-chile/',10));
+    return svg;
+  }
+  function saveSeriesImage(png){
+    if(!seriesExportSVG||!seriesSelection.length)return;
+    const id=$('indicator-select').value;
+    const blob=new Blob([new XMLSerializer().serializeToString(seriesExportSVG)],{type:'image/svg+xml;charset=utf-8'});
+    const save=(data,name)=>{const url=URL.createObjectURL(data),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);};
+    if(!png){save(blob,id+'.svg');return;}
+    const u=URL.createObjectURL(blob),image=new Image();
+    image.onload=()=>{const c=document.createElement('canvas');c.width=1800;c.height=940;c.getContext('2d').drawImage(image,0,0,c.width,c.height);c.toBlob(b=>{if(b)save(b,id+'.png');},'image/png');URL.revokeObjectURL(u);};
+    image.onerror=()=>{URL.revokeObjectURL(u);$('series-summary').textContent+=' No se pudo generar PNG; descarga SVG.';};image.src=u;
+  }
   function drawChart(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;
-    const points=validObservations(item);
+    const points=seriesControls(item,validObservations(item));seriesSelection=points;seriesExportSVG=seriesSVG(item,points);
     $('indicator-note').innerHTML=`${esc(item.source||'Fuente no declarada')} · ${esc(item.frequency||'frecuencia no declarada')} · ${esc(item.period_start||points[0]?.period||'')} a ${esc(item.period_end||points.at(-1)?.period||'')} · <a href="${esc(item.source_url||'#')}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>${item.snapshot ? ` · instantánea ${esc(item.as_of||'')}`:''}`;
     $('download-series').disabled=!points.length;
     const unit=item.unit||'Unidad no informada', last=points.at(-1), first=points[0];
@@ -430,7 +486,14 @@
     table.innerHTML='<summary>Consultar valores de la serie ('+points.length+')</summary><div class="table-scroll" role="region" aria-label="Observaciones de la serie" tabindex="0"><table class="data-table"><caption>'+esc(item.title)+' · '+esc(unit)+'</caption><thead><tr><th scope="col">Período</th><th scope="col">Valor</th></tr></thead><tbody>'+points.slice().reverse().map(x=>'<tr><th scope="row">'+esc(x.period)+'</th><td class="num">'+esc(display(x.value))+'</td></tr>').join('')+'</tbody></table></div>';
     $('series-summary').textContent=points.length?(item.snapshot?'Instantánea de referencia. No implica una serie continua.':'Observaciones disponibles; los intervalos sin datos no se imputan.'):'Sin observaciones disponibles.';
 
-    if (!window.Chart) { $('series-summary').textContent+=' Consulta la tabla o descarga CSV mientras se carga el gráfico.'; return; }
+    const canvas=$('statistics-chart'),frame=canvas.closest('.chart-frame');
+    let fallback=$('series-svg-fallback');
+    if(!fallback){fallback=document.createElement('div');fallback.id='series-svg-fallback';frame.append(fallback);}
+    if (!window.Chart) {
+      canvas.hidden=true;fallback.hidden=false;fallback.replaceChildren(seriesExportSVG.cloneNode(true));
+      $('series-summary').textContent+=' Visualización SVG disponible sin Chart.js.';return;
+    }
+    canvas.hidden=false;fallback.hidden=true;
 
     if($('statistics-chart').closest('[data-view]')?.hidden)return;
     const ctx=$('statistics-chart');
@@ -439,7 +502,7 @@
   }
   function downloadSelectedSeries(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;
-    const rows=[['period','value','unit','indicator','source'],...(item.observations||[]).map(x=>[x.period,x.value,item.unit,item.title,item.source])];
+    const rows=[['period','value','unit','indicator','source'],...seriesSelection.map(x=>[x.period,x.value,item.unit,item.title,item.source])];
     const csv=rows.map(row=>row.map(csvCell).join(',')).join('\r\n');
     const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.download=`${item.id}.csv`;a.click();URL.revokeObjectURL(a.href);
   }
