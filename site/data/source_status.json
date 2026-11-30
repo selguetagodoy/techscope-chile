@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:33:32Z",
+  "generated_at": "2026-11-30T21:58:37Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -98,7 +98,7 @@
       "name": "ChileCompra · licitaciones tecnológicas (OCDS público)",
       "url": "https://api.mercadopublico.cl/APISOCDS/OCDS/listaOCDSAgnoMes",
       "frequency_hours": 6,
-      "last_success_at": "2026-11-30T21:19:46Z",
+      "last_success_at": "2026-11-30T21:58:37Z",
       "status": "active",
       "diagnostic_code": null
     },
