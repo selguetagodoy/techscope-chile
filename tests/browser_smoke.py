@@ -4,7 +4,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright, expect
 
 ROOT=os.environ.get("TECHSCOPE_TEST_URL","http://127.0.0.1:8765/").rstrip("/")+"/"
-ROUTES=["","radar/","buscar/?q=21.855","datos/","comparador/","calendario/","biblioteca/","obligaciones/","oiv/","ciberseguridad/","ia-datos/","economia-digital/","telecomunicaciones/","data-centers/","homologaciones/","territorio/","licitaciones/","reportes/","fuentes/","voces/","boletin-oficial/","metodologia/"]
+ROUTES=["","radar/","buscar/?q=21.855","datos/","comparador/","calendario/","biblioteca/","obligaciones/","oiv/","ciberseguridad/","ia-datos/","economia-digital/","telecomunicaciones/","data-centers/","inteligencia-empresarial/","homologaciones/","territorio/","licitaciones/","reportes/","fuentes/","voces/","boletin-oficial/","metodologia/"]
 with sync_playwright() as p:
     browser=p.chromium.launch(channel=os.environ.get("TECHSCOPE_BROWSER_CHANNEL") or None)
     for width in (360,390,768,1440):
@@ -19,6 +19,13 @@ with sync_playwright() as p:
             assert response and response.ok,(route,response.status if response else None)
             expect(page.locator("h1:visible")).to_have_count(1,timeout=15000)
             expect(page.locator("main")).to_be_visible()
+            if route in {"inteligencia-empresarial/","data-centers/","telecomunicaciones/","economia-digital/","ia-datos/","ciberseguridad/"}:
+                expect(page.locator(".sector-intelligence .intel-card").first).to_be_visible(timeout=15000)
+                if route in {"data-centers/","ia-datos/","ciberseguridad/"}:
+                    control=page.locator(".sector-intelligence input[type=search]")
+                    control.fill("no-existe-xyz-987654")
+                    expect(page.locator(".sector-intelligence .intel-filters [role=status]")).to_contain_text("0 de ")
+                    control.clear()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),(width,route,"overflow")
             print("PASS",width,route or "/",flush=True)
         page.goto(ROOT,wait_until="domcontentloaded")
