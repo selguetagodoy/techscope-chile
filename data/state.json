@@ -1085,7 +1085,22 @@
     "senado-agenda:citaciones-v3": {},
     "guild-chiletelcos": {
       "last_modified": "Mon, 28 Sep 2026 14:00:35 GMT"
-    }
+    },
+    "camara-votaciones:13928-07": {},
+    "camara-votaciones:14838-03": {},
+    "camara-votaciones:15975-25": {},
+    "camara-votaciones:16821-19": {},
+    "camara-votaciones:16858-15": {},
+    "camara-votaciones:17153-08": {},
+    "camara-votaciones:17702-15": {},
+    "camara-votaciones:17795-19": {},
+    "camara-votaciones:18582-07": {},
+    "camara-votaciones:18669-06": {},
+    "camara-votaciones:18704-19": {},
+    "camara-votaciones:18765-07": {},
+    "camara-votaciones:18820-19": {},
+    "press-general-biobio:2026": {},
+    "gobierno-noticias:2026": {}
   },
   "sources": {
     "camara-open-data": {
@@ -1924,6 +1939,48 @@
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 7,
+      "rss_diagnostics": null,
+      "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "camara-votaciones": {
+      "last_attempt_at": "2026-11-30T02:25:51Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:25:51Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 24,
+      "rss_diagnostics": null,
+      "items_new": 24,
+      "items_updated": 0,
+      "error": null
+    },
+    "press-general-biobio": {
+      "last_attempt_at": "2026-11-30T02:26:06Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:26:06Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 5,
+      "rss_diagnostics": null,
+      "items_new": 5,
+      "items_updated": 0,
+      "error": null
+    },
+    "gobierno-noticias": {
+      "last_attempt_at": "2026-11-30T02:26:22Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:26:22Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 0,
       "rss_diagnostics": null,
       "items_new": 0,
       "items_updated": 0,

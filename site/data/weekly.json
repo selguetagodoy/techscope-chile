@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-30T02:24:45Z",
-  "period_start": "2026-11-23T02:24:45Z",
-  "period_end": "2026-11-30T02:24:45Z",
+  "generated_at": "2026-11-30T02:26:24Z",
+  "period_start": "2026-11-23T02:26:24Z",
+  "period_end": "2026-11-30T02:26:24Z",
   "coverage": "parcial · 3 fuentes pendientes o desactualizadas",
   "coverage_errors": [
     "SEGEGOB",
     "ITSitio",
     "Ministerio de Hacienda"
   ],
-  "item_count": 17,
+  "item_count": 18,
   "message": "Selección documental automática de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -52,6 +52,20 @@
       "source_id": "fne-rss",
       "regulatory_item": null,
       "editorial_score": 81.67
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/11/27/como-el-proyecto-de-1-millon-de-satelites-de-spacex-amenaza-el-cielo-del-desierto-de-atacama-en-chile.shtml",
+      "title": "Cómo el proyecto de 1 millón de satélites de SpaceX amenaza el cielo del desierto de Atacama en Chile",
+      "summary": "",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/11/27/como-el-proyecto-de-1-millon-de-satelites-de-spacex-amenaza-el-cielo-del-desierto-de-atacama-en-chile.shtml",
+      "organization": "BioBioChile",
+      "published_at": "2026-11-27T12:00:00Z",
+      "last_change_at": "2026-11-30T02:26:06Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "source_id": "press-general-biobio",
+      "regulatory_item": null,
+      "editorial_score": 80.8
     },
     {
       "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -108,20 +122,6 @@
       "source_id": "economia-noticias",
       "regulatory_item": null,
       "editorial_score": 70.9
-    },
-    {
-      "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29426",
-      "title": "María Jaraquemada destacó cómo la información pública ayuda a enfrentar la violencia digital contra las mujeres",
-      "summary": "La presidenta del Consejo para la Transparencia (CPLT), María Jaraquemada, participó este jueves en el diálogo “Democracia sin violencia digital”, realizado en el ex Congreso Nacional, en Santiago. El encuentro abordó cómo las amenazas y el hostigamiento en redes sociales pueden desalentar la partic",
-      "url": "https://www.consejotransparencia.cl/maria-jaraquemada-destaco-como-la-informacion-publica-ayuda-a-enfrentar-la-violencia-digital-contra-las-mujeres/",
-      "organization": "Consejo para la Transparencia",
-      "published_at": "2026-11-26T21:24:58Z",
-      "last_change_at": "2026-11-29T14:33:11Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "source_id": "cplt-noticias",
-      "regulatory_item": null,
-      "editorial_score": 69.58
     }
   ]
 }
