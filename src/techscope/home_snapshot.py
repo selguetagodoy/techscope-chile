@@ -37,9 +37,14 @@ def build_home(site, records, now, timezone_name):
         "keys": keys,
         "source_health": {"state": state, "available": active, "total": len(rows)},
     }
+    from .editorial_home import media_rows
+    local = now.astimezone(ZoneInfo(timezone_name))
+    home["media"] = [
+        {key: row.get(key) for key in ("id", "title", "organization", "published_at", "url", "editorial_status")}
+        for row in media_rows(records, local)
+    ]
     if (site / "index.html").exists():
         from .editorial_home import update_home
-        local = now.astimezone(ZoneInfo(timezone_name))
         weekly = read_json(site / "data/weekly.json", {}) or {}
         events = read_json(site / "data/events.json", {}) or {}
         calendar = read_json(site / "data/regulatory-calendar.json", {}) or {}
