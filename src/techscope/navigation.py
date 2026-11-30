@@ -6,7 +6,7 @@ from .storage import SITE, atomic_text
 
 GROUPS = (
     ("Normas y plazos", (("Boletín Oficial", "boletin-oficial/"), ("Leyes y decretos", "biblioteca/"), ("Dictámenes de Contraloría", "radar/?type=dictamen"), ("Obligaciones", "obligaciones/"), ("Consultas públicas", "calendario/?reg-type=Consulta+p%C3%BAblica"), ("Calendario", "calendario/"), ("Registro OIV", "oiv/"))),
-    ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Homologaciones", "homologaciones/"))),
+    ("Temas", (("Ciberseguridad", "ciberseguridad/"), ("IA y datos personales", "ia-datos/"), ("Economía digital", "economia-digital/"), ("Inteligencia empresarial", "inteligencia-empresarial/"), ("Homologaciones", "homologaciones/"))),
     ("Histórico y datos", (("Histórico consultable", "radar/"), ("Congreso", "radar/#agenda"), ("Estadísticas y Atlas", "datos/"), ("Comparador histórico", "comparador/"), ("Fichas territoriales", "territorio/"), ("Compras públicas", "licitaciones/"))),
     ("Reporte y fuentes", (("Voces del ecosistema", "voces/"), ("Reportes", "reportes/"), ("Prensa y mercado", "radar/?scope=media"), ("Fuentes y metodología", "fuentes/"), ("Diccionario de datos", "metodologia/"))),
 )
@@ -127,7 +127,7 @@ def normalize(site=SITE):
         else:
             text=text.replace("</main>",footer+"</main>",1)
         if not route or route in VIEW_ROUTES:
-            tiles=(("Ciberseguridad","Normativa, obligaciones y operadores de importancia vital","ciberseguridad/"),("IA y datos personales","Regulación, privacidad y proyectos legislativos","ia-datos/"),("Economía digital","Plataformas, competencia y servicios","economia-digital/"),("Telecomunicaciones","Espectro, conectividad y regulación sectorial","telecomunicaciones/"),("Data Centers","Proyectos, energía y permisos ambientales","data-centers/"),("Homologaciones","Normas técnicas y certificaciones","homologaciones/"))
+            tiles=(("Ciberseguridad","Normativa, obligaciones y operadores de importancia vital","ciberseguridad/"),("IA y datos personales","Regulación, privacidad y proyectos legislativos","ia-datos/"),("Economía digital","Plataformas, competencia y servicios","economia-digital/"),("Telecomunicaciones","Espectro, conectividad y regulación sectorial","telecomunicaciones/"),("Data Centers","Proyectos, energía y permisos ambientales","data-centers/"),("Inteligencia empresarial","Inversiones y movimientos corporativos","inteligencia-empresarial/"),("Homologaciones","Normas técnicas y certificaciones","homologaciones/"))
             tile_html="".join(f'<a href="{path}"><strong>{escape(title)}</strong><span>{escape(desc)}</span></a>' for title,desc,path in tiles)
             text=re.sub(r'(<section data-view="resumen" class="section sector-entry">.*?<div class="sector-tiles">).*?(</div>)',lambda m:m[1]+tile_html+m[2],text,count=1,flags=re.S)
             text=re.sub(r'(<div class="regulatory-shortcuts home-shortcuts">).*?(</div>)',lambda m:m[1]+''.join(f'<a href="{path}">{label}</a>' for label,path in GROUPS[0][1])+m[2],text,count=1,flags=re.S)

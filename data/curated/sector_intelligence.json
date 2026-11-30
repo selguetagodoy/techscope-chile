@@ -1,0 +1,53 @@
+{
+  "investment": {
+    "period": "2025",
+    "source_url": "https://www.economia.gob.cl/2026/01/14/cartera-de-proyectos-de-inversion-extranjera-de-investchile-alcanzo-los-us-65-689-millones-en-2025-17-mas-que-el-ano-anterior.htm",
+    "total_usd_m": 65689,
+    "sectors": [
+      {
+        "label": "Energía",
+        "value": 38166
+      },
+      {
+        "label": "Minería",
+        "value": 14409
+      },
+      {
+        "label": "Servicios globales y tecnología",
+        "value": 5604
+      },
+      {
+        "label": "Infraestructura",
+        "value": 5572
+      }
+    ],
+    "note": "Cartera de inversión potencial gestionada por InvestChile, no flujo de IED ni inversión ejecutada."
+  },
+  "employment": {
+    "period": "ASO 2026",
+    "value": -18.9,
+    "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026",
+    "note": "Variación anual de ocupados en la actividad información y comunicaciones; no equivale a empleo en ocupaciones tecnológicas."
+  },
+  "movements": [
+    {
+      "title": "FNE aprueba la adquisición de ClaroVTR por América Móvil",
+      "date": "2024",
+      "kind": "Decisión de concentración",
+      "url": "https://www.fne.gob.cl/fne-aprueba-la-adquisicion-de-clarovtr-por-parte-de-america-movil/",
+      "note": "La aprobación no acredita cierre de la operación."
+    }
+  ],
+  "international": [
+    {
+      "name": "OCDE · AI Policy Observatory",
+      "url": "https://oecd.ai/",
+      "note": "Políticas, datos y principios internacionales de IA."
+    },
+    {
+      "name": "UNESCO · Ética de la IA",
+      "url": "https://www.unesco.org/en/artificial-intelligence/recommendation-ethics",
+      "note": "Recomendación internacional; no legislación chilena."
+    }
+  ]
+}
