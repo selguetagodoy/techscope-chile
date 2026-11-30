@@ -1100,7 +1100,20 @@
     "camara-votaciones:18765-07": {},
     "camara-votaciones:18820-19": {},
     "press-general-biobio:2026": {},
-    "gobierno-noticias:2026": {}
+    "gobierno-noticias:2026": {},
+    "senado-documentos:13928-07": {},
+    "senado-documentos:14838-03": {},
+    "senado-documentos:15975-25": {},
+    "senado-documentos:16821-19": {},
+    "senado-documentos:16858-15": {},
+    "senado-documentos:17153-08": {},
+    "senado-documentos:17702-15": {},
+    "senado-documentos:17795-19": {},
+    "senado-documentos:18582-07": {},
+    "senado-documentos:18669-06": {},
+    "senado-documentos:18704-19": {},
+    "senado-documentos:18765-07": {},
+    "senado-documentos:18820-19": {}
   },
   "sources": {
     "camara-open-data": {
@@ -1983,6 +1996,20 @@
       "items_seen": 0,
       "rss_diagnostics": null,
       "items_new": 0,
+      "items_updated": 0,
+      "error": null
+    },
+    "senado-documentos": {
+      "last_attempt_at": "2026-11-30T02:30:57Z",
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_at": "2026-11-30T02:30:57Z",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null,
+      "status": "ok",
+      "items_seen": 59,
+      "rss_diagnostics": null,
+      "items_new": 59,
       "items_updated": 0,
       "error": null
     }

@@ -592,5 +592,15 @@
     "enabled": true,
     "disabled_reason": null,
     "alternative_sources": null
+  },
+  {
+    "id": "senado-documentos",
+    "name": "Senado - documentos legislativos",
+    "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
+    "frequency_hours": 6,
+    "priority": null,
+    "enabled": true,
+    "disabled_reason": null,
+    "alternative_sources": null
   }
 ]

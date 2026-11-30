@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:26:22Z",
+  "generated_at": "2026-11-30T02:30:57Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -1155,6 +1155,25 @@
       "items_seen": 0,
       "rss_diagnostics": null,
       "items_new": 0,
+      "items_updated": 0,
+      "error": null,
+      "capture_environment": "local_manual",
+      "last_success_environment": "local_manual",
+      "last_success_method": "institutional_connector",
+      "last_browser_capture_at": null
+    },
+    {
+      "id": "senado-documentos",
+      "name": "Senado - documentos legislativos",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
+      "priority": "A",
+      "frequency_hours": 6,
+      "status": "ok",
+      "last_attempt_at": "2026-11-30T02:30:57Z",
+      "last_success_at": "2026-11-30T02:30:57Z",
+      "items_seen": 59,
+      "rss_diagnostics": null,
+      "items_new": 59,
       "items_updated": 0,
       "error": null,
       "capture_environment": "local_manual",

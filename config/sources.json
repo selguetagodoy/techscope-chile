@@ -2540,6 +2540,22 @@
       "record_type": "noticia",
       "enabled": true,
       "summary_limit": 180
+    },
+    {
+      "id": "senado-documentos",
+      "name": "Senado - documentos legislativos",
+      "organization": "Senado de Chile",
+      "connector": "senado_documents",
+      "url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin={bulletin}",
+      "frequency_hours": 6,
+      "enabled": true,
+      "watch_bulletins": [
+        "16821-19",
+        "17795-19",
+        "16858-15",
+        "13928-07",
+        "14838-03"
+      ]
     }
   ]
 }
