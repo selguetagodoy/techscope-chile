@@ -21,7 +21,9 @@
     "event_category": "sectorial",
     "timezone": "America/Santiago",
     "confidence": "pendiente",
-    "priority": "normal"
+    "priority": "normal",
+    "history": [],
+    "last_observed_on": "2026-11-30"
   },
   {
     "id": "discover-f37e3b74bff6a0f1",
@@ -45,6 +47,8 @@
     "event_category": "sectorial",
     "timezone": "America/Santiago",
     "confidence": "pendiente",
-    "priority": "normal"
+    "priority": "normal",
+    "history": [],
+    "last_observed_on": "2026-11-30"
   }
 ]
