@@ -1,7 +1,29 @@
 {
   "sector": "ia-datos",
-  "count": 55,
+  "count": 57,
   "items": [
+    {
+      "slug": "33a007b1af685738296cc47e",
+      "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
+      "official_title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 11:58 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "Se trata de Alemana Voice, un asistente de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente, el que ya registra más de 27 mil consultas m",
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia"
+    },
+    {
+      "slug": "472c63235efc2009a61a784d",
+      "title": "Encuesta CEP 97: Chile registra brechas generacionales y preocupación laboral por la inteligencia artificial",
+      "official_title": "Encuesta CEP 97: Chile registra brechas generacionales y preocupación laboral por la inteligencia artificial",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026",
+      "organization": "Centro de Estudios Públicos (CEP)",
+      "summary": "La encuesta difundida el 1 de diciembre entrevistó a 1.495 personas en 136 comunas. El 70% cree que la inteligencia artificial eliminará más empleos de los que creará. La publicación incluye un capítulo sobre adopción y percepciones de la IA.",
+      "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/"
+    },
     {
       "slug": "9be7a0fb4c1a24ab00e33693",
       "title": "ChatGPT, inteligencia artificial de OpenAI, confirma fallas en sus conversaciones",

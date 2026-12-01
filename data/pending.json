@@ -1,5 +1,75 @@
 [
   {
+    "id": "cgr-dictamenes:OF226785N26",
+    "title": "Dictamen OF226785N26 · Cursa con alcances la resolución N° 55, de 2026, del Ministerio de Transportes y Telecomunicaciones",
+    "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF226785N26/html",
+    "content_hash": "62a9b28331ae72fcabb248867bc00961d19e8a2089633336eea6cd732e004c4c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cgr-dictamenes:OF226783N26",
+    "title": "Dictamen OF226783N26 · Cursa con alcances la resolución N° 54, de 2026, del Ministerio de Transportes y Telecomunicaciones",
+    "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF226783N26/html",
+    "content_hash": "c52145595ca605996e16713b19a26b4a943dcad36318a17b509176310eab7e29",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cgr-dictamenes:OF224885N26",
+    "title": "Dictamen OF224885N26 · Cursa con alcance el decreto N° 183, de 2026, del Ministerio de Transportes y Telecomunicaciones",
+    "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF224885N26/html",
+    "content_hash": "6ee38fecb4972cd5c976d0acb66d4f8a7a6ea68059a2025dff6b7bfca96185da",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201124526.html",
+    "title": "Saxo Bank vuelve a soltar sus cisnes negros: de la renuncia de Trump a la salida a bolsa de Lamine Yamal",
+    "url": "http://www.df.cl/senal-df/saxo-bank-vuelve-a-soltar-sus-cisnes-negros-de-la-renuncia-de-trump-a-la",
+    "content_hash": "772cfd463f6f69d11d40a8f652491b1893300790a2eb185eecd179798575340d",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201123223.html",
+    "title": "CEO de Nvidia se defiende ante el Congreso de EEUU y descarta haber revelado información confidencial a supuesta espía china",
+    "url": "http://www.df.cl/empresas/multinacionales/ceo-de-nvidia-se-defiende-ante-el-congreso-de-eeuu-y-descarta-haber",
+    "content_hash": "50db5e44b0e3762dd1f23b24062c37e131279ecb25448faebe6a652b68a61a6a",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
+    "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
+    "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
+    "content_hash": "9d7cdc491ebfa12ba5520cd541c0b43db7e33022e286ec8e894196df24891c8d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=326800",
+    "title": "Diego González, CEO de Defontana: \"Vamos a tener que aceptar un colaborador digital\"",
+    "url": "https://chocale.cl/2026/12/diego-gonzalez-ceo-de-defontana-vamos-a-tener-que-aceptar-un-colaborador-digital/",
+    "content_hash": "26995cc71e947bb5dfe69a3b63b8457ab3aaa8f9ed104cfe90dad6d6810acecd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130230431.html",
+    "title": "¿Cuánta deuda puede absorber el mercado de bonos para financiar IA? La proyección de Schroders para 2027",
+    "url": "http://www.df.cl/mercados/renta-fija/cuanta-deuda-puede-absorber-el-mercado-de-bonos-para-financiar-ia-la",
+    "content_hash": "4a5ca5c4dace2ddfe245c19d6cd518bc771df71ef6cbeba33e3706d0d28f77e7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278966",
+    "title": "Anthropic y una reunión privada en el MIT desatan dudas sobre el cifrado de Internet",
+    "url": "https://pisapapeles.net/anthropic-y-una-reunion-privada-en-el-mit-desatan-dudas-sobre-el-cifrado-de-internet/",
+    "content_hash": "c73d87146ad35c13d0fcda23a29b12963c0dadf7f74b5449b68b08f97578e59c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=278956",
+    "title": "Lenovo Watch Sport 2: nuevo smartwatch con pantalla AMOLED, eSIM y GPS de doble frecuencia",
+    "url": "https://pisapapeles.net/lenovo-watch-sport-2-nuevo-smartwatch-con-pantalla-amoled-esim-y-gps-de-doble-frecuencia/",
+    "content_hash": "3f1d9d12cd69bdfd097e5a76bc0a3edd243e73b2f1648f4f0d56b887d53c9f0e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130190218.html",
     "title": "Bolsa Nacional de Empleo 2.0: Ministerio de Trabajo actualiza canal de búsqueda laboral",
     "url": "http://www.df.cl/economia-y-politica/laboral-personas/ministerio-del-trabajo-lanza-actualizacion-de-bolsa-nacional-de-empleo",
@@ -91,10 +161,17 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/los-satelites-te-miran-mas-de-lo-que-crees-y-una-web-te-permite-ver-cuales-sobrevuelan-donde-vives.shtml",
+    "title": "Los satélites te miran más de lo que crees y una web te permite ver cuáles sobrevuelan donde vives",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/11/30/los-satelites-te-miran-mas-de-lo-que-crees-y-una-web-te-permite-ver-cuales-sobrevuelan-donde-vives.shtml",
+    "content_hash": "cc94ad437bfc5700db7e1c0e397723ad98657766ed0e285ca881470df4acf2c0",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "074da18bae49f53210fa900ef95cd6b1c87a9a728e7b2cf3f63fbe3d11743184",
+    "content_hash": "0f568adf287cc0f2309f13b19c5f9fea42b1801db728e8dce7e00da459a17fc1",
     "reason": "editorial_review_required"
   },
   {
@@ -2621,7 +2698,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "9367c884206d52bfe57b4731e6cbbc7ae5553a4528fd48982f71b2c8657777cb",
+    "content_hash": "c7f5b6908c3fdc960cfeedc23c6fe5f9874a9b488b35214a64869de736b2ccf6",
     "reason": "editorial_review_required"
   },
   {
@@ -3188,7 +3265,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "eae91e5a8ac6983a4a981141e02790d6372b41139475bd8c912d757b5e310d34",
+    "content_hash": "363865cd5a736242ab2875a64134108f2d0425661684cb5eb10df851abc0e064",
     "reason": "editorial_review_required"
   },
   {

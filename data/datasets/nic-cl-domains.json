@@ -1,6 +1,6 @@
 {
   "source_id": "nic-cl-domains",
-  "captured_at": "2026-11-29T01:10:49-03:00",
+  "captured_at": "2026-12-01T12:48:17-03:00",
   "indicators": [
     {
       "id": "nic-cl-domains-stock",
@@ -12,7 +12,7 @@
       "source_url": "https://www.nic.cl/estadisticas/numDominios.json",
       "source_page": "https://www.nic.cl/estadisticas/crecimiento-detalle.html",
       "period_start": "1997-09",
-      "period_end": "2026-10",
+      "period_end": "2026-11",
       "observations": [
         {
           "period": "1997-09",
@@ -1413,6 +1413,10 @@
         {
           "period": "2026-10",
           "value": 788907
+        },
+        {
+          "period": "2026-11",
+          "value": 798886
         }
       ],
       "note": "Stock mensual publicado por NIC Chile; no equivale a altas, renovaciones ni usuarios únicos."

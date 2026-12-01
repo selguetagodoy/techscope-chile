@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 286,
+  "count": 287,
   "items": [
+    {
+      "slug": "4a9d43bec31d532fa796ed1c",
+      "title": "Cyber Privacy 360: ANCI aborda ciberseguridad y protección de datos en la era de la IA",
+      "official_title": "Cyber Privacy 360: ANCI aborda ciberseguridad y protección de datos en la era de la IA",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026",
+      "organization": "TrendTIC",
+      "summary": "Según TrendTIC, en el encuentro del 27 de noviembre en la Universidad de Chile, la directora (s) de ANCI destacó el reporte oportuno de incidentes, la necesidad de estándares adecuados a cada sector y la consulta pública. La cobertura fue publicada el 1 de diciembre; no anuncia una nueva norma.",
+      "url": "https://www.trendtic.cl/2026/12/cyber-privacy-2026-expertos-analizan-los-desafios-de-la-ciberseguridad-y-la-privacidad-en-la-era-de-la-inteligencia-artificial/"
+    },
     {
       "slug": "aa1537146a2c60326e3b2c7b",
       "title": "Agencia alemana de ciberseguridad examina una supuesta ruptura del cifrado RSA-2048",
