@@ -383,5 +383,95 @@
     "last_change_at": "2026-12-01T15:40:00Z",
     "updated_at": "2026-12-01T15:40:00Z",
     "capture_method": "manual_source_index"
+  },
+  {
+    "source_id": "superdesalud-manual",
+    "external_id": "circular-if-534-20261201",
+    "title": "Chile: entra en vigencia alternativa de identificación digital para bonos electrónicos de Isapres",
+    "summary": "La Superintendencia de Salud informa que desde el 1 de diciembre rige la Circular IF N° 534. Ante falla de huella y mecanismo auxiliar, debe emitirse el bono mediante cédula de identidad; la identificación no puede retrasar la atención.",
+    "url": "https://www.superdesalud.gob.cl/noticias/2026/12/superintendencia-de-salud-desde-hoy-si-el-lector-de-huella-no-reconoce-a-una-persona-la-isapre-debera-garantizar-igual-la-emision-del-bono/",
+    "organization": "Superintendencia de Salud",
+    "category_ids": [
+      "c02",
+      "c03",
+      "c05"
+    ],
+    "tags": [
+      "identidad digital",
+      "biometría",
+      "salud digital",
+      "Isapres"
+    ],
+    "id": "superdesalud-manual:curated:circular-if-534-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-01T23:49:00Z",
+    "last_seen_at": "2026-12-01T23:49:00Z",
+    "last_change_at": "2026-12-01T23:49:00Z",
+    "updated_at": "2026-12-01T23:49:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "92c575cf5503f54cc9f92705f8cc27dc3928a51b"
+  },
+  {
+    "source_id": "press-manual-latribuna",
+    "external_id": "openai-biobio-20261201",
+    "title": "OpenAI para Chile: medios regionales examinan alcance del memorándum en Biobío",
+    "summary": "La Tribuna analiza la iniciativa derivada del memorándum de MinCiencia y OpenAI, que contempla explorar usos de inteligencia artificial en gestión pública, formación funcionaria y colaboración con emprendimientos chilenos. No se acredita una nueva inversión regional ni un contrato adjudicado.",
+    "url": "https://www.latribuna.cl/innovacion/2026/12/01/openai-para-chile-que-implicaria-el-acuerdo-con-la-empresa-creadora-de-chatgpt-para-biobio.html",
+    "organization": "La Tribuna",
+    "category_ids": [
+      "c02",
+      "c04",
+      "c07"
+    ],
+    "tags": [
+      "OpenAI",
+      "inteligencia artificial",
+      "Biobío"
+    ],
+    "id": "press-manual-latribuna:curated:openai-biobio-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-01T23:49:00Z",
+    "last_seen_at": "2026-12-01T23:49:00Z",
+    "last_change_at": "2026-12-01T23:49:00Z",
+    "updated_at": "2026-12-01T23:49:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "9ccc813254f6c26e6c3fd1b70f35962a498cf181"
+  },
+  {
+    "source_id": "press-manual-cienciaenchile",
+    "external_id": "corfo-ces-2027-20261201",
+    "title": "Ocho startups apoyadas por Corfo integrarán primera delegación oficial de Chile a CES 2027",
+    "summary": "Ciencia en Chile, con información atribuida a Corfo, informa que ocho de las diez startups seleccionadas cuentan con apoyo de la institución. La delegación incluye soluciones de inteligencia artificial, salud digital y ciberseguridad; la feria se realizará del 6 al 9 de enero de 2027.",
+    "url": "https://www.cienciaenchile.cl/startups-apoyadas-por-corfo-lideran-la-primera-delegacion-chilena-que-participara-en-ces-2027/",
+    "organization": "Ciencia en Chile · Corfo",
+    "category_ids": [
+      "c04",
+      "c07",
+      "c08"
+    ],
+    "tags": [
+      "Corfo",
+      "innovación",
+      "inteligencia artificial",
+      "ciberseguridad",
+      "CES 2027"
+    ],
+    "id": "press-manual-cienciaenchile:curated:corfo-ces-2027-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-01T23:49:00Z",
+    "last_seen_at": "2026-12-01T23:49:00Z",
+    "last_change_at": "2026-12-01T23:49:00Z",
+    "updated_at": "2026-12-01T23:49:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "47232c1d988cdbb1cae0ee3b2ab4f479aa994e69"
   }
 ]
