@@ -326,5 +326,62 @@
     "updated_at": "2026-11-30T18:50:31.056700+00:00",
     "capture_method": "manual_source_index",
     "content_hash": "f2221f8dd324420f2be303a931332956791182614959c3acfc1ab079723b8f6d"
+  },
+  {
+    "source_id": "cep-manual",
+    "external_id": "cep-97-ia-20261201",
+    "title": "Encuesta CEP 97: Chile registra brechas generacionales y preocupación laboral por la inteligencia artificial",
+    "summary": "La encuesta difundida el 1 de diciembre entrevistó a 1.495 personas en 136 comunas. El 70% cree que la inteligencia artificial eliminará más empleos de los que creará. La publicación incluye un capítulo sobre adopción y percepciones de la IA.",
+    "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/",
+    "organization": "Centro de Estudios Públicos (CEP)",
+    "category_ids": [
+      "c04",
+      "c07"
+    ],
+    "tags": [
+      "inteligencia artificial",
+      "empleo digital",
+      "encuesta CEP"
+    ],
+    "content_hash": "5c482df85142db7f10251373e66a21c2f0c803f7a21de22c79e1536010f4a2fc",
+    "id": "cep-manual:curated:cep-97-ia-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-01T15:40:00Z",
+    "last_seen_at": "2026-12-01T15:40:00Z",
+    "last_change_at": "2026-12-01T15:40:00Z",
+    "updated_at": "2026-12-01T15:40:00Z",
+    "capture_method": "manual_source_index"
+  },
+  {
+    "source_id": "press-manual-trendtic",
+    "external_id": "trendtic-cyber-privacy-20261201",
+    "title": "Cyber Privacy 360: ANCI aborda ciberseguridad y protección de datos en la era de la IA",
+    "summary": "Según TrendTIC, en el encuentro del 27 de noviembre en la Universidad de Chile, la directora (s) de ANCI destacó el reporte oportuno de incidentes, la necesidad de estándares adecuados a cada sector y la consulta pública. La cobertura fue publicada el 1 de diciembre; no anuncia una nueva norma.",
+    "url": "https://www.trendtic.cl/2026/12/cyber-privacy-2026-expertos-analizan-los-desafios-de-la-ciberseguridad-y-la-privacidad-en-la-era-de-la-inteligencia-artificial/",
+    "organization": "TrendTIC",
+    "category_ids": [
+      "c03",
+      "c04"
+    ],
+    "tags": [
+      "ciberseguridad",
+      "datos personales",
+      "inteligencia artificial",
+      "ANCI"
+    ],
+    "content_hash": "888486d86d21dfc090f7eabf666ece02adefdb914227a368cc1109ba4a00dc32",
+    "id": "press-manual-trendtic:curated:trendtic-cyber-privacy-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-01T15:40:00Z",
+    "last_seen_at": "2026-12-01T15:40:00Z",
+    "last_change_at": "2026-12-01T15:40:00Z",
+    "updated_at": "2026-12-01T15:40:00Z",
+    "capture_method": "manual_source_index"
   }
 ]

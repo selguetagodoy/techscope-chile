@@ -146,7 +146,7 @@ def strategic_relevance(row):
 def weekly_highlights(rows, limit=10, now=None):
     """Balanced selection from the ranked, verified seven-day corpus."""
     if now is not None:
-        rows=sorted(rows,key=lambda r:editorial_score(r,now)+political_relevance(r)+strategic_relevance(r),reverse=True)
+        rows=sorted(rows,key=lambda r:(bool((stamp:=publication_time(r)) and stamp.astimezone(now.tzinfo).date()==now.date()),editorial_score(r,now)+political_relevance(r)+strategic_relevance(r)),reverse=True)
     chosen=[];remaining=[];topics=set();events=set();alerts=0
     for row in rows:
         title=normalized(row.get("title"))
