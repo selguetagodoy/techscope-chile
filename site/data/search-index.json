@@ -1,6 +1,110 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201182734.html",
+      "title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",
+      "summary": "La tecnológica ya opera instalaciones en Querétaro y Ciudad Juárez, y se reunió con Pemex para analizar posibles apuestas.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-01T21:44:07Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/internacional/multinacionales/microsoft-evalua-invertir-en-el-sector-energetico-de-mexico-para-abastecer",
+      "detail_url": "registro/cbdd78b3575b58580c59eadb/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106727",
+      "title": "TDLC aprueba acuerdo extrajudicial suscrito entre la FNE e I-MED que elimina restricciones a la competencia e incorpora pago de US$ 4 millones a beneficio fiscal",
+      "summary": "El Tribunal de Defensa de la Libre Competencia (TDLC) aprobó el acuerdo extrajudicial suscrito entre la Fiscalía Nacional Económica (FNE) y la empresa de servicios de intermediación en el ámbito de la salud I-MED S.A. (I-MED), que puso término a una investigación iniciada en noviembre de 2024 por la FNE. El acuerdo tiene como objetivo […]",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-01T21:30:25Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.fne.gob.cl/tdlc-aprueba-acuerdo-extrajudicial-suscrito-entre-la-fne-e-i-med-que-elimina-restricciones-a-la-competencia-e-incorpora-pago-de-us-4-millones-a-beneficio-fiscal/",
+      "detail_url": "registro/43272d8a76d8e89bdade91ce/"
+    },
+    {
+      "id": "press-special-dpl:https://dplnews.com/?p=339012",
+      "title": "En México es más caro construir data centers, pero el país tiene una ventaja competitiva frente a EU",
+      "summary": "Expansión El costo de capital para edificar centros de datos en México resulta más elevado que en otros mercados como en Dallas, Estados Unidos, o incluso que Chile y Colombia. Sin embargo, este aspecto no ahuyenta a la industria, la cual m",
+      "organization": "DPL News",
+      "published_at": "2026-12-01T20:28:45Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://dplnews.com/en-mexico-es-mas-caro-construir-data-centers-pero-el-pais-tiene-una-ventaja-competitiva-frente-a-eu/",
+      "detail_url": "registro/b056edca18355385f159356c/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
+      "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
+      "summary": "Alemana Voice es un sistema de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente. A la fecha, registra más de 27 mil consultas médicas.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-01T18:53:19Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
+      "detail_url": "registro/33a007b1af685738296cc47e/"
+    },
+    {
+      "id": "csirt-alerts:ACF26-01240",
+      "title": "Starlink - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-01T17:42:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01240/",
+      "detail_url": "registro/e81fa14c44cb414067c9b6a7/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201132116.html",
+      "title": "Inversionistas de OpenAI se inquietan por su valoración y ronda de US$ 20.000 millones avanza con dificultad",
+      "summary": "El creador de ChatGPT ha tenido dificultades para completar su ronda de financiación incluso después de reducir el precio y el objetivo de recaudación de fondos.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-01T17:09:43Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/internacional/ft/inversionistas-de-openai-se-inquietan-por-su-valoracion-y-ronda-de-us",
+      "detail_url": "registro/df9a60b48eda1491dafa45fd/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=328930",
+      "title": "Accionistas de Entel aprueban venta de su operación en Perú",
+      "summary": "La compañía espera recibir US$1.383 millones netos y destinará los recursos a fortalecer sus negocios en Chile y reducir su deuda.",
+      "organization": "Chócale",
+      "published_at": "2026-12-01T16:45:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://chocale.cl/2026/12/accionistas-de-entel-aprueban-venta-de-su-operacion-en-peru/",
+      "detail_url": "registro/2df397b2b22421de9b84c926/"
+    },
+    {
       "id": "cgr-dictamenes:OF226785N26",
       "title": "Dictamen OF226785N26 · Cursa con alcances la resolución N° 55, de 2026, del Ministerio de Transportes y Telecomunicaciones",
       "summary": "Cursa con alcances la resolución N° 55, de 2026, del Ministerio de Transportes y Telecomunicaciones",
@@ -52,22 +156,6 @@
       "detail_url": "registro/8d5830212b2474d36bebb928/"
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
-      "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
-      "summary": "Se trata de Alemana Voice, un asistente de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente, el que ya registra más de 27 mil consultas m",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-01T14:58:56Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "inteligencia artificial"
-      ],
-      "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
-      "detail_url": "registro/33a007b1af685738296cc47e/"
-    },
-    {
       "id": "press-general-chocale:https://chocale.cl/?p=326800",
       "title": "Diego González, CEO de Defontana: \"Vamos a tener que aceptar un colaborador digital\"",
       "summary": "En conversación con Chócale, el CEO de Defontana abordó cómo la inteligencia artificial puede optimizar los procesos de gestión y entregó consejos para que las pymes ordenen sus negocios.",
@@ -82,6 +170,50 @@
       ],
       "url": "https://chocale.cl/2026/12/diego-gonzalez-ceo-de-defontana-vamos-a-tener-que-aceptar-un-colaborador-digital/",
       "detail_url": "registro/ae96eabc3f5882eb2feb52d5/"
+    },
+    {
+      "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563703",
+      "title": "Puerto Varas dispondrá de sistema de transporte urbano regulado con 20 buses eléctricos",
+      "summary": "El proyecto se concretará gracias al financiamiento conjunto del Ministerio de Transportes y Telecomunicaciones y el Gobierno Regional, que aportarán $16.200 millones en diez años. La entrada Puerto Varas dispondrá de si",
+      "organization": "Revista Electricidad",
+      "published_at": "2026-12-01T12:15:00Z",
+      "document_date": null,
+      "source_id": "press-special-revistaei",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.revistaei.cl/puerto-varas-dispondra-de-sistema-de-transporte-urbano-regulado-con-20-buses-electricos/",
+      "detail_url": "registro/e029409dc42cd98c9e879d7e/"
+    },
+    {
+      "id": "tdlc-news:https://www.tdlc.cl/el-tribunal-de-defensa-de-la-libre-competencia-aprobo-hoy-el-acuerdo-extrajudicial-n-42-2026-suscrito-entre-la-fiscalia-nacional-economica-e-i-med-s-a/",
+      "title": "01/12/2026 El Tribunal de Defensa de la Libre Competencia aprobó hoy el Acuerdo Extrajudicial N° 42/2026, suscrito entre la Fiscalía Nacional Económica e I-MED S.A. El acuerdo pone término a la investigación Rol N° 2777-24 de la FNE, relativa a las cláusulas identificadas en contratos de I-MED S.A. vinculados a los servicios de emisión electrónica de bonos de atención en salud, conocidos como bono electrónico, y los de intermediación o plataformas tecnológicas para la emisión de licencia médica ",
+      "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "published_at": "2026-12-01T12:00:00Z",
+      "document_date": null,
+      "source_id": "tdlc-news",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.tdlc.cl/el-tribunal-de-defensa-de-la-libre-competencia-aprobo-hoy-el-acuerdo-extrajudicial-n-42-2026-suscrito-entre-la-fiscalia-nacional-economica-e-i-med-s-a/",
+      "detail_url": "registro/67dfb4522927ddf7042aae34/"
+    },
+    {
+      "id": "cmf-open-consultations:2026120191",
+      "title": "Establece requisitos para el otorgamiento del Reconocimiento de Entidades de Contraparte Central Extranjeras por la Comisión. Modifica el Capítulo 21-6 de la Recopilación Actualizada de Normas de Bancos.",
+      "summary": "Consulta pública de la CMF publicada el 01/12/2026. El plazo para comentarios vence el 29/12/2026.",
+      "organization": "Comisión para el Mercado Financiero",
+      "published_at": "2026-12-01T12:00:00Z",
+      "document_date": null,
+      "source_id": "cmf-open-consultations",
+      "record_type": "consulta",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_documentos.php?id=2026120191",
+      "detail_url": "registro/573c779b4d3e573d775d1f15/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130230431.html",
@@ -114,6 +246,36 @@
       ],
       "url": "https://pisapapeles.net/lenovo-watch-sport-2-nuevo-smartwatch-con-pantalla-amoled-esim-y-gps-de-doble-frecuencia/",
       "detail_url": "registro/27f1139c237fc36406f55d24/"
+    },
+    {
+      "id": "camara-open-data:18933-03",
+      "title": "Proyecto de ley que modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, con el objeto de garantizar la libre elección de concesionarias para la mantención de vehículos motorizados y establecer un registro digital unificado de dichas mantenciones",
+      "summary": "Moción. Ingreso: 2026-12-01. Cámara de origen: Senado.",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-01T00:00:00Z",
+      "document_date": null,
+      "source_id": "camara-open-data",
+      "record_type": "proyecto",
+      "bulletin": "18933-03",
+      "tags": [],
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18933",
+      "detail_url": "registro/6012c7258f212058580ebd94/"
+    },
+    {
+      "id": "camara-open-data:18932-07",
+      "title": "Proyecto de ley que modifica el Código Penal y el Código Procesal Penal para agravar la responsabilidad penal por el uso de inteligencia artificial en la comisión de delitos y sancionar la generación y difusión no consentidas de representaciones íntimas o sexuales sintéticas",
+      "summary": "Moción. Ingreso: 2026-12-01. Cámara de origen: Senado.",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-01T00:00:00Z",
+      "document_date": null,
+      "source_id": "camara-open-data",
+      "record_type": "proyecto",
+      "bulletin": "18932-07",
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18932",
+      "detail_url": "registro/edcb303acd4c0971ee874785/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130190218.html",
@@ -14959,6 +15121,63 @@
       ],
       "url": "https://www.trendtic.cl/2026/12/cyber-privacy-2026-expertos-analizan-los-desafios-de-la-ciberseguridad-y-la-privacidad-en-la-era-de-la-inteligencia-artificial/",
       "detail_url": "registro/4a9d43bec31d532fa796ed1c/"
+    },
+    {
+      "id": "superdesalud-manual:curated:circular-if-534-20261201",
+      "title": "Chile: entra en vigencia alternativa de identificación digital para bonos electrónicos de Isapres",
+      "summary": "La Superintendencia de Salud informa que desde el 1 de diciembre rige la Circular IF N° 534. Ante falla de huella y mecanismo auxiliar, debe emitirse el bono mediante cédula de identidad; la identificación no puede retrasar la atención.",
+      "organization": "Superintendencia de Salud",
+      "published_at": "2026-12-01",
+      "document_date": null,
+      "source_id": "superdesalud-manual",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "identidad digital",
+        "biometría",
+        "salud digital",
+        "Isapres"
+      ],
+      "url": "https://www.superdesalud.gob.cl/noticias/2026/12/superintendencia-de-salud-desde-hoy-si-el-lector-de-huella-no-reconoce-a-una-persona-la-isapre-debera-garantizar-igual-la-emision-del-bono/",
+      "detail_url": "registro/2072c4efe246f82cbb8b25cd/"
+    },
+    {
+      "id": "press-manual-latribuna:curated:openai-biobio-20261201",
+      "title": "OpenAI para Chile: medios regionales examinan alcance del memorándum en Biobío",
+      "summary": "La Tribuna analiza la iniciativa derivada del memorándum de MinCiencia y OpenAI, que contempla explorar usos de inteligencia artificial en gestión pública, formación funcionaria y colaboración con emprendimientos chilenos. No se acredita una nueva inversión regional ni un contrato adjudicado.",
+      "organization": "La Tribuna",
+      "published_at": "2026-12-01",
+      "document_date": null,
+      "source_id": "press-manual-latribuna",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "OpenAI",
+        "inteligencia artificial",
+        "Biobío"
+      ],
+      "url": "https://www.latribuna.cl/innovacion/2026/12/01/openai-para-chile-que-implicaria-el-acuerdo-con-la-empresa-creadora-de-chatgpt-para-biobio.html",
+      "detail_url": "registro/06e140f7ef4ff7ef022b6bcd/"
+    },
+    {
+      "id": "press-manual-cienciaenchile:curated:corfo-ces-2027-20261201",
+      "title": "Ocho startups apoyadas por Corfo integrarán primera delegación oficial de Chile a CES 2027",
+      "summary": "Ciencia en Chile, con información atribuida a Corfo, informa que ocho de las diez startups seleccionadas cuentan con apoyo de la institución. La delegación incluye soluciones de inteligencia artificial, salud digital y ciberseguridad; la feria se realizará del 6 al 9 de enero de 2027.",
+      "organization": "Ciencia en Chile · Corfo",
+      "published_at": "2026-12-01",
+      "document_date": null,
+      "source_id": "press-manual-cienciaenchile",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Corfo",
+        "innovación",
+        "inteligencia artificial",
+        "ciberseguridad",
+        "CES 2027"
+      ],
+      "url": "https://www.cienciaenchile.cl/startups-apoyadas-por-corfo-lideran-la-primera-delegacion-chilena-que-participara-en-ces-2027/",
+      "detail_url": "registro/9617f271eb5dcd1ca53d6195/"
     }
   ]
 }

@@ -1,5 +1,54 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279008",
+    "title": "Mundo sorprende a algunos clientes con aumento de velocidad hasta 2 Gigas sin costo adicional",
+    "url": "https://pisapapeles.net/mundo-sorprende-a-algunos-clientes-con-aumento-de-velocidad-hasta-2-gigas-sin-costo-adicional/",
+    "content_hash": "5ec3400dfb3cfbd5792b6b24d93caff4b7693fbdbebd11a7752a702752885b95",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201123223.html",
+    "title": "CEO de Nvidia se defiende ante el Congreso de EEUU y descarta haber revelado información confidencial a supuesta espía china",
+    "url": "http://www.df.cl/empresas/multinacionales/ceo-de-nvidia-se-defiende-ante-el-congreso-de-eeuu-y-descarta-haber",
+    "content_hash": "44b28c2118aec924bc037eaabf9b354e82c0f1d3174f2d921173f83f96377aec",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201182734.html",
+    "title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",
+    "url": "http://www.df.cl/internacional/multinacionales/microsoft-evalua-invertir-en-el-sector-energetico-de-mexico-para-abastecer",
+    "content_hash": "04bb8d35a354731c021d35343794280355be22815178bd211487c43978e68c0d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329295",
+    "title": "Tokens y más seguridad: Así ve Mastercard el futuro de los pagos agénticos",
+    "url": "https://chocale.cl/2026/12/tokens-y-seguridad-mastercard-pagos-agenticos-jorn-lambert-chief-product-officer/",
+    "content_hash": "8a9c6b1d10aef45c90d35f5640e695f8be120ecff542551a91316a5abb606f9b",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
+    "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
+    "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
+    "content_hash": "60bea362aeaf48eae8d61795e945d3b90bf4169d52d6568edd385459162e8029",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201132116.html",
+    "title": "Inversionistas de OpenAI se inquietan por su valoración y ronda de US$ 20.000 millones avanza con dificultad",
+    "url": "http://www.df.cl/internacional/ft/inversionistas-de-openai-se-inquietan-por-su-valoracion-y-ronda-de-us",
+    "content_hash": "5adffcd036212b04db923564deac8c8cd2e83465f644201d8973744c13b2d3a4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201124526.html",
+    "title": "Saxo Bank vuelve a soltar sus cisnes negros: de la renuncia de Trump a la salida a bolsa de Lamine Yamal",
+    "url": "http://www.df.cl/senal-df/saxo-bank-vuelve-a-soltar-sus-cisnes-negros-de-la-renuncia-de-trump-a-la",
+    "content_hash": "c5ab293333732a92a997e8e1efe903f258b81dda1f55afcf530952907c7f7fc3",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "cgr-dictamenes:OF226785N26",
     "title": "Dictamen OF226785N26 · Cursa con alcances la resolución N° 55, de 2026, del Ministerio de Transportes y Telecomunicaciones",
     "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF226785N26/html",
@@ -21,31 +70,24 @@
     "reason": "editorial_review_required"
   },
   {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201124526.html",
-    "title": "Saxo Bank vuelve a soltar sus cisnes negros: de la renuncia de Trump a la salida a bolsa de Lamine Yamal",
-    "url": "http://www.df.cl/senal-df/saxo-bank-vuelve-a-soltar-sus-cisnes-negros-de-la-renuncia-de-trump-a-la",
-    "content_hash": "772cfd463f6f69d11d40a8f652491b1893300790a2eb185eecd179798575340d",
-    "reason": "out_of_scope"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201123223.html",
-    "title": "CEO de Nvidia se defiende ante el Congreso de EEUU y descarta haber revelado información confidencial a supuesta espía china",
-    "url": "http://www.df.cl/empresas/multinacionales/ceo-de-nvidia-se-defiende-ante-el-congreso-de-eeuu-y-descarta-haber",
-    "content_hash": "50db5e44b0e3762dd1f23b24062c37e131279ecb25448faebe6a652b68a61a6a",
-    "reason": "out_of_scope"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
-    "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
-    "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
-    "content_hash": "9d7cdc491ebfa12ba5520cd541c0b43db7e33022e286ec8e894196df24891c8d",
-    "reason": "editorial_review_required"
-  },
-  {
     "id": "press-general-chocale:https://chocale.cl/?p=326800",
     "title": "Diego González, CEO de Defontana: \"Vamos a tener que aceptar un colaborador digital\"",
     "url": "https://chocale.cl/2026/12/diego-gonzalez-ceo-de-defontana-vamos-a-tener-que-aceptar-un-colaborador-digital/",
     "content_hash": "26995cc71e947bb5dfe69a3b63b8457ab3aaa8f9ed104cfe90dad6d6810acecd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563703",
+    "title": "Puerto Varas dispondrá de sistema de transporte urbano regulado con 20 buses eléctricos",
+    "url": "https://www.revistaei.cl/puerto-varas-dispondra-de-sistema-de-transporte-urbano-regulado-con-20-buses-electricos/",
+    "content_hash": "9a5d842ec18dd376fa0c50f8b96f408ad7e0ac54fca500f94f4fde36c4149396",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-open-consultations:2026120191",
+    "title": "Establece requisitos para el otorgamiento del Reconocimiento de Entidades de Contraparte Central Extranjeras por la Comisión. Modifica el Capítulo 21-6 de la Recopilación Actualizada de Normas de Bancos.",
+    "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_documentos.php?id=2026120191",
+    "content_hash": "574beacef7cf6cb6c384c7ad416c8583c6f4cce59b3f077d980fa084f9affe91",
     "reason": "editorial_review_required"
   },
   {
@@ -171,7 +213,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "0f568adf287cc0f2309f13b19c5f9fea42b1801db728e8dce7e00da459a17fc1",
+    "content_hash": "c79427c2be87409690c2dca3b87ad82ee90426374ccef0cbb0f9b3a9d9b3d99a",
     "reason": "editorial_review_required"
   },
   {
@@ -2698,7 +2740,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "c7f5b6908c3fdc960cfeedc23c6fe5f9874a9b488b35214a64869de736b2ccf6",
+    "content_hash": "a13a582d0551196adbcbfeacb32db5fc3ff2afd5ba2b43fe2704f534467ea4e9",
     "reason": "editorial_review_required"
   },
   {
@@ -3265,7 +3307,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "363865cd5a736242ab2875a64134108f2d0425661684cb5eb10df851abc0e064",
+    "content_hash": "32b11896ec368956a9ebdb945f2bdc733a5186068bbeb7be93e5060e5601b146",
     "reason": "editorial_review_required"
   },
   {

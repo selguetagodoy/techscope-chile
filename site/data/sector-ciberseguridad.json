@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 287,
+  "count": 288,
   "items": [
+    {
+      "slug": "e81fa14c44cb414067c9b6a7",
+      "title": "Starlink - Campaña Fraudulenta",
+      "official_title": "Starlink - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 14:42 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01240/"
+    },
     {
       "slug": "4a9d43bec31d532fa796ed1c",
       "title": "Cyber Privacy 360: ANCI aborda ciberseguridad y protección de datos en la era de la IA",

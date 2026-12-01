@@ -1,7 +1,29 @@
 {
   "sector": "data-centers",
-  "count": 19,
+  "count": 21,
   "items": [
+    {
+      "slug": "cbdd78b3575b58580c59eadb",
+      "title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",
+      "official_title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 18:44 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "La tecnológica ya opera instalaciones en Querétaro y Ciudad Juárez, y se reunió con Pemex para analizar posibles apuestas.",
+      "url": "http://www.df.cl/internacional/multinacionales/microsoft-evalua-invertir-en-el-sector-energetico-de-mexico-para-abastecer"
+    },
+    {
+      "slug": "b056edca18355385f159356c",
+      "title": "En México es más caro construir data centers, pero el país tiene una ventaja competitiva frente a EU",
+      "official_title": "En México es más caro construir data centers, pero el país tiene una ventaja competitiva frente a EU",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 17:28 h de Chile",
+      "organization": "DPL News",
+      "summary": "Expansión El costo de capital para edificar centros de datos en México resulta más elevado que en otros mercados como en Dallas, Estados Unidos, o incluso que Chile y Colombia. Sin embargo, este aspecto no ahuyenta a la industria, la cual m",
+      "url": "https://dplnews.com/en-mexico-es-mas-caro-construir-data-centers-pero-el-pais-tiene-una-ventaja-competitiva-frente-a-eu/"
+    },
     {
       "slug": "4e45b711e285c08d157874a8",
       "title": "Data centers ¿en mi patio no?",

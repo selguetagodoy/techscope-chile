@@ -1,6 +1,6 @@
 {
   "sector": "ia-datos",
-  "count": 57,
+  "count": 60,
   "items": [
     {
       "slug": "33a007b1af685738296cc47e",
@@ -8,10 +8,32 @@
       "official_title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
       "type": "noticia",
       "date": "2026-12-01",
-      "date_label": "Publicado: 1 dic 2026, 11:58 h de Chile",
+      "date_label": "Publicado: 1 dic 2026, 15:53 h de Chile",
       "organization": "Diario Financiero Online",
-      "summary": "Se trata de Alemana Voice, un asistente de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente, el que ya registra más de 27 mil consultas m",
+      "summary": "Alemana Voice es un sistema de documentación clínica que procesa el diálogo entre el profesional de la salud y el paciente. A la fecha, registra más de 27 mil consultas médicas.",
       "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia"
+    },
+    {
+      "slug": "df9a60b48eda1491dafa45fd",
+      "title": "Inversionistas de OpenAI se inquietan por su valoración y ronda de US$ 20.000 millones avanza con dificultad",
+      "official_title": "Inversionistas de OpenAI se inquietan por su valoración y ronda de US$ 20.000 millones avanza con dificultad",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 14:09 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "El creador de ChatGPT ha tenido dificultades para completar su ronda de financiación incluso después de reducir el precio y el objetivo de recaudación de fondos.",
+      "url": "http://www.df.cl/internacional/ft/inversionistas-de-openai-se-inquietan-por-su-valoracion-y-ronda-de-us"
+    },
+    {
+      "slug": "edcb303acd4c0971ee874785",
+      "title": "Proyecto de ley que modifica el Código Penal y el Código Procesal Penal para agravar la responsabilidad penal por el uso de inteligencia artificial en la comisión de delitos y sancionar la generación y difusión no consentidas de representaciones íntimas o sexuales sintéticas",
+      "official_title": "Proyecto de ley que modifica el Código Penal y el Código Procesal Penal para agravar la responsabilidad penal por el uso de inteligencia artificial en la comisión de delitos y sancionar la generación y difusión no consentidas de representaciones íntimas o sexuales sintéticas",
+      "type": "proyecto",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 30 nov 2026, 21:00 h de Chile",
+      "organization": "Cámara de Diputadas y Diputados",
+      "summary": "Moción. Ingreso: 2026-12-01. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18932"
     },
     {
       "slug": "472c63235efc2009a61a784d",
@@ -23,6 +45,17 @@
       "organization": "Centro de Estudios Públicos (CEP)",
       "summary": "La encuesta difundida el 1 de diciembre entrevistó a 1.495 personas en 136 comunas. El 70% cree que la inteligencia artificial eliminará más empleos de los que creará. La publicación incluye un capítulo sobre adopción y percepciones de la IA.",
       "url": "https://www.cepchile.cl/encuesta/encuesta-cep-n-97-octubre-noviembre-2026/"
+    },
+    {
+      "slug": "06e140f7ef4ff7ef022b6bcd",
+      "title": "OpenAI para Chile: medios regionales examinan alcance del memorándum en Biobío",
+      "official_title": "OpenAI para Chile: medios regionales examinan alcance del memorándum en Biobío",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026",
+      "organization": "La Tribuna",
+      "summary": "La Tribuna analiza la iniciativa derivada del memorándum de MinCiencia y OpenAI, que contempla explorar usos de inteligencia artificial en gestión pública, formación funcionaria y colaboración con emprendimientos chilenos. No se acredita una nueva inversión regional ni un contrato adjudicado.",
+      "url": "https://www.latribuna.cl/innovacion/2026/12/01/openai-para-chile-que-implicaria-el-acuerdo-con-la-empresa-creadora-de-chatgpt-para-biobio.html"
     },
     {
       "slug": "9be7a0fb4c1a24ab00e33693",
