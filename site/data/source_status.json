@@ -99,7 +99,7 @@
       "url": "https://api.mercadopublico.cl/APISOCDS/OCDS/listaOCDSAgnoMes",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -144,7 +144,7 @@
       "url": "https://minctci.gob.cl/noticias/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -180,7 +180,7 @@
       "url": "https://www.tdlc.cl/noticias/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -252,7 +252,7 @@
       "url": "https://www.cmfchile.cl/portal/prensa/625/w4-propertyvalue-43349.html",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -261,7 +261,7 @@
       "url": "https://www.contraloria.cl/web/cgr/noticias",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -270,7 +270,7 @@
       "url": "https://www.economia.gob.cl/category/noticias-servicios",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -288,7 +288,7 @@
       "url": "https://csirt.gob.cl/rss/alertas",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -369,7 +369,7 @@
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -378,7 +378,7 @@
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?ultima=mes",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -441,7 +441,7 @@
       "url": "https://www.sofofa.cl/feed/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -531,7 +531,7 @@
       "url": "https://www.latercera.com/canal/tecnologia/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -540,7 +540,7 @@
       "url": "https://www.df.cl/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -558,7 +558,7 @@
       "url": "https://www.cnnchile.com/negocios/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
@@ -594,7 +594,7 @@
       "url": "https://www.revistaei.cl/feed/",
       "frequency_hours": 6,
       "last_success_at": "2026-11-30T23:18:37Z",
-      "status": "active",
+      "status": "partial",
       "diagnostic_code": null
     },
     {
