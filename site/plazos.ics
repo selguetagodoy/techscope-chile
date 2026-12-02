@@ -4,7 +4,7 @@ PRODID:-//TechScope Chile//Plazos regulatorios//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:primera-propuesta-consejeros-datos-2026@techscope-chile
-DTSTAMP:20261202T055908Z
+DTSTAMP:20261202T063404Z
 DTSTART;VALUE=DATE:20261203
 SUMMARY:Plazo legal para proponer al Senado la primera designación del Consejo de la Agencia de Protección de Datos (fecha calculada)
 DESCRIPTION:Ley 21.855\, artículo segundo: propuesta dentro de los diez días siguientes a su publicación (23-11-2026). Fecha final calculada\; el cumplimiento del hito debe verificarse por separado.
@@ -12,7 +12,7 @@ URL:https://www.bcn.cl/leychile/navegar?idNorma=1230520
 END:VEVENT
 BEGIN:VEVENT
 UID:anci-mfa-2026@techscope-chile
-DTSTAMP:20261202T055908Z
+DTSTAMP:20261202T063404Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:Estándar obligatorio de autenticación multifactor (MFA) (fecha calculada)
 DESCRIPTION:La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada\; confirmar cierre y hora en Portal de Reportes.
@@ -20,7 +20,7 @@ URL:https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/
 END:VEVENT
 BEGIN:VEVENT
 UID:tdlc-nc-556-25-audiencia@techscope-chile
-DTSTAMP:20261202T055908Z
+DTSTAMP:20261202T063404Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:Audiencia pública · Rol NC 556-25 · límites de tenencia de espectro
 DESCRIPTION:Aviso TDLC del 12/11/2026: audiencia fijada para el 30 de diciembre.
@@ -28,7 +28,7 @@ URL:https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publi
 END:VEVENT
 BEGIN:VEVENT
 UID:proteccion-datos-vigencia-2027@techscope-chile
-DTSTAMP:20261202T055908Z
+DTSTAMP:20261202T063404Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Entrada en vigencia del nuevo régimen de protección de datos personales
 DESCRIPTION:La Ley 21.855 fija expresamente el 15 de octubre de 2027 como nueva fecha de entrada en vigencia de la Ley 21.719.
