@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02T13:04:25Z",
-  "period_start": "2026-11-25T13:04:25Z",
-  "period_end": "2026-12-02T13:04:25Z",
+  "generated_at": "2026-12-02T15:07:51Z",
+  "period_start": "2026-11-25T15:07:51Z",
+  "period_end": "2026-12-02T15:07:51Z",
   "coverage": "parcial",
-  "item_count": 40,
+  "item_count": 43,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,6 +55,18 @@
       "regulatory_item": null
     },
     {
+      "id": "press-general-df-index:https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-02T12:43:26Z",
+      "last_change_at": "2026-12-02T15:05:29Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "superdesalud-manual:curated:circular-if-534-20261201",
       "title": "Chile: entra en vigencia alternativa de identificación digital para bonos electrónicos de Isapres",
       "summary": "La Superintendencia de Salud informa que desde el 1 de diciembre rige la Circular IF N° 534. Ante falla de huella y mecanismo auxiliar, debe emitirse el bono mediante cédula de identidad; la identificación no puede retrasar la atención.",
@@ -86,18 +98,6 @@
       "organization": "Diario Financiero Online",
       "published_at": "2026-11-27T23:07:44Z",
       "last_change_at": "2026-11-30T08:03:35Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-energiaestrategica:https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
-      "title": "\"Desfase\" entre conexiones de 24 meses y obras de hasta 8 años complica inversiones en data centers de Chile",
-      "summary": "Mientras los desarrolladores de data centers buscan conectarse en 24 meses, las obras de transmisión pueden demorar hasta ocho años. Generadora Metropolitana, Grupo Saesa y APsyste",
-      "url": "https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
-      "organization": "Energía Estratégica",
-      "published_at": "2026-11-30T12:01:42Z",
-      "last_change_at": "2026-11-30T19:05:33Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

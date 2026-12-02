@@ -1,7 +1,51 @@
 {
   "sector": "data-centers",
-  "count": 21,
+  "count": 25,
   "items": [
+    {
+      "slug": "665a3c75311c945f5b116e24",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "official_title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "type": "noticia",
+      "date": "2026-12-02",
+      "date_label": "Publicado: 2 dic 2026, 10:51 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "url": "http://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el"
+    },
+    {
+      "slug": "492a166c7d8441d4927d46aa",
+      "title": "Enap firma un memorándum de entendimiento para evaluar abastecimiento energético de data centers",
+      "official_title": "Enap firma un memorándum de entendimiento para evaluar abastecimiento energético de data centers",
+      "type": "noticia",
+      "date": "2026-12-02",
+      "date_label": "Publicado: 2 dic 2026, 09:55 h de Chile",
+      "organization": "Revista Electricidad",
+      "summary": "El proyecto en análisis contempla una solución energética en Magallanes, que combinaría generación renovable y térmica a gas natural, disponiendo de un suministro continuo para abastecer centros de datos. La entrada Enap",
+      "url": "https://www.revistaei.cl/enap-firma-un-memorandum-de-entendimiento-para-evaluar-abastecimiento-energetico-de-data-centers/"
+    },
+    {
+      "slug": "76f5a42943e201d5a1d00d26",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "official_title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "type": "noticia",
+      "date": "2026-12-02",
+      "date_label": "Publicado: 2 dic 2026, 09:43 h de Chile",
+      "organization": "Diario Financiero",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el"
+    },
+    {
+      "slug": "958c60a6a7fb4a8a17bb6b2a",
+      "title": "La infraestructura digital no se puede dar por hecha",
+      "official_title": "La infraestructura digital no se puede dar por hecha",
+      "type": "noticia",
+      "date": "2026-12-01",
+      "date_label": "Publicado: 1 dic 2026, 20:18 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "ROMINA GARRIDO SUBSECRETARIA DE TELECOMUNICACIONES",
+      "url": "http://www.df.cl/opinion/columnistas/la-infraestructura-digital-no-se-puede-dar-por-hecha"
+    },
     {
       "slug": "cbdd78b3575b58580c59eadb",
       "title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",

@@ -1,6 +1,183 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202094326.html",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-02T13:51:22Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "http://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "detail_url": "registro/665a3c75311c945f5b116e24/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159253",
+      "title": "Chile logró el hito local y regional de tener más lineas 5G que 4G, con 11,3 millones de conexiones",
+      "summary": "Chile logró un hito para su historia telco del país, pero también para la regional: logró 5G ser la tecnología móvil dominante al alcanzar los 11.323.267 accesos en septiembre de 2026, por encima de los 11.261.353 registrados con 4G. El bal",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-02T13:27:26Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/02/chile-logro-el-hito-local-y-regional-de-tener-mas-lineas-5g-que-4g-con-113-millones-de-conexiones/",
+      "detail_url": "registro/b367731d1557723e32f7e85c/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202084611.html",
+      "title": "UAI y Fondo de Cultura Económica lanzan libro que aborda los dilemas éticos de la inteligencia artificial",
+      "summary": "Circuitos Éticos. Once controversias en torno a la IA, contempla casos prácticos y preguntas para reflexionar sobre temas como el impacto de esta tecnología en el aprendizaje, la s",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-02T13:11:17Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/uai-y-fondo-de-cultura-economica-lanzan-libro-que-aborda-los-dilemas-eticos",
+      "detail_url": "registro/57e1559eb8bb4eded143ab00/"
+    },
+    {
+      "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563730",
+      "title": "Enap firma un memorándum de entendimiento para evaluar abastecimiento energético de data centers",
+      "summary": "El proyecto en análisis contempla una solución energética en Magallanes, que combinaría generación renovable y térmica a gas natural, disponiendo de un suministro continuo para abastecer centros de datos. La entrada Enap",
+      "organization": "Revista Electricidad",
+      "published_at": "2026-12-02T12:55:14Z",
+      "document_date": null,
+      "source_id": "press-special-revistaei",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.revistaei.cl/enap-firma-un-memorandum-de-entendimiento-para-evaluar-abastecimiento-energetico-de-data-centers/",
+      "detail_url": "registro/492a166c7d8441d4927d46aa/"
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-02T12:43:26Z",
+      "document_date": null,
+      "source_id": "press-general-df-index",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "detail_url": "registro/76f5a42943e201d5a1d00d26/"
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=50035",
+      "title": "Hito digital: el 5G supera por primera vez al 4G en Chile alcanzando 11 millones de conexiones",
+      "summary": "Las estadísticas de Subtel correspondientes al tercer trimestre de 2026 (a septiembre) muestran que el 5G registra un crecimiento interanual […]",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-12-02T12:02:25Z",
+      "document_date": null,
+      "source_id": "subtel-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+      "detail_url": "registro/11b62e97aef556a9d16c3c28/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/02/nos-estan-robando-el-cielo-jose-maza-critica-el-proyecto-de-1-millon-de-satelites-de-spacex.shtml",
+      "title": "\"Nos están robando el cielo\": José Maza critica el proyecto de 1 millón de satélites de SpaceX",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-02T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "satélite"
+      ],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/02/nos-estan-robando-el-cielo-jose-maza-critica-el-proyecto-de-1-millon-de-satelites-de-spacex.shtml",
+      "detail_url": "registro/59d52b8946cd77cae87f24b3/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=85334",
+      "title": "Regulación estatal de IA crece: informe CCIA",
+      "summary": "La industria tecnológica estadounidense encendió una alerta sobre el rumbo regulatorio de la inteligencia artificial. Casi todos los La entrada Regulación estatal de IA crece: informe CCIA se publicó primero en Veredictu",
+      "organization": "Veredictum",
+      "published_at": "2026-12-02T11:18:04Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/regulacion-estatal-de-ia-crece-informe-ccia/",
+      "detail_url": "registro/54009278a25b81821f4804da/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=85278",
+      "title": "Claudio Fuentes Maureira se suma al IEJ como consejero",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. El académico de la Facultad de Derecho de la Universidad La entrada Claudio Fuentes Maureira se suma al IEJ como consejero se publicó primero en Veredi",
+      "organization": "Veredictum",
+      "published_at": "2026-12-02T11:16:27Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-claudio-fuentes-maureira-se-suma-al-iej-como-consejero-udp/",
+      "detail_url": "registro/83b14c7ab74343db7f592dab/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=328952",
+      "title": "La IA ya atiende el teléfono de tu negocio, llama a clientes y pasa la llamada a tu equipo",
+      "summary": "La solución de Zadarma integra telefonía en la nube, automatización y un CRM en una misma plataforma, con nuevas opciones de inteligencia artificial para gestionar las comunicaciones de empresas y profesionales.",
+      "organization": "Chócale",
+      "published_at": "2026-12-02T06:12:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial",
+        "nube"
+      ],
+      "url": "https://chocale.cl/2026/12/la-ia-ya-atiende-el-telefono-de-tu-negocio-llama-a-clientes-y-pasa-la-llamada-a-tu-equipo/",
+      "detail_url": "registro/4556caae3a6dbc80f8691391/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201200911.html",
+      "title": "La infraestructura digital no se puede dar por hecha",
+      "summary": "ROMINA GARRIDO SUBSECRETARIA DE TELECOMUNICACIONES",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-01T23:18:25Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "http://www.df.cl/opinion/columnistas/la-infraestructura-digital-no-se-puede-dar-por-hecha",
+      "detail_url": "registro/958c60a6a7fb4a8a17bb6b2a/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261201/pags/20261201182734.html",
       "title": "\"Un gigante dormido\": Microsoft evalúa invertir en el sector energético de México para abastecer sus centros de datos",
       "summary": "La tecnológica ya opera instalaciones en Querétaro y Ciudad Juárez, y se reunió con Pemex para analizar posibles apuestas.",
