@@ -1,5 +1,35 @@
 [
   {
+    "id": "subtel-rss:curated:5g-supera-4g-20261202",
+    "source_id": "subtel-rss",
+    "external_id": "5g-supera-4g-20261202",
+    "record_type": "noticia",
+    "title": "SUBTEL: 5G supera al 4G con 11,32 millones de conexiones en Chile",
+    "summary": "Al cierre de septiembre, el 5G llegó a 11.323.267 accesos (+28,8% interanual) y el 4G a 11.261.353 (-14,5%). La fibra óptica representa el 88,4% de los accesos fijos. La cobertura de internet fija en hogares alcanza 77,6% en zonas urbanas y 26,8% en zonas rurales.",
+    "url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-02",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "5G",
+      "4G",
+      "telecomunicaciones",
+      "fibra óptica",
+      "brecha digital"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T17:59:00Z",
+    "last_seen_at": "2026-12-02T17:59:00Z",
+    "last_change_at": "2026-12-02T17:59:00Z",
+    "updated_at": "2026-12-02T17:59:00Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
     "id": "press-special-itsitio:curated:itsitio-dc",
     "source_id": "press-special-itsitio",
     "external_id": "itsitio-dc",
