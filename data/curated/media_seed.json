@@ -1,5 +1,39 @@
 [
   {
+    "id": "diario-oficial:CVE-2911244",
+    "source_id": "diario-oficial",
+    "external_id": "CVE-2911244",
+    "record_type": "norma",
+    "title": "SUBTEL modifica la concesión de infraestructura de ATC en San José de Maipo",
+    "summary": "El Decreto Exento N.º 1.258, publicado el 2 de diciembre en la edición 44.614, rectifica la dirección de una torre existente de ATC Sitios de Chile en San José de Maipo. El acto no autoriza un sitio nuevo ni establece plazos de instalación.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/02/2911244.pdf",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-02",
+    "document_date": "2026-10-27",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "Diario Oficial",
+      "Concesiones",
+      "Infraestructura de telecomunicaciones"
+    ],
+    "status": "publicado",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T21:51:51Z",
+    "last_seen_at": "2026-12-02T21:51:51Z",
+    "last_change_at": "2026-12-02T21:51:51Z",
+    "updated_at": "2026-12-02T21:51:51Z",
+    "cve": "CVE-2911244",
+    "gazette_section": "Normas Particulares",
+    "edition": "44614",
+    "instrument_type": "Decreto exento",
+    "instrument_number": "1.258",
+    "edition_url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/normas_particulares.php?date=02-12-2026&edition=44614",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
     "id": "enap-comunicados:curated:enap-ignis-magallanes-data-centers-20261202",
     "source_id": "enap-comunicados",
     "external_id": "enap-ignis-magallanes-data-centers-20261202",
