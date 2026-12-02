@@ -37,11 +37,21 @@ def attributed_media(record):
 def editorial_eligible(record):
     return record.get("editorial_status") in {"reviewed","source_validated","attributed_media"} or bool(record.get("regulatory_item"))
 
+def enap_ignis_coverage(record):
+    """Recognize this agreement across primary and press headlines, not mixed digests."""
+    title = normalized(record.get("title"))
+    return all(word in title for word in ("enap", "ignis", "magallanes")) and any(
+        word in title for word in ("data center", "centro de datos", "centros de datos")
+    )
+
+
 def editorial_score(record, now):
     """Transparent deterministic ranking; never upgrades source verification."""
     title=normalized(record.get("title"))
     subject=normalized(title+" "+str(record.get("summary") or ""))
     impact=5 if any(k in title for k in ("aprueba","despach","publica ley","ley ","sancion","multa","acus","fallo","vigencia","designa","renuncia")) else 4 if any(k in title for k in ("proyecto","consulta publica","acuerdo","inversion","presupuesto","anuncia","reglamento","resolucion","minister")) else 2
+    if record.get("source_id") == "enap-comunicados" and enap_ignis_coverage(record):
+        impact=max(4, impact)
     sector=5 if any(k in subject for k in MEDIA_TERMS) else 3
     published=publication_time(record)
     age=max(0,(now-published).total_seconds()/86400) if published else 30
@@ -55,6 +65,8 @@ def same_news_event(a,b):
     if a.get("record_type")!="noticia" or b.get("record_type")!="noticia" or a.get("source_id")==b.get("source_id"):return False
     pa,pb=publication_time(a),publication_time(b)
     if not pa or not pb or abs((pa-pb).total_seconds())>172800:return False
+    if enap_ignis_coverage(a) and enap_ignis_coverage(b):
+        return True
     ta,tb=normalized(a.get("title")),normalized(b.get("title"))
     if not ta or not tb:return False
     na,nb=set(re.findall(r"\d+(?:[.,-]\d+)*",ta)),set(re.findall(r"\d+(?:[.,-]\d+)*",tb))
@@ -183,11 +195,15 @@ def automatic_documentary(record):
     from urllib.parse import urlparse
     host=(urlparse(record.get("url","")).hostname or "").lower()
     allowed={"subtel-rss":"subtel.gob.cl","fne-rss":"fne.gob.cl","diario-oficial":"diariooficial.interior.gob.cl","camara-open-data":"camara.cl","anci-news":"anci.gob.cl","bcn-leychile":"leychile.cl","minciencia-news":"minctci.gob.cl","cgr-dictamenes":"contraloria.cl","tdlc-news":"tdlc.cl","cmf-comunicados":"cmfchile.cl","contraloria-noticias":"contraloria.cl","cplt-noticias":"consejotransparencia.cl","cne-prensa":"cne.cl","sernac-noticias":"sernac.cl","segegob-noticias":"msgg.gob.cl","economia-noticias":"economia.gob.cl","hacienda-noticias":"hacienda.cl","gobierno-noticias":"gob.cl","segpres-noticias":"minsegpres.gob.cl","camara-votaciones":"camara.cl","senado-documentos":"senado.cl"}
-    allowed.update({"csirt-alerts":"csirt.gob.cl","investchile-blog":"investchile.gob.cl"})
+    allowed.update({"csirt-alerts":"csirt.gob.cl","investchile-blog":"investchile.gob.cl","enap-comunicados":"enap.cl"})
     domain=allowed.get(source)
     if not domain or not (host==domain or host.endswith("."+domain) or (source=="sernac-noticias" and host in {"economia.gob.cl","www.economia.gob.cl"})):return False
     if source=="csirt-alerts":
         return record.get("record_type")=="alerta" and bool(re.search(r"/alertas/[^/]+",record.get("url") or "")) and record.get("source_state")=="ok"
+    if source=="enap-comunicados":
+        return (record.get("record_type")=="noticia" and record.get("source_state")=="ok"
+                and urlparse(record.get("url", "")).path.startswith("/sala-de-prensa/")
+                and any(t in title for t in ("data center", "centro de datos", "centros de datos")))
     if source=="investchile-blog":
         return record.get("record_type")=="noticia" and any(t in title for t in ("data center","centro de datos","tecnolog","servicios globales","inteligencia artificial","fintech","software","telecomunic","nube"))
     if source=="senado-documentos":return record.get("record_type") in {"indicacion","informe_legislativo"} and bool(record.get("bulletin") and record.get("document_kind") and record.get("official_identifier"))
