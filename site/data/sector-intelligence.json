@@ -59,7 +59,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-01T23:53:34-03:00",
+    "captured_at": "2026-12-02T15:07:48-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -429,66 +429,62 @@
     ]
   },
   "telecom": {
-    "market_source_url": "https://www.subtel.gob.cl/estadisticas-1o-semestre-subtel-el-5g-avanza-a-paso-firme-para-alcanzar-al-4g-y-brecha-se-reduce-a-solo-627-mil-conexiones/",
-    "market_period": "Junio de 2026",
+    "market_source_url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+    "market_period": "Septiembre de 2026",
     "market_segments": [
       {
         "label": "Internet móvil · conexiones",
-        "period": "Junio de 2026",
+        "period": "Septiembre de 2026",
         "shares": [
           {
             "operator": "Entel",
-            "share": 35.2
+            "share": 34.7
           },
           {
             "operator": "WOM",
-            "share": 24.3
+            "share": 23.9
           },
           {
             "operator": "ClaroVTR",
-            "share": 21.0
+            "share": 21.9
           },
           {
             "operator": "Movistar",
-            "share": 18.5
+            "share": 18.4
           },
           {
-            "operator": "Otros",
-            "share": 0.8
-          },
-          {
-            "operator": "Virgin",
-            "share": 0.2
+            "operator": "Otros (residual redondeado)",
+            "share": 1.1
           }
         ]
       },
       {
         "label": "Internet fija · conexiones",
-        "period": "Junio de 2026",
+        "period": "Septiembre de 2026",
         "shares": [
           {
             "operator": "Movistar",
-            "share": 26.5
+            "share": 26.4
           },
           {
             "operator": "ClaroVTR",
-            "share": 26.0
+            "share": 25.3
           },
           {
             "operator": "Mundo",
-            "share": 21.2
+            "share": 21.3
           },
           {
             "operator": "Entel",
-            "share": 11.0
-          },
-          {
-            "operator": "Otros",
-            "share": 9.2
+            "share": 11.3
           },
           {
             "operator": "GTD",
             "share": 6.2
+          },
+          {
+            "operator": "Otros (residual redondeado)",
+            "share": 9.5
           }
         ]
       }
@@ -577,7 +573,27 @@
         "period": "Consulta publicada nov 2025",
         "url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Publica_sobre_un_Tercer_Concurso_5G.pdf"
       }
-    ]
+    ],
+    "market_snapshot": {
+      "published_date": "2026-12-02",
+      "period": "2026-09",
+      "source_url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+      "mobile_connections": 22913065,
+      "mobile_connections_5g": 11323267,
+      "mobile_connections_4g": 11261353,
+      "mobile_connections_3g": 301784,
+      "mobile_connections_2g": 26661,
+      "growth_5g_yoy_pct": 28.8,
+      "growth_4g_yoy_pct": -14.5,
+      "fixed_connections": 4935966,
+      "fiber_connections": 4363160,
+      "fiber_share_pct": 88.4,
+      "satellite_connections": 195566,
+      "households_fixed_pct": 70.7,
+      "urban_households_fixed_pct": 77.6,
+      "rural_households_fixed_pct": 26.8,
+      "note": "Participaciones de otros operadores calculadas como residuo de los porcentajes publicados, sujeto a redondeo."
+    }
   },
   "commerce": {
     "id": "bcch-online-share",
@@ -7385,7 +7401,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-01T23:53:34-03:00",
+    "captured_at": "2026-12-02T15:07:48-03:00",
     "observations": [
       {
         "period": "2026-08",

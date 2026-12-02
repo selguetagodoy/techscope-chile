@@ -1,13 +1,29 @@
 {
-    "generated_at": "2026-12-02T15:45:45Z",
+    "generated_at": "2026-12-02T18:10:56Z",
     "runs": [
         {
             "conclusion": null,
+            "created_at": "2026-12-02T18:01:38Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/46935384904",
+            "id": 46935384904,
+            "status": "in_progress",
+            "updated_at": "2026-12-02T18:06:55Z"
+        },
+        {
+            "conclusion": "success",
+            "created_at": "2026-12-02T18:00:59Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/46935350684",
+            "id": 46935350684,
+            "status": "completed",
+            "updated_at": "2026-12-02T18:06:52Z"
+        },
+        {
+            "conclusion": "success",
             "created_at": "2026-12-02T15:45:19Z",
             "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/46918451662",
             "id": 46918451662,
-            "status": "in_progress",
-            "updated_at": "2026-12-02T15:45:23Z"
+            "status": "completed",
+            "updated_at": "2026-12-02T15:45:52Z"
         },
         {
             "conclusion": "success",
@@ -24,22 +40,6 @@
             "id": 46887534252,
             "status": "completed",
             "updated_at": "2026-12-02T13:04:37Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-02T09:15:26Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/46849162450",
-            "id": 46849162450,
-            "status": "completed",
-            "updated_at": "2026-12-02T09:16:14Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-02T08:43:27Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/46843941087",
-            "id": 46843941087,
-            "status": "completed",
-            "updated_at": "2026-12-02T08:44:00Z"
         }
     ]
 }

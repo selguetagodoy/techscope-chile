@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202150157.html",
+      "title": "Lo que debes saber a esta hora de la tarde",
+      "summary": "Suiza aumenta compra de metales a Chile + ENAP firma acuerdo para evaluar abastecimiento de data centers + Dólar sigue bajando",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-02T18:06:38Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "http://www.df.cl/doble-click/lo-que-debes-saber-a-esta-hora-de-la-tarde-vwpmg",
+      "detail_url": "registro/e2dbf2f56ef0d50bba97e4ed/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279146",
+      "title": "El 5G en Chile supera por primera vez al 4G mientras la fibra óptica domina el internet fijo",
+      "summary": "Lee la nota original en el siguiente link: El 5G en Chile supera por primera vez al 4G mientras la fibra óptica domina el internet fijo El 5G en Chile supera por primera vez al 4G según Subtel, mientras la fibra óptica y Starlink impulsan el internet fijo. Lee la nota original en el siguiente link:",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-02T17:41:49Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g",
+        "fibra",
+        "internet"
+      ],
+      "url": "https://pisapapeles.net/el-5g-en-chile-supera-por-primera-vez-al-4g-mientras-la-fibra-optica-domina-el-internet-fijo/",
+      "detail_url": "registro/2f3e173361fdc258a1c17a03/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202084611.html",
+      "title": "UAI y Fondo de Cultura Económica lanzan libro que aborda los dilemas éticos de la inteligencia artificial",
+      "summary": "Circuitos Éticos. Once controversias en torno a la IA, contempla casos prácticos y preguntas para reflexionar sobre temas como el impacto de esta tecnología en el aprendizaje, la s",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-02T15:56:43Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/uai-y-fondo-de-cultura-economica-lanzan-libro-que-aborda-los-dilemas-eticos",
+      "detail_url": "registro/57e1559eb8bb4eded143ab00/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202094326.html",
       "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
       "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
@@ -31,22 +81,6 @@
       ],
       "url": "https://www.telesemana.com/blog/2026/12/02/chile-logro-el-hito-local-y-regional-de-tener-mas-lineas-5g-que-4g-con-113-millones-de-conexiones/",
       "detail_url": "registro/b367731d1557723e32f7e85c/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202084611.html",
-      "title": "UAI y Fondo de Cultura Económica lanzan libro que aborda los dilemas éticos de la inteligencia artificial",
-      "summary": "Circuitos Éticos. Once controversias en torno a la IA, contempla casos prácticos y preguntas para reflexionar sobre temas como el impacto de esta tecnología en el aprendizaje, la s",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-02T13:11:17Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "inteligencia artificial"
-      ],
-      "url": "http://www.df.cl/df-lab/tech-empresas/uai-y-fondo-de-cultura-economica-lanzan-libro-que-aborda-los-dilemas-eticos",
-      "detail_url": "registro/57e1559eb8bb4eded143ab00/"
     },
     {
       "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563730",

@@ -1,17 +1,31 @@
 [
   {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202105628.html",
-    "title": "Canciller inicia gira por México, EEUU y Canadá: en agenda Alianza del Pacífico, atracción de inversiones y Valparaíso como sede de tratado de alta mar",
-    "url": "http://www.df.cl/economia-y-politica/politica/canciller-inicia-gira-por-mexico-eeuu-y-canada-en-agenda-alianza-del",
-    "content_hash": "6df9dc068be49ba1a1e322765cc79c7c3c8d59cfb344b1e0400238e339483424",
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159277",
+    "title": "La eSIM multiplicará por cinco sus conexiones en smartphones a 2031 y trasladará la batalla competitiva a los operadores",
+    "url": "https://www.telesemana.com/blog/2026/12/02/la-esim-multiplicara-por-cinco-sus-conexiones-en-smartphones-a-2031-y-trasladara-la-batalla-competitiva-a-los-operadores/",
+    "content_hash": "fd38d6d8043af3c179609cd29e3649b452a88cfdf4bd640805d77b4f9972481f",
     "reason": "out_of_scope"
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202084611.html",
     "title": "UAI y Fondo de Cultura Económica lanzan libro que aborda los dilemas éticos de la inteligencia artificial",
     "url": "http://www.df.cl/df-lab/tech-empresas/uai-y-fondo-de-cultura-economica-lanzan-libro-que-aborda-los-dilemas-eticos",
-    "content_hash": "eb1882350bbe06f9123b0cc6d400ec3dcc3a809c8d9f7244dea8d47775dac56e",
+    "content_hash": "7674f1b5ba2f426e4eeae594eed9098a1d7a181868a96ea375fc69bbae374554",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106741",
+    "title": "FNE aprueba de manera pura y simple la adquisición de ZIM por parte de Hapag-Lloyd",
+    "url": "https://www.fne.gob.cl/fne-aprueba-de-manera-pura-y-simple-la-adquisicion-de-zim-por-parte-de-hapag-lloyd/",
+    "content_hash": "76573f8310754d476d57572af0c3c53268a0da6ec30887983b5de29174d86224",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202105628.html",
+    "title": "Canciller inicia gira por México, EEUU y Canadá: en agenda Alianza del Pacífico, atracción de inversiones y Valparaíso como sede de tratado de alta mar",
+    "url": "http://www.df.cl/economia-y-politica/politica/canciller-inicia-gira-por-mexico-eeuu-y-canada-en-agenda-alianza-del",
+    "content_hash": "6df9dc068be49ba1a1e322765cc79c7c3c8d59cfb344b1e0400238e339483424",
+    "reason": "out_of_scope"
   },
   {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/02/nos-estan-robando-el-cielo-jose-maza-critica-el-proyecto-de-1-millon-de-satelites-de-spacex.shtml",
@@ -269,7 +283,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "e69324e4b06b350e48fb5bfd1cd57d04aa18cac7b03433778e90f0240ced1944",
+    "content_hash": "a1c564d89cc9d70039fdac453b3722c499aa248a56e2e74fe51c902b66d48d6b",
     "reason": "editorial_review_required"
   },
   {
@@ -2796,7 +2810,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "22394a21a17bf79f2cebb11e9ad869285795a2ec3422944d1ad3dbb324283e37",
+    "content_hash": "167caa594a942d2766f2064c1e52b4a34690190172f77c8d714ae0e67d7a44bb",
     "reason": "editorial_review_required"
   },
   {
@@ -3363,7 +3377,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "1a9be68a841829476c46afcc381a6b85ecf5b1ed8f1517f2712c4ac0c61c7b3f",
+    "content_hash": "35b4952e45d1fd066e980ce3ce5b7973e2be58a337bae0ee8874501841ea01c6",
     "reason": "editorial_review_required"
   },
   {
