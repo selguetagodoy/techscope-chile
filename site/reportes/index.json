@@ -1,5 +1,46 @@
 [
   {
+    "report_id": "20261202-daily",
+    "kind": "daily",
+    "title": "Corte del 2 de diciembre",
+    "generated_at": "2026-12-02T08:43:45Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-01T08:43:45Z",
+    "period_end": "2026-12-02T08:43:45Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "fne-rss:https://www.fne.gob.cl/?p=106727",
+      "press-general-chocale:https://chocale.cl/?p=328930",
+      "tdlc-news:https://www.tdlc.cl/el-tribunal-de-defensa-de-la-libre-competencia-aprobo-hoy-el-acuerdo-extrajudicial-n-42-2026-suscrito-entre-la-fiscalia-nacional-economica-e-i-med-s-a/",
+      "csirt-alerts:ACF26-01240",
+      "press-special-dpl:https://dplnews.com/?p=339012",
+      "press-manual-g5noticias:curated:chiletec-estrategia-20261201"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 11,
+    "agenda_ids": [
+      "imasons-conosur-20261202",
+      "acera-20261202",
+      "agenda-085661970c8ed241",
+      "agenda-3752351f7c0cf6f9",
+      "enlight-chile-20261203",
+      "tns-ia-20261203",
+      "agenda-f3305e8a32c5bcbf",
+      "uai-ciber-20261203",
+      "agenda-ae6fc0809b542fd8",
+      "agenda-e6d854a1da434613",
+      "agenda-36ace6cd07eae5af"
+    ],
+    "record_item_count": 6,
+    "regulatory_item_count": 0,
+    "item_count": 6,
+    "markdown_url": "reportes/2026/12/20261202-daily.md",
+    "text_url": "reportes/2026/12/20261202-daily.txt",
+    "html_url": "reportes/2026/12/20261202-daily.html",
+    "csv_url": "reportes/2026/12/20261202-daily.csv",
+    "pdf_url": "reportes/2026/12/20261202-daily.pdf"
+  },
+  {
     "report_id": "20261201-daily",
     "kind": "daily",
     "title": "Corte del 1 de diciembre",
