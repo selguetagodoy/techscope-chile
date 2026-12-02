@@ -213,7 +213,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "c79427c2be87409690c2dca3b87ad82ee90426374ccef0cbb0f9b3a9d9b3d99a",
+    "content_hash": "cd073a535453af98db75a2137a5b3ca3eee9b8f21cd3effcfc2af489f4bf23b4",
     "reason": "editorial_review_required"
   },
   {
@@ -2740,7 +2740,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "a13a582d0551196adbcbfeacb32db5fc3ff2afd5ba2b43fe2704f534467ea4e9",
+    "content_hash": "f0f9054d66c9f4ce1fff11d0c868d5c6d363f79f686e799170d999d44b8c8f02",
     "reason": "editorial_review_required"
   },
   {
@@ -3307,7 +3307,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "32b11896ec368956a9ebdb945f2bdc733a5186068bbeb7be93e5060e5601b146",
+    "content_hash": "c855d6f1e91c545b9a1636be7e7122a4b045f7fafd7a860c0af312fbaee4907d",
     "reason": "editorial_review_required"
   },
   {
@@ -5199,5 +5199,12 @@
     "url": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/de-pasillo/2026/11/07/ciberataques-a-servicios-esenciales-organismos-han-reportado-566-incidentes-significativos-en-2026.shtml",
     "content_hash": null,
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:curated:chile-eeuu-biometria-20261201",
+    "title": "Chile y Estados Unidos suscriben acuerdos de cooperación que incluyen intercambio biométrico",
+    "url": "https://www.df.cl/economia-y-politica/pais/chile-y-estados-unidos-suscriben-acuerdos-para-fortalecer-seguridad",
+    "content_hash": "0c838642452046bf0a48a3eaac479e4de9a08816",
+    "reason": "out_of_scope"
   }
 ]
