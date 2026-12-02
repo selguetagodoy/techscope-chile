@@ -473,5 +473,92 @@
     "updated_at": "2026-12-01T23:49:00Z",
     "capture_method": "manual_source_index",
     "content_hash": "47232c1d988cdbb1cae0ee3b2ab4f479aa994e69"
+  },
+  {
+    "source_id": "uc-manual",
+    "external_id": "uc-ciberataques-20261201",
+    "title": "Informe UC advierte aumento de ransomware y brechas de respuesta en Chile",
+    "summary": "El Programa de Derecho, Ciencia y Tecnología UC publicó el 1 de diciembre un análisis de ciberataques 2022–2026. Según el monitoreo privado citado, se registraron 37 víctimas chilenas de ransomware entre enero y septiembre de 2026, frente a 19 durante 2025. Los investigadores advierten subregistro y ausencia de una serie oficial única.",
+    "url": "https://visionuniversitaria.uc.cl/universidad-y-sociedad/aumento-de-los-ciberataques-en-chile/",
+    "organization": "Pontificia Universidad Católica de Chile",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "ciberseguridad",
+      "ransomware",
+      "ANCI",
+      "Chile"
+    ],
+    "id": "uc-manual:curated:uc-ciberataques-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T02:55:00Z",
+    "last_seen_at": "2026-12-02T02:55:00Z",
+    "last_change_at": "2026-12-02T02:55:00Z",
+    "updated_at": "2026-12-02T02:55:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "4ca73575e17cc06d6a9812abc75d19fa48f15fb7"
+  },
+  {
+    "source_id": "press-general-df",
+    "external_id": "chile-eeuu-biometria-20261201",
+    "title": "Chile y Estados Unidos suscriben acuerdos de cooperación que incluyen intercambio biométrico",
+    "summary": "Diario Financiero informó el 1 de diciembre a las 19:15 la firma de tres acuerdos de cooperación fronteriza y aduanera entre Chile y Estados Unidos. Uno aborda identificación biométrica; el alcance y las garantías específicas requieren revisar los textos de los instrumentos.",
+    "url": "https://www.df.cl/economia-y-politica/pais/chile-y-estados-unidos-suscriben-acuerdos-para-fortalecer-seguridad",
+    "organization": "Diario Financiero",
+    "category_ids": [
+      "c02",
+      "c03"
+    ],
+    "tags": [
+      "datos personales",
+      "biometría",
+      "interoperabilidad",
+      "Chile"
+    ],
+    "id": "press-general-df:curated:chile-eeuu-biometria-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01T22:15:00Z",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T02:55:00Z",
+    "last_seen_at": "2026-12-02T02:55:00Z",
+    "last_change_at": "2026-12-02T02:55:00Z",
+    "updated_at": "2026-12-02T02:55:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "0c838642452046bf0a48a3eaac479e4de9a08816"
+  },
+  {
+    "source_id": "press-manual-g5noticias",
+    "external_id": "chiletec-estrategia-20261201",
+    "title": "Chiletec plantea estrategia de Estado para exportar tecnología y desarrollar talento digital",
+    "summary": "G5noticias publicó el 1 de diciembre a las 16:47 declaraciones de Chiletec formuladas en su cena anual del 24 de noviembre. El gremio propone metas de largo plazo en exportaciones, empleo y talento, compras públicas innovadoras y reconversión en IA y ciberseguridad. Es una propuesta gremial, no una nueva política aprobada.",
+    "url": "https://g5noticias.cl/2026/12/01/encuentro-anual-del-sector-chiletec-insta-a-posicionar-a-chile-como-hubtecnologico-regional-y-potenciar-sus-exportaciones/",
+    "organization": "G5noticias · Chiletec",
+    "category_ids": [
+      "c04",
+      "c07",
+      "c08"
+    ],
+    "tags": [
+      "Chiletec",
+      "economía digital",
+      "inteligencia artificial",
+      "exportaciones"
+    ],
+    "id": "press-manual-g5noticias:curated:chiletec-estrategia-20261201",
+    "record_type": "noticia",
+    "published_at": "2026-12-01T19:47:00Z",
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T02:55:00Z",
+    "last_seen_at": "2026-12-02T02:55:00Z",
+    "last_change_at": "2026-12-02T02:55:00Z",
+    "updated_at": "2026-12-02T02:55:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "95e6429a2d071ff2f874ef959b2cfc64bdf99527"
   }
 ]
