@@ -1,5 +1,64 @@
 [
   {
+    "id": "enap-comunicados:curated:enap-ignis-magallanes-data-centers-20261202",
+    "source_id": "enap-comunicados",
+    "external_id": "enap-ignis-magallanes-data-centers-20261202",
+    "record_type": "noticia",
+    "title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
+    "summary": "El 2 de diciembre ENAP informó la firma de un memorando no vinculante con IGNIS. Evaluarán la factibilidad técnico-económica de combinar energía eólica y generación a gas natural para futuros centros de datos, incluido el posible uso de infraestructura existente. No implica una inversión aprobada ni el ingreso de un proyecto al SEIA.",
+    "url": "https://www.enap.cl/sala-de-prensa/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers",
+    "organization": "Empresa Nacional del Petróleo (ENAP)",
+    "published_at": "2026-12-02",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "Data centers",
+      "Energía",
+      "Magallanes",
+      "ENAP",
+      "IGNIS"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T21:49:01Z",
+    "last_seen_at": "2026-12-02T21:49:01Z",
+    "last_change_at": "2026-12-02T21:49:01Z",
+    "updated_at": "2026-12-02T21:49:01Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
+    "id": "subtel-rss:curated:subtel-caf-respuestas-gobernanza-digital-20261201",
+    "source_id": "subtel-rss",
+    "external_id": "subtel-caf-respuestas-gobernanza-digital-20261201",
+    "record_type": "noticia",
+    "title": "SUBTEL publica respuestas para la licitación del estudio de gobernanza digital",
+    "summary": "La Resolución Exenta N.º 2.261 aprueba las respuestas y aclaraciones al estudio de fortalecimiento institucional de SUBTEL en el marco de la cooperación con CAF. Las respuestas anuncian extender el cierre al 29 de diciembre a las 23:59, sujeto a un acto separado; el cronograma oficial consultado el 2 de diciembre aún muestra el 17 de diciembre a las 23:59.",
+    "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/RE-2.261-de-26-Aprueba-Respustas-a-Consultas-Estudio-Gobernanza.pdf",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-01",
+    "category_ids": [
+      "c01",
+      "c02"
+    ],
+    "tags": [
+      "SUBTEL",
+      "CAF",
+      "Gobernanza digital",
+      "Licitación pública"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-02T21:49:01Z",
+    "last_seen_at": "2026-12-02T21:49:01Z",
+    "last_change_at": "2026-12-02T21:49:01Z",
+    "updated_at": "2026-12-02T21:49:01Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
     "id": "subtel-rss:curated:5g-supera-4g-20261202",
     "source_id": "subtel-rss",
     "external_id": "5g-supera-4g-20261202",
