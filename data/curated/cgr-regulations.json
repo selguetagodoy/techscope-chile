@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:15:57.502351+00:00",
+  "generated_at": "2026-12-02T13:04:24.203160+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -2199,14 +2199,25 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-01",
+          "action": "Reunión",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Justicia y Derechos Humanos.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto107just.pdf/f75680ee-04ef-deab-79b2-daa21e04315f"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-10-22",
-        "action": "Análisis",
+        "date": "2026-12-01",
+        "action": "Reunión",
         "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
+        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Justicia y Derechos Humanos.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto107just.pdf/f75680ee-04ef-deab-79b2-daa21e04315f"
+        ]
       },
       "relevant": true,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
@@ -9267,16 +9278,28 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/0/Dto+95-2026+Sub+Transportes+2%C2%B0+ingreso.pdf/4a12fef2-f9b8-11a4-d827-216713946daf"
           ]
+        },
+        {
+          "date": "2026-12-01",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación",
+          "observation": "Documento distribuido al Comité de Transportes",
+          "documents": []
+        },
+        {
+          "date": "2026-12-01",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
         }
       ],
       "last_action": {
         "date": "2026-12-01",
-        "action": "2° Ingreso CGR",
-        "unit": "Oficina General de Partes",
-        "observation": "Aprueba reglamento de la Ley N° 21.553, que regula a las aplicaciones de transporte remunerado de pasajeros y los servicios que a través de ellas se presten y deja sin efecto el decreto supremo N° 1, de 2024, del Ministerio de Transportes y Telecomunicaciones",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/0/Dto+95-2026+Sub+Transportes+2%C2%B0+ingreso.pdf/4a12fef2-f9b8-11a4-d827-216713946daf"
-        ]
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
       },
       "relevant": true,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
@@ -11244,6 +11267,35 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "18df63cf773b2e0eadc1",
+      "title": "Establece las características técnicas de los repositorios digitales que deberán llevar los funcionarios de la segunda serie del escalafón secundario del Poder Judicial",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-01",
+        "action": "Reunión",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Justicia y Derechos Humanos.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto107just.pdf/f75680ee-04ef-deab-79b2-daa21e04315f"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "51d5d9b88480b33f8b44",
+      "title": "Aprueba reglamento de la Ley N° 21.553, que regula a las aplicaciones de transporte remunerado de pasajeros y los servicios que a través de ellas se presten y deja sin efecto el decreto supremo N° 1, de 2024, del Ministerio de Transportes y Telecomunicaciones.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-01",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }
