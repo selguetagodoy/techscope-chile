@@ -1,56 +1,167 @@
 {
-  "market_source_url": "https://www.subtel.gob.cl/estadisticas-1o-semestre-subtel-el-5g-avanza-a-paso-firme-para-alcanzar-al-4g-y-brecha-se-reduce-a-solo-627-mil-conexiones/",
-  "market_period": "Junio de 2026",
+  "market_source_url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+  "market_period": "Septiembre de 2026",
   "market_segments": [
     {
       "label": "Internet móvil · conexiones",
-      "period": "Junio de 2026",
+      "period": "Septiembre de 2026",
       "shares": [
-        {"operator": "Entel", "share": 35.2},
-        {"operator": "WOM", "share": 24.3},
-        {"operator": "ClaroVTR", "share": 21.0},
-        {"operator": "Movistar", "share": 18.5},
-        {"operator": "Otros", "share": 0.8},
-        {"operator": "Virgin", "share": 0.2}
+        {
+          "operator": "Entel",
+          "share": 34.7
+        },
+        {
+          "operator": "WOM",
+          "share": 23.9
+        },
+        {
+          "operator": "ClaroVTR",
+          "share": 21.9
+        },
+        {
+          "operator": "Movistar",
+          "share": 18.4
+        },
+        {
+          "operator": "Otros (residual redondeado)",
+          "share": 1.1
+        }
       ]
     },
     {
       "label": "Internet fija · conexiones",
-      "period": "Junio de 2026",
+      "period": "Septiembre de 2026",
       "shares": [
-        {"operator": "Movistar", "share": 26.5},
-        {"operator": "ClaroVTR", "share": 26.0},
-        {"operator": "Mundo", "share": 21.2},
-        {"operator": "Entel", "share": 11.0},
-        {"operator": "Otros", "share": 9.2},
-        {"operator": "GTD", "share": 6.2}
+        {
+          "operator": "Movistar",
+          "share": 26.4
+        },
+        {
+          "operator": "ClaroVTR",
+          "share": 25.3
+        },
+        {
+          "operator": "Mundo",
+          "share": 21.3
+        },
+        {
+          "operator": "Entel",
+          "share": 11.3
+        },
+        {
+          "operator": "GTD",
+          "share": 6.2
+        },
+        {
+          "operator": "Otros (residual redondeado)",
+          "share": 9.5
+        }
       ]
     }
   ],
   "spectrum_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Fundamento_Consulta_publica_3er_concurso_5G.pdf",
   "spectrum": [
-    {"band": "700 MHz", "assignments": "Entel 30 MHz · Movistar 20 MHz · Claro 20 MHz · WOM 20 MHz", "note": "Asignaciones concesionadas; el concurso 5G exigió cobertura en 366 localidades rurales o aisladas."},
-    {"band": "AWS-E", "assignments": "WOM 30 MHz", "note": "Bloque adjudicado en el concurso 5G de 2020."},
-    {"band": "3,5 GHz", "assignments": "Entel 100 MHz · Telefónica 50 MHz · WOM 50 MHz · Claro 50 MHz; más 50 MHz adjudicados a Claro en 2024", "note": "La SUBTEL abrió consulta para una eventual nueva asignación; revisar bases y actos vigentes."},
-    {"band": "26 GHz", "assignments": "Entel 400 MHz · Claro 400 MHz; WOM 400 MHz adjudicados originalmente", "note": "WOM renunció a su concesión de 26 GHz en julio de 2024, según SUBTEL."}
+    {
+      "band": "700 MHz",
+      "assignments": "Entel 30 MHz · Movistar 20 MHz · Claro 20 MHz · WOM 20 MHz",
+      "note": "Asignaciones concesionadas; el concurso 5G exigió cobertura en 366 localidades rurales o aisladas."
+    },
+    {
+      "band": "AWS-E",
+      "assignments": "WOM 30 MHz",
+      "note": "Bloque adjudicado en el concurso 5G de 2020."
+    },
+    {
+      "band": "3,5 GHz",
+      "assignments": "Entel 100 MHz · Telefónica 50 MHz · WOM 50 MHz · Claro 50 MHz; más 50 MHz adjudicados a Claro en 2024",
+      "note": "La SUBTEL abrió consulta para una eventual nueva asignación; revisar bases y actos vigentes."
+    },
+    {
+      "band": "26 GHz",
+      "assignments": "Entel 400 MHz · Claro 400 MHz; WOM 400 MHz adjudicados originalmente",
+      "note": "WOM renunció a su concesión de 26 GHz en julio de 2024, según SUBTEL."
+    }
   ],
   "portability": {
     "summary": "Portabilidad móvil neta en septiembre de 2026. La tasa móvil proyectada para el año, calculada sobre los últimos 12 meses, fue 13,1%.",
     "source_url": "https://www.portabilidadnumerica.cl/wp-content/uploads/2026/11/Reporte_Portabilidad_2026-09-30_v1.pdf",
     "operators": [
-      {"operator": "Claro", "net_portability": 26124},
-      {"operator": "Mundo", "net_portability": 1165},
-      {"operator": "OPS", "net_portability": 532},
-      {"operator": "WOM", "net_portability": -14851},
-      {"operator": "Movistar", "net_portability": -6956},
-      {"operator": "Entel", "net_portability": -6470}
+      {
+        "operator": "Claro",
+        "net_portability": 26124
+      },
+      {
+        "operator": "Mundo",
+        "net_portability": 1165
+      },
+      {
+        "operator": "OPS",
+        "net_portability": 532
+      },
+      {
+        "operator": "WOM",
+        "net_portability": -14851
+      },
+      {
+        "operator": "Movistar",
+        "net_portability": -6956
+      },
+      {
+        "operator": "Entel",
+        "net_portability": -6470
+      }
     ]
   },
   "fdt_projects": [
-    {"project": "Fibra Óptica Nacional (FON)", "status": "Informe SUBTEL: macrozonas de Arica y Parinacota a Centro Sur 100% en operación; Macrozona Sur de Los Ríos en operación y Sur al 88% implementado. En agosto de 2026 SUBTEL ordenó cobro de garantías por incumplimientos de disponibilidad en cinco macrozonas adjudicadas a WOM.", "period": "Informe nacional 1.er trimestre de 2026; resolución de cobro 3 ago 2026", "url": "https://www.subtel.gob.cl/subsecretaria-de-telecomunicaciones-ordena-cobro-integro-de-garantias-a-wom-por-incumplimientos-en-fibra-optica-nacional-fon/"},
-    {"project": "Fibra Óptica Austral (FOA)", "status": "100% en operación en el informe de avance del FDT.", "period": "Informe nacional 1.er trimestre de 2026", "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Informe_Nacional_1er_Trim_2026.pdf"},
-    {"project": "Contraprestación 5G · banda 700 MHz", "status": "366 localidades; informe FDT registra 100% en operación.", "period": "Informe nacional 1.er trimestre de 2026", "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Informe_Nacional_1er_Trim_2026.pdf"},
-    {"project": "Concurso 5G · obligaciones WOM", "status": "SUBTEL mantiene hito de alcanzar el 100% de la infraestructura comprometida desplegada y recepcionada; ordenó cobros por incumplimiento.", "period": "Hito exigible: 31 dic 2026; comunicado consultado 29 nov 2026", "url": "https://www.subtel.gob.cl/subtel-ejecuta-cobros-por-us-26-millones-a-wom-por-incumplimientos-en-el-despliegue-de-la-red-5g/"},
-    {"project": "Nuevo concurso 5G · 3,5 GHz", "status": "Consulta pública sobre necesidades y condiciones de una eventual nueva asignación; no equivale a concurso adjudicado.", "period": "Consulta publicada nov 2025", "url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Publica_sobre_un_Tercer_Concurso_5G.pdf"}
-  ]
+    {
+      "project": "Fibra Óptica Nacional (FON)",
+      "status": "Informe SUBTEL: macrozonas de Arica y Parinacota a Centro Sur 100% en operación; Macrozona Sur de Los Ríos en operación y Sur al 88% implementado. En agosto de 2026 SUBTEL ordenó cobro de garantías por incumplimientos de disponibilidad en cinco macrozonas adjudicadas a WOM.",
+      "period": "Informe nacional 1.er trimestre de 2026; resolución de cobro 3 ago 2026",
+      "url": "https://www.subtel.gob.cl/subsecretaria-de-telecomunicaciones-ordena-cobro-integro-de-garantias-a-wom-por-incumplimientos-en-fibra-optica-nacional-fon/"
+    },
+    {
+      "project": "Fibra Óptica Austral (FOA)",
+      "status": "100% en operación en el informe de avance del FDT.",
+      "period": "Informe nacional 1.er trimestre de 2026",
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Informe_Nacional_1er_Trim_2026.pdf"
+    },
+    {
+      "project": "Contraprestación 5G · banda 700 MHz",
+      "status": "366 localidades; informe FDT registra 100% en operación.",
+      "period": "Informe nacional 1.er trimestre de 2026",
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/04/Informe_Nacional_1er_Trim_2026.pdf"
+    },
+    {
+      "project": "Concurso 5G · obligaciones WOM",
+      "status": "SUBTEL mantiene hito de alcanzar el 100% de la infraestructura comprometida desplegada y recepcionada; ordenó cobros por incumplimiento.",
+      "period": "Hito exigible: 31 dic 2026; comunicado consultado 29 nov 2026",
+      "url": "https://www.subtel.gob.cl/subtel-ejecuta-cobros-por-us-26-millones-a-wom-por-incumplimientos-en-el-despliegue-de-la-red-5g/"
+    },
+    {
+      "project": "Nuevo concurso 5G · 3,5 GHz",
+      "status": "Consulta pública sobre necesidades y condiciones de una eventual nueva asignación; no equivale a concurso adjudicado.",
+      "period": "Consulta publicada nov 2025",
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2025/11/Resumen_Consulta_Publica_sobre_un_Tercer_Concurso_5G.pdf"
+    }
+  ],
+  "market_snapshot": {
+    "published_date": "2026-12-02",
+    "period": "2026-09",
+    "source_url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+    "mobile_connections": 22913065,
+    "mobile_connections_5g": 11323267,
+    "mobile_connections_4g": 11261353,
+    "mobile_connections_3g": 301784,
+    "mobile_connections_2g": 26661,
+    "growth_5g_yoy_pct": 28.8,
+    "growth_4g_yoy_pct": -14.5,
+    "fixed_connections": 4935966,
+    "fiber_connections": 4363160,
+    "fiber_share_pct": 88.4,
+    "satellite_connections": 195566,
+    "households_fixed_pct": 70.7,
+    "urban_households_fixed_pct": 77.6,
+    "rural_households_fixed_pct": 26.8,
+    "note": "Participaciones de otros operadores calculadas como residuo de los porcentajes publicados, sujeto a redondeo."
+  }
 }
