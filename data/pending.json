@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202170120.html",
+    "title": "Estos son los cinco consejeros que propuso Kast al Congreso para la Agencia de Protección de Datos",
+    "url": "http://www.df.cl/df-lab/tech-empresas/estos-son-los-cinco-consejeros-que-propuso-kast-al-congreso-para-la-agencia",
+    "content_hash": "60a25a425b95422aa69786a3a7c0635a327075ee1ea2064cb7231e873b694e38",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106752",
+    "title": "Cinco abogados y un científico de datos se integraron a la FNE",
+    "url": "https://www.fne.gob.cl/cinco-abogados-y-un-cientifico-de-datos-se-integraron-a-la-fne/",
+    "content_hash": "811519e9b2298bebee8858491e51b276d635e9771d9d7f1e95795ca31541afbe",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159285",
+    "title": "México lanzó alertas móviles para huracanes, tsunamis y lluvias severas",
+    "url": "https://www.telesemana.com/blog/2026/12/02/mexico-lanzo-alertas-moviles-para-huracanes-tsunamis-y-lluvias-severas/",
+    "content_hash": "7c1a216e5271f0afcef363b4caef2652a4c28ed884a98c0023592ea52fada82c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329586",
+    "title": "Mastercard ve a las stablecoins como aliadas de las tarjetas",
+    "url": "https://chocale.cl/2026/12/mastercard-ve-a-las-stablecoins-como-aliadas-de-las-tarjetas/",
+    "content_hash": "df358b5e1ed122966b9b29944b1aa99e412a27213e990d4e3c295940e7837874",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159283",
+    "title": "Corea del Sur busca su próximo milagro económico universalizando la inteligencia artificial",
+    "url": "https://www.telesemana.com/blog/2026/12/02/corea-del-sur-busca-su-proximo-milagro-economico-universalizando-la-inteligencia-artificial/",
+    "content_hash": "33f28fae24c6e7f31a64b7a4821fa25ab42513326e868a88ecb4c9f562ecda73",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-telesemana:https://www.telesemana.com/?p=159277",
     "title": "La eSIM multiplicará por cinco sus conexiones en smartphones a 2031 y trasladará la batalla competitiva a los operadores",
     "url": "https://www.telesemana.com/blog/2026/12/02/la-esim-multiplicara-por-cinco-sus-conexiones-en-smartphones-a-2031-y-trasladara-la-batalla-competitiva-a-los-operadores/",
@@ -283,7 +318,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "a1c564d89cc9d70039fdac453b3722c499aa248a56e2e74fe51c902b66d48d6b",
+    "content_hash": "075fc140451b3e82638c8874e6d7d37e453638c5243966e8aaadbcb0d5954513",
     "reason": "editorial_review_required"
   },
   {
@@ -2810,7 +2845,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "167caa594a942d2766f2064c1e52b4a34690190172f77c8d714ae0e67d7a44bb",
+    "content_hash": "ec02a48ebac0048f924a1fee6a24c9d9b3762c49ccd4fb18eacae280de39d4a6",
     "reason": "editorial_review_required"
   },
   {
@@ -3377,7 +3412,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "35b4952e45d1fd066e980ce3ce5b7973e2be58a337bae0ee8874501841ea01c6",
+    "content_hash": "4e897a01edb68a40d47e014b718a7c1d8de0418dea4fd96c145c903d4ccd58e9",
     "reason": "editorial_review_required"
   },
   {

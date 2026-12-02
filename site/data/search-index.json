@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202170120.html",
+      "title": "Estos son los cinco consejeros que propuso Kast al Congreso para la Agencia de Protección de Datos",
+      "summary": "El gobierno optó por Sandra Quijada, Carmen Domínguez, Leonardo Soto, Juan Francisco Galli y Roberto Godoy. Será revisada en las comisiones de Constitución y Economía unidas. Para",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-02T21:39:52Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "protección de datos"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/estos-son-los-cinco-consejeros-que-propuso-kast-al-congreso-para-la-agencia",
+      "detail_url": "registro/63b2ad619f6f8cad8eab9b93/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106774",
+      "title": "Resolución de archivo sobre informe a SUBTEL sobre solicitud de Entel Telefonía Local S.A. de adicionar prestaciones a concesiones de servicio público telefónico.",
+      "summary": "",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-02T20:32:56Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.fne.gob.cl/resolucion-de-archivo-sobre-informe-a-subtel-sobre-solicitud-de-entel-telefonia-local-s-a-de-adicionar-prestaciones-a-concesiones-de-servicio-publico-telefonico/",
+      "detail_url": "registro/3f86f121988d8072d059e21a/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106768",
+      "title": "Informe de archivo sobre informe a SUBTEL sobre solicitud de Entel Telefonía Local S.A. de adicionar prestaciones a concesiones de servicio público telefónico.",
+      "summary": "",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-02T20:28:58Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.fne.gob.cl/informe-de-archivo-sobre-informe-a-subtel-sobre-solicitud-de-entel-telefonia-local-s-a-de-adicionar-prestaciones-a-concesiones-de-servicio-publico-telefonico/",
+      "detail_url": "registro/1105a445bd458cd66c264d3e/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159283",
+      "title": "Corea del Sur busca su próximo milagro económico universalizando la inteligencia artificial",
+      "summary": "A este paso voy a tener que plantearme seriamente instalarme en Seúl. Hace apenas dos días analizábamos en TeleSemana.com el experimento que está poniendo en marcha Corea del Sur para monetizar el 5G SA y hoy volvemos a fijar nuestra atenci",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-02T19:35:19Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g",
+        "inteligencia artificial"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/02/corea-del-sur-busca-su-proximo-milagro-economico-universalizando-la-inteligencia-artificial/",
+      "detail_url": "registro/7d96e23d25ddd6528f8f2232/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=329545",
+      "title": "Con más de 11 millones de conexiones: 5G supera por primera vez al 4G en Chile",
+      "summary": "La Subtel informó que, a septiembre de 2026, las conexiones 5G crecieron un 28,8% en doce meses, mientras que los accesos mediante tecnología 4G disminuyeron un 14,5% en el mismo período.",
+      "organization": "Chócale",
+      "published_at": "2026-12-02T19:26:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://chocale.cl/2026/12/con-mas-de-11-millones-de-conexiones-5g-supera-por-primera-vez-al-4g-en-chile/",
+      "detail_url": "registro/d6287f7af717a31a9e8e93f4/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202150157.html",
       "title": "Lo que debes saber a esta hora de la tarde",
       "summary": "Suiza aumenta compra de metales a Chile + ENAP firma acuerdo para evaluar abastecimiento de data centers + Dólar sigue bajando",
@@ -113,6 +190,22 @@
       ],
       "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
       "detail_url": "registro/76f5a42943e201d5a1d00d26/"
+    },
+    {
+      "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563751",
+      "title": "Chile alcanza los 5.000 buses eléctricos",
+      "summary": "El titular de Obras Públicas y Transportes y Telecomunicaciones detalló que ya hay 500 unidades de este tipo en regiones y 4.500 en la RM. La entrada Chile alcanza los 5.000 buses eléctricos se publicó primero en Revista",
+      "organization": "Revista Electricidad",
+      "published_at": "2026-12-02T12:08:00Z",
+      "document_date": null,
+      "source_id": "press-special-revistaei",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.revistaei.cl/chile-alcanza-los-5-000-buses-electricos/",
+      "detail_url": "registro/0847736983db191c96ac04f4/"
     },
     {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=50035",
@@ -15127,6 +15220,63 @@
       "tags": [],
       "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=24895&tipodoc=info",
       "detail_url": "registro/8b7880b69ffa15ff95384260/"
+    },
+    {
+      "id": "diario-oficial:CVE-2911244",
+      "title": "SUBTEL modifica la concesión de infraestructura de ATC en San José de Maipo",
+      "summary": "El Decreto Exento N.º 1.258, publicado el 2 de diciembre en la edición 44.614, rectifica la dirección de una torre existente de ATC Sitios de Chile en San José de Maipo. El acto no autoriza un sitio nuevo ni establece plazos de instalación.",
+      "organization": "Subsecretaría de Telecomunicaciones",
+      "published_at": "2026-12-02",
+      "document_date": "2026-10-27",
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "Diario Oficial",
+        "Concesiones",
+        "Infraestructura de telecomunicaciones"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/02/44614/02/2911244.pdf",
+      "detail_url": "registro/8dba948b0cbdb5326c55feab/"
+    },
+    {
+      "id": "enap-comunicados:curated:enap-ignis-magallanes-data-centers-20261202",
+      "title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
+      "summary": "El 2 de diciembre ENAP informó la firma de un memorando no vinculante con IGNIS. Evaluarán la factibilidad técnico-económica de combinar energía eólica y generación a gas natural para futuros centros de datos, incluido el posible uso de infraestructura existente. No implica una inversión aprobada ni el ingreso de un proyecto al SEIA.",
+      "organization": "Empresa Nacional del Petróleo (ENAP)",
+      "published_at": "2026-12-02",
+      "document_date": null,
+      "source_id": "enap-comunicados",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Data centers",
+        "Energía",
+        "Magallanes",
+        "ENAP",
+        "IGNIS"
+      ],
+      "url": "https://www.enap.cl/sala-de-prensa/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers",
+      "detail_url": "registro/eaaf72fc9ecd68fb6b336f6f/"
+    },
+    {
+      "id": "subtel-rss:curated:subtel-caf-respuestas-gobernanza-digital-20261201",
+      "title": "SUBTEL publica respuestas para la licitación del estudio de gobernanza digital",
+      "summary": "La Resolución Exenta N.º 2.261 aprueba las respuestas y aclaraciones al estudio de fortalecimiento institucional de SUBTEL en el marco de la cooperación con CAF. Las respuestas anuncian extender el cierre al 29 de diciembre a las 23:59, sujeto a un acto separado; el cronograma oficial consultado el 2 de diciembre aún muestra el 17 de diciembre a las 23:59.",
+      "organization": "Subsecretaría de Telecomunicaciones",
+      "published_at": "2026-12-01",
+      "document_date": null,
+      "source_id": "subtel-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "SUBTEL",
+        "CAF",
+        "Gobernanza digital",
+        "Licitación pública"
+      ],
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/RE-2.261-de-26-Aprueba-Respustas-a-Consultas-Estudio-Gobernanza.pdf",
+      "detail_url": "registro/fd9bf99b3f57ed8b557a76e6/"
     },
     {
       "id": "press-special-itsitio:curated:itsitio-dc",

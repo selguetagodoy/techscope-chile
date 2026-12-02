@@ -1,6 +1,6 @@
 {
   "sector": "data-centers",
-  "count": 25,
+  "count": 26,
   "items": [
     {
       "slug": "665a3c75311c945f5b116e24",
@@ -34,6 +34,17 @@
       "organization": "Diario Financiero",
       "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
       "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el"
+    },
+    {
+      "slug": "eaaf72fc9ecd68fb6b336f6f",
+      "title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
+      "official_title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
+      "type": "noticia",
+      "date": "2026-12-02",
+      "date_label": "Publicado: 2 dic 2026",
+      "organization": "Empresa Nacional del Petróleo (ENAP)",
+      "summary": "El 2 de diciembre ENAP informó la firma de un memorando no vinculante con IGNIS. Evaluarán la factibilidad técnico-económica de combinar energía eólica y generación a gas natural para futuros centros de datos, incluido el posible uso de infraestructura existente. No implica una inversión aprobada ni el ingreso de un proyecto al SEIA.",
+      "url": "https://www.enap.cl/sala-de-prensa/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers"
     },
     {
       "slug": "958c60a6a7fb4a8a17bb6b2a",
