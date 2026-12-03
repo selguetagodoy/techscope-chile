@@ -1,5 +1,90 @@
 [
   {
+    "id": "chilecompra-manual:curated:compra-xdr-20261124",
+    "source_id": "chilecompra-manual",
+    "external_id": "compra-xdr-20261124",
+    "record_type": "noticia",
+    "title": "ChileCompra: vence el 3 de diciembre la adhesión a compra coordinada de ciberseguridad",
+    "summary": "ChileCompra y DIPRES, con ANCI como referente técnico, ampliaron hasta el 3 de diciembre el plazo de adhesión de organismos públicos al proceso de licenciamiento XDR para estaciones de trabajo y servidores, conforme al Oficio 37 de DIPRES. Es cierre de adhesión, no adjudicación.",
+    "url": "https://www.chilecompra.cl/2026/11/hasta-el-3-de-diciembre-los-organismos-pueden-inscribirse-para-ser-parte-de-la-compra-coordinada-de-ciberseguridad/",
+    "organization": "ChileCompra",
+    "published_at": "2026-11-24",
+    "category_ids": [
+      "c02",
+      "c03"
+    ],
+    "tags": [
+      "XDR",
+      "Compra pública",
+      "Ciberseguridad"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03T15:10:00Z",
+    "last_seen_at": "2026-12-03T15:10:00Z",
+    "last_change_at": "2026-12-03T15:10:00Z",
+    "updated_at": "2026-12-03T15:10:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "verified-compra-xdr-20261124-v1"
+  },
+  {
+    "id": "press-manual-ucsc:curated:h2datacenter-20261202",
+    "source_id": "press-manual-ucsc",
+    "external_id": "h2datacenter-20261202",
+    "record_type": "noticia",
+    "title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
+    "summary": "La UCSC informa un piloto internacional en un centro de datos de Datco en la Patagonia, con energía solar, almacenamiento de hidrógeno y celdas de combustible. El proyecto se extiende de octubre de 2026 a septiembre de 2029; busca evaluar viabilidad y escalabilidad, no acredita capacidad comercial instalada.",
+    "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-participa-en-piloto-en-chile-que-evaluara-hidrogeno-verde-para-descarbonizar-data-centers/",
+    "organization": "Universidad Católica de la Santísima Concepción",
+    "published_at": "2026-12-02",
+    "category_ids": [
+      "c01",
+      "c07",
+      "c08"
+    ],
+    "tags": [
+      "Data centers",
+      "Hidrógeno verde",
+      "Energía"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03T15:10:00Z",
+    "last_seen_at": "2026-12-03T15:10:00Z",
+    "last_change_at": "2026-12-03T15:10:00Z",
+    "updated_at": "2026-12-03T15:10:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "verified-h2datacenter-20261202-v1"
+  },
+  {
+    "id": "press-manual-latercera:curated:agencia-datos-quina-20261202",
+    "source_id": "press-manual-latercera",
+    "external_id": "agencia-datos-quina-20261202",
+    "record_type": "noticia",
+    "title": "Ejecutivo presenta cinco candidatos al Consejo de la Agencia de Protección de Datos",
+    "summary": "Según La Tercera y Diario Financiero, la nómina dada a conocer el 2 de diciembre incluye a Juan Francisco Galli y Roberto Godoy (6 años), Carmen Domínguez y Leonardo Soto (4 años), y Sandra Quijada (2 años). Requiere acuerdo de dos tercios del Senado; se informaron exposiciones para el 16 de diciembre. No constituye nombramiento definitivo.",
+    "url": "https://copesa-la-tercera-prod.web.arc-cdn.net/politica/noticia/ejecutivo-presenta-su-nomina-de-candidatos-para-conformar-el-consejo-directivo-de-la-agencia-de-proteccion-de-datos-personales/",
+    "organization": "La Tercera",
+    "published_at": "2026-12-02",
+    "category_ids": [
+      "c03",
+      "c02"
+    ],
+    "tags": [
+      "Protección de datos",
+      "Agencia de Datos",
+      "Senado"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03T15:10:00Z",
+    "last_seen_at": "2026-12-03T15:10:00Z",
+    "last_change_at": "2026-12-03T15:10:00Z",
+    "updated_at": "2026-12-03T15:10:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "verified-agencia-datos-quina-20261202-v1"
+  },
+  {
     "id": "camara-agenda:curated:resultados-semana49-20261202",
     "source_id": "camara-agenda",
     "external_id": "resultados-semana49-20261202",
