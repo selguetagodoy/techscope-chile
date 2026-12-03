@@ -6,6 +6,8 @@ on:
     branches: [main]
     paths:
       - 'site/**'
+      - 'src/techscope/search_discovery.py'
+      - 'src/techscope/indexnow.py'
       - '.github/workflows/deploy-pages.yml'
   workflow_run:
     workflows: ['TechScope · captura y reportes']
