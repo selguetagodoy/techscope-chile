@@ -23,6 +23,9 @@ Autor: Sebastián Elgueta Godoy. Idioma: español de Chile. El observatorio faci
 - [Acerca del proyecto](https://selguetagodoy.github.io/techscope-chile/acerca/)
 
 ## Acceso automatizado
+- [API pública versionada y manifiesto](https://selguetagodoy.github.io/techscope-chile/api/v1/manifest.json)
+- [Guía para desarrolladores y OpenAPI](https://selguetagodoy.github.io/techscope-chile/developers/)
+- [Código del servidor MCP de consulta documental](https://github.com/selguetagodoy/techscope-chile/tree/main/regulatory_mcp) (ejecución local; sin endpoint público)
 - [Sitemap XML](https://selguetagodoy.github.io/techscope-chile/sitemap.xml)
 - [RSS de reportes](https://selguetagodoy.github.io/techscope-chile/feed.xml)
 - [Código fuente](https://github.com/selguetagodoy/techscope-chile)
