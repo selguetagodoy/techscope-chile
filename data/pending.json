@@ -1,5 +1,12 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202105628.html",
+    "title": "Canciller inicia gira por México, EEUU y Canadá: en agenda Alianza del Pacífico, atracción de inversiones y Valparaíso como sede de tratado de alta mar",
+    "url": "http://www.df.cl/economia-y-politica/politica/canciller-inicia-gira-por-mexico-eeuu-y-canada-en-agenda-alianza-del",
+    "content_hash": "3bed0c0e1e42902da66273cc432775558b662df3e51bb1c237cc572ce5e022d5",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202170120.html",
     "title": "Estos son los cinco consejeros que propuso Kast al Congreso para la Agencia de Protección de Datos",
     "url": "http://www.df.cl/df-lab/tech-empresas/estos-son-los-cinco-consejeros-que-propuso-kast-al-congreso-para-la-agencia",
@@ -53,13 +60,6 @@
     "title": "FNE aprueba de manera pura y simple la adquisición de ZIM por parte de Hapag-Lloyd",
     "url": "https://www.fne.gob.cl/fne-aprueba-de-manera-pura-y-simple-la-adquisicion-de-zim-por-parte-de-hapag-lloyd/",
     "content_hash": "76573f8310754d476d57572af0c3c53268a0da6ec30887983b5de29174d86224",
-    "reason": "out_of_scope"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202105628.html",
-    "title": "Canciller inicia gira por México, EEUU y Canadá: en agenda Alianza del Pacífico, atracción de inversiones y Valparaíso como sede de tratado de alta mar",
-    "url": "http://www.df.cl/economia-y-politica/politica/canciller-inicia-gira-por-mexico-eeuu-y-canada-en-agenda-alianza-del",
-    "content_hash": "6df9dc068be49ba1a1e322765cc79c7c3c8d59cfb344b1e0400238e339483424",
     "reason": "out_of_scope"
   },
   {
@@ -318,7 +318,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "075fc140451b3e82638c8874e6d7d37e453638c5243966e8aaadbcb0d5954513",
+    "content_hash": "96bea3711cd32628e9d69331ab933fe53ca140fff511b0d98993eb8dd230662d",
     "reason": "editorial_review_required"
   },
   {
@@ -2845,7 +2845,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "ec02a48ebac0048f924a1fee6a24c9d9b3762c49ccd4fb18eacae280de39d4a6",
+    "content_hash": "68023fd421ac86bd8d3d2056c5ee8387a960f042c9213fae9f50a4643754bb7d",
     "reason": "editorial_review_required"
   },
   {
@@ -3412,7 +3412,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "4e897a01edb68a40d47e014b718a7c1d8de0418dea4fd96c145c903d4ccd58e9",
+    "content_hash": "21e15bfb4ed9a6beb761bcb6a6fd9d4015667f099946ee907f3c56c0dea4a405",
     "reason": "editorial_review_required"
   },
   {
