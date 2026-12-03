@@ -1,5 +1,124 @@
 [
   {
+    "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
+    "source_id": "press-manual-eldesconcierto",
+    "external_id": "puchuncavi-lampa-20261203",
+    "record_type": "noticia",
+    "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
+    "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
+    "url": "https://eldesconcierto.cl/medio-ambiente/en-puchuncavi-y-lampa-detectan-dos-nuevos-data-centers-que-buscan-instalarse-evaluacion-ambiental-n5464620",
+    "organization": "El Desconcierto",
+    "published_at": "2026-12-03",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "Data centers",
+      "Puchuncaví",
+      "Lampa",
+      "Pertinencia ambiental"
+    ],
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03",
+    "last_seen_at": "2026-12-03",
+    "last_change_at": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "capture_method": "manual_source_index",
+    "content_hash": "manual-source-20261203-puchuncavi-lampa-20261203"
+  },
+  {
+    "id": "senado-nombramientos-manual:agencia-datos-consulta-20261203",
+    "source_id": "senado-nombramientos-manual",
+    "external_id": "agencia-datos-consulta-20261203",
+    "record_type": "consulta",
+    "title": "Senado recibe opiniones sobre candidatos al Consejo de la Agencia de Protección de Datos",
+    "summary": "El portal oficial de nombramientos informa recepción de opiniones hasta el 12 de diciembre de 2026 a las 12:00. La consulta no constituye aprobación ni nombramiento definitivo. Fecha de constatación: 3 de diciembre; el portal no identifica fecha de publicación.",
+    "url": "https://www.senado.cl/nombramientos",
+    "organization": "Senado de Chile",
+    "published_at": null,
+    "event_date": "2026-12-12",
+    "start_time": "12:00",
+    "status": "Abierta",
+    "category_ids": [
+      "c03",
+      "c02"
+    ],
+    "tags": [
+      "Protección de datos",
+      "Nombramientos",
+      "Agencia de Datos"
+    ],
+    "date_basis": "fecha de cierre oficial; publicación no indicada",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03",
+    "last_seen_at": "2026-12-03",
+    "last_change_at": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "capture_method": "manual_source_index",
+    "content_hash": "manual-source-20261203-agencia-datos-consulta-20261203"
+  },
+  {
+    "id": "diario-oficial:44615-radiodifusion-2912133-2911873",
+    "source_id": "diario-oficial",
+    "external_id": "44615-radiodifusion-2912133-2911873",
+    "record_type": "norma",
+    "title": "SUBTEL: dos actos sobre concesiones de radiodifusión FM en Guamalata y El Salto–Puerto Aysén",
+    "summary": "La edición 44.615 del 3 de diciembre contiene dos actos relativos a modificación o extinción de concesiones FM, CVE 2912133 y 2911873. Se registran juntos a partir del índice oficial; no se verificó aquí el texto individual ni el tipo de decisión de cada uno.",
+    "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/normas_particulares.php?date=03-12-2026&edition=44615",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-03",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "Radiodifusión",
+      "Concesiones",
+      "Telecomunicaciones"
+    ],
+    "gazette_section": "Normas Particulares",
+    "edition": "44615",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03",
+    "last_seen_at": "2026-12-03",
+    "last_change_at": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "capture_method": "manual_source_index",
+    "content_hash": "manual-source-20261203-44615-radiodifusion-2912133-2911873"
+  },
+  {
+    "id": "diario-oficial:CVE-2912685",
+    "source_id": "diario-oficial",
+    "external_id": "CVE-2912685",
+    "record_type": "norma",
+    "title": "SEA abre participación ciudadana para ampliación de subestación eléctrica Fuentecilla",
+    "summary": "Resolución 202606001176, de 26 de noviembre, publicada el 3 de diciembre en la edición 44.615 del Diario Oficial. Abre un proceso de participación ciudadana de 20 días hábiles para la DIA. No se ha acreditado relación directa con un data center.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2912685.pdf",
+    "organization": "Servicio de Evaluación Ambiental",
+    "published_at": "2026-12-03",
+    "document_date": "2026-11-26",
+    "category_ids": [
+      "c01"
+    ],
+    "tags": [
+      "Energía",
+      "Infraestructura eléctrica",
+      "SEIA"
+    ],
+    "cve": "CVE-2912685",
+    "gazette_section": "Normas Generales",
+    "edition": "44615",
+    "instrument_type": "Resolución",
+    "instrument_number": "202606001176",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03",
+    "last_seen_at": "2026-12-03",
+    "last_change_at": "2026-12-03",
+    "updated_at": "2026-12-03",
+    "capture_method": "manual_source_index",
+    "content_hash": "manual-source-20261203-CVE-2912685"
+  },
+  {
     "id": "chilecompra-manual:curated:compra-xdr-20261124",
     "source_id": "chilecompra-manual",
     "external_id": "compra-xdr-20261124",

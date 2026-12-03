@@ -17,8 +17,8 @@ def candidates():
         fields=line.split("|");fields+=[""]*max(0,11-len(fields))
         d,c,org,title,sector,url,start,end,state,note,until=fields[:11]
         dt=valid_date(d);category=CATEGORIES[c]
-        status={"C":"Confirmado","E":"Plazo estimado","H":"Postergado"}.get(state,"Pendiente de confirmación" if dt else "Próximo hito sin fecha confirmada")
-        rows.append(dict(id="agenda-"+sha256((d+org+title).encode()).hexdigest()[:16],date=dt,end_date=valid_date(until) or dt,title=title,original_title=title,organization=org,category=category,kind=category,sector=sector,observatories=sector.split(";"),url=ALIASES.get(url,url),start_time=start or None,end_time=end or None,status=status,date_basis="calculated" if state=="E" else "explicit" if state=="C" else "candidate",verified_on="2026-11-30" if state in ("C","H") else None,evidence=note or ("Fecha contrastada con fuente enlazada." if state=="C" else "Candidato de agenda; verificar en fuente original."),event_category="sectorial" if c in "BAF" else "agenda",timezone="America/Santiago",priority="alta" if c in "LRPJQ" else "normal",region="Biobío" if "Biobío" in note else None,confidence="alta" if state=="C" else "pendiente"))
+        status={"C":"Confirmado","E":"Plazo estimado","H":"Postergado","S":"Suspendida"}.get(state,"Pendiente de confirmación" if dt else "Próximo hito sin fecha confirmada")
+        rows.append(dict(id="agenda-"+sha256((d+org+title).encode()).hexdigest()[:16],date=dt,end_date=valid_date(until) or dt,title=title,original_title=title,organization=org,category=category,kind=category,sector=sector,observatories=sector.split(";"),url=ALIASES.get(url,url),start_time=start or None,end_time=end or None,status=status,date_basis="calculated" if state=="E" else "explicit" if state in ("C","S") else "candidate",verified_on="2026-11-30" if state in ("C","H") else None,evidence=note or ("Fecha contrastada con fuente enlazada." if state=="C" else "Candidato de agenda; verificar en fuente original."),event_category="sectorial" if c in "BAF" else "agenda",timezone="America/Santiago",priority="alta" if c in "LRPJQ" else "normal",region="Biobío" if "Biobío" in note else None,confidence="alta" if state=="C" else "pendiente"))
     return rows
 def validated_events(rows):
     seen=set();out=[]
@@ -61,7 +61,7 @@ def sector_agenda(rows,key,today,days=90):
     from datetime import timedelta
     terms=SECTOR_TOPICS.get(key,())
     end=(date.fromisoformat(today)+timedelta(days=days)).isoformat()
-    return [r for r in rows if r.get("date") and today<=r["date"]<=end and r.get("status") not in {"Cancelado","Postergado","Realizado"} and any(term in normalized(" ".join(r.get("observatories") or [r.get("sector") or ""])) for term in terms)]
+    return [r for r in rows if r.get("date") and today<=r["date"]<=end and r.get("status") not in {"Cancelado","Postergado","Realizado","Suspendida"} and any(term in normalized(" ".join(r.get("observatories") or [r.get("sector") or ""])) for term in terms)]
 
 def sector_agenda_html(key):
     from html import escape

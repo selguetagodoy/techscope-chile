@@ -323,6 +323,11 @@ def build_site():
         if url[0] and url not in existing_urls:
             records.append(item)
             existing_urls.add(url)
+    # Manual confirmed agenda suspension, pending the connector refreshing the official citation.
+    for r in records:
+        if r.get("record_type") == "evento" and r.get("event_date") == "2026-12-03" and r.get("bulletin") == "17795-19":
+            r["status"] = "Suspendida"
+            r["agenda_active"] = False
     records, pending = partition(records, read_json(DATA / "editorial_approvals.json", {}))
     atomic_json(DATA / "pending.json", pending)
     from .static_pages import slug
