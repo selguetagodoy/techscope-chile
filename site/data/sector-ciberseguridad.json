@@ -1,7 +1,29 @@
 {
   "sector": "ciberseguridad",
-  "count": 288,
+  "count": 291,
   "items": [
+    {
+      "slug": "ba23c80e2262c58474ecd9d7",
+      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "official_title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "type": "noticia",
+      "date": "2026-12-03",
+      "date_label": "Publicado: 3 dic 2026, 08:46 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe"
+    },
+    {
+      "slug": "e2aaf4793f5a773e868cc98b",
+      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "official_title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "type": "noticia",
+      "date": "2026-12-03",
+      "date_label": "Publicado: 3 dic 2026, 08:11 h de Chile",
+      "organization": "Diario Financiero",
+      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
+      "url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe"
+    },
     {
       "slug": "e81fa14c44cb414067c9b6a7",
       "title": "Starlink - Campaña Fraudulenta",
@@ -100,6 +122,17 @@
       "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
       "url": "https://csirt.gob.cl/alertas/avc26-00753/"
+    },
+    {
+      "slug": "8180c49fde9e8bf471df0ba7",
+      "title": "ChileCompra: vence el 3 de diciembre la adhesión a compra coordinada de ciberseguridad",
+      "official_title": "ChileCompra: vence el 3 de diciembre la adhesión a compra coordinada de ciberseguridad",
+      "type": "noticia",
+      "date": "2026-11-24",
+      "date_label": "Publicado: 24 nov 2026",
+      "organization": "ChileCompra",
+      "summary": "ChileCompra y DIPRES, con ANCI como referente técnico, ampliaron hasta el 3 de diciembre el plazo de adhesión de organismos públicos al proceso de licenciamiento XDR para estaciones de trabajo y servidores, conforme al Oficio 37 de DIPRES. Es cierre de adhesión, no adjudicación.",
+      "url": "https://www.chilecompra.cl/2026/11/hasta-el-3-de-diciembre-los-organismos-pueden-inscribirse-para-ser-parte-de-la-compra-coordinada-de-ciberseguridad/"
     },
     {
       "slug": "f1224f490ec5fcf21e56f240",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:14-03:00",
+  "generated_at": "2026-12-03T12:26-03:00",
   "items": [
     {
       "id": "agenda-93c56cb580118d05",
@@ -873,6 +873,33 @@
       "confidence": "pendiente"
     },
     {
+      "id": "agenda-9bb4cd9431988b25",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "title": "Cierre adhesión Compra Coordinada de Ciberseguridad XDR",
+      "original_title": "Cierre adhesión Compra Coordinada de Ciberseguridad XDR",
+      "organization": "ChileCompra y DIPRES",
+      "category": "Convocatorias y licitaciones",
+      "kind": "Convocatorias y licitaciones",
+      "sector": "Ciberseguridad;GovTech",
+      "observatories": [
+        "Ciberseguridad",
+        "GovTech"
+      ],
+      "url": "https://www.chilecompra.cl/2026/11/hasta-el-3-de-diciembre-los-organismos-pueden-inscribirse-para-ser-parte-de-la-compra-coordinada-de-ciberseguridad/",
+      "start_time": null,
+      "end_time": null,
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-11-30",
+      "evidence": "Plazo oficial ampliado por Oficio 37 DIPRES; no es adjudicación.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "normal",
+      "region": null,
+      "confidence": "alta"
+    },
+    {
       "id": "agenda-ae6fc0809b542fd8",
       "date": "2026-12-03",
       "end_date": "2026-12-03",
@@ -1660,6 +1687,32 @@
       "confidence": "pendiente"
     },
     {
+      "id": "agenda-9f26f860fcaba06b",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "title": "Exposiciones candidatos Agencia de Datos",
+      "original_title": "Exposiciones candidatos Agencia de Datos",
+      "organization": "Senado",
+      "category": "Legislativo",
+      "kind": "Legislativo",
+      "sector": "Protección de datos personales",
+      "observatories": [
+        "Protección de datos personales"
+      ],
+      "url": "https://copesa-la-tercera-prod.web.arc-cdn.net/politica/noticia/ejecutivo-presenta-su-nomina-de-candidatos-para-conformar-el-consejo-directivo-de-la-agencia-de-proteccion-de-datos-personales/",
+      "start_time": null,
+      "end_time": null,
+      "status": "Pendiente de confirmación",
+      "date_basis": "candidate",
+      "verified_on": null,
+      "evidence": "Fecha informada por La Tercera; pendiente citación oficial.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "pendiente"
+    },
+    {
       "id": "agenda-698fbbe4e214cb48",
       "date": "2026-12-17",
       "end_date": "2026-12-17",
@@ -2263,7 +2316,7 @@
       "confidence": "pendiente"
     }
   ],
-  "item_count": 86,
+  "item_count": 88,
   "duplicates_removed": 2,
   "method": "Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."
 }

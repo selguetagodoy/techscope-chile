@@ -1,6 +1,6 @@
 {
   "sector": "data-centers",
-  "count": 26,
+  "count": 27,
   "items": [
     {
       "slug": "665a3c75311c945f5b116e24",
@@ -34,6 +34,17 @@
       "organization": "Diario Financiero",
       "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
       "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el"
+    },
+    {
+      "slug": "044bfcdb3d077bbc7ea96606",
+      "title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
+      "official_title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
+      "type": "noticia",
+      "date": "2026-12-02",
+      "date_label": "Publicado: 2 dic 2026",
+      "organization": "Universidad Católica de la Santísima Concepción",
+      "summary": "La UCSC informa un piloto internacional en un centro de datos de Datco en la Patagonia, con energía solar, almacenamiento de hidrógeno y celdas de combustible. El proyecto se extiende de octubre de 2026 a septiembre de 2029; busca evaluar viabilidad y escalabilidad, no acredita capacidad comercial instalada.",
+      "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-participa-en-piloto-en-chile-que-evaluara-hidrogeno-verde-para-descarbonizar-data-centers/"
     },
     {
       "slug": "eaaf72fc9ecd68fb6b336f6f",

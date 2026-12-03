@@ -1,6 +1,98 @@
 {
   "items": [
     {
+      "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29860",
+      "title": "María Jaraquemada sostuvo su primera reunión con la contralora Dorothy Pérez como presidenta del CPLT",
+      "summary": "La presidenta del Consejo para la Transparencia (CPLT), María Jaraquemada, se reunió este jueves con la contralora general de la República, Dorothy Pérez, en la sede de la Contraloría. Durante el encuentro conversaron sobre la posibilidad de desarrollar proyectos conjuntos y abordaron, entre otros t",
+      "organization": "Consejo para la Transparencia",
+      "published_at": "2026-12-03T15:05:23Z",
+      "document_date": null,
+      "source_id": "cplt-noticias",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.consejotransparencia.cl/maria-jaraquemada-sostuvo-su-primera-reunion-con-la-contralora-dorothy-perez-como-presidenta-del-cplt/",
+      "detail_url": "registro/a4f2c8fae813706ec84fe04b/"
+    },
+    {
+      "id": "press-special-dpl:https://dplnews.com/?p=339266",
+      "title": "Desde una sábana inteligente hasta rehabilitación virtual: las tecnologías que buscan avanzar en la digitalización de la atención de salud en Chile",
+      "summary": "Prensa Claro Monitorear a distancia a pacientes en cuidados paliativos, incorporar la realidad virtual en procesos de rehabilitación y optimizar la gestión hospitalaria mediante inteligencia artificial son algunas de las aplicaciones tecnol",
+      "organization": "DPL News",
+      "published_at": "2026-12-03T13:55:00Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://dplnews.com/desde-una-sabana-inteligente-hasta-rehabilitacion-virtual-las-tecnologias-que-buscan-avanzar-en-la-digitalizacion-de-la-atencion-de-salud-en-chile/",
+      "detail_url": "registro/969714eb632778c138707812/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279443",
+      "title": "La Agencia de Seguridad Nacional de EE. UU pide acelerar ya la transición a criptografía poscuántica: Anthropic, OpenAI, Oracle, Google y más concuerdan",
+      "summary": "Lee la nota original en el siguiente link: La Agencia de Seguridad Nacional de EE. UU pide acelerar ya la transición a criptografía poscuántica: Anthropic, OpenAI, Oracle, Google y más concuerdan La NSA recomendó a operadores y proveedores de sistemas de seguridad nacional acelerar la criptografía p",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-03T13:51:47Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://pisapapeles.net/la-agencia-de-seguridad-nacional-de-ee-uu-pide-acelerar-ya-la-transicion-a-criptografia-poscuantica-anthropic-openai-oracle-google-y-mas-concuerdan/",
+      "detail_url": "registro/a9aa5a07d1669c5c37e8f5b3/"
+    },
+    {
+      "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563772",
+      "title": "Corfo abre 388 becas para responder a la demanda de especialistas en Inteligencia Artificial",
+      "summary": "El programa contempla 140 horas de capacitación online impartidas por la Universidad del Desarrollo. La entrada Corfo abre 388 becas para responder a la demanda de especialistas en Inteligencia Artificial se publicó prim",
+      "organization": "Revista Electricidad",
+      "published_at": "2026-12-03T12:45:00Z",
+      "document_date": null,
+      "source_id": "press-special-revistaei",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.revistaei.cl/corfo-abre-388-becas-para-responder-a-la-demanda-de-especialistas-en-inteligencia-artificial/",
+      "detail_url": "registro/fcebd9590c0a01c45ce9ad19/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
+      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T11:46:00Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "detail_url": "registro/ba23c80e2262c58474ecd9d7/"
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
+      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-03T11:11:35Z",
+      "document_date": null,
+      "source_id": "press-general-df-index",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "detail_url": "registro/e2aaf4793f5a773e868cc98b/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202170120.html",
       "title": "Estos son los cinco consejeros que propuso Kast al Congreso para la Agencia de Protección de Datos",
       "summary": "El gobierno optó por Sandra Quijada, Carmen Domínguez, Leonardo Soto, Juan Francisco Galli y Roberto Godoy. Será revisada en las comisiones de Constitución y Economía unidas. Para",
@@ -15220,6 +15312,81 @@
       "tags": [],
       "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=24895&tipodoc=info",
       "detail_url": "registro/8b7880b69ffa15ff95384260/"
+    },
+    {
+      "id": "chilecompra-manual:curated:compra-xdr-20261124",
+      "title": "ChileCompra: vence el 3 de diciembre la adhesión a compra coordinada de ciberseguridad",
+      "summary": "ChileCompra y DIPRES, con ANCI como referente técnico, ampliaron hasta el 3 de diciembre el plazo de adhesión de organismos públicos al proceso de licenciamiento XDR para estaciones de trabajo y servidores, conforme al Oficio 37 de DIPRES. Es cierre de adhesión, no adjudicación.",
+      "organization": "ChileCompra",
+      "published_at": "2026-11-24",
+      "document_date": null,
+      "source_id": "chilecompra-manual",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "XDR",
+        "Compra pública",
+        "Ciberseguridad"
+      ],
+      "url": "https://www.chilecompra.cl/2026/11/hasta-el-3-de-diciembre-los-organismos-pueden-inscribirse-para-ser-parte-de-la-compra-coordinada-de-ciberseguridad/",
+      "detail_url": "registro/8180c49fde9e8bf471df0ba7/"
+    },
+    {
+      "id": "press-manual-ucsc:curated:h2datacenter-20261202",
+      "title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
+      "summary": "La UCSC informa un piloto internacional en un centro de datos de Datco en la Patagonia, con energía solar, almacenamiento de hidrógeno y celdas de combustible. El proyecto se extiende de octubre de 2026 a septiembre de 2029; busca evaluar viabilidad y escalabilidad, no acredita capacidad comercial instalada.",
+      "organization": "Universidad Católica de la Santísima Concepción",
+      "published_at": "2026-12-02",
+      "document_date": null,
+      "source_id": "press-manual-ucsc",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Data centers",
+        "Hidrógeno verde",
+        "Energía"
+      ],
+      "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-participa-en-piloto-en-chile-que-evaluara-hidrogeno-verde-para-descarbonizar-data-centers/",
+      "detail_url": "registro/044bfcdb3d077bbc7ea96606/"
+    },
+    {
+      "id": "press-manual-latercera:curated:agencia-datos-quina-20261202",
+      "title": "Ejecutivo presenta cinco candidatos al Consejo de la Agencia de Protección de Datos",
+      "summary": "Según La Tercera y Diario Financiero, la nómina dada a conocer el 2 de diciembre incluye a Juan Francisco Galli y Roberto Godoy (6 años), Carmen Domínguez y Leonardo Soto (4 años), y Sandra Quijada (2 años). Requiere acuerdo de dos tercios del Senado; se informaron exposiciones para el 16 de diciembre. No constituye nombramiento definitivo.",
+      "organization": "La Tercera",
+      "published_at": "2026-12-02",
+      "document_date": null,
+      "source_id": "press-manual-latercera",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Protección de datos",
+        "Agencia de Datos",
+        "Senado"
+      ],
+      "url": "https://copesa-la-tercera-prod.web.arc-cdn.net/politica/noticia/ejecutivo-presenta-su-nomina-de-candidatos-para-conformar-el-consejo-directivo-de-la-agencia-de-proteccion-de-datos-personales/",
+      "detail_url": "registro/fad78482dbf0e3dd1f440f8a/"
+    },
+    {
+      "id": "camara-agenda:curated:resultados-semana49-20261202",
+      "title": "Cámara: violencia digital, desinformación y direcciones IP en resultados de comisiones del 1 y 2 de diciembre",
+      "summary": "El 2 de diciembre la Comisión de Mujeres y Equidad de Género escuchó a la subsecretaria Marcia Raphael sobre el boletín 13.928-07, en segundo trámite en el Senado. El 1 de diciembre la CEI 13 no acordó prorrogar su investigación sobre desinformación y manipulación algorítmica; los invitados excusaron su asistencia. En Transportes y Telecomunicaciones, el boletín 16.858-15 sobre direcciones IP figuró en tabla, pero el resultado oficial no consigna discusión ni votación de esa iniciativa. No se acredita aprobación de ninguno de estos proyectos en estas sesiones.",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-02",
+      "document_date": "2026-12-02",
+      "source_id": "camara-agenda",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Congreso",
+        "Violencia digital",
+        "Desinformación",
+        "Direcciones IP",
+        "13.928-07",
+        "16.858-15"
+      ],
+      "url": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49",
+      "detail_url": "registro/99eaa24357bfb97513a35d6c/"
     },
     {
       "id": "diario-oficial:CVE-2911244",

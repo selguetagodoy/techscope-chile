@@ -32,6 +32,20 @@
   },
   "movements": [
     {
+      "title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
+      "date": "2026-12-02",
+      "kind": "Piloto de investigación y desarrollo",
+      "url": "https://ucsc.cl/medios-ucsc/noticias/2026/12/ucsc-participa-en-piloto-en-chile-que-evaluara-hidrogeno-verde-para-descarbonizar-data-centers/",
+      "note": "La UCSC informa un piloto internacional en un centro de datos de Datco en la Patagonia, con energía solar, almacenamiento de hidrógeno y celdas de combustible. El proyecto se extiende de octubre de 2026 a septiembre de 2029; busca evaluar viabilidad y escalabilidad, no acredita capacidad comercial instalada."
+    },
+    {
+      "title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
+      "date": "2026-12-02",
+      "kind": "Memorando de entendimiento no vinculante",
+      "url": "https://www.enap.cl/sala-de-prensa/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers",
+      "note": "Evaluación técnico-económica de suministro eólico y a gas natural para futuros centros de datos en Magallanes. No constituye inversión aprobada, capacidad instalada ni ingreso al SEIA."
+    },
+    {
       "title": "AWS pone en marcha infraestructura de nube en Chile",
       "date": "2026-11-16",
       "kind": "Hito empresarial informado por InvestChile (fuente atribuida)",
@@ -59,7 +73,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-02T23:37:10-03:00",
+    "captured_at": "2026-12-03T12:22:48-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -7387,12 +7401,8 @@
         "value": 4
       },
       {
-        "period": "2026-08",
-        "value": 1
-      },
-      {
         "period": "2026-09",
-        "value": 1
+        "value": 2
       },
       {
         "period": "2026-10",
@@ -7400,7 +7410,11 @@
       },
       {
         "period": "2026-11",
-        "value": 4
+        "value": 3
+      },
+      {
+        "period": "2026-12",
+        "value": 1
       }
     ],
     "business": [
@@ -7417,7 +7431,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-02T23:37:10-03:00",
+    "captured_at": "2026-12-03T12:22:48-03:00",
     "observations": [
       {
         "period": "2026-08",

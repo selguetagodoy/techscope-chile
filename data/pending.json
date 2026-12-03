@@ -1,5 +1,54 @@
 [
   {
+    "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29860",
+    "title": "María Jaraquemada sostuvo su primera reunión con la contralora Dorothy Pérez como presidenta del CPLT",
+    "url": "https://www.consejotransparencia.cl/maria-jaraquemada-sostuvo-su-primera-reunion-con-la-contralora-dorothy-perez-como-presidenta-del-cplt/",
+    "content_hash": "867f6accb8107f1c128c181567da3568a48bdcc9034d5e6db373325959e45925",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279443",
+    "title": "La Agencia de Seguridad Nacional de EE. UU pide acelerar ya la transición a criptografía poscuántica: Anthropic, OpenAI, Oracle, Google y más concuerdan",
+    "url": "https://pisapapeles.net/la-agencia-de-seguridad-nacional-de-ee-uu-pide-acelerar-ya-la-transicion-a-criptografia-poscuantica-anthropic-openai-oracle-google-y-mas-concuerdan/",
+    "content_hash": "4583de16ec78435d92770704ea2a3c1a8f4bfd09812dff1815b081d95b0c91d5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329707",
+    "title": "YouTube Shopping llega a Chile de la mano de Falabella y Mercado Libre",
+    "url": "https://chocale.cl/2026/12/youtube-shopping-llega-a-chile-de-la-mano-de-falabella-y-mercado-libre/",
+    "content_hash": "3c21c869539682bd1394272a89a8f151f2ebac956a5b6e659076e91ea6d006df",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563772",
+    "title": "Corfo abre 388 becas para responder a la demanda de especialistas en Inteligencia Artificial",
+    "url": "https://www.revistaei.cl/corfo-abre-388-becas-para-responder-a-la-demanda-de-especialistas-en-inteligencia-artificial/",
+    "content_hash": "182aab2c29e3657e103890d3980484125e7e73b49b55f19d17616f3c25e99b49",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329969",
+    "title": "TDLC frena cobros de PIFO a otros dos PSP",
+    "url": "https://chocale.cl/2026/12/tdlc-frena-cobros-de-pifo-a-otros-dos-psp/",
+    "content_hash": "7736a7016853a4f90a91d612b06fb2bfbd340c07fc01224398cea5ed67ad388f",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329906",
+    "title": "Mastercard lanza solución para recibir pagos con débito en el smartphone",
+    "url": "https://chocale.cl/2026/12/mastercard-lanza-solucion-para-recibir-pagos-con-debito-en-el-smartphone/",
+    "content_hash": "418243727c37dd0f619b72fcaaf66eb7c04ed9bfcd121e0d8e36881eccc3e701",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329908",
+    "title": "Daniel Hojman, expresidente de BancoEstado: \"Los más pobres deben tener acceso a la mejor tecnología\"",
+    "url": "https://chocale.cl/2026/12/daniel-hojman-expresidente-de-bancoestado-los-mas-pobres-acceso-mejor-tecnologia/",
+    "content_hash": "feb15e1d1c905832e7aead1ae9653bec54b5983f3ac20809ac57234adb01cb4a",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202105628.html",
     "title": "Canciller inicia gira por México, EEUU y Canadá: en agenda Alianza del Pacífico, atracción de inversiones y Valparaíso como sede de tratado de alta mar",
     "url": "http://www.df.cl/economia-y-politica/politica/canciller-inicia-gira-por-mexico-eeuu-y-canada-en-agenda-alianza-del",
@@ -318,7 +367,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "f1b5d0fee00926f07ef9605b03c094b54341aeb7d0c001a93ee4854785668f08",
+    "content_hash": "8e5172053ae97c8b989437de5041a5abf9086cf5c5059d84636475a6d8715f22",
     "reason": "editorial_review_required"
   },
   {
@@ -2845,7 +2894,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "4e491f776f98a777fa9a9cd4999654c3229a264778a9bf7ef05b86da0bd68564",
+    "content_hash": "3489b4246077a74c066258087519f5dd19b535601870f09cc687d846ed0b85c3",
     "reason": "editorial_review_required"
   },
   {
@@ -3412,7 +3461,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "f491123731320c65b541e45f4b46ca142833cc1e76242b0386a1eb27dc4b3abc",
+    "content_hash": "ba04e27d86161536d6a93098e971aee6ccbced9b4e13912127ff724d9e5a3ce3",
     "reason": "editorial_review_required"
   },
   {

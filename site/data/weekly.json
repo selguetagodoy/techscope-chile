@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T13:14:51Z",
-  "period_start": "2026-11-26T13:14:51Z",
-  "period_end": "2026-12-03T13:14:51Z",
+  "generated_at": "2026-12-03T15:26:06Z",
+  "period_start": "2026-11-26T15:26:06Z",
+  "period_end": "2026-12-03T15:26:06Z",
   "coverage": "parcial",
-  "item_count": 49,
+  "item_count": 53,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -91,15 +91,15 @@
       "regulatory_item": null
     },
     {
-      "id": "superdesalud-manual:curated:circular-if-534-20261201",
-      "title": "Chile: entra en vigencia alternativa de identificación digital para bonos electrónicos de Isapres",
-      "summary": "La Superintendencia de Salud informa que desde el 1 de diciembre rige la Circular IF N° 534. Ante falla de huella y mecanismo auxiliar, debe emitirse el bono mediante cédula de identidad; la identificación no puede retrasar la atención.",
-      "url": "https://www.superdesalud.gob.cl/noticias/2026/12/superintendencia-de-salud-desde-hoy-si-el-lector-de-huella-no-reconoce-a-una-persona-la-isapre-debera-garantizar-igual-la-emision-del-bono/",
-      "organization": "Superintendencia de Salud",
-      "published_at": "2026-12-01",
-      "last_change_at": "2026-12-01T23:49:00Z",
-      "editorial_status": "reviewed",
-      "record_type": "noticia",
+      "id": "camara-open-data:18933-03",
+      "title": "Proyecto de ley que modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, con el objeto de garantizar la libre elección de concesionarias para la mantención de vehículos motorizados y establecer un registro digital unificado de dichas mantenciones",
+      "summary": "Moción. Ingreso: 2026-12-01. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18933",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-01T00:00:00Z",
+      "last_change_at": "2026-12-01T23:50:33Z",
+      "editorial_status": "source_validated",
+      "record_type": "proyecto",
       "regulatory_item": null
     }
   ]

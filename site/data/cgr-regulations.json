@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-03T13:14:50.515200+00:00",
+  "generated_at": "2026-12-03T15:22:48.378715+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 40
+      "count": 39
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -14,7 +14,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 53
+      "count": 54
     }
   ],
   "items": [
@@ -26,7 +26,7 @@
       "undersecretary": "Subsecretaría de Justicia",
       "title": "Establece las características técnicas de los repositorios digitales que deberán llevar los funcionarios de la segunda serie del escalafón secundario del Poder Judicial",
       "entry_date": "2026-10-22",
-      "status": "En trámite",
+      "status": "Retirado por Ministerio",
       "history": [
         {
           "date": "2026-10-22",
@@ -59,19 +59,28 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto107just.pdf/f75680ee-04ef-deab-79b2-daa21e04315f"
           ]
+        },
+        {
+          "date": "2026-12-03",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 27, de 2712/26, de la Subsecretaría de Justicia.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Retiro+N%C2%B0+12+dto107just.pdf/d856118d-3e48-fff0-a7b9-f519e0397b49"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-12-01",
-        "action": "Reunión",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Justicia y Derechos Humanos.",
+        "date": "2026-12-03",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 27, de 2712/26, de la Subsecretaría de Justicia.",
         "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto107just.pdf/f75680ee-04ef-deab-79b2-daa21e04315f"
+          "https://www.contraloria.cl/documents/451102/31689178/Retiro+N%C2%B0+12+dto107just.pdf/d856118d-3e48-fff0-a7b9-f519e0397b49"
         ]
       },
       "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "51d5d9b88480b33f8b44",
@@ -1111,17 +1120,32 @@
   ],
   "changes": [
     {
-      "id": "beada7b18bbf1b3cac0d",
-      "title": "Aprueba Reglamento especial de calificaciones del personal de la unidad de análisis financiero.",
-      "status": "Tramitado",
+      "id": "91705999df7eda614d95",
+      "title": "Aprueba Reglamento de Acreditación de los Colaboradores del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia, y deroga el decreto N° 13, de 2021, del Ministerio de Desarrollo Social y Familia",
+      "status": "En trámite",
       "last_action": {
         "date": "2026-12-02",
-        "action": "Remisión",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+        "action": "Análisis",
+        "unit": "Gabinete de la Contralora General",
+        "observation": "Revisión del documento",
         "documents": []
       },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "18df63cf773b2e0eadc1",
+      "title": "Establece las características técnicas de los repositorios digitales que deberán llevar los funcionarios de la segunda serie del escalafón secundario del Poder Judicial",
+      "status": "Retirado por Ministerio",
+      "last_action": {
+        "date": "2026-12-03",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 27, de 2712/26, de la Subsecretaría de Justicia.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Retiro+N%C2%B0+12+dto107just.pdf/d856118d-3e48-fff0-a7b9-f519e0397b49"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     }
   ],
   "baseline": false,
