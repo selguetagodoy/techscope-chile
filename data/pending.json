@@ -1,9 +1,30 @@
 [
   {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159295",
+    "title": "América Latina adopta la agenda eLAC2028 con la soberanía digital como prioridad regional",
+    "url": "https://www.telesemana.com/blog/2026/12/03/america-latina-adopta-la-agenda-elac2028-con-la-soberania-digital-como-prioridad-regional/",
+    "content_hash": "50b653c79633f19478bc80f9c430c9286e4e12a0b86d08e3d0f811167d1d8180",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203123104.html",
+    "title": "Estas son las últimas carteras recomendadas de 2026 para invertir en acciones chilenas, informan las corredoras de bolsa",
+    "url": "http://www.df.cl/mercados/bolsa-monedas/estas-son-las-ultimas-carteras-recomendadas-de-2026-para-invertir-en",
+    "content_hash": "76f24c49af2abceaec16fcd940997fbdf5bf58d3d08b801ac35da0470a94c666",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29860",
     "title": "María Jaraquemada sostuvo su primera reunión con la contralora Dorothy Pérez como presidenta del CPLT",
     "url": "https://www.consejotransparencia.cl/maria-jaraquemada-sostuvo-su-primera-reunion-con-la-contralora-dorothy-perez-como-presidenta-del-cplt/",
     "content_hash": "867f6accb8107f1c128c181567da3568a48bdcc9034d5e6db373325959e45925",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279130",
+    "title": "Apple acusa a OpenAI de robar 481 secretos comerciales",
+    "url": "https://pisapapeles.net/apple-acusa-a-openai-de-robar-481-secretos-comerciales/",
+    "content_hash": "6d101919645afa5baea68ba07503a1c631c522814421ec86dc65634d348f7d4f",
     "reason": "editorial_review_required"
   },
   {
@@ -367,7 +388,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "5d1292b32300df2e5d6209e22222178e1e913fa2f19d9f6b9d32b9a0804b0d45",
+    "content_hash": "34b4b54c506754bc7b3ea8725c02dd9c44f6e3b2a7ef9fb54361b5d603e7f6fe",
     "reason": "editorial_review_required"
   },
   {
@@ -2894,7 +2915,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "b607dcafff47cf8f3100599f2a8cc863fdc6a05d8575ecbb23f76d0967b3c8fc",
+    "content_hash": "7477fbd8d2ee316a4e74b1130f97b31e82a119724dbe9c0e5dd65e80b63b2232",
     "reason": "editorial_review_required"
   },
   {
@@ -3461,7 +3482,7 @@
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
     "title": "NCG N° 579 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA EMISIÓN DE NORMA DE CARÁCTER GENERAL QUE MODIFICA LA CIRCULAR N° 1 DE EMPRESAS OPERADORAS DE TARJETAS DE PAGO PARA IMPARTIR INSTRUCCIONES SOBRE EL PLAZO DE INSCRIPCIÓN EN EL REGISTRO DE OPERADORES DE TARJETAS DE PAGO",
     "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
-    "content_hash": "9b2f532a776b9b1888bd71838affd265f3cd513c56ca7c97772e4d0d173c918e",
+    "content_hash": "ee4d0840f1cfcd370dd58767a8e915ac1ffa41150b28856c4e1d11ded6e46dce",
     "reason": "editorial_review_required"
   },
   {

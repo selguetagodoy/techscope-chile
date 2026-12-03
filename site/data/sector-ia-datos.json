@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 64,
+  "count": 65,
   "items": [
+    {
+      "slug": "e596c10a68689216ed6b68cc",
+      "title": "Apple acusa a OpenAI de robar 481 secretos comerciales",
+      "official_title": "Apple acusa a OpenAI de robar 481 secretos comerciales",
+      "type": "noticia",
+      "date": "2026-12-03",
+      "date_label": "Publicado: 3 dic 2026, 12:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: Apple acusa a OpenAI de robar 481 secretos comerciales Apple modificó su demanda contra OpenAI y ahora acusa a la empresa de apropiarse de 481 secretos comerciales. El caso se relaciona con archivos que habría trasladado un exejecutivo de Apple. Lee la nota",
+      "url": "https://pisapapeles.net/apple-acusa-a-openai-de-robar-481-secretos-comerciales/"
+    },
     {
       "slug": "a9aa5a07d1669c5c37e8f5b3",
       "title": "La Agencia de Seguridad Nacional de EE. UU pide acelerar ya la transición a criptografía poscuántica: Anthropic, OpenAI, Oracle, Google y más concuerdan",

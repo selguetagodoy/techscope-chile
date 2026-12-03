@@ -1,9 +1,88 @@
 {
   "items": [
     {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159295",
+      "title": "América Latina adopta la agenda eLAC2028 con la soberanía digital como prioridad regional",
+      "summary": "La región latinoamericana consensuó que el desarrollo digital debe garantizar la soberanía digital y ser un horizonte común hacia 2028. La apuesta de no limitarse a ocupar un lugar de mero consumo en la cadena global de las tecnologías, sin",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-03T16:52:08Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.telesemana.com/blog/2026/12/03/america-latina-adopta-la-agenda-elac2028-con-la-soberania-digital-como-prioridad-regional/",
+      "detail_url": "registro/b49b493aabe52f0079f703f3/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
+      "title": "Dólar sube a niveles de $ 1.030 al inicio de la tarde tras un sólido indicador de servicios en EEUU y temores globales de ciberseguridad",
+      "summary": "El dollar index alcanzaba los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreciaba a pesar de que",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T16:29:18Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "detail_url": "registro/ba23c80e2262c58474ecd9d7/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203123604.html",
+      "title": "Subtel autoriza a Entel para ofrecer datos móviles en su espectro fijo a cambio de invertir $ 18 mil millones",
+      "summary": "El plan exigido por Subtel considera 60 estaciones base 4G para 45 localidades rurales y aisladas, cobertura en cinco rutas estratégicas y cinco estaciones móviles para emergencias",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T16:23:24Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "espectro"
+      ],
+      "url": "http://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
+      "detail_url": "registro/16d99cf465bd9628b7aa6522/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=86200",
+      "title": "Subtel autoriza a Entel sumar 5G en bloque que ya posee",
+      "summary": "La Subsecretaría de Telecomunicaciones (Subtel) autorizó a Entel a sumar la prestación específica de “Transmisión de Datos Móviles” La entrada Subtel autoriza a Entel sumar 5G en bloque que ya posee se publicó primero en",
+      "organization": "Veredictum",
+      "published_at": "2026-12-03T16:06:52Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g",
+        "telecom"
+      ],
+      "url": "https://veredictum.cl/subtel-autoriza-a-entel-sumar-5g-en-bloque-que-ya-posee/",
+      "detail_url": "registro/1beb4072840fabed1d9c6a95/"
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
+      "title": "Subtel autoriza a Entel para ofrecer datos móviles en su espectro fijo a cambio de invertir $ 18 mil millones",
+      "summary": "El plan exigido por Subtel considera 60 estaciones base 4G para 45 localidades rurales y aisladas, cobertura en cinco rutas estratégicas y cinco estaciones móviles para emergencias",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-03T15:36:04Z",
+      "document_date": null,
+      "source_id": "press-general-df-index",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "espectro"
+      ],
+      "url": "https://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
+      "detail_url": "registro/485f981cac37ed45d44cc60f/"
+    },
+    {
       "id": "subtel-rss:https://www.subtel.gob.cl/?p=50081",
       "title": "Subtel autoriza cambio de uso de espectro que impulsa inversión superior a $18 mil millones: conectará con alta velocidad 45 localidades aisladas, 5 rutas y 5 carros móviles de emergencia",
-      "summary": "Con la autorización, Entel desplegará infraestructura a lo largo de todo Chile, que incluye expansión 5G, 60 estaciones base 4G […]",
+      "summary": "Con la autorización, que cuenta con visto bueno de la FNE, Entel desplegará infraestructura a lo largo de todo Chile, […]",
       "organization": "Subsecretaría de Telecomunicaciones de Chile",
       "published_at": "2026-12-03T15:30:29Z",
       "document_date": null,
@@ -11,7 +90,6 @@
       "record_type": "noticia",
       "bulletin": null,
       "tags": [
-        "5g",
         "espectro"
       ],
       "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia/",
@@ -30,6 +108,20 @@
       "tags": [],
       "url": "https://www.consejotransparencia.cl/maria-jaraquemada-sostuvo-su-primera-reunion-con-la-contralora-dorothy-perez-como-presidenta-del-cplt/",
       "detail_url": "registro/a4f2c8fae813706ec84fe04b/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279130",
+      "title": "Apple acusa a OpenAI de robar 481 secretos comerciales",
+      "summary": "Lee la nota original en el siguiente link: Apple acusa a OpenAI de robar 481 secretos comerciales Apple modificó su demanda contra OpenAI y ahora acusa a la empresa de apropiarse de 481 secretos comerciales. El caso se relaciona con archivos que habría trasladado un exejecutivo de Apple. Lee la nota",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-03T15:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://pisapapeles.net/apple-acusa-a-openai-de-robar-481-secretos-comerciales/",
+      "detail_url": "registro/e596c10a68689216ed6b68cc/"
     },
     {
       "id": "press-special-dpl:https://dplnews.com/?p=339266",
@@ -78,25 +170,9 @@
       "detail_url": "registro/fcebd9590c0a01c45ce9ad19/"
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
-      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
-      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-03T11:46:00Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "ciberseguridad"
-      ],
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "detail_url": "registro/ba23c80e2262c58474ecd9d7/"
-    },
-    {
       "id": "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "title": "Dólar abre al alza en Chile a medida que el apetito por riesgo global sufre un golpe por temores sobre ciberseguridad",
-      "summary": "El peso chileno se depreciaba aun cuando el cobre transado en Londres subía 0,6% y el petróleo Brent caía 1,5%. El bitcoin se hundía, pues se teme que la criptografía pueda ser des",
+      "title": "Dólar sube a niveles de $ 1.030 al inicio de la tarde tras un sólido indicador de servicios en EEUU y temores globales de ciberseguridad",
+      "summary": "El dollar index alcanzaba los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreciaba a pesar de que",
       "organization": "Diario Financiero",
       "published_at": "2026-12-03T11:11:35Z",
       "document_date": null,
