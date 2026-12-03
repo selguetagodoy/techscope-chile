@@ -77,3 +77,20 @@ jobs:
         uses: actions/deploy-pages@v4
         with:
           artifact_name: github-pages-${{ github.run_attempt }}
+      - name: Restore last accepted IndexNow manifest
+        uses: actions/cache/restore@v4
+        with:
+          path: .indexnow-state.json
+          key: techscope-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            techscope-indexnow-v1-
+      - name: Notify IndexNow of changed public pages
+        id: indexnow
+        continue-on-error: true
+        run: PYTHONPATH=src python3 -m techscope.indexnow
+      - name: Save last accepted IndexNow manifest
+        if: steps.indexnow.outcome == 'success'
+        uses: actions/cache/save@v4
+        with:
+          path: .indexnow-state.json
+          key: techscope-indexnow-v1-${{ github.run_id }}-${{ github.run_attempt }}
