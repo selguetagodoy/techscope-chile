@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:22:48.378715+00:00",
+  "generated_at": "2026-12-03T15:31:01.536603+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -1118,36 +1118,7 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [
-    {
-      "id": "91705999df7eda614d95",
-      "title": "Aprueba Reglamento de Acreditación de los Colaboradores del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia, y deroga el decreto N° 13, de 2021, del Ministerio de Desarrollo Social y Familia",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-12-02",
-        "action": "Análisis",
-        "unit": "Gabinete de la Contralora General",
-        "observation": "Revisión del documento",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    },
-    {
-      "id": "18df63cf773b2e0eadc1",
-      "title": "Establece las características técnicas de los repositorios digitales que deberán llevar los funcionarios de la segunda serie del escalafón secundario del Poder Judicial",
-      "status": "Retirado por Ministerio",
-      "last_action": {
-        "date": "2026-12-03",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 27, de 2712/26, de la Subsecretaría de Justicia.",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/Retiro+N%C2%B0+12+dto107just.pdf/d856118d-3e48-fff0-a7b9-f519e0397b49"
-        ]
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    }
-  ],
+  "changes": [],
   "baseline": false,
   "total_regulations": 132
 }

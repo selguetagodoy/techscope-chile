@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 27,
+  "count": 28,
   "items": [
+    {
+      "slug": "10011b10a24f5404efb7fc9e",
+      "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
+      "official_title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
+      "type": "noticia",
+      "date": "2026-12-03",
+      "date_label": "Publicado: 3 dic 2026",
+      "organization": "El Desconcierto",
+      "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
+      "url": "https://eldesconcierto.cl/medio-ambiente/en-puchuncavi-y-lampa-detectan-dos-nuevos-data-centers-que-buscan-instalarse-evaluacion-ambiental-n5464620"
+    },
     {
       "slug": "665a3c75311c945f5b116e24",
       "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",

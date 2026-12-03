@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:26-03:00",
+  "generated_at": "2026-12-03T12:34-03:00",
   "items": [
     {
       "id": "agenda-93c56cb580118d05",
@@ -757,15 +757,15 @@
       "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
       "start_time": "10:00",
       "end_time": null,
-      "status": "Confirmado",
+      "status": "Suspendida",
       "date_basis": "explicit",
-      "verified_on": "2026-11-30",
-      "evidence": "Citaciones oficiales de la Cámara: 3 diciembre 10:00, boletín 17795-19, segundo trámite reglamentario hasta total despacho.",
+      "verified_on": null,
+      "evidence": "Citación oficial marcada Suspendida el 3 de diciembre; sin votación acreditada.",
       "event_category": "agenda",
       "timezone": "America/Santiago",
       "priority": "alta",
       "region": null,
-      "confidence": "alta"
+      "confidence": "pendiente"
     },
     {
       "id": "uai-ciber-20261203",
@@ -1373,6 +1373,32 @@
       "priority": "alta",
       "region": null,
       "confidence": "pendiente"
+    },
+    {
+      "id": "agenda-7bca050c351c163d",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "title": "Cierre recepción opiniones sobre candidatos Agencia de Datos",
+      "original_title": "Cierre recepción opiniones sobre candidatos Agencia de Datos",
+      "organization": "Senado",
+      "category": "Político e institucional",
+      "kind": "Político e institucional",
+      "sector": "Protección de datos personales",
+      "observatories": [
+        "Protección de datos personales"
+      ],
+      "url": "https://www.senado.cl/nombramientos",
+      "start_time": "12:00",
+      "end_time": null,
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-11-30",
+      "evidence": "Plazo oficial de recepción de opiniones; no equivale a aprobación de candidatos.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "alta"
     },
     {
       "id": "agenda-91eaa57515bf72fa",
@@ -2316,7 +2342,7 @@
       "confidence": "pendiente"
     }
   ],
-  "item_count": 88,
+  "item_count": 89,
   "duplicates_removed": 2,
   "method": "Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."
 }

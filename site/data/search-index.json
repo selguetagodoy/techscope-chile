@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=50081",
+      "title": "Subtel autoriza cambio de uso de espectro que impulsa inversión superior a $18 mil millones: conectará con alta velocidad 45 localidades aisladas, 5 rutas y 5 carros móviles de emergencia",
+      "summary": "Con la autorización, Entel desplegará infraestructura a lo largo de todo Chile, que incluye expansión 5G, 60 estaciones base 4G […]",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-12-03T15:30:29Z",
+      "document_date": null,
+      "source_id": "subtel-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g",
+        "espectro"
+      ],
+      "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia/",
+      "detail_url": "registro/23ad52b9affdac9b5cc1ade3/"
+    },
+    {
       "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29860",
       "title": "María Jaraquemada sostuvo su primera reunión con la contralora Dorothy Pérez como presidenta del CPLT",
       "summary": "La presidenta del Consejo para la Transparencia (CPLT), María Jaraquemada, se reunió este jueves con la contralora general de la República, Dorothy Pérez, en la sede de la Contraloría. Durante el encuentro conversaron sobre la posibilidad de desarrollar proyectos conjuntos y abordaron, entre otros t",
@@ -15312,6 +15329,61 @@
       "tags": [],
       "url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=24895&tipodoc=info",
       "detail_url": "registro/8b7880b69ffa15ff95384260/"
+    },
+    {
+      "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
+      "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
+      "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
+      "organization": "El Desconcierto",
+      "published_at": "2026-12-03",
+      "document_date": null,
+      "source_id": "press-manual-eldesconcierto",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "Data centers",
+        "Puchuncaví",
+        "Lampa",
+        "Pertinencia ambiental"
+      ],
+      "url": "https://eldesconcierto.cl/medio-ambiente/en-puchuncavi-y-lampa-detectan-dos-nuevos-data-centers-que-buscan-instalarse-evaluacion-ambiental-n5464620",
+      "detail_url": "registro/10011b10a24f5404efb7fc9e/"
+    },
+    {
+      "id": "senado-nombramientos-manual:agencia-datos-consulta-20261203",
+      "title": "Senado recibe opiniones sobre candidatos al Consejo de la Agencia de Protección de Datos",
+      "summary": "El portal oficial de nombramientos informa recepción de opiniones hasta el 12 de diciembre de 2026 a las 12:00. La consulta no constituye aprobación ni nombramiento definitivo. Fecha de constatación: 3 de diciembre; el portal no identifica fecha de publicación.",
+      "organization": "Senado de Chile",
+      "published_at": null,
+      "document_date": null,
+      "source_id": "senado-nombramientos-manual",
+      "record_type": "consulta",
+      "bulletin": null,
+      "tags": [
+        "Protección de datos",
+        "Nombramientos",
+        "Agencia de Datos"
+      ],
+      "url": "https://www.senado.cl/nombramientos",
+      "detail_url": "registro/0784781cc148f2813c2e9eaa/"
+    },
+    {
+      "id": "diario-oficial:CVE-2912685",
+      "title": "SEA abre participación ciudadana para ampliación de subestación eléctrica Fuentecilla",
+      "summary": "Resolución 202606001176, de 26 de noviembre, publicada el 3 de diciembre en la edición 44.615 del Diario Oficial. Abre un proceso de participación ciudadana de 20 días hábiles para la DIA. No se ha acreditado relación directa con un data center.",
+      "organization": "Servicio de Evaluación Ambiental",
+      "published_at": "2026-12-03",
+      "document_date": "2026-11-26",
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "Energía",
+        "Infraestructura eléctrica",
+        "SEIA"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/03/44615/01/2912685.pdf",
+      "detail_url": "registro/72318b11c2324bf7ad321c24/"
     },
     {
       "id": "chilecompra-manual:curated:compra-xdr-20261124",

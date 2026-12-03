@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T15:26:06Z",
-  "period_start": "2026-11-26T15:26:06Z",
-  "period_end": "2026-12-03T15:26:06Z",
+  "generated_at": "2026-12-03T15:34:29Z",
+  "period_start": "2026-11-26T15:34:29Z",
+  "period_end": "2026-12-03T15:34:29Z",
   "coverage": "parcial",
-  "item_count": 53,
+  "item_count": 56,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -16,6 +16,18 @@
       "last_change_at": "2026-12-01T23:50:33Z",
       "editorial_status": "source_validated",
       "record_type": "proyecto",
+      "regulatory_item": null
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=50081",
+      "title": "Subtel autoriza cambio de uso de espectro que impulsa inversión superior a $18 mil millones: conectará con alta velocidad 45 localidades aisladas, 5 rutas y 5 carros móviles de emergencia",
+      "summary": "Con la autorización, Entel desplegará infraestructura a lo largo de todo Chile, que incluye expansión 5G, 60 estaciones base 4G […]",
+      "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia/",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-12-03T15:30:29Z",
+      "last_change_at": "2026-12-03T15:31:01Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -55,6 +67,18 @@
       "regulatory_item": null
     },
     {
+      "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
+      "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
+      "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
+      "url": "https://eldesconcierto.cl/medio-ambiente/en-puchuncavi-y-lampa-detectan-dos-nuevos-data-centers-que-buscan-instalarse-evaluacion-ambiental-n5464620",
+      "organization": "El Desconcierto",
+      "published_at": "2026-12-03",
+      "last_change_at": "2026-12-03",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106652",
       "title": "FNE acusa a Apple por abuso de posición dominante y pide al TDLC multa de US$ 80 millones",
       "summary": "La Fiscalía Nacional Económica (FNE) presentó ante el Tribunal de Defensa de la Libre Competencia (TDLC) un requerimiento por abuso de posición dominante en contra de Apple Inc., acusándola de imponer restricciones a la libre competencia en el sistema operativo iOS en los mercados de distribución de aplicaciones y de distribución de bienes digitales de […]",
@@ -76,30 +100,6 @@
       "last_change_at": "2026-12-01T23:50:33Z",
       "editorial_status": "source_validated",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
-      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
-      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
-      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-02T12:43:26Z",
-      "last_change_at": "2026-12-02T15:05:29Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "camara-open-data:18933-03",
-      "title": "Proyecto de ley que modifica la ley N° 19.496, que establece normas sobre protección de los derechos de los consumidores, con el objeto de garantizar la libre elección de concesionarias para la mantención de vehículos motorizados y establecer un registro digital unificado de dichas mantenciones",
-      "summary": "Moción. Ingreso: 2026-12-01. Cámara de origen: Senado.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18933",
-      "organization": "Cámara de Diputadas y Diputados",
-      "published_at": "2026-12-01T00:00:00Z",
-      "last_change_at": "2026-12-01T23:50:33Z",
-      "editorial_status": "source_validated",
-      "record_type": "proyecto",
       "regulatory_item": null
     }
   ]

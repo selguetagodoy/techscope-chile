@@ -1,49 +1,38 @@
 {
-  "generated_at": "2026-12-03T15:26:06Z",
+  "generated_at": "2026-12-03T15:34:29Z",
   "items": [
     {
-      "id": "camara-agenda:html:2026-49:2026-12-03:futuro ciencias tecnologia conocimiento e innovacion:10:00",
-      "source_id": "camara-agenda",
-      "external_id": "html:2026-49:2026-12-03:futuro ciencias tecnologia conocimiento e innovacion:10:00",
-      "record_type": "evento",
-      "title": "Discusión y votación del proyecto sobre imitaciones digitales realistas generadas por IA (Boletín 17.795-19)",
-      "summary": "La Comisión celebrará sesión especial el jueves 3 de diciembre, a partir de las 10:00 horas, para la discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas generadas mediante inteligencia artificial (Boletín N°17795-19).",
+      "id": "senado-nombramientos-manual:agencia-datos-consulta-20261203",
+      "source_id": "senado-nombramientos-manual",
+      "external_id": "agencia-datos-consulta-20261203",
+      "record_type": "consulta",
+      "title": "Senado recibe opiniones sobre candidatos al Consejo de la Agencia de Protección de Datos",
+      "summary": "El portal oficial de nombramientos informa recepción de opiniones hasta el 12 de diciembre de 2026 a las 12:00. La consulta no constituye aprobación ni nombramiento definitivo. Fecha de constatación: 3 de diciembre; el portal no identifica fecha de publicación.",
+      "url": "https://www.senado.cl/nombramientos",
+      "organization": "Senado de Chile",
       "published_at": null,
-      "organization": "Cámara · citaciones de comisiones",
+      "event_date": "2026-12-12",
+      "start_time": "12:00",
+      "status": "Abierta",
       "category_ids": [
-        "c04"
+        "c03",
+        "c02"
       ],
       "tags": [
-        "inteligencia artificial"
+        "Protección de datos",
+        "Nombramientos",
+        "Agencia de Datos"
       ],
-      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
-      "status": "Citada",
+      "date_basis": "fecha de cierre oficial; publicación no indicada",
       "source_state": "ok",
-      "event_date": "2026-12-03",
-      "start_time": "10:00",
-      "end_time": "23:59",
-      "commission": "Futuro, Ciencias, Tecnología, Conocimiento e Innovación",
-      "venue": "Sala de Lectura primer nivel (Presencial)",
-      "event_type": "citación de comisión",
-      "citation": "Discusión y votación, en segundo trámite reglamentario, hasta total despacho, del proyecto que regula la creación y difusión de imitaciones digitales realistas de la imagen, cuerpo o voz de las personas generadas mediante inteligencia artificial (Boletín N°17795-19).",
-      "invited": "Ministra de Ciencia, Tecnología, Conocimiento e Innovación, señora Ximena Lincolao Pilquian.",
-      "bulletin": "17795-19",
-      "capture_method": "browser_visible_text",
-      "browser_capture_at": "2026-11-29T22:17:55Z",
-      "retrieved_from": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
-      "first_seen_at": "2026-11-29T22:29:11Z",
-      "last_seen_at": "2026-12-03T15:22:48Z",
-      "updated_at": "2026-11-29T22:43:07Z",
-      "last_change_at": "2026-11-29T22:43:07Z",
-      "content_hash": "10ea03060c554dd17ba049ad96484605eedd04da3d4977378705d6e801bcbd48",
-      "link_check": {
-        "checked_at": "2026-11-30T20:30:38Z",
-        "status_code": 403,
-        "status": "http_error",
-        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
-      },
-      "editorial_status": "pending_review",
-      "detail_url": "registro/c3e65c6393bc397ccba6cd35/"
+      "first_seen_at": "2026-12-03",
+      "last_seen_at": "2026-12-03",
+      "last_change_at": "2026-12-03",
+      "updated_at": "2026-12-03",
+      "capture_method": "manual_source_index",
+      "content_hash": "manual-source-20261203-agencia-datos-consulta-20261203",
+      "editorial_status": "reviewed",
+      "detail_url": "registro/0784781cc148f2813c2e9eaa/"
     }
   ]
 }

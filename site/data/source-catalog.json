@@ -23,7 +23,7 @@
       "name": "Diario Oficial de la República de Chile",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "category": "Regulatorio",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "SUBTEL · normativa, noticias y consultas",
@@ -557,7 +557,7 @@
       "name": "SUBTEL · Concesiones y permisos",
       "url": "https://www.subtel.gob.cl/concesiones-y-permisos/",
       "category": "Homologaciones y certificaciones",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "SEC · Sistema de certificación de productos",
@@ -569,7 +569,7 @@
       "name": "SEC · Consulta pública de protocolos",
       "url": "https://www.sec.cl/consulta-publica/",
       "category": "Homologaciones y certificaciones",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "FCC · Equipment Authorization",
