@@ -379,6 +379,8 @@ def build_site():
         if fiveg_obs:
             seed_indicators.append({"id": "subtel-5g-connections", "title": "Conexiones móviles 5G", "unit": "conexiones", "frequency": "mensual", "territorial_level": "país", "source": "SUBTEL", "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/", "period_start": fiveg_obs[0]["period"], "period_end": fiveg_obs[-1]["period"], "observations": fiveg_obs, "as_of": seed.get("as_of"), "snapshot": True})
     live_indicators.extend(item for item in seed_indicators if item["id"] not in live_ids)
+    from .subtel_release import merge_release
+    live_indicators = merge_release(live_indicators, read_json(DATA / "curated/subtel_release.json", {}))
 
     # Show large data volumes at a readable decimal scale while retaining the
     # source unit in metadata for traceability and CSV consumers.

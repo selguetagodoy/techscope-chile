@@ -1,0 +1,19 @@
+{
+  "title": "Informe del Sector Telecomunicaciones · tercer trimestre 2026",
+  "published_date": "2026-12-02",
+  "period": "2026-09",
+  "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+  "announcement_url": "https://www.subtel.gob.cl/hito-digital-el-5g-supera-por-primera-vez-al-4g-en-chile-alcanzando-11-millones-de-conexiones/",
+  "monthly_points": {
+    "subtel-fixed-internet": {"value": 4935966, "page": 17},
+    "subtel-fiber": {"value": 4363160, "page": 21},
+    "subtel-mobile-internet": {"value": 22913065, "basis": "Suma de accesos 2G, 3G, 4G y 5G; mismo universo que la columna Total de Conexiones Móviles de la serie XLSX."},
+    "subtel-5g-connections": {"value": 11323267, "page": 11}
+  },
+  "mobile_technology": {"2g": 26661, "3g": 301784, "4g": 11261353, "5g": 11323267},
+  "households_fixed_pct": {"national": 70.7, "urban": 77.6, "rural": 26.8},
+  "rolling_traffic_eb": {
+    "fixed": {"2025-09": 35.5535, "2026-09": 39.641},
+    "mobile": {"2025-09": 6.9007, "2026-09": 8.0085}
+  }
+}

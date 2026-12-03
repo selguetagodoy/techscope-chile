@@ -179,7 +179,30 @@ def _telecom_markup():
     fdt_rows="".join(f'<tr><th scope="row">{e(x.get("project"))}</th><td>{e(x.get("status"))}</td><td>{e(x.get("period"))}</td><td><a href="{e(x.get("url"))}">Fuente oficial ↗</a></td></tr>' for x in data.get("fdt_projects",[]))
     portability=data.get("portability",{})
     net_rows="".join(f'<tr><td>{e(x.get("operator"))}</td><td class="num">{e(num(x.get("net_portability")))}</td></tr>' for x in portability.get("operators",[]))
-    return (f'<section class="telecom-observatory"><h2>Mercado y competencia</h2><p>Participaciones reportadas por SUBTEL para el primer semestre de 2026. El HHI se calcula con esos porcentajes redondeados.</p><div class="telecom-grid">{"".join(market)}</div>'
+    release = read_json(DATA / "curated/subtel_release.json", {})
+    latest = ""
+    if release:
+        period = release["period"]
+        pts = release["monthly_points"]
+        mobile = release["mobile_technology"]
+        homes = release["households_fixed_pct"]
+        traffic = release["rolling_traffic_eb"]
+        metrics = (
+            ("Internet fija", num(pts["subtel-fixed-internet"]["value"]), "conexiones"),
+            ("Fibra óptica", num(pts["subtel-fiber"]["value"]), "conexiones fijas FTTx"),
+            ("Internet móvil 5G", num(mobile["5g"]), "conexiones"),
+            ("Internet móvil 4G", num(mobile["4g"]), "conexiones"),
+            ("Hogares con Internet fijo", percent(homes["national"]) + "%", "estimación SUBTEL"),
+            ("Brecha urbana y rural", percent(homes["urban"]) + "% / " + percent(homes["rural"]) + "%", "hogares"),
+            ("Tráfico fijo", format(traffic["fixed"][period], ".4f").rstrip("0").replace(".", ",") + " EB", "12 meses acumulados"),
+            ("Tráfico móvil", format(traffic["mobile"][period], ".4f").rstrip("0").replace(".", ",") + " EB", "12 meses acumulados"),
+        )
+        updated_rows = "".join(f'<tr><th scope="row">{e(label)}</th><td>{e(value)}</td><td>{e(basis)}</td></tr>' for label,value,basis in metrics)
+        latest = (f'<section class="telecom-observatory"><h2>Estadísticas SUBTEL · septiembre 2026</h2>'
+                  f'<div class="table-scroll"><table class="data-table"><thead><tr><th>Indicador</th><th>Dato</th><th>Unidad o base</th></tr></thead><tbody>{updated_rows}</tbody></table></div>'
+                  f'<p class="data-note">Informe publicado el 2 de diciembre de 2026. El tráfico abarca octubre de 2025 a septiembre de 2026. Las planillas mensuales enlazadas por SUBTEL se mantienen separadas y no se estiman sus meses faltantes.</p>'
+                  f'<p class="data-note"><a href="{e(release["source_url"])}">SUBTEL · Informe del tercer trimestre de 2026 ↗</a></p></section>')
+    return (latest + f'<section class="telecom-observatory"><h2>Mercado y competencia</h2><p>Participaciones reportadas por SUBTEL para el primer semestre de 2026. El HHI se calcula con esos porcentajes redondeados.</p><div class="telecom-grid">{"".join(market)}</div>'
             f'<p class="data-note"><a href="{e(source)}">SUBTEL · Informe del primer semestre de 2026 ↗</a></p></section>'
             f'<section class="telecom-observatory"><h2>Espectro y asignaciones</h2><p>Asignaciones de concursos 5G y espectro concesionado informados por SUBTEL. La situación jurídica puede cambiar; revisar la concesión y actos posteriores.</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Banda</th><th>Operadores / bloques</th><th>Seguimiento</th></tr></thead><tbody>{spectrum_rows}</tbody></table></div><p class="data-note"><a href="{e(data.get("spectrum_source_url"))}">SUBTEL · Consulta para tercer concurso 5G y antecedentes de asignación ↗</a></p></section>'
             f'<section class="telecom-observatory"><h2>Portabilidad y movilidad competitiva</h2><p>{e(portability.get("summary"))}</p><div class="table-scroll"><table class="data-table"><thead><tr><th>Compañía</th><th>Saldo neto</th></tr></thead><tbody>{net_rows}</tbody></table></div><p class="data-note"><a href="{e(portability.get("source_url"))}">SUBTEL · informe mensual de portabilidad ↗</a>. Se muestran los mayores saldos positivos y negativos informados; no es el total de operadores. El saldo neto no equivale a participación de mercado.</p></section>'

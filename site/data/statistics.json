@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:57:02Z",
+  "generated_at": "2026-12-03T02:35:02Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -9,10 +9,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2000-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2000-12",
@@ -845,9 +845,19 @@
         {
           "period": "2026-06",
           "value": 4904397
+        },
+        {
+          "period": "2026-09",
+          "value": 4935966,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "published_date": "2026-12-02",
+          "basis": null,
+          "source_page_number": 17
         }
       ],
-      "captured_at": "2026-12-02T18:54:18-03:00"
+      "captured_at": "2026-12-02T18:54:18-03:00",
+      "historical_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman."
     },
     {
       "id": "subtel-fiber",
@@ -856,10 +866,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2010-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2010-01",
@@ -1652,9 +1662,19 @@
         {
           "period": "2026-06",
           "value": 4279547
+        },
+        {
+          "period": "2026-09",
+          "value": 4363160,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "published_date": "2026-12-02",
+          "basis": null,
+          "source_page_number": 21
         }
       ],
-      "captured_at": "2026-12-02T18:54:18-03:00"
+      "captured_at": "2026-12-02T18:54:18-03:00",
+      "historical_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman."
     },
     {
       "id": "subtel-residential-fiber",
@@ -2470,10 +2490,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2009-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2009-12",
@@ -3270,9 +3290,19 @@
         {
           "period": "2026-06",
           "value": 22620235
+        },
+        {
+          "period": "2026-09",
+          "value": 22913065,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "published_date": "2026-12-02",
+          "basis": "Suma de accesos 2G, 3G, 4G y 5G; mismo universo que la columna Total de Conexiones Móviles de la serie XLSX.",
+          "source_page_number": null
         }
       ],
-      "captured_at": "2026-12-02T18:54:18-03:00"
+      "captured_at": "2026-12-02T18:54:18-03:00",
+      "historical_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman."
     },
     {
       "id": "subtel-5g-connections",
@@ -3281,10 +3311,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2021-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2021-12",
@@ -3505,9 +3535,19 @@
         {
           "period": "2026-06",
           "value": 10818497
+        },
+        {
+          "period": "2026-09",
+          "value": 11323267,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "published_date": "2026-12-02",
+          "basis": null,
+          "source_page_number": 11
         }
       ],
-      "captured_at": "2026-12-02T18:54:18-03:00"
+      "captured_at": "2026-12-02T18:54:18-03:00",
+      "historical_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman."
     },
     {
       "id": "subtel-traffic-fixed",
@@ -10588,6 +10628,58 @@
       ],
       "snapshot": true,
       "note": "Serie inicial transcrita de comunicados oficiales; no actualiza automáticamente todavía. Fijas T1 calculadas por diferencia."
+    },
+    {
+      "id": "subtel-traffic-rolling-fixed",
+      "title": "Tráfico de Internet fijo · 12 meses acumulados",
+      "unit": "EB",
+      "frequency": "acumulado 12 meses",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "period_start": "2025-09",
+      "period_end": "2026-09",
+      "note": "Total de los 12 meses terminados en septiembre; no es tráfico mensual.",
+      "observations": [
+        {
+          "period": "2025-09",
+          "value": 35.5535,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "source_page_number": 2
+        },
+        {
+          "period": "2026-09",
+          "value": 39.641,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "source_page_number": 2
+        }
+      ]
+    },
+    {
+      "id": "subtel-traffic-rolling-mobile",
+      "title": "Tráfico de Internet móvil · 12 meses acumulados",
+      "unit": "EB",
+      "frequency": "acumulado 12 meses",
+      "territorial_level": "país",
+      "source": "SUBTEL",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "period_start": "2025-09",
+      "period_end": "2026-09",
+      "note": "Total de los 12 meses terminados en septiembre; no es tráfico mensual.",
+      "observations": [
+        {
+          "period": "2025-09",
+          "value": 6.9007,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "source_page_number": 2
+        },
+        {
+          "period": "2026-09",
+          "value": 8.0085,
+          "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+          "source_page_number": 2
+        }
+      ]
     }
   ],
   "territories": {
