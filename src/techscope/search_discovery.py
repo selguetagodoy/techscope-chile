@@ -102,6 +102,43 @@ def build_bilingual_guides(folder):
         home.write_text(content,encoding="utf-8")
     return result
 
+DATASET_CATALOG = json.loads("{\"repo\":\"techscope-chile\",\"path\":\"src/techscope/search_discovery.py\",\"name\":\"TechScope Chile\",\"method\":\"metodologia/\",\"datasets\":[[\"regulacion-digital\",\"Registros de regulación y política digital de Chile\",\"Colección documental de normas, proyectos, actos administrativos y noticias atribuidas de interés tecnológico. Cobertura según fuentes y criterios editoriales; no equivale a un inventario exhaustivo de normativa vigente.\",\"records.json\",\"radar/\",[\"regulación digital\",\"legislación\",\"Chile\"]],[\"data-centers-seia\",\"Proyectos de centros de datos en el SEIA de Chile\",\"Expedientes ambientales de centros de datos identificados por el observatorio, con identificación del proyecto, titular, región y estado del expediente. El ingreso al SEIA no implica aprobación ni operación.\",\"data-centers-seia.json\",\"data-centers/\",[\"data centers\",\"SEIA\",\"evaluación ambiental\"]],[\"estadisticas-digitales\",\"Series estadísticas de telecomunicaciones y conectividad en Chile\",\"Indicadores compilados con unidades, frecuencia, nivel territorial y fuentes por serie. La cobertura y fecha de referencia dependen de cada indicador.\",\"statistics.json\",\"datos/\",[\"telecomunicaciones\",\"conectividad\",\"estadísticas\"]],[\"operadores-vitales\",\"Registro documental de operadores de importancia vital en Chile\",\"Compilación de operadores incluidos en resoluciones identificadas por el observatorio. Distingue etapas y registros repetidos; verificar cada resolución oficial.\",\"oiv-register.json\",\"oiv/\",[\"ciberseguridad\",\"operadores de importancia vital\"]],[\"reglamentos-contraloria\",\"Seguimiento de reglamentos en Contraloría General de la República\",\"Compilación de publicaciones sobre reglamentos en tramitación y retirados, con estado de las fuentes consultadas. No implica vigencia jurídica.\",\"cgr-regulations.json\",\"contraloria-reglamentos/\",[\"Contraloría\",\"reglamentos\"]]]}")
+def build_dataset_catalog(folder):
+    cfg=DATASET_CATALOG
+    esc_text=escape
+    base=BASE+"datasets/"
+    person={"@type":"Person","@id":"https://selguetagodoy.github.io/#person","name":"Sebastián Elgueta Godoy","url":"https://selguetagodoy.github.io/"}
+    entries=[]
+    urls=[]
+    def publish(route,title,desc,body,graph):
+        url=BASE+route
+        payload=json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")
+        doc='<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+esc_text(title)+' | '+esc_text(cfg["name"])+'</title><meta name="description" content="'+esc_text(desc)+'"><link rel="canonical" href="'+url+'"><link rel="stylesheet" href="'+BASE+'assets/styles.css"><script type="application/ld+json">'+payload+'</script></head><body><main class="wrap shell" style="max-width:900px;margin:2rem auto;padding:1.5rem"><nav><a href="'+BASE+'">'+esc_text(cfg["name"])+'</a> · <a href="'+base+'">Catálogo de datos</a></nav>'+body+'</main></body></html>'
+        target=folder/route/"index.html"
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(doc,encoding="utf-8")
+        urls.append(url)
+    for slug,title,description,filename,section,keywords in cfg["datasets"]:
+        file=folder/"data"/filename
+        if not file.is_file():
+            raise ValueError("Dataset distribution missing: "+str(file))
+        url=base+slug+"/"
+        distribution=BASE+"data/"+filename
+        # Metadata describes the published compilation, not ownership of upstream data.
+        dataset={"@type":"Dataset","@id":url+"#dataset","name":title,"description":description,"url":url,"inLanguage":"es-CL","keywords":keywords,"spatialCoverage":{"@type":"Place","name":"Chile"},"creator":person,"includedInDataCatalog":{"@id":base+"#catalog"},"distribution":{"@type":"DataDownload","contentUrl":distribution,"encodingFormat":"application/json","contentSize":str(file.stat().st_size)+" bytes"}}
+        entries.append({"@id":dataset["@id"],"name":title,"url":url})
+        graph={"@context":"https://schema.org","@graph":[dataset,{"@type":"DataCatalog","@id":base+"#catalog","name":"Catálogo de datos de "+cfg["name"],"url":base}]}
+        body='<h1>'+esc_text(title)+'</h1><p>'+esc_text(description)+'</p><h2>Acceso y formato</h2><p><a href="'+distribution+'">Consultar archivo JSON</a> · '+str(file.stat().st_size)+' bytes.</p><p><a href="'+BASE+section+'">Explorar el módulo y sus fuentes</a> · <a href="'+BASE+cfg["method"]+'">Metodología</a></p><h2>Autoría y reutilización</h2><p>Compilación: <a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a>. Citar esta ficha, la fecha de consulta y las fuentes originales identificadas en los datos. Verificar los términos de reutilización de cada fuente; no se declara una licencia común para los materiales de terceros.</p>'
+        publish("datasets/"+slug+"/",title,description,body,graph)
+    catalog={"@context":"https://schema.org","@type":"DataCatalog","@id":base+"#catalog","name":"Catálogo de datos de "+cfg["name"],"url":base,"creator":person,"dataset":entries}
+    body='<h1>Catálogo de datos de '+esc_text(cfg["name"])+'</h1><p>Conjuntos documentales y estadísticos de acceso público, con fichas de alcance, distribución y procedencia.</p><ul>'+''.join('<li><a href="'+x["url"]+'">'+esc_text(x["name"])+'</a></li>' for x in entries)+'</ul><p><a href="'+BASE+cfg["method"]+'">Metodología y límites</a></p>'
+    publish("datasets/","Catálogo de datos de "+cfg["name"],"Conjuntos de datos sobre regulación y políticas públicas en Chile.",body,catalog)
+    home=folder/"index.html"
+    content=home.read_text(encoding="utf-8")
+    if 'id="dataset-catalog-link"' not in content:
+        home.write_text(content.replace("</main>",'<section id="dataset-catalog-link"><p><a href="'+base+'">Catálogo de datos y archivos descargables</a></p></section></main>',1),encoding="utf-8")
+    return urls
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, default=Path("site"))
@@ -110,7 +147,7 @@ def main():
     for path in sorted(site.rglob("*.html")):
         rel = path.relative_to(site).as_posix()
         route = rel[:-len("index.html")] if rel.endswith("index.html") else rel
-        if route in ("guia/","en/"):
+        if route in ("guia/","en/") or route.startswith("datasets/"):
             continue
         before = path.read_text(encoding="utf-8")
         after = enrich(before, route)
@@ -136,7 +173,7 @@ def main():
             if stamp is not None:
                 node.remove(stamp)
     existing = {n.text for n in root.findall(f".//{{{ns}}}loc")}
-    for url in build_bilingual_guides(site):
+    for url in build_bilingual_guides(site)+build_dataset_catalog(site):
         if url not in existing:
             ET.SubElement(ET.SubElement(root,f"{{{ns}}}url"),f"{{{ns}}}loc").text=url
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
