@@ -61,6 +61,30 @@ def _tokens(text):
     return re.findall(r"[a-z0-9]+", "".join(c for c in text if not unicodedata.combining(c)))
 
 
+IDENTIFIER = re.compile(r"(?<!\d)(?:\d{1,2}\.\d{3}|\d{5,6})(?:[-–]\d{2})?(?!\d)")
+STOPWORDS = {"a", "al", "and", "bajo", "chile", "como", "con", "cual", "cuales", "cuentan",
+             "de", "del", "determinados", "donde", "el", "en", "encuentran", "es", "estan",
+             "existen", "han", "hay", "la", "las", "los", "novedades", "para", "por", "que",
+             "registrado", "respecto", "se", "the", "tienen", "una", "un", "y"}
+
+
+def _identifiers(text):
+    return {match.group().replace(".", "").replace("–", "-") for match in IDENTIFIER.finditer(str(text or ""))}
+
+
+def _search_tokens(text):
+    return [token[:-1] if token.endswith("s") and len(token) > 4 else token for token in _tokens(text)]
+
+
+COLLECTION_TERMS = {
+    "procurement": "compra publica medicamento farmaceutico",
+    "tenders": "licitacion compra publica medicamento farmaceutico",
+    "clinical-trials": "ensayo clinico estudio",
+    "isp-registry": "registro sanitario medicamento isp",
+    "data-centers": "proyecto data center centro datos",
+}
+
+
 def _search(observatory: str, query: str, collection: str = "", limit: int = 10,
             offset: int = 0, after: str = "", before: str = "") -> dict:
     if len(query) > 180 or len(collection) > 64 or not 1 <= limit <= 20 or not 0 <= offset <= 200:
@@ -76,21 +100,37 @@ def _search(observatory: str, query: str, collection: str = "", limit: int = 10,
              and (not after or str(item.get("date") or "")[:10] >= after)
              and (not before or str(item.get("date") or "")[:10] <= before)]
     aliases = {"oiv": "operadores importancia vital", "lrs": "ricarte soto", "ia": "inteligencia artificial",
-               "fq": "fibrosis quistica", "isp": "instituto salud publica"}
-    terms = _tokens(" ".join(aliases.get(token, token) for token in _tokens(query)))
-    if terms:
+               "fq": "fibrosis quistica", "isp": "instituto salud publica", "regulacion": "regula"}
+    query_ids = _identifiers(query)
+    remaining = IDENTIFIER.sub(" ", query)
+    terms = list(dict.fromkeys(_search_tokens(" ".join(aliases.get(token, token)
+                           for token in _tokens(remaining) if token not in STOPWORDS))))
+    min_terms = len(terms) if len(terms) <= 3 else max(2, math.ceil(len(terms) * 0.6))
+    if terms or query_ids:
         documents = []
         df = Counter()
         for item in items:
-            weighted = (_tokens(item.get("title", "")) * 3 + _tokens(item.get("summary", ""))
-                        + _tokens(item.get("organization", "")) + _tokens(item.get("id", "")))
+            if query_ids and not query_ids.issubset(_identifiers(" ".join(str(item.get(k, "")) for k in
+                                                                     ("id", "title", "summary")))):
+                continue
+            weighted = (_search_tokens(item.get("title", "")) * 3 + _search_tokens(item.get("summary", ""))
+                        + _search_tokens(item.get("organization", "")) + _search_tokens(item.get("id", ""))
+                        + _search_tokens(COLLECTION_TERMS.get(item.get("collection"), "")))
             freq = Counter(weighted)
+            if not query_ids and sum(token in freq for token in terms) < min_terms:
+                continue
             documents.append((item, freq, len(weighted)))
             df.update(set(freq))
         avg = sum(length for _, _, length in documents) / max(len(documents), 1)
         scored = []
         for item, freq, length in documents:
-            score = 0.0
+            score = (3 * len(query_ids.intersection(_identifiers(item.get("id"))))
+                     + 2 * len(query_ids.intersection(_identifiers(item.get("title"))))
+                     + len(query_ids))
+            if item.get("collection") in {"regulations", "legislation"} and {"regula", "ley"}.intersection(terms):
+                score += 4
+            if item.get("collection") == "data-centers" and {"data", "center"}.issubset(terms):
+                score += 4
             for token in terms:
                 n = freq[token]
                 if n:

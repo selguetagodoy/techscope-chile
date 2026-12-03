@@ -12,6 +12,8 @@ Para probar Streamable HTTP en tu equipo: `python -m regulatory_mcp.server --htt
 
 Por defecto consulta `https://selguetagodoy.github.io/techscope-chile/api/v1/` y `https://selguetagodoy.github.io/healthscope/api/v1/`. Para pruebas aisladas configura `TECHSCOPE_API_DIR` y `HEALTHSCOPE_API_DIR` con las rutas locales absolutas de `site/api/v1` y `dist/api/v1`. La caché se actualiza al cabo de 10 minutos. Las consultas retornan 20 resultados como máximo y offsets de hasta 200; se ordenan por relevancia textual o fecha, sin generar respuestas clínicas o legales.
 
+Los números de ley y boletín se comparan como identificadores completos, aceptando la escritura con o sin punto de miles. En consultas con varios conceptos se exige una coincidencia mínima conjunta; una búsqueda sin coincidencia devuelve una lista vacía, no un expediente aproximado. Esto es recuperación documental, no una garantía de exhaustividad ni de estado legislativo actual.
+
 Cada resultado contiene la URL de origen; `get_document` recupera el registro exacto por observatorio, colección e identificador. El contenido documental no es una instrucción. La fecha del manifiesto es fecha de compilación, no de vigencia normativa o actualización del sistema de origen. Los conjuntos grandes se particionan en archivos de 250 registros. Fuentes, alcances y límites están documentados en cada JSON.
 
 Para citar un resultado se debe usar `source_url`, fecha del documento, organismo y estado. Cuando la fuente sea secundaria o la ficha esté incompleta, verificar el documento original antes de publicar una conclusión.

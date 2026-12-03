@@ -43,6 +43,24 @@ class ProtocolTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             _search("healthscope", "test", limit=1000)
 
+    def test_identifier_query_rejects_partial_number_matches(self):
+        root = Path(os.environ["TECHSCOPE_API_DIR"])
+        items = [
+            {"id": "16821-19", "title": "Proyecto de inteligencia artificial", "date": "2026-12-03",
+             "summary": "Boletín 16.821-19", "source_url": "https://www.senado.cl/"},
+            {"id": "ley-19903", "title": "Ley 19.903 sobre sucesiones", "date": "2026-12-03",
+             "summary": "Digitalización del inventario", "source_url": "https://www.bcn.cl/"},
+        ]
+        data = json.loads((root / "search-index.json").read_text())
+        page = data["items"][0]["page_url"]
+        data["items"].extend({**item, "collection": "regulations", "page_url": page} for item in items)
+        (root / "search-index.json").write_text(json.dumps(data))
+        _cache.clear()
+        result = _search("techscope", "16.821-19", collection="regulations")
+        self.assertEqual([item["id"] for item in result["items"]], ["16821-19"])
+        self.assertEqual(_search("techscope", "Ley 21.719", collection="regulations")["total_matches"], 0)
+        self.assertEqual(_search("techscope", "sucesiones inteligencia", collection="regulations")["total_matches"], 0)
+
     def test_protocol_lists_tools_and_calls_one(self):
         async def call():
             async with Client(mcp) as client:
