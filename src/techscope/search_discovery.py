@@ -177,6 +177,20 @@ def main():
         if url not in existing:
             ET.SubElement(ET.SubElement(root,f"{{{ns}}}url"),f"{{{ns}}}loc").text=url
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
+    # Preserve public JSON URLs while offering explicit lossless gzip downloads.
+    import gzip
+    for name in ("records","search-index","statistics","sector-intelligence","oiv-register","digital-inclusion"):
+        source=site/"data"/(name+".json")
+        if not source.is_file():
+            continue
+        raw=source.read_bytes()
+        if len(raw)<100_000:
+            continue
+        packed=gzip.compress(raw,compresslevel=6,mtime=0)
+        assert gzip.decompress(packed)==raw
+        source.with_suffix(".json.gz").write_bytes(packed)
+        print(f"Download optimization {source.relative_to(site)}: {len(raw)} -> {len(packed)} bytes")
+
     print(f"Discovery metadata applied to {count} HTML pages.")
 
 if __name__ == "__main__":
