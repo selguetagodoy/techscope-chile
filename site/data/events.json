@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:40:42Z",
+  "generated_at": "2026-12-03T09:28:50Z",
   "items": [
     {
       "id": "camara-agenda:html:2026-49:2026-12-03:futuro ciencias tecnologia conocimiento e innovacion:10:00",
@@ -44,88 +44,6 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/c3e65c6393bc397ccba6cd35/"
-    },
-    {
-      "id": "camara-agenda:html:2026-49:2026-12-02:mujeres y equidad de genero:15:00",
-      "source_id": "camara-agenda",
-      "external_id": "html:2026-49:2026-12-02:mujeres y equidad de genero:15:00",
-      "record_type": "evento",
-      "title": "Proyecto que tipifica y sanciona la violencia digital (Boletín 13.928-07)",
-      "summary": "Recibir a la Subsecretaria de la Mujer y la Equidad de Género, señora Marcia Raphael Mora, a fin de conocer su opinión sobre el proyecto de ley que tipifica y sanciona la violencia digital, correspondiente al boletín N° 13928-07, radicado en el Senado, en segundo trámite constitucional.",
-      "published_at": null,
-      "organization": "Cámara · citaciones de comisiones",
-      "category_ids": [],
-      "tags": [],
-      "url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
-      "status": "Citada",
-      "source_state": "ok",
-      "event_date": "2026-12-02",
-      "start_time": "15:00",
-      "end_time": "17:00",
-      "commission": "Mujeres y Equidad de Género",
-      "venue": "Sala Manuel Bustos Huerta tercer nivel (Presencial)",
-      "event_type": "citación de comisión",
-      "citation": "Proyecto que tipifica y sanciona la violencia digital, correspondiente al boletín N° 13928-07, radicado en el Senado, en segundo trámite constitucional.",
-      "invited": "Subsecretaria de la Mujer y la Equidad de Género, señora Marcia Raphael Mora.",
-      "bulletin": "13928-07",
-      "capture_method": "browser_visible_text",
-      "browser_capture_at": "2026-11-29T22:17:55Z",
-      "retrieved_from": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49",
-      "first_seen_at": "2026-11-29T22:29:11Z",
-      "last_seen_at": "2026-12-03T02:37:10Z",
-      "updated_at": "2026-11-29T22:43:07Z",
-      "last_change_at": "2026-11-29T22:43:07Z",
-      "content_hash": "073c8c1d7b99dc9b34b7a8460982f9c01edf278a4cd77c6f6571092d36784971",
-      "link_check": {
-        "checked_at": "2026-11-30T20:30:38Z",
-        "status_code": 403,
-        "status": "http_error",
-        "final_url": "https://www.camara.cl/legislacion/comisiones/citaciones_semana.aspx?prmSemana=2026-49"
-      },
-      "editorial_status": "pending_review",
-      "detail_url": "registro/440baabec7786d6ffaa11edb/"
-    },
-    {
-      "id": "senado-agenda:f0120fc9105dbc41002d4965",
-      "source_id": "senado-agenda",
-      "external_id": "f0120fc9105dbc41002d4965",
-      "record_type": "evento",
-      "title": "Sesión de comisión del Senado · Comisión Mixta para Boletín Nº 15975-25",
-      "summary": "1.- ( Bol.N° 15975-25) Votar las proposiciones formuladas ante la Comisión Mixta encargada de proponer la forma y modo de resolver las divergencias suscitadas entre ambas Cámaras durante la tramitación del proyecto de ley que crea el Subsistema de Inteligencia Económica y establece otras medidas para la prevención y alerta de actividades que digan relación con el crimen organizado, correspondiente al Boletín N° 15.975-25. A esta sesión serán invitados el Ministro de Seguridad Pública, señor Martín Arrau; el Subsecretario de Hacienda, señor Sebastián Vallebona, y el Fiscal Nacional del Ministerio Público, señor Ángel Valencia.",
-      "published_at": null,
-      "organization": "Senado de la República",
-      "category_ids": [],
-      "tags": [],
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
-      "status": "citada; sujeta a cambios",
-      "source_state": "ok",
-      "event_date": "2026-12-02",
-      "start_time": "11:00",
-      "commission": "Comisión Mixta para Boletín Nº 15975-25",
-      "event_type": "sesión de comisión del Senado",
-      "venue": "Sala N° 11, segundo piso, Valparaíso",
-      "date_basis": "Fecha de sesión declarada en citación oficial",
-      "bulletin": "15975-25",
-      "related_bulletins": [
-        {
-          "id": "15975-25",
-          "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15975-25"
-        }
-      ],
-      "agenda_active": true,
-      "first_seen_at": "2026-11-29T20:05:21Z",
-      "last_seen_at": "2026-11-30T19:05:33Z",
-      "updated_at": "2026-11-29T20:39:31Z",
-      "last_change_at": "2026-11-29T20:39:31Z",
-      "content_hash": "28eeb971ae1698db61ae3699b8c645eaef7289f538a370f1e79b9b533fcd8ef4",
-      "link_check": {
-        "checked_at": "2026-11-30T20:30:38Z",
-        "status_code": 403,
-        "status": "http_error",
-        "final_url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
-      },
-      "editorial_status": "pending_review",
-      "detail_url": "registro/2b7e69636cbc823020580c80/"
     }
   ]
 }

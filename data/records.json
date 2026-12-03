@@ -16905,7 +16905,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "f0f310e5fd0b9149dc9a119b94c633a6d6bc9f891d450141f18e0ccfe6aec629"
+    "content_hash": "f0f310e5fd0b9149dc9a119b94c633a6d6bc9f891d450141f18e0ccfe6aec629",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00754/"
+    }
   },
   {
     "id": "guild-acti:https://acti.cl/?p=4396",
@@ -16929,7 +16935,13 @@
     "updated_at": "2026-11-30T02:02:23Z",
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
-    "content_hash": "4d84173c7bcc5a21525630c241265b94b833855c2d8711b4ba77def4d21c2b48"
+    "content_hash": "4d84173c7bcc5a21525630c241265b94b833855c2d8711b4ba77def4d21c2b48",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://acti.cl/cumbre-ia-tarapaca-reunio-a-empresas-academia-y-sector-publico-para-impulsar-la-inteligencia-artificial-en-los-sectores-productivos-de-la-region/"
+    }
   },
   {
     "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/",
@@ -16951,7 +16963,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:46:15Z",
     "last_change_at": "2026-11-30T02:46:15Z",
-    "content_hash": "dda83b2be1879363e26a9b5a921ac261a3f7aec705375dea63eefe6ce20b0d34"
+    "content_hash": "dda83b2be1879363e26a9b5a921ac261a3f7aec705375dea63eefe6ce20b0d34",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/"
+    }
   },
   {
     "id": "tdlc-news:https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/",
@@ -16971,7 +16989,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T04:05:38Z",
     "last_change_at": "2026-11-29T04:05:38Z",
-    "content_hash": "5b26ed55bcb154104e4a03b49b39d02a26dca7e669980a0aa3bc4e3d5bc8e092"
+    "content_hash": "5b26ed55bcb154104e4a03b49b39d02a26dca7e669980a0aa3bc4e3d5bc8e092",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/"
+    }
   },
   {
     "id": "senado-tramitacion:18917-15",
@@ -17000,7 +17024,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "f487d67ce922d8cd6271a01195856db25c26a280488fdf6260429eebdbdfa3fb"
+    "content_hash": "f487d67ce922d8cd6271a01195856db25c26a280488fdf6260429eebdbdfa3fb",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=18917"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/",
@@ -17025,7 +17055,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:52:12Z",
     "last_change_at": "2026-11-30T02:52:12Z",
-    "content_hash": "d2c7ca6b049279c6428107e9b9b5d5707152bd8e2e4d68f30b6f69c8f69d1c77"
+    "content_hash": "d2c7ca6b049279c6428107e9b9b5d5707152bd8e2e4d68f30b6f69c8f69d1c77",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/reputacion-algoritmica-las-empresas-que-estan-adaptando-su-estrategia-a-la-inteligencia-artificial/"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/pese-al-avance-del-streaming-el-televisor-concentra-el-87-del-consumo-de-video-en-chile/",
@@ -17046,7 +17082,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:52:12Z",
     "last_change_at": "2026-11-30T02:52:12Z",
-    "content_hash": "f7c155b96fe0a28e0358d0f35db5daf7cf3e484cad6d0017a60b3e7b36f0d95b"
+    "content_hash": "f7c155b96fe0a28e0358d0f35db5daf7cf3e484cad6d0017a60b3e7b36f0d95b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/pese-al-avance-del-streaming-el-televisor-concentra-el-87-del-consumo-de-video-en-chile/"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/ia-en-el-trabajo-siete-de-cada-diez-trabajadores-ya-la-utilizan-pero-pocos-se-sienten-preparados/",
@@ -17071,7 +17113,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:52:12Z",
     "last_change_at": "2026-11-30T02:52:12Z",
-    "content_hash": "ab574e11809ea874e66dd7f3483da84dc9dfa9a194095c93cf5aec565fb543c9"
+    "content_hash": "ab574e11809ea874e66dd7f3483da84dc9dfa9a194095c93cf5aec565fb543c9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/25/ia-en-el-trabajo-siete-de-cada-diez-trabajadores-ya-la-utilizan-pero-pocos-se-sienten-preparados/"
+    }
   },
   {
     "id": "camara-open-data:18917-15",
@@ -17099,7 +17147,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "c8cae34165bee79f775d41822dd9b294245cc0851435170a32b04ffeabe8fe60"
+    "content_hash": "c8cae34165bee79f775d41822dd9b294245cc0851435170a32b04ffeabe8fe60",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://opendata.camara.cl/mantencion.html?aspxerrorpath=/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49960",
@@ -17123,7 +17177,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "732b136d029ca75ac681a48312bdc3d42ca53d242f6b8fbe0c3bdb4fe60017f2"
+    "content_hash": "732b136d029ca75ac681a48312bdc3d42ca53d242f6b8fbe0c3bdb4fe60017f2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/se-abre-proceso-de-postulacion-para-integrar-el-consejo-de-la-sociedad-civil-de-la-subsecretaria-de-telecomunicaciones/"
+    }
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00753/",
@@ -17151,7 +17211,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "2001ea143c0b4d6f4be4639ba7be56a9b3beda226dce2bccf2923f15cebd3a5a"
+    "content_hash": "2001ea143c0b4d6f4be4639ba7be56a9b3beda226dce2bccf2923f15cebd3a5a",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00753/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2906034",
@@ -17178,7 +17244,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-30T17:30:23Z",
     "last_change_at": "2026-11-30T17:30:23Z",
-    "content_hash": "7db6b975d7a12ec501fdb57f2c3e96ac0c8c5e32b553067d6ddd16a355f774d3"
+    "content_hash": "7db6b975d7a12ec501fdb57f2c3e96ac0c8c5e32b553067d6ddd16a355f774d3",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/24/44607/02/2906034.pdf"
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106619",
@@ -17198,7 +17270,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "7a0c720533bd4c2c4aac4fd58f1f4c91297be1fe794c82f411aef51e2a5b2226"
+    "content_hash": "7a0c720533bd4c2c4aac4fd58f1f4c91297be1fe794c82f411aef51e2a5b2226",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/fne-realizara-este-jueves-dia-de-la-competencia-sobre-los-10-anos-de-los-estudios-de-mercado/"
+    }
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/afd26-00002/",
@@ -17226,7 +17304,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "045fe0b4f120edb8dd89222d0777fd48bb676022ba0d03a002e82222b22ef35d"
+    "content_hash": "045fe0b4f120edb8dd89222d0777fd48bb676022ba0d03a002e82222b22ef35d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/afd26-00002/"
+    }
   },
   {
     "id": "senado-documentos:c1b40febc7eaa8c3828f4844",
@@ -17254,7 +17338,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
-    "content_hash": "e8fb236a59a0f053033783da20ca94c565bc4e9664a569c41abcdb356dbf9851"
+    "content_hash": "e8fb236a59a0f053033783da20ca94c565bc4e9664a569c41abcdb356dbf9851",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=3290&tipodoc=indi"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/",
@@ -17281,7 +17371,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:52:12Z",
     "last_change_at": "2026-11-30T02:52:12Z",
-    "content_hash": "685d32687058f1e74c402a6d1f0f62a44debe58454e3bae2b92e2fb43d9dbb50"
+    "content_hash": "685d32687058f1e74c402a6d1f0f62a44debe58454e3bae2b92e2fb43d9dbb50",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/23/de-la-nube-al-computador-el-fin-de-la-ia-online/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2907953",
@@ -17313,7 +17409,13 @@
     "last_seen_at": "2026-11-30T02:52:12Z",
     "updated_at": "2026-11-29T20:39:31Z",
     "last_change_at": "2026-11-29T20:39:31Z",
-    "content_hash": "3f157226d6b4f39ff9a442bbe55c3c41a9163a1d00d5b5a4121fa2c25c3817d0"
+    "content_hash": "3f157226d6b4f39ff9a442bbe55c3c41a9163a1d00d5b5a4121fa2c25c3817d0",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"
+    }
   },
   {
     "id": "bcn-open-data:21855-2026-11-23",
@@ -17350,7 +17452,13 @@
     "last_seen_at": "2026-12-01T23:50:33Z",
     "updated_at": "2026-11-29T04:14:35Z",
     "last_change_at": "2026-11-29T04:14:35Z",
-    "content_hash": "93829a6e30fdb04d076c22446af36b943d17b91eb67c20e6fe0cd17f0f9d0bd4"
+    "content_hash": "93829a6e30fdb04d076c22446af36b943d17b91eb67c20e6fe0cd17f0f9d0bd4",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520"
+    }
   },
   {
     "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22040",
@@ -17376,7 +17484,13 @@
     "last_seen_at": "2026-12-02T21:54:18Z",
     "updated_at": "2026-11-30T02:03:11Z",
     "last_change_at": "2026-11-30T02:03:11Z",
-    "content_hash": "2d273b70c332a50c7f0f6e030eff2d4225c71a9426dd70381de6d3d6ae4bffb8"
+    "content_hash": "2d273b70c332a50c7f0f6e030eff2d4225c71a9426dd70381de6d3d6ae4bffb8",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.chiledatacenters.com/chile-data-centers-conmemora-su-segundo-aniversario-superando-el-centenar-de-socios/"
+    }
   },
   {
     "id": "guild-acti:https://acti.cl/?p=4390",
@@ -17400,7 +17514,13 @@
     "updated_at": "2026-11-30T02:02:23Z",
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
-    "content_hash": "843defc7600507dfa513d1d28977f6532fecedf0549a449c87eabf2bd144010b"
+    "content_hash": "843defc7600507dfa513d1d28977f6532fecedf0549a449c87eabf2bd144010b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://acti.cl/acti-en-etm-2026-inteligencia-artificial-y-talento-digital-abren-nuevas-oportunidades-para-emprender-y-exportar-desde-las-regiones/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905517",
@@ -17427,7 +17547,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "16a8e1311540d24c6b70e4ede57be2293b466f68561d78efdd6e8c6663f6e254"
+    "content_hash": "16a8e1311540d24c6b70e4ede57be2293b466f68561d78efdd6e8c6663f6e254",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905517.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905515",
@@ -17458,7 +17584,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "b3e909d233e67a7713f29aa705c219aa0c4bd653870e8e39b9d0e44ce85e8a58"
+    "content_hash": "b3e909d233e67a7713f29aa705c219aa0c4bd653870e8e39b9d0e44ce85e8a58",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905515.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905514",
@@ -17485,7 +17617,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "d41ab09cfa9112ca34353ae2ced698290b74dfa614a27abecdd891f1263a0147"
+    "content_hash": "d41ab09cfa9112ca34353ae2ced698290b74dfa614a27abecdd891f1263a0147",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905514.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905513",
@@ -17516,7 +17654,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "0b81248b9ef05c9efc47d6ed8dd9fbccb0648e204789cd129d50bd8803a65ed5"
+    "content_hash": "0b81248b9ef05c9efc47d6ed8dd9fbccb0648e204789cd129d50bd8803a65ed5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905513.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905512",
@@ -17547,7 +17691,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5979606d9c2a58b1522b72f9446eb7086d473055d69b6b0469dced7b2b87c09b"
+    "content_hash": "5979606d9c2a58b1522b72f9446eb7086d473055d69b6b0469dced7b2b87c09b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905512.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905493",
@@ -17574,7 +17724,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "25cca1b34cfe762f141cbde071ba2d606ab4cd74804d3ae3a97e9bbdbcea8199"
+    "content_hash": "25cca1b34cfe762f141cbde071ba2d606ab4cd74804d3ae3a97e9bbdbcea8199",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905493.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905491",
@@ -17601,7 +17757,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "f0a4b33889d75e4ffa38bf45e2a4ca4d43a2b3010ff2b4a6a19f241b0e95ac95"
+    "content_hash": "f0a4b33889d75e4ffa38bf45e2a4ca4d43a2b3010ff2b4a6a19f241b0e95ac95",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905491.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905490",
@@ -17628,7 +17790,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5513bcb8e0a776b2b389bdf7131790df52ca41e5780c9e5eac816e04af280974"
+    "content_hash": "5513bcb8e0a776b2b389bdf7131790df52ca41e5780c9e5eac816e04af280974",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905490.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2905064",
@@ -17659,7 +17827,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "d136a4e54e8e716a3efd5a551826fbac705405d5e264b9c3551f01e57503951b"
+    "content_hash": "d136a4e54e8e716a3efd5a551826fbac705405d5e264b9c3551f01e57503951b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2905064.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2904884",
@@ -17686,7 +17860,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "321905bd188a1162ca0ee8ca5c6b2a7d8df0e58b16349e26e483dbd09b541afc"
+    "content_hash": "321905bd188a1162ca0ee8ca5c6b2a7d8df0e58b16349e26e483dbd09b541afc",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/21/44605/02/2904884.pdf"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49934",
@@ -17706,7 +17886,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "e38b404e4c799d525e446b8aeeaf5ed69771112821caea4af709548b2f0a530c"
+    "content_hash": "e38b404e4c799d525e446b8aeeaf5ed69771112821caea4af709548b2f0a530c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/subtel-recibe-sello-de-excelencia-energetica-por-mejoras-implementadas-en-sus-instalaciones/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2904359",
@@ -17733,7 +17919,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "c5d218fd6e023108af39a39fee4dc0c721f54f0786cc02374f347e6692e96a57"
+    "content_hash": "c5d218fd6e023108af39a39fee4dc0c721f54f0786cc02374f347e6692e96a57",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2904359.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2904354",
@@ -17764,7 +17956,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "9cbc4cfd574bee944a6438a9a2b255834a8d76d60917fb155d16bde4eb3612ea"
+    "content_hash": "9cbc4cfd574bee944a6438a9a2b255834a8d76d60917fb155d16bde4eb3612ea",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2904354.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2903833",
@@ -17791,7 +17989,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "b39c90a5061ebfc46380038b55427d0115423e00537fa1de60713b1bb7ef0c92"
+    "content_hash": "b39c90a5061ebfc46380038b55427d0115423e00537fa1de60713b1bb7ef0c92",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903833.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2903750",
@@ -17818,7 +18022,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "e9891093df5f1e1162c7b849ee2dfe355a8812cefbf1e8d3c223458eceef6745"
+    "content_hash": "e9891093df5f1e1162c7b849ee2dfe355a8812cefbf1e8d3c223458eceef6745",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/20/44604/02/2903750.pdf"
+    }
   },
   {
     "id": "minciencia-news:https://minctci.gob.cl/noticias/ministra-lincolao-y-sam-altman-ceo-de-openai-se-unenpara-capacitar-en-inteligencia-artificial-y-modernizar-losservicios-del-estado",
@@ -17844,7 +18054,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T01:16:16Z",
     "last_change_at": "2026-11-29T01:16:16Z",
-    "content_hash": "cd5007c2294f9e050f368a9d312819da0d286033e947dc1b1eb2bf845a615a8c"
+    "content_hash": "cd5007c2294f9e050f368a9d312819da0d286033e947dc1b1eb2bf845a615a8c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://minctci.gob.cl/noticias/ministra-lincolao-y-sam-altman-ceo-de-openai-se-unenpara-capacitar-en-inteligencia-artificial-y-modernizar-losservicios-del-estado"
+    }
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
@@ -17872,7 +18088,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "269139e539b5bf6999199b06dc661e3cd2ca52286f6cd0ae7a064b0ddbd8a330"
+    "content_hash": "269139e539b5bf6999199b06dc661e3cd2ca52286f6cd0ae7a064b0ddbd8a330",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/"
+    }
   },
   {
     "id": "guild-acti:https://acti.cl/?p=4384",
@@ -17896,7 +18118,13 @@
     "updated_at": "2026-11-30T02:02:23Z",
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
-    "content_hash": "ad2df81972a0ee346d5f9726c1306271813b4c464d3a133efe90621df1005cf7"
+    "content_hash": "ad2df81972a0ee346d5f9726c1306271813b4c464d3a133efe90621df1005cf7",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://acti.cl/acti-llama-a-fortalecer-la-alianza-entre-empresas-y-educacion-tecnico-profesional-para-preparar-el-talento-que-chile-necesita/"
+    }
   },
   {
     "id": "guild-acti:https://acti.cl/?p=4379",
@@ -17916,7 +18144,13 @@
     "updated_at": "2026-11-30T02:02:23Z",
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
-    "content_hash": "db3175513849639aeb857bb366cd229ce962dc0b78b47be2d92bf6faf9d9678f"
+    "content_hash": "db3175513849639aeb857bb366cd229ce962dc0b78b47be2d92bf6faf9d9678f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://acti.cl/en-encuentro-cdo-latam-acti-aborda-los-desafios-de-la-soberania-digital-de-chile/"
+    }
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/",
@@ -17940,7 +18174,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "5be9b08013be3a1fbcefd4cc3277097d8a9addab6026d981b4e2da6afdb88b5d"
+    "content_hash": "5be9b08013be3a1fbcefd4cc3277097d8a9addab6026d981b4e2da6afdb88b5d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/recomendaciones-anci-ante-el-uso-de-herramientas-de-ia-en-ciberataques/"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49889",
@@ -17964,7 +18204,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "8879dbe612f539b63d8485576cc747f88dd771cda31f5a5d61ef45b6474e4922"
+    "content_hash": "8879dbe612f539b63d8485576cc747f88dd771cda31f5a5d61ef45b6474e4922",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/ranking-sernac-subtel-reclamos-de-telecomunicaciones-caen-83-en-1-semestre-de-2026-y-servicios-moviles-concentran-el-65-de-los-casos/"
+    }
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00752/",
@@ -17992,7 +18238,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "8406014d4270d447865a4bf928b3daf4006dc384ddd256a6bfe39003c33e7dca"
+    "content_hash": "8406014d4270d447865a4bf928b3daf4006dc384ddd256a6bfe39003c33e7dca",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00752/"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/19/claro-consolida-preferencia-de-los-chilenos-con-mas-de-2-anos-de-liderazgo-en-portabilidad-movil/",
@@ -18013,7 +18265,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-12-01T15:48:17Z",
     "last_change_at": "2026-12-01T15:48:17Z",
-    "content_hash": "4d50590bf324712f387a98321b4f6ab798506d1dd635fc064204652320f8c7d9"
+    "content_hash": "4d50590bf324712f387a98321b4f6ab798506d1dd635fc064204652320f8c7d9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/19/claro-consolida-preferencia-de-los-chilenos-con-mas-de-2-anos-de-liderazgo-en-portabilidad-movil/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901817",
@@ -18045,7 +18303,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "7258c646f70037f90140c84adbb932724766506b787e0af472141a4591da551c"
+    "content_hash": "7258c646f70037f90140c84adbb932724766506b787e0af472141a4591da551c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/19/44603/01/2901817.pdf"
+    }
   },
   {
     "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29295",
@@ -18070,7 +18334,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T14:33:11Z",
     "last_change_at": "2026-11-29T14:33:11Z",
-    "content_hash": "cba5d619f5167c9c1d66cb7b9dad1db98e8d907b7f484857a3e7ff547d1c42a5"
+    "content_hash": "cba5d619f5167c9c1d66cb7b9dad1db98e8d907b7f484857a3e7ff547d1c42a5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.consejotransparencia.cl/cplt-advierte-sobre-la-importancia-de-la-transparencia-en-el-uso-de-la-inteligencia-artificial-y-los-algoritmos-en-el-estado/"
+    }
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/avc26-00751/",
@@ -18098,7 +18368,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "25583c2a9c096e1bcdbcf825b05b5b390c8db788c6f53a71a67253dcbd3d2612"
+    "content_hash": "25583c2a9c096e1bcdbcf825b05b5b390c8db788c6f53a71a67253dcbd3d2612",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00751/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:977274-1-LE26",
@@ -18134,7 +18410,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "0f165cf9d7cbc3c179f4912f560a25548ddc562c1f89625344b600447729324e"
+    "content_hash": "0f165cf9d7cbc3c179f4912f560a25548ddc562c1f89625344b600447729324e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=b0LO3IKWMWDeHrsNNtsBwg=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:650-62-LE26",
@@ -18166,7 +18448,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "e0e74f06ac18c33556f9eba7da9dd5411b019d110c4a62c46b570ffae6527142"
+    "content_hash": "e0e74f06ac18c33556f9eba7da9dd5411b019d110c4a62c46b570ffae6527142",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=SeuL+mmsrBxiuVhLaXTEXg=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:812261-85-LP26",
@@ -18202,7 +18490,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "46ab0392730b6d7d3aa24bc9886a7bd049e4b550f652f02b30ebb2579c0ec992"
+    "content_hash": "46ab0392730b6d7d3aa24bc9886a7bd049e4b550f652f02b30ebb2579c0ec992",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Jx6k+i6CRqTE/9MEwtEF4g=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:4401-69-LE26",
@@ -18239,7 +18533,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "8935f19157640e4d63306ff512323db46ac4382e1646d78c7c1c1494770e1475"
+    "content_hash": "8935f19157640e4d63306ff512323db46ac4382e1646d78c7c1c1494770e1475",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=rVqWeV99qJmR+eU+R6JN1Q=="
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=47577",
@@ -18263,7 +18563,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "10545418469052830de22b6a058bf4e97f3c5ae4639ac8c0f7f7c080c91c43d6"
+    "content_hash": "10545418469052830de22b6a058bf4e97f3c5ae4639ac8c0f7f7c080c91c43d6",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49821",
@@ -18283,7 +18589,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "c3df615fd021ac636f69863d32324b46bdffa30f071accec40cf09132b217764"
+    "content_hash": "c3df615fd021ac636f69863d32324b46bdffa30f071accec40cf09132b217764",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/mas-de-23-millones-de-numeros-cambiaron-de-compania-entre-enero-y-septiembre-impulsados-por-la-competencia-del-mercado-movil/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:4238-102-L126",
@@ -18315,7 +18627,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "8fbe3becacd437f99b6cc317aba5a089bfa7011019a198c33f16139349371a55"
+    "content_hash": "8fbe3becacd437f99b6cc317aba5a089bfa7011019a198c33f16139349371a55",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=8K9yTHXRc5fuz7ynddDVNA=="
+    }
   },
   {
     "id": "segpres-noticias:https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile",
@@ -18342,7 +18660,13 @@
     "last_seen_at": "2026-11-30T18:40:14Z",
     "updated_at": "2026-11-30T02:58:25Z",
     "last_change_at": "2026-11-30T02:58:25Z",
-    "content_hash": "8cd82ccdb76bdf2a17e0171fa7aa7c624d0abe9795fb1f83b10a9c0f45eaed47"
+    "content_hash": "8cd82ccdb76bdf2a17e0171fa7aa7c624d0abe9795fb1f83b10a9c0f45eaed47",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.minsegpres.gob.cl/archivo/noticias/a-ley-proyecto-que-fortalece-la-proteccion-de-datos-personales-en-chile"
+    }
   },
   {
     "id": "diario-oficial:CVE-2902551",
@@ -18369,7 +18693,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "e7761d8fe1c5d18a7a81bbc7bf640de69c0b86ca7f2fb8303e1f9d29d0fc51e2"
+    "content_hash": "e7761d8fe1c5d18a7a81bbc7bf640de69c0b86ca7f2fb8303e1f9d29d0fc51e2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902551.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2902184",
@@ -18396,7 +18726,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "799b07bac21a01767a300f2b5fe2af85621737bbd1ce86332f533170bf1c7568"
+    "content_hash": "799b07bac21a01767a300f2b5fe2af85621737bbd1ce86332f533170bf1c7568",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2902184.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901468",
@@ -18427,7 +18763,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "1b415d141629000f4f6f2e82cbdfa8a0259b833af37387b4b5643e8eed0cf126"
+    "content_hash": "1b415d141629000f4f6f2e82cbdfa8a0259b833af37387b4b5643e8eed0cf126",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901468.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901465",
@@ -18458,7 +18800,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "30e920e9e2ac64558a20fd3603cc84489df0eaa4b6d1c4fcc1b5122160af8871"
+    "content_hash": "30e920e9e2ac64558a20fd3603cc84489df0eaa4b6d1c4fcc1b5122160af8871",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901465.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901461",
@@ -18489,7 +18837,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "a710a037d311d6c345c0006ba67030d159f6306578300e0745e127597577bc2f"
+    "content_hash": "a710a037d311d6c345c0006ba67030d159f6306578300e0745e127597577bc2f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901461.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901432",
@@ -18520,7 +18874,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "106199ac57da449e8e5776d71887c5110dc1e97af3d3831a0d595e291b70289d"
+    "content_hash": "106199ac57da449e8e5776d71887c5110dc1e97af3d3831a0d595e291b70289d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901432.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901428",
@@ -18551,7 +18911,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "7fd4e0df78d9ac1ae20efa59826f3b4ce2f709d064cfa26880c6b66621a400f5"
+    "content_hash": "7fd4e0df78d9ac1ae20efa59826f3b4ce2f709d064cfa26880c6b66621a400f5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901428.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901347",
@@ -18582,7 +18948,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "12578491463a6b6ba02a449042c686a8c7113cbcf447cdd732636a10e038d870"
+    "content_hash": "12578491463a6b6ba02a449042c686a8c7113cbcf447cdd732636a10e038d870",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901347.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901337",
@@ -18613,7 +18985,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5b6bce9146d1facaaf8ecb87b53c2c8bd4c3f756c9e3fda72e0e8f6b7dfa5e0e"
+    "content_hash": "5b6bce9146d1facaaf8ecb87b53c2c8bd4c3f756c9e3fda72e0e8f6b7dfa5e0e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901337.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901324",
@@ -18644,7 +19022,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "21aaa6599d2cf0c1e69ce4890114625c79eda3970de2ecd97bb3dba4535e4b55"
+    "content_hash": "21aaa6599d2cf0c1e69ce4890114625c79eda3970de2ecd97bb3dba4535e4b55",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901324.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901320",
@@ -18675,7 +19059,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "a599430bc9e6e82fda1dadcd463c80acb54b2753ce071643e2a666571a0550d5"
+    "content_hash": "a599430bc9e6e82fda1dadcd463c80acb54b2753ce071643e2a666571a0550d5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901320.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901317",
@@ -18706,7 +19096,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "4ef4e8f85c77557a4fc631048074da5e8b9f2d1f9986a163a72e71a9834bd70d"
+    "content_hash": "4ef4e8f85c77557a4fc631048074da5e8b9f2d1f9986a163a72e71a9834bd70d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901317.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901308",
@@ -18737,7 +19133,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "1eb1b02d5d92111eb9e36e89728154d53c35e665f32da544a0bad7d4f9aee878"
+    "content_hash": "1eb1b02d5d92111eb9e36e89728154d53c35e665f32da544a0bad7d4f9aee878",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901308.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901274",
@@ -18768,7 +19170,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "4e1fc20bf74ffa1959df55d14d332fd92cb7a34b734e7fee00dd7c824524521b"
+    "content_hash": "4e1fc20bf74ffa1959df55d14d332fd92cb7a34b734e7fee00dd7c824524521b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901274.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901260",
@@ -18799,7 +19207,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "28100f6d936ab8a516ee4c756327aa8683a2fe10e5ccebfcf9c7173f48d0ba59"
+    "content_hash": "28100f6d936ab8a516ee4c756327aa8683a2fe10e5ccebfcf9c7173f48d0ba59",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901260.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901253",
@@ -18830,7 +19244,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "f64370e322e7b885f553c4f4db350cce626f21c1204bc1df87b2bc73407114c6"
+    "content_hash": "f64370e322e7b885f553c4f4db350cce626f21c1204bc1df87b2bc73407114c6",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901253.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2901245",
@@ -18861,7 +19281,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "592d958281a8f04ffc92d09602cd8a16df491e2d9610f8343721c7ddbeec48ca"
+    "content_hash": "592d958281a8f04ffc92d09602cd8a16df491e2d9610f8343721c7ddbeec48ca",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/17/44601/02/2901245.pdf"
+    }
   },
   {
     "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/",
@@ -18882,7 +19308,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T14:33:11Z",
     "last_change_at": "2026-11-29T14:33:11Z",
-    "content_hash": "6c90c1520a2e091e6e4f7df92ceafc1d17989c4b3b0eb340cbea4066ad8a05a1"
+    "content_hash": "6c90c1520a2e091e6e4f7df92ceafc1d17989c4b3b0eb340cbea4066ad8a05a1",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.coordinador.cl/presentaciones/integracion-de-los-centros-de-datos-en-el-sistema-electrico-nacional-situacion-actual-y-proyeccion/"
+    }
   },
   {
     "id": "cen-presentaciones:https://www.coordinador.cl/presentaciones/data-center-integration-in-the-national-electric-system/",
@@ -18907,7 +19339,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T14:33:11Z",
     "last_change_at": "2026-11-29T14:33:11Z",
-    "content_hash": "10d3a108de2abc22b8b3248a1dbcb0dd69e5b008431aeeb0acb171b3267749c1"
+    "content_hash": "10d3a108de2abc22b8b3248a1dbcb0dd69e5b008431aeeb0acb171b3267749c1",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.coordinador.cl/presentaciones/data-center-integration-in-the-national-electric-system/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1456837-9-LP26",
@@ -18939,7 +19377,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "05ebbeca9efedaff09e8dbae5310c6cae77a8a4ff244c5fe5eabd11142243e8d"
+    "content_hash": "05ebbeca9efedaff09e8dbae5310c6cae77a8a4ff244c5fe5eabd11142243e8d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=hnOCUAV+sk/XSTI7p9DElg=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:2410-68-LE26",
@@ -18971,7 +19415,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "45c1888887e3e76105ef81fc2e328d2e416a1b2bec8759afa9edd200d7307a93"
+    "content_hash": "45c1888887e3e76105ef81fc2e328d2e416a1b2bec8759afa9edd200d7307a93",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=pMO0QtK6Nyj4yrDJJNLgeA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:2981-338-LE26",
@@ -19003,7 +19453,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "f69c0cd1a8f5c7274879475f7bbd983ca8206eda24fd388806d639d15724b698"
+    "content_hash": "f69c0cd1a8f5c7274879475f7bbd983ca8206eda24fd388806d639d15724b698",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=84oemVVj72qk2snEBleH/Q=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:2961-78-L126",
@@ -19035,7 +19491,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "baf48536e016247050296c951bfafd2ef9ad8b8150556c0118089975f4ac8b0f"
+    "content_hash": "baf48536e016247050296c951bfafd2ef9ad8b8150556c0118089975f4ac8b0f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=V5/DvgolT5fjV/KtrU5qng=="
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106603",
@@ -19055,7 +19517,13 @@
     "last_seen_at": "2026-12-02T18:07:48Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "4ec442dee29f4bbd9aa80e11da2bb5bf082bbfbebe1b329c6832a1f1b000f2e4"
+    "content_hash": "4ec442dee29f4bbd9aa80e11da2bb5bf082bbfbebe1b329c6832a1f1b000f2e4",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/fne-se-reunio-con-el-nuevo-consejo-directivo-del-coordinador-electrico-nacional/"
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106597",
@@ -19075,7 +19543,13 @@
     "last_seen_at": "2026-12-02T18:07:48Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "02f6d6f6dd13d54ac1d13df036011e6bcfaf4cc51eae071a47dbb631c9167571"
+    "content_hash": "02f6d6f6dd13d54ac1d13df036011e6bcfaf4cc51eae071a47dbb631c9167571",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/resolucion-de-inicio-de-investigacion-por-adquisicion-de-control-en-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/"
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106593",
@@ -19095,7 +19569,13 @@
     "last_seen_at": "2026-12-02T18:07:48Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "94432ef5d863caebeb2282b3f059f1ff9ce05ed9fb339d4de59cdc5dc92a4792"
+    "content_hash": "94432ef5d863caebeb2282b3f059f1ff9ce05ed9fb339d4de59cdc5dc92a4792",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/resolucion-de-archivo-sobre-denuncia-contra-claro-chile-s-a/"
+    }
   },
   {
     "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22028",
@@ -19119,7 +19599,13 @@
     "last_seen_at": "2026-12-02T21:54:18Z",
     "updated_at": "2026-11-30T02:03:11Z",
     "last_change_at": "2026-11-30T02:03:11Z",
-    "content_hash": "23c505793d3769cdd4fe386d5d5943d79c8aa2204efc0d59c754558d2b462964"
+    "content_hash": "23c505793d3769cdd4fe386d5d5943d79c8aa2204efc0d59c754558d2b462964",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.chiledatacenters.com/natalia-lopez-la-mesa-permanente-de-data-centers-sera-clavepara-concretar-la-ambicion-digital-de-chile/"
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106582",
@@ -19139,7 +19625,13 @@
     "last_seen_at": "2026-12-02T15:05:29Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "7ee5e17318743cd698b0f55968490fa6286bbdf32bd415be358857d5710e20e9"
+    "content_hash": "7ee5e17318743cd698b0f55968490fa6286bbdf32bd415be358857d5710e20e9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/resolucion-de-archivo-de-investigacion-sobre-conductas-anticompetitivas-en-el-sector-forestal/"
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106576",
@@ -19159,7 +19651,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "9466f70e915a17e0c3977c8af0d5657dc9e9d25fc1a8aee09ef5b4a552196dfe"
+    "content_hash": "9466f70e915a17e0c3977c8af0d5657dc9e9d25fc1a8aee09ef5b4a552196dfe",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/informe-de-archivo-sobre-investigacion-sobre-conductas-anticompetitivas-en-el-sector-forestal/"
+    }
   },
   {
     "id": "guild-acti:https://acti.cl/?p=4367",
@@ -19183,7 +19681,13 @@
     "updated_at": "2026-11-30T02:02:23Z",
     "last_change_at": "2026-11-30T02:02:23Z",
     "last_seen_at": "2026-11-30T02:02:23Z",
-    "content_hash": "2d26de67b27c8c26359f3d3958ee17a1a077d78355bd2047a41a546028d206fb"
+    "content_hash": "2d26de67b27c8c26359f3d3958ee17a1a077d78355bd2047a41a546028d206fb",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://acti.cl/v-forum-de-empleabilidad-acti-aborda-el-impacto-de-la-inteligencia-artificial-en-el-liderazgo-y-las-decisiones-estrategicas-de-las-empresas/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:3934-70-E226",
@@ -19215,7 +19719,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "995153c28cbf32e04a123afdcfdbde03a0dc0dd614c341ddd50e0967b4ce50d7"
+    "content_hash": "995153c28cbf32e04a123afdcfdbde03a0dc0dd614c341ddd50e0967b4ce50d7",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=QAk0Ara/UC7Z2aww1qahXg=="
+    }
   },
   {
     "id": "investchile-blog:https://blog.investchile.gob.cl/amazon-web-services-data-center-chile",
@@ -19240,7 +19750,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T10:49:05Z",
     "last_change_at": "2026-11-30T10:49:05Z",
-    "content_hash": "e377cc74f64c65fad3f86336598bb579a0ca442c647e5aeddefd81c0c22d9014"
+    "content_hash": "e377cc74f64c65fad3f86336598bb579a0ca442c647e5aeddefd81c0c22d9014",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://blog.investchile.gob.cl/amazon-web-services-data-center-chile"
+    }
   },
   {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf",
@@ -19265,7 +19781,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "5e0f145f1e7e5c841e7ec281d5c3c7fa411fcf5ea533b74c411cca72b47f15ea"
+    "content_hash": "5e0f145f1e7e5c841e7ec281d5c3c7fa411fcf5ea533b74c411cca72b47f15ea",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso159.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:722-9-LP26",
@@ -19297,7 +19819,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "e65902e579f864ac86b8a3cb2f4a64bd96873d5889f6aefbcac28caf2542a9e7"
+    "content_hash": "e65902e579f864ac86b8a3cb2f4a64bd96873d5889f6aefbcac28caf2542a9e7",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=tt9sMGHou6NnHSTEyqPo9g=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1425525-6-LR26",
@@ -19334,7 +19862,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
-    "content_hash": "d378df34d24322c4e5c0e48e17e0b48c53a5b5a3a791fae5d9a1cf4b1fd665d1"
+    "content_hash": "d378df34d24322c4e5c0e48e17e0b48c53a5b5a3a791fae5d9a1cf4b1fd665d1",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=o/U6+Th0dfUKrnCX4Xe/CA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:2173-36-LE26",
@@ -19366,7 +19900,13 @@
     "last_seen_at": "2026-11-30T17:18:35Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "308409ae0587afe3f822664e55a8c144f1116bd6298b14037f0ecfffc026c0e1"
+    "content_hash": "308409ae0587afe3f822664e55a8c144f1116bd6298b14037f0ecfffc026c0e1",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=0Z2fw22g9D7xWB6FvlOJAA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1082957-37-LE26",
@@ -19398,7 +19938,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "c1db2a695f3b7da74977c2e3c6b5f864b815288850d2a7acfb70027471299396"
+    "content_hash": "c1db2a695f3b7da74977c2e3c6b5f864b815288850d2a7acfb70027471299396",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=bkB2vun939V1OLjg8/TXuQ=="
+    }
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/",
@@ -19426,7 +19972,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "f96ee94d62f7937a6870a77367879635fd6d3d0eb608cf0eb2d81f53701545ee"
+    "content_hash": "f96ee94d62f7937a6870a77367879635fd6d3d0eb608cf0eb2d81f53701545ee",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-coquimbo-septimo-taller/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:5350-27-LE26",
@@ -19458,7 +20010,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "5ea79877effd28f9a92c87e1e9eba6687d4c9301f8e4e701d1ac99b0de18df4c"
+    "content_hash": "5ea79877effd28f9a92c87e1e9eba6687d4c9301f8e4e701d1ac99b0de18df4c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=RSVAelAjnDruQR5Kl4UKYQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1211839-83-LE26",
@@ -19490,7 +20048,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "67d981f7fbab2843d1e4fb3460df0744b2b5ad1c181fe7a57462eae844b176fa"
+    "content_hash": "67d981f7fbab2843d1e4fb3460df0744b2b5ad1c181fe7a57462eae844b176fa",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=VzgncuZ3pzyw+mGM2jGehw=="
+    }
   },
   {
     "id": "csirt-alerts:http://csirt.gob.cl/alertas/acf26-01236/",
@@ -19518,7 +20082,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T18:45:36Z",
     "last_change_at": "2026-11-30T18:45:36Z",
-    "content_hash": "58e1ab1d4f7c990e4ee4df1ae1846378cd17daf7b5cbddcadeabebbbacc5d401"
+    "content_hash": "58e1ab1d4f7c990e4ee4df1ae1846378cd17daf7b5cbddcadeabebbbacc5d401",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01236/"
+    }
   },
   {
     "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf",
@@ -19539,7 +20109,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "da70314e15133b35bcc1311f5ffab2170a73032cbbfcd7d8c1d8e1ae9716bfd6"
+    "content_hash": "da70314e15133b35bcc1311f5ffab2170a73032cbbfcd7d8c1d8e1ae9716bfd6",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso156.pdf"
+    }
   },
   {
     "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/",
@@ -19560,7 +20136,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-30T02:52:12Z",
     "last_change_at": "2026-11-30T02:52:12Z",
-    "content_hash": "65cb91f295577d7bf21743f1848ac143df200d1bb36657175f864f05e229d31d"
+    "content_hash": "65cb91f295577d7bf21743f1848ac143df200d1bb36657175f864f05e229d31d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/11/13/que-se-sabe-sobre-la-falla-global-que-afecta-outlook-y-otros-servicios-de-microsoft/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900773",
@@ -19591,7 +20173,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "e3d0a0287e29c47f960e7d91cbb358e2c4cf9f68c5e6fafa695bc2b8648e6147"
+    "content_hash": "e3d0a0287e29c47f960e7d91cbb358e2c4cf9f68c5e6fafa695bc2b8648e6147",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900773.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900601",
@@ -19622,7 +20210,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "c26ad3bd47d76c20b99969cf7490d2fb8d0f2b4bc3846abb39ac597cb03ee34e"
+    "content_hash": "c26ad3bd47d76c20b99969cf7490d2fb8d0f2b4bc3846abb39ac597cb03ee34e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900601.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900596",
@@ -19653,7 +20247,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "1869cb10fb9e635a796790cab024b82c04d9b2b55d9ede992f4f0bc86310060f"
+    "content_hash": "1869cb10fb9e635a796790cab024b82c04d9b2b55d9ede992f4f0bc86310060f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900596.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900586",
@@ -19684,7 +20284,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "8cb00be5bb378e9ac3c7dc1e6b4976b20d1d2a07093b1565382744fc2397d970"
+    "content_hash": "8cb00be5bb378e9ac3c7dc1e6b4976b20d1d2a07093b1565382744fc2397d970",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900586.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900583",
@@ -19715,7 +20321,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "fb10c79023e6b48c2ddd0ef57e7db04673817bf6ecf19bbce4cd74fc31bcf081"
+    "content_hash": "fb10c79023e6b48c2ddd0ef57e7db04673817bf6ecf19bbce4cd74fc31bcf081",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900583.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900451",
@@ -19746,7 +20358,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "f324a988bfa2bb04d55e237ed01d3c255b42adf433dd2be640b5db5fa30b7445"
+    "content_hash": "f324a988bfa2bb04d55e237ed01d3c255b42adf433dd2be640b5db5fa30b7445",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900451.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900444",
@@ -19777,7 +20395,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "558e0e29ad6ff8d354a7e98bb7d591258b201511d4f73c53b92026f583938cf2"
+    "content_hash": "558e0e29ad6ff8d354a7e98bb7d591258b201511d4f73c53b92026f583938cf2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900444.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900438",
@@ -19808,7 +20432,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "0c9a0052c5140b9387eac19fb5532cd04398fd41fe5361f6685cd5b6d1af1d64"
+    "content_hash": "0c9a0052c5140b9387eac19fb5532cd04398fd41fe5361f6685cd5b6d1af1d64",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900438.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900382",
@@ -19839,7 +20469,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "febd1cf7913043a16ce2924150f7114c97e8efdd68972b78dbde41f2096ba99f"
+    "content_hash": "febd1cf7913043a16ce2924150f7114c97e8efdd68972b78dbde41f2096ba99f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900382.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900378",
@@ -19866,7 +20502,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "08376102b02be32348da3466fbb8d091f920774477b2c2a01462b1cd04376e2c"
+    "content_hash": "08376102b02be32348da3466fbb8d091f920774477b2c2a01462b1cd04376e2c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900378.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900375",
@@ -19897,7 +20539,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "787ff3d6a570ca7b8bd507a3499352b74c0be3fc5ee7ad50223cab068a999f53"
+    "content_hash": "787ff3d6a570ca7b8bd507a3499352b74c0be3fc5ee7ad50223cab068a999f53",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/13/44598/02/2900375.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1084156-55-LE26",
@@ -19929,7 +20577,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "3eacacacd162d7f0909a51e47752633aca1f4afa59b5e0602e3fd02b514049ef"
+    "content_hash": "3eacacacd162d7f0909a51e47752633aca1f4afa59b5e0602e3fd02b514049ef",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=cJOKLPPDCmwpMkdGIJ1c+A=="
+    }
   },
   {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106563",
@@ -19949,7 +20603,13 @@
     "last_seen_at": "2026-11-30T21:19:46Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "667dff8d355dedc4e45d445b6c8315e6e937084bab0089fc221e62ff80be2272"
+    "content_hash": "667dff8d355dedc4e45d445b6c8315e6e937084bab0089fc221e62ff80be2272",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.fne.gob.cl/adquisicion-de-control-en-fiordo-austral-spa-por-parte-de-saria-spain-and-south-america-holding-s-l/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:5067-174-LE26",
@@ -19985,7 +20645,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "3bbd6ac3943ea87adc8c641089f1fe72d0e2ffc969f437223352239688126919"
+    "content_hash": "3bbd6ac3943ea87adc8c641089f1fe72d0e2ffc969f437223352239688126919",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=YYTaHtpP5xnefu5o98npRQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1493-47-LE26",
@@ -20017,7 +20683,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "600e46a289bb2666b5dbe406b339a7db145cbf26ad66aa8cd1cb2accf9d250cb"
+    "content_hash": "600e46a289bb2666b5dbe406b339a7db145cbf26ad66aa8cd1cb2accf9d250cb",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=NAVduZUn+0sBr4jhSDtfyw=="
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01235",
@@ -20045,7 +20717,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "0e7285c071bb191e8b1d6d7d9060212252c987c83603fdc3ed0de163c3934319"
+    "content_hash": "0e7285c071bb191e8b1d6d7d9060212252c987c83603fdc3ed0de163c3934319",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01235/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:3253-111-LP26",
@@ -20077,7 +20755,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "f7e7d86dd8ee376901969d5476d1b2083a5b21dcc15c426bb8dca3eea8a5ea51"
+    "content_hash": "f7e7d86dd8ee376901969d5476d1b2083a5b21dcc15c426bb8dca3eea8a5ea51",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=dLwrim3/HnAY2eB4VPMcBA=="
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49741",
@@ -20101,7 +20785,12 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "9e0c9ef4e40143a0952e4ec7be7395553971d5bb17a863f4a4cabf1b94a2f1ef"
+    "content_hash": "9e0c9ef4e40143a0952e4ec7be7395553971d5bb17a863f4a4cabf1b94a2f1ef",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=443): Max retries exceeded with url: /subtel-ejecuta-cobros-por-us-26-millones-a-wom-por-incumplimientos-en-el-despliegue-de-la-red-5g/ (Caused by SSLError(SSLError(1, '"
+    }
   },
   {
     "id": "tdlc-news:https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/",
@@ -20126,7 +20815,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T04:05:38Z",
     "last_change_at": "2026-11-29T04:05:38Z",
-    "content_hash": "bf01a14a938e007a382388b341037fdf89423f062458fcc55713ffa0f757701b"
+    "content_hash": "bf01a14a938e007a382388b341037fdf89423f062458fcc55713ffa0f757701b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2900028",
@@ -20157,7 +20852,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "51d0016b5521d0c15339a4f2a9c049209ecdd6b26a447812923e40c89bf4c972"
+    "content_hash": "51d0016b5521d0c15339a4f2a9c049209ecdd6b26a447812923e40c89bf4c972",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2900028.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899364",
@@ -20188,7 +20889,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "0c03cd9e8bc591ff045b0902f917130bdf169ea4ebbd55dbe6fe499eff0c7338"
+    "content_hash": "0c03cd9e8bc591ff045b0902f917130bdf169ea4ebbd55dbe6fe499eff0c7338",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2899364.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899363",
@@ -20219,7 +20926,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "a20ed402849da972e9149ac5df157e5ae741010cbb7a42f39405cacc09419ada"
+    "content_hash": "a20ed402849da972e9149ac5df157e5ae741010cbb7a42f39405cacc09419ada",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/12/44597/02/2899363.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1461054-62-LE26",
@@ -20255,7 +20968,13 @@
     "last_seen_at": "2026-11-30T17:18:35Z",
     "updated_at": "2026-11-30T17:18:35Z",
     "last_change_at": "2026-11-30T17:18:35Z",
-    "content_hash": "4b90b2be8f1f82c985390e336868e67feff63eed11473a86e6d2d28bd8efd4b5"
+    "content_hash": "4b90b2be8f1f82c985390e336868e67feff63eed11473a86e6d2d28bd8efd4b5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Strx8rYAZzHzUJZhs/0faQ=="
+    }
   },
   {
     "id": "csirt-alerts:AVC26-00750",
@@ -20283,7 +21002,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "1a83967a6df1aea815dc14bdf7e3c7ee4065de1059fe6d91334ea6c400f19a14"
+    "content_hash": "1a83967a6df1aea815dc14bdf7e3c7ee4065de1059fe6d91334ea6c400f19a14",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00750/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1316747-37-L126",
@@ -20315,7 +21040,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "34965070515e1dcd50dac66dfcc1eb95b41607b37a44cd0702f0867e5d799676"
+    "content_hash": "34965070515e1dcd50dac66dfcc1eb95b41607b37a44cd0702f0867e5d799676",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=vMxfbIUL4/csiXxg+Izi7Q=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1562-92-LE26",
@@ -20347,7 +21078,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "f6391b14dfd9ceaf5391118cbcd0d087ca0e7e35946313d53d05fe1c4bc81ad5"
+    "content_hash": "f6391b14dfd9ceaf5391118cbcd0d087ca0e7e35946313d53d05fe1c4bc81ad5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=vPdBfUjtqM4MUfgeNQ6VbQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:5622-3-LE26",
@@ -20379,7 +21116,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "61199bab577837076e92d7e3bd57463349548706b31ac0f5f9e48b0d4b66e7e9"
+    "content_hash": "61199bab577837076e92d7e3bd57463349548706b31ac0f5f9e48b0d4b66e7e9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=EP39gA/4tRr9wswzZoaCFA=="
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01234",
@@ -20407,7 +21150,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "d039312c64cc681ace7146f669cfe2f2e9808d1b88c29df77e380aab4e54b54c"
+    "content_hash": "d039312c64cc681ace7146f669cfe2f2e9808d1b88c29df77e380aab4e54b54c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01234/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1469-354-L126",
@@ -20439,7 +21188,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "a3af0ac9acfb48f57423669e39ad6a3ad96dc456a7299a8f3a26dd31e73c6a5d"
+    "content_hash": "a3af0ac9acfb48f57423669e39ad6a3ad96dc456a7299a8f3a26dd31e73c6a5d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=gCMl0UI/ykTTE0b2w/TBuQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:735-7-LE26",
@@ -20475,7 +21230,13 @@
     "last_seen_at": "2026-11-29T15:42:03Z",
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
-    "content_hash": "4a2de9f3272800fe0d5ebe82832d230b46fe4ca479a7d49867bb0148b3981032"
+    "content_hash": "4a2de9f3272800fe0d5ebe82832d230b46fe4ca479a7d49867bb0148b3981032",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=IZUo7uOkxDMaN5bTj8n1jg=="
+    }
   },
   {
     "id": "minciencia-news:https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-y-elevenlabs-empresa-lider-mundial-en-investigacion-y-productos-de-ia-firman-mou-para-ampliar-el-acceso-a-la-ia-de-las-startups-chilenas",
@@ -20499,7 +21260,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T01:16:16Z",
     "last_change_at": "2026-11-29T01:16:16Z",
-    "content_hash": "29924807031f7bf430a4c8ac0e9c9bc6e7eace7c5363df546ce74f8f10cc3988"
+    "content_hash": "29924807031f7bf430a4c8ac0e9c9bc6e7eace7c5363df546ce74f8f10cc3988",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://minctci.gob.cl/noticias/ministerio-de-ciencia-tecnologia-conocimiento-e-innovacion-y-elevenlabs-empresa-lider-mundial-en-investigacion-y-productos-de-ia-firman-mou-para-ampliar-el-acceso-a-la-ia-de-las-startups-chilenas"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899218",
@@ -20530,7 +21297,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "9dd82e0ee4152eed14454feb45b7f5c177c036b1787d2eaa313fe61663c27d0d"
+    "content_hash": "9dd82e0ee4152eed14454feb45b7f5c177c036b1787d2eaa313fe61663c27d0d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899218.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899217",
@@ -20561,7 +21334,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "b7e707a0aad878425c5396e4e6a3f0be0de1a5abd8e7b9b9da500473fd032b19"
+    "content_hash": "b7e707a0aad878425c5396e4e6a3f0be0de1a5abd8e7b9b9da500473fd032b19",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899217.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899216",
@@ -20592,7 +21371,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "a9ecd16c80a46d4d72f0315f6330551344384b936e6a92acafe14e6b7bde3715"
+    "content_hash": "a9ecd16c80a46d4d72f0315f6330551344384b936e6a92acafe14e6b7bde3715",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899216.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899215",
@@ -20623,7 +21408,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "de8df1ff0c34029b5aff66044eea9b65c253e593948d692f2e82ddc993d058fc"
+    "content_hash": "de8df1ff0c34029b5aff66044eea9b65c253e593948d692f2e82ddc993d058fc",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899215.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899214",
@@ -20654,7 +21445,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "660d34ccb7f8359c42a589c28092ab7464ae8863144974842ef07fc0c0d682fe"
+    "content_hash": "660d34ccb7f8359c42a589c28092ab7464ae8863144974842ef07fc0c0d682fe",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899214.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899213",
@@ -20685,7 +21482,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "990ba35ddb36dc2692fb8c44a2deed20efb45c247e8b875ec689255d7f6a30d3"
+    "content_hash": "990ba35ddb36dc2692fb8c44a2deed20efb45c247e8b875ec689255d7f6a30d3",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899213.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899212",
@@ -20716,7 +21519,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "56df85a04f4f97527672a4a1262d1563d42d2e4e8a889345f2b05042dfbdb881"
+    "content_hash": "56df85a04f4f97527672a4a1262d1563d42d2e4e8a889345f2b05042dfbdb881",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899212.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899211",
@@ -20747,7 +21556,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "af05c62dd9ce35ad4e65b445c6b92b82bd96b883ca3b0faf5903aaf30af6e163"
+    "content_hash": "af05c62dd9ce35ad4e65b445c6b92b82bd96b883ca3b0faf5903aaf30af6e163",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899211.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899210",
@@ -20778,7 +21593,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "61756ca10ab01f9de4622daf11f5df2aa77dac381f87bdfbf8dea21a93a53706"
+    "content_hash": "61756ca10ab01f9de4622daf11f5df2aa77dac381f87bdfbf8dea21a93a53706",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899210.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899209",
@@ -20809,7 +21630,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5cfe105b8136ebc6d50491e4477c91f2c24d58f163f3fc0c47695270d262608e"
+    "content_hash": "5cfe105b8136ebc6d50491e4477c91f2c24d58f163f3fc0c47695270d262608e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899209.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899208",
@@ -20840,7 +21667,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "f59e48093c0d04d8549fbc794fb331b5449533c937b7f50216de4548ee7bc47d"
+    "content_hash": "f59e48093c0d04d8549fbc794fb331b5449533c937b7f50216de4548ee7bc47d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/02/2899208.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2899147",
@@ -20871,7 +21704,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "61fa13697b4e71f62e76ce3b102997729b78eb9632798f70414033472af10ab8"
+    "content_hash": "61fa13697b4e71f62e76ce3b102997729b78eb9632798f70414033472af10ab8",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/11/44596/01/2899147.pdf"
+    }
   },
   {
     "id": "csirt-alerts:AVC26-00749",
@@ -20899,7 +21738,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "563e7e9b57295610cc5ab72350864328329bea9854981dc7630587a371f8568b"
+    "content_hash": "563e7e9b57295610cc5ab72350864328329bea9854981dc7630587a371f8568b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00749/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:707427-36-LE26",
@@ -20931,7 +21776,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "d0f41a21f29f5d191fd5005449ee1fffcdfd952f5a7680c13b2b5c62b7b1db69"
+    "content_hash": "d0f41a21f29f5d191fd5005449ee1fffcdfd952f5a7680c13b2b5c62b7b1db69",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=kAHwq/u5YJVG9XZ8RmsOMA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:4086-56-L126",
@@ -20963,7 +21814,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "d7de642af14f3aefeb11e85b7cd3e2b958daef4dcb8049eb084fe06ac59fac11"
+    "content_hash": "d7de642af14f3aefeb11e85b7cd3e2b958daef4dcb8049eb084fe06ac59fac11",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=XM338SYK2RNCKrmqvFsmzA=="
+    }
   },
   {
     "id": "csirt-alerts:AVC26-00748",
@@ -20991,7 +21848,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "16282dff989aab8a396328d0571dfac054967659a9f5d69482f0b6d556ad58bf"
+    "content_hash": "16282dff989aab8a396328d0571dfac054967659a9f5d69482f0b6d556ad58bf",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00748/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01233",
@@ -21019,7 +21882,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "5b95b8a5fc6fb5c00232039890561209fc468a4d3d383ba538187541b8280adf"
+    "content_hash": "5b95b8a5fc6fb5c00232039890561209fc468a4d3d383ba538187541b8280adf",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01233/"
+    }
   },
   {
     "id": "senado-documentos:38eac38afdabbe8136596dd1",
@@ -21053,7 +21922,13 @@
     "last_seen_at": "2026-11-30T19:05:33Z",
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
-    "content_hash": "3e94d8d6905a4092b6ae30b7b0edb5710888d963fd15bac4fd53987321c31f51"
+    "content_hash": "3e94d8d6905a4092b6ae30b7b0edb5710888d963fd15bac4fd53987321c31f51",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=28383&tipodoc=info"
+    }
   },
   {
     "id": "diario-oficial:CVE-2898403",
@@ -21084,7 +21959,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "0dbf5a742f5ef2faa5d92cc45fdec613aafeea495b5fb11b7cbf0c58e535d0d2"
+    "content_hash": "0dbf5a742f5ef2faa5d92cc45fdec613aafeea495b5fb11b7cbf0c58e535d0d2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/10/44595/01/2898403.pdf"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49715",
@@ -21109,7 +21990,12 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "9830d2362d90b06d87ceb07f36532d255e27a9f23780523e8bcc28b6eba742b4"
+    "content_hash": "9830d2362d90b06d87ceb07f36532d255e27a9f23780523e8bcc28b6eba742b4",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.subtel.gob.cl', port=443): Max retries exceeded with url: /el-proyecto-es-factible-subtel-presenta-en-madrid-avances-del-cable-antartico-para-que-chile-lidere-la-conectividad-cientifica-glob"
+    }
   },
   {
     "id": "chilecompra-licitaciones:5052-35-LE26",
@@ -21141,7 +22027,13 @@
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
     "last_seen_at": "2026-11-29T16:40:14Z",
-    "content_hash": "d2e32bc73b0052a8fb0a0397ac3bd21fcb9c9e32f52ac842d348140ab86b3897"
+    "content_hash": "d2e32bc73b0052a8fb0a0397ac3bd21fcb9c9e32f52ac842d348140ab86b3897",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=6c7yZXuGQMkcTv7/rLD3lw=="
+    }
   },
   {
     "id": "diario-oficial:CVE-2897438",
@@ -21172,7 +22064,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "b7a33efd7c556af291d5aa73e9a10cda43023854c38d006b967ad875f6c77e27"
+    "content_hash": "b7a33efd7c556af291d5aa73e9a10cda43023854c38d006b967ad875f6c77e27",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897438.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897394",
@@ -21203,7 +22101,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "16d6e58fb913c9e4c39038d4b2b1aeade21ed227bf6890d7a7800f9b2b45db41"
+    "content_hash": "16d6e58fb913c9e4c39038d4b2b1aeade21ed227bf6890d7a7800f9b2b45db41",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897394.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897390",
@@ -21234,7 +22138,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "16e3cc4037c3ca34cbc199b95dbacf56292529f39ce6c131a8aaea397394f33f"
+    "content_hash": "16e3cc4037c3ca34cbc199b95dbacf56292529f39ce6c131a8aaea397394f33f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897390.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897386",
@@ -21265,7 +22175,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "8a36f5623563f3bb8f5dd8d478631b31d2b87217435de8d3caf22efeb1dc70de"
+    "content_hash": "8a36f5623563f3bb8f5dd8d478631b31d2b87217435de8d3caf22efeb1dc70de",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897386.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897385",
@@ -21296,7 +22212,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5bc46742217ec2fdfc93459c57ac008a589cfa32b4f3dcc3f045147ce410fe5d"
+    "content_hash": "5bc46742217ec2fdfc93459c57ac008a589cfa32b4f3dcc3f045147ce410fe5d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897385.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897383",
@@ -21327,7 +22249,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "1fb67e9e25fe6b229ea12a2ff9d732c6635cec7c0c25487f87fd100396108d96"
+    "content_hash": "1fb67e9e25fe6b229ea12a2ff9d732c6635cec7c0c25487f87fd100396108d96",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897383.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2897229",
@@ -21354,7 +22282,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "7c418eec925b67b6a05c6d66eae232bc3d41d8df466da08bd032a98cd7961b99"
+    "content_hash": "7c418eec925b67b6a05c6d66eae232bc3d41d8df466da08bd032a98cd7961b99",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/07/44593/02/2897229.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:858-95-LE26",
@@ -21386,7 +22320,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "d68e130afa7dd31024c581159ba068f972162e178e36ea028e5f871714ec0a32"
+    "content_hash": "d68e130afa7dd31024c581159ba068f972162e178e36ea028e5f871714ec0a32",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=hQK6AybFKflBHqGTiH7XIw=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:3391-37-L126",
@@ -21418,7 +22358,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "a9696cd28f4523ea0d67cd1ac80c49e539a1eece352b6845cde5fe1a52349822"
+    "content_hash": "a9696cd28f4523ea0d67cd1ac80c49e539a1eece352b6845cde5fe1a52349822",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=KVONzW7YMXH4xVJzk+krWw=="
+    }
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/",
@@ -21446,7 +22392,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "ca2599c4e01842e50471a10c8098883d758298eab54a3f161c387c48b32a499d"
+    "content_hash": "ca2599c4e01842e50471a10c8098883d758298eab54a3f161c387c48b32a499d",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/contraloria-y-anci-firman-convenio/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1180919-37-LE26",
@@ -21478,7 +22430,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "5a1d5202f30aa6f5f639042777663475a3d6cc6418fabc9cbf327133759b5382"
+    "content_hash": "5a1d5202f30aa6f5f639042777663475a3d6cc6418fabc9cbf327133759b5382",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=KjtOlB0C75eYGKC/3aQq9Q=="
+    }
   },
   {
     "id": "csirt-alerts:AIA26-00270",
@@ -21508,7 +22466,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "edd59aedc2bb700a681bdd18d0e5ea224ade5e9fd5eedd8d5dcaed8c73d7cab9"
+    "content_hash": "edd59aedc2bb700a681bdd18d0e5ea224ade5e9fd5eedd8d5dcaed8c73d7cab9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/aia26-00270/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:647431-9-LE26",
@@ -21540,7 +22504,13 @@
     "updated_at": "2026-11-29T15:42:03Z",
     "last_change_at": "2026-11-29T15:42:03Z",
     "last_seen_at": "2026-11-29T15:42:03Z",
-    "content_hash": "38a38d8edca8251520a0ab226cc2a4dd77da395bc3186a5e444b849912c243ba"
+    "content_hash": "38a38d8edca8251520a0ab226cc2a4dd77da395bc3186a5e444b849912c243ba",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=qHXVy0DsuzmJLkbjZh0vuQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:5416-50-L126",
@@ -21572,7 +22542,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "9c17f5bdfc99cb6b47c7eaccfabd694ff790cb4b9c0713bbd7e96e60c10294b2"
+    "content_hash": "9c17f5bdfc99cb6b47c7eaccfabd694ff790cb4b9c0713bbd7e96e60c10294b2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=3GWDTSxQJ9mYCyzrp8CkJw=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:633-71-LE26",
@@ -21604,7 +22580,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "748416f949303f86105562d7e01569c0884320eac0fd32ce28da69f894318e64"
+    "content_hash": "748416f949303f86105562d7e01569c0884320eac0fd32ce28da69f894318e64",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=ugYVc6j1X0/y1mtdb8EJ6A=="
+    }
   },
   {
     "id": "csirt-alerts:AVC26-00747",
@@ -21632,7 +22614,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "9b5bdc138eb472b8b66df4f7f278ed89cef34b5fb1f94e385d143e624a05f339"
+    "content_hash": "9b5bdc138eb472b8b66df4f7f278ed89cef34b5fb1f94e385d143e624a05f339",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/avc26-00747/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1533460-15-LE26",
@@ -21664,7 +22652,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "b76a851a81d1e2055fbb8c33078b8f66263bc76d66789c8e7353b51a5d9186be"
+    "content_hash": "b76a851a81d1e2055fbb8c33078b8f66263bc76d66789c8e7353b51a5d9186be",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=VhxR48ISsQGnYoQ2PrAo5w=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1305544-52-LE26",
@@ -21696,7 +22690,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "4cd7832d3f9b97a3f68963e657d8ae2350a8178c8850ae806b822039a878bf3e"
+    "content_hash": "4cd7832d3f9b97a3f68963e657d8ae2350a8178c8850ae806b822039a878bf3e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=LoEnuVi9lzXLYlN/ziEH2g=="
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01232",
@@ -21724,7 +22724,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "5e78b6f4371065385157213f74b6cdb70b8cbead691e97e36a31b802910c29de"
+    "content_hash": "5e78b6f4371065385157213f74b6cdb70b8cbead691e97e36a31b802910c29de",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01232/"
+    }
   },
   {
     "id": "cmf-comunicados:https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html",
@@ -21745,7 +22751,13 @@
     "last_seen_at": "2026-12-01T23:50:33Z",
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
-    "content_hash": "b5279ac97d1a68af88658da279c6a8e57960079d9e6211c25dd22ce320831c17"
+    "content_hash": "b5279ac97d1a68af88658da279c6a8e57960079d9e6211c25dd22ce320831c17",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html"
+    }
   },
   {
     "id": "camara-open-data:18858-04",
@@ -21773,7 +22785,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "7c437fdc86177d564f95c195278d429ede3ca4469f8e46ee07cbc5b95e13eea0"
+    "content_hash": "7c437fdc86177d564f95c195278d429ede3ca4469f8e46ee07cbc5b95e13eea0",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://opendata.camara.cl/mantencion.html?aspxerrorpath=/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey"
+    }
   },
   {
     "id": "chilecompra-licitaciones:2345-181-LP26",
@@ -21805,7 +22823,13 @@
     "last_seen_at": "2026-11-30T23:18:37Z",
     "updated_at": "2026-11-29T16:40:14Z",
     "last_change_at": "2026-11-29T16:40:14Z",
-    "content_hash": "b6a7797e4d241761a41939b9e9a4ca8e441e659b5306fcd4f43dd745ca30a5b9"
+    "content_hash": "b6a7797e4d241761a41939b9e9a4ca8e441e659b5306fcd4f43dd745ca30a5b9",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Sphk7aCraEtroApJxWH2nA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1016414-24-LE26",
@@ -21837,7 +22861,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "6f40f5ac56a77a575f12a131d326fa36b016254d076032b632c5b406ca20669e"
+    "content_hash": "6f40f5ac56a77a575f12a131d326fa36b016254d076032b632c5b406ca20669e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=z1iYeseQbLdaKvaYgB7llA=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:3134-111-LE26",
@@ -21869,7 +22899,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "0d156c49250dd1acd39223a6477b556d1f981556d26b31eccf3f9c01b2ebed3e"
+    "content_hash": "0d156c49250dd1acd39223a6477b556d1f981556d26b31eccf3f9c01b2ebed3e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=MDvxGRnsnPLR2p/AaBh5Dw=="
+    }
   },
   {
     "id": "cmf-recent-normative:NCG-579-2026-11-03",
@@ -21898,7 +22934,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-12-03T02:37:10Z",
     "last_change_at": "2026-12-03T02:37:10Z",
-    "content_hash": "21e15bfb4ed9a6beb761bcb6a6fd9d4015667f099946ee907f3c56c0dea4a405"
+    "content_hash": "21e15bfb4ed9a6beb761bcb6a6fd9d4015667f099946ee907f3c56c0dea4a405",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:2711-45-LE26",
@@ -21930,7 +22972,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "9435639dcec0ea8fb44b9df303ebcd9ad04e3389e204f2a470e45917dfd8a363"
+    "content_hash": "9435639dcec0ea8fb44b9df303ebcd9ad04e3389e204f2a470e45917dfd8a363",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=EEA2pyixGZkUoYrucmvCgQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:4455-61-LE26",
@@ -21968,7 +23016,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "629a2b3c42f7120520f39869a0db704cac53e4e20aff10d4e778a487cd64d6d2"
+    "content_hash": "629a2b3c42f7120520f39869a0db704cac53e4e20aff10d4e778a487cd64d6d2",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=9m1u7mbHxD1lsKltZYEXhw=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:1057503-164-LE26",
@@ -22004,7 +23058,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "9c5f232abb333120011664b9af86e1ddd2e2a233e939b094dd74fb55e1ff0864"
+    "content_hash": "9c5f232abb333120011664b9af86e1ddd2e2a233e939b094dd74fb55e1ff0864",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=y5jDxupS1q0xwiifPPCCvQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:4928-33-LE26",
@@ -22036,7 +23096,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "f1cb3f27ebd40c9abdc29e03123be4febc6dc7d24e0186437250ab0807acc89f"
+    "content_hash": "f1cb3f27ebd40c9abdc29e03123be4febc6dc7d24e0186437250ab0807acc89f",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=Mgn/QyfSZXMwqbXOtPpSlQ=="
+    }
   },
   {
     "id": "chilecompra-licitaciones:584105-43-CO26",
@@ -22072,7 +23138,13 @@
     "updated_at": "2026-11-29T16:54:01Z",
     "last_change_at": "2026-11-29T16:54:01Z",
     "last_seen_at": "2026-11-29T16:54:01Z",
-    "content_hash": "1931f935d61b81f195cc3b46e879839fd0668e0c326d7f3247db98bb575b0e23"
+    "content_hash": "1931f935d61b81f195cc3b46e879839fd0668e0c326d7f3247db98bb575b0e23",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=NhkkyVXqBmLZvuDRt876QQ=="
+    }
   },
   {
     "id": "diario-oficial:CVE-2894021",
@@ -22103,7 +23175,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "49d51a578efedda3392c2b4f69dc341410b8ee5e20314ad185d673fba639a313"
+    "content_hash": "49d51a578efedda3392c2b4f69dc341410b8ee5e20314ad185d673fba639a313",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2894021.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2894014",
@@ -22134,7 +23212,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5485077cc887aa554aca70fefa16ac0d81d39148f58b4581d43745ed065d3255"
+    "content_hash": "5485077cc887aa554aca70fefa16ac0d81d39148f58b4581d43745ed065d3255",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2894014.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2892004",
@@ -22165,7 +23249,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "201b4dc9424ba597d583ca4de98aae794a6cc8d709274091851ef09df82b402e"
+    "content_hash": "201b4dc9424ba597d583ca4de98aae794a6cc8d709274091851ef09df82b402e",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2892004.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2891983",
@@ -22196,7 +23286,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "36aeec9031cdb81427a6c4ef76a4b3240603a1b89e888c02526e007944490359"
+    "content_hash": "36aeec9031cdb81427a6c4ef76a4b3240603a1b89e888c02526e007944490359",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/02/44588/02/2891983.pdf"
+    }
   },
   {
     "id": "chilecompra-licitaciones:1079445-55-LE26",
@@ -22228,7 +23324,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "94e1695e1c577d7e1f7dbaa9ffaa26c5dfcc26128a42899d859b07f276602c09"
+    "content_hash": "94e1695e1c577d7e1f7dbaa9ffaa26c5dfcc26128a42899d859b07f276602c09",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=sV2RBoR/TBu7B4g7Y9tTWQ=="
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49589",
@@ -22252,7 +23354,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "17050cdf090c06fdbe146d2e210f8afcfd2340902ef6bf62a475945bfeb2a6c7"
+    "content_hash": "17050cdf090c06fdbe146d2e210f8afcfd2340902ef6bf62a475945bfeb2a6c7",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/mtt-anuncia-que-metro-de-santiago-alcanza-su-primera-red-100-5g-y-se-posiciona-como-el-mas-conectado-de-america-latina/"
+    }
   },
   {
     "id": "chilecompra-licitaciones:3134-106-LE26",
@@ -22284,7 +23392,13 @@
     "updated_at": "2026-11-29T16:45:19Z",
     "last_change_at": "2026-11-29T16:45:19Z",
     "last_seen_at": "2026-11-29T16:45:19Z",
-    "content_hash": "52d4d0248c7d1c4febfe9bd166ea2526dafa5b580a27ac06f88f58ec5ac356a0"
+    "content_hash": "52d4d0248c7d1c4febfe9bd166ea2526dafa5b580a27ac06f88f58ec5ac356a0",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=nmnrRfBz7mcz5j92xoVi3Q=="
+    }
   },
   {
     "id": "anci-news:https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/",
@@ -22312,7 +23426,13 @@
     "last_seen_at": "2026-12-01T15:48:17Z",
     "updated_at": "2026-11-29T22:43:07Z",
     "last_change_at": "2026-11-29T22:43:07Z",
-    "content_hash": "d68bb33c218d8c6398304b55bdddc914ab8dbb203c7f57847a3aabd178076ecb"
+    "content_hash": "d68bb33c218d8c6398304b55bdddc914ab8dbb203c7f57847a3aabd178076ecb",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/exitoso-primer-ejercicio-nacional-ciberseguridad/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01231",
@@ -22340,7 +23460,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "9406180f41b8d6079aec72b7ccb7908d0e025f097ac39ee9c5f1de7875784b0a"
+    "content_hash": "9406180f41b8d6079aec72b7ccb7908d0e025f097ac39ee9c5f1de7875784b0a",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01231/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01230",
@@ -22368,7 +23494,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "a0019660ceda466c9233b7095fdb79d540baa402677b19112ad2e7d87d410e98"
+    "content_hash": "a0019660ceda466c9233b7095fdb79d540baa402677b19112ad2e7d87d410e98",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01230/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01229",
@@ -22396,7 +23528,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "0b3795255cc6221b1365b1ba8f41fb89e77dba02130a54cade745e0a8760ac2b"
+    "content_hash": "0b3795255cc6221b1365b1ba8f41fb89e77dba02130a54cade745e0a8760ac2b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01229/"
+    }
   },
   {
     "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29061",
@@ -22420,7 +23558,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T14:33:11Z",
     "last_change_at": "2026-11-29T14:33:11Z",
-    "content_hash": "9fe7422a487a2efad71b440d2e5f9f047f00466ea536aa589c9077f46382917b"
+    "content_hash": "9fe7422a487a2efad71b440d2e5f9f047f00466ea536aa589c9077f46382917b",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.consejotransparencia.cl/consejo-para-la-transparencia-destacada-abogada-maria-jaraquemada-asume-presidencia-con-foco-en-nueva-ley-de-transparencia-inteligencia-artificial-y-capacitacion-ciudadana/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01228",
@@ -22448,7 +23592,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "15d65a70c88055e529af7016edaa2236bb22f37b140cda782acfd70464d0c039"
+    "content_hash": "15d65a70c88055e529af7016edaa2236bb22f37b140cda782acfd70464d0c039",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01228/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01227",
@@ -22476,7 +23626,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "162698f1696b0180d34cc15aceefb16e2c8de0e137f3a44252d18dcff3988b04"
+    "content_hash": "162698f1696b0180d34cc15aceefb16e2c8de0e137f3a44252d18dcff3988b04",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01227/"
+    }
   },
   {
     "id": "csirt-alerts:ACF26-01226",
@@ -22504,7 +23660,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T19:40:09Z",
     "last_change_at": "2026-11-29T19:40:09Z",
-    "content_hash": "62eaf63f4f2ff644eb53199f906de0e970182e42a578c7f6e4529e3a1bfa6094"
+    "content_hash": "62eaf63f4f2ff644eb53199f906de0e970182e42a578c7f6e4529e3a1bfa6094",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/alertas/acf26-01226/"
+    }
   },
   {
     "id": "camara-open-data:18820-19",
@@ -22534,7 +23696,13 @@
     "last_seen_at": "2026-12-03T02:37:10Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "d7c9720a0d86ab35e845371e2c4f11c140fe25519d78a14b3332f71edb3ed9f6"
+    "content_hash": "d7c9720a0d86ab35e845371e2c4f11c140fe25519d78a14b3332f71edb3ed9f6",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://opendata.camara.cl/mantencion.html?aspxerrorpath=/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey"
+    }
   },
   {
     "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22018",
@@ -22560,7 +23728,13 @@
     "last_seen_at": "2026-12-02T21:54:18Z",
     "updated_at": "2026-11-30T02:03:11Z",
     "last_change_at": "2026-11-30T02:03:11Z",
-    "content_hash": "555b1cfeef1f127bfb5f0d7a8dc55f8061530f8b717eb3f439cf8189f051c1c5"
+    "content_hash": "555b1cfeef1f127bfb5f0d7a8dc55f8061530f8b717eb3f439cf8189f051c1c5",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.chiledatacenters.com/gremio-de-data-centers-amplia-su-red-con-tres-nuevos-socios/"
+    }
   },
   {
     "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22015",
@@ -22585,7 +23759,13 @@
     "last_seen_at": "2026-12-02T21:54:18Z",
     "updated_at": "2026-11-30T02:03:11Z",
     "last_change_at": "2026-11-30T02:03:11Z",
-    "content_hash": "1977d4a2083d7ca99b78fe4a1e8b3ac77999126fb04f6542d037b5fe2e6b285c"
+    "content_hash": "1977d4a2083d7ca99b78fe4a1e8b3ac77999126fb04f6542d037b5fe2e6b285c",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.chiledatacenters.com/masterclass-reune-a-estudiantes-de-inacap-con-la-industria-de-data-centers/"
+    }
   },
   {
     "id": "subtel-rss:https://www.subtel.gob.cl/?p=49503",
@@ -22609,7 +23789,13 @@
     "last_seen_at": "2026-12-02T05:57:58Z",
     "updated_at": "2026-11-29T00:10:23Z",
     "last_change_at": "2026-11-29T00:10:23Z",
-    "content_hash": "ea870240031d47dd94283ea28d05b500b950b697c91f6d19d9add0454e85c77a"
+    "content_hash": "ea870240031d47dd94283ea28d05b500b950b697c91f6d19d9add0454e85c77a",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.subtel.gob.cl/proceso-postulacion-cosoc/"
+    }
   },
   {
     "id": "diario-oficial:CVE-2891441",
@@ -22636,7 +23822,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "5793277b9eabf2d0dd98c6f31a929fcdcf325d420245fab9f774ed935fc885fc"
+    "content_hash": "5793277b9eabf2d0dd98c6f31a929fcdcf325d420245fab9f774ed935fc885fc",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2891441.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2890672",
@@ -22667,7 +23859,13 @@
     "updated_at": "2026-11-30T21:13:14Z",
     "last_change_at": "2026-11-30T21:13:14Z",
     "last_seen_at": "2026-11-30T21:13:14Z",
-    "content_hash": "9fbe3fe550de04356ae490a9b37b083970eaa74e20d9786b91f9a3601e944795"
+    "content_hash": "9fbe3fe550de04356ae490a9b37b083970eaa74e20d9786b91f9a3601e944795",
+    "link_check": {
+      "checked_at": "2026-12-03T09:26:55Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/10/27/44584/02/2890672.pdf"
+    }
   },
   {
     "id": "diario-oficial:CVE-2890671",
