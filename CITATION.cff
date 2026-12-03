@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this observatory, please cite the project and the specific dated records or source documents used."
+title: "TechScope Chile"
+type: software
+authors:
+  - family-names: "Elgueta Godoy"
+    given-names: "Sebastián"
+    website: "https://selguetagodoy.github.io/"
+abstract: "Independent observatory of technology regulation and digital policy in Chile; public documentary monitoring and sectoral data."
+repository-code: "https://github.com/selguetagodoy/techscope-chile"
+url: "https://selguetagodoy.github.io/techscope-chile/"
+keywords:
+  - "regulatory intelligence"
+  - "digital policy"
+  - "Chile"
+  - "telecommunications"
+  - "artificial intelligence"
