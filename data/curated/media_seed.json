@@ -1,5 +1,41 @@
 [
   {
+    "id": "camara-agenda:curated:resultados-semana49-20261202",
+    "source_id": "camara-agenda",
+    "external_id": "resultados-semana49-20261202",
+    "record_type": "noticia",
+    "title": "Cámara: violencia digital, desinformación y direcciones IP en resultados de comisiones del 1 y 2 de diciembre",
+    "summary": "El 2 de diciembre la Comisión de Mujeres y Equidad de Género escuchó a la subsecretaria Marcia Raphael sobre el boletín 13.928-07, en segundo trámite en el Senado. El 1 de diciembre la CEI 13 no acordó prorrogar su investigación sobre desinformación y manipulación algorítmica; los invitados excusaron su asistencia. En Transportes y Telecomunicaciones, el boletín 16.858-15 sobre direcciones IP figuró en tabla, pero el resultado oficial no consigna discusión ni votación de esa iniciativa. No se acredita aprobación de ninguno de estos proyectos en estas sesiones.",
+    "url": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-49",
+    "organization": "Cámara de Diputadas y Diputados",
+    "published_at": "2026-12-02",
+    "document_date": "2026-12-02",
+    "date_basis": "fecha de la última sesión descrita; fecha de publicación no especificada",
+    "category_ids": [
+      "c01",
+      "c03",
+      "c04",
+      "c05"
+    ],
+    "tags": [
+      "Congreso",
+      "Violencia digital",
+      "Desinformación",
+      "Direcciones IP",
+      "13.928-07",
+      "16.858-15"
+    ],
+    "status": "Resultados oficiales consultados el 3 de diciembre",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-03T15:04:00Z",
+    "last_seen_at": "2026-12-03T15:04:00Z",
+    "last_change_at": "2026-12-03T15:04:00Z",
+    "updated_at": "2026-12-03T15:04:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "manual-verified-2026-12-03-camara-semana49-v1",
+    "editorial_status": "reviewed"
+  },
+  {
     "id": "diario-oficial:CVE-2911244",
     "source_id": "diario-oficial",
     "external_id": "CVE-2911244",
