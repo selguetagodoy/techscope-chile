@@ -77,6 +77,31 @@ def enrich(html, route):
     html = re.sub(r'<script id="techscope-discovery" type="application/ld\+json">.*?</script>', "", html, flags=re.S)
     return html.replace("</head>", '<script id="techscope-discovery" type="application/ld+json">'+payload+'</script></head>', 1)
 
+BILINGUAL_GUIDE = json.loads("{\"repo\":\"techscope-chile\",\"path\":\"src/techscope/search_discovery.py\",\"brand\":\"TechScope Chile\",\"css\":\"assets/styles.css\",\"es\":[\"Guía de inteligencia regulatoria tecnológica en Chile\",\"TechScope Chile es un observatorio independiente creado por Sebastián Elgueta Godoy. Organiza información pública sobre legislación, decisiones administrativas, políticas digitales y mercados tecnológicos de Chile.\",\"Cómo utilizar el observatorio\",\"Consultar primero el radar y el calendario; abrir el registro permanente y verificar autoridad, fecha, estado y documento original. Distinguir proyectos en trámite, normas vigentes, consultas públicas y prensa atribuida. El observatorio no sustituye fuentes oficiales ni garantiza cobertura exhaustiva.\",\"Áreas de seguimiento\",\"Autor y metodología\"],\"en\":[\"Chile technology regulatory intelligence: a guide\",\"TechScope Chile is an independent observatory created by Sebastián Elgueta Godoy. It organizes public information on legislation, administrative decisions, digital policy and technology markets in Chile.\",\"How to use the observatory\",\"Start with the regulatory radar and calendar; open the permanent record and check the authority, date, status and original document. Distinguish pending bills, effective rules, public consultations and attributed news. The observatory does not replace official sources or guarantee comprehensive coverage.\",\"Monitoring areas\",\"Author and methodology\"],\"links\":[[\"ia-datos/\",\"Inteligencia artificial y datos personales\",\"Artificial intelligence and personal data\"],[\"ciberseguridad/\",\"Ciberseguridad y operadores de importancia vital\",\"Cybersecurity and operators of vital importance\"],[\"data-centers/\",\"Centros de datos e infraestructura digital\",\"Data centers and digital infrastructure\"],[\"telecomunicaciones/\",\"Telecomunicaciones y conectividad\",\"Telecommunications and connectivity\"],[\"economia-digital/\",\"Economía digital\",\"Digital economy\"],[\"radar/\",\"Radar y registros documentales\",\"Regulatory radar and documentary records\"],[\"calendario/\",\"Agenda legislativa y consultas\",\"Legislative agenda and consultations\"]],\"method\":\"metodologia/\"}")
+def build_bilingual_guides(folder):
+    cfg = BILINGUAL_GUIDE
+    result = []
+    for language, route, label_index in (("es-CL","guia/",1),("en","en/",2)):
+        en = language == "en"
+        title, intro, usage_title, usage, areas, credit = cfg["en" if en else "es"]
+        url = BASE + route
+        def e(value):
+            return escape(value)
+        links = "".join('<li><a href="'+e(BASE+item[0])+'">'+e(item[label_index])+'</a></li>' for item in cfg["links"])
+        alternate = '<link rel="alternate" hreflang="es-CL" href="'+BASE+'guia/"><link rel="alternate" hreflang="en" href="'+BASE+'en/"><link rel="alternate" hreflang="x-default" href="'+BASE+'guia/">'
+        graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":intro,"inLanguage":language,"creator":{"@type":"Person","@id":"https://selguetagodoy.github.io/#person","name":"Sebastián Elgueta Godoy","url":"https://selguetagodoy.github.io/"},"isPartOf":{"@type":"WebSite","@id":BASE+"#website","name":cfg["brand"],"url":BASE}}
+        document = '<!doctype html><html lang="'+language+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(title)+' | '+e(cfg["brand"])+'</title><meta name="description" content="'+e(intro)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+url+'">'+alternate+'<link rel="describedby" href="'+BASE+'llms.txt"><link rel="stylesheet" href="'+BASE+cfg["css"]+'"><script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head><body><main class="wrap shell" style="max-width:900px;margin:2rem auto;padding:1.5rem"><nav aria-label="Language"><a href="'+BASE+'">'+e(cfg["brand"])+'</a> · <a href="'+BASE+'guia/" lang="es">Español</a> · <a href="'+BASE+'en/" lang="en">English</a></nav><h1>'+e(title)+'</h1><p>'+e(intro)+'</p><h2>'+e(usage_title)+'</h2><p>'+e(usage)+'</p><h2>'+e(areas)+'</h2><ul>'+links+'</ul><h2>'+e(credit)+'</h2><p><a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a> · <a href="'+BASE+cfg["method"]+'">'+("Methodology (Spanish)" if en else "Metodología")+'</a> · <a href="'+BASE+'llms.txt">llms.txt</a></p><p>'+("The linked monitoring modules are currently in Spanish." if en else "Los módulos de seguimiento están disponibles en español.")+'</p></main></body></html>'
+        target=folder/route/"index.html"
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(document,encoding="utf-8")
+        result.append(url)
+    home=folder/"index.html"
+    content=home.read_text(encoding="utf-8")
+    if 'id="bilingual-guide-nav"' not in content:
+        content=content.replace("</main>",'<section id="bilingual-guide-nav"><p><a href="'+BASE+'guia/">Guía del observatorio</a> · <a href="'+BASE+'en/" lang="en">English guide</a></p></section></main>',1)
+        home.write_text(content,encoding="utf-8")
+    return result
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, default=Path("site"))
@@ -85,6 +110,8 @@ def main():
     for path in sorted(site.rglob("*.html")):
         rel = path.relative_to(site).as_posix()
         route = rel[:-len("index.html")] if rel.endswith("index.html") else rel
+        if route in ("guia/","en/"):
+            continue
         before = path.read_text(encoding="utf-8")
         after = enrich(before, route)
         if after != before:
@@ -108,6 +135,10 @@ def main():
             stamp = node.find(f"{{{ns}}}lastmod")
             if stamp is not None:
                 node.remove(stamp)
+    existing = {n.text for n in root.findall(f".//{{{ns}}}loc")}
+    for url in build_bilingual_guides(site):
+        if url not in existing:
+            ET.SubElement(ET.SubElement(root,f"{{{ns}}}url"),f"{{{ns}}}loc").text=url
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
     print(f"Discovery metadata applied to {count} HTML pages.")
 
