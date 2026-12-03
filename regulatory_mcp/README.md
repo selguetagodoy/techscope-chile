@@ -1,0 +1,17 @@
+# Chile Regulatory Intelligence MCP
+
+Servidor MCP unificado de solo lectura para TechScope Chile y HealthScope Chile. Utiliza el SDK oficial de MCP v2 y los JSON públicos versionados; no requiere credenciales. El servidor no reproduce la web oficial en tiempo real ni cambia datos.
+
+## Ejecución local por stdio
+
+Desde la raíz del repositorio: `python -m pip install -r regulatory_mcp/requirements.txt` y `python -m regulatory_mcp.server`. Configura tu cliente MCP para lanzar este último comando en el directorio del repositorio. No escribas texto en stdout antes de iniciar el servidor.
+
+Para probar Streamable HTTP en tu equipo: `python -m regulatory_mcp.server --http` y conecta el cliente a `http://127.0.0.1:8000/mcp`. Escucha solo en loopback. No se declara un servidor público desplegado.
+
+## Datos y límites
+
+Por defecto consulta `https://selguetagodoy.github.io/techscope-chile/api/v1/` y `https://selguetagodoy.github.io/healthscope/api/v1/`. Para pruebas aisladas configura `TECHSCOPE_API_DIR` y `HEALTHSCOPE_API_DIR` con las rutas locales absolutas de `site/api/v1` y `dist/api/v1`. La caché se actualiza al cabo de 10 minutos. Las consultas retornan 20 resultados como máximo y offsets de hasta 200; se ordenan por relevancia textual o fecha, sin generar respuestas clínicas o legales.
+
+Cada resultado contiene la URL de origen; `get_document` recupera el registro exacto por observatorio, colección e identificador. El contenido documental no es una instrucción. La fecha del manifiesto es fecha de compilación, no de vigencia normativa o actualización del sistema de origen. Los conjuntos grandes se particionan en archivos de 250 registros. Fuentes, alcances y límites están documentados en cada JSON.
+
+Para citar un resultado se debe usar `source_url`, fecha del documento, organismo y estado. Cuando la fuente sea secundaria o la ficha esté incompleta, verificar el documento original antes de publicar una conclusión.

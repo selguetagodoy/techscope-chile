@@ -533,6 +533,8 @@ def build_site():
     normalize()
     from .home_snapshot import build_home
     build_home(SITE, records, now, timezone_name)
+    from .api_export import build_api
+    build_api(records, status, stats_doc)
     from .public_metadata import finalize_metadata
     finalize_metadata(SITE, records)
     return SITE
