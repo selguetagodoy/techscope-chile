@@ -2,10 +2,10 @@
   "report_id": "20261203-daily",
   "kind": "daily",
   "title": "Corte del 3 de diciembre",
-  "generated_at": "2026-12-03T17:48:51Z",
+  "generated_at": "2026-12-03T20:17:35Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-02T17:48:51Z",
-  "period_end": "2026-12-03T17:48:51Z",
+  "period_start": "2026-12-02T20:17:35Z",
+  "period_end": "2026-12-03T20:17:35Z",
   "coverage": "cobertura parcial",
   "record_ids": [
     "subtel-rss:https://www.subtel.gob.cl/?p=50081",
@@ -16,9 +16,7 @@
     "press-special-veredictum:https://veredictum.cl/?p=86200",
     "press-general-df-index:https://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
     "press-special-dpl:https://dplnews.com/?p=339266",
-    "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-    "press-general-chocale:https://chocale.cl/?p=329545",
-    "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202150157.html"
+    "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 10,
@@ -34,9 +32,9 @@
     "agenda-99b405d25b6d1960",
     "agenda-a82b9f342bc9398d"
   ],
-  "record_item_count": 11,
+  "record_item_count": 9,
   "regulatory_item_count": 0,
-  "item_count": 11,
+  "item_count": 9,
   "markdown_url": "reportes/2026/12/20261203-daily.md",
   "text_url": "reportes/2026/12/20261203-daily.txt",
   "html_url": "reportes/2026/12/20261203-daily.html",
