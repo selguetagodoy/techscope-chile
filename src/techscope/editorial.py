@@ -182,6 +182,8 @@ def publication_time(record):
     value = record.get("published_at")
     if not value: return None
     try:
+        if record.get("source_id")=="camara-open-data" and re.fullmatch(r"\d{4}-\d{2}-\d{2}T00:00:00(?:Z|\+00:00)", value):
+            value=value[:10]
         if len(value)==10:
             return datetime.combine(datetime.fromisoformat(value).date(),time(0),ZoneInfo("America/Santiago")).astimezone(timezone.utc)
         t=datetime.fromisoformat(value.replace("Z","+00:00"))

@@ -35,7 +35,7 @@ def card(r):
         local=stamp.astimezone(ZoneInfo("America/Santiago"))
         months=("ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic")
         date_label=f"{local.day} {months[local.month-1]} {local.year}"
-        if re.search(r"[T ]\d{2}:\d{2}",str(r.get("published_at") or "")):
+        if re.search(r"[T ]\d{2}:\d{2}",str(r.get("published_at") or "")) and not (r.get("source_id")=="camara-open-data" and "T00:00:00" in str(r.get("published_at") or "")):
             date_label+=f", {local:%H:%M} h de Chile"
     else:
         date_label="Fecha no confirmada"
@@ -146,7 +146,7 @@ def strategic_relevance(row):
 def weekly_highlights(rows, limit=10, now=None):
     """Balanced selection from the ranked, verified seven-day corpus."""
     if now is not None:
-        rows=sorted(rows,key=lambda r:(bool((stamp:=publication_time(r)) and stamp.astimezone(now.tzinfo).date()==now.date()),editorial_score(r,now)+political_relevance(r)+strategic_relevance(r)),reverse=True)
+        rows=sorted(rows,key=lambda r:((publication_time(r).astimezone(now.tzinfo).date() if publication_time(r) else date.min),editorial_score(r,now)+political_relevance(r)+strategic_relevance(r)),reverse=True)
     chosen=[];remaining=[];topics=set();events=set();alerts=0
     for row in rows:
         title=normalized(row.get("title"))
@@ -187,6 +187,7 @@ def update_home(site,records,weekly,events,calendar,local):
     # Important policy decisions may lead the edition, including official laws.
     remaining=exclude_covered(recent,[r for r in official_rows if not political_relevance(r)])
     chosen=weekly_highlights(remaining,12,local)
+    chosen.sort(key=lambda r: publication_time(r).astimezone(local.tzinfo).date() if publication_time(r) else date.min, reverse=True)
     official_rows=exclude_covered(official_rows,chosen)
     title="Lo destacado de la semana"
     period=f"{week_start:%d/%m} al {today:%d/%m/%Y} | Agenda política, decisiones regulatorias, actividad legislativa y novedades del ecosistema digital."
