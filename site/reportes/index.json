@@ -1,5 +1,46 @@
 [
   {
+    "report_id": "20261203-daily",
+    "kind": "daily",
+    "title": "Corte del 3 de diciembre",
+    "generated_at": "2026-12-03T13:14:50Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-02T13:14:50Z",
+    "period_end": "2026-12-03T13:14:50Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "fne-rss:https://www.fne.gob.cl/?p=106774",
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202094326.html",
+      "fne-rss:https://www.fne.gob.cl/?p=106768",
+      "press-general-chocale:https://chocale.cl/?p=329545",
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202150157.html",
+      "pisapapeles-rss:https://pisapapeles.net/?p=279146",
+      "press-special-telesemana:https://www.telesemana.com/?p=159253"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 10,
+    "agenda_ids": [
+      "agenda-3752351f7c0cf6f9",
+      "enlight-chile-20261203",
+      "tns-ia-20261203",
+      "agenda-f3305e8a32c5bcbf",
+      "uai-ciber-20261203",
+      "agenda-ae6fc0809b542fd8",
+      "agenda-e6d854a1da434613",
+      "agenda-36ace6cd07eae5af",
+      "agenda-99b405d25b6d1960",
+      "agenda-a82b9f342bc9398d"
+    ],
+    "record_item_count": 7,
+    "regulatory_item_count": 0,
+    "item_count": 7,
+    "markdown_url": "reportes/2026/12/20261203-daily.md",
+    "text_url": "reportes/2026/12/20261203-daily.txt",
+    "html_url": "reportes/2026/12/20261203-daily.html",
+    "csv_url": "reportes/2026/12/20261203-daily.csv",
+    "pdf_url": "reportes/2026/12/20261203-daily.pdf"
+  },
+  {
     "report_id": "20261202-daily",
     "kind": "daily",
     "title": "Corte del 2 de diciembre",

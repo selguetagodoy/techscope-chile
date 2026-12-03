@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:59:08.240323+00:00",
+  "generated_at": "2026-12-03T13:14:50.515200+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 41
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 39
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -1109,7 +1109,21 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "beada7b18bbf1b3cac0d",
+      "title": "Aprueba Reglamento especial de calificaciones del personal de la unidad de análisis financiero.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-02",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false,
   "total_regulations": 132
 }

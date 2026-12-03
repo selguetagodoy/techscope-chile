@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:59:08.240323+00:00",
+  "generated_at": "2026-12-03T13:14:50.515200+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 41
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 39
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -2258,7 +2258,7 @@
       "undersecretary": "Subsecretaría de Hacienda",
       "title": "Aprueba Reglamento especial de calificaciones del personal de la unidad de análisis financiero.",
       "entry_date": "2026-10-16",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-03-11",
@@ -2360,17 +2360,33 @@
           "unit": "Gabinete de la Contralora General",
           "observation": "Revisión del documento",
           "documents": []
+        },
+        {
+          "date": "2026-12-02",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/TR+Dto+217-2026+Sub+Hacienda.pdf/c45e0892-36ef-5af7-fd1e-5e4e3d0e298b"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-26",
-        "action": "Análisis",
-        "unit": "Gabinete de la Contralora General",
-        "observation": "Revisión del documento",
+        "date": "2026-12-02",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
         "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "2d852bb8183eb6818ee7",
@@ -11295,6 +11311,20 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "beada7b18bbf1b3cac0d",
+      "title": "Aprueba Reglamento especial de calificaciones del personal de la unidad de análisis financiero.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-02",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false
 }
