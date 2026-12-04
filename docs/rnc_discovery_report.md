@@ -24,3 +24,16 @@ Estado: investigación, no desplegar. Las consultas independientes de ArcGIS no 
 
 ## Reglas de integración
 No publicar las matrices como disponibilidad comercial, usuarios únicos ni extracción directa del portal RNC. No inferir ausencia de cobertura a partir de nulos. No publicar datos sin revisar licencia y período. Preservar CUT original, separar fuentes, validar geometrías, calcular superficies en CRS adecuado y mantener última versión válida. El dashboard y main permanecen intactos.
+
+## Descarga completa de geometrías
+Se obtuvieron cinco respuestas GeoJSON completas (sin simplificación solicitada):
+
+| Servicio | Bytes | SHA-256 |
+|---|---:|---|
+| Claro 4G | 174172722 | 7903939c6268e02ed57af4a8a636cba84ac0b513474eb6d7a310633fe88bdc80 |
+| Claro 5G | 10036701 | 3213e8823205f8ded0cd3f65d445f2e1f063520916db714c7bb6c8eb3ecfbaef |
+| Entel 5G | 75705549 | bdae67806056cd94a80d1a9c9ee0edb2cd37593dbbb6c94ef6698ebeac60e97b |
+| Movistar 5G | 84986164 | 531e87a51b62b5727ed789559b8f3f746cd486cdda783041f0684abd7430b70e |
+| WOM 5G | 122470253 | 33737e8656275263cfc314bb3a2e042feaf519d3f3ddb1b268ce761396e80178 |
+
+Entel 4G, Movistar 4G y WOM 4G devolvieron HTTP 500 al consultar la geometría completa. No se consideran descargados. La cartografía comunal del repositorio Chile-Digital-Inclusion contiene 345 códigos; falta Antártica (12202). Se requiere una validación cartográfica antes de publicar. El cómputo espacial no se considera terminado ni se integra al dashboard.
