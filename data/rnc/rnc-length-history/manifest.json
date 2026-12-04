@@ -1,0 +1,29 @@
+{
+  "files": [
+    {
+      "path": "infraco_longitud_gpon_comunal.csv",
+      "sha256": "8ddc72b6623c416d9374514b540352c01acd1c704bb562f56bcf6e1f8960d293"
+    },
+    {
+      "path": "infraco_longitud_gpon_comunal.metadata.json",
+      "sha256": "3e908237bebe036c41e77a48fcebd87b63da6b30d9348dd4917f6f8db58a58c2"
+    },
+    {
+      "path": "wom_5g_dic2023_territorial.csv",
+      "sha256": "b7c67887a888631db0aaeee0a7bd664d467a89ea6821545974630014952d0f7d"
+    },
+    {
+      "path": "wom_5g_dic2023_territorial.metadata.json",
+      "sha256": "911095a2217ebeb45721fafb758e1e61c7bc9101d29a7ef57b2eca150a293609"
+    },
+    {
+      "path": "cobertura_5g_limites_superposicion.csv",
+      "sha256": "1985dc66cbee6eba658de8b008fb5fbe267f4268763c181bc90ebe3030b7bfe8"
+    },
+    {
+      "path": "cobertura_5g_limites_superposicion.metadata.json",
+      "sha256": "71dcea1ec8b055bcd804d45786ee4b5431350a5b4331039f6de49553420b7c76"
+    }
+  ],
+  "method": "Source-specific, no fabricated missing values; all values preliminary, historical scope unverified and estimated lengths explicitly differentiated."
+}

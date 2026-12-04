@@ -72,7 +72,7 @@ with sync_playwright() as p:
             assert index.get_attribute("open") is None
         page.locator("#atlas-open").click()
         expect(page.locator("#atlas-workspace")).to_be_visible(timeout=30000)
-        expect(page.locator("#atlas-metric option")).to_have_count(48)
+        expect(page.locator("#atlas-metric option")).to_have_count(57)
         expect(page.locator("#atlas-ranking tbody tr")).to_have_count(345)
         page.locator("#atlas-search").fill("13101")
         expect(page.locator("#atlas-ranking tbody tr")).to_have_count(1)

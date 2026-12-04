@@ -1,0 +1,22 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Infraco_RedAcceso/MapServer/0",
+  "raw_group_sha256": "b4d93a04dd324b4b055ffc50f6ba19294759846d52b0e5aa5a42048bc6316259",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "csv_sha256": "8ddc72b6623c416d9374514b540352c01acd1c704bb562f56bcf6e1f8960d293",
+  "rows": 99,
+  "projected_total_km": 37173.863182,
+  "estimated_total_km": 30549.17216,
+  "conditional_lower_km": 30412.73902,
+  "conditional_upper_km": 30687.617179,
+  "audit": {
+    "method": "100 evenly spaced source OBJECTIDs, not random; coordinates used locally and not retained in output",
+    "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Infraco_RedAcceso/MapServer/0/query",
+    "sample_count": 100,
+    "max_relative_difference_3857": 2.326502279453728e-10,
+    "geodesic_ratio_min": 0.6197412582414343,
+    "geodesic_ratio_max": 0.9458108088485813,
+    "geodesic_ratio_median": 0.8323454360830682
+  },
+  "method": "WGS84 meridional/zonal ground scale relative to EPSG:3857; average at representative interior point. Scenarios use extreme commune latitudes and directions, conditional on all segments within attributed commune; not confidence intervals. Segment lengths sum, not unique routes, active fiber, customers or commercial availability.",
+  "period": "No acreditado"
+}
