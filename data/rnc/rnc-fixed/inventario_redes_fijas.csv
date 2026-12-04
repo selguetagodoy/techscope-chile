@@ -1,0 +1,10 @@
+servicio,capa,nombre,tipo_geometria,registros_fuente,url,periodo_nominal
+Of468_Claro_RedAcceso_HFC,0,Of468_Claro_RedAcceso_HFC,esriGeometryPolyline,23806,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso_HFC/MapServer/0,no_acreditado
+Of468_Claro_RedAcceso,0,Of468_Claro_RedAcceso,esriGeometryPolyline,76217,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0,no_acreditado
+Of468_Entel_RedAcceso_distribucion,0,Of468_Entel_RedAcceso_distribucion,esriGeometryPolyline,53654,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_distribucion/MapServer/0,no_acreditado
+Of468_Entel_RedAcceso_primarias,0,Of468_Entel_RedAcceso_primarias,esriGeometryPolyline,9626,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_primarias/MapServer/0,no_acreditado
+Of468_GTD_RED_ACCESO_CN,0,Of468_GTD_RED_ACCESO_CN,esriGeometryPolyline,134921,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0,no_acreditado
+Of468_GTD_RED_ACCESO_TS,0,Of468_GTD_RED_ACCESO_TS,esriGeometryPolyline,108324,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0,no_acreditado
+Of468_Infraco_RedAcceso,0,Of468_Infraco_RedAcceso,esriGeometryPolyline,311419,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Infraco_RedAcceso/MapServer/0,no_acreditado
+Of468_VTR_RedAcceso_FTTH,0,Of468_VTR_RedAcceso_FTTH,esriGeometryPolyline,32337,https://licancabur.subtel.gob.cl/server/rest/services/Of468_VTR_RedAcceso_FTTH/MapServer/0,no_acreditado
+Red_Acceso_ClaroVTR,0,Red_Acceso_ClaroVTR,esriGeometryPolyline,76217,https://licancabur.subtel.gob.cl/server/rest/services/Red_Acceso_ClaroVTR/MapServer/0,no_acreditado
