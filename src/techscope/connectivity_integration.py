@@ -4,6 +4,7 @@ import argparse
 import csv
 import json
 import hashlib
+import gzip
 from html import escape
 import re
 import shutil
@@ -112,7 +113,16 @@ def build(site, source):
         target = dest/name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source/name, target)
+    # Preserve the original scientific geometry and offer a byte-identical compressed transport.
+    geometry = dest/"geo/chile_communes.geojson"
+    raw_geo = geometry.read_bytes()
+    packed_geo = gzip.compress(raw_geo, compresslevel=6, mtime=0)
+    if gzip.decompress(packed_geo) != raw_geo:
+        raise RuntimeError("Lossless geometry compression check failed")
+    geometry.with_suffix(".geojson.gz").write_bytes(packed_geo)
+    print(f"GeoJSON transport: {len(raw_geo)} -> {len(packed_geo)} bytes")
     html = read(source/"index.html")
+    html = html.replace("</head>", '<meta name="techscope-geo-gzip" content="true"></head>', 1)
     # Ensure the Leaflet CSS is accepted; the map must not expand to tile dimensions.
     html = html.replace("sha256-p4NxAoJBhIINfQ3ynxNVZB9cfE0q4Jm9MZQnMDJ7G3s=", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=")
     if "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" not in html:
@@ -132,6 +142,7 @@ def build(site, source):
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
     revision = subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
     manifest = {"source_repository":"https://github.com/selguetagodoy/Chile-Digital-Inclusion","source_commit":revision,"subtel_period":period,"ookla_period":latest_quality["period"],"statistical_communes":346,"cartographic_communes":345,"files":[{"path":name,"bytes":(dest/name).stat().st_size,"sha256":hashlib.sha256((dest/name).read_bytes()).hexdigest()} for name in FILES if name.startswith(("data/","geo/"))]}
+    manifest["geometry_transport"] = {"path":"geo/chile_communes.geojson.gz","bytes":len(packed_geo),"sha256":hashlib.sha256(packed_geo).hexdigest(),"original_bytes":len(raw_geo),"lossless":True}
     write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     # Version static assets by their actual content, not by a fixed date.
     for name in FILES[:3]:
