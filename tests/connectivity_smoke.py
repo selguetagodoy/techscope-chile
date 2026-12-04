@@ -67,9 +67,22 @@ with sync_playwright() as p:
             index=page.locator(".mobile-section-index")
             expect(index).to_be_visible()
             index.locator("summary").click()
-            expect(index.locator("nav a:visible")).to_have_count(8)
+            expect(index.locator("nav a:visible")).to_have_count(9)
             index.locator('a[href="#territorial-comparison"]').click()
             assert index.get_attribute("open") is None
+        page.locator("#atlas-open").click()
+        expect(page.locator("#atlas-workspace")).to_be_visible(timeout=30000)
+        expect(page.locator("#atlas-metric option")).to_have_count(28)
+        expect(page.locator("#atlas-ranking tbody tr")).to_have_count(345)
+        page.locator("#atlas-search").fill("13101")
+        expect(page.locator("#atlas-ranking tbody tr")).to_have_count(1)
+        page.locator("#atlas-ranking tbody button").click()
+        expect(page.locator("#atlas-detail h3")).to_contain_text("Santiago")
+        with page.expect_download() as event:
+            page.locator("#atlas-export").click()
+        with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
+            atlas=list(csv.DictReader(handle))
+        assert len(atlas)==1 and atlas[0]["codigo_comuna"]=="13101"
         assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
         assert not errors,errors
         print("PASS connectivity",width,flush=True)

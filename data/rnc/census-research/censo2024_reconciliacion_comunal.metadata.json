@@ -1,0 +1,16 @@
+{
+  "source": "https://services5.arcgis.com/hUyD8u3TeZLKPe4T/arcgis/rest/services/CENSO2024_V2_gdb/FeatureServer/0",
+  "source_item": "https://www.arcgis.com/home/item.html?id=d93e7edbe70f4eecb42c457221c7a73c",
+  "dashboard": "https://ine-chile.maps.arcgis.com/apps/dashboards/8371bf98e20546b6805bbcce2381c987",
+  "source_response_sha256": "8ba22fce7fcba2ea442648c46c2d653453ed5894edc07adb4e6e326ca5af3153",
+  "output_sha256": "187578bbca48120c7ed6427ffd9c0b4e75237764c4fed854a63562c0b8205885",
+  "rows": 346,
+  "population_total": 18480432,
+  "housing_total": 7642716,
+  "households_total": 6596527,
+  "observed_population": 18226208,
+  "observed_housing": 7540110,
+  "population_excess_communes": 0,
+  "housing_excess_communes": 0,
+  "source_note": "INE dashboard primary municipal totals. Esri Chile tabulated counts are not independently confirmed as disjoint; ratios above 100 require investigation. Missing values retained. No data reconstruction."
+}

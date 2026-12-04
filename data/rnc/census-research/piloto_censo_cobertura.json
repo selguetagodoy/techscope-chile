@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "source": "https://services.arcgis.com/r7t1P5pnkoOLRdhr/arcgis/rest/services/Microdatos_Censo_2024/FeatureServer",
+    "layers": [
+      0,
+      1
+    ],
+    "attribution": "Esri Chile, republicacion de INE Censo 2024",
+    "fields": [
+      "CUT",
+      "MANZENT",
+      "n_per",
+      "n_vp",
+      "MZ_BASE_CENSO"
+    ],
+    "coverage_sha256": "3213e8823205f8ded0cd3f65d445f2e1f063520916db714c7bb6c8eb3ecfbaef",
+    "period": "2025-06 nominal",
+    "operator": "Claro",
+    "technology": "5G",
+    "method": "Area-weighted within census polygons and interior-point sensitivity; lower/upper geometric allocation scenarios, not statistical intervals. Only tabulated nonnegative values; census denominator is sum of disclosed units, not verified communal total. Source layer completeness and provenance require reconciliation with INE. No fine-grained results published."
+  },
+  "rows": [
+    {
+      "codigo_comuna": "01403",
+      "operador": "Claro",
+      "tecnologia": "5G",
+      "periodo_nominal": "2025-06",
+      "unidades_geograficas": 68,
+      "unidades_tabuladas_validas": 68,
+      "unidades_sin_poblacion": 0,
+      "unidades_sin_viviendas": 0,
+      "poblacion_reportada": 665.0,
+      "viviendas_reportadas": 2099.0,
+      "poblacion_estimacion_area_pct": 0.0,
+      "poblacion_limite_inferior_geometrico_pct": 0.0,
+      "poblacion_limite_superior_geometrico_pct": 0.0,
+      "poblacion_estimacion_punto_interior_pct": 0.0,
+      "viviendas_estimacion_area_pct": 0.0,
+      "viviendas_limite_inferior_geometrico_pct": 0.0,
+      "viviendas_limite_superior_geometrico_pct": 0.0,
+      "viviendas_estimacion_punto_interior_pct": 0.0
+    },
+    {
+      "codigo_comuna": "08314",
+      "operador": "Claro",
+      "tecnologia": "5G",
+      "periodo_nominal": "2025-06",
+      "unidades_geograficas": 66,
+      "unidades_tabuladas_validas": 60,
+      "unidades_sin_poblacion": 0,
+      "unidades_sin_viviendas": 0,
+      "poblacion_reportada": 5946.0,
+      "viviendas_reportadas": 2745.0,
+      "poblacion_estimacion_area_pct": 0.0,
+      "poblacion_limite_inferior_geometrico_pct": 0.0,
+      "poblacion_limite_superior_geometrico_pct": 0.0,
+      "poblacion_estimacion_punto_interior_pct": 0.0,
+      "viviendas_estimacion_area_pct": 0.0,
+      "viviendas_limite_inferior_geometrico_pct": 0.0,
+      "viviendas_limite_superior_geometrico_pct": 0.0,
+      "viviendas_estimacion_punto_interior_pct": 0.0
+    },
+    {
+      "codigo_comuna": "13101",
+      "operador": "Claro",
+      "tecnologia": "5G",
+      "periodo_nominal": "2025-06",
+      "unidades_geograficas": 1711,
+      "unidades_tabuladas_validas": 1293,
+      "unidades_sin_poblacion": 0,
+      "unidades_sin_viviendas": 0,
+      "poblacion_reportada": 432081.0,
+      "viviendas_reportadas": 236565.0,
+      "poblacion_estimacion_area_pct": 56.3907,
+      "poblacion_limite_inferior_geometrico_pct": 24.061,
+      "poblacion_limite_superior_geometrico_pct": 81.49,
+      "poblacion_estimacion_punto_interior_pct": 56.6306,
+      "viviendas_estimacion_area_pct": 53.7181,
+      "viviendas_limite_inferior_geometrico_pct": 22.7058,
+      "viviendas_limite_superior_geometrico_pct": 80.3555,
+      "viviendas_estimacion_punto_interior_pct": 53.7345
+    }
+  ]
+}
