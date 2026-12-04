@@ -1,6 +1,18 @@
 {
   "datasets": [
     {
+      "file": "Claro_3g_2023-12.csv",
+      "bytes": 25809,
+      "sha256": "a1e1fd1a977baf28af274b14721d10924802ee971f96db0f790eccbde3c20fa7",
+      "rows": 346
+    },
+    {
+      "file": "Claro_3g_2023-12.metadata.json",
+      "bytes": 1877,
+      "sha256": "ea6de24e1c02087628abe55030d41f9cb03b6880ca9ef1317300c11e5b7a1bc5",
+      "sha256_before_line_ending_normalization": "cfe195d4c490b98c7cc3126db5e0c436938741a9aa59cbf784789287becdf346"
+    },
+    {
       "file": "Entel_5g_2022-12.csv",
       "bytes": 24669,
       "sha256": "22deced240a7d0def5f9f64f8d9cb53419b630a9d647e384ec13e7789ba6a738",
@@ -11,6 +23,18 @@
       "bytes": 5684,
       "sha256": "431a032078a41fde49c889e5bfc824c9218f343fa8f54bc6623cdd6cfd2c0ed3",
       "sha256_before_line_ending_normalization": "778f9160cf7e9a017269c88fc968129ceb5ef32ab09e55613d348b89864de1c4"
+    },
+    {
+      "file": "Entel_5g_2023-12.csv",
+      "bytes": 24983,
+      "sha256": "0e1077b8409ef89668db8dceeb7e5a0820e1b410157ef018d16b642386f78b1a",
+      "rows": 346
+    },
+    {
+      "file": "Entel_5g_2023-12.metadata.json",
+      "bytes": 8352,
+      "sha256": "1ac53c93ed4c8854d25f5288f5081b5a07e5dd83e2d382956413787b0eda5a59",
+      "sha256_before_line_ending_normalization": "ccde9d615cd772102b31a9543348eee9b3a922dc2222c790be9d284f379aa74e"
     },
     {
       "file": "Movistar_2g_2022-12.csv",
@@ -74,14 +98,14 @@
     },
     {
       "file": "auditoria_completitud_rnc.csv",
-      "bytes": 1303,
-      "sha256": "af52ac38706e1a72577c1ab045ead71b823fe080f02c91150e912453994fc61b",
-      "rows": 11
+      "bytes": 1578,
+      "sha256": "7375ccb485c534f1f521002344f9cff220a8a11f12841028afa1836ecb158091",
+      "rows": 12
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 3250,
-      "sha256": "2db055d0b7a520d620dcc186c9e6d814f1a80bebff701f7c1db32e5b9a2124ae"
+      "bytes": 3724,
+      "sha256": "1af6c902f347f81d19fbeba88e0dc942d1195406b92395966e73b1c355b07e52"
     },
     {
       "file": "catalogo_fuentes_upstream.csv",
@@ -91,26 +115,43 @@
     },
     {
       "file": "cobertura_4g_estimacion_raster_avance.csv",
-      "bytes": 73736,
-      "sha256": "596a9e67e5ceee191df4027cfd06ae3ad5a7c899bf9d16853d0d24ef004e51d7",
-      "rows": 465
+      "bytes": 146944,
+      "sha256": "2c2c165eff1adad86b29e6263b7336fe16fe24345b7cad01927aceefac0a4f4f",
+      "rows": 927
     },
     {
       "file": "cobertura_4g_estimacion_raster_avance.metadata.json",
-      "bytes": 8779,
-      "sha256": "412749a6e95592bd2c8271363490214a07cd277b2c2fc8d7429c7202084341a3"
+      "bytes": 22072,
+      "sha256": "d8aba265728741a77cf5cba68cd30b08f7e467f99ddab80f2c385e8bd2954f6f"
+    },
+    {
+      "file": "cobertura_actual_4g_5g_matriz_completa.csv",
+      "bytes": 610390,
+      "sha256": "8c1d20e7c4bc58996aa7284a99a88c75aed366c278f8fba118e868fc3965c052",
+      "rows": 2768
+    },
+    {
+      "file": "cobertura_actual_4g_5g_matriz_completa.metadata.json",
+      "bytes": 614,
+      "sha256": "7378d90d6cbe9be75b35d6c9721d4c83de02e3b2fa3d51b7c49f5107be5b0ffa"
+    },
+    {
+      "file": "cobertura_raster_control_adicional.csv",
+      "bytes": 58660,
+      "sha256": "29bec075252c2b09b255282d1d23b669396855b786559e388cc43595e4bba7f4",
+      "rows": 262
     },
     {
       "file": "cobertura_raster_control_claro_5g.csv",
-      "bytes": 25560,
-      "sha256": "666c7e05ecaec0d3c5194b75393b9255f1b77fbd0179c0e114822561709e99c2",
-      "rows": 155
+      "bytes": 49998,
+      "sha256": "5b72a2bb933eb4807ffe869d9c517e901ed22775d58a1975d209a7c37c9f9329",
+      "rows": 309
     },
     {
       "file": "cobertura_territorial_original_long.csv",
-      "bytes": 706859,
-      "sha256": "8945489c55f8a2f3398283e0f9d730e9ac288ecfb8f24f8afc8cc73b7b2e2489",
-      "rows": 4152
+      "bytes": 821118,
+      "sha256": "5b5ada449101f66a1429a6dfb21054344f64c970c6483695917e01ace51d9568",
+      "rows": 4844
     },
     {
       "file": "crm_2025_07_perfil_campos.csv",
@@ -266,6 +307,17 @@
       "sha256": "4ff1b1f0b008a75dfd2a87172410398a78551dd67226405a110e39d33754014c"
     },
     {
+      "file": "poblacion_5g_operador_avance.csv",
+      "bytes": 68813,
+      "sha256": "a43938f8ba198141eaadbad6fdf5d3d6b07ea97c19ad0fb046c93315a9b5a810",
+      "rows": 416
+    },
+    {
+      "file": "poblacion_5g_operador_avance.metadata.json",
+      "bytes": 338,
+      "sha256": "6ef3139c58ae065d1cff7ed1a82ccd6ddb2e0ea16e633fa9cea17239ddaebb0d"
+    },
+    {
       "file": "redes_fijas_perfil_publico.csv",
       "bytes": 3488,
       "sha256": "ed0807605e32b01f1e5b63d99913258ef60640dbe1835a078e7eb87333c1559b",
@@ -278,8 +330,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21285,
-      "sha256": "0483395d43a5b1d51b500b91dea195a8c30f43a3b0b8172522983b477577f441",
+      "bytes": 21303,
+      "sha256": "7ee4b8decba883672c2d578d009d6054b536ef7446221aa1817bf2ac6b5e24f1",
       "rows": 125
     },
     {
@@ -328,15 +380,26 @@
       "sha256": "9d9913ac47342d0f1598f3b767d94598df9647c7402444f9c3924769e5a4132a"
     },
     {
+      "file": "union_5g_poblacion_agregados_avance.csv",
+      "bytes": 2888,
+      "sha256": "c484818515dbf0aed059c243fa17b0c00c131f615b360b9c05cb343fc4a9e7ac",
+      "rows": 17
+    },
+    {
+      "file": "union_5g_poblacion_agregados_avance.metadata.json",
+      "bytes": 476,
+      "sha256": "fa286e658fe7de253d21b4f0e42b1b2074deb1efbcb2bf80b5059874b7a9b855"
+    },
+    {
       "file": "union_5g_poblacion_avance_comunal.csv",
-      "bytes": 29624,
-      "sha256": "f0db758f368b928e1ac3b5ade6994426a9cf0956b29ffe9cd35679eeb24dfc61",
-      "rows": 256
+      "bytes": 40044,
+      "sha256": "ae77caaaf274c2599b61fb5ef69fc18e2227f22df02419c1aeb7a615e3d102db",
+      "rows": 345
     },
     {
       "file": "union_5g_poblacion_avance_comunal.metadata.json",
       "bytes": 573,
-      "sha256": "bb1b8086dcce4836c2a91f794eda1c49cec41f22aabdb54374f43b9ad839a88c"
+      "sha256": "920b623092a7d809ceeab696bed24eb300ca0654bd323ccf74886cfdda04d1b7"
     },
     {
       "file": "upstream_commune_fixed_access_linework.csv",

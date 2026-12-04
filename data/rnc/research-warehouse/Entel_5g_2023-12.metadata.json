@@ -1,0 +1,290 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/37",
+  "source_count": 90954,
+  "ids_sha256": "f56f4f898ab8364ad5e2134b01f3072028acf8bec94e9223862375e933974281",
+  "period_nominal": "2023-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "start": 0,
+      "count": 2000,
+      "sha256_http": "4a796af24add1fbfe0d8127ced096864eeb0c8450c45d1d400170d2f95310e43",
+      "bytes": 631703
+    },
+    {
+      "start": 2000,
+      "count": 2000,
+      "sha256_http": "8633ab625532d8b92ff2c19f6b8880ae71d13beff26a9561549f8e9c14286f66",
+      "bytes": 633848
+    },
+    {
+      "start": 4000,
+      "count": 2000,
+      "sha256_http": "a078eb0008d0604cfe618ffc44e9b85cb2f4f4dfc5e13dda5c4e514c17fb3a4f",
+      "bytes": 633990
+    },
+    {
+      "start": 6000,
+      "count": 2000,
+      "sha256_http": "2b1cf42affba158c95461a189cc031f512f7f1d9e6d6bcd071867a15fcd974b8",
+      "bytes": 633857
+    },
+    {
+      "start": 8000,
+      "count": 2000,
+      "sha256_http": "effa7adb52a8cc86375e5b0c916a2d6829787921050889d329353f79a511efa7",
+      "bytes": 633997
+    },
+    {
+      "start": 10000,
+      "count": 2000,
+      "sha256_http": "178511c46eff77e2ccc957f7de515394a5214cf363a8738fb755a00c4b5f10ba",
+      "bytes": 638022
+    },
+    {
+      "start": 12000,
+      "count": 2000,
+      "sha256_http": "eecba9c5bde1c9e2f48dfe5fc67dbf9879774927e8e776fa288b7526589643e8",
+      "bytes": 637917
+    },
+    {
+      "start": 14000,
+      "count": 2000,
+      "sha256_http": "014256b2bf0fa164ae850367ce6002980599ee6ee253ef0fac71d499734db208",
+      "bytes": 637973
+    },
+    {
+      "start": 16000,
+      "count": 2000,
+      "sha256_http": "f1ac5233b922e89c602a778ebbb7feb7e4bf89b8a1f98e0342a897ee287517e8",
+      "bytes": 637853
+    },
+    {
+      "start": 18000,
+      "count": 2000,
+      "sha256_http": "d941fd7fd3676842e57a6990e0d3b8486b40629148394268aefa0a241dbb7547",
+      "bytes": 637930
+    },
+    {
+      "start": 20000,
+      "count": 2000,
+      "sha256_http": "2a4be98565876494c9a53ba144b92b0acb71dbf7b6bd44aff6053434efe9ccd7",
+      "bytes": 637871
+    },
+    {
+      "start": 22000,
+      "count": 2000,
+      "sha256_http": "1f1b9010f6e1c8f73b5174293b56f922a1c935bac4384ac430aa43d76da51a07",
+      "bytes": 637902
+    },
+    {
+      "start": 24000,
+      "count": 2000,
+      "sha256_http": "d2d418819f7eb194c4388bb95419ea9af2414338ae578fdb4cf7121c94e566fb",
+      "bytes": 637956
+    },
+    {
+      "start": 26000,
+      "count": 2000,
+      "sha256_http": "62d6036eeb5e0ddc3bae3936bce05692646919f4f000f4cee78060546c2f4c1b",
+      "bytes": 637860
+    },
+    {
+      "start": 28000,
+      "count": 2000,
+      "sha256_http": "4669fbbada2225ceecf13141c7ab2da0031420060159e761a91a77c4c22d7b3b",
+      "bytes": 637904
+    },
+    {
+      "start": 30000,
+      "count": 2000,
+      "sha256_http": "af86bad66bcdd84076846a1d86eda6fe7cf76814a7e6526d0a4889c25cf9fa55",
+      "bytes": 637845
+    },
+    {
+      "start": 32000,
+      "count": 2000,
+      "sha256_http": "9ca6ac0bd83753121ac52ad8e05cc540915fe95b08e67431f854191cdd3f4c2d",
+      "bytes": 637857
+    },
+    {
+      "start": 34000,
+      "count": 2000,
+      "sha256_http": "0dda8b9b7c22740f509c832507b7ff31fe41259661063642b3adcff569f17c2a",
+      "bytes": 637850
+    },
+    {
+      "start": 36000,
+      "count": 2000,
+      "sha256_http": "41518b5cad826002307116d892c2994e438322641e07346234b1749bf5d6a98f",
+      "bytes": 637941
+    },
+    {
+      "start": 38000,
+      "count": 2000,
+      "sha256_http": "6a43017c1244359eb51224d5abfe8acc0ef1b0b359a482ec041eef02e23a3dc0",
+      "bytes": 637867
+    },
+    {
+      "start": 40000,
+      "count": 2000,
+      "sha256_http": "dac78477e15036bf53a16664cebb43332253e18d2b2c98874e5c684e3ce92dbd",
+      "bytes": 637904
+    },
+    {
+      "start": 42000,
+      "count": 2000,
+      "sha256_http": "ac9f210afab0883368ad4857802de665638cc007706261722c873ecfe576bbdc",
+      "bytes": 637864
+    },
+    {
+      "start": 44000,
+      "count": 2000,
+      "sha256_http": "b08683d7ebb4a5d8dbb8106344335d20d24c67a361e272003537af4a463d6648",
+      "bytes": 686885
+    },
+    {
+      "start": 46000,
+      "count": 2000,
+      "sha256_http": "96df28cbca9d5321787588af1b4357d9c5b9e8921c4a8e63f8748a064fc9581f",
+      "bytes": 744900
+    },
+    {
+      "start": 48000,
+      "count": 2000,
+      "sha256_http": "21e5d74e25913de86fdb9ebd1b856f1161bc3c8c593c89fcc51157d40d878492",
+      "bytes": 751531
+    },
+    {
+      "start": 50000,
+      "count": 2000,
+      "sha256_http": "547ff0442277c765c2fac2989356dfcbff94be8a625617d8ab8f3d59e9b938a3",
+      "bytes": 753358
+    },
+    {
+      "start": 52000,
+      "count": 2000,
+      "sha256_http": "e23d059b08bba58a347c1f50078b84e581b2d650b89e2ba3fa2eff4fbd7de716",
+      "bytes": 754408
+    },
+    {
+      "start": 54000,
+      "count": 2000,
+      "sha256_http": "82f93dcacc27d90925f54e0d508da0c88b0aa1549f2dabd6bfcc15ccf7db7837",
+      "bytes": 753609
+    },
+    {
+      "start": 56000,
+      "count": 2000,
+      "sha256_http": "f14f7fe44d5dd1ffa77e0ef73db7a14a9bfcf9e077829a11b4e65e2f696baa8d",
+      "bytes": 760358
+    },
+    {
+      "start": 58000,
+      "count": 2000,
+      "sha256_http": "bd1e0859b9b6e1ddb9b2049b32387d3ccdd0d64921dd45f0d781d5728b1e4a3a",
+      "bytes": 748816
+    },
+    {
+      "start": 60000,
+      "count": 2000,
+      "sha256_http": "826818281e9bfb9ff7ebb7d806233ef7debf886fd7f0e6632d6bbfd61bf7470c",
+      "bytes": 870356
+    },
+    {
+      "start": 62000,
+      "count": 2000,
+      "sha256_http": "f3ceaf3ea69f47d0edeb6193b46fd5b8581dff6a81d516dfcb42230a0b40afb0",
+      "bytes": 893613
+    },
+    {
+      "start": 64000,
+      "count": 2000,
+      "sha256_http": "9f1424056cd8b244dda5d88092bc1923b90e71c08121625c24ba0651ef1ab8b1",
+      "bytes": 890394
+    },
+    {
+      "start": 66000,
+      "count": 2000,
+      "sha256_http": "2d8fbfaefcf574e6d42ca86b49b88c33f1753350cd3f25c5acb2c8f37dcf5512",
+      "bytes": 897883
+    },
+    {
+      "start": 68000,
+      "count": 2000,
+      "sha256_http": "d8b40e699b1ba6d63f3c88ebc5169aef46222f7d4976a32a60c51695f7ede09d",
+      "bytes": 995989
+    },
+    {
+      "start": 70000,
+      "count": 2000,
+      "sha256_http": "c437932295181b52240732e7603ef9d7be65757d920988cba0dfa4069851a245",
+      "bytes": 995723
+    },
+    {
+      "start": 72000,
+      "count": 2000,
+      "sha256_http": "b9eaea6a7e1a251993c7fcd5767c7cff5eaa34e4182a4e0fc613b4a68c273659",
+      "bytes": 1082423
+    },
+    {
+      "start": 74000,
+      "count": 2000,
+      "sha256_http": "ab92f04bf6c7fdf1e4e597926ab4713f74e68aaa3b61bc4351c24739def277b8",
+      "bytes": 1164060
+    },
+    {
+      "start": 76000,
+      "count": 2000,
+      "sha256_http": "c894153e4f4bf0161604718378d36f1f4240f21c49aede55afc2312619c5b89e",
+      "bytes": 1245660
+    },
+    {
+      "start": 78000,
+      "count": 2000,
+      "sha256_http": "da89b0e33842f74748d9dda055ccba2ecf0e465eabed6da172a2fd44c36d9805",
+      "bytes": 1374723
+    },
+    {
+      "start": 80000,
+      "count": 2000,
+      "sha256_http": "dde6ad1f0bb7ea1285425cf996b483c06d41d826ced1be0425bc89d74416eb4f",
+      "bytes": 1564500
+    },
+    {
+      "start": 82000,
+      "count": 2000,
+      "sha256_http": "52901fa42534610877a14ba26105cf2e57e6bebc75c4da41be12f99c65371cf3",
+      "bytes": 1825282
+    },
+    {
+      "start": 84000,
+      "count": 2000,
+      "sha256_http": "a6313551c6c9b2ac0e6729994cff21c13249aa9c47e9b21e9be476063bf53eac",
+      "bytes": 2325415
+    },
+    {
+      "start": 86000,
+      "count": 2000,
+      "sha256_http": "b4f184dbe994d748039a81f11937a42d7a088de5b1143f05f3b682c008ecfba9",
+      "bytes": 3255821
+    },
+    {
+      "start": 88000,
+      "count": 2000,
+      "sha256_http": "7cd67796446e8d14e45c08b8eba11af025ca1fed728b3fa786741e8de4081cfa",
+      "bytes": 7358953
+    },
+    {
+      "start": 90000,
+      "count": 954,
+      "sha256_http": "512a26446760619acf968872633a1286f7e25ca242f4c9bdeb3df8e6a39b70e3",
+      "bytes": 70368353
+    }
+  ],
+  "csv_sha256": "0e1077b8409ef89668db8dceeb7e5a0820e1b410157ef018d16b642386f78b1a",
+  "rows": 346,
+  "positive_communes": 317,
+  "limitations": "Original query without requested simplification; historical scope and completeness not homologated; not commercial or population coverage."
+}

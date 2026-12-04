@@ -1,0 +1,12 @@
+{
+  "rows": 2768,
+  "status_counts": {
+    "original_preliminar": 1725,
+    "estimacion_control_no_positivo_o_pendiente": 141,
+    "pendiente": 108,
+    "estimacion_control_positivo": 786,
+    "sin_geometria_comunal": 8
+  },
+  "csv_sha256": "8c1d20e7c4bc58996aa7284a99a88c75aed366c278f8fba118e868fc3965c052",
+  "notes": "Complete structural universe, not complete observations. Original and raster estimates distinct. Positive reference screen uses original geometry on a different coverage layer; not independent validation of missing 4G vectors. Unavailable values are null; no commercial coverage inference."
+}

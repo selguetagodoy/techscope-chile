@@ -1,10 +1,10 @@
 {
   "source": "INE Censo2024_v2/FeatureServer/5 and SUBTEL four original response geometries",
   "method": "Area allocation inside tabulated census polygons, four-operator union clipped to commune. Non-random incomplete set; no national extrapolation.",
-  "communes": 256,
+  "communes": 345,
   "target_communes": 345,
-  "tabulated_population_processed": 16549449,
+  "tabulated_population_processed": 18226208,
   "tabulated_population_universe": 18226208,
-  "csv_sha256": "f0db758f368b928e1ac3b5ade6994426a9cf0956b29ffe9cd35679eeb24dfc61",
+  "csv_sha256": "ae77caaaf274c2599b61fb5ef69fc18e2227f22df02419c1aeb7a615e3d102db",
   "geometry_metadata_sha256": "9d9913ac47342d0f1598f3b767d94598df9647c7402444f9c3924769e5a4132a"
 }
