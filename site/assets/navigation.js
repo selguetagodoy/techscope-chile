@@ -50,7 +50,7 @@ function setupAccessibility(){
  document.querySelectorAll('main table').forEach(t=>{t.querySelectorAll('thead th').forEach(h=>h.scope='col');const wrap=t.closest('.table-scroll');if(wrap&&!wrap.hasAttribute('tabindex')){wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Tabla desplazable')}});
  const header=document.querySelector('.header-row');if(!header)return;
  const theme=document.createElement('button');theme.type='button';theme.className='quiet-button theme-toggle';let stored;try{stored=localStorage.getItem('techscope-theme')}catch{};const mq=matchMedia('(prefers-color-scheme: dark)');let choice=stored==='dark'||stored==='light'?stored:null;
- const apply=()=>{const dark=(choice|| (mq.matches?'dark':'light'))==='dark';document.documentElement.dataset.theme=dark?'dark':'light';theme.textContent=dark?'☀ Claro':'☾ Oscuro';theme.setAttribute('aria-pressed',String(dark));theme.setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro')};
+ const apply=()=>{const dark=(choice||'dark')==='dark';document.documentElement.dataset.theme=dark?'dark':'light';theme.textContent=dark?'☀ Claro':'☾ Oscuro';theme.setAttribute('aria-pressed',String(dark));theme.setAttribute('aria-label',dark?'Activar modo claro':'Activar modo oscuro')};
  theme.onclick=()=>{choice=document.documentElement.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('techscope-theme',choice)}catch{}apply()};mq.addEventListener('change',()=>{if(!choice)apply()});apply();
  const footer=document.querySelector('footer');if(footer)footer.append(theme);else theme.hidden=true;
 }
