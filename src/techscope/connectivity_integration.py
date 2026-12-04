@@ -39,6 +39,10 @@ def build(site, source):
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source/name, target)
     html = read(source/"index.html")
+    # Ensure the Leaflet CSS is accepted; the map must not expand to tile dimensions.
+    html = html.replace("sha256-p4NxAoJBhIINfQ3ynxNVZB9cfE0q4Jm9MZQnMDJ7G3s=", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=")
+    if "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" not in html:
+        raise RuntimeError("Unexpected Leaflet stylesheet integrity")
     html = html.replace('<html lang="es">', '<html lang="es-CL">')
     html = re.sub(r'<title>.*?</title>', '<title>Conectividad e infraestructura digital | TechScope Chile</title>', html, count=1)
     html = re.sub(r'<link[^>]+rel="canonical"[^>]*>', '', html)
