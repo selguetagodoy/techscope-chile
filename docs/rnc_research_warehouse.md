@@ -6,8 +6,8 @@ This branch intentionally leaves the public connectivity UI unchanged. Data prod
 - CRM July 2025: 58,131 source records, 1,526 commune/company groups, 346 CUT after reconciliation by official commune name and region. Original codes use historical administrative boundaries; two explicit aliases verified by both source codes. Raw-code grouping remains an audit input, not the preferred matrix.
 - Fixed-network profiles: seven public Of468 layers, 19 categories; record counts reconcile against source counts. Length attributes are kept without an accredited unit, never interpreted as kilometers. Do not sum possibly overlapping layers.
 - SIET 2025 edition: all 33 columns of 345 commune records (26 indicator columns and seven identifiers/classification), 56 provincial rows, original dictionary positions. Reference years vary; blanks and source "Sin datos" retained.
-- Historical original geometry: WOM 5G December 2022, 346 rows, 313 positive commune intersections; source scope and completeness not homologated with other periods.
-- Coverage long table combines seven complete original layer/period/operator series (plus additional completed historical layers if present at snapshot build); each has 346 commune rows. Missing Antarctic geography remains null. Never infer a temporal change without validating source scope and methods.
+- Historical original geometry: WOM 5G December 2022 (313 positive communes), Movistar 5G December 2022 (333) and December 2023 (337); each includes 346 rows. Together with existing WOM 2023 and current 2025 layers, the warehouse has nine complete original layer/period/operator series. Source scope and completeness not homologated.
+- Coverage long table combines nine complete original layer/period/operator series; each has 346 commune rows. Missing Antarctic geography remains null. Never infer a temporal change without validating source scope and methods.
 - Upstream registry: 155 existing version-pinned data assets. Five fixed-access linework and quality tables are copied as separate evidence, not added to estimated InfraCo lengths.
 
 ## Provenance and QA
@@ -21,7 +21,10 @@ This branch intentionally leaves the public connectivity UI unchanged. Data prod
 - Upstream linework inherits its source methodology and QA; no assumption that its lengths equal the independent GPON correction estimate.
 
 ## Open work
-Original 4G layers for Entel, Movistar, WOM are not recovered; historical Movistar 2022/2023 and Entel 2022/2023 remain pending until full source counts and valid outputs are reconciled. National population coverage remains incomplete. No commercial availability per operator/address inferred from access, station, or network counts.
+Original 4G layers for Entel, Movistar, WOM are not recovered; historical Entel 2022/2023 and other catalogued layers remain pending until full source counts and valid outputs are reconciled. National population coverage remains incomplete. No commercial availability per operator/address inferred from access, station, or network counts.
 
 ## Reproduction
 Scripts in scripts/ plus previous RNC research scripts. Use a separate local working directory with the same declared input file names and public sources; Python requests, openpyxl, shapely, numpy and pyproj. The local scripts assume the RNC-Chile workspace and a clone of TechScope and upstream. This is a research snapshot, not a turnkey production ETL. No change to atlas HTML or frontend.
+
+## Expanded station inventories
+The CRM source field caes_perio confirms July 2025. The technology field tite_cod reports 2G/3G/4G/5G. 58,131 records reconcile to 4,249 commune/company/technology groups. STI April–May 2024 is nominal from layer name; all 50,906 records reconcile to 4,632 groups. The combined long table contains 8,881 groups across two non-homologated inventories. The source code profiles preserve original labels without inventing a codebook. The historical registry lists 125 layer references and explicitly identifies four fully processed historical layers.
