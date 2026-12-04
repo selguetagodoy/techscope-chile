@@ -116,9 +116,9 @@
     {
       "familia": "Población 4G por operador",
       "universo_objetivo": 1380,
-      "completado_validado": 785,
+      "completado_validado": 868,
       "unidad": "combinaciones comuna/operador",
-      "porcentaje": 56.884058,
+      "porcentaje": 62.898551,
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     },
     {
@@ -130,7 +130,7 @@
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "d7e50285cf6def4f0aa62d23db3e5266671937ec4c838b7e29dac9984e915acc",
+  "csv_sha256": "6aee6ed3ff83e8ac69ae144c39f09933a857563f2ae11d3af8d96f06ff24a611",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

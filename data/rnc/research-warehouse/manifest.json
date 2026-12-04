@@ -3,13 +3,30 @@
     {
       "file": "auditoria_completitud_rnc.csv",
       "bytes": 2133,
-      "sha256": "d7e50285cf6def4f0aa62d23db3e5266671937ec4c838b7e29dac9984e915acc",
+      "sha256": "6aee6ed3ff83e8ac69ae144c39f09933a857563f2ae11d3af8d96f06ff24a611",
       "rows": 16
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
       "bytes": 4909,
-      "sha256": "b8676f2565849c88745e083c6db42ee1b42cf428d431173fcaed62cc9e659e1d"
+      "sha256": "a903041e91b9a1a764b56082ad2272e0474d7446aeb8220d7d7ab2e69bd39ee2"
+    },
+    {
+      "file": "auditoria_historica_integridad.metadata.json",
+      "bytes": 571,
+      "sha256": "178c6c92fe46f211784bab38c8d24fdb14fbe1cf912a548fbca30e510926ec7d"
+    },
+    {
+      "file": "auditoria_historica_por_fuente.csv",
+      "bytes": 22447,
+      "sha256": "39dd9b293b237d3e52e5e078d91957686c7cb9aad58205d6115370867cc94a13",
+      "rows": 125
+    },
+    {
+      "file": "auditoria_historica_por_periodo.csv",
+      "bytes": 438,
+      "sha256": "dddf5741793263c9f20db94b351003e7cac009c568136f8cf7f581655361781a",
+      "rows": 7
     },
     {
       "file": "auditoria_recuperacion_pbf.csv",
@@ -428,25 +445,25 @@
     },
     {
       "file": "poblacion_4g_agregados_avance.csv",
-      "bytes": 7554,
-      "sha256": "8199d7577f0d57035f363d656638c074ef722a45bcb8adb7099bf5e891dc2473",
+      "bytes": 7612,
+      "sha256": "40844b47e01bee7a737444f962324a46a475db37bc6754d35c02c064d7a31cd0",
       "rows": 51
     },
     {
       "file": "poblacion_4g_agregados_avance.metadata.json",
       "bytes": 253,
-      "sha256": "605d07eaa5f352dde7c318cd77dda6e2eb1dd07417f2f871046dc6c14ba36580"
+      "sha256": "ddca8591dc343387a6730519a9080359a1bbecb5a0adfa5c90b7543bdb01a6c9"
     },
     {
       "file": "poblacion_4g_operador_comunal.csv",
-      "bytes": 171289,
-      "sha256": "db4b9697b5fd0175427dc34027019b834abe38a53bc2ef35d1c7997448be081e",
-      "rows": 785
+      "bytes": 188915,
+      "sha256": "06eac5f31044d8d38eceab0f07afc8bb75bf3daecbbd8888e95486c880b245d3",
+      "rows": 868
     },
     {
       "file": "poblacion_4g_operador_comunal.metadata.json",
       "bytes": 400,
-      "sha256": "a720752860fbdca087c84c4c0d4e8c855d9270d5ed2b53dd8b7050827c4be38d"
+      "sha256": "d31463261c890c5356cc1fc3f60bb5ef67ae7946f5213ef87104e2281fa7262f"
     },
     {
       "file": "poblacion_5g_operador_agregados.csv",
