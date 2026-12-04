@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:01:33Z",
+  "generated_at": "2026-12-04T03:25:50Z",
   "coverage": "según estado por fuente",
   "indicators": [
     {
@@ -859,7 +859,7 @@
           "value": 4935966
         }
       ],
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "subtel-fiber",
@@ -1678,7 +1678,7 @@
           "value": 4363160
         }
       ],
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "subtel-residential-fiber",
@@ -2497,7 +2497,7 @@
           "value": 4137907
         }
       ],
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "subtel-mobile-internet",
@@ -3320,7 +3320,7 @@
           "value": 22913065
         }
       ],
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "subtel-5g-connections",
@@ -3567,7 +3567,7 @@
           "value": 11323267
         }
       ],
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "subtel-traffic-fixed",
@@ -3954,7 +3954,7 @@
           "value": 3.8561
         }
       ],
-      "captured_at": "2026-12-03T22:57:59-03:00",
+      "captured_at": "2026-12-04T00:22:50-03:00",
       "source_unit": "TB",
       "unit_conversion": "TB decimal → EB"
     },
@@ -4419,7 +4419,7 @@
           "value": 681.4457
         }
       ],
-      "captured_at": "2026-12-03T22:57:59-03:00",
+      "captured_at": "2026-12-04T00:22:50-03:00",
       "source_unit": "TB",
       "unit_conversion": "TB decimal → PB"
     },
@@ -4635,7 +4635,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "BX.GSR.CCIS.ZS",
@@ -4849,7 +4849,7 @@
       ],
       "period_start": "1975",
       "period_end": "2025",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "TX.VAL.ICTG.ZS.UN",
@@ -4963,7 +4963,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "IT.NET.USER.ZS",
@@ -5113,7 +5113,7 @@
       ],
       "period_start": "1990",
       "period_end": "2024",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "IT.NET.BBND.P2",
@@ -5227,7 +5227,7 @@
       ],
       "period_start": "2000",
       "period_end": "2024",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "IT.CEL.SETS.P2",
@@ -5453,7 +5453,7 @@
       ],
       "period_start": "1960",
       "period_end": "2024",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "bcch-online-share",
@@ -5501,7 +5501,7 @@
         }
       ],
       "note": "Estadística experimental, sujeta a revisiones; ventas nominales.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-2da9b023-cantidad",
@@ -5913,7 +5913,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-f0f9ec2f-cantidad",
@@ -6321,7 +6321,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-8b8fce4f-cantidad",
@@ -6633,7 +6633,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-3a4cd5af-cantidad",
@@ -6945,7 +6945,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-4acda61a-cantidad",
@@ -7201,7 +7201,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-6c084e76-cantidad_exitosa",
@@ -7609,7 +7609,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-6c084e76-cantidad_fallida",
@@ -8017,7 +8017,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-6c084e76-total",
@@ -8425,7 +8425,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-53d31e52-cantidad_iniciado",
@@ -8793,7 +8793,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "sgd-53d31e52-cantidad_finalizado",
@@ -9161,7 +9161,7 @@
         }
       ],
       "note": "Último período informado por el conjunto: 2026-01.",
-      "captured_at": "2026-12-03T23:58:22-03:00"
+      "captured_at": "2026-12-04T00:22:50-03:00"
     },
     {
       "id": "nic-cl-domains-stock",
