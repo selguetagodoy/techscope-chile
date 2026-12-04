@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "deep_link": true,
+      "compressed_geometry": true,
+      "selection_reload": true,
+      "reset": true,
+      "csv": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "deep_link": true,
+      "compressed_geometry": true,
+      "selection_reload": true,
+      "reset": true,
+      "csv": true,
+      "errors": []
+    }
+  ],
+  "connectivity_smoke_widths": [
+    390,
+    1440
+  ],
+  "unit_tests_passed": 103,
+  "connectivity_resources": 267,
+  "geometry_original_bytes": 8692983,
+  "geometry_gzip_bytes": 2375402,
+  "note": "Tests use the integrated local build. Public deployment needs separate verification."
+}
