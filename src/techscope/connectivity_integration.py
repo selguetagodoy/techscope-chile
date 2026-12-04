@@ -280,14 +280,18 @@ def build(site, source):
     if count != 1:
         raise RuntimeError("Missing dashboard insight section")
     intelligence, intelligence_meta = territorial_intelligence(source, dest)
-    html = html.replace("</main>", intelligence+open_data_html()+"</main>", 1)
+    from .rnc_instruments import integrate
+    instruments, instrument_files = integrate(dest)
+    html = html.replace("</main>", intelligence+instruments+open_data_html()+"</main>", 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
     html = premium_editorial(html, period, values, latest_quality)
+    html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#instrumentos-rnc">Instrumentos SUBTEL / SIET</a>', 1)
     revision = subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
     manifest = {"source_repository":"https://github.com/selguetagodoy/Chile-Digital-Inclusion","source_commit":revision,"subtel_period":period,"ookla_period":latest_quality["period"],"statistical_communes":346,"cartographic_communes":345,"files":[{"path":name,"bytes":(dest/name).stat().st_size,"sha256":hashlib.sha256((dest/name).read_bytes()).hexdigest()} for name in FILES if name.startswith(("data/","geo/"))]}
     derived = dest/"data/territorial-insights.csv"
     manifest["territorial_intelligence"] = intelligence_meta
+    manifest["files"].extend(instrument_files)
     manifest["files"].append({"path":"data/territorial-insights.csv","bytes":derived.stat().st_size,"sha256":hashlib.sha256(derived.read_bytes()).hexdigest()})
     manifest["geometry_transport"] = {"path":"geo/chile_communes.geojson.gz","bytes":len(packed_geo),"sha256":hashlib.sha256(packed_geo).hexdigest(),"original_bytes":len(raw_geo),"lossless":True}
     write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")

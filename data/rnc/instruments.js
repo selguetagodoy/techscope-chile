@@ -1,0 +1,19 @@
+(()=>{"use strict";
+const $=id=>document.getElementById(id);let data=null,filtered=[],page=0,cols=[];
+const kind=$("rnc-kind"),commune=$("rnc-commune"),op=$("rnc-operator"),tech=$("rnc-tech"),size=50;
+const fmt=new Intl.NumberFormat("es-CL",{maximumFractionDigits:2});
+function options(el,values,label){const old=el.value;el.replaceChildren(new Option(label,""),...values.map(v=>new Option(v[1],v[0])));if([...el.options].some(x=>x.value===old))el.value=old;}
+function base(){return kind.value==="siet"?data.siet:data.accesos.filter(r=>r.fuente===kind.value)}
+function refreshOptions(){const a=base(),siet=kind.value==="siet";op.disabled=tech.disabled=siet;for(const [el,key] of [[op,"operador_original"],[tech,"tecnologia_original"]]){options(el,[...new Set(a.map(r=>r[key]).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es")).map(v=>[v,v]),"Todas");if(siet)el.value=""}}
+function cell(tr,tag,v){const x=document.createElement(tag);x.textContent=v; x.style.padding="7px";x.style.borderBottom="1px solid #d7dcd9";tr.append(x);}
+function render(){const siet=kind.value==="siet";cols=siet?[["codigo_comuna","CUT"],["comuna","Comuna"],["clasificacion_pndr_2024","PNDR"],["SOC_22","3G (%)"],["SOC_23","4G (%)"],["SOC_24","5G (%)"],["SOC_25","Fijas / 100 viviendas"]]:[["codigo_comuna","CUT"],["comuna","Comuna"],["operador_original","Empresa"],["tecnologia_original","Tecnología"],["total_accesos","Accesos"],["filas_fuente","Filas fuente"]];
+filtered=base().filter(r=>(!commune.value||r.codigo_comuna===commune.value)&&(!op.value||r.operador_original===op.value)&&(!tech.value||r.tecnologia_original===tech.value));
+page=Math.min(page,Math.max(0,Math.ceil(filtered.length/size)-1));const table=$("rnc-table");table.replaceChildren();const head=table.createTHead().insertRow();cols.forEach(c=>cell(head,"th",c[1]));const body=table.createTBody();for(const r of filtered.slice(page*size,(page+1)*size)){const tr=body.insertRow();cols.forEach(([k])=>cell(tr,"td",r[k]===null||r[k]===undefined?"Sin datos":typeof r[k]==="number"?fmt.format(r[k]):r[k]));}
+$("rnc-status").textContent=fmt.format(filtered.length)+" filas · página "+(page+1)+" de "+Math.max(1,Math.ceil(filtered.length/size))+(filtered.length?"":" · Sin registros para esta selección; no equivale a ausencia de cobertura.");
+$("rnc-prev").disabled=page===0;$("rnc-next").disabled=(page+1)*size>=filtered.length;$("rnc-export").disabled=!filtered.length;
+}
+$("rnc-load").addEventListener("click",async()=>{const button=$("rnc-load");button.disabled=true;button.textContent="Cargando…";try{const response=await fetch("data/rnc/instrumentos.json");if(!response.ok)throw Error(response.status);data=await response.json();options(commune,data.universo.map(x=>[x.codigo_comuna,x.comuna+" ("+x.codigo_comuna+")"]).sort((a,b)=>a[1].localeCompare(b[1],"es")),"Todas");refreshOptions();render();$("rnc-tool").hidden=false;button.hidden=true;}catch(e){button.disabled=false;button.textContent="No se pudo cargar. Reintentar";}});
+kind.addEventListener("change",()=>{page=0;refreshOptions();render()});[commune,op,tech].forEach(el=>el.addEventListener("change",()=>{page=0;render()}));
+$("rnc-prev").onclick=()=>{page--;render()};$("rnc-next").onclick=()=>{page++;render()};
+$("rnc-export").onclick=()=>{const keys=Object.keys(filtered[0]);const quote=v=>'"'+String(v??"").replaceAll('"','""')+'"';const csv=[keys.map(quote).join(","),...filtered.map(r=>keys.map(k=>quote(r[k])).join(","))].join("\r\n");const url=URL.createObjectURL(new Blob(["\ufeff",csv],{type:"text/csv;charset=utf-8"}));const a=document.createElement("a");a.href=url;a.download="techscope_"+kind.value+".csv";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+})();

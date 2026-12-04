@@ -1,0 +1,70 @@
+{
+  "fecha_extraccion": "2026-12-03",
+  "estado": "Instrumentos de investigación; no equivalen a disponibilidad comercial ni usuarios únicos",
+  "licencia": "Licencia específica no acreditada en metadatos consultados; verificar términos originales antes de reutilizar. No se concede una licencia sobre datos de terceros.",
+  "fuentes": {
+    "Manzanas": "https://licancabur.subtel.gob.cl/server/rest/services/Of214_Accesos_Manzanas/MapServer/0",
+    "Entidades": "https://licancabur.subtel.gob.cl/server/rest/services/Of214_Accesos_Entidades/MapServer/0",
+    "SIET": "https://www.siet-chile.cl/descargables/",
+    "SIET_archivo": "https://www.siet-chile.cl/wp-content/uploads/2026/02/Resultados_SIET-Chile_04Dic2025-1.xlsx",
+    "DPA": "https://licancabur.subtel.gob.cl/server/rest/services/DPA_2019/FeatureServer/0"
+  },
+  "accesos": {
+    "manzanas": {
+      "filas_originales": 474398,
+      "sin_CUT": 17459,
+      "grupos_validos": 2643
+    },
+    "entidades": {
+      "filas_originales": 35613,
+      "sin_CUT": 18597,
+      "grupos_validos": 1558
+    },
+    "comunas_union": 345,
+    "periodo": "No acreditado",
+    "limitacion": "No sumar fuentes entre sí; sin CUT excluidos de la matriz. Categorías de empresa y tecnología originales."
+  },
+  "siet": {
+    "periodo": 2024,
+    "comunas": 345,
+    "variables": {
+      "SOC_22": "Viviendas particulares con cobertura 3G (%)",
+      "SOC_23": "Viviendas particulares con cobertura 4G (%)",
+      "SOC_24": "Viviendas particulares con cobertura 5G (%)",
+      "SOC_25": "Conexiones residenciales fijas por 100 viviendas particulares (tasa, no porcentaje de hogares únicos)"
+    },
+    "faltantes_por_variable": {
+      "SOC_22": 0,
+      "SOC_23": 0,
+      "SOC_24": 0,
+      "SOC_25": 0
+    }
+  },
+  "archivos": [
+    {
+      "path": "accesos_entidades.csv",
+      "sha256": "f0266cf1057baf49d8f4a16c8d034d1bef1ed1583195171c4033ddd987cc248b",
+      "bytes": 145962
+    },
+    {
+      "path": "accesos_manzanas.csv",
+      "sha256": "099377a6feef5345b71eeab38bd76ca7098a74d63b771cec8a0ff7a8d6553ca6",
+      "bytes": 253975
+    },
+    {
+      "path": "instrumentos.json",
+      "sha256": "d1442fbe8924e5be57187f4cbef98c0c1428903ce889faceb8f36515f3f5d970",
+      "bytes": 1162270
+    },
+    {
+      "path": "siet_cobertura_viviendas_2024.csv",
+      "sha256": "501c841aaa530b53de9b69471613d4d81e8b8e3fe1865c7a3d9b66f53573ae9d",
+      "bytes": 23404
+    },
+    {
+      "path": "universo_comunal.csv",
+      "sha256": "3dc5cf0449120043a1a17ffeca2951e19ec4aa52aef0c47ba462c1c1f28ce0ec",
+      "bytes": 21762
+    }
+  ]
+}
