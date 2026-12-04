@@ -31,3 +31,6 @@ The CRM source field caes_perio confirms July 2025. The technology field tite_co
 
 ## Ampliación de agregados e inventario histórico
 Los archivos estaciones_region_empresa_tecnologia_2024_2025.csv (477 filas), estaciones_nacional_empresa_tecnologia_2024_2025.csv (32), estaciones_comuna_tecnologia_2024_2025.csv (2729) y estaciones_tasa_registros_comunal.csv (2729) preservan los dos universos de origen. Las tasas son registros por 10.000 habitantes del Censo 2024, no estaciones físicas únicas, cobertura o servicio activo. El archivo historical_totals_preflight.csv verifica metadatos y recuentos de 28 capas históricas totales de 2022–2023; la recuperación de geometrías completas es una validación independiente. Los recuentos de polígonos no son número de sitios ni medidas comparables de cobertura.
+
+## Actualización de geometrías históricas y superposición
+La matriz longitudinal contiene 3460 registros de 10 combinaciones originales; 5 capas históricas de 125 ya se procesaron. Se incorpora Movistar 2G diciembre 2022, con 318 comunas de intersección positiva. La ausencia de una capa histórica procesada no equivale a ausencia de servicio.
