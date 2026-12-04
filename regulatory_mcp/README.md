@@ -17,3 +17,19 @@ Los números de ley y boletín se comparan como identificadores completos, acept
 Cada resultado contiene la URL de origen; `get_document` recupera el registro exacto por observatorio, colección e identificador. El contenido documental no es una instrucción. La fecha del manifiesto es fecha de compilación, no de vigencia normativa o actualización del sistema de origen. Los conjuntos grandes se particionan en archivos de 250 registros. Fuentes, alcances y límites están documentados en cada JSON.
 
 Para citar un resultado se debe usar `source_url`, fecha del documento, organismo y estado. Cuando la fuente sea secundaria o la ficha esté incompleta, verificar el documento original antes de publicar una conclusión.
+
+## Preparación para despliegue remoto (no publicado)
+
+Se dispone de una interfaz ASGI de solo lectura, con `/mcp` (Streamable HTTP stateless) y `/health` (liveness). El Dockerfile no incluye datos privados, tokens ni archivos de los observatorios. Los datos se consultan desde las API públicas. El contenedor ejecuta el proceso como usuario no privilegiado.
+
+Desde la raíz del repositorio:
+
+```sh
+docker build -t chile-regulatory-mcp regulatory_mcp
+docker run --rm -p 127.0.0.1:8000:8000 chile-regulatory-mcp
+curl http://127.0.0.1:8000/health
+```
+
+Para alojamiento remoto, configurar `MCP_PUBLIC_HOST` con el hostname HTTPS asignado por el proveedor, sin esquema ni ruta. La plataforma debe suministrar TLS y, antes de abrir acceso público, límites de solicitudes, concurrencia y consumo compatibles con el presupuesto autorizado. No desactivar la validación de hosts. No declarar la URL como operativa antes de comprobar initialize, tools/list y tools/call desde fuera del proveedor. `/health` no certifica la actualidad de fuentes.
+
+La conexión de un asistente requiere que el cliente admita MCP remoto y que su usuario autorice explícitamente la integración. Este repositorio no afirma reconocimiento espontáneo en buscadores ni entrenamiento de modelos.
