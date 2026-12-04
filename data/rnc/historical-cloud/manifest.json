@@ -1,0 +1,180 @@
+{
+  "layers": [
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_2016___2017/MapServer/7",
+      "file": "Coberturas_2016___2017__7.csv",
+      "rows": 346,
+      "sha256": "e90b73cb7c2de76ea5f4263e36434820228a9b6060fdab48b67221fc7b1b82ee"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_2016___2017/MapServer/8",
+      "file": "Coberturas_2016___2017__8.csv",
+      "rows": 346,
+      "sha256": "ac964b6bdc22b0b22727d5e83ac89cceb5fd4dbd5736f33b753cc48ccac672bf"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_2016___2017/MapServer/9",
+      "file": "Coberturas_2016___2017__9.csv",
+      "rows": 346,
+      "sha256": "28874dfb22913c74e712722e1a853c2e48deb15f842ffe35db20f72dc8c9f148"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/1",
+      "file": "Coberturas_dic_2023__1.csv",
+      "rows": 346,
+      "sha256": "99195687690fc5ad2b18fcc69b51be69fc4f05208607425c872c0c6ae74ef656"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/2",
+      "file": "Coberturas_dic_2023__2.csv",
+      "rows": 346,
+      "sha256": "4738628d02bc1b74c7c3d117fbe8f5f9076e58b82836b4f96d26e56c76e121c6"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/24",
+      "file": "Coberturas_dic_2023__24.csv",
+      "rows": 346,
+      "sha256": "58e0eeb10278fc2f4816209b86611810c85455b831e0351745d14f37ee8d179b"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/27",
+      "file": "Coberturas_dic_2023__27.csv",
+      "rows": 346,
+      "sha256": "1864bb3363027ea58d50d0c07cab768ea9e9d9b739ab341b868269ebeb81cbad"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/29",
+      "file": "Coberturas_dic_2023__29.csv",
+      "rows": 346,
+      "sha256": "0fa4be851c530c1d21cdaa2673fe774215b109cd525154f807bb479336bdea42"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/4",
+      "file": "Coberturas_dic_2023__4.csv",
+      "rows": 346,
+      "sha256": "ba132cef842852d56302219aec2a39cd26e88d39823b73451e17a93edc1d15db"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/43",
+      "file": "Coberturas_dic_2023__43.csv",
+      "rows": 346,
+      "sha256": "72b31c2208044a84aa6bc78f2caa6810e9960c1844b0344fd1de6626d71cc27e"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/5",
+      "file": "Coberturas_dic_2023__5.csv",
+      "rows": 346,
+      "sha256": "93e53249b0e93716847b31c18369f34218e265c8dde535aded7b91c9152bde22"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2018/MapServer/10",
+      "file": "Coberturas_diciembre_2018__10.csv",
+      "rows": 346,
+      "sha256": "487ba26ed23cb14363025f0392600110400771bc0bc7565b0fb078eff7f82319"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2018/MapServer/7",
+      "file": "Coberturas_diciembre_2018__7.csv",
+      "rows": 346,
+      "sha256": "ff533b7c16b470bc6e8223bf6deb5dac8653800847b12ce97b01cfa96f4a1e95"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2018/MapServer/8",
+      "file": "Coberturas_diciembre_2018__8.csv",
+      "rows": 346,
+      "sha256": "c8c9d7148727d5c99172ae16d38cc4c62a222d372d3db280a3f8b0e897ab5b02"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2018/MapServer/9",
+      "file": "Coberturas_diciembre_2018__9.csv",
+      "rows": 346,
+      "sha256": "b16dc9b2384e490a8f1192dd2ceb5ec682b0afb27d15861971e376d75396e91b"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/1",
+      "file": "Coberturas_diciembre_2019__1.csv",
+      "rows": 346,
+      "sha256": "cad25f9991ee27143c385ef3516927b918973568a01872a35d5e56777c17f530"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/10",
+      "file": "Coberturas_diciembre_2019__10.csv",
+      "rows": 346,
+      "sha256": "5890f99bf67dd55d6c151e68e1292931c8de556a17bd79129fb6b4e432bd8541"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/2",
+      "file": "Coberturas_diciembre_2019__2.csv",
+      "rows": 346,
+      "sha256": "94ff42907e4b3ed1eb93a88fae874417793358779854f26d46590f9cd63a3aee"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/3",
+      "file": "Coberturas_diciembre_2019__3.csv",
+      "rows": 346,
+      "sha256": "e0cce623c349a4705fd48e92379b6ccd188a23cc8d0143dd312512e641a6fdd1"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/6",
+      "file": "Coberturas_diciembre_2019__6.csv",
+      "rows": 346,
+      "sha256": "a6d75db210c29ca3710be4e5b7bb62875aecd2c81a3c005445d2a62c7a37e505"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/8",
+      "file": "Coberturas_diciembre_2019__8.csv",
+      "rows": 346,
+      "sha256": "88147bcc700c5491da36b930ac4ac5510271c3961c19ef3f30112102b755d6c9"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2019/MapServer/9",
+      "file": "Coberturas_diciembre_2019__9.csv",
+      "rows": 346,
+      "sha256": "958736f4ddb888b1f26202825ebaff76fb3792ffc9b5df4c8fa75729e9faf2f9"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2021/MapServer/7",
+      "file": "Coberturas_diciembre_2021__7.csv",
+      "rows": 346,
+      "sha256": "274222b245af3feb473f29f969be952f89d32af05880d7084ebd3c1f1f1b42fe"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2021/MapServer/9",
+      "file": "Coberturas_diciembre_2021__9.csv",
+      "rows": 346,
+      "sha256": "5c5497a2220938739c0eb084c185e4da12a40fec6d6efc410c306377ee4e3683"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/1",
+      "file": "Coberturas_diciembre_2022__1.csv",
+      "rows": 346,
+      "sha256": "4221be64b6fb09d8bfbc4970f38155e0c88dc87870e9703e25528ba5bcab4921"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/2",
+      "file": "Coberturas_diciembre_2022__2.csv",
+      "rows": 346,
+      "sha256": "0d56663baeb63a3f0fa9e4430f364af67655a5f000fb2e1c7a850c81fefeed4c"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/3",
+      "file": "Coberturas_diciembre_2022__3.csv",
+      "rows": 346,
+      "sha256": "9f524796fb37ab8b86ce6b8186d7ec237c86517af087905c78115b70a8a1483b"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/36",
+      "file": "Coberturas_diciembre_2022__36.csv",
+      "rows": 346,
+      "sha256": "b21bb9dce10f71e06df550940540daa558d22a88566a1af607c9ca9bde7079ea"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/4",
+      "file": "Coberturas_diciembre_2022__4.csv",
+      "rows": 346,
+      "sha256": "4fca4a8fe31babef2a501c180df02371744be212c204d7b7f9e74f4b5f6e57c3"
+    }
+  ],
+  "count": 29,
+  "notes": "Original public query without requested simplification. No commercial coverage inference. Failed layers remain separate."
+}
