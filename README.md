@@ -124,3 +124,14 @@ En GitHub Actions, ejecutar «TechScope · captura y reportes» manualmente con 
 ## Verificación de integridad y actualización manual
 
 La captura y el despliegue verifican los destinos locales de todas las páginas HTML antes de publicar. Ejecutar localmente con PYTHONPATH=src python -m techscope.link_audit --site site. La comprobación excluye enlaces externos y fragmentos dinámicos: no sustituye el monitoreo de fuentes. El botón público Actualizar comprueba si existe un nuevo corte; la captura forzada está reservada a administradores mediante [GitHub Actions](https://github.com/selguetagodoy/techscope-chile/actions/workflows/automation.yml). No se requiere exponer un token de GitHub en el navegador.
+
+
+## Actualización complementaria Q3 2026 · 3 de diciembre de 2026
+
+Ookla julio–septiembre de 2026: descarga fija 422,733 Mbps (637.455 tests), móvil 90,920 Mbps (137.207 tests); variación Q2–Q3 +0,396% y −4,625%. Promedios de tiles ponderados por tests, no medianas del índice global ni cobertura de hogares.
+
+- [Nueve bases Q3: agregados, rankings, comparaciones y serie longitudinal](https://github.com/selguetagodoy/Ookla/tree/main/data/q3-2026)
+- [Tiles canónicos y datos territoriales](https://github.com/selguetagodoy/Chile-Digital-Inclusion/tree/main/data/ookla)
+- [Series SUBTEL septiembre 2026](https://github.com/selguetagodoy/Chile-Digital-Inclusion/tree/main/data/subtel_sector_series)
+
+Fuente: [Speedtest® by Ookla® Global Fixed and Mobile Network Performance Maps](https://github.com/teamookla/ookla-open-data), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); análisis de Sebastián Elgueta Godoy. Datos complementarios; no modifican el universo ni el snapshot citable del estudio original.
