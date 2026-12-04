@@ -132,12 +132,17 @@ def spearman(points):
     except statistics.StatisticsError:
         return None
 
-def scatter_svg(points, ylabel, yunit, y_max):
-    w, h, left, top, right, bottom = 640, 300, 64, 20, 18, 50
+def scatter_svg(points, ylabel, yunit, y_max, high_is_concern=False):
+    w, h, left, top, right, bottom = 640, 340, 64, 34, 20, 56
     pw, ph = w-left-right, h-top-bottom
     sx = lambda x: left + pw*x/100
     sy = lambda y: top + ph*(1-y/y_max)
     xm, ym = statistics.median(p[1] for p in points), statistics.median(p[2] for p in points)
+    critical = lambda x,y: x>xm and (y>ym if high_is_concern else y<ym)
+    count = sum(critical(x,y) for _,x,y in points)
+    qy = top if high_is_concern else sy(ym)
+    qh = sy(ym)-top if high_is_concern else top+ph-sy(ym)
+    shade = f'<rect x="{sx(xm):.2f}" y="{qy:.2f}" width="{left+pw-sx(xm):.2f}" height="{qh:.2f}" fill="#f4e7df"/>'
     grid = []
     for i in range(6):
         x, y = i*20, i*y_max/5
@@ -146,10 +151,11 @@ def scatter_svg(points, ylabel, yunit, y_max):
     dots = []
     for row,x,y in points:
         name = row["comuna_nombre"]
-        dots.append(f'<circle cx="{sx(x):.2f}" cy="{sy(y):.2f}" r="3.2" fill="#187c83" fill-opacity=".55"><title>{escape(name)}: {fmt(x,1)} % rural; {fmt(y,1)} {escape(yunit)}</title></circle>')
+        color = "#a8432b" if critical(x,y) else "#087e78"
+        dots.append(f'<circle cx="{sx(x):.2f}" cy="{sy(y):.2f}" r="3.2" fill="{color}" fill-opacity=".62"><title>{escape(name)}: {fmt(x,1)} % rural; {fmt(y,1)} {escape(yunit)}</title></circle>')
     median_lines = f'<path d="M {sx(xm):.2f} {top} V {top+ph} M {left} {sy(ym):.2f} H {left+pw}" stroke="#53677c" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>'
     label = f'{ylabel} frente a ruralidad de hogares, {len(points)} comunas. Medianas: {fmt(xm,1)} por ciento rural y {fmt(ym,1)} {yunit}.'
-    return f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label,quote=True)}" style="display:block;width:100%;height:auto;font-size:12px;fill:#43566b">{"".join(grid)}{median_lines}{"".join(dots)}<text x="{left+pw/2}" y="{h-8}" text-anchor="middle">Hogares rurales (%)</text><text x="12" y="{top+ph/2}" text-anchor="middle" transform="rotate(-90 12 {top+ph/2})">{escape(ylabel)} ({escape(yunit)})</text></svg>'
+    return f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label,quote=True)}" style="display:block;width:100%;height:auto;font-size:12px;fill:#43566b">{shade}{"".join(grid)}{median_lines}{"".join(dots)}<text x="{left}" y="16" font-weight="600" fill="#a8432b">Cuadrante destacado: {count} comunas</text><text x="{left+pw/2}" y="{h-8}" text-anchor="middle">Hogares rurales (%)</text><text x="12" y="{top+ph/2}" text-anchor="middle" transform="rotate(-90 12 {top+ph/2})">{escape(ylabel)} ({escape(yunit)})</text></svg>'
 
 def territorial_intelligence(source, dest):
     rows = csv_rows(source/FILES[4])
@@ -174,14 +180,20 @@ def territorial_intelligence(source, dest):
         return pts
     access=points_for("hogares_sin_internet_pct")
     speed=points_for(f"ookla_mobile_download_mbps_{latest}",True)
-    def card(points,title,unit,note,maximum):
+    def card(points,title,unit,note,maximum,high_is_concern=False):
         if not points:
             return f'<article class="panel"><h3>{escape(title)}</h3><p>Sin datos comparables.</p></article>'
         rho=spearman(points)
         stat="N/D" if rho is None else fmt(rho,2)
         xm,ym=statistics.median(p[1] for p in points),statistics.median(p[2] for p in points)
-        return f'<article class="panel trend-panel"><div class="panel-header"><h3>{escape(title)}</h3><p>{len(points)} comunas · Spearman ρ = {stat}</p></div><div class="trend-chart">{scatter_svg(points,title,unit,maximum)}</div><p class="trend-note">Medianas: ruralidad {fmt(xm,1)} %; {fmt(ym,1)} {escape(unit)}. {escape(note)}</p></article>'
-    charts=card(access,"Hogares sin Internet","%","Censo/Atlas 2024. Asociación ecológica descriptiva, no causal; cada comuna pesa igual.",max(10,math.ceil(max((p[2] for p in access),default=0)/10)*10))
+        critical=[(row,x,y) for row,x,y in points if x>xm and (y>ym if high_is_concern else y<ym)]
+        extreme=max(points,key=lambda p:p[2]) if high_is_concern else min(points,key=lambda p:p[2])
+        rural=max(points,key=lambda p:p[1])
+        direction="una proporción de hogares sin Internet superior" if high_is_concern else "una velocidad observada inferior"
+        summary=f'Ruralidad superior a la mediana y {direction} a la mediana de su universo.'
+        examples=f'<dl class="scatter-examples"><div><dt>Extremo del indicador</dt><dd>{escape(extreme[0]["comuna_nombre"])} · {fmt(extreme[2],1)} {escape(unit)}</dd></div><div><dt>Mayor ruralidad</dt><dd>{escape(rural[0]["comuna_nombre"])} · {fmt(rural[1],1)} %</dd></div></dl>'
+        return f'<article class="panel trend-panel scatter-panel"><div class="panel-header"><h3>{escape(title)}</h3><p>{len(points)} comunas · Spearman ρ = {stat}</p></div><div class="scatter-callout"><strong>{len(critical)} comunas</strong><p>{escape(summary)}</p></div><div class="trend-chart">{scatter_svg(points,title,unit,maximum,high_is_concern)}</div>{examples}<p class="trend-note">Medianas: ruralidad {fmt(xm,1)} %; {fmt(ym,1)} {escape(unit)}. {escape(note)} Los empates con la mediana no se incluyen en el cuadrante destacado.</p></article>'
+    charts=card(access,"Hogares sin Internet","%","Censo/Atlas 2024. Asociación ecológica descriptiva, no causal; cada comuna pesa igual.",max(10,math.ceil(max((p[2] for p in access),default=0)/10)*10),True)
     charts+=card(speed,"Descarga móvil observada","Mbps",f"Ookla {latest.upper()}; mínimo 100 tests por comuna. No representa toda la población.",max(25,math.ceil(max((p[2] for p in speed),default=0)/25)*25))
     changes=[]
     if previous:
@@ -357,6 +369,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .compare-history{margin-top:26px;padding-top:20px;border-top:1px solid #b4c6c3}.compare-history svg{display:block;width:100%;max-width:850px;height:auto;margin:12px auto 0;font-family:var(--sans);font-size:11px;overflow:visible}.history-legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin:12px 0}.history-legend span{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600}.history-legend i{display:inline-block;width:22px}.compare-history .chart-data table{min-width:400px}.compare-history .chart-data-scroll{overflow:auto}.compare-history>p{max-width:820px}
 @media(max-width:720px){.compare-history{margin-top:18px;padding-top:15px}.history-legend{gap:8px 12px}.history-legend span{font-size:11px}.compare-history svg{font-size:11px}.compare-history .chart-data table{min-width:370px}}
 .chart-export-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 3px 0}.chart-export-actions button{border:1px solid #b6c5c5;background:#fffefa;color:#164e63;font:600 12px var(--sans);padding:8px 12px;min-height:38px;border-radius:2px;cursor:pointer}.chart-export-actions button:hover{background:#e4efed}.chart-export-actions span{font-size:12px;color:#a8432b}@media(max-width:720px){.chart-export-actions button{min-height:44px;flex:1}.chart-export-actions span:empty{display:none}}
+.scatter-callout{margin:0 20px 10px;padding:12px 15px;border-left:3px solid #a8432b;background:#f4e7df}.scatter-callout strong{font-size:27px;line-height:1.1;font-weight:650;letter-spacing:-.035em;color:#803824}.scatter-callout p{font-size:12px;line-height:1.5;margin:6px 0 0;color:#473c35}.scatter-examples{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 20px 12px;border-top:1px solid var(--line);padding-top:12px}.scatter-examples dt{font:500 10px var(--mono);text-transform:uppercase;color:#536273}.scatter-examples dd{font-size:12px;font-weight:600;margin:4px 0 0;color:#164e63}.history-metric{font-weight:600;color:#164e63}.history-csv{border:1px solid #b6c5c5;background:#fffefa;color:#164e63;min-height:44px;padding:8px 12px;font-weight:600;margin-top:10px;border-radius:2px;cursor:pointer}.history-csv:hover{background:#e4efed}
+@media(max-width:720px){.scatter-callout{margin:0 12px 10px}.scatter-examples{margin:0 12px 12px}.scatter-callout strong{font-size:24px}.scatter-examples dt{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 ''')
     # Hash the final branded stylesheet, including the TechScope-specific CSS.
