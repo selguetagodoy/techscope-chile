@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 65,
+  "count": 67,
   "items": [
+    {
+      "slug": "2960ab6ccad567f45557a516",
+      "title": "Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca",
+      "official_title": "Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 3 dic 2026, 21:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca Para utilizarla se necesita un Apple Watch compatible con watchOS 26 o posterior y tener instalada la versión más reciente de Claude en el iPhone vin",
+      "url": "https://pisapapeles.net/claude-llega-al-apple-watch-permite-usar-inteligencia-artificial-desde-la-muneca-sin-tener-el-iphone-cerca/"
+    },
     {
       "slug": "e596c10a68689216ed6b68cc",
       "title": "Apple acusa a OpenAI de robar 481 secretos comerciales",
@@ -34,6 +45,17 @@
       "organization": "Revista Electricidad",
       "summary": "El programa contempla 140 horas de capacitación online impartidas por la Universidad del Desarrollo. La entrada Corfo abre 388 becas para responder a la demanda de especialistas en Inteligencia Artificial se publicó prim",
       "url": "https://www.revistaei.cl/corfo-abre-388-becas-para-responder-a-la-demanda-de-especialistas-en-inteligencia-artificial/"
+    },
+    {
+      "slug": "1f42214c2d7f6194e9166fc8",
+      "title": "\"Chile aprende IA\" capacitará gratis a 200.000 personas en inteligencia artificial: ¿Cómo acceder?",
+      "official_title": "\"Chile aprende IA\" capacitará gratis a 200.000 personas en inteligencia artificial: ¿Cómo acceder?",
+      "type": "noticia",
+      "date": "2026-12-03",
+      "date_label": "Publicado: 3 dic 2026, 09:00 h de Chile",
+      "organization": "BioBioChile",
+      "summary": "",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/03/chile-aprende-ia-capacitara-gratis-a-200-000-personas-en-inteligencia-artificial-como-acceder.shtml"
     },
     {
       "slug": "7d96e23d25ddd6528f8f2232",

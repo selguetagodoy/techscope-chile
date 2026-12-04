@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279467",
+      "title": "Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca",
+      "summary": "Lee la nota original en el siguiente link: Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca Para utilizarla se necesita un Apple Watch compatible con watchOS 26 o posterior y tener instalada la versión más reciente de Claude en el iPhone vin",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-04T00:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://pisapapeles.net/claude-llega-al-apple-watch-permite-usar-inteligencia-artificial-desde-la-muneca-sin-tener-el-iphone-cerca/",
+      "detail_url": "registro/2960ab6ccad567f45557a516/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261202/pags/20261202163344.html",
+      "title": "Millicom prepara la apertura de su primer data center en Chile para clientes de Movistar Empresas",
+      "summary": "En su primer evento con clientes corporativos, la CEO Carolina Vallejo dijo que la meta es \"ser la mejor red de telecomunicaciones de Chile\". El director del área B2B, Víctor Franc",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T23:03:48Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center",
+        "telecom"
+      ],
+      "url": "http://www.df.cl/empresas/industria/millicom-prepara-la-apertura-de-su-primer-data-center-en-chile",
+      "detail_url": "registro/5b721d104e1a4a4aa4a36585/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203123604.html",
+      "title": "Subtel autoriza a Entel para ofrecer datos móviles en su espectro fijo a cambio de invertir $ 18 mil millones",
+      "summary": "El plan exigido por Subtel considera 60 estaciones base 4G para 45 localidades rurales y aisladas, cobertura en cinco rutas estratégicas y cinco estaciones móviles para emergencias",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T23:03:00Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "espectro"
+      ],
+      "url": "http://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
+      "detail_url": "registro/16d99cf465bd9628b7aa6522/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
+      "title": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",
+      "summary": "El dollar index alcanzó los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreció a pesar de que el c",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-03T19:15:09Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
+      "detail_url": "registro/ba23c80e2262c58474ecd9d7/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279138",
+      "title": "Microsoft lanza Copilot independiente para empresas, sin exigir Microsoft 365",
+      "summary": "Lee la nota original en el siguiente link: Microsoft lanza Copilot independiente para empresas, sin exigir Microsoft 365 Microsoft ahora vende Copilot por separado para negocios, educación, gobierno y ONG. Los planes incluyen modelos de OpenAI y Anthropic, pero Work IQ sigue atado a Microsoft 365. L",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-03T19:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://pisapapeles.net/microsoft-lanza-copilot-independiente-para-empresas-sin-exigir-microsoft-365/",
+      "detail_url": "registro/93a79d46c89901a346fe5950/"
+    },
+    {
       "id": "press-special-telesemana:https://www.telesemana.com/?p=159295",
       "title": "América Latina adopta la agenda eLAC2028 con la soberanía digital como prioridad regional",
       "summary": "La región latinoamericana consensuó que el desarrollo digital debe garantizar la soberanía digital y ser un horizonte común hacia 2028. La apuesta de no limitarse a ocupar un lugar de mero consumo en la cadena global de las tecnologías, sin",
@@ -13,38 +92,6 @@
       "tags": [],
       "url": "https://www.telesemana.com/blog/2026/12/03/america-latina-adopta-la-agenda-elac2028-con-la-soberania-digital-como-prioridad-regional/",
       "detail_url": "registro/b49b493aabe52f0079f703f3/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
-      "title": "Dólar sube a niveles de $ 1.030 al inicio de la tarde tras un sólido indicador de servicios en EEUU y temores globales de ciberseguridad",
-      "summary": "El dollar index alcanzaba los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreciaba a pesar de que",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-03T16:29:18Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "ciberseguridad"
-      ],
-      "url": "http://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "detail_url": "registro/ba23c80e2262c58474ecd9d7/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203123604.html",
-      "title": "Subtel autoriza a Entel para ofrecer datos móviles en su espectro fijo a cambio de invertir $ 18 mil millones",
-      "summary": "El plan exigido por Subtel considera 60 estaciones base 4G para 45 localidades rurales y aisladas, cobertura en cinco rutas estratégicas y cinco estaciones móviles para emergencias",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-03T16:23:24Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "espectro"
-      ],
-      "url": "http://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
-      "detail_url": "registro/16d99cf465bd9628b7aa6522/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/?p=86200",
@@ -170,9 +217,25 @@
       "detail_url": "registro/fcebd9590c0a01c45ce9ad19/"
     },
     {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/03/chile-aprende-ia-capacitara-gratis-a-200-000-personas-en-inteligencia-artificial-como-acceder.shtml",
+      "title": "\"Chile aprende IA\" capacitará gratis a 200.000 personas en inteligencia artificial: ¿Cómo acceder?",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-03T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/03/chile-aprende-ia-capacitara-gratis-a-200-000-personas-en-inteligencia-artificial-como-acceder.shtml",
+      "detail_url": "registro/1f42214c2d7f6194e9166fc8/"
+    },
+    {
       "id": "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe",
-      "title": "Dólar sube a niveles de $ 1.030 al inicio de la tarde tras un sólido indicador de servicios en EEUU y temores globales de ciberseguridad",
-      "summary": "El dollar index alcanzaba los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreciaba a pesar de que",
+      "title": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",
+      "summary": "El dollar index alcanzó los 105 puntos por primera vez desde marzo de 2025, en línea con los rendimientos del Tesoro estadounidense. El peso chileno se depreció a pesar de que el c",
       "organization": "Diario Financiero",
       "published_at": "2026-12-03T11:11:35Z",
       "document_date": null,
@@ -245,6 +308,23 @@
       ],
       "url": "https://www.telesemana.com/blog/2026/12/02/corea-del-sur-busca-su-proximo-milagro-economico-universalizando-la-inteligencia-artificial/",
       "detail_url": "registro/7d96e23d25ddd6528f8f2232/"
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/millicom-prepara-la-apertura-de-su-primer-data-center-en-chile",
+      "title": "Millicom prepara la apertura de su primer data center en Chile para clientes de Movistar Empresas",
+      "summary": "En su primer evento con clientes corporativos, la CEO Carolina Vallejo dijo que la meta es \"ser la mejor red de telecomunicaciones de Chile\". El director del área B2B, Víctor Franc",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-02T19:33:44Z",
+      "document_date": null,
+      "source_id": "press-general-df-index",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center",
+        "telecom"
+      ],
+      "url": "https://www.df.cl/empresas/industria/millicom-prepara-la-apertura-de-su-primer-data-center-en-chile",
+      "detail_url": "registro/8c3224a14823e6cac4c48441/"
     },
     {
       "id": "press-general-chocale:https://chocale.cl/?p=329545",
