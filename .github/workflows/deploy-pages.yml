@@ -8,6 +8,10 @@ on:
       - 'site/**'
       - 'src/techscope/search_discovery.py'
       - 'src/techscope/connectivity_integration.py'
+      - 'src/techscope/dark_signal_map.py'
+      - 'src/techscope/dark_signal_connectivity.css'
+      - 'src/techscope/asset_versions.py'
+      - 'src/techscope/navigation.py'
       - 'tests/connectivity_smoke.py'
       - 'src/techscope/rnc_instruments.py'
       - 'src/techscope/rnc_atlas.py'
@@ -47,6 +51,8 @@ jobs:
         run: PYTHONPATH=src python3 -m techscope.connectivity_integration --site site --source "$RUNNER_TEMP/chile-digital-inclusion"
       - name: Apply search and AI discovery metadata
         run: PYTHONPATH=src python3 -m techscope.search_discovery --site site
+      - name: Version shared CSS and JavaScript by content
+        run: PYTHONPATH=src python3 -m techscope.asset_versions --site site
       - name: Validate static links before publication
         run: PYTHONPATH=src python3 -m techscope.link_audit --site site
       - name: Install browser validation

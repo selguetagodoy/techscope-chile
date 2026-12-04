@@ -1,4 +1,4 @@
-(()=>{const groups=[...document.querySelectorAll('.unified-nav details')];groups.forEach(g=>g.addEventListener('toggle',()=>{if(g.open)groups.forEach(o=>{if(o!==g)o.open=false})}));document.addEventListener('click',e=>{if(!e.target.closest('.unified-nav'))groups.forEach(g=>g.open=false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){const g=groups.find(g=>g.open);if(g){g.open=false;g.querySelector('summary').focus()}}});})();
+(()=>{const groups=()=>[...document.querySelectorAll('.unified-nav details')];document.addEventListener('toggle',e=>{const g=e.target;if(g.matches?.('.unified-nav details')&&g.open)groups().forEach(o=>{if(o!==g)o.open=false})},true);document.addEventListener('click',e=>{if(!e.target.closest('.unified-nav'))groups().forEach(g=>g.open=false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){const g=groups().find(g=>g.open);if(g){g.open=false;g.querySelector('summary').focus()}}});})();
 
 (()=>{'use strict';
 const script=document.currentScript,root=new URL('../',script.src),url=p=>new URL(p,root).href;
@@ -57,7 +57,28 @@ function setupAccessibility(){
 function setupHeader(){
  const header=document.querySelector('.site-header .header-row');if(!header)return;
  const open=makeSearch(),nav=document.querySelector('.unified-nav');
- if(nav){const labels=['Temas','Normas y plazos','Histórico y datos','Reporte y fuentes'];const groups=[...nav.querySelectorAll('details')];const g=groups.find(x=>/regulación|normas y plazos/i.test(x.querySelector('summary')?.textContent));const t=groups.find(x=>/observatorios|^temas$/i.test(x.querySelector('summary')?.textContent));if(t&&g)nav.insertBefore(t,g);[...nav.querySelectorAll('details')].forEach((x,i)=>x.querySelector('summary').textContent=labels[i]||x.querySelector('summary').textContent);const first=nav.querySelector(':scope > a');if(first)first.textContent='Inicio';}
+ const brand=header.querySelector('.brand');if(brand){brand.setAttribute('aria-label','TechScope Chile — inicio');const strong=brand.querySelector('strong'),small=brand.querySelector('small');if(strong)strong.textContent='techscope.';if(small)small.textContent='Inteligencia digital de Chile';}
+ if(nav){
+  const groups=[...nav.querySelectorAll(':scope > details')],home=nav.querySelector(':scope > a');
+  const find=pattern=>groups.find(g=>pattern.test(fold(g.querySelector('summary')?.textContent)));
+  const reg=find(/^normas y plazos$|^regulacion$/),obs=find(/^temas$|^observatorios$/),data=find(/^historico y datos$|^datos$/),reports=find(/^reporte y fuentes$/);
+  if(reg&&obs&&data&&reports&&home){
+   const anchors=[...nav.querySelectorAll('a')],exact=(a,path)=>a.href===url(path);
+   const radar=anchors.find(a=>exact(a,'radar/')),agenda=anchors.find(a=>exact(a,'calendario/'));
+   if(radar&&agenda){
+    const label=(g,t)=>g.querySelector('summary').textContent=t;
+    label(reg,'Regulación');label(obs,'Observatorios');label(data,'Datos');label(reports,'Análisis');
+    const obsMenu=obs.querySelector('.nav-menu');for(const a of anchors.filter(a=>exact(a,'telecomunicaciones/')||exact(a,'data-centers/')))obsMenu.append(a);
+    const resources=document.createElement('details');resources.className='nav-group';const summary=document.createElement('summary');summary.textContent='Recursos';const menu=document.createElement('div');menu.className='nav-menu';
+    for(const a of [...reports.querySelectorAll('a')])if(exact(a,'fuentes/')||exact(a,'metodologia/'))menu.append(a);
+    resources.append(summary,menu);radar.textContent='Radar';agenda.textContent='Agenda';home.textContent='Inicio';
+    const unknown=[...nav.children].filter(x=>!groups.includes(x)&&x!==home&&x!==radar&&x!==agenda);
+    nav.replaceChildren(home,radar,reg,obs,data,agenda,reports,resources,...unknown);
+    for(const g of nav.querySelectorAll(':scope > details'))g.classList.toggle('nav-active',!!g.querySelector('[aria-current="page"]'));
+   }
+  }else if(home)home.textContent='Inicio';
+ }
+
  const original=header.querySelector('.search-box,.nav-search');
  const makeButton=()=>{const button=document.createElement('button');button.type='button';button.className='ts-search-button quiet-button';button.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span class="ts-search-label">Buscar</span><kbd>Ctrl / Cmd K</kbd>';button.setAttribute('aria-label','Buscar en TechScope (Ctrl o Comando K)');button.onclick=open;return button};
  if(original?.classList.contains('search-box')){original.classList.add('ts-original-search');original.before(makeButton());const input=original.querySelector('input');if(input)input.addEventListener('keydown',ev=>{if(ev.key==='Enter'&&document.body.dataset.defaultView!=='buscar'&&input.value.trim()){ev.preventDefault();const dest=new URL(url('buscar/'));dest.searchParams.set('q',input.value.trim());location.assign(dest.href);}});}
@@ -156,6 +177,9 @@ function enhanceObservatories(){
  const jump=main.querySelector('.sector-jump');
  if(jump){for(const [i,h] of [...main.querySelectorAll(':scope > section > h2')].entries()){h.id=h.id||'obs-nested-'+(i+1);if(!h.closest('#dc-territorio')&&!jump.querySelector('a[href="#'+h.id+'"]')){const a=document.createElement('a');a.href='#'+h.id;a.textContent=h.textContent;jump.prepend(a);}}
  const sorted=[...jump.querySelectorAll('a[href^="#"]')].sort((a,b)=>{const x=document.getElementById(a.hash.slice(1)),y=document.getElementById(b.hash.slice(1));return x&&y?(x.compareDocumentPosition(y)&Node.DOCUMENT_POSITION_FOLLOWING?-1:1):0;});sorted.forEach(a=>jump.append(a));jump.classList.add('obs-jump');if(jump.children.length){const label=document.createElement('span');label.className='obs-jump-label';label.textContent='En este observatorio';jump.prepend(label);const links=[...jump.querySelectorAll('a[href^="#"]')];if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{for(const en of es)if(en.isIntersecting)for(const a of links)a.toggleAttribute('data-current',a.hash==='#'+en.target.id)},{rootMargin:'-12% 0px -68% 0px'});links.map(a=>document.getElementById(a.hash.slice(1))).filter(Boolean).forEach(t=>io.observe(t));}}}
+ const local=main.querySelector('.sector-local-nav');
+ if(jump&&local){for(const a of [...local.querySelectorAll('a')]){const dest=a.hash&&document.getElementById(a.hash.slice(1));const represented=[...jump.querySelectorAll('a')].some(b=>b.href===a.href||(dest&&b.hash&&dest.contains(document.getElementById(b.hash.slice(1)))));if(!represented)jump.append(a);}local.remove();}
+ if(jump){jump.tabIndex=0;jump.setAttribute('aria-label','Secciones del observatorio');}
  for(const h of main.querySelectorAll(':scope > h2, :scope > section > h2'))h.classList.add('obs-section-title');
  const framework=main.querySelector('.reg-framework');if(framework){framework.classList.add('obs-framework');for(const card of framework.querySelectorAll('.reg-item')){const status=card.querySelector('p > strong');if(status&&status.parentElement.childElementCount===1&&status.parentElement.textContent.trim()===status.textContent.trim())status.parentElement.classList.add('obs-reg-status');card.querySelector('.data-note')?.classList.add('obs-reg-meta');}}
  for(const t of main.querySelectorAll('table.reg-calendar')){t.classList.add('obs-timeline');for(const r of t.tBodies[0]?.rows||[]){r.cells[0]?.classList.add('obs-date-cell');r.cells[2]?.classList.add('obs-status-cell');}}
@@ -260,7 +284,7 @@ function enrichHomepage(){
  const sectors=[['ciberseguridad','Ciberseguridad','#315CA8'],['ia-datos','IA y datos personales','#7956AC'],['economia-digital','Economía digital','#278267'],['telecomunicaciones','Telecomunicaciones','#087F80'],['data-centers','Data Centers','#416480'],['inteligencia-empresarial','Inteligencia empresarial','#89602C']];
  const sector=make('home-sector-monitor','Actualidad por observatorio','Últimos documentos disponibles en cada área, con fecha y fuente.','radar/','Explorar archivo');
  const explore=editorial.querySelector('.premium-explore');if(explore)explore.after(sector);else editorial.append(sector);
- render(sector,async()=>{
+ lazy(sector,async()=>{
   const cards=await Promise.all(sectors.map(async([path,name,color])=>{let body='';
    try{const doc=await getPage(path+'/');const summary=doc.querySelector('.sector-summary')?.textContent.trim()||'';const items=[...doc.querySelectorAll('#sector-latest .weekly-card')].slice(0,3);
    body=(summary?'<p class="home-intel-sector-summary">'+e(summary)+'</p>':'')+items.map(x=>{const a=x.querySelector('h3 a, a');if(!a)return '';return line(a.textContent,x.querySelector('.weekly-meta')?.textContent.trim()||'',new URL(a.getAttribute('href'),url(path+'/')).href)}).join('');
@@ -271,7 +295,7 @@ function enrichHomepage(){
  });
  const deadlines=make('home-deadlines-monitor','Próximos hitos y obligaciones','Fechas registradas; distingue sesiones, audiencias y plazos legales.','calendario/','Calendario completo');
  const grid=editorial.querySelector('.premium-editorial-grid');if(grid)grid.after(deadlines);else editorial.prepend(deadlines);
- render(deadlines,async()=>{const cal=await load('data/regulatory-calendar.json');const rows=(cal.items||[]).filter(x=>x.date>=today&&!/cancelad|suspendid|vencid/i.test(x.status||'')).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,7);return '<div class="home-intel-deadlines">'+(rows.map(x=>'<article><time datetime="'+e(x.date)+'">'+e(dateLabel(x.date))+'</time><div><small>'+e(x.kind||'Hito')+' · '+e(x.organization||'')+'</small><h3><a href="'+e(safe(x.url))+'">'+e(x.title)+'</a></h3><p>'+e(x.date_basis==='calculated'?'Fecha calculada; verificar cumplimiento.':x.status||'Fecha registrada')+'</p></div></article>').join('')||'<p>Sin próximos hitos identificados en este corte.</p>')+'</div>';});
+ lazy(deadlines,async()=>{const cal=await load('data/regulatory-calendar.json');const rows=(cal.items||[]).filter(x=>x.date>=today&&!/cancelad|suspendid|vencid/i.test(x.status||'')).sort((a,b)=>a.date.localeCompare(b.date)).slice(0,7);return '<div class="home-intel-deadlines">'+(rows.map(x=>'<article><time datetime="'+e(x.date)+'">'+e(dateLabel(x.date))+'</time><div><small>'+e(x.kind||'Hito')+' · '+e(x.organization||'')+'</small><h3><a href="'+e(safe(x.url))+'">'+e(x.title)+'</a></h3><p>'+e(x.date_basis==='calculated'?'Fecha calculada; verificar cumplimiento.':x.status||'Fecha registrada')+'</p></div></article>').join('')||'<p>Sin próximos hitos identificados en este corte.</p>')+'</div>';});
  const data=make('home-digital-data','Chile digital en cifras','Último período de cada serie, con fuente original. Los gráficos no son proyecciones.','datos/','Explorar estadísticas');
  editorial.append(data);
  const stats=()=>load('data/statistics.json');
@@ -316,7 +340,7 @@ function enhanceHomeIntelligence(){
  function drawList(){const rows=filtered().filter(x=>!chosen||x.date===chosen);list.innerHTML='<h3>'+e(chosen?dateLabel(chosen):'Hitos del mes')+'</h3>'+(rows.map(x=>'<article class="home-intel-line"><p>'+e(dateLabel(x.date)+' · '+(x.start_time?x.start_time+' h · ':'')+(x.kind||x.event_type||'Hito')+' · '+(x.organization||''))+'</p><h3><a href="'+e(safe(x.url))+'">'+e(x.title)+'</a></h3><p>'+e(x.date_basis==='calculated'?'Fecha calculada; cumplimiento no confirmado.':x.status||'Fecha registrada')+'</p></article>').join('')||'<p class="data-note">No hay hitos registrados en esta selección.</p>');}
  function draw(){const [y,m]=month.split('-').map(Number),first=new Date(Date.UTC(y,m-1,1)),offset=(first.getUTCDay()+6)%7,days=new Date(Date.UTC(y,m,0)).getUTCDate();body.querySelector('#home-month-label').textContent=new Intl.DateTimeFormat('es-CL',{month:'long',year:'numeric',timeZone:'UTC'}).format(first);grid.replaceChildren();for(const d of ['Lun','Mar','Mié','Jue','Vie','Sáb','Dom']){const h=document.createElement('span');h.className='home-month-dayname';h.textContent=d;grid.append(h);}for(let i=0;i<offset;i++){const pad=document.createElement('span');pad.setAttribute('aria-hidden','true');grid.append(pad);}const rows=filtered();for(let n=1;n<=days;n++){const date=month+'-'+String(n).padStart(2,'0'),count=rows.filter(x=>x.date===date).length;const b=document.createElement('button');b.type='button';b.className='home-month-day'+(count?' has-events':'');b.setAttribute('aria-pressed',String(date===chosen));b.setAttribute('aria-label',dateLabel(date)+', '+count+' hitos registrados');if(date===today)b.setAttribute('aria-current','date');b.innerHTML='<strong>'+n+'</strong>'+(count?'<small>'+count+'</small>':'');b.onclick=()=>{chosen=chosen===date?'':date;draw();};grid.append(b);}drawList();}
  body.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>{let [y,m]=month.split('-').map(Number);month=new Date(Date.UTC(y,m-1+Number(b.dataset.step),1)).toISOString().slice(0,7);chosen='';draw();});body.querySelector('[data-reset]').onclick=()=>{month=currentMonth;chosen='';draw();};sel.onchange=()=>{chosen='';draw();};draw();
- });
+ },true);
  const monthlyEvents=make('home-monthly-events','Eventos del mes','Encuentros, seminarios y actividades del ecosistema digital.','calendario/','Ver calendario completo');
  calendar.after(monthlyEvents);
  mount(monthlyEvents,async body=>{
@@ -328,7 +352,7 @@ function enhanceHomeIntelligence(){
   const select=body.querySelector('select');select.value=month;
   function draw(){month=select.value;body.querySelector('.monthly-calendar-link').href=url('calendario/?event-month='+month);const visible=rows.filter(x=>x.date.startsWith(month)).sort((a,b)=>a.date.localeCompare(b.date)||String(a.start_time||'99').localeCompare(String(b.start_time||'99')));body.querySelector('.monthly-event-grid').innerHTML=visible.map(x=>'<article class="monthly-event-card"><div class="monthly-event-date"><strong>'+e(x.date.slice(8,10))+'</strong><small>'+e(label(month).split(' ')[0])+'</small></div><div><p class="weekly-meta">'+e(x.sector+' · '+x.kind)+'</p><h3><a href="'+e(safe(x.url))+'">'+e(x.title)+'</a></h3><p>'+e([x.organization,x.start_time?x.start_time+' h':null,x.venue,x.access,x.status].filter(Boolean).join(' · '))+'</p><a href="'+e(safe(x.url))+'">Convocatoria original ↗</a></div></article>').join('')||'<p class="data-note">Aún no hay convocatorias verificadas para este mes.</p>';}
   select.onchange=draw;draw();
- });
+ },true);
  const rules=make('home-regulatory-status','Estado de implementación normativa','Estados documentados en las fuentes: publicación, vigencia diferida, proyecto y consulta. No es una certificación de cumplimiento.','obligaciones/','Consultar obligaciones');
  calendar.after(rules);
  const intel=()=>load('data/sector-intelligence.json');

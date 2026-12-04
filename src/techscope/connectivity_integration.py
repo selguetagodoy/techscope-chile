@@ -274,6 +274,9 @@ def build(site, source):
         target = dest/name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source/name, target)
+    from .dark_signal_map import optimize_dashboard
+    dashboard=dest/'assets/dashboard.js'
+    write(dashboard, optimize_dashboard(read(dashboard)))
     # Preserve the original scientific geometry and offer a byte-identical compressed transport.
     geometry = dest/"geo/chile_communes.geojson"
     raw_geo = geometry.read_bytes()

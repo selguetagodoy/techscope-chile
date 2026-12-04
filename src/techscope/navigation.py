@@ -22,17 +22,23 @@ def nav(prefix, route):
     def link(label, path):
         current = ' aria-current="page"' if route == path.rstrip("/") else ""
         return f'<a href="{path if path.startswith("https://") else prefix+path}"{current}>{escape(label)}</a>'
-    parts = [link("Hoy y semana", "")]
-    for title, links in GROUPS:
-        active = any(route == p.rstrip("/") for _,p in links)
-        parts.append(f'<details class="nav-group{" nav-active" if active else ""}"><summary>{escape(title)}</summary><div class="nav-menu">' + "".join(link(label,path) for label,path in links) + "</div></details>")
-        if title == "Temas":
-            parts.extend(link(label,path) for label,path in DIRECT_LINKS)
+    def group(title, links):
+        active = any(route == path.rstrip("/") for _,path in links)
+        return f'<details class="nav-group{" nav-active" if active else ""}"><summary>{escape(title)}</summary><div class="nav-menu">' + "".join(link(label,path) for label,path in links) + "</div></details>"
+    reg, obs, data, report = (links for _,links in GROUPS)
+    parts = [link("Inicio", ""), link("Radar", "radar/"),
+             group("Regulación", tuple(x for x in reg if x[1]!="calendario/")),
+             group("Observatorios", obs+DIRECT_LINKS),
+             group("Datos", tuple(x for x in data if x[1]!="radar/")),
+             link("Agenda", "calendario/"),
+             group("Análisis", tuple(x for x in report if x[1] not in {"fuentes/","metodologia/"})),
+             group("Recursos", tuple(x for x in report if x[1] in {"fuentes/","metodologia/"}))]
+
     return '<nav id="main-nav" class="main-nav wrap unified-nav" aria-label="Navegación principal">'+"".join(parts)+"</nav>"
 
 def header(prefix, route):
     return ('<header class="site-header"><div class="header-row wrap">'
-            f'<a class="brand" href="{prefix}"><span class="brand-mark" aria-hidden="true">T</span><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a>'
+            f'<a class="brand" href="{prefix}"><span class="brand-mark" aria-hidden="true">T</span><span><strong>techscope.</strong><small>Inteligencia digital de Chile</small></span></a>'
             f'<button class="mobile-menu-toggle" id="main-menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true">☰</span><span>Menú</span></button>'
             f'<a class="quiet-button nav-search" href="{prefix}buscar/">Buscar</a>'
             f'<a class="source-link" href="{prefix}fuentes/"><span class="coverage-dot" aria-hidden="true"></span><span>Fuentes</span></a></div>{nav(prefix,route)}</header>')

@@ -63,3 +63,49 @@
 [data-theme="dark"] .premium-sector .sector-intelligence{background:#152332}
 @media(max-width:600px){.premium-sector{padding-block:12px 30px}.premium-sector .sector-intro{min-height:0;padding:24px 18px;border-radius:12px}.premium-sector .sector-intro:after{width:75%;right:-45%;top:-20%}.premium-sector .sector-local-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}.premium-sector .sector-local-nav a{padding:8px 10px;line-height:1.3}.premium-sector .intel-grid,.premium-sector .sector-latest .weekly-list{grid-template-columns:minmax(0,1fr)}.premium-sector .intel-card{padding:14px}.premium-sector .sector-intelligence{padding:12px}.premium-sector .sector-latest{padding:10px 0}}
 @media(prefers-reduced-motion:no-preference){.premium-sector .sector-local-nav a,.premium-sector .intel-card{transition:background-color .15s,border-color .15s}.premium-sector .intel-card:hover{border-color:var(--sector-hue)}}
+
+/* Dark Signal observatories: distinctive accents, uniform readable surfaces. */
+html:not([data-theme="light"]) .premium-sector{--sector-hue:#00B8D4;--sector-deep:#09131E;--sector-light:#162A38;--intel-accent:var(--sector-hue)}
+html:not([data-theme="light"]) .premium-sector[data-observatory="ia-datos"]{--sector-hue:#A78BFA}
+html:not([data-theme="light"]) .premium-sector[data-observatory="ciberseguridad"]{--sector-hue:#38A5FF}
+html:not([data-theme="light"]) .premium-sector[data-observatory="telecomunicaciones"]{--sector-hue:#00E5F0}
+html:not([data-theme="light"]) .premium-sector[data-observatory="economia-digital"]{--sector-hue:#43E8C5}
+html:not([data-theme="light"]) .premium-sector[data-observatory="data-centers"]{--sector-hue:#38BDF8}
+html:not([data-theme="light"]) .premium-sector[data-observatory="inteligencia-empresarial"]{--sector-hue:#FBBF24}
+html:not([data-theme="light"]) .premium-sector .sector-intro{background:#09131E!important;border:1px solid #243746!important;border-left:4px solid var(--sector-hue)!important;box-shadow:none;min-height:0;padding:clamp(24px,4vw,44px);border-radius:8px}
+html:not([data-theme="light"]) .premium-sector .sector-intro:after{display:none}
+html:not([data-theme="light"]) .premium-sector .sector-intro .eyebrow{color:var(--sector-hue)!important}
+html:not([data-theme="light"]) .premium-sector .sector-intro h1{font:600 clamp(32px,4vw,48px)/1.1 var(--font-display);max-width:28ch}
+html:not([data-theme="light"]) .premium-sector .sector-summary{background:#122231;border-color:#243746;color:#B8C7D4!important;font-variant-numeric:tabular-nums}
+html:not([data-theme="light"]) .premium-sector .sector-summary strong{color:#F1F5F9;font-family:var(--font-mono)}
+html:not([data-theme="light"]) .premium-sector .sector-local-nav{border-radius:8px;background:#0D1A27}
+html:not([data-theme="light"]) .premium-sector .sector-local-nav a:hover{background:#162A38;color:var(--sector-hue)}
+html:not([data-theme="light"]) .premium-sector :is(.sector-intelligence,.intel-card,.weekly-card,.sector-record,.sector-series,.intel-filters,.dc-map-details){background:#0D1A27!important;border-color:#243746!important;color:#F1F5F9;box-shadow:none;border-radius:8px}
+html:not([data-theme="light"]) .premium-sector :is(.sector-intelligence,.intel-card,.weekly-card,.sector-record){border-top-color:var(--sector-hue)!important}
+html:not([data-theme="light"]) .premium-sector .intel-value{font:600 clamp(24px,3vw,38px)/1.2 var(--font-mono);color:var(--sector-hue)!important}
+html:not([data-theme="light"]) .premium-sector :is(.intel-card small,.data-note,.weekly-meta,.intel-card li,.intel-card p){color:#B8C7D4!important}
+html:not([data-theme="light"]) .premium-sector .intel-source-list li{background:#122231}
+html:not([data-theme="light"]) .premium-sector :is(.sector-filter,.sector-local-nav){background:#09131E!important;border-color:#243746!important}
+html:not([data-theme="light"]) .premium-sector :is(h2,h3){color:#F1F5F9}
+html:not([data-theme="light"]) .premium-sector :is(p,li) a:not(.button):not(.quiet-button){text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){html:not([data-theme="light"]) .premium-sector .sector-intro{padding:22px 16px}}
+
+
+/* Mobile sector accessibility findings. */
+html:not([data-theme="light"]) .premium-sector .sector-pager span{color:#B8C7D4!important}
+html:not([data-theme="light"]) .premium-sector .sector-links>a{background:#122231!important;color:#00E5F0!important;border-color:#356176!important}
+html:not([data-theme="light"]) .premium-sector .sector-series details>summary{color:#00E5F0!important}
+html:not([data-theme="light"]) .premium-sector .intel-card>a{text-decoration:underline;text-underline-offset:3px}
+
+/* Compact, content-first observatory header and section navigation. */
+html:not([data-theme="light"]) .premium-sector.premium-observatory .obs-hero{display:grid!important;grid-template-columns:minmax(0,1fr) 110px;gap:8px 24px;min-height:0!important;padding:24px 30px!important}
+html:not([data-theme="light"]) .premium-sector .obs-hero-mark{grid-column:2;grid-row:1/5;width:90px;border-radius:12px;background:#122231;color:var(--sector-hue);border-color:#356176}
+html:not([data-theme="light"]) .premium-sector .obs-hero>p{margin:4px 0 6px}
+html:not([data-theme="light"]) .premium-sector .obs-hero .sector-summary[hidden]{display:none!important}
+html:not([data-theme="light"]) .premium-sector .obs-metric{background:#122231;border-color:#243746}
+html:not([data-theme="light"]) .premium-sector .obs-metric strong{font-family:var(--font-mono)}
+html:not([data-theme="light"]) .premium-sector .obs-jump{margin:12px 0 20px;gap:6px;background:#09131E;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding:8px}
+html:not([data-theme="light"]) .premium-sector .obs-jump a{white-space:nowrap;flex:0 0 auto;min-height:38px;background:#122231!important;border-color:#243746!important;color:#B8C7D4!important;font-weight:550}
+html:not([data-theme="light"]) .premium-sector .obs-jump a[data-current]{color:var(--sector-hue)!important;border-color:var(--sector-hue)!important}
+html:not([data-theme="light"]) .premium-sector .obs-jump-label{flex:0 0 auto;white-space:nowrap}
+@media(max-width:650px){html:not([data-theme="light"]) .premium-sector.premium-observatory .obs-hero{grid-template-columns:minmax(0,1fr) 48px;padding:18px!important;gap:6px 8px}html:not([data-theme="light"]) .premium-sector .obs-hero-mark{width:48px;border-radius:8px}html:not([data-theme="light"]) .premium-sector .obs-jump-label{width:auto}}
