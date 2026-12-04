@@ -1,0 +1,61 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/44",
+  "source_count": 29,
+  "period_nominal": "2023-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "crs": "EPSG:6933",
+  "source_batches": [
+    {
+      "file": "batch_000.geojson",
+      "sha256": "1eb48cc218c07f1e750eaf9da4fcf97abf39e7ec6cbbe8886ee74a04fd21fcf1",
+      "records": 3
+    },
+    {
+      "file": "batch_003.geojson",
+      "sha256": "99b96d7bb1423a4f1fb69e5d785eea088eb5163ab4a907f994769b4e2d68caa9",
+      "records": 3
+    },
+    {
+      "file": "batch_006.geojson",
+      "sha256": "dba99eb988790646d9dcab2d65cb12e318b11c96592f921a5e5e19358f515924",
+      "records": 3
+    },
+    {
+      "file": "batch_009.geojson",
+      "sha256": "2f446a1b395378c0ce321d54a6afc636aca988c8445bdec6731b35b619de73db",
+      "records": 3
+    },
+    {
+      "file": "batch_012.geojson",
+      "sha256": "c17305f97f79e5b136b5e1cf077fe3dd7bd6f3fc0f5b842f55b48ea2c269d1dc",
+      "records": 3
+    },
+    {
+      "file": "batch_015.geojson",
+      "sha256": "7ef69a7d99e56cf60390a9984968263030bc6ce5a69f8b694be964f6388a0e5a",
+      "records": 3
+    },
+    {
+      "file": "batch_018.geojson",
+      "sha256": "ca0d18006da7a9dc4b57f882fa645af9ae47adf7fbde4eb42bcb85d8718af36a",
+      "records": 3
+    },
+    {
+      "file": "batch_021.geojson",
+      "sha256": "49121559d6b67c41fcb0a6663af44060b0d8cb87b52d04feda36aef06a6735ab",
+      "records": 3
+    },
+    {
+      "file": "batch_024.geojson",
+      "sha256": "09f51cfb83c6467967d4d73251b97009e22c1887f820d323ec88e58f7e55d4d2",
+      "records": 3
+    },
+    {
+      "file": "batch_027.geojson",
+      "sha256": "5c6fc31b262bd8d05092417c8855a904283c36e33bec4f217a2dd908fbe5bdc8",
+      "records": 2
+    }
+  ],
+  "csv_sha256": "b7c67887a888631db0aaeee0a7bd664d467a89ea6821545974630014952d0f7d",
+  "limitations": "Historical public layer, scope and completeness versus 2025 not verified; no requested simplification. Batch hashes refer to locally serialized GeoJSON, not raw HTTP bytes. Not commercial or population coverage."
+}
