@@ -1,0 +1,18 @@
+{
+  "source": "https://services.arcgis.com/r7t1P5pnkoOLRdhr/arcgis/rest/services/Microdatos_Censo_2024/FeatureServer",
+  "source_attribution": "Esri Chile, derived from INE Censo 2024",
+  "source_item": "https://www.arcgis.com/home/item.html?id=6c9f3872948445538dc93edd4825d6b5",
+  "official_reference": "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?idcom=8",
+  "official_population": 18480432,
+  "observed_population": 18226208,
+  "representation_ratio": 0.9862436116212002,
+  "total_features": 244756,
+  "tabulated_features": 196647,
+  "communes_with_records": 345,
+  "missing_communes": [
+    "12202"
+  ],
+  "flags": "MZ_BASE_CENSO=1 only for tabulated totals",
+  "limitations": "Not a replacement for official population totals. No reconciliation of cross-layer IDs nationwide yet; difference is not attributed to any cause. Only aggregate commune counts; no raw microdata or geometries. Reuse license not established.",
+  "csv_sha256": "5d211a2c8e7ebb30bacbe79a0f32422de16f53e73c4e19e40b847cacfcb16ea9"
+}

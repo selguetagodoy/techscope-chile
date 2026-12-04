@@ -1,0 +1,347 @@
+codigo_comuna,comuna,region,unidades_geograficas,unidades_tabuladas,poblacion_tabulada,viviendas_tabuladas,estado,poblacion_oficial_ine,viviendas_oficial_ine,hogares_oficial_ine,poblacion_diferencia,poblacion_representacion_pct,viviendas_diferencia,viviendas_representacion_pct
+01101,Iquique,Tarapacá,1958,1358,193339,73304,universo_parcial_no_conciliado_ine,199587,75372,69800,6248,96.869536,2068,97.256276
+01107,Alto Hospicio,Tarapacá,1610,1233,139583,45696,universo_parcial_no_conciliado_ine,142086,46573,42150,2503,98.238391,877,98.116935
+01401,Pozo Almonte,Tarapacá,510,407,15804,11073,universo_parcial_no_conciliado_ine,16878,11604,5609,1074,93.636687,531,95.423992
+01402,Camiña,Tarapacá,55,50,1321,1171,universo_parcial_no_conciliado_ine,1335,1178,489,14,98.951311,7,99.405772
+01403,Colchane,Tarapacá,68,68,665,2099,universo_parcial_no_conciliado_ine,790,2112,247,125,84.177215,13,99.38447
+01404,Huara,Tarapacá,120,114,2812,3188,universo_parcial_no_conciliado_ine,2858,3215,1036,46,98.390483,27,99.160187
+01405,Pica,Tarapacá,154,127,5386,2874,universo_parcial_no_conciliado_ine,6272,3199,2180,886,85.873724,325,89.840575
+02101,Antofagasta,Antofagasta,4495,3299,391415,136023,universo_parcial_no_conciliado_ine,401096,139824,134059,9681,97.586363,3801,97.281583
+02102,Mejillones,Antofagasta,299,154,13559,5583,universo_parcial_no_conciliado_ine,14084,5800,4740,525,96.272366,217,96.258621
+02103,Sierra Gorda,Antofagasta,53,38,1392,702,universo_parcial_no_conciliado_ine,1472,734,481,80,94.565217,32,95.640327
+02104,Taltal,Antofagasta,258,193,11978,5266,universo_parcial_no_conciliado_ine,12097,5316,4100,119,99.016285,50,99.059443
+02201,Calama,Antofagasta,2576,1859,161524,59061,universo_parcial_no_conciliado_ine,166334,60835,56045,4810,97.108228,1774,97.083916
+02202,Ollagüe,Antofagasta,6,6,248,433,universo_parcial_no_conciliado_ine,256,438,102,8,96.875,5,98.858447
+02203,San Pedro de Atacama,Antofagasta,288,243,8792,4608,universo_parcial_no_conciliado_ine,9843,5071,3895,1051,89.322361,463,90.869651
+02301,Tocopilla,Antofagasta,503,360,24710,11618,universo_parcial_no_conciliado_ine,25400,11884,8690,690,97.283465,266,97.761696
+02302,María Elena,Antofagasta,188,117,4771,1901,universo_parcial_no_conciliado_ine,4834,1927,1635,63,98.696731,26,98.650752
+03101,Copiapó,Atacama,2571,1962,166897,63638,universo_parcial_no_conciliado_ine,168831,64409,56984,1934,98.854476,771,98.802962
+03102,Caldera,Atacama,929,736,18512,17985,universo_parcial_no_conciliado_ine,18805,18105,6922,293,98.441904,120,99.3372
+03103,Tierra Amarilla,Atacama,307,230,11684,4558,universo_parcial_no_conciliado_ine,11846,4637,3857,162,98.63245,79,98.296312
+03201,Chañaral,Atacama,507,341,12114,7125,universo_parcial_no_conciliado_ine,12345,7237,4383,231,98.128797,112,98.452397
+03202,Diego de Almagro,Atacama,509,363,11174,6690,universo_parcial_no_conciliado_ine,11397,6808,4157,223,98.043345,118,98.266745
+03301,Vallenar,Atacama,1058,879,53170,22952,universo_parcial_no_conciliado_ine,54222,23410,18630,1052,98.059828,458,98.043571
+03302,Alto del Carmen,Atacama,154,143,4681,3104,universo_parcial_no_conciliado_ine,4788,3164,1919,107,97.765246,60,98.103666
+03303,Freirina,Atacama,275,233,7507,4363,universo_parcial_no_conciliado_ine,7577,4397,2733,70,99.076152,34,99.226746
+03304,Huasco,Atacama,325,253,9158,7268,universo_parcial_no_conciliado_ine,9369,7364,3472,211,97.747892,96,98.696361
+04101,La Serena,Coquimbo,3811,2808,248243,108729,universo_parcial_no_conciliado_ine,250141,109497,86442,1898,99.241228,768,99.298611
+04102,Coquimbo,Coquimbo,4482,3497,257526,110644,universo_parcial_no_conciliado_ine,263719,113105,89924,6193,97.651667,2461,97.824146
+04103,Andacollo,Coquimbo,306,276,11517,5100,universo_parcial_no_conciliado_ine,11566,5128,4064,49,99.576344,28,99.453978
+04104,La Higuera,Coquimbo,260,210,4213,3159,universo_parcial_no_conciliado_ine,4335,3214,1626,122,97.185698,55,98.288737
+04105,Paiguano,Coquimbo,94,91,4591,2861,universo_parcial_no_conciliado_ine,4649,2890,1862,58,98.75242,29,98.99654
+04106,Vicuña,Coquimbo,582,511,27476,11790,universo_parcial_no_conciliado_ine,28047,12041,9817,571,97.964132,251,97.915456
+04201,Illapel,Coquimbo,578,520,31824,14114,universo_parcial_no_conciliado_ine,32009,14203,11573,185,99.422038,89,99.373372
+04202,Canela,Coquimbo,365,298,9508,5718,universo_parcial_no_conciliado_ine,9639,5779,3778,131,98.640938,61,98.944454
+04203,Los Vilos,Coquimbo,748,619,22643,14103,universo_parcial_no_conciliado_ine,22879,14211,8514,236,98.968486,108,99.240025
+04204,Salamanca,Coquimbo,403,353,27705,12086,universo_parcial_no_conciliado_ine,27823,12142,10035,118,99.57589,56,99.538791
+04301,Ovalle,Coquimbo,2091,1744,113613,47481,universo_parcial_no_conciliado_ine,118696,49654,42131,5083,95.717632,2173,95.623716
+04302,Combarbalá,Coquimbo,415,387,12872,7591,universo_parcial_no_conciliado_ine,12954,7647,5250,82,99.366991,56,99.267687
+04303,Monte Patria,Coquimbo,723,667,29351,14129,universo_parcial_no_conciliado_ine,29997,14470,11210,646,97.846451,341,97.6434
+04304,Punitaqui,Coquimbo,278,246,11857,5791,universo_parcial_no_conciliado_ine,12076,5891,4461,219,98.186486,100,98.302495
+04305,Río Hurtado,Coquimbo,184,171,4297,2888,universo_parcial_no_conciliado_ine,4334,2913,1880,37,99.146285,25,99.141778
+05101,Valparaíso,Valparaíso,3907,3298,278760,129642,universo_parcial_no_conciliado_ine,284938,132071,108777,6178,97.831809,2429,98.160838
+05102,Casablanca,Valparaíso,389,364,29430,13807,universo_parcial_no_conciliado_ine,29876,13978,10564,446,98.507163,171,98.776649
+05302,Calle Larga,Valparaíso,226,201,16480,6160,universo_parcial_no_conciliado_ine,16597,6203,5766,117,99.295053,43,99.306787
+05405,Zapallar,Valparaíso,288,212,7848,8040,universo_parcial_no_conciliado_ine,7980,8100,2811,132,98.345865,60,99.259259
+05501,Quillota,Valparaíso,1319,1075,96012,36978,universo_parcial_no_conciliado_ine,96753,37234,33740,741,99.234132,256,99.312456
+05701,San Felipe,Valparaíso,1166,934,76989,30158,universo_parcial_no_conciliado_ine,80413,31634,29530,3424,95.741982,1476,95.334134
+05702,Catemu,Valparaíso,245,223,13494,5493,universo_parcial_no_conciliado_ine,13760,5604,4923,266,98.06686,111,98.019272
+05703,Llaillay,Valparaíso,340,296,25307,10352,universo_parcial_no_conciliado_ine,25484,10439,8913,177,99.305447,87,99.166587
+05704,Panquehue,Valparaíso,93,87,7166,2811,universo_parcial_no_conciliado_ine,7269,2863,2441,103,98.583024,52,98.183723
+05705,Putaendo,Valparaíso,278,240,17100,6637,universo_parcial_no_conciliado_ine,17336,6746,6037,236,98.638671,109,98.384228
+05706,Santa María,Valparaíso,247,227,14930,6005,universo_parcial_no_conciliado_ine,15134,6090,5360,204,98.652042,85,98.604269
+05801,Quilpué,Valparaíso,2060,1792,160634,65254,universo_parcial_no_conciliado_ine,162559,66020,59451,1925,98.815815,766,98.839746
+05802,Limache,Valparaíso,596,518,55430,24402,universo_parcial_no_conciliado_ine,56145,24683,19778,715,98.726512,281,98.861565
+05803,Olmué,Valparaíso,322,301,18418,10016,universo_parcial_no_conciliado_ine,19778,10530,7449,1360,93.123673,514,95.118708
+06205,Navidad,Libertador General Bernardo O'Higgins,194,185,8853,6578,universo_parcial_no_conciliado_ine,8885,6597,3674,32,99.639842,19,99.71199
+06206,Paredones,Libertador General Bernardo O'Higgins,176,159,7212,5675,universo_parcial_no_conciliado_ine,7228,5686,2857,16,99.778639,11,99.806542
+06301,San Fernando,Libertador General Bernardo O'Higgins,1119,943,75207,31266,universo_parcial_no_conciliado_ine,75585,31420,27300,378,99.499901,154,99.509866
+06302,Chépica,Libertador General Bernardo O'Higgins,222,210,15576,5926,universo_parcial_no_conciliado_ine,15668,5962,5531,92,99.412816,36,99.396176
+06303,Chimbarongo,Libertador General Bernardo O'Higgins,495,439,37110,14191,universo_parcial_no_conciliado_ine,37258,14249,13277,148,99.60277,58,99.592954
+06304,Lolol,Libertador General Bernardo O'Higgins,125,119,7766,3706,universo_parcial_no_conciliado_ine,7791,3718,2897,25,99.679117,12,99.677246
+06305,Nancagua,Libertador General Bernardo O'Higgins,268,232,18581,7051,universo_parcial_no_conciliado_ine,18723,7111,6517,142,99.241575,60,99.156237
+06306,Palmilla,Libertador General Bernardo O'Higgins,192,175,12968,5098,universo_parcial_no_conciliado_ine,13060,5132,4453,92,99.295559,34,99.33749
+06307,Peralillo,Libertador General Bernardo O'Higgins,201,183,12426,5133,universo_parcial_no_conciliado_ine,12493,5158,4485,67,99.4637,25,99.515316
+11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,1134,925,56369,27462,universo_parcial_no_conciliado_ine,57823,27989,22423,1454,97.48543,527,98.117117
+11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,42,42,769,714,universo_parcial_no_conciliado_ine,779,724,373,10,98.716303,10,98.618785
+11201,Aisén,Aysén del General Carlos Ibáñez del Campo,589,470,22687,10846,universo_parcial_no_conciliado_ine,23170,11054,9057,483,97.915408,208,98.118328
+11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,186,163,4869,3319,universo_parcial_no_conciliado_ine,5137,3437,2180,268,94.782947,118,96.566773
+11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,38,35,1571,805,universo_parcial_no_conciliado_ine,1598,816,606,27,98.310388,11,98.651961
+11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,135,107,3391,2088,universo_parcial_no_conciliado_ine,3458,2126,1462,67,98.062464,38,98.212606
+11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,53,48,620,392,universo_parcial_no_conciliado_ine,647,403,292,27,95.826893,11,97.270471
+11303,Tortel,Aysén del General Carlos Ibáñez del Campo,52,38,496,386,universo_parcial_no_conciliado_ine,505,395,231,9,98.217822,9,97.721519
+11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,173,150,4881,3095,universo_parcial_no_conciliado_ine,4905,3108,2109,24,99.510703,13,99.581725
+11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,130,107,2698,2223,universo_parcial_no_conciliado_ine,2723,2242,1231,25,99.081895,19,99.152542
+12101,Punta Arenas,Magallanes y de la Antártica Chilena,2609,2008,130524,58407,universo_parcial_no_conciliado_ine,132363,59195,49571,1839,98.610639,788,98.668806
+12102,Laguna Blanca,Magallanes y de la Antártica Chilena,56,56,269,286,universo_parcial_no_conciliado_ine,269,290,98,0,100.0,4,98.62069
+12103,Río Verde,Magallanes y de la Antártica Chilena,26,25,93,182,universo_parcial_no_conciliado_ine,102,188,63,9,91.176471,6,96.808511
+12104,San Gregorio,Magallanes y de la Antártica Chilena,82,81,237,438,universo_parcial_no_conciliado_ine,241,444,110,4,98.340249,6,98.648649
+12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,68,47,1742,769,universo_parcial_no_conciliado_ine,1750,780,617,8,99.542857,11,98.589744
+05103,Concón,Valparaíso,763,504,47582,26650,universo_parcial_no_conciliado_ine,48294,26950,18217,712,98.525697,300,98.886827
+05104,Juan Fernández,Valparaíso,28,19,855,452,universo_parcial_no_conciliado_ine,904,472,374,49,94.579646,20,95.762712
+05105,Puchuncaví,Valparaíso,609,432,22181,20998,universo_parcial_no_conciliado_ine,22539,21145,8480,358,98.411642,147,99.3048
+05107,Quintero,Valparaíso,712,632,35223,19466,universo_parcial_no_conciliado_ine,35754,19663,13028,531,98.514851,197,98.998118
+05109,Viña del Mar,Valparaíso,4061,3337,330406,161973,universo_parcial_no_conciliado_ine,334871,163496,131821,4465,98.666651,1523,99.068479
+05201,Isla de Pascua,Valparaíso,77,61,4146,2811,universo_parcial_no_conciliado_ine,4800,3111,2069,654,86.375,300,90.356798
+05301,Los Andes,Valparaíso,1088,831,62632,25700,universo_parcial_no_conciliado_ine,63440,26034,23060,808,98.726356,334,98.717062
+05303,Rinconada,Valparaíso,169,142,11586,4622,universo_parcial_no_conciliado_ine,11855,4728,4043,269,97.730915,106,97.758037
+05304,San Esteban,Valparaíso,300,262,20024,8177,universo_parcial_no_conciliado_ine,20112,8216,7127,88,99.56245,39,99.525316
+05401,La Ligua,Valparaíso,844,729,38902,23916,universo_parcial_no_conciliado_ine,39270,24069,14286,368,99.062898,153,99.364328
+05402,Cabildo,Valparaíso,289,273,19971,7320,universo_parcial_no_conciliado_ine,20015,7339,6777,44,99.780165,19,99.741109
+05403,Papudo,Valparaíso,180,139,7531,8000,universo_parcial_no_conciliado_ine,7561,8022,2713,30,99.603227,22,99.725754
+05404,Petorca,Valparaíso,316,286,10145,5009,universo_parcial_no_conciliado_ine,10206,5037,3817,61,99.402312,28,99.444114
+05502,Calera,Valparaíso,623,498,50072,19426,universo_parcial_no_conciliado_ine,50631,19635,17419,559,98.895933,209,98.935574
+05503,Hijuelas,Valparaíso,209,177,18979,7253,universo_parcial_no_conciliado_ine,19286,7376,6680,307,98.408172,123,98.33243
+05504,La Cruz,Valparaíso,282,245,24818,9815,universo_parcial_no_conciliado_ine,24939,9860,8580,121,99.514816,45,99.543611
+05506,Nogales,Valparaíso,304,273,21515,8155,universo_parcial_no_conciliado_ine,22136,8397,7525,621,97.194615,242,97.118018
+05601,San Antonio,Valparaíso,1690,1428,95886,40538,universo_parcial_no_conciliado_ine,96770,40846,34743,884,99.086494,308,99.245948
+05602,Algarrobo,Valparaíso,598,435,15760,21179,universo_parcial_no_conciliado_ine,16076,21324,6430,316,98.034337,145,99.320015
+05603,Cartagena,Valparaíso,734,638,24247,18068,universo_parcial_no_conciliado_ine,24599,18209,9267,352,98.569048,141,99.225658
+05604,El Quisco,Valparaíso,742,584,18719,18573,universo_parcial_no_conciliado_ine,18971,18702,7696,252,98.671657,129,99.310234
+05605,El Tabo,Valparaíso,558,470,15917,24955,universo_parcial_no_conciliado_ine,16260,25134,6765,343,97.890529,179,99.287817
+05606,Santo Domingo,Valparaíso,317,195,13001,8822,universo_parcial_no_conciliado_ine,13171,8895,4661,170,98.709286,73,99.179314
+05804,Villa Alemana,Valparaíso,1523,1345,138814,54909,universo_parcial_no_conciliado_ine,139571,55220,49954,757,99.457624,311,99.436798
+06101,Rancagua,Libertador General Bernardo O'Higgins,3633,2693,256046,99846,universo_parcial_no_conciliado_ine,257744,100428,92398,1698,99.341207,582,99.42048
+06102,Codegua,Libertador General Bernardo O'Higgins,163,147,13876,5142,universo_parcial_no_conciliado_ine,13955,5181,4654,79,99.433895,39,99.24725
+06103,Coinco,Libertador General Bernardo O'Higgins,105,101,7830,3351,universo_parcial_no_conciliado_ine,7916,3386,2795,86,98.913593,35,98.966332
+06104,Coltauco,Libertador General Bernardo O'Higgins,308,280,21310,8553,universo_parcial_no_conciliado_ine,21373,8586,7549,63,99.705236,33,99.615653
+06105,Doñihue,Libertador General Bernardo O'Higgins,273,248,21817,8333,universo_parcial_no_conciliado_ine,21925,8381,7699,108,99.507412,48,99.427276
+06106,Graneros,Libertador General Bernardo O'Higgins,444,386,35674,12888,universo_parcial_no_conciliado_ine,35938,12964,12105,264,99.265402,76,99.413761
+06107,Las Cabras,Libertador General Bernardo O'Higgins,298,284,27444,14705,universo_parcial_no_conciliado_ine,27554,14760,9823,110,99.600784,55,99.627371
+06108,Machalí,Libertador General Bernardo O'Higgins,914,615,60641,22583,universo_parcial_no_conciliado_ine,60875,22681,20475,234,99.615606,98,99.56792
+06109,Malloa,Libertador General Bernardo O'Higgins,216,185,13820,5709,universo_parcial_no_conciliado_ine,13882,5736,4932,62,99.553378,27,99.529289
+06110,Mostazal,Libertador General Bernardo O'Higgins,359,268,27275,10086,universo_parcial_no_conciliado_ine,27394,10140,9111,119,99.565598,54,99.467456
+06111,Olivar,Libertador General Bernardo O'Higgins,169,142,13825,5212,universo_parcial_no_conciliado_ine,13901,5247,4708,76,99.453277,35,99.332952
+06112,Peumo,Libertador General Bernardo O'Higgins,181,153,14131,5254,universo_parcial_no_conciliado_ine,14243,5305,4864,112,99.213649,51,99.038643
+06113,Pichidegua,Libertador General Bernardo O'Higgins,252,242,20309,7968,universo_parcial_no_conciliado_ine,20363,7991,7248,54,99.734813,23,99.712176
+06114,Quinta de Tilcoco,Libertador General Bernardo O'Higgins,143,133,13500,5231,universo_parcial_no_conciliado_ine,13558,5254,4856,58,99.572208,23,99.562238
+06115,Rengo,Libertador General Bernardo O'Higgins,1002,825,63167,24981,universo_parcial_no_conciliado_ine,63620,25136,22338,453,99.28796,155,99.383355
+06116,Requínoa,Libertador General Bernardo O'Higgins,403,340,29364,10435,universo_parcial_no_conciliado_ine,29508,10491,9833,144,99.511997,56,99.466209
+06117,San Vicente,Libertador General Bernardo O'Higgins,619,561,49377,19205,universo_parcial_no_conciliado_ine,49559,19278,17837,182,99.632761,73,99.62133
+06201,Pichilemu,Libertador General Bernardo O'Higgins,534,482,19618,14902,universo_parcial_no_conciliado_ine,19847,15007,7738,229,98.846173,105,99.300327
+06202,La Estrella,Libertador General Bernardo O'Higgins,102,94,4561,3656,universo_parcial_no_conciliado_ine,4609,3678,1812,48,98.958559,22,99.401849
+06203,Litueche,Libertador General Bernardo O'Higgins,156,145,8813,5437,universo_parcial_no_conciliado_ine,8852,5461,3408,39,99.559422,24,99.56052
+06204,Marchihue,Libertador General Bernardo O'Higgins,156,140,8670,5051,universo_parcial_no_conciliado_ine,8715,5069,3304,45,99.483649,18,99.6449
+06308,Placilla,Libertador General Bernardo O'Higgins,116,110,9355,3717,universo_parcial_no_conciliado_ine,9438,3758,3287,83,99.120576,41,98.908994
+06309,Pumanque,Libertador General Bernardo O'Higgins,87,82,4550,2564,universo_parcial_no_conciliado_ine,4559,2567,1777,9,99.802588,3,99.883132
+06310,Santa Cruz,Libertador General Bernardo O'Higgins,596,501,41065,16398,universo_parcial_no_conciliado_ine,41209,16452,14830,144,99.650562,54,99.671772
+08305,Mulchén,Biobío,480,441,28881,11520,universo_parcial_no_conciliado_ine,29036,11593,10163,155,99.46618,73,99.37031
+08306,Nacimiento,Biobío,385,317,25904,11013,universo_parcial_no_conciliado_ine,26140,11089,9231,236,99.097169,76,99.314636
+08307,Negrete,Biobío,138,119,10692,4408,universo_parcial_no_conciliado_ine,10723,4421,3762,31,99.710902,13,99.705949
+08308,Quilaco,Biobío,85,76,4408,2435,universo_parcial_no_conciliado_ine,4440,2452,1727,32,99.279279,17,99.306688
+08309,Quilleco,Biobío,180,159,9691,4496,universo_parcial_no_conciliado_ine,9700,4502,3582,9,99.907216,6,99.866726
+12301,Porvenir,Magallanes y de la Antártica Chilena,285,253,6511,3422,universo_parcial_no_conciliado_ine,6809,3551,2770,298,95.62344,129,96.367221
+12302,Primavera,Magallanes y de la Antártica Chilena,42,42,398,398,universo_parcial_no_conciliado_ine,431,414,181,33,92.343387,16,96.135266
+12303,Timaukel,Magallanes y de la Antártica Chilena,38,38,155,212,universo_parcial_no_conciliado_ine,157,214,62,2,98.726115,2,99.065421
+07101,Talca,Maule,4059,3159,230638,94751,universo_parcial_no_conciliado_ine,232131,95397,84927,1493,99.356829,646,99.32283
+07102,Constitución,Maule,656,573,46427,23149,universo_parcial_no_conciliado_ine,47004,23408,17554,577,98.772445,259,98.893541
+07103,Curepto,Maule,191,178,9464,5168,universo_parcial_no_conciliado_ine,9519,5199,3788,55,99.422208,31,99.403731
+07104,Empedrado,Maule,120,111,3968,1877,universo_parcial_no_conciliado_ine,3990,1892,1463,22,99.448622,15,99.207188
+09110,Melipeuco,La Araucanía,112,111,6758,3588,universo_parcial_no_conciliado_ine,6796,3614,2624,38,99.440848,26,99.280576
+09111,Nueva Imperial,La Araucanía,525,490,33840,14759,universo_parcial_no_conciliado_ine,33988,14842,12109,148,99.564552,83,99.440776
+09112,Padre Las Casas,La Araucanía,1016,872,80384,32033,universo_parcial_no_conciliado_ine,80656,32154,27708,272,99.662765,121,99.623686
+09113,Perquenco,La Araucanía,141,135,7399,3328,universo_parcial_no_conciliado_ine,7438,3345,2742,39,99.475666,17,99.491779
+09114,Pitrufquén,La Araucanía,457,395,26848,13019,universo_parcial_no_conciliado_ine,27041,13102,10252,193,99.286269,83,99.366509
+09115,Pucón,La Araucanía,459,337,32022,28604,universo_parcial_no_conciliado_ine,32321,28770,12548,299,99.074905,166,99.42301
+09116,Saavedra,La Araucanía,207,194,12794,6710,universo_parcial_no_conciliado_ine,12877,6757,4926,83,99.35544,47,99.304425
+07105,Maule,Maule,970,812,60752,23148,universo_parcial_no_conciliado_ine,61081,23296,20399,329,99.461371,148,99.364698
+07106,Pelarco,Maule,91,89,9084,4013,universo_parcial_no_conciliado_ine,9229,4073,3247,145,98.428866,60,98.526884
+07107,Pencahue,Maule,201,190,9126,4650,universo_parcial_no_conciliado_ine,9181,4682,3421,55,99.400937,32,99.316531
+07108,Río Claro,Maule,259,243,14093,6202,universo_parcial_no_conciliado_ine,14276,6279,5130,183,98.718128,77,98.77369
+07109,San Clemente,Maule,666,619,47050,22174,universo_parcial_no_conciliado_ine,47380,22312,16654,330,99.303504,138,99.381499
+07110,San Rafael,Maule,191,162,10948,4708,universo_parcial_no_conciliado_ine,11230,4788,3923,282,97.488869,80,98.329156
+07201,Cauquenes,Maule,761,713,42545,20125,universo_parcial_no_conciliado_ine,42798,20238,16190,253,99.408851,113,99.441644
+07202,Chanco,Maule,151,147,9429,4432,universo_parcial_no_conciliado_ine,9446,4442,3485,17,99.82003,10,99.774876
+07203,Pelluhue,Maule,203,183,8447,7675,universo_parcial_no_conciliado_ine,8578,7743,3484,131,98.472837,68,99.121787
+07301,Curicó,Maule,2712,2212,158822,61817,universo_parcial_no_conciliado_ine,159968,62225,57321,1146,99.283607,408,99.344315
+07302,Hualañé,Maule,218,200,10740,5179,universo_parcial_no_conciliado_ine,10775,5199,4066,35,99.675174,20,99.615311
+07303,Licantén,Maule,140,115,6865,4480,universo_parcial_no_conciliado_ine,6892,4500,2666,27,99.608241,20,99.555556
+07304,Molina,Maule,748,659,48687,18872,universo_parcial_no_conciliado_ine,48949,18980,17300,262,99.464749,108,99.43098
+07305,Rauco,Maule,193,167,11217,4763,universo_parcial_no_conciliado_ine,11266,4784,4072,49,99.565063,21,99.561037
+07306,Romeral,Maule,246,211,16993,7146,universo_parcial_no_conciliado_ine,17233,7233,6113,240,98.607323,87,98.79718
+07307,Sagrada Familia,Maule,315,297,19306,7478,universo_parcial_no_conciliado_ine,19427,7533,6730,121,99.377156,55,99.269879
+07308,Teno,Maule,456,420,29932,12421,universo_parcial_no_conciliado_ine,30113,12501,10735,181,99.398931,80,99.360051
+07309,Vichuquén,Maule,122,106,4701,4411,universo_parcial_no_conciliado_ine,4716,4422,1892,15,99.681934,11,99.751244
+07401,Linares,Maule,1585,1273,95855,41025,universo_parcial_no_conciliado_ine,96744,41380,35110,889,99.08108,355,99.142098
+07402,Colbún,Maule,397,359,22490,10513,universo_parcial_no_conciliado_ine,22637,10583,8220,147,99.350621,70,99.338562
+07403,Longaví,Maule,353,331,33015,14011,universo_parcial_no_conciliado_ine,33299,14133,11995,284,99.147122,122,99.136772
+07404,Parral,Maule,810,694,45030,20638,universo_parcial_no_conciliado_ine,45323,20794,17034,293,99.353529,156,99.249784
+07405,Retiro,Maule,284,248,22184,10089,universo_parcial_no_conciliado_ine,22310,10149,8218,126,99.435231,60,99.408809
+07406,San Javier,Maule,916,795,48971,21962,universo_parcial_no_conciliado_ine,49559,22233,18058,588,98.813535,271,98.781091
+09117,Teodoro Schmidt,La Araucanía,283,253,15581,7975,universo_parcial_no_conciliado_ine,15639,8008,6048,58,99.629132,33,99.587912
+09118,Toltén,La Araucanía,217,167,9995,4928,universo_parcial_no_conciliado_ine,10041,4954,3857,46,99.541878,26,99.475172
+07407,Villa Alegre,Maule,335,317,17830,8122,universo_parcial_no_conciliado_ine,17919,8164,6674,89,99.50332,42,99.485546
+09119,Vilcún,La Araucanía,476,446,31490,13880,universo_parcial_no_conciliado_ine,31575,13928,11229,85,99.7308,48,99.65537
+09120,Villarrica,La Araucanía,1102,947,67185,42984,universo_parcial_no_conciliado_ine,67737,43229,25155,552,99.185083,245,99.433251
+09121,Cholchol,La Araucanía,198,176,13118,5241,universo_parcial_no_conciliado_ine,13167,5271,4549,49,99.627858,30,99.430848
+09201,Angol,La Araucanía,831,744,52605,21930,universo_parcial_no_conciliado_ine,53022,22100,19220,417,99.213534,170,99.230769
+09202,Collipulli,La Araucanía,431,399,23935,10324,universo_parcial_no_conciliado_ine,24303,10460,8764,368,98.485784,136,98.699809
+09203,Curacautín,La Araucanía,446,389,18452,9873,universo_parcial_no_conciliado_ine,18536,9923,7102,84,99.546828,50,99.49612
+07408,Yerbas Buenas,Maule,304,283,19877,8028,universo_parcial_no_conciliado_ine,20035,8088,7095,158,99.21138,60,99.25816
+08101,Concepción,Biobío,2485,1746,228960,100680,universo_parcial_no_conciliado_ine,230375,101209,91718,1415,99.385784,529,99.477319
+08102,Coronel,Biobío,1997,1607,123262,45578,universo_parcial_no_conciliado_ine,123648,45743,41885,386,99.687823,165,99.639289
+08103,Chiguayante,Biobío,849,637,85709,30599,universo_parcial_no_conciliado_ine,85822,30666,29370,113,99.868332,67,99.781517
+08104,Florida,Biobío,221,214,12780,6679,universo_parcial_no_conciliado_ine,12958,6748,4952,178,98.626331,69,98.977475
+08105,Hualqui,Biobío,354,333,25697,10824,universo_parcial_no_conciliado_ine,25795,10881,8815,98,99.620081,57,99.476151
+08106,Lota,Biobío,875,732,39782,15894,universo_parcial_no_conciliado_ine,39980,15968,13805,198,99.504752,74,99.536573
+08107,Penco,Biobío,576,469,48914,17537,universo_parcial_no_conciliado_ine,48971,17566,16829,57,99.883605,29,99.834908
+09204,Ercilla,La Araucanía,183,164,7610,3733,universo_parcial_no_conciliado_ine,7730,3784,2787,120,98.447607,51,98.65222
+09205,Lonquimay,La Araucanía,182,157,10145,5609,universo_parcial_no_conciliado_ine,10247,5662,3763,102,99.004587,53,99.063935
+09206,Los Sauces,La Araucanía,189,175,7307,3346,universo_parcial_no_conciliado_ine,7348,3373,2716,41,99.442025,27,99.199526
+09207,Lumaco,La Araucanía,206,201,9220,4199,universo_parcial_no_conciliado_ine,9253,4217,3401,33,99.643359,18,99.573156
+09208,Purén,La Araucanía,220,206,12130,5275,universo_parcial_no_conciliado_ine,12184,5300,4515,54,99.556796,25,99.528302
+09209,Renaico,La Araucanía,198,172,10665,4504,universo_parcial_no_conciliado_ine,10686,4519,3834,21,99.803481,15,99.668068
+09210,Traiguén,La Araucanía,402,369,18790,8333,universo_parcial_no_conciliado_ine,18873,8384,7026,83,99.560218,51,99.391698
+09211,Victoria,La Araucanía,733,644,33991,14312,universo_parcial_no_conciliado_ine,34464,14459,12465,473,98.627553,147,98.983332
+10101,Puerto Montt,Los Lagos,4196,3027,268917,112696,universo_parcial_no_conciliado_ine,277040,116072,100163,8123,97.067932,3376,97.09146
+10102,Calbuco,Los Lagos,290,263,36223,15826,universo_parcial_no_conciliado_ine,36474,15942,13410,251,99.311839,116,99.272362
+10103,Cochamó,Los Lagos,85,82,4161,3042,universo_parcial_no_conciliado_ine,4199,3063,1887,38,99.095023,21,99.314398
+08108,San Pedro de la Paz,Biobío,2054,1339,150637,56715,universo_parcial_no_conciliado_ine,150992,56862,52274,355,99.764888,147,99.741479
+08109,Santa Juana,Biobío,264,243,14900,7505,universo_parcial_no_conciliado_ine,14947,7532,5602,47,99.685556,27,99.641529
+08110,Talcahuano,Biobío,2240,1697,146736,53596,universo_parcial_no_conciliado_ine,147322,53813,50931,586,99.602232,217,99.596752
+08111,Tomé,Biobío,909,760,56712,25014,universo_parcial_no_conciliado_ine,56907,25105,20717,195,99.657336,91,99.637522
+08112,Hualpén,Biobío,1451,1076,87418,32161,universo_parcial_no_conciliado_ine,87731,32286,30590,313,99.643228,125,99.612835
+08201,Lebu,Biobío,517,462,25142,10208,universo_parcial_no_conciliado_ine,25246,10238,8777,104,99.588054,30,99.706974
+08202,Arauco,Biobío,648,525,36995,15112,universo_parcial_no_conciliado_ine,37163,15168,13185,168,99.547937,56,99.630802
+08203,Cañete,Biobío,497,463,34480,14442,universo_parcial_no_conciliado_ine,34640,14503,12530,160,99.538106,61,99.579397
+08204,Contulmo,Biobío,101,97,5813,2947,universo_parcial_no_conciliado_ine,5905,2992,2288,92,98.441998,45,98.495989
+08205,Curanilahue,Biobío,526,457,30993,13155,universo_parcial_no_conciliado_ine,31119,13203,11095,126,99.595103,48,99.636446
+08206,Los Alamos,Biobío,425,371,21771,9220,universo_parcial_no_conciliado_ine,21950,9311,7985,179,99.18451,91,99.022661
+08207,Tirúa,Biobío,154,145,10175,4871,universo_parcial_no_conciliado_ine,10208,4896,3607,33,99.676724,25,99.489379
+08301,Los Angeles,Biobío,2814,2266,218267,92611,universo_parcial_no_conciliado_ine,219441,93053,78445,1174,99.465004,442,99.525002
+08302,Antuco,Biobío,77,75,4343,2657,universo_parcial_no_conciliado_ine,4373,2672,1722,30,99.313972,15,99.438623
+08303,Cabrero,Biobío,455,426,31162,13230,universo_parcial_no_conciliado_ine,31256,13270,11389,94,99.699258,40,99.698568
+10104,Fresia,Los Lagos,287,278,12175,6224,universo_parcial_no_conciliado_ine,12320,6288,4853,145,98.823052,64,98.982188
+10105,Frutillar,Los Lagos,474,429,22335,10211,universo_parcial_no_conciliado_ine,22554,10304,8159,219,99.028997,93,99.097438
+10106,Los Muermos,Los Lagos,307,295,17006,8627,universo_parcial_no_conciliado_ine,17162,8697,6657,156,99.091015,70,99.195125
+10107,Llanquihue,Los Lagos,406,351,17872,6874,universo_parcial_no_conciliado_ine,18088,6960,6206,216,98.805838,86,98.764368
+10108,Maullín,Los Lagos,274,239,15015,7524,universo_parcial_no_conciliado_ine,15063,7559,5960,48,99.681338,35,99.536976
+10109,Puerto Varas,Los Lagos,760,648,51628,24642,universo_parcial_no_conciliado_ine,52942,25207,19108,1314,97.518039,565,97.758559
+10201,Castro,Los Lagos,574,499,45662,20535,universo_parcial_no_conciliado_ine,46997,21192,17911,1335,97.159393,657,96.899773
+10202,Ancud,Los Lagos,566,525,39993,19409,universo_parcial_no_conciliado_ine,40949,19862,15668,956,97.665389,453,97.719263
+10203,Chonchi,Los Lagos,176,167,15983,8235,universo_parcial_no_conciliado_ine,16078,8288,6355,95,99.40913,53,99.360521
+10204,Curaco de Vélez,Los Lagos,62,56,3416,1801,universo_parcial_no_conciliado_ine,3662,1915,1423,246,93.282359,114,94.046997
+10205,Dalcahue,Los Lagos,185,178,14659,7126,universo_parcial_no_conciliado_ine,14894,7223,5610,235,98.422183,97,98.657068
+12401,Natales,Magallanes y de la Antártica Chilena,568,439,23835,11086,universo_parcial_no_conciliado_ine,24152,11223,9490,317,98.687479,137,98.779293
+12402,Torres del Paine,Magallanes y de la Antártica Chilena,59,55,197,300,universo_parcial_no_conciliado_ine,203,304,100,6,97.044335,4,98.684211
+13502,Alhué,Metropolitana de Santiago,177,162,7739,3301,universo_parcial_no_conciliado_ine,7768,3316,2770,29,99.626674,15,99.547648
+13503,Curacaví,Metropolitana de Santiago,342,307,34323,13919,universo_parcial_no_conciliado_ine,35165,14226,12001,842,97.605574,307,97.841979
+13504,María Pinto,Metropolitana de Santiago,179,169,15249,5837,universo_parcial_no_conciliado_ine,15352,5881,5247,103,99.329078,44,99.251828
+08304,Laja,Biobío,373,319,23599,10048,universo_parcial_no_conciliado_ine,23706,10091,8562,107,99.548637,43,99.573878
+08310,San Rosendo,Biobío,84,74,3570,1862,universo_parcial_no_conciliado_ine,3575,1867,1322,5,99.86014,5,99.732191
+08311,Santa Bárbara,Biobío,172,160,14004,6359,universo_parcial_no_conciliado_ine,14075,6395,5215,71,99.49556,36,99.43706
+08312,Tucapel,Biobío,387,352,15664,7759,universo_parcial_no_conciliado_ine,15729,7795,6176,65,99.586751,36,99.538165
+08313,Yumbel,Biobío,427,396,23053,14056,universo_parcial_no_conciliado_ine,23170,14112,8890,117,99.495037,56,99.603175
+08314,Alto Biobío,Biobío,66,60,5946,2745,universo_parcial_no_conciliado_ine,6016,2776,2029,70,98.836436,31,98.883285
+09101,Temuco,La Araucanía,4723,3553,290661,128272,universo_parcial_no_conciliado_ine,292518,129071,110496,1857,99.365167,799,99.380961
+09102,Carahue,La Araucanía,381,350,24858,11605,universo_parcial_no_conciliado_ine,24957,11657,9090,99,99.603318,52,99.553916
+09103,Cunco,La Araucanía,414,384,18939,10427,universo_parcial_no_conciliado_ine,19177,10541,7324,238,98.75893,114,98.918509
+09104,Curarrehue,La Araucanía,104,91,7687,4406,universo_parcial_no_conciliado_ine,7733,4432,2906,46,99.405147,26,99.413357
+09105,Freire,La Araucanía,392,367,25994,12524,universo_parcial_no_conciliado_ine,26164,12597,9721,170,99.350252,73,99.420497
+09106,Galvarino,La Araucanía,195,165,12611,5434,universo_parcial_no_conciliado_ine,12710,5476,4515,99,99.221086,42,99.233017
+09107,Gorbea,La Araucanía,239,230,13990,6631,universo_parcial_no_conciliado_ine,14148,6702,5583,158,98.883234,71,98.940615
+09108,Lautaro,La Araucanía,887,750,41653,18089,universo_parcial_no_conciliado_ine,41936,18221,14817,283,99.325162,132,99.275561
+09109,Loncoche,La Araucanía,525,458,24889,12253,universo_parcial_no_conciliado_ine,25158,12376,9568,269,98.930758,123,99.006141
+10206,Puqueldón,Los Lagos,58,54,4026,2081,universo_parcial_no_conciliado_ine,4048,2093,1556,22,99.456522,12,99.42666
+10207,Queilén,Los Lagos,86,76,5669,3130,universo_parcial_no_conciliado_ine,5690,3142,2237,21,99.630931,12,99.618078
+10208,Quellón,Los Lagos,317,290,27791,13162,universo_parcial_no_conciliado_ine,28460,13474,10859,669,97.649332,312,97.684429
+10209,Quemchi,Los Lagos,136,134,8352,4623,universo_parcial_no_conciliado_ine,8409,4652,3373,57,99.322155,29,99.376612
+10210,Quinchao,Los Lagos,128,121,7625,4115,universo_parcial_no_conciliado_ine,7678,4153,3011,53,99.309716,38,99.084999
+10301,Osorno,Los Lagos,2830,2265,162441,66968,universo_parcial_no_conciliado_ine,166455,68763,62545,4014,97.588537,1795,97.389585
+10302,Puerto Octay,Los Lagos,356,334,8737,5231,universo_parcial_no_conciliado_ine,8865,5294,3349,128,98.55612,63,98.809974
+10303,Purranque,Los Lagos,500,456,19306,8619,universo_parcial_no_conciliado_ine,19542,8707,7304,236,98.792345,88,98.989319
+10304,Puyehue,Los Lagos,284,258,11532,5900,universo_parcial_no_conciliado_ine,11712,5986,4404,180,98.463115,86,98.563314
+10305,Río Negro,Los Lagos,335,321,13663,6394,universo_parcial_no_conciliado_ine,13874,6493,5269,211,98.47917,99,98.475281
+10306,San Juan de la Costa,Los Lagos,180,174,7627,6716,universo_parcial_no_conciliado_ine,7776,6797,3340,149,98.083848,81,98.808298
+10307,San Pablo,Los Lagos,274,268,10751,5070,universo_parcial_no_conciliado_ine,10883,5133,4192,132,98.787099,63,98.772648
+10401,Chaitén,Los Lagos,259,126,3939,2518,universo_parcial_no_conciliado_ine,4025,2562,1676,86,97.863354,44,98.282592
+10402,Futaleufú,Los Lagos,73,67,3057,1785,universo_parcial_no_conciliado_ine,3062,1794,1333,5,99.836708,9,99.498328
+10403,Hualaihué,Los Lagos,155,146,9401,5177,universo_parcial_no_conciliado_ine,9480,5218,3709,79,99.166667,41,99.214258
+10404,Palena,Los Lagos,57,53,1863,1290,universo_parcial_no_conciliado_ine,1903,1309,868,40,97.898056,19,98.54851
+13101,Santiago,Metropolitana de Santiago,1711,1293,432081,236565,universo_parcial_no_conciliado_ine,438856,239265,206458,6775,98.456213,2700,98.871544
+13102,Cerrillos,Metropolitana de Santiago,985,701,81648,30443,universo_parcial_no_conciliado_ine,85041,31656,28186,3393,96.01016,1213,96.168183
+13103,Cerro Navia,Metropolitana de Santiago,1266,1114,124888,39200,universo_parcial_no_conciliado_ine,127250,40088,41864,2362,98.143811,888,97.784873
+13505,San Pedro,Metropolitana de Santiago,122,114,11015,5317,universo_parcial_no_conciliado_ine,11108,5360,3973,93,99.162766,43,99.197761
+13601,Talagante,Metropolitana de Santiago,834,684,74653,26796,universo_parcial_no_conciliado_ine,76429,27535,24425,1776,97.676275,739,97.316143
+13104,Conchalí,Metropolitana de Santiago,1418,1111,120365,38336,universo_parcial_no_conciliado_ine,121587,38829,40727,1222,98.994958,493,98.73033
+13105,El Bosque,Metropolitana de Santiago,1449,1231,151990,49136,universo_parcial_no_conciliado_ine,155257,50351,50233,3267,97.895747,1215,97.58694
+13106,Estación Central,Metropolitana de Santiago,1290,1023,179223,75310,universo_parcial_no_conciliado_ine,181049,76025,67722,1826,98.991433,715,99.05952
+13116,Lo Espejo,Metropolitana de Santiago,807,670,85958,26875,universo_parcial_no_conciliado_ine,87295,27356,27387,1337,98.468412,481,98.241702
+12202,Antártica,Magallanes y de la Antártica Chilena,,,,,sin_registros,60,4,0,,,,
+13107,Huechuraba,Metropolitana de Santiago,1087,650,100699,30711,universo_parcial_no_conciliado_ine,101808,31102,31965,1109,98.910695,391,98.742846
+13108,Independencia,Metropolitana de Santiago,577,469,115162,49440,universo_parcial_no_conciliado_ine,116943,50346,45411,1781,98.477036,906,98.200453
+13109,La Cisterna,Metropolitana de Santiago,712,542,101845,41035,universo_parcial_no_conciliado_ine,103157,41616,38042,1312,98.728152,581,98.603902
+13110,La Florida,Metropolitana de Santiago,3585,2802,371233,142119,universo_parcial_no_conciliado_ine,374836,143650,133631,3603,99.03878,1531,98.934215
+13111,La Granja,Metropolitana de Santiago,1230,912,110812,36249,universo_parcial_no_conciliado_ine,112022,36699,37118,1210,98.919855,450,98.773809
+13112,La Pintana,Metropolitana de Santiago,1609,1316,173448,52388,universo_parcial_no_conciliado_ine,175421,53031,53951,1973,98.875277,643,98.787502
+13117,Lo Prado,Metropolitana de Santiago,893,738,90079,30490,universo_parcial_no_conciliado_ine,91290,31009,31862,1211,98.673458,519,98.326292
+13113,La Reina,Metropolitana de Santiago,817,609,89300,31356,universo_parcial_no_conciliado_ine,89870,31640,30574,570,99.365751,284,99.102402
+13114,Las Condes,Metropolitana de Santiago,2285,1461,292863,127632,universo_parcial_no_conciliado_ine,296134,129033,116176,3271,98.895432,1401,98.914231
+13115,Lo Barnechea,Metropolitana de Santiago,1262,525,109551,35385,universo_parcial_no_conciliado_ine,112620,36387,32458,3069,97.274907,1002,97.246269
+13118,Macul,Metropolitana de Santiago,1020,776,122712,50238,universo_parcial_no_conciliado_ine,123800,50722,47555,1088,99.121163,484,99.045779
+13120,Ñuñoa,Metropolitana de Santiago,1323,973,239730,120585,universo_parcial_no_conciliado_ine,241467,121519,108555,1737,99.280647,934,99.231396
+13121,Pedro Aguirre Cerda,Metropolitana de Santiago,1077,868,94610,30436,universo_parcial_no_conciliado_ine,96062,31034,32328,1452,98.488476,598,98.073081
+13119,Maipú,Metropolitana de Santiago,5893,4712,498041,167104,universo_parcial_no_conciliado_ine,503635,169373,167383,5594,98.889275,2269,98.660353
+13202,Pirque,Metropolitana de Santiago,265,237,27639,9701,universo_parcial_no_conciliado_ine,29060,10189,9183,1421,95.110117,488,95.210521
+13203,San José de Maipo,Metropolitana de Santiago,208,187,16357,7562,universo_parcial_no_conciliado_ine,17441,8027,6368,1084,93.78476,465,94.207051
+13301,Colina,Metropolitana de Santiago,1941,1167,170364,53753,universo_parcial_no_conciliado_ine,173293,54790,50926,2929,98.309799,1037,98.107319
+13122,Peñalolén,Metropolitana de Santiago,2355,1630,232654,73930,universo_parcial_no_conciliado_ine,236478,75509,76078,3824,98.382936,1579,97.908859
+13123,Providencia,Metropolitana de Santiago,881,620,142742,75834,universo_parcial_no_conciliado_ine,143974,76476,69157,1232,99.14429,642,99.160521
+13302,Lampa,Metropolitana de Santiago,1490,1073,143119,49536,universo_parcial_no_conciliado_ine,145160,50284,45445,2041,98.593965,748,98.512449
+13303,Tiltil,Metropolitana de Santiago,299,246,19511,8139,universo_parcial_no_conciliado_ine,19742,8234,6585,231,98.829906,95,98.846247
+13401,San Bernardo,Metropolitana de Santiago,3450,2582,300432,99731,universo_parcial_no_conciliado_ine,306371,102253,98580,5939,98.061501,2522,97.533569
+13402,Buin,Metropolitana de Santiago,1567,1115,114412,41484,universo_parcial_no_conciliado_ine,116969,42459,37620,2557,97.813951,975,97.703667
+13124,Pudahuel,Metropolitana de Santiago,2211,1764,224986,72656,universo_parcial_no_conciliado_ine,227820,73709,74144,2834,98.756035,1053,98.571409
+13125,Quilicura,Metropolitana de Santiago,2090,1451,203623,66256,universo_parcial_no_conciliado_ine,205624,66994,65059,2001,99.026865,738,98.898409
+13126,Quinta Normal,Metropolitana de Santiago,854,742,127669,46076,universo_parcial_no_conciliado_ine,129351,46815,45700,1682,98.699662,739,98.421446
+13127,Recoleta,Metropolitana de Santiago,1352,1064,150729,54304,universo_parcial_no_conciliado_ine,154615,55881,55579,3886,97.48666,1577,97.177932
+13128,Renca,Metropolitana de Santiago,1453,1053,142305,46008,universo_parcial_no_conciliado_ine,143622,46455,46397,1317,99.08301,447,99.037778
+13129,San Joaquín,Metropolitana de Santiago,982,798,94824,33528,universo_parcial_no_conciliado_ine,95602,33856,33461,778,99.186209,328,99.031191
+13130,San Miguel,Metropolitana de Santiago,630,532,149778,65322,universo_parcial_no_conciliado_ine,150829,65828,60243,1051,99.303184,506,99.23133
+13131,San Ramón,Metropolitana de Santiago,822,683,74802,23355,universo_parcial_no_conciliado_ine,76002,23821,24963,1200,98.421094,466,98.043743
+13132,Vitacura,Metropolitana de Santiago,1002,600,85380,34125,universo_parcial_no_conciliado_ine,86420,34538,31114,1040,98.796575,413,98.804216
+13403,Calera de Tango,Metropolitana de Santiago,301,280,24423,8029,universo_parcial_no_conciliado_ine,25491,8406,7852,1068,95.810286,377,95.515108
+13404,Paine,Metropolitana de Santiago,669,592,76737,29998,universo_parcial_no_conciliado_ine,78828,30818,25871,2091,97.347389,820,97.339217
+13501,Melipilla,Metropolitana de Santiago,1428,1175,131467,50378,universo_parcial_no_conciliado_ine,136325,52240,46457,4858,96.436457,1862,96.435681
+13201,Puente Alto,Metropolitana de Santiago,6161,4950,560713,187499,universo_parcial_no_conciliado_ine,568086,190374,182855,7373,98.702133,2875,98.489815
+13602,El Monte,Metropolitana de Santiago,360,323,36913,13140,universo_parcial_no_conciliado_ine,37497,13374,12141,584,98.442542,234,98.250336
+13603,Isla de Maipo,Metropolitana de Santiago,467,410,38398,14203,universo_parcial_no_conciliado_ine,39274,14531,12989,876,97.769517,328,97.742757
+13604,Padre Hurtado,Metropolitana de Santiago,886,689,79514,28140,universo_parcial_no_conciliado_ine,81243,28793,26139,1729,97.871817,653,97.732088
+13605,Peñaflor,Metropolitana de Santiago,871,698,93036,32479,universo_parcial_no_conciliado_ine,94402,33046,30713,1366,98.552997,567,98.28421
+14101,Valdivia,Los Ríos,2359,1745,167678,71878,universo_parcial_no_conciliado_ine,170043,72877,63026,2365,98.609175,999,98.629197
+14102,Corral,Los Ríos,98,91,5395,3310,universo_parcial_no_conciliado_ine,5501,3360,2131,106,98.073078,50,98.511905
+14103,Lanco,Los Ríos,283,253,16638,7670,universo_parcial_no_conciliado_ine,16876,7784,6432,238,98.589713,114,98.535457
+14104,Los Lagos,Los Ríos,416,358,21244,9486,universo_parcial_no_conciliado_ine,21431,9573,7908,187,99.127432,87,99.091194
+14105,Máfil,Los Ríos,123,113,8057,3428,universo_parcial_no_conciliado_ine,8074,3441,2949,17,99.789448,13,99.622203
+14106,Mariquina,Los Ríos,390,358,22755,10186,universo_parcial_no_conciliado_ine,22973,10274,8223,218,99.05106,88,99.143469
+14107,Paillaco,Los Ríos,383,352,19625,8365,universo_parcial_no_conciliado_ine,19802,8443,7294,177,99.106151,78,99.076158
+14108,Panguipulli,Los Ríos,655,579,34449,19740,universo_parcial_no_conciliado_ine,35098,20022,13315,649,98.150892,282,98.591549
+14201,La Unión,Los Ríos,660,569,38486,17003,universo_parcial_no_conciliado_ine,38907,17156,14579,421,98.917933,153,99.108184
+14202,Futrono,Los Ríos,205,194,15531,7886,universo_parcial_no_conciliado_ine,15635,7932,5761,104,99.334826,46,99.420071
+14203,Lago Ranco,Los Ríos,193,182,10391,6191,universo_parcial_no_conciliado_ine,10527,6248,4090,136,98.708084,57,99.087708
+14204,Río Bueno,Los Ríos,728,635,33271,16324,universo_parcial_no_conciliado_ine,33363,16369,12935,92,99.724245,45,99.72509
+15101,Arica,Arica y Parinacota,3430,2608,234716,82603,universo_parcial_no_conciliado_ine,241653,84989,79338,6937,97.129355,2386,97.192578
+15102,Camarones,Arica y Parinacota,57,57,824,1011,universo_parcial_no_conciliado_ine,861,1035,437,37,95.702671,24,97.681159
+15201,Putre,Arica y Parinacota,161,151,1399,1781,universo_parcial_no_conciliado_ine,1547,1853,619,148,90.433096,72,96.114409
+15202,General Lagos,Arica y Parinacota,87,87,491,616,universo_parcial_no_conciliado_ine,508,624,226,17,96.653543,8,98.717949
+16101,Chillán,Ñuble,2818,2229,188456,80165,universo_parcial_no_conciliado_ine,190382,81042,70003,1926,98.98835,877,98.917845
+16102,Bulnes,Ñuble,368,324,23590,10438,universo_parcial_no_conciliado_ine,23863,10531,8771,273,98.855969,93,99.116893
+16103,Chillán Viejo,Ñuble,439,392,32505,12945,universo_parcial_no_conciliado_ine,32688,13027,11738,183,99.440162,82,99.370538
+16104,El Carmen,Ñuble,167,147,13139,6178,universo_parcial_no_conciliado_ine,13186,6212,5008,47,99.643561,34,99.452672
+16105,Pemuco,Ñuble,161,140,8912,4194,universo_parcial_no_conciliado_ine,8930,4204,3243,18,99.798432,10,99.762131
+16106,Pinto,Ñuble,180,172,12230,7530,universo_parcial_no_conciliado_ine,12502,7664,4774,272,97.824348,134,98.251566
+16107,Quillón,Ñuble,350,309,19061,13427,universo_parcial_no_conciliado_ine,19165,13489,7523,104,99.457344,62,99.540366
+16108,San Ignacio,Ñuble,249,246,17334,7957,universo_parcial_no_conciliado_ine,17405,7990,6620,71,99.592071,33,99.586984
+16109,Yungay,Ñuble,293,269,18501,10245,universo_parcial_no_conciliado_ine,18680,10342,7309,179,99.041756,97,99.062077
+16201,Quirihue,Ñuble,258,242,11712,5606,universo_parcial_no_conciliado_ine,11746,5628,4642,34,99.71054,22,99.609097
+16202,Cobquecura,Ñuble,159,151,5483,3885,universo_parcial_no_conciliado_ine,5495,3897,2305,12,99.78162,12,99.692071
+16203,Coelemu,Ñuble,237,220,15803,7045,universo_parcial_no_conciliado_ine,15895,7087,5638,92,99.421202,42,99.407366
+16204,Ninhue,Ñuble,95,91,5756,2903,universo_parcial_no_conciliado_ine,5763,2908,2308,7,99.878535,5,99.828061
+16205,Portezuelo,Ñuble,112,108,5188,2694,universo_parcial_no_conciliado_ine,5203,2700,2045,15,99.711705,6,99.777778
+16206,Ranquil,Ñuble,123,119,6365,3490,universo_parcial_no_conciliado_ine,6508,3563,2615,143,97.802704,73,97.951165
+16207,Treguaco,Ñuble,104,101,6113,3048,universo_parcial_no_conciliado_ine,6124,3053,2336,11,99.820379,5,99.836227
+16301,San Carlos,Ñuble,867,796,55482,23739,universo_parcial_no_conciliado_ine,55847,23905,20672,365,99.346429,166,99.305585
+16302,Coihueco,Ñuble,324,313,29605,12062,universo_parcial_no_conciliado_ine,29766,12130,10468,161,99.459114,68,99.439406
+16303,Ñiquén,Ñuble,143,127,12746,5987,universo_parcial_no_conciliado_ine,12797,6008,4920,51,99.601469,21,99.650466
+16304,San Fabián,Ñuble,80,76,5231,3129,universo_parcial_no_conciliado_ine,5245,3137,2022,14,99.733079,8,99.744979
+16305,San Nicolás,Ñuble,219,202,14994,6284,universo_parcial_no_conciliado_ine,15099,6328,5442,105,99.30459,44,99.304678

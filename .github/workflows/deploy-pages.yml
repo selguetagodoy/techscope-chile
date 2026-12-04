@@ -10,6 +10,7 @@ on:
       - 'src/techscope/connectivity_integration.py'
       - 'tests/connectivity_smoke.py'
       - 'src/techscope/rnc_instruments.py'
+      - 'src/techscope/rnc_atlas.py'
       - 'data/rnc/**'
       - 'src/techscope/indexnow.py'
       - '.github/workflows/deploy-pages.yml'

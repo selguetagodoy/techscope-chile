@@ -302,11 +302,15 @@ def build(site, source):
     intelligence, intelligence_meta = territorial_intelligence(source, dest)
     from .rnc_instruments import integrate
     instruments, instrument_files = integrate(dest)
+    from .rnc_atlas import integrate as integrate_atlas
+    atlas_html, atlas_files = integrate_atlas(dest)
+    instruments += atlas_html
+    instrument_files.extend(atlas_files)
     html = html.replace("</main>", intelligence+instruments+open_data_html()+"</main>", 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
     html = premium_editorial(html, period, values, latest_quality)
-    html = html.replace('<a href="#datos-abiertos">07 · Datos abiertos</a></nav>', '<a href="#instrumentos-rnc">07 · Instrumentos</a><a href="#datos-abiertos">08 · Datos abiertos</a></nav>', 1)
+    html = html.replace('<a href="#datos-abiertos">07 · Datos abiertos</a></nav>', '<a href="#instrumentos-rnc">07 · Instrumentos</a><a href="#atlas-integrado">08 · Atlas integrado</a><a href="#datos-abiertos">09 · Datos abiertos</a></nav>', 1)
     # Native mobile section index; desktop retains the original horizontal navigation.
     nav_match = re.search(r'<nav class="dashboard-nav"[^>]*>([\s\S]*?)</nav>', html)
     if not nav_match:
@@ -383,7 +387,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         resource=dest/item["path"]
         if not resource.is_file() or resource.stat().st_size!=item["bytes"] or hashlib.sha256(resource.read_bytes()).hexdigest()!=item["sha256"]:
             raise RuntimeError("Connectivity publication integrity failure: "+item["path"])
-    for marker in ('id="hallazgos-editoriales"', 'id="gap-editorial-title"', 'id="inteligencia-territorial"', 'id="instrumentos-rnc"', 'id="datos-abiertos"'):
+    for marker in ('id="hallazgos-editoriales"', 'id="gap-editorial-title"', 'id="inteligencia-territorial"', 'id="instrumentos-rnc"', 'id="atlas-integrado"', 'id="datos-abiertos"'):
         if final_html.count(marker)!=1:
             raise RuntimeError("Missing or duplicated editorial section: "+marker)
     for marker in ("lead-5g","lead-share","lead-speed","lead-latency"):

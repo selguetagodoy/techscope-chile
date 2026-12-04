@@ -1,0 +1,27 @@
+{
+  "source": "https://services.arcgis.com/r7t1P5pnkoOLRdhr/arcgis/rest/services/Microdatos_Censo_2024/FeatureServer",
+  "scope": "MZ_BASE_CENSO=1",
+  "key": [
+    "CUT",
+    "MANZENT"
+  ],
+  "layers": [
+    {
+      "layer": 0,
+      "rows": 168295,
+      "unique_keys": 168295,
+      "duplicate_keys": 0,
+      "null_keys": 0
+    },
+    {
+      "layer": 1,
+      "rows": 28352,
+      "unique_keys": 28352,
+      "duplicate_keys": 0,
+      "null_keys": 0
+    }
+  ],
+  "cross_layer_duplicate_keys": 0,
+  "unique_union": 196647,
+  "note": "Only aggregate diagnostics; no keys published. Distinct keys do not prove polygons are spatially nonoverlapping or population universes identical."
+}
