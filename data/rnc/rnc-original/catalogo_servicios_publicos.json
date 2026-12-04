@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Antenas_afectadas_febrero_2024___Coberturas_Móviles_región_de_Valparaíso",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Antenas_afectadas_febrero_2024___Coberturas_Móviles_región_de_Valparaíso",
+    "type": "MapServer"
+  },
+  {
+    "name": "Claro_4G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Claro_4G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Claro_5G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Claro_5G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Cobertura_CLARO_LLCC_C5G2024",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Cobertura_CLARO_LLCC_C5G2024",
+    "type": "MapServer"
+  },
+  {
+    "name": "Cobertura_ENTEL_LLCC_C5G2023",
+    "type": "MapServer"
+  },
+  {
+    "name": "Cobertura_Nacional_ENTEL_E1_C5G2023",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_2016___2017",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_Concurso_5G_2021",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Coberturas_Concurso_5G_2021",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_Concurso_5G_2024",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Coberturas_Concurso_5G_2024",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_dic_2023",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2018",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2019",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2021",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2021",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2022",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Coberturas_diciembre_2022",
+    "type": "MapServer"
+  },
+  {
+    "name": "Coberturas_Móviles_región_de_OHiggins",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Coberturas_Móviles_región_de_OHiggins",
+    "type": "MapServer"
+  },
+  {
+    "name": "Entel_4G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Entel_4G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Entel_5G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Entel_5G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Base_Claro",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Base_Claro",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Base_Entel",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Base_Entel",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Base_Movistar",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Base_Movistar",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Base_Wom",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Base_Wom",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_CRM_Julio2025_dpa",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_CRM_Julio2025_dpa",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Claro_100624",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Claro_100624",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Claro",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Claro",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Entel_100624",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Entel_100624",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Entel",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Entel",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Movistar_100624",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Movistar_100624",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Movistar",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Movistar",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Wom_100624",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Wom_100624",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Wom",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_Eficiencia_Wom",
+    "type": "MapServer"
+  },
+  {
+    "name": "Estaciones_STI_abril_mayo_2024_dpa",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Estaciones_STI_abril_mayo_2024_dpa",
+    "type": "MapServer"
+  },
+  {
+    "name": "Fibra_Óptica_COTEL",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Fibra_Óptica_COTEL",
+    "type": "MapServer"
+  },
+  {
+    "name": "Movistar_4G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Movistar_4G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Movistar_5G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Movistar_5G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of214_Accesos_Entidades",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of214_Accesos_Entidades",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of214_Accesos_Manzanas",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of214_Accesos_Manzanas",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Claro_RedAcceso_HFC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Claro_RedAcceso_HFC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Claro_RedAcceso",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Claro_RedAcceso",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_CTR_RedAcceso",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_CTR_RedAcceso",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Entel_RedAcceso_distribucion",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Entel_RedAcceso_distribucion",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Entel_RedAcceso_primarias",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Entel_RedAcceso_primarias",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_GTD_RED_ACCESO_CN",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_GTD_RED_ACCESO_CN",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_GTD_RED_ACCESO_TS",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_GTD_RED_ACCESO_TS",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Infraco_RedAcceso",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Infraco_RedAcceso",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_Mundo_RedAcceso",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_Mundo_RedAcceso",
+    "type": "MapServer"
+  },
+  {
+    "name": "Of468_VTR_RedAcceso_FTTH",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Of468_VTR_RedAcceso_FTTH",
+    "type": "MapServer"
+  },
+  {
+    "name": "Red_Acceso_ClaroVTR",
+    "type": "MapServer"
+  },
+  {
+    "name": "Wom_4G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Wom_4G_jun25_RNC",
+    "type": "MapServer"
+  },
+  {
+    "name": "Wom_5G_jun25_RNC",
+    "type": "FeatureServer"
+  },
+  {
+    "name": "Wom_5G_jun25_RNC",
+    "type": "MapServer"
+  }
+]
