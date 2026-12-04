@@ -24,6 +24,11 @@
       "path": "piloto_claro_4g.csv",
       "rows": 24,
       "sha256": "66b2fe8d0ac788baf3cd3ac3dd8c87333b50f22fe7933b3995265e588dfe2b14"
+    },
+    {
+      "path": "historico_rnc_2016_2022_catalogo.csv",
+      "rows": 81,
+      "sha256": "b60d96358f8b53082425756aa543efab818a2b492ab65fc1b2645537a3fc167f"
     }
   ],
   "infraco_source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Infraco_RedAcceso/MapServer/0",
