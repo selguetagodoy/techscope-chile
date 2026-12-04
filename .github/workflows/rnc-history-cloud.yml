@@ -1,0 +1,98 @@
+name: RNC historical acquisition batch
+on:
+  push:
+    branches: ['research/rnc-history-cloud-20261204']
+    paths: ['.github/workflows/rnc-history-cloud.yml']
+permissions:
+  contents: read
+jobs:
+  historical:
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        shard: [0, 1]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      RNC_SHARD: ${{ matrix.shard }}
+      RNC_SHARDS: '2'
+      RNC_WORKDIR: ${{ github.workspace }}/rnc-scratch
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'shapely==2.1.2' 'numpy>=2,<3' 'pyproj>=3.7,<4' requests
+      - name: Prepare pinned public boundaries and validated catalog
+        run: |
+          mkdir -p "$RNC_WORKDIR/historical_catalog_audit"
+          curl --fail --retry 2 -L 'https://raw.githubusercontent.com/selguetagodoy/Chile-Digital-Inclusion/70649a86311823beb6b5186042768a3569d852cc/geo/chile_communes.geojson' -o "$RNC_WORKDIR/chile_communes.geojson"
+          python - <<'PY'
+          import csv,json,os,pathlib,collections
+          w=pathlib.Path('data/rnc/research-warehouse');d=pathlib.Path(os.environ['RNC_WORKDIR'])/'historical_catalog_audit'
+          fields=collections.defaultdict(list)
+          with (w/'historical_catalog_fields.csv').open(encoding='utf8') as f:
+              for r in csv.DictReader(f):fields[r['url']].append({'name':r['campo_original'],'type':r['tipo_original'],'alias':r['alias_original']})
+          with (w/'historical_catalog_complete.csv').open(encoding='utf8') as f:
+              rows=list(csv.DictReader(f))
+          assert len(rows)==125
+          for r in rows:
+              r['source_count']=int(r['source_count']);r['fields']=fields[r['url']]
+              (d/(r['servicio']+'__'+r['capa']+'.json')).write_text(json.dumps(r,ensure_ascii=False),encoding='utf8')
+          PY
+      - name: Recover original geometries with source-ID checkpointing
+        run: python -u scripts/historical_cloud_queue.py 30
+      - name: Preserve only aggregate results and failure audit
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rnc-history-${{ matrix.shard }}
+          path: rnc-scratch/historical_by_source/
+          if-no-files-found: warn
+          retention-days: 14
+  consolidate:
+    needs: historical
+    if: always() && !cancelled()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: rnc-history-*
+          path: result
+          merge-multiple: true
+      - name: Validate and preserve source-identified results
+        run: |
+          python - <<'PY'
+          import pathlib,csv,json,hashlib,shutil
+          out=pathlib.Path('data/rnc/historical-cloud');out.mkdir(parents=True,exist_ok=True)
+          src=pathlib.Path('result')
+          catalog={r['url']:r for r in csv.DictReader(open('data/rnc/research-warehouse/historical_catalog_complete.csv',encoding='utf8'))}
+          done=[]
+          for p in sorted(src.glob('*.csv')):
+              md=p.with_suffix('.metadata.json')
+              if not md.exists():continue
+              m=json.loads(md.read_bytes());assert m['source'] in catalog
+              a=list(csv.DictReader(p.open(encoding='utf8')))
+              assert len(a)==346 and len({r['codigo_comuna'] for r in a})==346
+              assert sum(x['count'] for x in m['pages'])==m['source_count']==int(catalog[m['source']]['source_count'])
+              assert m['csv_sha256']==hashlib.sha256(p.read_bytes()).hexdigest()
+              assert all(r['cobertura_territorial_pct']=='' if r['codigo_comuna']=='12202' else 0<=float(r['cobertura_territorial_pct'])<=100 for r in a)
+              for f in (p,md):shutil.copyfile(f,out/f.name)
+              done.append({'source':m['source'],'file':p.name,'rows':len(a),'sha256':m['csv_sha256']})
+          for p in src.glob('*.failure.json'):shutil.copyfile(p,out/p.name)
+          (out/'manifest.json').write_text(json.dumps({'layers':done,'count':len(done),'notes':'Original public query without requested simplification. No commercial coverage inference. Failed layers remain separate.'},indent=2)+'\n',encoding='utf8')
+          print('VERIFIED_LAYERS',len(done))
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/rnc/historical-cloud
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store validated historical source-layer aggregates'
+            git push origin HEAD:refs/heads/research/rnc-history-cloud-20261204
+          fi
