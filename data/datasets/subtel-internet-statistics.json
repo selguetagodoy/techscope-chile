@@ -2,7 +2,7 @@
   "source_id": "subtel-internet-statistics",
   "source": "SUBTEL",
   "source_url": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
-  "captured_at": "2026-12-03T14:45:51-03:00",
+  "captured_at": "2026-12-03T22:43:26-03:00",
   "indicators": [
     {
       "id": "subtel-fixed-internet",
@@ -11,10 +11,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2000-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2000-12",
@@ -838,15 +838,27 @@
         },
         {
           "period": "2026-04",
-          "value": 4882109
+          "value": 4882768
         },
         {
           "period": "2026-05",
-          "value": 4887554
+          "value": 4888213
         },
         {
           "period": "2026-06",
-          "value": 4904397
+          "value": 4905056
+        },
+        {
+          "period": "2026-07",
+          "value": 4912359
+        },
+        {
+          "period": "2026-08",
+          "value": 4879160
+        },
+        {
+          "period": "2026-09",
+          "value": 4935966
         }
       ]
     },
@@ -857,10 +869,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2010-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2010-01",
@@ -1644,15 +1656,27 @@
         },
         {
           "period": "2026-04",
-          "value": 4207150
+          "value": 4207163
         },
         {
           "period": "2026-05",
-          "value": 4239305
+          "value": 4239318
         },
         {
           "period": "2026-06",
-          "value": 4279547
+          "value": 4279560
+        },
+        {
+          "period": "2026-07",
+          "value": 4304372
+        },
+        {
+          "period": "2026-08",
+          "value": 4292097
+        },
+        {
+          "period": "2026-09",
+          "value": 4363160
         }
       ]
     },
@@ -1663,10 +1687,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2010-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2010-01",
@@ -2450,15 +2474,27 @@
         },
         {
           "period": "2026-04",
-          "value": 3987923
+          "value": 3987925
         },
         {
           "period": "2026-05",
-          "value": 4023649
+          "value": 4023651
         },
         {
           "period": "2026-06",
-          "value": 4063780
+          "value": 4063782
+        },
+        {
+          "period": "2026-07",
+          "value": 4086305
+        },
+        {
+          "period": "2026-08",
+          "value": 4076017
+        },
+        {
+          "period": "2026-09",
+          "value": 4137907
         }
       ]
     },
@@ -2469,10 +2505,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2009-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2009-12",
@@ -3269,6 +3305,18 @@
         {
           "period": "2026-06",
           "value": 22620235
+        },
+        {
+          "period": "2026-07",
+          "value": 22739750
+        },
+        {
+          "period": "2026-08",
+          "value": 22723286
+        },
+        {
+          "period": "2026-09",
+          "value": 22913065
         }
       ]
     },
@@ -3279,10 +3327,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/2_SERIES_CONEXIONES_INTERNET_MÓVIL-JUN26-100826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2021-12",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2021-12",
@@ -3503,6 +3551,18 @@
         {
           "period": "2026-06",
           "value": 10818497
+        },
+        {
+          "period": "2026-07",
+          "value": 10782461
+        },
+        {
+          "period": "2026-08",
+          "value": 11013821
+        },
+        {
+          "period": "2026-09",
+          "value": 11323267
         }
       ]
     }

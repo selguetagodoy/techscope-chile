@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "cut": "2026-12-03T17:45:51Z",
-  "record_count": 999,
+  "record_count": 1000,
   "record_types": {
-    "noticia": 476,
+    "noticia": 477,
     "alerta": 101,
     "dictamen": 28,
     "consulta": 39,
@@ -22,56 +22,56 @@
       "definition": "Identificador estable del registro",
       "type": "texto",
       "caution": "No es el número de ley ni de boletín.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "source_id",
       "definition": "Identificador del conector",
       "type": "texto",
       "caution": "Relaciona el registro con sources.json.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "external_id",
       "definition": "Identificador de la fuente original",
       "type": "texto",
       "caution": "Puede faltar; no se inventa.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "title",
       "definition": "Título original o editorial",
       "type": "texto",
       "caution": "Conservar el sentido del documento.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "summary",
       "definition": "Extracto o síntesis",
       "type": "texto",
       "caution": "No reemplaza el original.",
-      "present": 948
+      "present": 949
     },
     {
       "field": "record_type",
       "definition": "Tipo documental",
       "type": "texto",
       "caution": "Norma, proyecto, consulta, alerta, noticia, evento, licitación o dictamen.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "organization",
       "definition": "Organismo o entidad emisora",
       "type": "texto",
       "caution": "No necesariamente coincide con el medio de publicación.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "published_at",
       "definition": "Fecha de publicación confirmada",
       "type": "ISO 8601",
       "caution": "Nulo si no se acredita. No equivale a fecha de emisión.",
-      "present": 905
+      "present": 906
     },
     {
       "field": "document_date",
@@ -92,21 +92,21 @@
       "definition": "Primera detección por TechScope",
       "type": "ISO 8601",
       "caution": "Fecha de captura, no de publicación.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "last_seen_at",
       "definition": "Última detección",
       "type": "ISO 8601",
       "caution": "No confirma cambios materiales.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "last_change_at",
       "definition": "Último cambio detectado",
       "type": "ISO 8601",
       "caution": "No es una fecha legal.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "event_date",
@@ -134,35 +134,35 @@
       "definition": "Enlace al original",
       "type": "URL",
       "caution": "Consultar el texto oficial.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "detail_url",
       "definition": "Ficha interna",
       "type": "URL relativa",
       "caution": "Ruta permanente del registro.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "editorial_status",
       "definition": "Estado de revisión",
       "type": "texto",
       "caution": "reviewed: revisión editorial; source_validated: validación documental automática; pending_review: revisión pendiente.",
-      "present": 999
+      "present": 1000
     },
     {
       "field": "content_hash",
       "definition": "Huella del contenido",
       "type": "texto",
       "caution": "Permite detectar cambios; no certifica autenticidad.",
-      "present": 989
+      "present": 990
     },
     {
       "field": "capture_method",
       "definition": "Método de captura",
       "type": "texto",
       "caution": "Identifica el mecanismo cuando está informado.",
-      "present": 148
+      "present": 149
     },
     {
       "field": "bulletin",
@@ -197,7 +197,7 @@
       "definition": "Categorías temáticas",
       "type": "lista",
       "caution": "Clasificación del observatorio, no oficial salvo indicación.",
-      "present": 747
+      "present": 748
     }
   ],
   "other_fields": [
@@ -353,7 +353,7 @@
       "unit": "conexiones",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "period_start": "2000-12",
       "period_end": "2026-09",
       "territorial_level": "país"
@@ -364,7 +364,7 @@
       "unit": "conexiones",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "period_start": "2010-01",
       "period_end": "2026-09",
       "territorial_level": "país"
@@ -375,9 +375,9 @@
       "unit": "conexiones",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/10/1_SERIES_CONEXIONES_INTERNET_FIJA_JUN26_270826-VF.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "period_start": "2010-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "territorial_level": "país"
     },
     {
@@ -386,7 +386,7 @@
       "unit": "conexiones",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "period_start": "2009-12",
       "period_end": "2026-09",
       "territorial_level": "país"
@@ -397,7 +397,7 @@
       "unit": "conexiones",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "period_start": "2021-12",
       "period_end": "2026-09",
       "territorial_level": "país"
@@ -408,9 +408,9 @@
       "unit": "EB",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_FIJOS_SEP26_091126.xlsx",
       "period_start": "2019-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "territorial_level": "país"
     },
     {
@@ -419,9 +419,9 @@
       "unit": "PB",
       "frequency": "mensual",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_MOVILES_SEP26_091126.xlsx",
       "period_start": "2017-06",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "territorial_level": "país"
     },
     {

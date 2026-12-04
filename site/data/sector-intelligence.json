@@ -32,6 +32,13 @@
   },
   "movements": [
     {
+      "title": "Entel recibe autorización de cambio de uso de espectro para datos móviles",
+      "date": "2026-12-03",
+      "kind": "Autorización regulatoria con contraprestaciones",
+      "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia/",
+      "note": "Resolución Exenta 2242 de 27 de noviembre, informada el 3 de diciembre. Bloque existente de 50 MHz; contraprestaciones superiores a CLP 18.000 millones, 45 localidades, cinco rutas y cinco unidades móviles de emergencia. No equivale a inversión ya ejecutada ni nueva adjudicación de espectro."
+    },
+    {
       "title": "UCSC y Datco ensayarán respaldo energético con hidrógeno verde para data centers",
       "date": "2026-12-02",
       "kind": "Piloto de investigación y desarrollo",
@@ -1205,8 +1212,8 @@
     "fiber_share": {
       "title": "Fibra en conexiones fijas",
       "unit": "%",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
-      "denominator_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
+      "denominator_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "observations": [
         {
           "period": "2010-01",
@@ -1990,15 +1997,23 @@
         },
         {
           "period": "2026-04",
-          "value": 86.1748
+          "value": 86.1635
         },
         {
           "period": "2026-05",
-          "value": 86.7367
+          "value": 86.7253
         },
         {
           "period": "2026-06",
-          "value": 87.2594
+          "value": 87.2479
+        },
+        {
+          "period": "2026-07",
+          "value": 87.6233
+        },
+        {
+          "period": "2026-08",
+          "value": 87.9679
         },
         {
           "period": "2026-09",
@@ -2010,8 +2025,8 @@
     "fiveg_share": {
       "title": "5G en conexiones móviles",
       "unit": "%",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
-      "denominator_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
+      "denominator_source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "observations": [
         {
           "period": "2021-12",
@@ -2234,6 +2249,14 @@
           "value": 47.8266
         },
         {
+          "period": "2026-07",
+          "value": 47.4168
+        },
+        {
+          "period": "2026-08",
+          "value": 48.4693
+        },
+        {
           "period": "2026-09",
           "value": 49.4184
         }
@@ -2244,10 +2267,10 @@
       "id": "subtel-fixed-internet",
       "title": "Conexiones de Internet fija",
       "unit": "conexiones",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/1_SERIES_CONEXIONES_INTERNET_FIJA_SEP26_091126.xlsx",
       "source": "SUBTEL",
       "frequency": "mensual",
-      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman.",
+      "note": null,
       "observations": [
         {
           "period": "2000-12",
@@ -3071,15 +3094,23 @@
         },
         {
           "period": "2026-04",
-          "value": 4882109
+          "value": 4882768
         },
         {
           "period": "2026-05",
-          "value": 4887554
+          "value": 4888213
         },
         {
           "period": "2026-06",
-          "value": 4904397
+          "value": 4905056
+        },
+        {
+          "period": "2026-07",
+          "value": 4912359
+        },
+        {
+          "period": "2026-08",
+          "value": 4879160
         },
         {
           "period": "2026-09",
@@ -3091,10 +3122,10 @@
       "id": "subtel-mobile-internet",
       "title": "Conexiones de Internet móvil",
       "unit": "conexiones",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/2_SERIES_CONEXIONES_INTERNET_MOVIL_SEP26_091126.xlsx",
       "source": "SUBTEL",
       "frequency": "mensual",
-      "note": "El último dato procede del informe sectorial de SUBTEL. Los meses intermedios sin planilla pública no se estiman.",
+      "note": null,
       "observations": [
         {
           "period": "2009-12",
@@ -3893,6 +3924,14 @@
           "value": 22620235
         },
         {
+          "period": "2026-07",
+          "value": 22739750
+        },
+        {
+          "period": "2026-08",
+          "value": 22723286
+        },
+        {
           "period": "2026-09",
           "value": 22913065
         }
@@ -3902,7 +3941,7 @@
       "id": "subtel-traffic-fixed",
       "title": "Tráfico mensual de Internet fija",
       "unit": "EB",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_FIJOS_SEP26_091126.xlsx",
       "source": "SUBTEL",
       "frequency": "mensual",
       "note": null,
@@ -4266,6 +4305,18 @@
         {
           "period": "2026-06",
           "value": 3.4273
+        },
+        {
+          "period": "2026-07",
+          "value": 3.8843
+        },
+        {
+          "period": "2026-08",
+          "value": 3.9484
+        },
+        {
+          "period": "2026-09",
+          "value": 3.8561
         }
       ]
     },
@@ -4273,7 +4324,7 @@
       "id": "subtel-traffic-mobile",
       "title": "Tráfico mensual de Internet móvil",
       "unit": "PB",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_MOVILES_SEP26_091126.xlsx",
       "source": "SUBTEL",
       "frequency": "mensual",
       "note": null,
@@ -4713,6 +4764,18 @@
         {
           "period": "2026-06",
           "value": 696.1642
+        },
+        {
+          "period": "2026-07",
+          "value": 718.9586
+        },
+        {
+          "period": "2026-08",
+          "value": 695.2859
+        },
+        {
+          "period": "2026-09",
+          "value": 681.4457
         }
       ]
     },

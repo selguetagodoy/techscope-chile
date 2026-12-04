@@ -1,6 +1,6 @@
 {
   "source_id": "subtel-traffic",
-  "captured_at": "2026-12-03T14:45:51-03:00",
+  "captured_at": "2026-12-03T22:43:26-03:00",
   "indicators": [
     {
       "id": "subtel-traffic-fixed",
@@ -9,10 +9,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_FIJOS-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_FIJOS_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2019-01",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2019-01",
@@ -373,6 +373,18 @@
         {
           "period": "2026-06",
           "value": 3427290.45
+        },
+        {
+          "period": "2026-07",
+          "value": 3884279.7
+        },
+        {
+          "period": "2026-08",
+          "value": 3948362.1
+        },
+        {
+          "period": "2026-09",
+          "value": 3856140.66
         }
       ]
     },
@@ -383,10 +395,10 @@
       "frequency": "mensual",
       "territorial_level": "país",
       "source": "SUBTEL",
-      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/08/3_SERIES_TRAFICO_DATOS_MOVILES-JUN26-100826.xlsx",
+      "source_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/3_SERIES_TRAFICO_DATOS_MOVILES_SEP26_091126.xlsx",
       "source_page": "https://www.subtel.gob.cl/estudios-y-estadisticas/internet/",
       "period_start": "2017-06",
-      "period_end": "2026-06",
+      "period_end": "2026-09",
       "observations": [
         {
           "period": "2017-06",
@@ -823,6 +835,18 @@
         {
           "period": "2026-06",
           "value": 696164.21
+        },
+        {
+          "period": "2026-07",
+          "value": 718958.61
+        },
+        {
+          "period": "2026-08",
+          "value": 695285.93
+        },
+        {
+          "period": "2026-09",
+          "value": 681445.74
         }
       ]
     }
