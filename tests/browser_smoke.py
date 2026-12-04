@@ -38,10 +38,16 @@ with sync_playwright() as p:
         expect(page.locator("#editorial-home")).to_be_visible()
         agenda=page.locator("#editorial-home details.weekly-card")
         if agenda.count():
-            expect(page.locator("#editorial-home h3.agenda-day").first).to_be_visible()
-            agenda.first.locator("summary").click()
-            expect(agenda.first).to_have_attribute("open","")
-            expect(agenda.first.locator("a").first).to_be_visible()
+            # The current week can be empty, with valid events in the collapsed next week.
+            first=agenda.first
+            for summary in first.locator("xpath=ancestor::details[not(@open)]/summary").all():
+                if summary.is_visible():
+                    summary.click()
+            expect(first.locator("summary")).to_be_visible()
+            if first.get_attribute("open") is None:
+                first.locator("summary").click()
+            expect(first).to_have_attribute("open","")
+            expect(first.locator("a").first).to_be_visible()
         atlas_requests=[]
         def track_atlas(request):
             if any(x in request.url for x in ("territories.topojson","digital-inclusion.json","leaflet.js")):atlas_requests.append(request.url)
