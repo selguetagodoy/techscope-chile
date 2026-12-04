@@ -1,0 +1,42 @@
+name: RNC · investigación de cobertura territorial
+on:
+  workflow_dispatch:
+  push:
+    branches: ['research/rnc-geospatial-20261204']
+    paths:
+      - 'scripts/rnc_territorial_coverage.py'
+      - '.github/workflows/rnc-territorial-research.yml'
+permissions:
+  contents: read
+concurrency:
+  group: rnc-territorial-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  coverage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        operator: [Claro, Entel, Movistar, Wom]
+        technology: [4G, 5G]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Dependencies
+        run: pip install 'shapely==2.1.2' 'pyproj==3.7.2' 'requests==2.32.5'
+      - name: Retrieve fixed boundary revision
+        run: |
+          curl --fail --silent --show-error --max-time 90 -o communes.geojson https://raw.githubusercontent.com/selguetagodoy/Chile-Digital-Inclusion/70649a86311823beb6b5186042768a3569d852cc/geo/chile_communes.geojson
+      - name: Compute communal areas and validate results
+        run: |
+          python -u scripts/rnc_territorial_coverage.py --operator "${{ matrix.operator }}" --technology "${{ matrix.technology }}" --offset 0.001 --geometry communes.geojson --universe data/rnc/universo_comunal.csv --boundary-revision 70649a86311823beb6b5186042768a3569d852cc --output output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coverage-${{ matrix.operator }}-${{ matrix.technology }}
+          path: output/
+          if-no-files-found: error
+          retention-days: 30
