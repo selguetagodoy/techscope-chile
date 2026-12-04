@@ -20,3 +20,6 @@ Los resultados originales Claro 5G de tres comunas son experimentales; el piloto
 
 ## Reproducción
 Los scripts de investigación se ejecutan en un directorio de trabajo separado con los insumos declarados y dependencias requests, shapely, pyproj. Los scripts no se ejecutan automáticamente durante Pages; Pages sólo genera el atlas con fuentes agregadas versionadas y valida hashes y universos. Verificar los términos de reutilización de cada proveedor.
+
+## Auditoría de sensibilidad
+Seis comunas, mismo universo censal primario y capa Claro 5G original frente a simplificada: en Santiago, 56,390729% frente a 99,999740% por asignación de área (+43,609011 puntos porcentuales). El efecto no es uniforme. La versión simplificada no es adecuada para publicar estimaciones poblacionales definitivas. Los resultados y hashes se conservan en census_sensitivity.csv/json. La estimación original sigue siendo experimental, no oficial.

@@ -68,7 +68,7 @@ def integrate(dest):
     metric('subtel_fijas_tasa','Conexiones residenciales por 100 hogares Censo','tasa','SUBTEL / Censo','2026-09 / 2024','Distintos períodos, tasa de conexiones, puede superar 100.')
     for op in ('claro','entel','movistar','wom'):
         for t in ('4g','5g'):
-            metric(f'area_{op}_{t}',f'Superficie cubierta {op.title()} {t.upper()}','%','SUBTEL polígonos simplificados','2025-06 nominal','Estimación preliminar territorial, no cobertura de población ni disponibilidad comercial.')
+            metric(f'area_{op}_{t}',f'Superficie cubierta {op.title()} {t.upper()}','%','SUBTEL polígonos simplificados','2025-06 nominal','Estimación preliminar de polígonos simplificados; auditoría detectó alta sensibilidad a la generalización. No usar como medida definitiva de cobertura, población o disponibilidad comercial.')
     rows=[]
     for code,c in sorted(census.items()):
         m=master[code];s=siet.get(code,{});d=diversity[code]
@@ -116,7 +116,7 @@ def integrate(dest):
     (target/'atlas_comunal_integrado.json').write_text(json.dumps(payload,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
     write_csv(target/'atlas_diccionario.csv',[{'variable':k,**v} for k,v in cols.items()])
     names=['atlas_comunal_integrado.csv','atlas_regional_integrado.csv','atlas_comunal_integrado.json','atlas_diccionario.csv']
-    for n in ('censo2024_reconciliacion_comunal.csv','censo2024_reconciliacion_comunal.metadata.json','census_unique_key_audit.json','ine_primary_grouped.json','piloto_censo_cobertura.json'):
+    for n in ('censo2024_reconciliacion_comunal.csv','censo2024_reconciliacion_comunal.metadata.json','census_unique_key_audit.json','ine_primary_grouped.json','piloto_censo_cobertura.json','census_sensitivity.csv','census_sensitivity.json'):
         shutil.copyfile(census_dir/n,target/n);names.append(n)
     shutil.copyfile(ROOT/'data/rnc/atlas.js',dest/'assets/rnc-atlas.js')
     shutil.copyfile(ROOT/'data/rnc/atlas.css',dest/'assets/rnc-atlas.css')
@@ -139,6 +139,6 @@ def integrate(dest):
 <h3>Centro de datos de investigación</h3>
 <p><a href="data/rnc/atlas_comunal_integrado.csv" download>Maestro comunal integrado</a> · <a href="data/rnc/atlas_regional_integrado.csv" download>Resumen regional</a> · <a href="data/rnc/atlas_diccionario.csv" download>Diccionario de indicadores</a> · <a href="data/rnc/atlas_manifest.json">Procedencia y hashes</a></p>
 <p><a href="data/rnc/censo2024_reconciliacion_comunal.csv" download>Conciliación Censo 2024</a> · <a href="data/rnc/censo2024_reconciliacion_comunal.metadata.json">Metadatos censales</a> · <a href="data/rnc/census_unique_key_audit.json">Auditoría de unicidad</a> · <a href="data/rnc/ine_primary_grouped.json">Control fuente primaria INE</a> · <a href="data/rnc/piloto_censo_cobertura.json">Piloto experimental de tres comunas</a>.</p>
-<p class="atlas-note">El piloto poblacional utiliza una capa original Claro 5G y tres comunas; no es comparable directamente con capas simplificadas. La cobertura territorial de junio de 2025 nominal no mide disponibilidad comercial. Antártica tiene denominadores oficiales pero no geometría en este atlas. Fuente primaria: <a href="https://visualizador.ine.gob.cl/">Visualizador Geográfico INE</a>.</p>
+<p class="atlas-note">El piloto poblacional utiliza una capa original Claro 5G y tres comunas. La auditoría de sensibilidad en seis comunas detectó que la generalización puede alterar materialmente los resultados: en Santiago la estimación por área censal cambia de 56,39% a 100,00%. No se publica una estimación poblacional nacional derivada de estas geometrías simplificadas. <a href="data/rnc/census_sensitivity.csv" download>Comparación original/simplificada (CSV)</a> · <a href="data/rnc/census_sensitivity.json">Resultados y hashes</a>. La cobertura territorial de junio de 2025 nominal no mide disponibilidad comercial. Antártica tiene denominadores oficiales pero no geometría en este atlas. Fuente primaria: <a href="https://visualizador.ine.gob.cl/">Visualizador Geográfico INE</a>.</p>
 <script src="assets/rnc-atlas.js?v={sha(dest/'assets/rnc-atlas.js')[:12]}" defer></script></section>"""
     return html,[{'path':'data/rnc/'+n,'bytes':(target/n).stat().st_size,'sha256':sha(target/n)} for n in names]
