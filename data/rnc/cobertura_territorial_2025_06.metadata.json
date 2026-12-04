@@ -1,0 +1,223 @@
+{
+  "source_workflow_run": 47320057747,
+  "nominal_period": "2025-06",
+  "status": "preliminary_simplified",
+  "rows": 2768,
+  "valid_rows": 2760,
+  "missing_rows": 8,
+  "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "simplification_requested_degrees": 0.001,
+  "csv_sha256": "59d401c8885dbceb05e90dbc2c54b1d533ef64533c7310fbaecabc9ac241c56d",
+  "summary": [
+    {
+      "technology": "4G",
+      "positive_any": 342,
+      "positive_all_four": 326,
+      "positive_one": 4,
+      "no_positive_intersection": 3
+    },
+    {
+      "technology": "5G",
+      "positive_any": 337,
+      "positive_all_four": 51,
+      "positive_one": 10,
+      "no_positive_intersection": 8
+    }
+  ],
+  "layers": [
+    {
+      "operator": "Claro",
+      "technology": "4G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_4G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:53:57Z",
+      "sha256_source_response": "cea77cc0a7500bf6360038bcee98c0b3662ada4240ee61162d9a8a9e7705a174",
+      "source_bytes": 17428386,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 105677,
+      "positive_communes": 335,
+      "result_sha256": "d2c251db9109634a22f341cd3e9f112be989a76390a3c84ddb75182af86f10f8",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Claro",
+      "technology": "5G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_5G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:53:44Z",
+      "sha256_source_response": "07a21b7efd10d8312d211bcd795c2424ced649de1edf4bed046527fa11704f91",
+      "source_bytes": 1242681,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 11344,
+      "positive_communes": 51,
+      "result_sha256": "62888f8f6af0182fbbb117792fa953f726863ac5ea978a5e14a88126c243969c",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Entel",
+      "technology": "4G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:54:25Z",
+      "sha256_source_response": "aeb800137dd86e799e3900fa11d9b4aed291d3f0d75d9f5c2ca79f501ebd183b",
+      "source_bytes": 23867729,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 115149,
+      "positive_communes": 338,
+      "result_sha256": "ab509d888b6e3e56d828f864c5ca89c75eefe2abbb333f24de9ab520330e343c",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Entel",
+      "technology": "5G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_5G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:55:10Z",
+      "sha256_source_response": "2625caf45900cd687b140156828e8a75e9737a0313e82bee47ea8a65152dd528",
+      "source_bytes": 10872904,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 72355,
+      "positive_communes": 319,
+      "result_sha256": "aa800babeea39a6780219122c76081af20d990d77ccfdbf512b44a616032f873",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Movistar",
+      "technology": "4G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:55:52Z",
+      "sha256_source_response": "2884b89e32f1f1cb18744bf9033309cc30b3508d00603cbb3ba79114ac91921c",
+      "source_bytes": 22779421,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 102655,
+      "positive_communes": 334,
+      "result_sha256": "9a43572ec2641ea621ba17d5eee94ece02166ba554599dd09f422b79989e37be",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Movistar",
+      "technology": "5G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_5G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:56:09Z",
+      "sha256_source_response": "a16969596b306b1b63b30218fd26346cc8617daba526060fb2bf69c22a5dde70",
+      "source_bytes": 10805021,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 70673,
+      "positive_communes": 336,
+      "result_sha256": "6c3ecfa783ea0b3af6aa54042905f980fbcd1589bcac1c99c499d1ea43c20ffe",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Wom",
+      "technology": "4G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:57:16Z",
+      "sha256_source_response": "470df94a54c193b841980595143191b81ee821f39a3ce27643d53e6888517646",
+      "source_bytes": 22245031,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 106431,
+      "positive_communes": 330,
+      "result_sha256": "9f497d2de8e95a5821a8e856bb9950d22b728feb450069f62419f2346daadef7",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    },
+    {
+      "operator": "Wom",
+      "technology": "5G",
+      "source_url": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_5G_jun25_RNC/MapServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&maxAllowableOffset=0.001",
+      "nominal_period": "2025-06",
+      "retrieved_utc": "2026-12-04T10:57:11Z",
+      "sha256_source_response": "1183f01a3408593fc7387a28427fb2d9c5b760348bb48f0dbe88f22b9859d588",
+      "source_bytes": 15182831,
+      "offset_requested_degrees": 0.001,
+      "source_count": 1,
+      "license": "Not established",
+      "boundary_revision": "70649a86311823beb6b5186042768a3569d852cc",
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "projection": "EPSG:6933 equal area; all geometries projected before spatial intersection",
+      "result_rows": 346,
+      "valid_boundary_rows": 345,
+      "missing_boundary": [
+        "12202"
+      ],
+      "polygon_parts": 85241,
+      "positive_communes": 321,
+      "result_sha256": "76d30d006d8db17a7bb05a73cca43de1b1681435edf96051213e60e4fee16035",
+      "limitations": "Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."
+    }
+  ],
+  "limitations": "Source-layer scope, completeness and current validity not established; positive intersections are not commercial service or population coverage. Zero is no intersection with a particular simplified source polygon. No sum of operator areas; no spatial union of layers is computed. Specific reuse license not established."
+}
