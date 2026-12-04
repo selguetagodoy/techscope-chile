@@ -1,0 +1,85 @@
+name: TechScope · auditoría de accesibilidad de conectividad
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/connectivity-accessibility.yml'
+      - 'src/techscope/connectivity_integration.py'
+      - 'tests/connectivity_smoke.py'
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install audit tools
+        run: |
+          pip install playwright==1.51.0
+          npm install --prefix "$RUNNER_TEMP/axe-audit" --no-save --ignore-scripts axe-core@4.10.3
+      - name: Build the integrated observatory
+        run: |
+          git clone --depth 1 --branch main https://github.com/selguetagodoy/Chile-Digital-Inclusion.git "$RUNNER_TEMP/chile-digital-inclusion"
+          PYTHONPATH=src python -m techscope.connectivity_integration --site site --source "$RUNNER_TEMP/chile-digital-inclusion"
+      - name: Audit desktop and mobile with axe
+        run: |
+          mkdir -p accessibility-report
+          python -m http.server 8765 --bind 127.0.0.1 --directory site > /tmp/techscope-accessibility-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/conectividad/ > /dev/null; then break; fi
+            sleep 1
+          done
+          python - <<'PY'
+          import os, json, re
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright, expect
+          out=Path("accessibility-report")
+          axe=Path(os.environ["RUNNER_TEMP"])/"axe-audit/node_modules/axe-core/axe.min.js"
+          summary=["# Connectivity accessibility audit","", "Automated axe-core checks only; this is not WCAG certification.",""]
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel="chrome")
+              for width in (390,1440):
+                  context=browser.new_context(viewport={"width":width,"height":900})
+                  context.route(re.compile(r"https://(?:[^/]+\.)?tile\.openstreetmap\.org/"),lambda route:route.abort())
+                  page=context.new_page()
+                  page.goto("http://127.0.0.1:8765/conectividad/",wait_until="domcontentloaded")
+                  expect(page.locator(".compare-history svg")).to_be_visible(timeout=45000)
+                  page.evaluate("document.fonts.ready")
+                  page.add_script_tag(path=str(axe))
+                  states=["default","expanded"]
+                  for state in states:
+                      if state=="expanded":
+                          if width==390:
+                              page.locator(".mobile-section-index summary").click()
+                          page.locator(".compare-history details summary").click()
+                      result=page.evaluate("""async ()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})""")
+                      (out/f"axe-{width}-{state}.json").write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding="utf-8")
+                      violations=result["violations"]
+                      summary.append(f"## {width}px / {state}: {len(violations)} violation types")
+                      for issue in violations:
+                          summary.append(f"- {issue['id']} ({issue.get('impact')}): {len(issue['nodes'])} nodes; {issue['help']}")
+                      summary.append("")
+                      print("AXE",width,state,[(v["id"],v["impact"],len(v["nodes"])) for v in violations],flush=True)
+                      page.screenshot(path=str(out/f"viewport-{width}-{state}.png"))
+                  context.close()
+              browser.close()
+          report="\n".join(summary)
+          (out/"summary.md").write_text(report,encoding="utf-8")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as handle: handle.write(report)
+          PY
+      - name: Upload audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: connectivity-accessibility
+          path: accessibility-report/
