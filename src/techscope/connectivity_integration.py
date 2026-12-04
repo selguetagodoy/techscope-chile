@@ -351,6 +351,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     final_html = read(dest/"index.html")
     final_html = re.sub(r'(assets/dashboard\.css\?v=)[0-9a-f]+', lambda match: match.group(1)+css_version, final_html)
     write(dest/"index.html", final_html)
+    # Publication gate: verify the exact generated HTML and every declared file.
+    for item in manifest["files"]+[manifest["geometry_transport"]]:
+        resource=dest/item["path"]
+        if not resource.is_file() or resource.stat().st_size!=item["bytes"] or hashlib.sha256(resource.read_bytes()).hexdigest()!=item["sha256"]:
+            raise RuntimeError("Connectivity publication integrity failure: "+item["path"])
+    for marker in ('id="hallazgos-editoriales"', 'id="gap-editorial-title"', 'id="inteligencia-territorial"', 'id="instrumentos-rnc"', 'id="datos-abiertos"'):
+        if final_html.count(marker)!=1:
+            raise RuntimeError("Missing or duplicated editorial section: "+marker)
+    for marker in ("lead-5g","lead-share","lead-speed","lead-latency"):
+        match=re.search(r'id="'+marker+r'"[^>]*>([^<]*)<',final_html)
+        if not match or match.group(1).strip() in ("","—"):
+            raise RuntimeError("Missing pre-rendered headline metric: "+marker)
+    print(f"Connectivity integrity gate: {len(manifest['files'])} resources and editorial sections verified")
     link = '<a href="'+BASE+ROUTE+'">Conectividad y 5G</a>'
     updated = 0
     for p in site.rglob("*.html"):
