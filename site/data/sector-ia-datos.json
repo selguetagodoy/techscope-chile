@@ -1,7 +1,29 @@
 {
   "sector": "ia-datos",
-  "count": 67,
+  "count": 69,
   "items": [
+    {
+      "slug": "664910d6b8c1a291acd35d07",
+      "title": "Presión sobre Nvidia y dudas por OpenAI desatan ola vendedora",
+      "official_title": "Presión sobre Nvidia y dudas por OpenAI desatan ola vendedora",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 07:44 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "El cobre cae de la mano de las acciones tecnológicas y el dólar acelera el rally.",
+      "url": "http://www.df.cl/primer-click/presion-sobre-nvidia-y-dudas-por-openai-desatan-ola-vendedora"
+    },
+    {
+      "slug": "9e7aa7ff730dffae80fac550",
+      "title": "OpenAI contrademanda a Apple en caso de secreto industrial",
+      "official_title": "OpenAI contrademanda a Apple en caso de secreto industrial",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 07:42 h de Chile",
+      "organization": "Veredictum",
+      "summary": "OpenAI contrademandó a Apple en el litigio por secretos comerciales que se tramita en el norte de California. La entrada OpenAI contrademanda a Apple en caso de secreto industrial se publicó primero en Veredictum .",
+      "url": "https://veredictum.cl/openai-contrademanda-a-apple-en-caso-de-secreto-industrial/"
+    },
     {
       "slug": "2960ab6ccad567f45557a516",
       "title": "Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca",

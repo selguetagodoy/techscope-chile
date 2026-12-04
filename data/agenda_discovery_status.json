@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T00:22-03:00",
+  "generated_at": "2026-12-04T07:55-03:00",
   "sources": [
     {
       "source": "ICARE",
@@ -89,8 +89,7 @@
     {
       "source": "Corfo",
       "url": "https://www.corfo.cl/",
-      "state": "error",
-      "reason": "ConnectionError",
+      "state": "redirected",
       "count": 0
     },
     {

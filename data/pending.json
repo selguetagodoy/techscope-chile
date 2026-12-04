@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204071309.html",
+    "title": "Presión sobre Nvidia y dudas por OpenAI desatan ola vendedora",
+    "url": "http://www.df.cl/primer-click/presion-sobre-nvidia-y-dudas-por-openai-desatan-ola-vendedora",
+    "content_hash": "893425d05e4d0a9e2076cb60a8eff31d50bd9891819a0c72916b2527cfeaef5d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=86625",
+    "title": "OpenAI contrademanda a Apple en caso de secreto industrial",
+    "url": "https://veredictum.cl/openai-contrademanda-a-apple-en-caso-de-secreto-industrial/",
+    "content_hash": "e6de4ac3aad0e331bb9ac33bfe8fe30801eeab5533104762aff70701798333b1",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=86495",
     "title": "California legisla sobre IA generativa en la abogacía",
     "url": "https://veredictum.cl/california-legisla-sobre-ia-generativa-en-la-abogacia/",
@@ -416,7 +430,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "493a40b1d3d98b0fc3b6bffeef4fd8d25e7675ab93598a37a872ca67d30c53ce",
+    "content_hash": "1dd310186fce2adadcdb0c4d7a0d65220ac2241fd2dcf7a11b69b5a919e9dad4",
     "reason": "editorial_review_required"
   },
   {
@@ -2943,7 +2957,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "328383526a9e1ef6c7318145e9fd8e40bb6dc71be58a44cd4679b27b47583147",
+    "content_hash": "46a43bcdd4a25f639c72006798622be7aae17eaae1ba3ca760f49a89e9b0bc3c",
     "reason": "editorial_review_required"
   },
   {
