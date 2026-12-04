@@ -34,7 +34,7 @@
   let records = [], sources = [], sourceCatalog = [], taxonomy = { categories:[], industry_presets:[] }, status = {};
   let statistics = { indicators:[], territories:{regions:[],communes:[]} }, purchases = [], events = [];
   let regulatoryLibrary={items:[]}, cyberObligations={items:[]}, oivRegistry={items:[]}, regulatoryCalendar={items:[]};
-  let radarPage=1; const PAGE_SIZE=25;
+  let radarPage=1,radarMode='cards'; const PAGE_SIZE=25;
   let selectedCategory = '', selectedIndustry = '', chart = null, map = null, mapLayer = null;
 
   // Resolve from the app script, not the current page or its base element.
@@ -357,6 +357,7 @@
   }
   function renderRecords() {
     if(!$('record-list'))return;
+    if(!$('ds-radar-mode')){const control=document.createElement('label');control.className='ds-radar-mode';control.innerHTML='Presentación <select id="ds-radar-mode"><option value="cards">Fichas</option><option value="table">Tabla compacta</option></select>';const sort=$('radar-sort');sort.closest('label').after(control);const mode=$('ds-radar-mode');mode.value=radarMode;mode.onchange=()=>{radarMode=mode.value;renderRecords()};}
     const rawMatches = matchingRecords(); const matches=groupLegislative(rawMatches); renderChips();
     const sort=$('radar-sort').value;
     if(sort==='oldest')matches.sort((a,b)=>String(a.published_at||a.document_date||'9999').localeCompare(String(b.published_at||b.document_date||'9999')));
@@ -373,6 +374,11 @@
       const p = document.createElement('p'); p.className='empty-state';
       p.textContent = records.length ? 'No hay registros que coincidan con estos filtros.' : 'No hay registros disponibles para esta consulta.';
       list.appendChild(p); return;
+    }
+    if(radarMode==='table'){
+      const wrap=document.createElement('div');wrap.className='table-scroll ds-radar-table';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Resultados regulatorios en tabla');
+      const rows=visible.map(r=>'<tr><td>'+esc(r.published_at?fmtDate(r.published_at):r.document_date?'Emisión: '+r.document_date:'Sin publicación declarada')+'</td><td><a data-doc="'+esc(r.id)+'" href="'+esc(r.detail_url||r.url)+'">'+esc(editorialTitle(r.title))+'</a>'+(r.relatedRecords?.length?'<small>Referencias relacionadas: '+r.relatedRecords.length+'</small>':'')+'</td><td>'+esc(r.organization||'No identificado')+'</td><td>'+esc(sourceLabel(r))+'</td><td>'+esc(r.status||'No informado')+'</td><td>'+esc(r.editorial_status==='reviewed'?'Revisión editorial':r.editorial_status==='pending_review'?'Pendiente de revisión':'No informado')+'</td><td><a href="'+esc(r.url)+'" target="_blank" rel="noopener noreferrer">Original</a></td></tr>').join('');
+      wrap.innerHTML='<table class="data-table"><caption>Resultados regulatorios de esta página. El CSV conserva todos los documentos coincidentes.</caption><thead><tr>'+['Fecha','Documento','Organismo','Tipo','Estado','Revisión','Fuente'].map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table>';list.append(wrap);return;
     }
     for (const r of visible) {
       const card = document.createElement('article'); card.className='record-card source-'+sourceKind(r);
@@ -467,24 +473,31 @@
     const grouped=new Map();for(const item of indicators){const key=seriesGroup(item);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item)}
     for(const [label,items] of grouped){const group=document.createElement('optgroup');group.label=label;for(const item of items){const opt=document.createElement('option');opt.value=item.id;opt.textContent=item.title+(item.unit?' · '+item.unit:'');group.appendChild(opt)}select.appendChild(group)}
     if (!indicators.length) { select.innerHTML='<option value="">Sin series disponibles</option>'; $('indicator-note').textContent='No hay series disponibles para este período.'; $('key-metrics').innerHTML='<p class="empty-state">Sin indicadores publicados.</p>'; return; }
-    const current = indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
+    const requested=new URLSearchParams(location.search).get('indicator'); const current = indicators.find(x=>x.id===requested) || indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
     $('statistics-meta').textContent=`${indicators.length} series · datos con período y fuente identificados`;
     const blocks=[['Chile · SUBTEL',indicators.filter(item=>seriesGroup(item)==='Chile · SUBTEL')],['Comparación internacional · UIT / Banco Mundial',indicators.filter(item=>seriesGroup(item).startsWith('Comparación internacional'))],['Otras fuentes',indicators.filter(item=>seriesGroup(item).startsWith('Chile ·')&&seriesGroup(item)!=='Chile · SUBTEL')]];
     const card=item=>{const latest=latestIndicator(item),change=yearChange(item);return '<article class="metric-card"><span>'+esc(item.title)+'</span><strong>'+fmtValue(latest?.value,item.unit,1)+'</strong><small>'+esc(item.unit||'unidad no declarada')+' · '+esc(latest?.period||'sin período')+(change==null?'':' · '+(change>=0?'+':'')+fmtPercent(change)+' a 12 meses')+'</small></article>'};
     $('key-metrics').innerHTML=blocks.filter(([,rows])=>rows.length).map(([label,rows])=>'<section class="stats-source-group"><h3>'+esc(label)+'</h3><div class="metric-rail">'+rows.slice(0,3).map(card).join('')+'</div></section>').join('');
+    $('key-metrics').querySelectorAll('.stats-source-group .metric-rail').forEach((rail,i)=>{rail.tabIndex=0;rail.setAttribute('role','region');rail.setAttribute('aria-label','Indicadores: '+(rail.previousElementSibling?.textContent||i+1))});
     select.onchange=()=>drawChart(select.value);
     $('download-series').onclick=()=>downloadSelectedSeries(select.value);
     drawChart(select.value);
     renderRegions();
     $('download-regions').onclick=()=>{const fields=['region','servicio','hogares_si','hogares_total','porcentaje'];const rows=[fields];for(const r of statistics.territories?.regions||[])for(const k of ['fixed','mobile','satellite']){const x=r.services?.[k]||{};rows.push([r.region,k,x.yes,x.total,x.percent]);}const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',rows.map(r=>r.map(csvCell).join(',')).join('\n')],{type:'text/csv;charset=utf-8'}));a.download='censo-2024-regiones.csv';a.click();URL.revokeObjectURL(a.href);};
   }
-  let seriesRangeId='',seriesSelection=[],seriesExportSVG=null;
+  let seriesRangeId='',seriesSelection=[],seriesExportSVG=null,seriesMode='line',seriesInitial=true;
   function seriesControls(item,all){
     let controls=$('series-controls');
     if(!controls){
       controls=document.createElement('div');controls.id='series-controls';controls.className='sector-filter';
       controls.innerHTML='<label>Desde<select id="series-from"></select></label><label>Hasta<select id="series-to"></select></label><button type="button" class="quiet-button" id="series-reset">Restablecer período</button><button type="button" class="quiet-button" id="series-svg">Descargar SVG</button><button type="button" class="quiet-button" id="series-png">Descargar PNG</button>';
       $('statistics-chart').closest('.chart-frame').before(controls);
+      const tools=document.createElement('div');tools.className='ds-explorer-tools';
+      tools.innerHTML='<label>Vista<select id="ds-series-mode"><option value="line">Línea</option><option value="bar">Barras</option><option value="table">Tabla</option></select></label><button type="button" class="quiet-button" id="ds-series-json">JSON filtrado</button><button type="button" class="quiet-button" id="ds-series-share">Copiar enlace</button><span id="ds-series-feedback" role="status"></span>';
+      controls.after(tools);
+      $('ds-series-mode').onchange=()=>{seriesMode=$('ds-series-mode').value;drawChart($('indicator-select').value)};
+      $('ds-series-json').onclick=()=>{const item=statistics.indicators.find(x=>x.id===$('indicator-select').value);if(!item)return;const a=document.createElement('a');const href=URL.createObjectURL(new Blob([JSON.stringify({...item,selection:{from:$('series-from').value,to:$('series-to').value,count:seriesSelection.length},observations:seriesSelection},null,2)],{type:'application/json'}));a.href=href;a.download=item.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),2000)};
+      $('ds-series-share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);$('ds-series-feedback').textContent='Enlace copiado.'}catch{$('ds-series-feedback').textContent='Copia la dirección del navegador.'}};
       const redraw=()=>drawChart($('indicator-select').value);
       $('series-from').onchange=()=>{if($('series-from').value>$('series-to').value)$('series-to').value=$('series-from').value;redraw();};
       $('series-to').onchange=()=>{if($('series-to').value<$('series-from').value)$('series-from').value=$('series-to').value;redraw();};
@@ -496,8 +509,11 @@
     if(seriesRangeId!==item.id){
       from.replaceChildren(...all.map(x=>new Option(x.period,x.period)));to.replaceChildren(...all.map(x=>new Option(x.period,x.period)));
       from.selectedIndex=0;to.selectedIndex=all.length-1;seriesRangeId=item.id;
+      if(seriesInitial){const query=new URLSearchParams(location.search);for(const [el,k] of [[from,'from'],[to,'to']]){if([...el.options].some(o=>o.value===query.get(k)))el.value=query.get(k)};if(from.value>to.value){from.selectedIndex=0;to.selectedIndex=all.length-1}const m=query.get('view');if(['line','bar','table'].includes(m)){seriesMode=m;$('ds-series-mode').value=m}seriesInitial=false;}
+
     }
     for(const id of ['series-from','series-to','series-reset','series-svg','series-png'])$(id).disabled=!all.length;
+    const link=new URL(location.href);link.searchParams.set('indicator',item.id);link.searchParams.set('from',from.value);link.searchParams.set('to',to.value);link.searchParams.set('view',seriesMode);history.replaceState(history.state,'',link);
     return all.filter(x=>x.period>=from.value&&x.period<=to.value);
   }
   function seriesSVG(item,points){
@@ -557,12 +573,18 @@
     facts.innerHTML=factRows.map(([name,value,note])=>'<div><span>'+esc(name)+'</span><strong>'+esc(value)+'</strong><small>'+esc(note)+'</small></div>').join('');
     const rows=points.slice().reverse().map(point=>{const i=points.indexOf(point),prior=i>0?Number(points[i-1].value):null,value=Number(point.value),variation=prior===null||prior===0?'—':((value>=prior?'+':'')+fmtPercent(100*(value/prior-1)));return '<tr><th scope="row">'+esc(periodLabel(point.period))+'</th><td class="num">'+esc(display(point.value))+'</td><td class="num">'+esc(variation)+'</td></tr>';}).join('');
     table.innerHTML='<summary>Consultar valores y cambios por período ('+points.length+')</summary><div class="table-scroll" role="region" aria-label="Observaciones de la serie" tabindex="0"><table class="data-table"><caption>'+esc(item.title)+' · '+esc(unit)+'</caption><thead><tr><th scope="col">Período</th><th scope="col">Valor</th><th scope="col">Cambio</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+    let method=$('ds-series-method');if(!method){method=document.createElement('details');method.id='ds-series-method';method.className='ds-series-method';table.after(method)}
+    const fields=[['Indicador',item.title],['Unidad',unit],['Fuente primaria',item.source],['Frecuencia',item.frequency],['Cobertura territorial',item.territorial_level],['Inicio / fin de referencia',[begin,end].filter(Boolean).join(' / ')],['Actualización de origen',item.captured_at||statistics.generated_at],['Definición',item.definition||item.description],['Método de cálculo',item.methodology||item.method],['Universo',item.universe],['Limitaciones',item.limitations]];
+    method.innerHTML='<summary>Ficha metodológica y trazabilidad</summary><dl>'+fields.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v||'No documentado en esta serie')+'</dd>').join('')+'</dl><p>Los valores faltantes no se imputan. Los ceros publicados se conservan. Las unidades no equivalentes no se comparan.</p>';
+    $('ds-series-json').disabled=!points.length;
+    if(seriesMode==='table'){table.open=true;}
     const short=points.length<8;
     $('series-summary').textContent=!points.length?'Sin observaciones disponibles.':short?'Serie corta: se muestra el cambio entre períodos; no se interpreta como tendencia.':item.snapshot?'Instantánea de referencia. No implica una serie continua.':'La variación anual compara períodos equivalentes; los intervalos sin datos no se imputan.';
-    for(const control of ['series-svg','series-png'])if($(control))$(control).disabled=short||!points.length;
-    if(short||!points.length){frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
+    for(const control of ['series-svg','series-png'])if($(control))$(control).disabled=seriesMode!=='line'||short||!points.length;
+    if(seriesMode==='table'||short||!points.length){frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
     frame.hidden=false;
     if(!window.Chart){
+      if(seriesMode==='bar'){frame.hidden=true;table.open=true;$('series-summary').textContent+=' Barras no disponibles: consulta los valores tabulados.';return;}
       canvas.hidden=true;
       if(staticChart){
         staticChart.hidden=false;
@@ -574,10 +596,10 @@
     }
     if(canvas.closest('[data-view]')?.hidden)return;
     if(chart)chart.destroy();canvas.hidden=false;if(staticChart)staticChart.hidden=true;
-    const dark=document.documentElement.dataset.theme==='dark',palette=dark?{line:'#64C6BF',area:'rgba(100,198,191,.12)',grid:'#30445B',text:'#B9CADC',tooltip:'#142840',tipText:'#F7F8FA',marker:'#FFC988'}:{line:'#087F80',area:'rgba(8,127,128,.09)',grid:'#DCE4EC',text:'#58677C',tooltip:'#FFFFFF',tipText:'#0B192C',marker:'#89602C'};
+    const dark=document.documentElement.dataset.theme==='dark',palette=dark?{line:'#00E5F0',area:'rgba(0,229,240,.16)',grid:'#243746',text:'#B8C7D4',tooltip:'#122231',tipText:'#F1F5F9',marker:'#FBBF24'}:{line:'#087F80',area:'rgba(8,127,128,.09)',grid:'#DCE4EC',text:'#58677C',tooltip:'#FFFFFF',tipText:'#0B192C',marker:'#89602C'};
     const markers=item.annotations||(item.id==='subtel-5g-connections'?[{year:'2021',label:'Inicio del despliegue 5G'}]:[]);
     const markerPlugin={id:'techscopeMarkers',afterDraw(instance){if(!markers.length)return;const x=instance.scales.x,area=instance.chartArea,ctx=instance.ctx;markers.forEach(marker=>{const index=points.findIndex(point=>String(point.period).startsWith(String(marker.year||marker.period||'')));if(index<0)return;const px=x.getPixelForValue(index);ctx.save();ctx.strokeStyle=palette.marker;ctx.setLineDash([4,4]);ctx.beginPath();ctx.moveTo(px,area.top);ctx.lineTo(px,area.bottom);ctx.stroke();ctx.fillStyle=palette.marker;ctx.font='12px Inter,Arial,sans-serif';ctx.fillText(marker.label||'Hito',Math.min(px+5,area.right-150),area.top+14);ctx.restore();});}};
-    chart=new Chart(canvas,{type:'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:palette.line,backgroundColor:palette.area,borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:palette.line,pointBorderColor:palette.tooltip,pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:palette.tooltip,titleColor:palette.tipText,bodyColor:palette.tipText,borderColor:palette.grid,borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtValue(context.raw,unit,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:palette.text,font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit,color:palette.text},beginAtZero:false,ticks:{color:palette.text,font:{family:'Inter'},callback:value=>fmtValue(value,unit,1)},border:{display:false,dash:[3,4]},grid:{color:palette.grid,tickBorderDash:[3,4]}}}}});
+    chart=new Chart(canvas,{type:seriesMode==='bar'?'bar':'line',data:{labels:points.map(point=>periodLabel(point.period)),datasets:[{label:item.title,data:points.map(point=>Number(point.value)),borderColor:palette.line,backgroundColor:palette.area,borderWidth:2.5,pointRadius:context=>context.dataIndex===points.length-1?4:points.length<=12?2:0,pointBackgroundColor:palette.line,pointBorderColor:palette.tooltip,pointHoverRadius:5,tension:0,fill:true}]},plugins:[markerPlugin],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{backgroundColor:palette.tooltip,titleColor:palette.tipText,bodyColor:palette.tipText,borderColor:palette.grid,borderWidth:1,bodyFont:{family:'Inter'},callbacks:{label:context=>fmtValue(context.raw,unit,1)+' '+unit}}},scales:{x:{ticks:{maxTicksLimit:8,color:palette.text,font:{family:'Inter'}},grid:{display:false}},y:{title:{display:true,text:unit,color:palette.text},beginAtZero:seriesMode==='bar',ticks:{color:palette.text,font:{family:'Inter'},callback:value=>fmtValue(value,unit,1)},border:{display:false,dash:[3,4]},grid:{color:palette.grid,tickBorderDash:[3,4]}}}}});
   }
   function downloadSelectedSeries(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id); if(!item) return;

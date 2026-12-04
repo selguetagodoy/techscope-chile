@@ -1,0 +1,34 @@
+
+/* Dark Signal native connectivity — preserve upstream statistical and cartographic code. */
+:root{color-scheme:dark;--paper:#050B12;--bg:#050B12;--surface:#0D1A27;--ink:#F1F5F9;--text:#F1F5F9;--muted:#B8C7D4;--line:#243746;--accent:#00E5F0;--accent-soft:#162A38;--serif:"Space Grotesk",Inter,system-ui,sans-serif;--sans:Geist,Inter,system-ui,sans-serif;--mono:"IBM Plex Mono",Consolas,monospace}
+body{background:#050B12;color:#F1F5F9;font-family:var(--sans)}
+:where(h1,h2,h3){color:#F1F5F9;letter-spacing:-.03em}
+a{color:#00E5F0}
+.ts-native-header,.dashboard-nav,.mobile-section-index{background:#09131E;border-color:#243746}
+.ts-native-brand,.ts-native-header nav a,.dashboard-nav a,.mobile-section-index nav a,.mobile-section-index summary{color:#F1F5F9}
+.ts-native-brand small,.hero-stat small,.section-heading>p,.insight-strip p,.card .note,.detail-item small,.editorial-sources{color:#B8C7D4}
+.hero{background:radial-gradient(ellipse at 80% 30%,#123844,#09131E 70%);color:#F1F5F9;border:1px solid #243746;border-radius:12px}
+.hero h1{color:#F1F5F9;font-family:var(--serif)}
+:where(.card,.panel,.trend-panel,.detail,.insight-strip,.toolbar,.detail-item,.comparison-visual,.gap-editorial,.ranking,.legend,.chart-data){background:#0D1A27;border-color:#243746;color:#F1F5F9}
+.lead-kpis .card .value,.card .value,.lead-kpis .card:first-child .value,.insight-number,.gap-number,.detail-item strong,.ranking td.value-cell,.compare-plot-row strong,.scatter-examples dd,.history-metric,.age-callout strong{color:#00E5F0;font-family:var(--mono);font-variant-numeric:tabular-nums}
+.editorial-section>header,.section-heading,.detail-grid,.detail-item,.compare-history,.chart-data,.scatter-examples,.gap-editorial,.comparison-visual{border-color:#243746}
+.panel-header h2,.panel-header h3,.gap-context h3,.comparison-visual h3{color:#F1F5F9}
+.insight-strip .insight-kicker,.gap-context .eyebrow{color:#43E8C5}
+label,.toolbar label,.detail-item span,.gap-context p:last-child,.gap-axis,.scatter-examples dt,.scatter-callout p{color:#B8C7D4}
+select,input,.toolbar select,.toolbar input,.quick-actions button,.map-views button,.chart-export-actions button,.history-csv,#territorial-comparison #compare-export{background:#122231;color:#F1F5F9;border-color:#356176}
+.quick-actions button:hover,.map-views button:hover,.chart-export-actions button:hover,.history-csv:hover{background:#162A38}
+.export-control button,#territorial-comparison #compare-share,.map-views button[aria-pressed=true]{background:#00E5F0;color:#050B12;border-color:#00E5F0}
+#map{background:#09131E}.leaflet-tile-pane{filter:brightness(.63) saturate(.48) contrast(1.1)}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip,.leaflet-control-layers,.leaflet-bar a{background:#122231;color:#F1F5F9;border-color:#356176}
+.legend{background:#122231;color:#F1F5F9}
+.ranking-bar,.compare-plot-track,.gap-track,.age-track{background:#243746}
+.ranking-bar i,.age-fill,.gap-track>span{background:#00B8D4}
+.compare-plot-ref{border-color:#F1F5F9}
+#territorial-comparison .detail-item:first-child,#inteligencia-territorial .trend-panel,.finance-scroll tbody tr:nth-child(even){background:#122231}
+.trend-chart svg text,.compare-history svg text{fill:#B8C7D4}
+.trend-chart svg .domain,.trend-chart svg .tick line,.trend-chart svg .chart-grid .tick line{stroke:#243746}
+.scatter-callout{background:#251C21;border-color:#FB7185}.scatter-callout strong,.chart-export-actions span{color:#FB7185}
+#datos-abiertos li,#datos-abiertos ul,main>footer,.mobile-section-index nav{border-color:#243746}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #00E5F0;outline-offset:3px}
+@media(max-width:720px){.finance-scroll tbody tr,.finance-scroll tbody td:first-child,.insight-strip article{border-color:#243746}.mobile-section-index nav a:hover{background:#162A38}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}

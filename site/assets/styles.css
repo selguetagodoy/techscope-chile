@@ -1334,3 +1334,64 @@ html:not([data-theme="light"]) :is(.button,.quiet-button,.premium-explore-item,.
 .ds-series-panel details{font-size:13px}
 @media(max-width:1100px){#editorial-home .ds-editorial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#editorial-home .ds-editorial-grid .premium-agenda{grid-column:1/-1}}
 @media(max-width:700px){.ds-kpi-grid,#editorial-home .ds-editorial-grid{grid-template-columns:minmax(0,1fr)}#editorial-home .ds-editorial-grid .premium-agenda{grid-column:auto}.ds-kpi,.ds-series-panel{padding:16px}}
+
+/* Dark Signal Data Explorer */
+#estadisticas .stats-layout{grid-template-columns:minmax(0,1fr) minmax(220px,.33fr);gap:20px}
+#estadisticas .chart-panel{padding:clamp(16px,2.5vw,28px)}
+#estadisticas .panel-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end}
+#estadisticas #indicator-select{min-width:0;width:100%;max-width:100%;min-height:44px}
+#estadisticas #series-controls,.ds-explorer-tools{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+#estadisticas #series-controls label,.ds-explorer-tools label{flex:1 1 115px;display:grid;gap:5px;min-width:0}
+#estadisticas #series-controls select,.ds-explorer-tools select{width:100%;min-width:0;min-height:42px}
+#estadisticas :is(button,summary){min-height:40px}
+#estadisticas .chart-frame{height:clamp(260px,34vw,460px);margin-top:16px}
+#estadisticas .chart-frame[hidden]{display:none}
+.ds-series-method{border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:14px;font-size:13px;overflow-wrap:anywhere}
+.ds-series-method summary{font-weight:650;cursor:pointer;display:flex;align-items:center}
+.ds-series-method dl{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr);gap:8px 14px;margin:12px 0}
+.ds-series-method dt{color:var(--muted)}.ds-series-method dd{margin:0}
+html:not([data-theme="light"]) #estadisticas :is(.series-facts>div,.ds-series-method,#series-controls,.ds-explorer-tools,.series-observations){background:var(--ds-panel)!important;border-color:var(--ds-border)!important;color:var(--ds-text)}
+html:not([data-theme="light"]) #estadisticas .series-facts :is(span,small){color:var(--ds-muted)!important}
+html:not([data-theme="light"]) #estadisticas .series-facts strong{font-family:var(--font-mono);color:var(--ds-text)!important}
+html:not([data-theme="light"]) #estadisticas .series-observations summary{color:var(--ds-cyan)}
+@media(max-width:900px){#estadisticas .stats-layout{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:650px){#estadisticas .panel-controls{grid-template-columns:minmax(0,1fr)}#estadisticas .chart-panel{padding:12px}#estadisticas .chart-frame{height:280px}.ds-series-method dl{grid-template-columns:1fr}.ds-series-method dd{margin-bottom:6px}}
+
+/* Regulatory intelligence and agenda */
+.ds-radar-mode{display:grid;gap:4px;font-size:12px;color:var(--muted)}
+.ds-radar-mode select{min-height:40px}
+.ds-radar-table{max-height:68vh;overflow:auto;border-radius:8px}
+.ds-radar-table table{min-width:900px;font-size:13px}
+.ds-radar-table :is(th,td){padding:12px;vertical-align:top}
+.ds-radar-table td:nth-child(2){min-width:240px;max-width:430px}
+.ds-radar-table caption{text-align:left;color:var(--muted);padding:12px}
+html:not([data-theme="light"]) :is(.reg-filters,.agenda-view-switch,.month-view,.month-toolbar,.month-selection,.month-day,.reg-item,.sector-record,.sector-intro,.sector-series,.document-panel,.obligation-card){background:var(--ds-panel)!important;border-color:var(--ds-border)!important;color:var(--ds-text)!important}
+html:not([data-theme="light"]) :is(.month-day,.month-selection article,.reg-item,.sector-record){border-color:var(--ds-border)!important}
+html:not([data-theme="light"]) .month-day.month-has-events{background:var(--ds-raised)!important}
+html:not([data-theme="light"]) .month-day[aria-pressed="true"]{background:var(--ds-cyan)!important;color:var(--ds-canvas)!important}
+html:not([data-theme="light"]) .month-day[aria-pressed="true"] small{color:var(--ds-canvas)!important}
+html:not([data-theme="light"]) :is(.sector-intro h1,.sector-intro h2,.reg-item h3,.sector-record h3){color:var(--ds-text)!important}
+html:not([data-theme="light"]) :is(.sector-intro p,.sector-summary,.reg-item p,.month-note){color:var(--ds-muted)!important}
+@media(max-width:650px){.ds-radar-mode{width:100%}.ds-radar-mode select{width:100%}.ds-radar-table{max-height:60vh}}
+
+
+/* Contrast and keyboard access from the first axe-core audit. */
+html:not([data-theme="light"]) :is(.ts-radar-filter,.radar-controls,.radar-segments,.pipeline-card,.industry-row,.calendar-event,.national-total,#map-legend){background:var(--ds-panel)!important;border-color:var(--ds-border)!important;color:var(--ds-text)!important}
+html:not([data-theme="light"]) :is(.ts-radar-filter>summary,.weekly-card>strong,.calendar-event time,.pipeline-title strong,#map-legend>strong){color:var(--ds-text)!important}
+html:not([data-theme="light"]) :is(.record-date,.pipeline-card .data-note,.industry-row label,.data-table caption){color:var(--ds-muted)!important}
+html:not([data-theme="light"]) .radar-segments button{background:var(--ds-raised)!important;color:var(--ds-text)!important;border-color:var(--ds-active)!important}
+html:not([data-theme="light"]) .radar-segments button[aria-pressed="true"]{background:var(--ds-cyan)!important;color:var(--ds-canvas)!important}
+html:not([data-theme="light"]) .national-total td{background:var(--ds-raised)!important;color:var(--ds-text)!important}
+html:not([data-theme="light"]) .national-total .inline-bar{background:var(--ds-panel)!important}
+html:not([data-theme="light"]) #connectivity-module-link .button{background:var(--ds-cyan)!important;color:var(--ds-canvas)!important}
+html:not([data-theme="light"]) :is(p,.footnote,.empty-state,.monthly-event-card,.calendar-event) a:not(.button):not(.quiet-button){text-decoration:underline;text-underline-offset:3px}
+
+/* Additional findings from mobile axe audit. */
+html:not([data-theme="light"]) :is(.record-meta,.record-meta>span,.pipeline-steps span){color:var(--ds-muted)!important}
+html:not([data-theme="light"]) .pipeline-steps span{border-color:var(--ds-active)}
+html:not([data-theme="light"]) .pipeline-steps .done{color:var(--ds-positive)!important;border-color:var(--ds-positive)}
+html:not([data-theme="light"]) .agenda-undated article>a{text-decoration:underline;text-underline-offset:3px}
+
+html:not([data-theme="light"]) .record-meta .tag{background:var(--ds-raised)!important;color:var(--ds-muted)!important;border-color:var(--ds-active)!important}
+html:not([data-theme="light"]) .record-meta .semantic-status{background:#163A32!important;color:#B4E7D8!important}
+html:not([data-theme="light"]) .record-meta .editorial-badge{background:#122231!important;color:#43E8C5!important;border-color:#356176!important}

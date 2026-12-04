@@ -174,7 +174,7 @@
     const viewBar=document.createElement("div");viewBar.className="agenda-view-switch";viewBar.innerHTML='<label>Vista <select id="agenda-view"><option value="month">Mensual</option><option value="week">Semanal</option><option value="day">Diaria</option><option value="list">Listado</option></select></label><label>Fecha de referencia <input type="date" id="agenda-day"></label><button class="quiet-button" type="button" id="agenda-prev">Anterior</button><button class="quiet-button" type="button" id="agenda-next">Siguiente</button><a href="agenda-rss/todos.xml">RSS de eventos</a>';filters.after(viewBar);
     const mode=$("agenda-view"),focusDay=$("agenda-day");focusDay.value=today();
     mode.onchange=()=>render();focusDay.onchange=()=>render();
-    function moveDay(delta){const d=new Date((focusDay.value||today())+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+delta*(mode.value==="week"?7:1));focusDay.value=d.toISOString().slice(0,10);render();}
+    function moveDay(delta){if(mode.value==="month"){shiftMonth(delta);return;}const d=new Date((focusDay.value||today())+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+delta*(mode.value==="week"?7:1));focusDay.value=d.toISOString().slice(0,10);render();}
     $("agenda-prev").onclick=()=>moveDay(-1);$("agenda-next").onclick=()=>moveDay(1);
     const monthView=document.createElement('section');monthView.className='month-view';monthView.setAttribute('aria-label','Calendario visual mensual');$("reg-results").before(monthView);
     const monthName=m=>new Intl.DateTimeFormat('es-CL',{month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(m+'-15T12:00:00Z'));

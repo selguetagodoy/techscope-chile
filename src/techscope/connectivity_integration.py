@@ -377,6 +377,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 @media(max-width:720px){.scatter-callout{margin:0 12px 10px}.scatter-examples{margin:0 12px 12px}.scatter-callout strong{font-size:24px}.scatter-examples dt{font-size:9px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 ''')
+    write(css, read(css)+read(Path(__file__).with_name('dark_signal_connectivity.css')))
+    generated=read(dest/"index.html")
+    generated=generated.replace("</head>", '<link rel="stylesheet" href="../assets/fonts.css"></head>',1)
+    write(dest/"index.html", generated)
     # Hash the final branded stylesheet, including the TechScope-specific CSS.
     css_version = hashlib.sha256(css.read_bytes()).hexdigest()[:12]
     final_html = read(dest/"index.html")
@@ -438,7 +442,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
     new="""if(actions)actions.innerHTML='<a class="button" href="radar/">Explorar el radar &rarr;</a><a id="connectivity-spotlight" class="button" href="conectividad/">Explorar conectividad y 5G &rarr;</a>';"""
     if old in nav_js:
         write(nav_script,nav_js.replace(old,new,1))
-    elif new not in nav_js:
+    elif new not in nav_js and ('id="connectivity-spotlight"' not in read(home) or 'actions.innerHTML=' in nav_js):
         raise RuntimeError("Home runtime navigation changed; verify connectivity CTA")
     # Ensure the new runtime asset is fetched rather than a cached version.
     h=read(home)
