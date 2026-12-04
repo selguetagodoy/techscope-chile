@@ -1,0 +1,84 @@
+{
+  "files": [
+    {
+      "path": "cobertura_5g_geometria_original.csv",
+      "rows": 1384,
+      "sha256": "7ebd9d254a4b9d48765f9ac500836afa2dbf06985ef27b0ec2e108ae4c8d659c"
+    },
+    {
+      "path": "piloto_poblacional_5g.csv",
+      "rows": 96,
+      "sha256": "df34f7d8feb11ea65266c99f3a5af388f4af05a28f1fd0dd06dc0941378f24b1"
+    },
+    {
+      "path": "rnc_estaciones_base_comunal.csv",
+      "sha256": "9c092e216100e447ba8b7f5f9eb0f64e25c5d46ca54a428b4c14312a8f56e1ab"
+    },
+    {
+      "path": "rnc_estaciones_base_comunal.metadata.json",
+      "sha256": "29af23029f9b8452d244d845ff0c93c8475a042ff48afe24e73eb270e4df9c61"
+    },
+    {
+      "path": "catalogo_servicios_publicos.json",
+      "sha256": "c5c0e8cd30dd1a38bf70539c35e84568be8159e0a6a0070b870cac0be73c8b7e"
+    }
+  ],
+  "sources": [
+    {
+      "operator": "Claro",
+      "kind": "territory",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_5G_jun25_RNC/MapServer/0",
+      "sha256": "3213e8823205f8ded0cd3f65d445f2e1f063520916db714c7bb6c8eb3ecfbaef"
+    },
+    {
+      "operator": "Claro",
+      "kind": "population",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_5G_jun25_RNC/MapServer/0",
+      "sha256": "3213e8823205f8ded0cd3f65d445f2e1f063520916db714c7bb6c8eb3ecfbaef"
+    },
+    {
+      "operator": "Entel",
+      "kind": "territory",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_5G_jun25_RNC/MapServer/0",
+      "sha256": "bdae67806056cd94a80d1a9c9ee0edb2cd37593dbbb6c94ef6698ebeac60e97b"
+    },
+    {
+      "operator": "Entel",
+      "kind": "population",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_5G_jun25_RNC/MapServer/0",
+      "sha256": "bdae67806056cd94a80d1a9c9ee0edb2cd37593dbbb6c94ef6698ebeac60e97b"
+    },
+    {
+      "operator": "Movistar",
+      "kind": "territory",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_5G_jun25_RNC/MapServer/0",
+      "sha256": "531e87a51b62b5727ed789559b8f3f746cd486cdda783041f0684abd7430b70e"
+    },
+    {
+      "operator": "Movistar",
+      "kind": "population",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_5G_jun25_RNC/MapServer/0",
+      "sha256": "531e87a51b62b5727ed789559b8f3f746cd486cdda783041f0684abd7430b70e"
+    },
+    {
+      "operator": "Wom",
+      "kind": "territory",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_5G_jun25_RNC/MapServer/0",
+      "sha256": "33737e8656275263cfc314bb3a2e042feaf519d3f3ddb1b268ce761396e80178"
+    },
+    {
+      "operator": "Wom",
+      "kind": "population",
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_5G_jun25_RNC/MapServer/0",
+      "sha256": "33737e8656275263cfc314bb3a2e042feaf519d3f3ddb1b268ce761396e80178"
+    }
+  ],
+  "territory_rows": 1384,
+  "population_rows": 96,
+  "population_sample_communes": 24,
+  "coverage_period": "2025-06 nominal",
+  "census_period": "2024",
+  "method": "Coverage area intersection in EPSG:6933; population and private dwellings allocated proportionally to area of each disclosed census unit. No nationwide population estimate, no inference for missing communes. Original public response without requested generalization; possible server-side geometry constraints are not ruled out. Source scope and currency unverified.",
+  "station_note": "Registros de la capa, no sitios fisicos unicos ni estaciones activas verificadas. Fecha no acreditada. Cero indica ausencia de registros asignados a ese CUT, no ausencia de infraestructura. No sumar con otros inventarios.",
+  "portal_note": "Citizen RNC is CAPTCHA-protected. No restricted query or credentials used. Public service catalog is discovery only, not confirmation of accessibility or current portal affiliation."
+}

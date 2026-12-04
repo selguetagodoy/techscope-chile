@@ -1,0 +1,43 @@
+{
+  "layers": [
+    {
+      "operador": "Claro",
+      "fuente": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_Base_Claro/MapServer/0/query",
+      "registros": 9292,
+      "registros_cut_valido": 9292,
+      "registros_cut_no_asignado": 0,
+      "sha256_response": "74dbaf847c10107282a0bc7620f1e24764006c6ee852ea0fb91b477729cb2298",
+      "comunas_con_registro": 339
+    },
+    {
+      "operador": "Entel",
+      "fuente": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_Base_Entel/MapServer/0/query",
+      "registros": 11470,
+      "registros_cut_valido": 11468,
+      "registros_cut_no_asignado": 2,
+      "sha256_response": "a0581f877490c02dc2f3d6fd9575b355710f8911b503523d2c6931b56520d7f8",
+      "comunas_con_registro": 345
+    },
+    {
+      "operador": "Movistar",
+      "fuente": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_Base_Movistar/MapServer/0/query",
+      "registros": 11261,
+      "registros_cut_valido": 11261,
+      "registros_cut_no_asignado": 0,
+      "sha256_response": "cba213b926094052b933d4f03b041a963a6da8de6e9de698b4e47128a0f860fb",
+      "comunas_con_registro": 344
+    },
+    {
+      "operador": "Wom",
+      "fuente": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_Base_Wom/MapServer/0/query",
+      "registros": 12857,
+      "registros_cut_valido": 12849,
+      "registros_cut_no_asignado": 8,
+      "sha256_response": "728fbea434249bff74b1bc237c1698dab71755e56dd346dbcc7512b660b261dd",
+      "comunas_con_registro": 342
+    }
+  ],
+  "rows": 1384,
+  "sha256": "9c092e216100e447ba8b7f5f9eb0f64e25c5d46ca54a428b4c14312a8f56e1ab",
+  "note": "Registros de la capa, no sitios fisicos unicos ni estaciones activas verificadas. Fecha no acreditada. Cero indica ausencia de registros asignados a ese CUT, no ausencia de infraestructura. No sumar con otros inventarios."
+}
