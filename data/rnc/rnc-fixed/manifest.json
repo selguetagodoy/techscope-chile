@@ -1,0 +1,60 @@
+{
+  "files": [
+    {
+      "path": "infraco_registros_gpon_comunal.csv",
+      "rows": 99,
+      "sha256": "915a653b852954ba7e7848dc3a434dfeb8a626b3924195ab7e96b74324801226"
+    },
+    {
+      "path": "inventario_redes_fijas.csv",
+      "rows": 9,
+      "sha256": "9cf21bd5cfb52bd8c722d32c523a76e87b989dd8937b787086c909a751bc4527"
+    },
+    {
+      "path": "catalogo_cobertura_historica_dic2023.csv",
+      "rows": 44,
+      "sha256": "b75cdfa376b0068312aafac88d7be4ffeafad98cfddd1e27a7fe530bf1334d8e"
+    },
+    {
+      "path": "cobertura_claro_4g_original.csv",
+      "rows": 346,
+      "sha256": "c21797467ef333ddc03804f53c6b0bf9f5d1ec5bb8173bc78c844bd13bfdf77c"
+    },
+    {
+      "path": "piloto_claro_4g.csv",
+      "rows": 24,
+      "sha256": "66b2fe8d0ac788baf3cd3ac3dd8c87333b50f22fe7933b3995265e588dfe2b14"
+    },
+    {
+      "path": "historico_rnc_2016_2022_catalogo.csv",
+      "rows": 81,
+      "sha256": "b60d96358f8b53082425756aa543efab818a2b492ab65fc1b2645537a3fc167f"
+    }
+  ],
+  "infraco_source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Infraco_RedAcceso/MapServer/0",
+  "infraco_source_response_sha256": "92a87177af8c478b47af6fdbc25bdf577ea0677c1b9641aeea47152ed6aa1330",
+  "infraco_total": 311419,
+  "communes": 99,
+  "manual_name_corrections": {
+    "Conchal�": "Conchalí",
+    "Constituci�n": "Constitución",
+    "Conc�n": "Concón",
+    "Curic�": "Curicó",
+    "�u�oa": "Ñuñoa",
+    "Vi�a del Mar": "Viña del Mar",
+    "Chill�n": "Chillán",
+    "Pe�aflor": "Peñaflor",
+    "Valpara�so": "Valparaíso",
+    "Copiap�": "Copiapó",
+    "Quilpu�": "Quilpué",
+    "Estaci�n Central": "Estación Central",
+    "Pe�alol�n": "Peñalolén",
+    "Puc�n": "Pucón",
+    "Concepci�n": "Concepción",
+    "Maip�": "Maipú",
+    "San Joaqu�n": "San Joaquín"
+  },
+  "limitations": "Registros de segmentos, no longitud, hogares conectados, red activa ni factibilidad comercial. Ausencia de registros no prueba ausencia de infraestructura. Inventarios nacionales de capas no son sumables; pueden duplicarse. Catalogo historico no es serie de cobertura calculada.",
+  "claro_4g_source": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_4G_jun25_RNC/MapServer/0",
+  "claro_4g_sha256": "7903939c6268e02ed57af4a8a636cba84ac0b513474eb6d7a310633fe88bdc80"
+}

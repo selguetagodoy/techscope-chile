@@ -45,3 +45,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 #comparison-visual,.comparison-visual,.compare-history{background:#0D1A27!important;color:#F1F5F9!important}
 #comparison-visual p,.comparison-visual p,.compare-plot-key,.compare-history p,.compare-history .history-metric{color:#B8C7D4!important}
 .compare-plot-row strong,.compare-history strong{color:#00E5F0!important}
+/* Native dashboard shares the platform header, not the old independent-site navigation. */
+.ds-native-global{display:grid!important;grid-template-columns:auto minmax(0,1fr) auto auto;gap:14px;align-items:center;padding:10px clamp(16px,2.5vw,36px)!important;background:#0D1A27!important;border-bottom:1px solid #243746;position:relative;z-index:1100}
+.ds-native-global .ts-native-brand{display:flex;align-items:center;gap:8px;color:#F1F5F9;text-decoration:none;white-space:nowrap}
+.ds-native-global .ts-native-brand strong{font:600 22px/1.2 "Space Grotesk",Geist,sans-serif;letter-spacing:-.045em;text-transform:none}
+.ds-native-global .ts-native-brand small{font:400 10px/1.4 Geist,sans-serif;text-transform:none;letter-spacing:normal;color:#B8C7D4}
+.ds-native-menu{min-width:0;margin:0!important;border:0!important;padding:0!important;background:transparent!important}
+.ds-native-menu>summary{display:none}
+.ds-native-global .unified-nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px;background:transparent;border:0;padding:0;margin:0;min-width:0}
+.ds-native-global .nav-group{position:relative;border:0;margin:0;padding:0;background:transparent}
+.ds-native-global .unified-nav>a,.ds-native-global .nav-group>summary{display:flex;align-items:center;min-height:36px;padding:6px 8px;color:#B8C7D4;font:500 12px/1.3 Geist,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.ds-native-global .nav-group>summary:after{content:'⌄';margin-left:5px}
+.ds-native-global .nav-menu{position:absolute;top:100%;left:0;min-width:210px;max-width:calc(100vw - 40px);background:#122231;border:1px solid #356176;border-radius:8px;padding:6px;box-shadow:0 12px 28px #0008}
+.ds-native-global .nav-menu>a{display:block;min-height:36px;padding:9px;color:#F1F5F9;text-decoration:none;font-size:13px}
+.ds-native-global .nav-menu>a:hover,.ds-native-global .nav-group>summary:hover{background:#162A38}
+.ds-native-global .nav-active>summary,.ds-native-global a[aria-current=page]{color:#00E5F0!important}
+.ds-native-search,.ds-native-sources{padding:8px;color:#9BD9FF;font:500 12px Geist,sans-serif;text-decoration:none;min-height:32px}
+@media(max-width:900px){.ds-native-global{grid-template-columns:minmax(0,1fr) auto auto;gap:6px;padding:8px 12px!important}.ds-native-menu{grid-column:3;grid-row:1}.ds-native-menu>summary{display:block;cursor:pointer;padding:10px;border:1px solid #356176;border-radius:6px;color:#F1F5F9;font-size:12px}.ds-native-search{grid-column:2;grid-row:1}.ds-native-sources{display:none}.ds-native-menu .unified-nav{position:absolute;top:100%;left:0;right:0;display:block;background:#0D1A27;padding:12px;max-height:70vh;overflow:auto;box-shadow:0 12px 24px #0008}.ds-native-menu:not([open]) .unified-nav{display:none}.ds-native-global .nav-menu{position:static;box-shadow:none;max-width:100%}.ds-native-global .unified-nav>a,.ds-native-global .nav-group>summary{min-height:44px;font-size:14px}.ds-native-global .ts-native-brand small{font-size:9px}}

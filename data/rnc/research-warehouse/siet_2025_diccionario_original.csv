@@ -1,0 +1,39 @@
+fila_original,columna_1,columna_2,columna_3,columna_4,columna_5
+5,Resultados de la línea de base del SIET-Chile,,,,
+7,"El presente archivo constituye los resultados de la línea de base del SIET-Chile. Cabe señalar que existen comunas o provincias donde el resultado es ""Sin datos"", esto se debe a que no existen datos para dicho caso según el insumo utilizado para el cálculo del indicador. Para más información, consultar documentos: “Manual de Metadatos: Línea de base SIET-Chile” y “Nota técnica sobre los resultados de la línea de base del SIET-Chile”.",,,,
+9,CAMPO,DESCRIPCIÓN DEL CAMPO,,,
+10,COD_REG,Código territorial de la región según la División Política Administrativa (DPA).,,,
+11,REGION,Nombre de la región según la División Política Administrativa (DPA).,,,
+12,COD_PROV,Código territorial de la provincia según la División Política Administrativa (DPA).,,,
+13,PROVINCIA,Nombre de la provincia según la División Política Administrativa (DPA).,,,
+14,COD_COM,Código territorial de la comuna según la División Política Administrativa (DPA).,,,
+15,COMUNA,Nombre de la comuna según la División Política Administrativa (DPA).,,,
+16,CLASIFICACIÓN COMUNAL PNDR 2024,"Clasificación comunal según Política Nacional de Desarrollo Rural, actualizada con los datos del Censo de Población y Vivienda 2024.",,,
+18,CÓDIGO DEL INDICADOR,NOMBRE DEL INDICADOR,DESCRIPCIÓN DEL INDICADOR,AÑO INDICADOR,ESCALA DEL RESULTADO
+19,SOC_12,Áreas verdes por habitante en zonas urbanas,Mide la superficie de parques y plazas públicas en zonas urbanas.,2024,Comunal
+20,SOC_17,Red vial pavimentada bajo administración ministerial,Mide la proporción de la red vial administrada por el sector público que se encuentra pavimentada.,2024,Comunal
+21,SOC_22,Cobertura móvil 3G,Mide el porcentaje de viviendas particulares con cobertura de telefonía y datos móviles bajo tecnología 3G.,2024,Comunal
+22,SOC_23,Cobertura móvil 4G,Mide el porcentaje de viviendas particulares con cobertura de telefonía y datos móviles bajo tecnología 4G.,2024,Comunal
+23,SOC_24,Cobertura móvil 5G,Mide el porcentaje de viviendas particulares con cobertura de telefonía y datos móviles bajo tecnología 5G.,2024,Comunal
+24,SOC_25,Conexiones residenciales fijas de internet,Mide la accesibilidad digital según la tasa de conexiones residenciales fijas de internet por cada 100 viviendas particulares.,2024,Comunal
+25,SOC_28,Viviendas sin conexión a la red de agua potable,Mide la proporción de viviendas particulares que no están conectadas a la red pública de agua potable.,2024,Comunal
+26,SOC_33,Distancia a centros de salud primaria,"Mide la sumatoria de las distancias mínimas ponderadas por la población, desde manzanas urbanas y entidades rurales al centro asistencial público de nivel primario más cercano, expresadas en metros.",2024,Comunal
+27,SOC_34,Traslado vehicular a centros de salud primaria,"Mide la mediana de los traslados vehiculares, desde manzanas urbanas y entidades rurales al centro asistencial público de nivel primario más cercano, expresadas en minutos.",2024,Comunal
+28,SOC_35,Distancia a establecimientos de enseñanza parvularia,"Mide la sumatoria de las distancias mínimas ponderadas por la población de 0 a 5 años, desde manzanas urbanas y entidades rurales al establecimiento de enseñanza parvularia más cercano, expresadas en metros.",2024,Comunal
+29,SOC_36,Traslado vehicular a establecimientos de enseñanza parvularia,"Mide la mediana de los traslados vehiculares, desde manzanas urbanas y entidades rurales con población de 0 a 5 años al establecimiento de enseñanza parvularia más cercano, expresadas en minutos.",2024,Comunal
+30,SOC_37,Distancia a establecimientos de enseñanza básica,"Mide la sumatoria de las distancias mínimas ponderadas por la población de 6 a 13 años, desde manzanas urbanas y entidades rurales al establecimiento de enseñanza básica más cercano, expresadas en metros.",2024,Comunal
+31,SOC_38,Traslado vehicular a establecimientos de enseñanza básica,"Mide la mediana de los traslados vehiculares, desde manzanas urbanas y entidades rurales con población de 6 a 13 años al establecimiento de enseñanza básica más cercano, expresadas en minutos.",2024,Comunal
+32,SOC_39,Distancia a establecimientos de enseñanza media,"Mide la sumatoria de las distancias mínimas ponderadas por la población de 14 a 17 años, desde manzanas urbanas y entidades rurales al establecimiento de enseñanza media más cercano, expresadas en metros.",2024,Comunal
+33,SOC_40,Traslado vehicular a establecimientos de enseñanza media,"Mide la mediana de los traslados vehiculares, desde manzanas urbanas y entidades rurales con población de 14 a 17 años al establecimiento de enseñanza media más cercano, expresadas en minutos.",2024,Comunal
+34,SOC_41,Distancia a servicios operativos de carabineros,"Mide la sumatoria de las distancias mínimas ponderadas por la población, desde manzanas urbanas y entidades rurales al servicio operativo de Carabineros más cercano, expresadas en metros.",2024,Comunal
+35,SOC_42,Traslado vehicular a servicios operativos de carabineros,"Mide la mediana de los traslados vehiculares, desde manzanas urbanas y entidades rurales al servicio operativo de Carabineros más cercano, expresadas en minutos.",2024,Comunal
+36,SOC_43,Distancia a áreas verdes en zonas urbanas,"Mide la sumatoria de las distancias mínimas ponderadas por la población, desde manzanas urbanas al parque o plaza pública más cercano, expresadas en metros.",2024,Comunal
+37,ECO_12,Tasa de desocupación,Estima la proporción de personas desocupadas dentro de la población económicamente activa.,2024,Provincial
+38,ECO_13,Dependencia del Fondo Común Municipal,"Mide la proporción de ingresos municipales que provienen del Fondo Común Municipal, evidenciando el grado de dependencia o autonomía financiera de cada comuna.",2024,Comunal
+39,AMB_01,Residuos municipales por habitante,Mide la cantidad diaria de residuos no peligrosos de gestión municipal con disposición final por habitante.,2023,Comunal
+40,AMB_08,Generación residencial de energía solar,Mide el porcentaje de energía eléctrica domiciliaria proveniente de paneles solares que se inyecta al Sistema Interconectado Central.,2024,Comunal
+41,AMB_13,Población expuesta a amenazas por erupciones volcánicas,"Estima la proporción de habitantes que residen en áreas bajo amenaza de erupción, considerando los 87 volcanes más activos del país.",2024,Comunal
+42,AMB_14,Población expuesta a amenazas por incendios forestales,Estima la proporción de habitantes que residen en áreas clasificadas con amenaza alta o muy alta de incendios forestales.,2024,Comunal
+43,AMB_15,Población expuesta a amenazas por inundación por tsunami en zonas urbanas,Estima la proporción de habitantes que residen en zonas urbanas sujetas a amenaza de inundación por tsunami.,2024,Comunal
+44,AMB_24,Plan regulador comunal actualizado,Evalúa si la comuna cuenta con un plan regulador que se haya aprobado o modificado en los últimos 10 años.,2024,Comunal
+45,CLT_04,Espacios culturales cada 1.000 habitantes,"Mide el número de espacios culturales existentes en la comuna por cada 1.000 habitantes, tales como cines, teatros, museos, bibliotecas o centros culturales.",2021,Comunal

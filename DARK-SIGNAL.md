@@ -64,3 +64,9 @@ Rama: redesign/dark-signal-20261204. No merge a main.
 - P1-06: upstream fijado al SHA probado; main observado af112601e078c25682ab960d6d03a4961c121aa0, 97 diferencias data/site/data. No se han reconciliado; no se recuperaron los 11 conectores. Aviso de cobertura parcial y enlace a fuentes incorporados a portada. No confundir ausencia de registros con ausencia de novedades.
 - P2: arreglado agrupamiento Otras fuentes, carriles de métricas sin tarjeta cortada, cabecera compacta. SEO de ediciones antiguas, CSP y auditoría manual pendientes.
 - Evidencia: qa/work-remediation-round1.json y tests/dark_signal_work_remediation_smoke.py. Última ronda completa anterior a la última corrección de contraste; la repetición más reciente se detuvo por timeout del selector estadístico. Una prueba aislada posterior confirmó carga de estadísticas. 103 unit tests pasaron y build integrado validó 47 recursos. No se ha autorizado despliegue.
+
+## Integración de publicación
+
+- Integración de main af112601e078c25682ab960d6d03a4961c121aa0; se conservaron sus datos y actualizaciones RNC. Conectividad comparte navegación global, marca y buscador. Rutas públicas intactas.
+- Build local: 267 recursos, 103 unit tests, 8 comprobaciones de navegador, regresión de Conectividad a 390/1440 incluida descarga RNC, 66.574 enlaces internos sin roturas.
+- Publicación solicitada por el usuario; todavía no equivale a aceptación independiente del rendimiento, WCAG completo ni fidelidad visual. Evidencias: qa/dark-signal-release.json.

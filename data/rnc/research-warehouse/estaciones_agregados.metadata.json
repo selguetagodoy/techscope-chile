@@ -1,0 +1,6 @@
+{
+  "source": "estaciones_long_2024_2025.csv",
+  "source_sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
+  "denominator": "INE Censo 2024 official population",
+  "notes": "Counts preserve reported records, not unique sites or active stations. The two inventories are not homologated. Rates are descriptive, not availability or coverage. Unreported combinations omitted, not zero-imputed."
+}

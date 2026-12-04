@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T11:52:38Z",
-  "period_start": "2026-11-27T11:52:38Z",
-  "period_end": "2026-12-04T11:52:38Z",
+  "generated_at": "2026-12-04T13:06:06Z",
+  "period_start": "2026-11-27T13:06:06Z",
+  "period_end": "2026-12-04T13:06:06Z",
   "coverage": "parcial",
-  "item_count": 59,
+  "item_count": 58,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,18 +55,6 @@
       "regulatory_item": null
     },
     {
-      "id": "tdlc-news:https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
-      "title": "27/11/2026 TDLC dicta resolución sobre Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772 El 26 de noviembre de 2026, el Tribunal de Defensa de la Libre Competencia dictó la resolución N° 94/2026 en autos Rol NC N° 543-25 caratulados “Consulta de Metro Emisora de Medios de Pago S.A. en relación con el artículo 2º inciso séptimo de la Ley N° 18.772”. Metro Emisora de Medios de Pago S.A. […]",
-      "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
-      "url": "https://www.tdlc.cl/tdlc-dicta-resolucion-sobre-consulta-de-metro-emisora-de-medios-de-pago-s-a-en-relacion-con-el-articulo-2o-inciso-septimo-de-la-ley-n-18-772/",
-      "organization": "Tribunal de Defensa de la Libre Competencia",
-      "published_at": "2026-11-27T12:00:00Z",
-      "last_change_at": "2026-11-29T04:05:38Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
       "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
       "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
@@ -87,6 +75,18 @@
       "published_at": "2026-12-01T21:30:25Z",
       "last_change_at": "2026-12-01T23:50:33Z",
       "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
+      "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
+      "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
+      "url": "http://www.df.cl/df-sud/millicom-da-su-primer-paso-al-mando-de-entel-peru-y-designa-a-nuevo-ceo",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:41:00Z",
+      "last_change_at": "2026-12-04T13:02:26Z",
+      "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
     },

@@ -298,7 +298,8 @@ def build(site, source):
     html = re.sub(r'<title>.*?</title>', '<title>Conectividad e infraestructura digital | TechScope Chile</title>', html, count=1)
     html = re.sub(r'<link[^>]+rel="canonical"[^>]*>', '', html)
     html = html.replace('</head>', '<link rel="canonical" href="'+BASE+ROUTE+'">\n</head>', 1)
-    brand = '<header class="ts-native-header"><a class="ts-native-brand" href="'+BASE+'"><img src="../assets/brand.svg" width="38" height="38" alt=""><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a><nav aria-label="Navegación TechScope"><a href="'+BASE+'">Inicio</a><a href="'+BASE+'telecomunicaciones/">Telecomunicaciones</a><a href="'+BASE+'datos/">Estadísticas y Atlas</a><a href="'+BASE+ROUTE+'" aria-current="page">Conectividad</a></nav></header>'
+    from .navigation import nav
+    brand = '<header class="ts-native-header ds-native-global"><a class="ts-native-brand" href="../"><img src="../assets/brand.svg" width="28" height="28" alt=""><span><strong>techscope.</strong><small>Inteligencia digital de Chile</small></span></a><details class="ds-native-menu" open><summary>Menú principal</summary>'+nav("../","conectividad")+'</details><a class="ds-native-search" href="../buscar/" aria-label="Buscar en TechScope">Buscar</a><a class="ds-native-sources" href="../fuentes/">Fuentes</a></header>'
     html = html.replace('<body>', '<body>\n'+brand, 1)
     html = re.sub(r'<a class="platform-back"[^>]*>.*?</a>', '', html, count=1)
     html = html.replace('</main>', '<footer class="footer-note"><p>TechScope Chile · Investigación y datos abiertos por <a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a>. <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Repositorio científico, metodología y versiones citables.</a></p></footer></main>', 1)
@@ -312,6 +313,10 @@ def build(site, source):
     atlas_html, atlas_files = integrate_atlas(dest)
     instruments += atlas_html
     instrument_files.extend(atlas_files)
+    from .rnc_warehouse import integrate as integrate_warehouse
+    warehouse_html, warehouse_files = integrate_warehouse(dest)
+    instruments += warehouse_html
+    instrument_files.extend(warehouse_files)
     html = html.replace("</main>", intelligence+instruments+open_data_html()+"</main>", 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
@@ -385,7 +390,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 ''')
     write(css, read(css)+read(Path(__file__).with_name('dark_signal_connectivity.css')))
     generated=read(dest/"index.html")
-    generated=generated.replace("</head>", '<link rel="stylesheet" href="../assets/fonts.css"></head>',1)
+    generated=generated.replace("</head>", '<link rel="stylesheet" href="../assets/fonts.css"><script src="../assets/native-nav.js" defer></script></head>',1)
     write(dest/"index.html", generated)
     # Hash the final branded stylesheet, including the TechScope-specific CSS.
     css_version = hashlib.sha256(css.read_bytes()).hexdigest()[:12]
@@ -417,6 +422,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         if not nav:
             continue
         n = nav.group()
+        if "conectividad/" in n: continue
         amended = re.sub(r'(<a\b[^>]*>Estadísticas y Atlas</a>)', r'\1'+link, n, count=1)
         if n != amended:
             write(p, h[:nav.start()]+amended+h[nav.end():])

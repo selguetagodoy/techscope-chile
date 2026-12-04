@@ -15,6 +15,7 @@ on:
       - 'tests/connectivity_smoke.py'
       - 'src/techscope/rnc_instruments.py'
       - 'src/techscope/rnc_atlas.py'
+      - 'src/techscope/rnc_warehouse.py'
       - 'data/rnc/**'
       - 'src/techscope/indexnow.py'
       - '.github/workflows/deploy-pages.yml'

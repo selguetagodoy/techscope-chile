@@ -1,0 +1,55 @@
+{
+  "layers": [
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso_HFC/MapServer/0",
+      "source_count": 23806,
+      "group_field": "tecno_empl",
+      "response_sha256": "f6357e8c383c7a06791c31c1a825ec9877fbbfad8ceb30ea3f023956bd62ee97",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0",
+      "source_count": 76217,
+      "group_field": "tipo_tendi",
+      "response_sha256": "0d74e455037c2df8703c22cc685c3ca3ec8f855ca5ebbfe9e134c84a97622767",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_distribucion/MapServer/0",
+      "source_count": 53654,
+      "group_field": "tipo_red",
+      "response_sha256": "663f2bd3a2909f54cf046288193aebd0fe39abab34580892588e20150cad380a",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_primarias/MapServer/0",
+      "source_count": 9626,
+      "group_field": "tipo_red",
+      "response_sha256": "52b31a03351a7e7788cae2a20f4b9b989ad9a8f6f0ec09c32bc39340c8f55df0",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0",
+      "source_count": 134921,
+      "group_field": "tecno",
+      "response_sha256": "bb0403b865c0349089bfca9e3858892928cd1b28a10271b9c0d5d20cf538779a",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0",
+      "source_count": 108324,
+      "group_field": "tecno",
+      "response_sha256": "a0050b7c4fd63ddaa5c6fc2facbb3e0e8e94129593d307fa2d87f6b1a9c8bc20",
+      "native_crs": 32719
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_VTR_RedAcceso_FTTH/MapServer/0",
+      "source_count": 32337,
+      "group_field": "tecnologia",
+      "response_sha256": "aa7a513f33658e68a6f0b72f6ba93d5bcd9fdf77212452620a58fc630204e2a5",
+      "native_crs": 32719
+    }
+  ],
+  "csv_sha256": "ed0807605e32b01f1e5b63d99913258ef60640dbe1835a078e7eb87333c1559b",
+  "limitations": "Counts refer to separate source layers and may overlap. Original classification values; no commercial availability. Length attributes not verified for units or CRS, never use as kilometers."
+}

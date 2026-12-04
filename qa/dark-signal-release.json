@@ -1,0 +1,56 @@
+{
+  "production_base": "af112601e078c25682ab960d6d03a4961c121aa0",
+  "unit_tests": 103,
+  "connectivity_resources": 267,
+  "html_pages": 1462,
+  "internal_references": 66574,
+  "broken_links": 0,
+  "browser_checks": [
+    [
+      "",
+      390,
+      "pass"
+    ],
+    [
+      "datos/",
+      390,
+      "pass"
+    ],
+    [
+      "radar/",
+      390,
+      "pass"
+    ],
+    [
+      "conectividad/",
+      390,
+      "pass"
+    ],
+    [
+      "",
+      1440,
+      "pass"
+    ],
+    [
+      "datos/",
+      1440,
+      "pass"
+    ],
+    [
+      "radar/",
+      1440,
+      "pass"
+    ],
+    [
+      "conectividad/",
+      1440,
+      "pass"
+    ]
+  ],
+  "connectivity_smoke": [
+    390,
+    1440
+  ],
+  "data_differences_against_production": 0,
+  "remaining_acceptance": "Independent visual, performance and manual accessibility re-audit not completed; user requested rollout."
+}

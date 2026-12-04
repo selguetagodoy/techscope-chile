@@ -1,0 +1,8 @@
+{
+  "source": "data/rnc/rnc-original/cobertura_5g_geometria_original.csv",
+  "source_sha256": "7ebd9d254a4b9d48765f9ac500836afa2dbf06985ef27b0ec2e108ae4c8d659c",
+  "csv_sha256": "1985dc66cbee6eba658de8b008fb5fbe267f4268763c181bc90ebe3030b7bfe8",
+  "method": "Frechet bounds on measure of union and intersection of four sets using individual area percentages. No overlap geometry calculation. Limits conditional on same valid commune boundaries and complete source geometries; not commercial or population coverage. Rounding of input up to six decimals.",
+  "rows": 346,
+  "valid": 345
+}

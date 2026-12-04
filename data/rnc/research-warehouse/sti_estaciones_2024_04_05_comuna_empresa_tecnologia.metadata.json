@@ -1,0 +1,38 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_STI_abril_mayo_2024_dpa/MapServer/0",
+  "period": "2024-04/05 nominal, no source period field",
+  "total_records": 50906,
+  "valid_cut_records": 50906,
+  "unassigned_records": 0,
+  "communes": 346,
+  "groups": 4632,
+  "source_technology_field": "tite_cod",
+  "layers": [
+    {
+      "technology": "3G",
+      "source_count": 20131,
+      "groups": 1494,
+      "sha256_response": "cfbabca326e9ed88361599ac7f624330078f439ab53ae13f05ef9580d0f24b75"
+    },
+    {
+      "technology": "5G",
+      "source_count": 4411,
+      "groups": 962,
+      "sha256_response": "d9b902e03f13e976c26d50c5b8474c53af70f06c13027fa0f768979cdfcea3a8"
+    },
+    {
+      "technology": "2G",
+      "source_count": 6491,
+      "groups": 846,
+      "sha256_response": "9e49ca04d371c5e1c05a6bc0916e9d4e94845b8e6c597f0acaca0d98d4586db9"
+    },
+    {
+      "technology": "4G",
+      "source_count": 19873,
+      "groups": 1330,
+      "sha256_response": "e9d50b0e9f72a491996872f5d9f4ed379055420f929668e25f1ad9722c15dac8"
+    }
+  ],
+  "csv_sha256": "8f5f287f68ac80ffef2cb3f964bb0abf847a44fbf86243effac176e74c6fbc51",
+  "limitations": "Do not assume comparable reporting scope to CRM 2025. Records not unique sites or coverage. Source name and region matched against INE 2024, unresolved codes retained."
+}

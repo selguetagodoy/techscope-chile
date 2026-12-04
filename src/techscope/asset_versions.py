@@ -5,7 +5,7 @@ import argparse
 import re
 
 SHARED = (
-    "styles.css", "fonts.css", "app.js", "navigation.js", "regulatory.js",
+    "styles.css", "fonts.css", "app.js", "navigation.js", "regulatory.js", "native-nav.js",
     "sector-intelligence.css", "sector-intelligence.js", "sector.js",
     "digital-inclusion.js", "compare.js", "homologaciones.js",
 )

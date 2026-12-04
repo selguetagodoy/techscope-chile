@@ -28,7 +28,7 @@ def nav(prefix, route):
     reg, obs, data, report = (links for _,links in GROUPS)
     parts = [link("Inicio", ""), link("Radar", "radar/"),
              group("Regulación", tuple(x for x in reg if x[1]!="calendario/")),
-             group("Observatorios", obs+DIRECT_LINKS),
+             group("Observatorios", obs+DIRECT_LINKS+(("Conectividad y 5G","conectividad/"),)),
              group("Datos", tuple(x for x in data if x[1]!="radar/")),
              link("Agenda", "calendario/"),
              group("Análisis", tuple(x for x in report if x[1] not in {"fuentes/","metodologia/"})),
