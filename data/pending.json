@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=86794",
+    "title": "Brasil aprueba urgencia del PL 2366/2026 sobre datos",
+    "url": "https://veredictum.cl/brasil-aprueba-urgencia-del-pl-2366-2026-sobre-datos/",
+    "content_hash": "dbb2f4f45e60672ab18be01f410fd790aefa15e02cf42114d8c617f93fcc3823",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=86791",
+    "title": "Google deberá pagar por avatares IA que fingían ser médicos",
+    "url": "https://veredictum.cl/google-debera-pagar-por-avatares-ia-que-fingian-ser-medicos/",
+    "content_hash": "479fe9bc79bc8f30df865debfc85d0b69caacd66680b6b580a78e2c65b77e2d9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204091529.html",
     "title": "Ejecutivos cripto ven un riesgo \"existencial\" para bitcoin ante las amenazas a su sistema de encriptación",
     "url": "http://www.df.cl/senal-df/criptomania/ejecutivos-cripto-ven-un-riesgo-existencial-para-bitcoin-ante-las",
@@ -465,7 +479,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "8be2f2ae6566ae1973f643b4e0f8cb22ee3db9f0e9e13139caa4a0709fb9554a",
+    "content_hash": "ce25f93f69030726aa18e912cd5234e3b9e3ee15f75344edc780ead62fb75ffa",
     "reason": "editorial_review_required"
   },
   {
@@ -2992,7 +3006,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "d6bcf49f4f562b78a00807fe26f38238f54237e0fabbee91956ee022404ae746",
+    "content_hash": "ee82e7a78c34dfa11a7ab73de3565d52a3b5b68262f16425f7ab565746b4d16a",
     "reason": "editorial_review_required"
   },
   {
