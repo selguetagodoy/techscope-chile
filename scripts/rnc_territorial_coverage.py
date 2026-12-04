@@ -27,7 +27,7 @@ def polygonal(g):
     return union_all(parts) if parts else None
 
 def area(g):
-    return transform(PROJECTION,g).area/1e6
+    return g.area/1e6
 
 def fetch(op,tech,offset):
     url=f"{BASE}/{op}_{tech}_jun25_RNC/MapServer/0"
@@ -70,7 +70,7 @@ def main():
     for feature in geo["features"]:
         code=str(feature["properties"]["commune_code"]).zfill(5)
         if code in communes: raise ValueError("Duplicate boundary")
-        g=polygonal(shape(feature["geometry"]))
+        g=polygonal(transform(PROJECTION,shape(feature["geometry"])))
         assert g is not None and not g.is_empty
         communes[code]=g
     assert set(u)-set(communes)=={"12202"} and not set(communes)-set(u)
@@ -78,7 +78,8 @@ def main():
     original=shape(payload["features"][0]["geometry"])
     parts=[]
     for p in polygon_parts(original):
-        parts.extend(polygon_parts(p if p.is_valid else make_valid(p)))
+        projected=transform(PROJECTION,p)
+        parts.extend(polygon_parts(projected if projected.is_valid else make_valid(projected)))
     assert parts
     tree=STRtree(parts)
     result=[]
@@ -92,7 +93,7 @@ def main():
             for i in tree.query(g,predicate="intersects"):
                 pieces.extend(polygon_parts(parts[int(i)].intersection(g)))
             covered=area(union_all(pieces)) if pieces else 0.0
-            assert math.isfinite(covered) and 0<=covered<=total*(1+1e-6),(code,covered,total)
+            assert math.isfinite(covered) and 0<=covered<=total*(1+1e-9),(code,covered,total)
             covered=min(total,covered)
             row.update(superficie_comunal_km2=round(total,6),superficie_cubierta_km2=round(covered,6),cobertura_territorial_pct=round(100*covered/total,6),estado="preliminar_simplificado" if not a.full else "preliminar_completo")
         result.append(row)
@@ -103,7 +104,7 @@ def main():
     with csvpath.open("w",encoding="utf-8",newline="") as f:
         w=csv.DictWriter(f,fieldnames=list(result[0]),lineterminator="\n")
         w.writeheader();w.writerows(result)
-    meta.update({"boundary_revision":a.boundary_revision,"boundary_sha256":hashlib.sha256(a.geometry.read_bytes()).hexdigest(),"projection":"EPSG:6933 equal area","result_rows":346,"valid_boundary_rows":345,"missing_boundary":["12202"],"polygon_parts":len(parts),"positive_communes":sum((r["superficie_cubierta_km2"] or 0)>0 for r in result),"result_sha256":hashlib.sha256(csvpath.read_bytes()).hexdigest(),"limitations":"Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."})
+    meta.update({"boundary_revision":a.boundary_revision,"boundary_sha256":hashlib.sha256(a.geometry.read_bytes()).hexdigest(),"projection":"EPSG:6933 equal area; all geometries projected before spatial intersection","result_rows":346,"valid_boundary_rows":345,"missing_boundary":["12202"],"polygon_parts":len(parts),"positive_communes":sum((r["superficie_cubierta_km2"] or 0)>0 for r in result),"result_sha256":hashlib.sha256(csvpath.read_bytes()).hexdigest(),"limitations":"Not commercial availability or measured performance; nominal date only. Simplification may bias small areas. Zero means no intersection with this specific source polygon, not absence of service."})
     (a.output/(stem+".json")).write_text(json.dumps(meta,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(json.dumps(meta,ensure_ascii=False))
 
