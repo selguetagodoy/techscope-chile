@@ -515,6 +515,21 @@
     status.append(document.createTextNode(statisticsLoadState==='cached'?'Sin conexión con la fuente. Se muestra la última copia local válida; puede estar desactualizada. Fecha del archivo: '+(statistics.generated_at||'no informada')+'. ':'Error de carga del archivo estadístico. No es posible determinar si existen series disponibles. '));
     const retry=document.createElement('button');retry.type='button';retry.className='quiet-button';retry.textContent='Reintentar';retry.onclick=()=>location.reload();status.append(retry);
   }
+  function explorerCatalog(indicators,select){
+    if($('ds-catalog'))return;
+    const panel=document.createElement('details');panel.id='ds-catalog';panel.className='ds-catalog';panel.innerHTML='<summary>Catálogo de indicadores <span id="ds-catalog-total"></span></summary><div class="ds-catalog-filter"><label>Buscar indicador<input type="search" id="ds-catalog-q" placeholder="5G, fibra, Internet…"></label><label>Fuente<select id="ds-catalog-source"></select></label><label>Frecuencia<select id="ds-catalog-frequency"></select></label></div><p id="ds-catalog-status" role="status"></p><div id="ds-catalog-results" class="ds-catalog-results"></div>';
+    $('estadisticas').querySelector('.stats-layout').before(panel);
+    const source=$('ds-catalog-source'),frequency=$('ds-catalog-frequency');
+    for(const [el,key] of [[source,'source'],[frequency,'frequency']])el.replaceChildren(new Option('Todas',''),...[...new Set(indicators.map(x=>x[key]).filter(Boolean))].sort().map(x=>new Option(x,x)));
+    $('ds-catalog-total').textContent='· '+indicators.length+' series';
+    const fold=v=>String(v||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+    const draw=()=>{const q=fold($('ds-catalog-q').value);const matches=indicators.filter(x=>(!source.value||x.source===source.value)&&(!frequency.value||x.frequency===frequency.value)&&fold([x.title,x.id,x.source,x.unit,x.territorial_level].join(' ')).includes(q));
+      $('ds-catalog-status').textContent=matches.length+' de '+indicators.length+' indicadores';
+      $('ds-catalog-results').replaceChildren(...matches.map(x=>{const b=document.createElement('button');b.type='button';b.className='ds-catalog-item';b.setAttribute('aria-pressed',String(select.value===x.id));const name=document.createElement('strong');name.textContent=x.title;const meta=document.createElement('small');meta.textContent=[x.source,x.frequency,x.unit,x.period_end].filter(Boolean).join(' · ');const value=document.createElement('span');value.textContent=fmtValue(latestIndicator(x)?.value,x.unit,1);b.append(name,meta,value);b.onclick=()=>{select.value=x.id;select.dispatchEvent(new Event('change'));panel.open=false;select.focus();};return b}));};
+    for(const el of [$('ds-catalog-q'),source,frequency])el.addEventListener(el.tagName==='INPUT'?'input':'change',draw);
+    select.addEventListener('change',draw);panel.addEventListener('toggle',()=>{if(panel.open)draw()});draw();
+    const nav=document.createElement('nav');nav.className='ds-data-jump';nav.setAttribute('aria-label','Herramientas de investigación');for(const [href,title] of [['#estadisticas','Series nacionales'],['#atlas','Atlas territorial'],['#comparacion-comunal','Comparador comunal'],['#velocidades-historicas','Velocidades históricas'],['../conectividad/#atlas-integrado','Atlas RNC integrado']]){const a=document.createElement('a');a.href=href;a.textContent=title;nav.append(a)}$('estadisticas').before(nav);
+  }
   function renderStatistics() {
     const indicators = (statistics.indicators || []).slice().sort((a,b)=>Number(b.id.startsWith('subtel-'))-Number(a.id.startsWith('subtel-'))), select = $('indicator-select'); select.replaceChildren();
     const grouped=new Map();for(const item of indicators){const key=seriesGroup(item);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item)}
@@ -522,7 +537,8 @@
     statisticsStatus();
     if(statisticsLoadState==='error'){select.innerHTML='<option>Error de carga</option>';select.disabled=true;$('indicator-note').textContent='No se pudo consultar el archivo. Reintenta la descarga.';$('key-metrics').textContent='Cobertura no determinada.';for(const id of ['download-series','series-svg','series-png'])if($(id))$(id).disabled=true;return;}
     if (!indicators.length) { select.innerHTML='<option value="">Sin series disponibles</option>'; $('indicator-note').textContent='No hay series disponibles para este período.'; $('key-metrics').innerHTML='<p class="empty-state">Sin indicadores publicados.</p>'; return; }
-    const requested=new URLSearchParams(location.search).get('indicator'); const current = indicators.find(x=>x.id===requested) || indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
+    const requested=new URLSearchParams(location.search).get('indicator'); const current = indicators.find(x=>x.id===requested) || indicators.find(x=>x.id==='subtel-5g-connections') || indicators[0]; select.value=current.id;
+    explorerCatalog(indicators,select);
     $('statistics-meta').textContent=`${indicators.length} series · datos con período y fuente identificados`;
     const blocks=[['Chile · SUBTEL',indicators.filter(item=>seriesGroup(item)==='Chile · SUBTEL')],['Comparación internacional · UIT / Banco Mundial',indicators.filter(item=>seriesGroup(item).startsWith('Comparación internacional'))],['Otras fuentes',indicators.filter(item=>seriesGroup(item).startsWith('Otras fuentes'))]];
     const card=item=>{const latest=latestIndicator(item),change=yearChange(item);return '<article class="metric-card"><span>'+esc(item.title)+'</span><strong>'+fmtValue(latest?.value,item.unit,1)+'</strong><small>'+esc(item.unit||'unidad no declarada')+' · '+esc(latest?.period||'sin período')+(change==null?'':' · '+(change>=0?'+':'')+fmtPercent(change)+' a 12 meses')+'</small></article>'};
@@ -544,6 +560,12 @@
       const tools=document.createElement('div');tools.className='ds-explorer-tools';
       tools.innerHTML='<label>Vista<select id="ds-series-mode"><option value="line">Línea</option><option value="bar">Barras</option><option value="table">Tabla</option></select></label><label>Comparar con<select id="ds-series-compare"><option value="">Sin comparación</option></select></label><button type="button" class="quiet-button" id="ds-series-json">JSON serie principal</button><button type="button" class="quiet-button" id="ds-series-share">Copiar enlace</button><span id="ds-series-feedback" role="status"></span>';
       controls.after(tools);
+      const quick=document.createElement('div');quick.className='ds-period-presets';quick.setAttribute('role','group');quick.setAttribute('aria-label','Período de referencia');
+      for(const [label,years] of [['1 año',1],['2 años',2],['5 años',5],['Todo',0]]){const b=document.createElement('button');b.type='button';b.className='quiet-button';b.textContent=label;b.onclick=()=>{const item=statistics.indicators.find(x=>x.id===$('indicator-select').value);const obs=validObservations(item);if(!obs.length)return;const end=String(obs.at(-1).period),m=end.match(/^(\d{4})(.*)$/);if(!m)return;const start=years?String(Number(m[1])-years)+m[2]:String(obs[0].period);$('series-from').value=String(obs.find(x=>String(x.period)>=start)?.period||obs[0].period);$('series-to').value=end;drawChart(item.id);ensureSeriesChart();};quick.append(b);}
+      controls.before(quick);
+      const exports=document.createElement('details');exports.className='ds-export-menu';exports.innerHTML='<summary>Descargar / compartir resultados</summary><div class="ds-export-actions"></div>';tools.after(exports);
+      const actions=exports.querySelector('div');for(const id of ['download-series','series-svg','series-png','ds-series-json','ds-series-share']){if($(id))actions.append($(id));}
+
       $('ds-series-mode').onchange=()=>{seriesMode=$('ds-series-mode').value;drawChart($('indicator-select').value);if(seriesMode!=='table')ensureSeriesChart()};
       $('ds-series-compare').onchange=()=>{seriesCompareId=$('ds-series-compare').value;drawChart($('indicator-select').value);if(seriesMode!=='table')ensureSeriesChart()};
       $('ds-series-json').onclick=()=>{const item=statistics.indicators.find(x=>x.id===$('indicator-select').value);if(!item)return;const a=document.createElement('a');const href=URL.createObjectURL(new Blob([JSON.stringify({...item,selection:{from:$('series-from').value,to:$('series-to').value,count:seriesSelection.length},observations:seriesSelection},null,2)],{type:'application/json'}));a.href=href;a.download=item.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),2000)};
@@ -693,7 +715,7 @@
     $('series-summary').textContent=!points.length?'Sin observaciones disponibles.':short?'Serie corta: se muestra el cambio entre períodos; no se interpreta como tendencia.':item.snapshot?'Instantánea de referencia. No implica una serie continua.':'La variación anual compara períodos equivalentes; los intervalos sin datos no se imputan.';
     if(secondary)$('series-summary').textContent+=' La comparación conserva las observaciones faltantes sin imputar.';
     for(const control of ['series-svg','series-png'])if($(control))$(control).disabled=seriesMode==='table'||short||!points.length;
-    if(seriesMode==='table'||short||!points.length){if(chart){chart.destroy();chart=null;}frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
+    if(seriesMode==='table'||short||!points.length){table.open=true;if(chart){chart.destroy();chart=null;}frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
     frame.hidden=false;
     if(!window.Chart){
       canvas.hidden=true;

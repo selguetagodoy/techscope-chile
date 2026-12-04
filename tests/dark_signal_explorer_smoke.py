@@ -25,6 +25,7 @@ with sync_playwright() as p:
   page.locator('#ds-series-mode').select_option('table')
   expect(page.locator('#statistics-chart')).not_to_be_visible()
   expect(page.locator('#series-observations tbody tr').first).to_be_visible()
+  page.locator('.ds-export-menu summary').click()
   for id,fmt in [('download-series','csv'),('ds-series-json','json')]:
    with page.expect_download() as d: page.locator('#'+id).click()
    download=d.value;assert download.suggested_filename.endswith('.'+fmt)

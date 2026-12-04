@@ -60,6 +60,7 @@ with sync_playwright() as p:
         page.locator("#series-from").select_option(index=max(0,count-3))
         expect(page.locator("#series-observations tbody tr")).to_have_count(min(3,count))
         expect(page.locator("#series-svg")).to_be_disabled()
+        page.locator('.ds-export-menu summary').click()
         with page.expect_download() as event:page.locator("#download-series").click()
         assert event.value.suggested_filename.endswith(".csv")
         page.locator("#series-reset").click()

@@ -40,6 +40,7 @@ with sync_playwright() as p:
    assert wb['Observaciones']['B13'].value==11323267
    wb.close()
   except ImportError:pass
+  page.locator('.ds-export-menu summary').click()
   for mode in ('line','bar'):
    page.locator('#ds-series-mode').select_option(mode)
    for id,signature in [('series-svg',b'<svg'),('series-png',b'\x89PNG')]:
