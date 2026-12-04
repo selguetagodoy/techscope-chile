@@ -1,5 +1,12 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204091529.html",
+    "title": "Ejecutivos cripto ven un riesgo \"existencial\" para bitcoin ante las amenazas a su sistema de encriptación",
+    "url": "http://www.df.cl/senal-df/criptomania/ejecutivos-cripto-ven-un-riesgo-existencial-para-bitcoin-ante-las",
+    "content_hash": "280f72e4a47c3bb03b4758bafb73651b9f73d20f36010646e8833ecb6a8b94eb",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/academia-egresada-uv-ejerce-comercio-internacional-en-chicago-uv/",
     "title": "Egresada UV ejerce comercio internacional en Chicago",
     "url": "https://veredictum.cl/academia-egresada-uv-ejerce-comercio-internacional-en-chicago-uv/",
@@ -117,6 +124,13 @@
     "url": "https://chocale.cl/2026/12/tdlc-frena-cobros-de-pifo-a-otros-dos-psp/",
     "content_hash": "7736a7016853a4f90a91d612b06fb2bfbd340c07fc01224398cea5ed67ad388f",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso171.pdf",
+    "title": "Resolución Exenta SII N° 171 del 03 de Diciembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Viña del Mar.",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso171.pdf",
+    "content_hash": "5de9b5fda5fd14f8a7a216af6af7ebebde7399c6daa532674ebf2e9d256645ee",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=329906",
@@ -451,7 +465,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "e1ec1c3cb1cfd746f32d3abb200aaf2492674ae70cd0532aa4a33b3d400667a8",
+    "content_hash": "8be2f2ae6566ae1973f643b4e0f8cb22ee3db9f0e9e13139caa4a0709fb9554a",
     "reason": "editorial_review_required"
   },
   {
@@ -2978,7 +2992,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "c097daf168cc7254ea4405c7bb28ea85a25d4e41deccf5a945f8502fde6e6554",
+    "content_hash": "d6bcf49f4f562b78a00807fe26f38238f54237e0fabbee91956ee022404ae746",
     "reason": "editorial_review_required"
   },
   {

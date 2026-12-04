@@ -1,6 +1,69 @@
 {
   "items": [
     {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159343",
+      "title": "Subtel autorizó a Entel Chile a cambiar el uso de 50 MHz de espectro, a cambio de obras por casi US$18.000 millones",
+      "summary": "La Subsecretaría de Telecomunicaciones de Chile (Subtel) autorizó a Entel a prestar servicios de transmisión de datos móviles en un bloque de 50 MHz que la empresa ya tenía concesionado. La medida, formalizada mediante la Resolución Exenta",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-04T12:25:52Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "espectro",
+        "telecom"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/04/subtel-autorizo-a-entel-chile-a-cambiar-el-uso-de-50-mhz-de-espectro-a-cambio-de-obras-por-casi-us18-000-millones/",
+      "detail_url": "registro/12080477eec0ce8066b94da1/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
+      "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
+      "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:25:23Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/df-sud/millicom-da-su-primer-paso-al-mando-de-entel-peru-y-designa-a-nuevo-ceo",
+      "detail_url": "registro/b21fbb19932de7b2e3697ad9/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204091529.html",
+      "title": "Ejecutivos cripto ven un riesgo \"existencial\" para bitcoin ante las amenazas a su sistema de encriptación",
+      "summary": "La industria pide acelerar la adopción de tecnologías de cifrado más avanzadas ante el temor de que los rápidos avances de la inteligencia artificial puedan vulnerar la seguridad d",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:18:45Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/senal-df/criptomania/ejecutivos-cripto-ven-un-riesgo-existencial-para-bitcoin-ante-las",
+      "detail_url": "registro/652308f777f5503dd0a7821c/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203185242.html",
+      "title": "La hora facturable bajo presión: el giro que está provocando la IA en la industria legal chilena",
+      "summary": "Una encuesta a 72 estudios jurídicos reveló que, si bien el 68,6% percibe mejoras en productividad gracias a la inteligencia artificial, solo el 25,8% ha modificado su modelo de fa",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:17:23Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/empresas/entre-codigos/la-hora-facturable-bajo-presion-el-giro-que-esta-provocando-la-ia-en-la",
+      "detail_url": "registro/ab321f42cfb13135bcfbab85/"
+    },
+    {
       "id": "press-special-veredictum:https://veredictum.cl/academia-egresada-uv-ejerce-comercio-internacional-en-chicago-uv/",
       "title": "Egresada UV ejerce comercio internacional en Chicago",
       "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. Valeria Leal, egresada de la Escuela de Derecho de la La entrada Egresada UV ejerce comercio internacional en Chicago se publicó primero en Veredictum",
@@ -156,22 +219,6 @@
       ],
       "url": "http://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a",
       "detail_url": "registro/16d99cf465bd9628b7aa6522/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203185242.html",
-      "title": "La hora facturable bajo presión: el giro que está provocando la IA en la industria legal chilena",
-      "summary": "Una encuesta a 72 estudios jurídicos reveló que, si bien el 68,6% percibe mejoras en productividad gracias a la inteligencia artificial, solo el 25,8% ha modificado su modelo de fa",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-03T22:00:42Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "inteligencia artificial"
-      ],
-      "url": "http://www.df.cl/empresas/entre-codigos/la-hora-facturable-bajo-presion-el-giro-que-esta-provocando-la-ia-en-la",
-      "detail_url": "registro/ab321f42cfb13135bcfbab85/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203081135.html",
@@ -339,6 +386,22 @@
       ],
       "url": "https://www.revistaei.cl/corfo-abre-388-becas-para-responder-a-la-demanda-de-especialistas-en-inteligencia-artificial/",
       "detail_url": "registro/fcebd9590c0a01c45ce9ad19/"
+    },
+    {
+      "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso171.pdf",
+      "title": "Resolución Exenta SII N° 171 del 03 de Diciembre del 2026 — Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Viña del Mar.",
+      "summary": "Autoriza acceso a los Servicios de Interoperabilidad Cartografía Digital “SII-MAPAS” a la Ilustre Municipalidad de Viña del Mar.",
+      "organization": "Servicio de Impuestos Internos",
+      "published_at": "2026-12-03T12:00:00Z",
+      "document_date": null,
+      "source_id": "sii-resoluciones",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "interoperabilidad"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso171.pdf",
+      "detail_url": "registro/49a244a2bea9c2df3dd368bb/"
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/03/chile-aprende-ia-capacitara-gratis-a-200-000-personas-en-inteligencia-artificial-como-acceder.shtml",
