@@ -1,11 +1,27 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204091529.html",
+      "title": "Ejecutivos cripto ven un riesgo \"existencial\" para bitcoin ante las amenazas a su sistema de encriptación",
+      "summary": "La industria pide acelerar la adopción de tecnologías de cifrado más avanzadas ante el temor de que los rápidos avances de la inteligencia artificial puedan vulnerar la seguridad d",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:42:44Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/senal-df/criptomania/ejecutivos-cripto-ven-un-riesgo-existencial-para-bitcoin-ante-las",
+      "detail_url": "registro/652308f777f5503dd0a7821c/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
       "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
       "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
       "organization": "Diario Financiero Online",
-      "published_at": "2026-12-04T12:36:52Z",
+      "published_at": "2026-12-04T12:41:00Z",
       "document_date": null,
       "source_id": "press-general-df",
       "record_type": "noticia",
@@ -46,22 +62,6 @@
       ],
       "url": "https://www.telesemana.com/blog/2026/12/04/subtel-autorizo-a-entel-chile-a-cambiar-el-uso-de-50-mhz-de-espectro-a-cambio-de-obras-por-casi-us18-000-millones/",
       "detail_url": "registro/12080477eec0ce8066b94da1/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204091529.html",
-      "title": "Ejecutivos cripto ven un riesgo \"existencial\" para bitcoin ante las amenazas a su sistema de encriptación",
-      "summary": "La industria pide acelerar la adopción de tecnologías de cifrado más avanzadas ante el temor de que los rápidos avances de la inteligencia artificial puedan vulnerar la seguridad d",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-04T12:18:45Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "inteligencia artificial"
-      ],
-      "url": "http://www.df.cl/senal-df/criptomania/ejecutivos-cripto-ven-un-riesgo-existencial-para-bitcoin-ante-las",
-      "detail_url": "registro/652308f777f5503dd0a7821c/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261203/pags/20261203185242.html",
@@ -142,6 +142,23 @@
       ],
       "url": "https://veredictum.cl/academia-decana-uah-dicta-clases-en-diplomado-de-la-corte-idh-uah-2/",
       "detail_url": "registro/43c7e8dc57531c5585d3c104/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=279475",
+      "title": "Movistar Empresas presenta su propuesta tecnológica 2027 para organizaciones en Chile",
+      "summary": "Lee la nota original en el siguiente link: Movistar Empresas presenta su propuesta tecnológica 2027 para organizaciones en Chile Movistar Empresas presenta su propuesta 2027 en Chile con nube, ciberseguridad, IoT y el respaldo regional de Millicom. Lee la nota original en el siguiente link: Movistar",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-04T11:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad",
+        "nube"
+      ],
+      "url": "https://pisapapeles.net/movistar-empresas-presenta-su-propuesta-tecnologica-2027-para-organizaciones-en-chile/",
+      "detail_url": "registro/7e60a72446f72cc0763c46b0/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204071309.html",
