@@ -1,7 +1,7 @@
-name: RNC historical acquisition batch
+name: RNC historical acquisition batch 2
 on:
   push:
-    branches: ['research/rnc-history-cloud-20261204']
+    branches: ['research/rnc-history-cloud-50-20261204']
     paths: ['.github/workflows/rnc-history-cloud.yml']
 permissions:
   contents: read
@@ -13,10 +13,11 @@ jobs:
       matrix:
         shard: [0, 1]
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 150
     env:
       RNC_SHARD: ${{ matrix.shard }}
       RNC_SHARDS: '2'
+      RNC_OFFSET: '30'
       RNC_WORKDIR: ${{ github.workspace }}/rnc-scratch
     steps:
       - uses: actions/checkout@v4
@@ -42,7 +43,7 @@ jobs:
               (d/(r['servicio']+'__'+r['capa']+'.json')).write_text(json.dumps(r,ensure_ascii=False),encoding='utf8')
           PY
       - name: Recover original geometries with source-ID checkpointing
-        run: python -u scripts/historical_cloud_queue.py 30
+        run: python -u scripts/historical_cloud_queue_second.py 75
       - name: Preserve only aggregate results and failure audit
         if: always()
         uses: actions/upload-artifact@v4
@@ -94,5 +95,5 @@ jobs:
           git diff --cached --check
           if ! git diff --cached --quiet; then
             git commit -m 'Store validated historical source-layer aggregates'
-            git push origin HEAD:refs/heads/research/rnc-history-cloud-20261204
+            git push origin HEAD:refs/heads/research/rnc-history-cloud-50-20261204
           fi
