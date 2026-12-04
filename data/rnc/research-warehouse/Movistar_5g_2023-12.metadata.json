@@ -1,0 +1,133 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/41",
+  "source_count": 4820,
+  "period_nominal": "2023-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "start": 0,
+      "count": 250,
+      "sha256_http": "6189882ed5823e4b513f6982ba08df9d0a86654d8d5ee903a8e46cb375d1ccdd",
+      "bytes": 8592024
+    },
+    {
+      "start": 250,
+      "count": 250,
+      "sha256_http": "7929a28d2ec6a4db5f476ba02c323f284466be1e65fdef996d355604d0350e2d",
+      "bytes": 5535116
+    },
+    {
+      "start": 500,
+      "count": 250,
+      "sha256_http": "a6a5fb97776289053e65b708dcc584f2ceff3bd16a65876037e157ffde5ff8ff",
+      "bytes": 9943334
+    },
+    {
+      "start": 750,
+      "count": 250,
+      "sha256_http": "b0ab49cfbd177e9faa0d06d8534d58c4a651f81d635db1226ca520f95385459f",
+      "bytes": 6371410
+    },
+    {
+      "start": 1000,
+      "count": 250,
+      "sha256_http": "79956df6a1ddfba06cc72415ddc56c2c2e98d78f732f669b3bb2acd2116bb59b",
+      "bytes": 4763039
+    },
+    {
+      "start": 1250,
+      "count": 250,
+      "sha256_http": "709ea61b2841e3c2b08155400fcae85479764a786ee37ee2e53e6d44047712d9",
+      "bytes": 8249267
+    },
+    {
+      "start": 1500,
+      "count": 250,
+      "sha256_http": "fe78080f8340d487a6ec82053f2b2e9d76cdc8e2053e51bf8b0d613ef02fdc7c",
+      "bytes": 6420441
+    },
+    {
+      "start": 1750,
+      "count": 250,
+      "sha256_http": "d22b90b63f14eb8d0da3abe4496f5558e8d2decb4cfb5a6d6ef9615f43d04443",
+      "bytes": 7040393
+    },
+    {
+      "start": 2000,
+      "count": 250,
+      "sha256_http": "3b5cacaedc7ca017c71ea787c952453efb7a5c98e4fccd1ae5d0f8178b7e54b1",
+      "bytes": 9262225
+    },
+    {
+      "start": 2250,
+      "count": 250,
+      "sha256_http": "4d853f68119ba2aca5b8e3960ace86cead055c135dd605f8629bda023feaa91e",
+      "bytes": 7766684
+    },
+    {
+      "start": 2500,
+      "count": 250,
+      "sha256_http": "62d595b9366dbc379c05f695164e344938a06304f4b17f07dd2c78e374f0b8db",
+      "bytes": 7844005
+    },
+    {
+      "start": 2750,
+      "count": 250,
+      "sha256_http": "391b69b7c0626395e5dab3e5355dfedc8f7debd556969b4f4208d115b720b17c",
+      "bytes": 6755551
+    },
+    {
+      "start": 3000,
+      "count": 250,
+      "sha256_http": "e12da7c9d3beba4126c0917639d492fe1dee24e5e3f6734b7dfdfb637742435f",
+      "bytes": 14043788
+    },
+    {
+      "start": 3250,
+      "count": 250,
+      "sha256_http": "212392dbe5ab0d15df4dff78316aefee43aad332de746f2240e86f4fa28b3bba",
+      "bytes": 16839358
+    },
+    {
+      "start": 3500,
+      "count": 250,
+      "sha256_http": "b95b7ef4ad037af2b69a8d56fcb892409737ce83fc9fff116311c9ec95324247",
+      "bytes": 18267478
+    },
+    {
+      "start": 3750,
+      "count": 250,
+      "sha256_http": "10c0ca6245491d2e47e9ee315732559835320c4e624f3e36066670c1ee702837",
+      "bytes": 16935100
+    },
+    {
+      "start": 4000,
+      "count": 250,
+      "sha256_http": "eb8e7387ba23d1538d5659e10a52e596853c0d1aa6fd29f57df02f5792edef83",
+      "bytes": 17225720
+    },
+    {
+      "start": 4250,
+      "count": 250,
+      "sha256_http": "8f347157c39ca86850ab6d8f7fe9d4189f0c485e0b6fa7e4bac6affb379854c4",
+      "bytes": 20037725
+    },
+    {
+      "start": 4500,
+      "count": 250,
+      "sha256_http": "3f7bbbd10657df3a23f24700e712bdbe5834c03b4ab70aac1a7d94f28c9dd86b",
+      "bytes": 18709719
+    },
+    {
+      "start": 4750,
+      "count": 70,
+      "sha256_http": "28fd063e4ec16c63f2937861260c313d0e262567f4bbaeb26d1acaccc4027918",
+      "bytes": 4994234
+    }
+  ],
+  "csv_sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
+  "rows": 346,
+  "positive_communes": 337,
+  "limitations": "Original query without requested simplification; historical scope and completeness not homologated; not commercial or population coverage."
+}
