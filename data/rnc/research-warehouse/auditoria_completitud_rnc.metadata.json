@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "12",
+      "completado_validado": 13,
       "unidad": "capas",
-      "porcentaje": "9.6",
+      "porcentaje": 10.4,
       "criterio": "Matriz comunal completa."
     },
     {
@@ -115,22 +115,22 @@
     },
     {
       "familia": "Población 4G por operador",
-      "universo_objetivo": 1380,
-      "completado_validado": 0,
+      "universo_objetivo": "1380",
+      "completado_validado": "294",
       "unidad": "combinaciones comuna/operador",
-      "porcentaje": 0.0,
+      "porcentaje": "21.304348",
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     },
     {
       "familia": "Población 4G conjunta",
-      "universo_objetivo": 345,
-      "completado_validado": 0,
+      "universo_objetivo": "345",
+      "completado_validado": "0",
       "unidad": "comunas",
-      "porcentaje": 0.0,
+      "porcentaje": "0.0",
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "ea03b1bc9620a42ea2156c62120ecb7302794493ef049dfa55beecf7b757d744",
+  "csv_sha256": "7c20e91bd14ce0d05eb77587bd896864ed005951bffc3bfef78bc0ae17504256",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

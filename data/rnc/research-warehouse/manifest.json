@@ -2,14 +2,14 @@
   "datasets": [
     {
       "file": "auditoria_completitud_rnc.csv",
-      "bytes": 2124,
-      "sha256": "ea03b1bc9620a42ea2156c62120ecb7302794493ef049dfa55beecf7b757d744",
+      "bytes": 2133,
+      "sha256": "7c20e91bd14ce0d05eb77587bd896864ed005951bffc3bfef78bc0ae17504256",
       "rows": 16
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 4900,
-      "sha256": "4532deec5a0a9d1da973276bfbe0bf2e9fd286cd0d8a9e0ac8c0bc9ebb2bc3f4"
+      "bytes": 4917,
+      "sha256": "75be60688ee26b69fff29d6f2dda3606225444ef01d1e2a04aac360dd5958ae1"
     },
     {
       "file": "auditoria_recuperacion_pbf.csv",
@@ -104,14 +104,14 @@
     },
     {
       "file": "cobertura_historica_original_por_capa.csv",
-      "bytes": 959851,
-      "sha256": "ae3f160dfff6b83652f70455dd9c10826b8f54139f0830d81c06d5835004731e",
-      "rows": 4152
+      "bytes": 1034609,
+      "sha256": "b47da7f0198fc09ed3c8f1acafbd1902f59580cd20491ce6b51c608fd3f6626d",
+      "rows": 4498
     },
     {
       "file": "cobertura_historica_original_por_capa.metadata.json",
-      "bytes": 261,
-      "sha256": "070f8040aa8aee3ee5b94c210f7b08ebbd4803251242c4830bfd4589dcab61d7"
+      "bytes": 276,
+      "sha256": "2ad0c64c0afe67cf8da59f52ead59307ac7d85e0791c094749b3688d94be7bcd"
     },
     {
       "file": "cobertura_raster_control_adicional.csv",
@@ -127,9 +127,9 @@
     },
     {
       "file": "cobertura_territorial_original_long.csv",
-      "bytes": 995275,
-      "sha256": "5690f27c5d6895ec62a9c2112ce2d5d95b22248ca126a9ee726c067f420f7c8e",
-      "rows": 5882
+      "bytes": 1051056,
+      "sha256": "550e9e06a3556c2305f287bcb9413ba8a466f1795ec3eaa7d5c1d3d09fcaeb8e",
+      "rows": 6228
     },
     {
       "file": "comparacion_vector_pbf_raster_4g.csv",
@@ -427,6 +427,28 @@
       "sha256": "4ff1b1f0b008a75dfd2a87172410398a78551dd67226405a110e39d33754014c"
     },
     {
+      "file": "poblacion_4g_agregados_avance.csv",
+      "bytes": 2894,
+      "sha256": "8319687022520bbd62277db57b64371e160310d52f2412438538c5d16ec45f27",
+      "rows": 17
+    },
+    {
+      "file": "poblacion_4g_agregados_avance.metadata.json",
+      "bytes": 253,
+      "sha256": "21c8310d910a3c48675da2b53f24df1b92f8b35e61ab7941d37780ef60bc36b6"
+    },
+    {
+      "file": "poblacion_4g_operador_comunal.csv",
+      "bytes": 68213,
+      "sha256": "bebac8c87add8ca17c44c0f1e884844467cbcd3eaf91e46bbc44a3ae9bdcbf42",
+      "rows": 294
+    },
+    {
+      "file": "poblacion_4g_operador_comunal.metadata.json",
+      "bytes": 400,
+      "sha256": "99da8debb1d68a1b9ef8bd48ee0eef5dbabd5fb9352318e1b6d54f3935e7dd4a"
+    },
+    {
       "file": "poblacion_5g_operador_agregados.csv",
       "bytes": 8576,
       "sha256": "9966f84bd8bcf9fca2cfb68e3bb05c72f9a5806bea1761d40205c05062e56e89",
@@ -483,8 +505,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21330,
-      "sha256": "e7ee3f05a85b724c275f45b431fd1c01396db15380172076f7647775b9a40259",
+      "bytes": 21339,
+      "sha256": "722979618230f7df1b2d8d78f6103c863fcf8d1acc1add372444f060511d0554",
       "rows": 125
     },
     {
@@ -600,6 +622,18 @@
       "bytes": 1886,
       "sha256": "2152e20760fa31e387cbdefe6104543b20702fe895bf5e6ad5ec10b972245778",
       "sha256_before_line_ending_normalization": "b8e5bc3fb3feb9c41bce8b0cb05e3071fb0d9dfd2b5caa5614859d34259010ec"
+    },
+    {
+      "file": "Wom_3g_2023-12.csv",
+      "bytes": 24711,
+      "sha256": "de36de2784cdfd7ae654f8747492f8a0ad6057ab9f440cad6ea56aebe5a1a409",
+      "rows": 346
+    },
+    {
+      "file": "Wom_3g_2023-12.metadata.json",
+      "bytes": 1882,
+      "sha256": "e95726075a48622765e5e48d7f3f0084cab96e4e6a0806539f39b7e3cf4db166",
+      "sha256_before_line_ending_normalization": "81a4ee207ba48b360c660156783acb9e9227e797e2e20950020fa16e34409085"
     },
     {
       "file": "Wom_4G_pbf_comunal.csv",

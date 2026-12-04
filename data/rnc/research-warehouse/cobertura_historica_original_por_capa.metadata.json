@@ -1,6 +1,6 @@
 {
-  "rows": 4152,
-  "layers": 12,
-  "csv_sha256": "ae3f160dfff6b83652f70455dd9c10826b8f54139f0830d81c06d5835004731e",
-  "notes": "Unique source key service/layer/CUT; do not sum frequencies, thresholds or layers. Historical scope and periods not harmonized."
+  "rows": 4498,
+  "layers": 13,
+  "csv_sha256": "b47da7f0198fc09ed3c8f1acafbd1902f59580cd20491ce6b51c608fd3f6626d",
+  "notes": "Unique source service/layer/CUT. Original geometry query without requested simplification. Historical scope not homologated; do not sum bands."
 }
