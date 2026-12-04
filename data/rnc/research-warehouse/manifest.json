@@ -1,42 +1,6 @@
 {
   "datasets": [
     {
-      "file": "Movistar_5g_2022-12.csv",
-      "bytes": 26315,
-      "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_5g_2022-12.metadata.json",
-      "bytes": 749,
-      "sha256": "3985d8e52b7351b9848c9fb97b11acc2ce76c912d3a9d150c292801fc683bfca",
-      "sha256_before_line_ending_normalization": "f03567cb2e2e44690f99d80fe7b7387d4a052821637f5714ae81b96851fa867b"
-    },
-    {
-      "file": "Movistar_5g_2023-12.csv",
-      "bytes": 26529,
-      "sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_5g_2023-12.metadata.json",
-      "bytes": 3903,
-      "sha256": "48dba77c808ddb65c72c703fd88f1fa05191b8afe796e7c5602b2948a71eae49",
-      "sha256_before_line_ending_normalization": "856d21392dc48599cd2aeda2cda3bcdda484f2afd575c780545c0e10fe398499"
-    },
-    {
-      "file": "Wom_5g_2022-12.csv",
-      "bytes": 24421,
-      "sha256": "c196fe9121c48da3060f48239ada7fff7a65e259b38a5967f4687507b94c65ab",
-      "rows": 346
-    },
-    {
-      "file": "Wom_5g_2022-12.metadata.json",
-      "bytes": 1882,
-      "sha256": "748e1cd5113ffc7596441f6b43fc3803f2a4fb2c935c3345e90e8ddd7e03f179",
-      "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
-    },
-    {
       "file": "catalogo_fuentes_upstream.csv",
       "bytes": 64515,
       "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
@@ -99,6 +63,17 @@
       "sha256": "fc7ab2e26b9b91242ae140803a9348d05e42bb9c3c90833fbfbe5b32d529a2be"
     },
     {
+      "file": "estaciones_agregados.metadata.json",
+      "bytes": 420,
+      "sha256": "9ed2e641b7ed2483304e10e089937e6ce1c6a9a6115edcd09c2ac48b69dcede2"
+    },
+    {
+      "file": "estaciones_comuna_tecnologia_2024_2025.csv",
+      "bytes": 69118,
+      "sha256": "c46414a0ad5ac0b0f3ee2fccb218df45b4afccab1e1392f565f04c315d524d34",
+      "rows": 2729
+    },
+    {
       "file": "estaciones_long_2024_2025.csv",
       "bytes": 498715,
       "sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
@@ -110,10 +85,58 @@
       "sha256": "39f1f2adeee3c3937dd62f7b6c9826529bf2f2ddfa138bb7430f11bdb2d53587"
     },
     {
+      "file": "estaciones_nacional_empresa_tecnologia_2024_2025.csv",
+      "bytes": 931,
+      "sha256": "3b0dbf86fdf80df7f4bdd1a8c8c7cb6b0389fa65906e5b204fe0492e5137c9b8",
+      "rows": 32
+    },
+    {
+      "file": "estaciones_region_empresa_tecnologia_2024_2025.csv",
+      "bytes": 21952,
+      "sha256": "167b78c27a427c9f2aeff779835eca274e27d91d1869ab84640847add8115484",
+      "rows": 477
+    },
+    {
+      "file": "estaciones_tasa_registros_comunal.csv",
+      "bytes": 110729,
+      "sha256": "d562c778ca839e8c98d02a0df868b1ea15022c08b6aef9dbc3790efb972daa32",
+      "rows": 2729
+    },
+    {
       "file": "fuentes_complementarias_versionadas.zip",
       "bytes": 4379934,
       "sha256": "52532cd9152b09a0aa71a4601da76aa66bde9f6765f8274479a1990cbbe22298",
       "entries": 156
+    },
+    {
+      "file": "historical_totals_preflight.csv",
+      "bytes": 7669,
+      "sha256": "3141cff988a3f5c6c7764bba5cb59de20596a2f4ff85bf5e177199d9f90eb753",
+      "rows": 28
+    },
+    {
+      "file": "Movistar_5g_2022-12.csv",
+      "bytes": 26315,
+      "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2022-12.metadata.json",
+      "bytes": 749,
+      "sha256": "3985d8e52b7351b9848c9fb97b11acc2ce76c912d3a9d150c292801fc683bfca",
+      "sha256_before_line_ending_normalization": "f03567cb2e2e44690f99d80fe7b7387d4a052821637f5714ae81b96851fa867b"
+    },
+    {
+      "file": "Movistar_5g_2023-12.csv",
+      "bytes": 26529,
+      "sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2023-12.metadata.json",
+      "bytes": 3903,
+      "sha256": "48dba77c808ddb65c72c703fd88f1fa05191b8afe796e7c5602b2948a71eae49",
+      "sha256_before_line_ending_normalization": "856d21392dc48599cd2aeda2cda3bcdda484f2afd575c780545c0e10fe398499"
     },
     {
       "file": "redes_fijas_perfil_publico.csv",
@@ -200,6 +223,18 @@
       "sha256": "bbb6551c85ec8e6fba5189fc011bf9393c18264d19ceef7fc5cc7e47e27ac0d2",
       "rows": 6,
       "sha256_before_line_ending_normalization": "15c822e5c521bb043486a4f27b56f81115d3f6b7d380943f68834422afc3ed78"
+    },
+    {
+      "file": "Wom_5g_2022-12.csv",
+      "bytes": 24421,
+      "sha256": "c196fe9121c48da3060f48239ada7fff7a65e259b38a5967f4687507b94c65ab",
+      "rows": 346
+    },
+    {
+      "file": "Wom_5g_2022-12.metadata.json",
+      "bytes": 1882,
+      "sha256": "748e1cd5113ffc7596441f6b43fc3803f2a4fb2c935c3345e90e8ddd7e03f179",
+      "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
     }
   ],
   "upstream_revision": "d371c94288ad5e5f40424fefa5abf6685dac9196",
