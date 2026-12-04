@@ -1,0 +1,27 @@
+<section id="atlas-integrado" class="panel detail ta" aria-labelledby="atlas-title">
+<p class="eyebrow">Inteligencia territorial · investigación aplicada</p><h2 id="atlas-title">Atlas territorial de telecomunicaciones</h2>
+<p>Oferta, desempeño, adopción e inclusión. Explora cada dimensión sin confundir sus universos.</p>
+<p id="ta-mode" role="status"></p><button id="atlas-open" type="button">Explorar atlas territorial</button>
+<div id="atlas-workspace" hidden>
+<div class="ta-controls">
+<label>Región<select id="ta-region"><option value="">Chile</option></select></label>
+<label>Provincia<select id="ta-province"><option value="">Todas</option></select></label>
+<label>Tipología PNDR<select id="ta-pndr"><option value="">Todas</option></select></label>
+<label>Buscar comuna<input type="search" id="ta-search" placeholder="Nombre o CUT"></label>
+<label>Indicador<select id="ta-metric"></select></label>
+<label>Período<select id="ta-period"></select></label>
+<label>Operador<select id="ta-operator"></select></label>
+<label>Tecnología<select id="ta-tech"></select></label>
+<label>Red o inventario<select id="ta-network"></select></label>
+</div>
+<p id="ta-note"></p><p id="ta-summary" aria-live="polite"></p>
+<div class="ta-layout"><div><h3>Mapa territorial</h3><div id="ta-map" aria-label="Mapa comunal del indicador"></div><p id="ta-legend"></p></div><div><h3>Ranking y selección</h3><div class="ta-table"><table><thead><tr><th scope="col">Comuna</th><th scope="col">Valor</th><th scope="col">Comparar</th></tr></thead><tbody id="ta-ranking"></tbody></table></div></div></div>
+<p><button id="ta-export" type="button">Descargar selección autorizada</button> <button id="ta-clear" type="button">Limpiar comparación</button></p>
+<h3>Comparador territorial (2–5 comunas)</h3><div id="ta-comparison" class="ta-table" aria-live="polite"></div>
+<h3 id="ta-profile-title">Ficha territorial</h3><div id="ta-profile-tabs" class="ta-tabs"></div><div id="ta-profile" class="ta-table" tabindex="0" role="region" aria-label="Ficha estadística de la comuna" aria-live="polite"></div>
+<h3>Laboratorio estadístico</h3><p>Comparación transversal por CUT. El coeficiente no implica causalidad.</p>
+<div class="ta-controls"><label>Variable X<select id="ta-x"></select></label><label>Variable Y<select id="ta-y"></select></label></div>
+<p>El laboratorio utiliza el período, operador y red seleccionados para cada variable; operadores y tecnologías se mantienen explícitos en los indicadores seleccionados. Solo se incluyen pares observados.</p>
+<button id="ta-lab" type="button">Calcular relación</button><p id="ta-stats" role="status"></p><div id="ta-scatter"></div>
+<p><a href="https://rnc.subtel.gob.cl/">Consultar factibilidad domiciliaria en RNC oficial</a> · <a href="data/territorial-atlas/index.json">Diccionario y trazabilidad</a></p>
+</div></section>

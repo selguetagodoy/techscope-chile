@@ -1,0 +1,2476 @@
+{
+  "pins": {
+    "techscope": "4d7fcbdb5d7797a487849ed0456ece007bff6c91",
+    "rnc": "67bd402d4616e6e32bbcde871aae2adaacf1ea4a",
+    "digital_inclusion": "d371c94288ad5e5f40424fefa5abf6685dac9196"
+  },
+  "rnc_manifest_sha256": "87086dd1db5eba61d9630d6f431ff276f3049730482de80ddb0222367351fd3f",
+  "rnc": {
+    "cobertura_actual_4g_5g_matriz_completa.csv": {
+      "bytes": 498102,
+      "sha256": "7d7ec22b706f095f62e6bd118b4b396f37abe0e86bce92cd7429427b0dce1a45",
+      "rows": 2768,
+      "columns": [
+        "codigo_comuna",
+        "comuna",
+        "region",
+        "operador",
+        "tecnologia",
+        "periodo_nominal",
+        "superficie_cubierta_pct",
+        "metodo",
+        "estado",
+        "pixel_m",
+        "error_area_mascara_pct",
+        "error_control_claro_5g_pp",
+        "error_control_adicional_pp",
+        "fuente",
+        "sha256_imagen_raster"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        },
+        "comuna": {
+          "distinct_numeric": 0,
+          "invalid_or_empty": 2768,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "cobertura_actual_4g_5g_agregados_regionales.csv": {
+      "bytes": 11813,
+      "sha256": "df62c9991ff644effe6a28abb1a2d4f4ab0f0ae907ef412e1c452ff177671e55",
+      "rows": 136,
+      "columns": [
+        "operador",
+        "tecnologia",
+        "periodo_nominal",
+        "codigo_region",
+        "region",
+        "comunas_universo",
+        "comunas_con_valor",
+        "comunas_vector_original",
+        "comunas_vector_pbf",
+        "comunas_estimacion_raster",
+        "comunas_interseccion_positiva",
+        "comunas_superficie_ge50",
+        "superficie_comunal_analizada_km2",
+        "superficie_cubierta_pct_ponderada_area",
+        "promedio_simple_comunal_pct"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "cobertura_actual_comparacion_4g_5g_comunal.csv": {
+      "bytes": 233738,
+      "sha256": "3665bbcde90aa382836d6913cbb3d7b6e0a8b4b8db33490e771d5a26f2c4659e",
+      "rows": 1384,
+      "columns": [
+        "codigo_comuna",
+        "operador",
+        "periodo_nominal",
+        "superficie_4g_pct",
+        "superficie_5g_pct",
+        "diferencia_4g_menos_5g_pp",
+        "metodo_4g",
+        "metodo_5g",
+        "estado_4g",
+        "estado_5g"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "poblacion_4g_operador_comunal.csv": {
+      "bytes": 294946,
+      "sha256": "0a1f7d91a3008052622871d6253595716d773464b3ffbb154351373a806cf325",
+      "rows": 1380,
+      "columns": [
+        "codigo_comuna",
+        "operador",
+        "tecnologia",
+        "periodo_nominal",
+        "unidades_tabuladas",
+        "poblacion_tabulada",
+        "viviendas_particulares_tabuladas",
+        "poblacion_oficial_ine",
+        "source_sha256",
+        "metodo_geometria",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 345,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "poblacion_5g_operador_comunal.csv": {
+      "bytes": 241227,
+      "sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
+      "rows": 1380,
+      "columns": [
+        "codigo_comuna",
+        "operador",
+        "tecnologia",
+        "periodo_nominal",
+        "unidades_tabuladas",
+        "poblacion_tabulada",
+        "viviendas_particulares_tabuladas",
+        "poblacion_oficial_ine",
+        "source_sha256",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 345,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "poblacion_4g_agregados_avance.csv": {
+      "bytes": 12225,
+      "sha256": "72bb888be745b7686f91943203d9a492bbdc3e45084fe5dedd16ba731ad1cc25",
+      "rows": 85,
+      "columns": [
+        "operador",
+        "codigo_region",
+        "region",
+        "comunas_procesadas",
+        "comunas_analizables",
+        "poblacion_tabulada_universo",
+        "poblacion_tabulada_procesada",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_tabuladas_procesada",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct",
+        "representacion_poblacion_tabulada_pct"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "poblacion_5g_operador_agregados.csv": {
+      "bytes": 8576,
+      "sha256": "9966f84bd8bcf9fca2cfb68e3bb05c72f9a5806bea1761d40205c05062e56e89",
+      "rows": 68,
+      "columns": [
+        "operador",
+        "codigo_region",
+        "region",
+        "comunas_procesadas",
+        "poblacion_oficial_ine_comunas_procesadas",
+        "poblacion_tabulada",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_tabuladas",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "union_4g_poblacion_comunal.csv": {
+      "bytes": 59239,
+      "sha256": "f9ba3f5902a420a03a8b614be257ba2ccce68fe06b6e089c89b9b0d3bfca16f5",
+      "rows": 345,
+      "columns": [
+        "codigo_comuna",
+        "tecnologia",
+        "periodo_nominal",
+        "unidades_tabuladas",
+        "poblacion_tabulada",
+        "viviendas_particulares_tabuladas",
+        "poblacion_oficial_ine",
+        "union_territorial_pct",
+        "interseccion_territorial_pct",
+        "metodo_geometria",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 345,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "union_5g_original_comunal.csv": {
+      "bytes": 27648,
+      "sha256": "4584cb4d5af241a711cab5dd6ac012c47b3d4ae6bc66cc970e1eb99cb01de35c",
+      "rows": 346,
+      "columns": [
+        "codigo_comuna",
+        "periodo_nominal",
+        "tecnologia",
+        "superficie_comunal_km2",
+        "union_4_operadores_pct",
+        "interseccion_4_operadores_pct",
+        "sin_interseccion_con_capas_pct",
+        "estado"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "union_5g_poblacion_avance_comunal.csv": {
+      "bytes": 40044,
+      "sha256": "ae77caaaf274c2599b61fb5ef69fc18e2227f22df02419c1aeb7a615e3d102db",
+      "rows": 345,
+      "columns": [
+        "codigo_comuna",
+        "periodo_nominal",
+        "tecnologia",
+        "unidades_tabuladas",
+        "poblacion_tabulada",
+        "viviendas_particulares_tabuladas",
+        "poblacion_oficial_ine",
+        "poblacion_estimacion_area_pct",
+        "poblacion_punto_interior_pct",
+        "poblacion_escenario_inferior_pct",
+        "poblacion_escenario_superior_pct",
+        "viviendas_particulares_estimacion_area_pct",
+        "viviendas_particulares_punto_interior_pct",
+        "viviendas_particulares_escenario_inferior_pct",
+        "viviendas_particulares_escenario_superior_pct"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 345,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "estaciones_long_2024_2025.csv": {
+      "bytes": 498715,
+      "sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
+      "rows": 8881,
+      "columns": [
+        "periodo",
+        "inventario",
+        "codigo_comuna",
+        "empresa_original",
+        "tecnologia",
+        "registros",
+        "estado_comparabilidad"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "estaciones_tasa_registros_comunal.csv": {
+      "bytes": 110729,
+      "sha256": "d562c778ca839e8c98d02a0df868b1ea15022c08b6aef9dbc3790efb972daa32",
+      "rows": 2729,
+      "columns": [
+        "periodo",
+        "inventario",
+        "codigo_comuna",
+        "tecnologia",
+        "registros",
+        "poblacion_ine_2024",
+        "registros_por_10000_habitantes"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "estaciones_region_empresa_tecnologia_2024_2025.csv": {
+      "bytes": 21952,
+      "sha256": "167b78c27a427c9f2aeff779835eca274e27d91d1869ab84640847add8115484",
+      "rows": 477,
+      "columns": [
+        "periodo",
+        "inventario",
+        "codigo_region",
+        "region",
+        "empresa_original",
+        "tecnologia",
+        "registros"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "upstream_commune_fixed_access_linework.csv": {
+      "bytes": 39015,
+      "sha256": "90412b53b227949efce2732c1605c69bd21c2669f6b4de385924032b2d0b1f85",
+      "rows": 346,
+      "columns": [
+        "comuna",
+        "comuna_nombre",
+        "provincia",
+        "provincia_nombre",
+        "region",
+        "region_nombre",
+        "claro_redacceso_length_km",
+        "claro_redacceso_segments_intersecting",
+        "claro_redacceso_hfc_length_km",
+        "claro_redacceso_hfc_segments_intersecting",
+        "entel_redacceso_distribucion_length_km",
+        "entel_redacceso_distribucion_segments_intersecting",
+        "entel_redacceso_primarias_length_km",
+        "entel_redacceso_primarias_segments_intersecting",
+        "infraco_redacceso_length_km",
+        "infraco_redacceso_segments_intersecting",
+        "vtr_redacceso_ftth_length_km",
+        "vtr_redacceso_ftth_segments_intersecting",
+        "fixed_access_public_linework_length_km",
+        "fixed_access_public_layers_present",
+        "fixed_access_public_operators_present"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "upstream_commune_operator_linework.csv": {
+      "bytes": 236905,
+      "sha256": "3f79be170c27738c82fb11ceb230ae95f54455127b0f736d409e1d0bd519dc49",
+      "rows": 1084,
+      "columns": [
+        "comuna",
+        "comuna_nombre",
+        "region",
+        "region_nombre",
+        "operator",
+        "network_role",
+        "service_key",
+        "line_length_km",
+        "source_segments_intersecting",
+        "interpretation"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 307,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "redes_fijas_clasificacion_multidimensional.csv": {
+      "bytes": 26402,
+      "sha256": "af2d9627c3be49c562eb06d6959c01fc60d05ee9952799daa5be25b45dd036c0",
+      "rows": 112,
+      "columns": [
+        "servicio",
+        "campos_originales",
+        "clasificacion_original_json",
+        "registros_fuente",
+        "periodo",
+        "fuente"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "cobertura_historica_original_por_capa.csv": {
+      "bytes": 5541769,
+      "sha256": "f39e69d810ae73aca489a0a62f65ed54c0d032a9282872b51eb254440e707560",
+      "rows": 23182,
+      "columns": [
+        "codigo_comuna",
+        "servicio",
+        "capa",
+        "nombre_capa_original",
+        "periodo_catalogo",
+        "fuente",
+        "superficie_cubierta_pct",
+        "metodo",
+        "archivo_origen"
+      ],
+      "cut_profile": {
+        "codigo_comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "siet_2025_variables_comunales.csv": {
+      "bytes": 74419,
+      "sha256": "63b176248f96a0cc0c038dcd885d4bd11a9a87c227f40da569a17b98040fa31d",
+      "rows": 345,
+      "columns": [
+        "COD_REG",
+        "REGION",
+        "COD_PROV",
+        "PROVINCIA",
+        "COD_COM",
+        "COMUNA",
+        "CLASIFICACIÓN COMUNAL PNDR 2024",
+        "SOC_12",
+        "SOC_17",
+        "SOC_22",
+        "SOC_23",
+        "SOC_24",
+        "SOC_25",
+        "SOC_28",
+        "SOC_33",
+        "SOC_34",
+        "SOC_35",
+        "SOC_36",
+        "SOC_37",
+        "SOC_38",
+        "SOC_39",
+        "SOC_40",
+        "SOC_41",
+        "SOC_42",
+        "SOC_43",
+        "ECO_13",
+        "AMB_01",
+        "AMB_08",
+        "AMB_13",
+        "AMB_14",
+        "AMB_15",
+        "AMB_24",
+        "CLT_04"
+      ],
+      "cut_profile": {
+        "COMUNA": {
+          "distinct_numeric": 0,
+          "invalid_or_empty": 345,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "registro_estado_capas_historicas.csv": {
+      "bytes": 21825,
+      "sha256": "a97e9d7d9f4448a178f6afc6e1f97dc9c13ad5c07bbcbe6e5cba6539f34a6df0",
+      "rows": 125,
+      "columns": [
+        "periodo_nominal",
+        "servicio",
+        "capa",
+        "nombre",
+        "url",
+        "estado"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "auditoria_completitud_rnc.csv": {
+      "bytes": 2134,
+      "sha256": "d098e2bb83140783b3734f9d17516b1645b941c5c3347b91a38429dc167f57b4",
+      "rows": 16,
+      "columns": [
+        "familia",
+        "universo_objetivo",
+        "completado_validado",
+        "unidad",
+        "porcentaje",
+        "criterio"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": true,
+      "manifest_rows_match": true,
+      "publication": "review_required"
+    },
+    "manifest.json": {
+      "bytes": 44693,
+      "sha256": "87086dd1db5eba61d9630d6f431ff276f3049730482de80ddb0222367351fd3f",
+      "publication": "review_required"
+    }
+  },
+  "upstream": {
+    "data/censo_2024/communes_connectivity_2024.csv": {
+      "bytes": 59216,
+      "sha256": "f102d971d708ed78e00f26878b56f281c2871345872a0078da30489d1eb8b56c",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "hogares_total",
+        "hogares_validos_internet",
+        "hogares_sin_internet_n",
+        "hogares_sin_internet_pct",
+        "hogares_trampa_movil_n",
+        "hogares_trampa_movil_pct",
+        "hogares_con_tel_movil_n",
+        "hogares_con_tel_movil_pct",
+        "hogares_con_computador_n",
+        "hogares_con_computador_pct",
+        "hogares_con_internet_fija_n",
+        "hogares_con_internet_fija_pct",
+        "hogares_con_internet_movil_n",
+        "hogares_con_internet_movil_pct",
+        "hogares_con_internet_satelital_n",
+        "hogares_con_internet_satelital_pct",
+        "hogares_urbanos_n",
+        "hogares_urbanos_pct",
+        "hogares_rurales_n",
+        "hogares_rurales_pct"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/censo_2024/communes_social_context_2024.csv": {
+      "bytes": 46351,
+      "sha256": "760557f5bb457b0afa1c8e110e3fc0add51d79d9cc2f084f90710659d60b5227",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "hogares_total",
+        "pct_hacinamiento",
+        "pct_hacinamiento_critico",
+        "pct_no_propietario",
+        "pct_arrendatario",
+        "pct_tenencia_irregular",
+        "pct_monoparental",
+        "pct_hogares_con_nna",
+        "pct_hogares_con_mayores",
+        "pct_hogares_con_discapacidad",
+        "pct_jefatura_femenina",
+        "pct_hogares_multigeneracionales"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/communal_master/chile_digital_inclusion_communes_2026.csv": {
+      "bytes": 89640,
+      "sha256": "88cf2f6e647ffec8be165ec00b67dbe91fed60e64ad1707484169608f65e5e08",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "hogares_total",
+        "hogares_validos_internet",
+        "hogares_sin_internet_n",
+        "hogares_sin_internet_pct",
+        "hogares_trampa_movil_n",
+        "hogares_trampa_movil_pct",
+        "hogares_con_tel_movil_n",
+        "hogares_con_tel_movil_pct",
+        "hogares_con_computador_n",
+        "hogares_con_computador_pct",
+        "hogares_con_internet_fija_n",
+        "hogares_con_internet_fija_pct",
+        "hogares_con_internet_movil_n",
+        "hogares_con_internet_movil_pct",
+        "hogares_con_internet_satelital_n",
+        "hogares_con_internet_satelital_pct",
+        "hogares_urbanos_n",
+        "hogares_urbanos_pct",
+        "hogares_rurales_n",
+        "hogares_rurales_pct",
+        "pct_hacinamiento",
+        "pct_hacinamiento_critico",
+        "pct_no_propietario",
+        "pct_arrendatario",
+        "pct_tenencia_irregular",
+        "pct_monoparental",
+        "pct_hogares_con_nna",
+        "pct_hogares_con_mayores",
+        "pct_hogares_con_discapacidad",
+        "pct_jefatura_femenina",
+        "pct_hogares_multigeneracionales",
+        "macrozona_operativa"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv": {
+      "bytes": 327439,
+      "sha256": "a2f270e8ec32fb56be3e1170fdd0fc97d0cfb2649a78c2d097bc7b045ed7b753",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "hogares_total",
+        "hogares_validos_internet",
+        "hogares_sin_internet_n",
+        "hogares_sin_internet_pct",
+        "hogares_trampa_movil_n",
+        "hogares_trampa_movil_pct",
+        "hogares_con_tel_movil_n",
+        "hogares_con_tel_movil_pct",
+        "hogares_con_computador_n",
+        "hogares_con_computador_pct",
+        "hogares_con_internet_fija_n",
+        "hogares_con_internet_fija_pct",
+        "hogares_con_internet_movil_n",
+        "hogares_con_internet_movil_pct",
+        "hogares_con_internet_satelital_n",
+        "hogares_con_internet_satelital_pct",
+        "hogares_urbanos_n",
+        "hogares_urbanos_pct",
+        "hogares_rurales_n",
+        "hogares_rurales_pct",
+        "pct_hacinamiento",
+        "pct_hacinamiento_critico",
+        "pct_no_propietario",
+        "pct_arrendatario",
+        "pct_tenencia_irregular",
+        "pct_monoparental",
+        "pct_hogares_con_nna",
+        "pct_hogares_con_mayores",
+        "pct_hogares_con_discapacidad",
+        "pct_jefatura_femenina",
+        "pct_hogares_multigeneracionales",
+        "macrozona_operativa",
+        "ookla_fixed_tiles_2026q1",
+        "ookla_fixed_tests_2026q1",
+        "ookla_fixed_devices_sum_2026q1",
+        "ookla_fixed_download_mbps_2026q1",
+        "ookla_fixed_upload_mbps_2026q1",
+        "ookla_fixed_latency_ms_2026q1",
+        "ookla_fixed_loaded_latency_down_ms_2026q1",
+        "ookla_fixed_loaded_latency_up_ms_2026q1",
+        "ookla_fixed_tests_2025q4",
+        "ookla_fixed_download_delta_pct_q4_to_q1",
+        "ookla_fixed_upload_delta_pct_q4_to_q1",
+        "ookla_fixed_latency_delta_pct_q4_to_q1",
+        "ookla_mobile_tiles_2026q1",
+        "ookla_mobile_tests_2026q1",
+        "ookla_mobile_devices_sum_2026q1",
+        "ookla_mobile_download_mbps_2026q1",
+        "ookla_mobile_upload_mbps_2026q1",
+        "ookla_mobile_latency_ms_2026q1",
+        "ookla_mobile_loaded_latency_down_ms_2026q1",
+        "ookla_mobile_loaded_latency_up_ms_2026q1",
+        "ookla_mobile_tests_2025q4",
+        "ookla_mobile_download_delta_pct_q4_to_q1",
+        "ookla_mobile_upload_delta_pct_q4_to_q1",
+        "ookla_mobile_latency_delta_pct_q4_to_q1",
+        "ookla_observed_any_2026q1",
+        "ookla_period",
+        "ookla_spatial_method",
+        "claro_4g_point_records_2025m03",
+        "entel_4g_point_records_2025m03",
+        "movistar_4g_point_records_2025m03",
+        "wom_4g_point_records_2025m03",
+        "mobile_4g_point_records_2025m03",
+        "mobile_4g_operators_present_2025m03",
+        "claro_5g_point_records_2025m03",
+        "entel_5g_point_records_2025m03",
+        "movistar_5g_point_records_2025m03",
+        "wom_5g_point_records_2025m03",
+        "mobile_5g_point_records_2025m03",
+        "mobile_5g_operators_present_2025m03",
+        "mineduc_aulas_selected_establishments_2025",
+        "mineduc_aulas_waitlist_establishments_2025",
+        "mineduc_aulas_selected_rural_establishments_2025",
+        "mineduc_aulas_selected_enrollment_2025",
+        "mineduc_aulas_selected_with_coordinates_2025",
+        "fixed_access_public_layers_present",
+        "fixed_access_public_operators_present",
+        "subtel_fixed_connections_total_2026m03",
+        "subtel_fixed_connections_residential_2026m03",
+        "subtel_fixed_residential_share_pct_2026m03",
+        "subtel_fixed_residential_per_100_censo_households_2026m03",
+        "subtel_fixed_source_status_2026m03",
+        "subtel_fixed_connections_total_2026m06",
+        "subtel_fixed_connections_residential_2026m06",
+        "subtel_fixed_residential_share_pct_2026m06",
+        "subtel_fixed_residential_per_100_censo_households_2026m06",
+        "subtel_fixed_source_status_2026m06",
+        "ookla_fixed_tiles_2026q2",
+        "ookla_fixed_tests_2026q2",
+        "ookla_fixed_devices_sum_2026q2",
+        "ookla_fixed_download_mbps_2026q2",
+        "ookla_fixed_upload_mbps_2026q2",
+        "ookla_fixed_latency_ms_2026q2",
+        "ookla_fixed_loaded_latency_down_ms_2026q2",
+        "ookla_fixed_loaded_latency_up_ms_2026q2",
+        "ookla_fixed_download_delta_pct_q1_to_q2",
+        "ookla_fixed_upload_delta_pct_q1_to_q2",
+        "ookla_fixed_latency_delta_pct_q1_to_q2",
+        "ookla_mobile_tiles_2026q2",
+        "ookla_mobile_tests_2026q2",
+        "ookla_mobile_devices_sum_2026q2",
+        "ookla_mobile_download_mbps_2026q2",
+        "ookla_mobile_upload_mbps_2026q2",
+        "ookla_mobile_latency_ms_2026q2",
+        "ookla_mobile_loaded_latency_down_ms_2026q2",
+        "ookla_mobile_loaded_latency_up_ms_2026q2",
+        "ookla_mobile_download_delta_pct_q1_to_q2",
+        "ookla_mobile_upload_delta_pct_q1_to_q2",
+        "ookla_mobile_latency_delta_pct_q1_to_q2",
+        "ookla_observed_any_2026q2",
+        "ookla_fixed_tiles_2026q3",
+        "ookla_fixed_tests_2026q3",
+        "ookla_fixed_devices_sum_2026q3",
+        "ookla_fixed_download_mbps_2026q3",
+        "ookla_fixed_upload_mbps_2026q3",
+        "ookla_fixed_latency_ms_2026q3",
+        "ookla_fixed_loaded_latency_down_ms_2026q3",
+        "ookla_fixed_loaded_latency_up_ms_2026q3",
+        "ookla_fixed_download_delta_pct_q2_to_q3",
+        "ookla_fixed_upload_delta_pct_q2_to_q3",
+        "ookla_fixed_latency_delta_pct_q2_to_q3",
+        "ookla_mobile_tiles_2026q3",
+        "ookla_mobile_tests_2026q3",
+        "ookla_mobile_devices_sum_2026q3",
+        "ookla_mobile_download_mbps_2026q3",
+        "ookla_mobile_upload_mbps_2026q3",
+        "ookla_mobile_latency_ms_2026q3",
+        "ookla_mobile_loaded_latency_down_ms_2026q3",
+        "ookla_mobile_loaded_latency_up_ms_2026q3",
+        "ookla_mobile_download_delta_pct_q2_to_q3",
+        "ookla_mobile_upload_delta_pct_q2_to_q3",
+        "ookla_mobile_latency_delta_pct_q2_to_q3",
+        "ookla_observed_any_2026q3",
+        "subtel_fixed_connections_total_2026m09",
+        "subtel_fixed_connections_residential_2026m09",
+        "subtel_fixed_residential_share_pct_2026m09",
+        "subtel_fixed_residential_per_100_censo_households_2026m09",
+        "subtel_fixed_source_status_2026m09"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_connections_2026_03.csv": {
+      "bytes": 75430,
+      "sha256": "c1ff0450846f754e4a505c04ee53ddf1fa121cbd0b8a4dc15b6d3d1b6f2f0993",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "residential_share_pct",
+        "source_status",
+        "source_mapping_method",
+        "period",
+        "source_url"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_connections_2026_06.csv": {
+      "bytes": 75449,
+      "sha256": "a1b46475463a6a19a03b0d52d060fd7f5a0a3c91f7425f303cbbb6723d31fec6",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "residential_share_pct",
+        "source_status",
+        "source_mapping_method",
+        "period",
+        "source_url"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_connections_2026_09.csv": {
+      "bytes": 75095,
+      "sha256": "54b7e57baf6bb2d14896b759721feccc64407e6560e027d71c69769a218b63c5",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "residential_share_pct",
+        "source_status",
+        "source_mapping_method",
+        "period",
+        "source_url"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_connectivity_panel_2024_2026.csv": {
+      "bytes": 69127,
+      "sha256": "217852d1d5a672616678e05013a2a96b3926a68f1895dde7a364552f098cab80",
+      "rows": 346,
+      "columns": [
+        "region",
+        "region_nombre",
+        "provincia",
+        "provincia_nombre",
+        "comuna",
+        "comuna_nombre",
+        "censo_2024_households",
+        "censo_2024_rural_households_pct",
+        "fixed_total_2024m06",
+        "fixed_residential_2024m06",
+        "fixed_residential_per_100_censo_households_2024m06",
+        "source_status_2024m06",
+        "fixed_total_2025m06",
+        "fixed_residential_2025m06",
+        "fixed_residential_per_100_censo_households_2025m06",
+        "source_status_2025m06",
+        "fixed_total_2026m06",
+        "fixed_residential_2026m06",
+        "fixed_residential_per_100_censo_households_2026m06",
+        "source_status_2026m06",
+        "fixed_residential_change_2024m06_to_2025m06",
+        "fixed_residential_growth_pct_2024m06_to_2025m06",
+        "fixed_residential_intensity_change_pp_2024m06_to_2025m06",
+        "fixed_residential_change_2025m06_to_2026m06",
+        "fixed_residential_growth_pct_2025m06_to_2026m06",
+        "fixed_residential_intensity_change_pp_2025m06_to_2026m06",
+        "fixed_residential_change_2024m06_to_2026m06",
+        "fixed_residential_growth_pct_2024m06_to_2026m06",
+        "fixed_residential_intensity_change_pp_2024m06_to_2026m06"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 346,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_correlations_2024_2026.csv": {
+      "bytes": 901,
+      "sha256": "fae73eddc7d01dd78221ff442fbd3c5e0b9bf496b002df6a758509f926d9b0cf",
+      "rows": 5,
+      "columns": [
+        "analysis",
+        "n_communes",
+        "pearson_r",
+        "spearman_rho",
+        "scope"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_distribution_summary_2024_2026.csv": {
+      "bytes": 277,
+      "sha256": "3c45426a8d64153bc3d13b4e67f56f51f13f235dc459bc4c371ffdb19f548b3d",
+      "rows": 3,
+      "columns": [
+        "period",
+        "eligible_communes",
+        "mean_commune_fixed_intensity",
+        "median_commune_fixed_intensity",
+        "p25_commune_fixed_intensity",
+        "p75_commune_fixed_intensity"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_low_intensity_by_region_2026.csv": {
+      "bytes": 402,
+      "sha256": "eb8262ccba1e0eae7fad7cbee68fa77621036b0c520bfe132ee14472d35b23bb",
+      "rows": 11,
+      "columns": [
+        "region_nombre",
+        "communes_below_25_per_100_households",
+        "eligible_communes_region",
+        "share_region_below_25_pct"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_low_intensity_rank_2026.csv": {
+      "bytes": 4944,
+      "sha256": "4ae971375244a5a611b75584e77876ae04fa50b01d29df7a5993c9d5f507842b",
+      "rows": 30,
+      "columns": [
+        "rank_lowest_intensity_2026",
+        "comuna",
+        "comuna_nombre",
+        "region_nombre",
+        "censo_2024_households",
+        "censo_2024_rural_households_pct",
+        "fixed_residential_per_100_censo_households_2024m06",
+        "fixed_residential_per_100_censo_households_2025m06",
+        "fixed_residential_per_100_censo_households_2026m06",
+        "fixed_residential_growth_pct_2025m06_to_2026m06",
+        "ranking_scope"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 30,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_outliers_2025_2026.csv": {
+      "bytes": 17589,
+      "sha256": "859d3153fe5c17ac4c6ae14f1e8c2c656e8a92095bdab8c8a1c207e3a97cf942",
+      "rows": 120,
+      "columns": [
+        "ranking",
+        "rank",
+        "comuna",
+        "comuna_nombre",
+        "region_nombre",
+        "censo_2024_households",
+        "rural_households_pct",
+        "value",
+        "intensity_2024m06",
+        "intensity_2025m06",
+        "intensity_2026m06",
+        "change_pp_2025m06_to_2026m06"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 87,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_rurality_bands_2024_2026.csv": {
+      "bytes": 693,
+      "sha256": "096e2c4b034949769086f45a4a7c2925328aab4f45f2ab2197334b6bcd82ca3b",
+      "rows": 5,
+      "columns": [
+        "rurality_band",
+        "n_communes",
+        "mean_fixed_intensity_2024m06",
+        "median_fixed_intensity_2024m06",
+        "mean_fixed_intensity_2025m06",
+        "median_fixed_intensity_2025m06",
+        "mean_fixed_intensity_2026m06",
+        "median_fixed_intensity_2026m06",
+        "mean_intensity_change_pp_2025m06_to_2026m06",
+        "median_intensity_change_pp_2025m06_to_2026m06"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/commune_fixed_thresholds_2024_2026.csv": {
+      "bytes": 381,
+      "sha256": "f996fa2816e7cb0e439b49b81915b9dbdf6e4e523d5a2ea3392bafd8121e07a7",
+      "rows": 12,
+      "columns": [
+        "period",
+        "threshold_connections_per_100_households",
+        "communes_below_threshold",
+        "share_of_eligible_communes_pct"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/extraction_manifest.csv": {
+      "bytes": 526,
+      "sha256": "72c26cc32dd6904dbd4c78aedd4d55c8a7d011a2e84d8d1934751a626de03143",
+      "rows": 2,
+      "columns": [
+        "metric",
+        "source_sheet",
+        "march_2026_column_number",
+        "mapping_method",
+        "source_url"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/extraction_manifest_2026_06.csv": {
+      "bytes": 525,
+      "sha256": "0545c7f837a788492bf86ea0822ac279d467fdc38f89b8edad9ee2a9799ebc98",
+      "rows": 2,
+      "columns": [
+        "metric",
+        "source_sheet",
+        "june_2026_column_number",
+        "mapping_method",
+        "source_url"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/extraction_manifest_2026_09.csv": {
+      "bytes": 527,
+      "sha256": "43fe05047b5bcc8954ab4e34839eb8aebce39ccc70489b63d52d51a858e89042",
+      "rows": 2,
+      "columns": [
+        "metric",
+        "source_sheet",
+        "september_2026_column_number",
+        "mapping_method",
+        "source_url"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/extraction_manifest_panel_2024_2026.csv": {
+      "bytes": 1439,
+      "sha256": "a90ec898847f34b68576cd7e8cf06d7d94f9413bf75efac46a427583c2982c58",
+      "rows": 6,
+      "columns": [
+        "period",
+        "metric",
+        "source_sheet",
+        "source_column_number",
+        "mapping_method",
+        "source_url",
+        "vintage"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_alignment_qa.csv": {
+      "bytes": 3225,
+      "sha256": "e7f105a4bba0bd0d574bc63e103df9a6e7119748587caef2ba7417a2aef2c699",
+      "rows": 32,
+      "columns": [
+        "metric",
+        "region",
+        "block_start_row",
+        "block_end_row",
+        "block_rows",
+        "regional_subtotal_row",
+        "mapped_commune_slots",
+        "catalogue_communes",
+        "source_blank_slots",
+        "regional_subtotal",
+        "mapped_value_sum",
+        "subtotal_delta",
+        "source_labels_matching_mapped_names",
+        "label_order_status",
+        "count_status",
+        "subtotal_status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_alignment_qa_2026_06.csv": {
+      "bytes": 3225,
+      "sha256": "a03dcf926e15072bcb7b61cb8106f930d12829fea7df85d3b2af9b058f3b50c8",
+      "rows": 32,
+      "columns": [
+        "metric",
+        "region",
+        "block_start_row",
+        "block_end_row",
+        "block_rows",
+        "regional_subtotal_row",
+        "mapped_commune_slots",
+        "catalogue_communes",
+        "source_blank_slots",
+        "regional_subtotal",
+        "mapped_value_sum",
+        "subtotal_delta",
+        "source_labels_matching_mapped_names",
+        "label_order_status",
+        "count_status",
+        "subtotal_status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_alignment_qa_2026_09.csv": {
+      "bytes": 3192,
+      "sha256": "12e715d45a3a36e8a9e09db773cfdfac9dee432f38bb08b5250f396c87e93b18",
+      "rows": 32,
+      "columns": [
+        "metric",
+        "region",
+        "block_start_row",
+        "block_end_row",
+        "block_rows",
+        "regional_subtotal_row",
+        "mapped_commune_slots",
+        "catalogue_communes",
+        "source_blank_slots",
+        "regional_subtotal",
+        "mapped_value_sum",
+        "subtotal_delta",
+        "source_labels_matching_mapped_names",
+        "label_order_status",
+        "count_status",
+        "subtotal_status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_alignment_qa_panel_2024_2026.csv": {
+      "bytes": 8176,
+      "sha256": "c5115d3a343f0596149f21276c38858042163c29487456c5f0ec1e5ae26ed261",
+      "rows": 96,
+      "columns": [
+        "period",
+        "metric",
+        "region",
+        "block_start_row",
+        "block_end_row",
+        "block_rows",
+        "regional_subtotal_row",
+        "mapped_commune_slots",
+        "catalogue_communes",
+        "source_blank_slots",
+        "regional_subtotal",
+        "mapped_value_sum",
+        "subtotal_delta",
+        "source_labels_matching_mapped_names",
+        "label_order_status",
+        "count_status",
+        "subtotal_status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_match_qa.csv": {
+      "bytes": 152,
+      "sha256": "62af342f682128b7f1c79f6bea067e9792f799539cc51691dc5baa485c8c3727",
+      "rows": 0,
+      "columns": [
+        "metric",
+        "region",
+        "block_start_row",
+        "block_end_row",
+        "mapped_slots",
+        "catalogue_communes",
+        "regional_subtotal",
+        "mapped_value_sum",
+        "source_label_matches",
+        "label_order_status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_not_reported_communes.csv": {
+      "bytes": 185,
+      "sha256": "063c05f9897d4b480d3d02f4e582780f4f8c6be7fddd28c43bb6691dcbf93bac",
+      "rows": 1,
+      "columns": [
+        "region",
+        "region_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "source_status"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 1,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_not_reported_communes_2026_06.csv": {
+      "bytes": 185,
+      "sha256": "063c05f9897d4b480d3d02f4e582780f4f8c6be7fddd28c43bb6691dcbf93bac",
+      "rows": 1,
+      "columns": [
+        "region",
+        "region_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "source_status"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 1,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_not_reported_communes_2026_09.csv": {
+      "bytes": 183,
+      "sha256": "10b9f1012906fe6776bded0825f876ca6a6cb798055ffbb124c32fe9ed5a0c77",
+      "rows": 1,
+      "columns": [
+        "region",
+        "region_nombre",
+        "comuna",
+        "comuna_nombre",
+        "fixed_connections_total",
+        "fixed_connections_residential",
+        "source_status"
+      ],
+      "cut_profile": {
+        "comuna": {
+          "distinct_numeric": 1,
+          "invalid_or_empty": 0,
+          "antartica": true
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_row_mapping_2026_03.csv": {
+      "bytes": 83541,
+      "sha256": "365e15403ebc2a5e6534681c420fc71c9b12ab2f8d1217eaf994b2952f898ecc",
+      "rows": 692,
+      "columns": [
+        "metric",
+        "region",
+        "source_row",
+        "source_commune_label",
+        "mapped_commune",
+        "mapped_commune_name",
+        "value",
+        "source_cell_status",
+        "mapping_method",
+        "block_start_row",
+        "block_end_row",
+        "regional_subtotal_row"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_row_mapping_2026_06.csv": {
+      "bytes": 83547,
+      "sha256": "8ec6941f4b1674f8d47f3bb995ee5fb1a453352658f1dd6c9cc9a8ab43d56829",
+      "rows": 692,
+      "columns": [
+        "metric",
+        "region",
+        "source_row",
+        "source_commune_label",
+        "mapped_commune",
+        "mapped_commune_name",
+        "value",
+        "source_cell_status",
+        "mapping_method",
+        "block_start_row",
+        "block_end_row",
+        "regional_subtotal_row"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_row_mapping_2026_09.csv": {
+      "bytes": 82860,
+      "sha256": "51f5736b38232389b2506e38424212a1b7ef86f7ccae6ce88ab998187da802b7",
+      "rows": 692,
+      "columns": [
+        "metric",
+        "region",
+        "source_row",
+        "source_commune_label",
+        "mapped_commune",
+        "mapped_commune_name",
+        "value",
+        "source_cell_status",
+        "mapping_method",
+        "block_start_row",
+        "block_end_row",
+        "regional_subtotal_row"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/fixed_infrastructure_2026/source_row_mapping_panel_2024_2026.csv": {
+      "bytes": 229464,
+      "sha256": "5c949f82acec114e30e43bad2661c6e914ade4d5418ac8fbeac627ea6900dd38",
+      "rows": 2076,
+      "columns": [
+        "period",
+        "metric",
+        "region",
+        "source_row",
+        "source_commune_label",
+        "mapped_commune",
+        "mapped_commune_name",
+        "value",
+        "source_cell_status",
+        "mapping_method",
+        "block_start_row",
+        "block_end_row",
+        "regional_subtotal_row"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/communal_master_dictionary.csv": {
+      "bytes": 51905,
+      "sha256": "f7636a94b0c01d0e8af06cf72c9911c46c9962b067fcdf8dc225a062515ade8c",
+      "rows": 145,
+      "columns": [
+        "variable",
+        "label_es",
+        "source_layer",
+        "statistical_unit",
+        "territorial_level",
+        "unit",
+        "denominator_or_weight",
+        "description",
+        "comparability_note"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/layer_catalog.csv": {
+      "bytes": 10027,
+      "sha256": "5ee26112e7c140a3e4b581b62d512897ae3ef72f4168cc26c48380a2ebced30e",
+      "rows": 32,
+      "columns": [
+        "layer_id",
+        "path",
+        "source_family",
+        "reference_period",
+        "territorial_level",
+        "statistical_unit",
+        "role",
+        "canonical",
+        "license_note",
+        "exists",
+        "rows",
+        "columns"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/public_release_validation.csv": {
+      "bytes": 5227,
+      "sha256": "d41bb2a36790502c5a3a05c288835d8aa167957c1fd998f3b112157783e4d7c9",
+      "rows": 69,
+      "columns": [
+        "check",
+        "status",
+        "detail"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/release_manifest.csv": {
+      "bytes": 49966,
+      "sha256": "ad6e69206420d80faa8aa73da2bd452c9c486c95bf92ca796343dfe1b55671c9",
+      "rows": 387,
+      "columns": [
+        "path",
+        "file_type",
+        "bytes",
+        "rows",
+        "columns",
+        "sha256"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/source_freshness_2026-09-12.csv": {
+      "bytes": 2615,
+      "sha256": "c85be38cf3f2a2b6eb9f26c98a817c65c36e607c8a186e7880c7e9d625c5adb2",
+      "rows": 10,
+      "columns": [
+        "source_id",
+        "repo_latest_period",
+        "public_latest_period",
+        "checked_at",
+        "status",
+        "source_url",
+        "note"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/source_watch_report.csv": {
+      "bytes": 3778,
+      "sha256": "f35c87dffef85af2674b443b9c37389f0bc261ca60a62f5b9a01a830e3ae856a",
+      "rows": 6,
+      "columns": [
+        "checked_at",
+        "watch_id",
+        "publisher",
+        "landing_url",
+        "mode",
+        "event",
+        "status",
+        "http_status",
+        "matched_count",
+        "fingerprint",
+        "previous_fingerprint",
+        "detail"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/metadata/source_watch_state.csv": {
+      "bytes": 1666,
+      "sha256": "6fcd2f8fcace3b83fb882f59776b617f3326c706a76990d0a73073675589ea9c",
+      "rows": 6,
+      "columns": [
+        "watch_id",
+        "publisher",
+        "landing_url",
+        "mode",
+        "fingerprint",
+        "http_status",
+        "matched_count",
+        "etag",
+        "last_modified",
+        "first_seen_at",
+        "last_changed_at",
+        "status"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2025q4_vs_2026q1_communes.csv": {
+      "bytes": 155511,
+      "sha256": "5675ce4b3d418b8430f766fc00bc80540705e940544eaa723fedcc87a42ce4fa",
+      "rows": 685,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 343,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2025q4_vs_2026q1_regions.csv": {
+      "bytes": 7126,
+      "sha256": "03faf5154c56bb1affea0640846e0e055eee14a83fea30cff5d444dc9fbbec44",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_communes.csv": {
+      "bytes": 109322,
+      "sha256": "a66acf6328df4fd44c40abd3efaea03b7a40a7efb0314997980dad164c5a12d7",
+      "rows": 683,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_regions.csv": {
+      "bytes": 4712,
+      "sha256": "96290b68998b922b5482f104b8097643562ac7800a8001a015d1a33748885106",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_vs_2026q2_change_validation.csv": {
+      "bytes": 141921,
+      "sha256": "9d7194b140021de97c7cdb024e82e1aed66e97c5730ff6529be7d3cbbea075ea",
+      "rows": 682,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "network",
+        "control_period",
+        "control_tests",
+        "control_download_mbps_test_weighted",
+        "current_period",
+        "current_tests",
+        "current_download_mbps_test_weighted",
+        "mean_tests_q1_q2",
+        "mean_tests_q1_q2_reference",
+        "above_mean_tests_reference",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "rank_change_desc_validated",
+        "rank_change_asc_validated",
+        "validation_basis"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_vs_2026q2_changes_report_validated.csv": {
+      "bytes": 20168,
+      "sha256": "90f32ef46923c2054fed4090f884b18b331e97ad6a29276c5344c60080264e71",
+      "rows": 108,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "network",
+        "control_period",
+        "control_tests",
+        "control_download_mbps_test_weighted",
+        "current_period",
+        "current_tests",
+        "current_download_mbps_test_weighted",
+        "mean_tests_q1_q2",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "report_change_rank_desc",
+        "report_change_rank_asc",
+        "report_validation"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 83,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_vs_2026q2_communes.csv": {
+      "bytes": 155582,
+      "sha256": "dd69563d4e031dfcdcf6e075b622dfa4016e23a4e3b870d2dbd01b78063e07bb",
+      "rows": 684,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_vs_2026q2_regions.csv": {
+      "bytes": 7113,
+      "sha256": "f08ff49c45e6fb4e824ec7df8816932667894cd185a2a1a36bbea67005a639bc",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q1_vs_2026q2_test_reference.csv": {
+      "bytes": 584,
+      "sha256": "437c976dfa2c1792c9b3ed6798ef81580419035675e44a6bcc16e95647ef9b25",
+      "rows": 2,
+      "columns": [
+        "network",
+        "comparable_communes",
+        "mean_control_tests",
+        "mean_current_tests",
+        "mean_tests_q1_q2_reference",
+        "total_control_tests",
+        "total_current_tests",
+        "comparable_rows",
+        "rows_at_or_above_mean",
+        "share_rows_at_or_above_mean_pct",
+        "reference_rule"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_commune_rankings.csv": {
+      "bytes": 73962,
+      "sha256": "4b3b76cf0ecda8e3c9cdfb2b038f400db39b35cd921c082c7bac161f12ca4773",
+      "rows": 683,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "download_mbps_test_weighted",
+        "rank_download_desc",
+        "upload_mbps_test_weighted",
+        "rank_upload_desc",
+        "latency_ms_test_weighted",
+        "rank_latency_asc",
+        "observed_communes_network"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_communes.csv": {
+      "bytes": 109134,
+      "sha256": "742de6d1c677571ae0073f8e266babcc78d2722d9a569aec3d5cae537d011186",
+      "rows": 683,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_regions.csv": {
+      "bytes": 4710,
+      "sha256": "80e45c7d795b2f07228a335d3eb8a633fd44f698a9e3d59b2d0ea30c96367126",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_regions_report.csv": {
+      "bytes": 3303,
+      "sha256": "7e9013e1f055501d6e9195f570354c4606f706fec568da5d4cd3fd6378e9d047",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "network",
+        "control_period",
+        "control_tests",
+        "control_download_mbps_test_weighted",
+        "current_period",
+        "current_tests",
+        "current_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "q2_speed_rank",
+        "q1_q2_change_rank"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_speed_rankings_validated.csv": {
+      "bytes": 21703,
+      "sha256": "5374dcff5e74c3e857da0e67e48a1620ac6da9fa56e0e9573f5f9bf634242c8b",
+      "rows": 108,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "network",
+        "current_period",
+        "current_tests",
+        "current_download_mbps_test_weighted",
+        "mean_tests_q1_q2",
+        "mean_tests_q1_q2_reference",
+        "above_mean_tests_reference",
+        "validation_basis",
+        "rank_speed_desc_validated",
+        "rank_speed_asc_validated"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 83,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_vs_2026q3_communes.csv": {
+      "bytes": 155474,
+      "sha256": "39980324fe1136f956b50ab4466dbd5e5ed84e0281285481fe023523c8f79a9a",
+      "rows": 684,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q2_vs_2026q3_regions.csv": {
+      "bytes": 7102,
+      "sha256": "869a89ab6c9a5d3dcea0023daaa43abc5a6f7957ad3755c28c1c8e670116ba09",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "network",
+        "control_period",
+        "control_tiles",
+        "control_tests",
+        "control_devices_sum_across_tiles",
+        "control_download_mbps_test_weighted",
+        "control_upload_mbps_test_weighted",
+        "control_latency_ms_test_weighted",
+        "control_loaded_latency_down_ms_test_weighted",
+        "control_loaded_latency_up_ms_test_weighted",
+        "current_period",
+        "current_tiles",
+        "current_tests",
+        "current_devices_sum_across_tiles",
+        "current_download_mbps_test_weighted",
+        "current_upload_mbps_test_weighted",
+        "current_latency_ms_test_weighted",
+        "current_loaded_latency_down_ms_test_weighted",
+        "current_loaded_latency_up_ms_test_weighted",
+        "delta_download_mbps_test_weighted",
+        "delta_pct_download_mbps_test_weighted",
+        "delta_upload_mbps_test_weighted",
+        "delta_pct_upload_mbps_test_weighted",
+        "delta_latency_ms_test_weighted",
+        "delta_pct_latency_ms_test_weighted"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q3_commune_rankings.csv": {
+      "bytes": 73843,
+      "sha256": "91776a9ef988309956b701b55911ec0caa346eadf6b374ed3e1bb5d9e5eaa245",
+      "rows": 681,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "download_mbps_test_weighted",
+        "rank_download_desc",
+        "upload_mbps_test_weighted",
+        "rank_upload_desc",
+        "latency_ms_test_weighted",
+        "rank_latency_asc",
+        "observed_communes_network"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q3_communes.csv": {
+      "bytes": 108961,
+      "sha256": "d8a8d4321c7a72746b290154ee521c39435c90063b824617e013167ebbd33661",
+      "rows": 681,
+      "columns": [
+        "commune_code",
+        "commune",
+        "province",
+        "region",
+        "region_code",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {
+        "commune_code": {
+          "distinct_numeric": 342,
+          "invalid_or_empty": 0,
+          "antartica": false
+        }
+      },
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/chile_2026q3_regions.csv": {
+      "bytes": 4718,
+      "sha256": "a14b7ca626dd70abd5bc0a6609c0c6158c875a857adcea394198475a57def481",
+      "rows": 32,
+      "columns": [
+        "region_code",
+        "region",
+        "period",
+        "network",
+        "tiles",
+        "tests",
+        "devices_sum_across_tiles",
+        "download_mbps_test_weighted",
+        "upload_mbps_test_weighted",
+        "latency_ms_test_weighted",
+        "loaded_latency_down_ms_test_weighted",
+        "loaded_latency_up_ms_test_weighted",
+        "aggregation"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/spatial_assignment_coverage.csv": {
+      "bytes": 547,
+      "sha256": "a846660ace01e83bc0be2f1ae87289a4f6c6e2c2e4e75da35c3866ccaa82de1f",
+      "rows": 4,
+      "columns": [
+        "period",
+        "network",
+        "tiles_total",
+        "tiles_assigned_to_commune",
+        "tile_assignment_pct",
+        "tests_total",
+        "tests_assigned_to_commune",
+        "test_assignment_pct",
+        "spatial_method"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/spatial_assignment_coverage_q1_q2.csv": {
+      "bytes": 547,
+      "sha256": "e46138a23f842898998ac559a5dd16890d951ceeb144739279c3d5acf8dc95b6",
+      "rows": 4,
+      "columns": [
+        "period",
+        "network",
+        "tiles_total",
+        "tiles_assigned_to_commune",
+        "tile_assignment_pct",
+        "tests_total",
+        "tests_assigned_to_commune",
+        "test_assignment_pct",
+        "spatial_method"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    },
+    "data/ookla/territorial/spatial_assignment_coverage_q2_q3.csv": {
+      "bytes": 548,
+      "sha256": "06c585c92ed06e8bcadf3488ceda129cbd6cef699d8539e327c0ec67894db7e2",
+      "rows": 4,
+      "columns": [
+        "period",
+        "network",
+        "tiles_total",
+        "tiles_assigned_to_commune",
+        "tile_assignment_pct",
+        "tests_total",
+        "tests_assigned_to_commune",
+        "test_assignment_pct",
+        "spatial_method"
+      ],
+      "cut_profile": {},
+      "manifest_hash_match": null,
+      "manifest_rows_match": null
+    }
+  },
+  "branches": {
+    "techscope": [
+      {
+        "ref": "origin",
+        "commit": "4d7fcbdb5d7797a487849ed0456ece007bff6c91",
+        "tracked_files": 2162,
+        "csv_files": 94,
+        "rnc_files": 91
+      },
+      {
+        "ref": "origin/audit/conectividad-2026-12",
+        "commit": "7d4d98d8b85a2a7533fec19ef4940d7120e678ca",
+        "tracked_files": 1968,
+        "csv_files": 41,
+        "rnc_files": 0
+      },
+      {
+        "ref": "origin/feature/census-visualizer-20261204",
+        "commit": "7d66a2cbffd9a1f9d43a7158637b3a7a45505bcc",
+        "tracked_files": 2018,
+        "csv_files": 51,
+        "rnc_files": 22
+      },
+      {
+        "ref": "origin/feature/rnc-diversidad-20261204",
+        "commit": "4636a667b0125b1f062157f56ccf6e06b25d757e",
+        "tracked_files": 1988,
+        "csv_files": 48,
+        "rnc_files": 11
+      },
+      {
+        "ref": "origin/feature/rnc-fixed-20261204",
+        "commit": "1b99bec8f5d01d801eb107fdf3ae833e4ac1107f",
+        "tracked_files": 2038,
+        "csv_files": 60,
+        "rnc_files": 35
+      },
+      {
+        "ref": "origin/feature/rnc-geometry-next-20261204",
+        "commit": "d2bb88ef831927093efbf5872daf4e58d3d5440e",
+        "tracked_files": 2124,
+        "csv_files": 91,
+        "rnc_files": 85
+      },
+      {
+        "ref": "origin/feature/rnc-length-history-20261204",
+        "commit": "f7313ffd79176ff15acd39800d4cee84a65df02e",
+        "tracked_files": 2052,
+        "csv_files": 63,
+        "rnc_files": 42
+      },
+      {
+        "ref": "origin/feature/rnc-original-20261204",
+        "commit": "2912f9a57ca1020371754abe86721c75d944b862",
+        "tracked_files": 2028,
+        "csv_files": 54,
+        "rnc_files": 28
+      },
+      {
+        "ref": "origin/feature/rnc-union-final-20261204",
+        "commit": "508051ed320408dbfa4e04a18827d199faf7da2c",
+        "tracked_files": 2130,
+        "csv_files": 94,
+        "rnc_files": 91
+      },
+      {
+        "ref": "origin/feature/rnc-union-historical-20261204",
+        "commit": "d0b53db0dd43cc6766b937d48cef4679cf354804",
+        "tracked_files": 2120,
+        "csv_files": 90,
+        "rnc_files": 83
+      },
+      {
+        "ref": "origin/feature/rnc-warehouse-public-20261204",
+        "commit": "759109f652d6d169bb14906e3f72befcad8de096",
+        "tracked_files": 2108,
+        "csv_files": 85,
+        "rnc_files": 77
+      },
+      {
+        "ref": "origin/main",
+        "commit": "4d7fcbdb5d7797a487849ed0456ece007bff6c91",
+        "tracked_files": 2162,
+        "csv_files": 94,
+        "rnc_files": 91
+      },
+      {
+        "ref": "origin/redesign/dark-signal-20261204",
+        "commit": "8f4a4d1bbf81e2a697dab31d3b916d945febe364",
+        "tracked_files": 2058,
+        "csv_files": 54,
+        "rnc_files": 28
+      },
+      {
+        "ref": "origin/release/dark-signal-20261204",
+        "commit": "4d7fcbdb5d7797a487849ed0456ece007bff6c91",
+        "tracked_files": 2162,
+        "csv_files": 94,
+        "rnc_files": 91
+      },
+      {
+        "ref": "origin/research/rnc-20261203",
+        "commit": "1126a0be19b8334987721cccf9f7be4bcf3e64de",
+        "tracked_files": 1973,
+        "csv_files": 42,
+        "rnc_files": 0
+      },
+      {
+        "ref": "origin/research/rnc-census-20261204",
+        "commit": "da64e92bea04806d4c1876dc0e5d56d2b996a573",
+        "tracked_files": 2002,
+        "csv_files": 50,
+        "rnc_files": 16
+      },
+      {
+        "ref": "origin/research/rnc-completeness-20261204",
+        "commit": "67bd402d4616e6e32bbcde871aae2adaacf1ea4a",
+        "tracked_files": 2354,
+        "csv_files": 188,
+        "rnc_files": 273
+      },
+      {
+        "ref": "origin/research/rnc-geospatial-20261204",
+        "commit": "9fc9540a2fb876854ddcffca8f61a224c24fc8d8",
+        "tracked_files": 1986,
+        "csv_files": 47,
+        "rnc_files": 9
+      },
+      {
+        "ref": "origin/research/rnc-history-cloud-20261204",
+        "commit": "69ea609d0fb5ba871d173b1f9dc1bf4398edae88",
+        "tracked_files": 2268,
+        "csv_files": 144,
+        "rnc_files": 194
+      },
+      {
+        "ref": "origin/research/rnc-history-cloud-50-20261204",
+        "commit": "99b5f1a082ab39ffb0981a4ef91c501197cb3548",
+        "tracked_files": 2274,
+        "csv_files": 149,
+        "rnc_files": 199
+      },
+      {
+        "ref": "origin/research/rnc-instruments-20261204",
+        "commit": "9b4cdb849ad3ae7d1709a84d5d272ee0d71e33fb",
+        "tracked_files": 1981,
+        "csv_files": 46,
+        "rnc_files": 8
+      },
+      {
+        "ref": "origin/research/rnc-warehouse-20261204",
+        "commit": "7b76c2358d5dda0530acbd774c5df8d2f484b933",
+        "tracked_files": 2105,
+        "csv_files": 85,
+        "rnc_files": 76
+      },
+      {
+        "ref": "origin/ux-demo-1129",
+        "commit": "1ec34fb3fc646f7507dd17a97fa91dc9e40f9b9c",
+        "tracked_files": 1425,
+        "csv_files": 33,
+        "rnc_files": 0
+      },
+      {
+        "ref": "origin/web-quality-engine",
+        "commit": "ca1ebba73b00d8f82a9046445598f337a181080d",
+        "tracked_files": 1461,
+        "csv_files": 35,
+        "rnc_files": 0
+      }
+    ],
+    "digital_inclusion": [
+      {
+        "ref": "origin",
+        "commit": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+        "tracked_files": 474,
+        "csv_files": 258,
+        "rnc_files": 0
+      },
+      {
+        "ref": "origin/main",
+        "commit": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+        "tracked_files": 474,
+        "csv_files": 258,
+        "rnc_files": 0
+      }
+    ]
+  }
+}

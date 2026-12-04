@@ -1,0 +1,165 @@
+"""Normalized atlas model. RNC facts are research-only until individual release approval."""
+from pathlib import Path
+from collections import defaultdict
+import csv, hashlib, io, json, math, subprocess
+ROOT=Path(__file__).resolve().parents[2]
+RNC="67bd402d4616e6e32bbcde871aae2adaacf1ea4a"
+CDI="d371c94288ad5e5f40424fefa5abf6685dac9196"
+PREFIX="data/rnc/research-warehouse/"
+def sha(b):return hashlib.sha256(b).hexdigest()
+def records(b):return list(csv.DictReader(io.StringIO(b.decode("utf-8-sig"))))
+def num(x):
+    try:v=float(x);return v if math.isfinite(v) else None
+    except (ValueError,TypeError):return None
+def cut(x):
+    v=str(x).strip().zfill(5)
+    if len(v)!=5 or not v.isdecimal():raise ValueError(x)
+    return v
+def gitblob(repo,ref,p):return subprocess.check_output(["git","-C",str(repo),"show",ref+":"+p])
+def model(source,private=False):
+    catalog={};sources={};facts=defaultdict(list);seen=set()
+    def sourcefile(path,rnc=False):
+        b=gitblob(ROOT,RNC,PREFIX+path) if rnc else gitblob(source,CDI,path)
+        key=("rnc/" if rnc else "cdi/")+path
+        sources[key]={"version":RNC if rnc else CDI,"sha256":sha(b),"bytes":len(b),"publication":"review_required" if rnc else "existing_public_source_review_terms","url":f"https://github.com/selguetagodoy/{'techscope-chile' if rnc else 'Chile-Digital-Inclusion'}/blob/{RNC if rnc else CDI}/{PREFIX if rnc else ''}{path}"}
+        return key,records(b)
+    def metric(id,family,label,unit,universe,method,agg,scope="territorial"):
+        catalog[id]={"family":family,"label":label,"unit":unit,"universe":universe,"method":method,"aggregation":agg,"scope":scope}
+    def emit(id,c,p,v,src,operator=None,technology=None,numerator=None,denominator=None,method=None,validation="source_checked",network=None):
+        if c not in territories:raise ValueError(("unknown CUT",c))
+        key=(id,c,p,operator,technology,network)
+        if key in seen:raise ValueError(("duplicate grain",key))
+        seen.add(key)
+        meta=catalog[id]
+        if meta["unit"]=="%" and v is not None and not 0<=v<=100.000001:raise ValueError((id,c,v))
+        facts[meta["family"]].append({"indicator":id,"cut":c,"period":p,"operator":operator,"technology":technology,"network":network,"value":v,"numerator":numerator,"denominator":denominator,"method":method or meta["method"],"source":src,"validation":validation,"publication":sources[src]["publication"]})
+    sid,master=sourcefile("data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv")
+    territories={cut(r["comuna"]):{"cut":cut(r["comuna"]),"name":r["comuna_nombre"],"region":str(r["region"]).zfill(2),"region_name":r["region_nombre"],"province":str(r["provincia"]).zfill(3),"province_name":r["provincia_nombre"],"geometry":cut(r["comuna"])!="12202","pndr":None,"population":None} for r in master}
+    assert len(territories)==346 and len({r["province"] for r in territories.values()})==56
+    for id,label,count in [("no_internet","Hogares sin internet","hogares_sin_internet"),("fixed_internet","Hogares con internet fijo","hogares_con_internet_fija"),("mobile_internet","Hogares con internet movil","hogares_con_internet_movil"),("computer","Hogares con computador","hogares_con_computador"),("mobile_dependence","Dependencia movil (definicion CDI)","hogares_trampa_movil"),("rural_households","Hogares rurales","hogares_rurales")]:
+        metric(id,"inclusion",label,"%","hogares segun indicador censal","Censo 2024 / maestro CDI","ratio")
+        for r in master:
+            # The upstream dictionary must establish denominators for each metric; only the explicitly verified one is aggregated.
+            den=num(r["hogares_validos_internet"]) if id=="no_internet" else None
+            emit(id,cut(r["comuna"]),"2024",num(r.get(count+"_pct")),sid,numerator=num(r.get(count+"_n")),denominator=den)
+    for field,label in [("pct_hacinamiento","Hacinamiento"),("pct_hacinamiento_critico","Hacinamiento critico"),("pct_no_propietario","No propietarios"),("pct_arrendatario","Arrendatarios"),("pct_tenencia_irregular","Tenencia irregular"),("pct_monoparental","Hogares monoparentales"),("pct_hogares_con_nna","Hogares con NNA"),("pct_hogares_con_mayores","Hogares con personas mayores"),("pct_hogares_con_discapacidad","Hogares con discapacidad"),("pct_jefatura_femenina","Jefatura femenina"),("pct_hogares_multigeneracionales","Hogares multigeneracionales")]:
+        metric(field,"inclusion",label,"%","hogares segun variable del maestro","Censo 2024 / maestro CDI","none")
+        for r in master:emit(field,cut(r["comuna"]),"2024",num(r.get(field)),sid)
+    for m in ("2026m03","2026m06","2026m09"):
+        if "fixed_residential" not in catalog:metric("fixed_residential","adoption","Conexiones fijas residenciales","conexiones","conexiones residenciales","SUBTEL","sum")
+        if "fixed_per_households" not in catalog:metric("fixed_per_households","adoption","Conexiones residenciales por 100 hogares","tasa","conexiones / hogares Censo 2024","SUBTEL / Censo","ratio")
+        for r in master:
+            c=cut(r["comuna"]);n=num(r.get("subtel_fixed_connections_residential_"+m));den=num(r.get("hogares_total"))
+            emit("fixed_residential",c,m,n,sid)
+            emit("fixed_per_households",c,m,num(r.get("subtel_fixed_residential_per_100_censo_households_"+m)),sid,numerator=n,denominator=den)
+    quality=[("download","Descarga","Mbps","download_mbps_test_weighted"),("upload","Subida","Mbps","upload_mbps_test_weighted"),("latency","Latencia","ms","latency_ms_test_weighted"),("loaded_down","Latencia bajo carga descarga","ms","loaded_latency_down_ms_test_weighted"),("loaded_up","Latencia bajo carga subida","ms","loaded_latency_up_ms_test_weighted"),("tests","Pruebas","pruebas","tests"),("devices","Suma de dispositivos por tesela","registros","devices_sum_across_tiles")]
+    for id,label,unit,field in quality:metric(id,"performance",label,unit,"pruebas Ookla territoriales","ponderacion por pruebas; dispositivos no unicos","sum" if id in ("tests","devices") else "weighted")
+    for q in (1,2,3):
+        s,rows=sourcefile(f"data/ookla/territorial/chile_2026q{q}_communes.csv")
+        for r in rows:
+            for id,label,unit,field in quality:
+                v=num(r[field]);w=num(r["tests"]) if id not in ("tests","devices") else None
+                emit(id,cut(r["commune_code"]),f"2026Q{q}",v,s,network=r["network"],numerator=v*w if v is not None and w is not None else None,denominator=w)
+    s,rows=sourcefile("data/ookla/territorial/chile_2025q4_vs_2026q1_communes.csv")
+    for r in rows:
+        for id,label,unit,field in quality:
+            v=num(r.get("control_"+field));w=num(r.get("control_tests")) if id not in ("tests","devices") else None
+            emit(id,cut(r["commune_code"]),"2025Q4",v,s,network=r["network"],numerator=v*w if v is not None and w is not None else None,denominator=w)
+    if private:
+        def rload(name):return sourcefile(name,True)
+        s,rows=rload("siet_2025_variables_comunales.csv")
+        for r in rows:
+            c=cut(r["COD_COM"]);k=next(k for k in r if "PNDR" in k)
+            territories[c]["pndr"]=r[k] or None
+        metric("area","coverage","Superficie cubierta","%","superficie comunal","geometria nominal RNC","weighted","operator_technology")
+        metric("pop","coverage","Poblacion potencialmente cubierta","%","personas tabuladas Censo 2024","estimacion por asignacion areal","ratio","operator_technology")
+        metric("housing","coverage","Viviendas particulares potencialmente cubiertas","%","viviendas particulares tabuladas Censo 2024","estimacion por asignacion areal","ratio","operator_technology")
+        s,rows=rload("cobertura_actual_4g_5g_matriz_completa.csv")
+        area={}
+        for r in rows:
+            c=cut(r["codigo_comuna"]);o=r["operador"].lower();t=r["tecnologia"].lower();p=r["periodo_nominal"];v=num(r["superficie_cubierta_pct"])
+            area[c,o,t]=v
+            emit("area",c,p,v,s,o,t,method=r["metodo"],validation=r["estado"])
+        area_source=s
+        metric("pop_count","coverage","Personas potencialmente cubiertas (estimacion)","personas","personas tabuladas Censo 2024","asignacion areal; no recuento observado","sum","operator_technology")
+        metric("housing_count","coverage","Viviendas particulares potencialmente cubiertas (estimacion)","viviendas","viviendas particulares tabuladas Censo 2024","asignacion areal; no recuento observado","sum","operator_technology")
+        metric("area_4g_5g_gap","coverage","Brecha territorial 4G menos 5G","pp","superficie de la misma comuna","diferencia contemporanea de porcentajes; no diferencia de conjuntos","none","operator_technology")
+        for c,o,t in area:
+            if t!="4g":continue
+            a,b=area.get((c,o,"4g")),area.get((c,o,"5g"))
+            emit("area_4g_5g_gap",c,"2025-06",a-b if a is not None and b is not None else None,area_source,o,validation="derived_private")
+        estimates={}; estimate_sources={}
+        for t in ("4g","5g"):
+            s,rows=rload(f"poblacion_{t}_operador_comunal.csv"); estimate_sources[t]=s
+            for r in rows:
+                c=cut(r["codigo_comuna"]);o=r["operador"].lower();p=r["periodo_nominal"];territories[c]["population"]=num(r["poblacion_oficial_ine"])
+                for id,field,denfield in [("pop","poblacion_estimacion_area_pct","poblacion_tabulada"),("housing","viviendas_particulares_estimacion_area_pct","viviendas_particulares_tabuladas")]:
+                    v,d=num(r[field]),num(r[denfield]);estimates[c,o,t,id]=v
+                    emit(id,c,p,v,s,o,t,numerator=v*d/100 if v is not None and d is not None else None,denominator=d,method=r.get("metodo_geometria") or "original; asignacion areal")
+                    emit(id+"_count",c,p,v*d/100 if v is not None and d is not None else None,s,o,t,validation="derived_private")
+        metric("pop_area_gap","coverage","Diferencia cobertura poblacional - territorial","pp","universos distintos descritos por separado","diferencia descriptiva de tasas de cobertura; no personas","none","operator_technology")
+        for (c,o,t),a in area.items():
+            v=estimates.get((c,o,t,"pop"))
+            emit("pop_area_gap",c,"2025-06",v-a if a is not None and v is not None else None,estimate_sources[t],o,t,validation="derived_private")
+        for id,label,unit in [("union_area","Union territorial","%"),("all_area","Interseccion de las cuatro redes","%"),("complementarity","Complementariedad colectiva","pp"),("redundancy","Redundancia media dentro de la union","razon"),("union_pop","Poblacion tabulada cubierta por alguna red","%"),("union_housing","Viviendas particulares cubiertas por alguna red","%"),("no_union_area","Superficie sin interseccion con las cuatro capas","%"),("complementarity_pop","Complementariedad poblacional","pp"),("complementarity_housing","Complementariedad residencial","pp"),("redundancy_pop","Redundancia poblacional media","razon"),("redundancy_housing","Redundancia residencial media","razon")]:
+            metric(id,"diversity",label,unit,"superficie o universo censal indicado","union/interseccion; derivado de matrices compatibles","none","technology")
+        for t,filename,uk,ik in [("4g","union_4g_poblacion_comunal.csv","union_territorial_pct","interseccion_territorial_pct"),("5g","union_5g_original_comunal.csv","union_4_operadores_pct","interseccion_4_operadores_pct")]:
+            s,rows=rload(filename)
+            for r in rows:
+                c=cut(r["codigo_comuna"]);p=r["periodo_nominal"];u=num(r[uk]);i=num(r[ik]);v=[area.get((c,o,t)) for o in ("claro","entel","movistar","wom")]
+                emit("union_area",c,p,u,s,technology=t);emit("all_area",c,p,i,s,technology=t)
+                emit("no_union_area",c,p,100-u if u is not None else None,s,technology=t,validation="derived_private")
+                comparable=u is not None and None not in v
+                emit("complementarity",c,p,u-max(v) if comparable else None,s,technology=t,validation="derived_private")
+                emit("redundancy",c,p,sum(v)/u if comparable and u>0 else None,s,technology=t,validation="derived_private")
+            s,rows=rload("union_4g_poblacion_comunal.csv" if t=="4g" else "union_5g_poblacion_avance_comunal.csv")
+            for r in rows:
+                c=cut(r["codigo_comuna"]);p=r["periodo_nominal"]
+                for id,field,dfield in [("union_pop","poblacion_estimacion_area_pct","poblacion_tabulada"),("union_housing","viviendas_particulares_estimacion_area_pct","viviendas_particulares_tabuladas")]:
+                    v,d=num(r[field]),num(r[dfield]);emit(id,c,p,v,s,technology=t,numerator=v*d/100 if v is not None and d is not None else None,denominator=d)
+                    kind="pop" if id=="union_pop" else "housing"
+                    xs=[estimates.get((c,o,t,kind)) for o in ("claro","entel","movistar","wom")]
+                    comparable=v is not None and None not in xs
+                    emit("complementarity_"+kind,c,p,v-max(xs) if comparable else None,s,technology=t,validation="derived_private")
+                    emit("redundancy_"+kind,c,p,sum(xs)/v if comparable and v>0 else None,s,technology=t,validation="derived_private")
+        metric("stations","infrastructure","Registros de inventario (no sitios unicos)","registros","inventario STI o CRM separado","recuento de registros","sum","operator_technology")
+        s,rows=rload("estaciones_long_2024_2025.csv")
+        for r in rows:emit("stations",cut(r["codigo_comuna"]),r["periodo"],num(r["registros"]),s,operator=r["empresa_original"],technology=r["tecnologia"],network=r["inventario"])
+    for key,item in sources.items():
+        if key.startswith("rnc/"):
+            item["original_portal"]="https://rnc.subtel.gob.cl/"
+            item["reuse_basis"]=None
+        elif "/ookla/" in key:
+            item["original_portal"]="https://github.com/teamookla/ookla-open-data"
+        else:
+            item["original_portal"]="https://www.subtel.gob.cl/estudios-y-estadisticas/internet/" if "fixed_" in key else "https://censo2024.ine.gob.cl/resultados/"
+    return {"territories":list(territories.values()),"indicators":catalog,"sources":sources,"facts":dict(facts),"mode":"private_research" if private else "existing_public_sources_only"}
+def export(source,dest,private=False):
+    if private and (dest.resolve().is_relative_to(ROOT.resolve()) or dest.resolve().is_relative_to(source.resolve())):
+        raise ValueError("Research preview must be outside repository trees")
+    obj=model(source,private)
+    dest.mkdir(parents=True,exist_ok=True)
+    for family,rows in obj["facts"].items():
+        if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
+        (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
+    index={k:v for k,v in obj.items() if k!="facts"}
+    index["families"]={k:{"rows":len(v),"sha256":sha((dest/(k+".json")).read_bytes())} for k,v in obj["facts"].items()}
+    (dest/"index.json").write_text(json.dumps(index,ensure_ascii=False,separators=(",",":")),encoding="utf8")
+    return index
+
+def integrate(dest,source,private=False):
+    import shutil
+    # Never carry forward a stale public research warehouse into a fresh build.
+    old=dest/"data/rnc"
+    if old.exists():shutil.rmtree(old)
+    target=dest/"data/territorial-atlas"
+    if target.exists():shutil.rmtree(target)
+    idx=export(source,target,private)
+    base=Path(__file__).parent
+    for suffix in ("js","css"):
+        shutil.copyfile(base/("territorial_atlas."+suffix),dest/"assets"/("territorial-atlas."+suffix))
+    html=(base/"territorial_atlas.html").read_text(encoding="utf8")
+    html+='<link rel="stylesheet" href="assets/territorial-atlas.css"><script defer src="assets/territorial-atlas.js"></script>'
+    files=[{"path":p.relative_to(dest).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p.read_bytes())} for p in sorted(target.glob("*.json"))]
+    # Private preview is never suitable for Pages artifact or public indexing.
+    return html,files

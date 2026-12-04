@@ -1,0 +1,195 @@
+{
+  "default": "deny",
+  "scope": "new RNC publication",
+  "basis": "RE 2012/2024 as amended by RE 2171/2026; publication rights and inference review independent of SHA-256",
+  "rules": {
+    "public_approved_requires": [
+      "original_source",
+      "reuse_basis",
+      "field_allowlist",
+      "grain",
+      "methodology",
+      "privacy_review",
+      "commercial_review",
+      "approved_by",
+      "approved_date",
+      "sha256"
+    ],
+    "raw_subcommunal": "exclude",
+    "coordinates_and_sensitive_linework": "exclude",
+    "capacity_ports_leased_providers": "exclude",
+    "bulk_zip": "exclude",
+    "small_cells": "pending_threshold_validation; no public release before threshold and complementary suppression review",
+    "difference_attacks": "pending cross-table disclosure review"
+  },
+  "datasets": [
+    {
+      "file": "cobertura_actual_4g_5g_matriz_completa.csv",
+      "sha256": "7d7ec22b706f095f62e6bd118b4b396f37abe0e86bce92cd7429427b0dce1a45",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "cobertura_actual_4g_5g_agregados_regionales.csv",
+      "sha256": "df62c9991ff644effe6a28abb1a2d4f4ab0f0ae907ef412e1c452ff177671e55",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "cobertura_actual_comparacion_4g_5g_comunal.csv",
+      "sha256": "3665bbcde90aa382836d6913cbb3d7b6e0a8b4b8db33490e771d5a26f2c4659e",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "poblacion_4g_operador_comunal.csv",
+      "sha256": "0a1f7d91a3008052622871d6253595716d773464b3ffbb154351373a806cf325",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "poblacion_5g_operador_comunal.csv",
+      "sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "poblacion_4g_agregados_avance.csv",
+      "sha256": "72bb888be745b7686f91943203d9a492bbdc3e45084fe5dedd16ba731ad1cc25",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "poblacion_5g_operador_agregados.csv",
+      "sha256": "9966f84bd8bcf9fca2cfb68e3bb05c72f9a5806bea1761d40205c05062e56e89",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "union_4g_poblacion_comunal.csv",
+      "sha256": "f9ba3f5902a420a03a8b614be257ba2ccce68fe06b6e089c89b9b0d3bfca16f5",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "union_5g_original_comunal.csv",
+      "sha256": "4584cb4d5af241a711cab5dd6ac012c47b3d4ae6bc66cc970e1eb99cb01de35c",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "union_5g_poblacion_avance_comunal.csv",
+      "sha256": "ae77caaaf274c2599b61fb5ef69fc18e2227f22df02419c1aeb7a615e3d102db",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "estaciones_long_2024_2025.csv",
+      "sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "estaciones_tasa_registros_comunal.csv",
+      "sha256": "d562c778ca839e8c98d02a0df868b1ea15022c08b6aef9dbc3790efb972daa32",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "estaciones_region_empresa_tecnologia_2024_2025.csv",
+      "sha256": "167b78c27a427c9f2aeff779835eca274e27d91d1869ab84640847add8115484",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "upstream_commune_fixed_access_linework.csv",
+      "sha256": "90412b53b227949efce2732c1605c69bd21c2669f6b4de385924032b2d0b1f85",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "upstream_commune_operator_linework.csv",
+      "sha256": "3f79be170c27738c82fb11ceb230ae95f54455127b0f736d409e1d0bd519dc49",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "redes_fijas_clasificacion_multidimensional.csv",
+      "sha256": "af2d9627c3be49c562eb06d6959c01fc60d05ee9952799daa5be25b45dd036c0",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "cobertura_historica_original_por_capa.csv",
+      "sha256": "f39e69d810ae73aca489a0a62f65ed54c0d032a9282872b51eb254440e707560",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "siet_2025_variables_comunales.csv",
+      "sha256": "63b176248f96a0cc0c038dcd885d4bd11a9a87c227f40da569a17b98040fa31d",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "registro_estado_capas_historicas.csv",
+      "sha256": "a97e9d7d9f4448a178f6afc6e1f97dc9c13ad5c07bbcbe6e5cba6539f34a6df0",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "auditoria_completitud_rnc.csv",
+      "sha256": "d098e2bb83140783b3734f9d17516b1645b941c5c3347b91a38429dc167f57b4",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "87086dd1db5eba61d9630d6f431ff276f3049730482de80ddb0222367351fd3f",
+      "condition": "review_required",
+      "allowed_public_fields": [],
+      "allowed_local_use": "aggregate research only",
+      "release_evidence": null
+    }
+  ]
+}

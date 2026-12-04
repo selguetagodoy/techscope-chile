@@ -307,21 +307,19 @@ def build(site, source):
     if count != 1:
         raise RuntimeError("Missing dashboard insight section")
     intelligence, intelligence_meta = territorial_intelligence(source, dest)
-    from .rnc_instruments import integrate
-    instruments, instrument_files = integrate(dest)
-    from .rnc_atlas import integrate as integrate_atlas
-    atlas_html, atlas_files = integrate_atlas(dest)
-    instruments += atlas_html
-    instrument_files.extend(atlas_files)
-    from .rnc_warehouse import integrate as integrate_warehouse
-    warehouse_html, warehouse_files = integrate_warehouse(dest)
-    instruments += warehouse_html
-    instrument_files.extend(warehouse_files)
+    import os
+    from .territorial_atlas import integrate as integrate_atlas
+    private = os.environ.get("TECHSCOPE_ATLAS_PRIVATE_PREVIEW") == "1"
+    if private and os.environ.get("CI"):
+        raise RuntimeError("Private RNC research cannot be built in CI")
+    instruments, instrument_files = integrate_atlas(dest, source, private)
+    if private:
+        html = html.replace("</head>", '<meta name="robots" content="noindex,nofollow"></head>', 1)
     html = html.replace("</main>", intelligence+instruments+open_data_html()+"</main>", 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
     html = premium_editorial(html, period, values, latest_quality)
-    html = html.replace('<a href="#datos-abiertos">07 · Datos abiertos</a></nav>', '<a href="#instrumentos-rnc">07 · Instrumentos</a><a href="#atlas-integrado">08 · Atlas integrado</a><a href="#datos-abiertos">09 · Datos abiertos</a></nav>', 1)
+    html = html.replace('<a href="#datos-abiertos">07 · Datos abiertos</a></nav>', '<a href="#atlas-integrado">07 · Atlas territorial</a><a href="#datos-abiertos">08 · Datos abiertos</a></nav>', 1)
     # Native mobile section index; desktop retains the original horizontal navigation.
     nav_match = re.search(r'<nav class="dashboard-nav"[^>]*>([\s\S]*?)</nav>', html)
     if not nav_match:
@@ -346,7 +344,7 @@ def build(site, source):
         version = hashlib.sha256((dest/name).read_bytes()).hexdigest()[:12]
         html = re.sub(re.escape(name)+r'(?:\?v=[^"\s]+)?', name+"?v="+version, html)
     graph = {"@context":"https://schema.org","@graph":[{"@type":"Dataset","@id":BASE+ROUTE+"#communal-dataset","name":"Conectividad e inclusión digital comunal de Chile","description":"Maestro estadístico de 346 comunas que distingue conexiones, infraestructura registrada, condiciones de hogares y desempeño observado.","url":BASE+ROUTE,"creator":{"@id":"https://selguetagodoy.github.io/#person"},"spatialCoverage":{"@type":"Place","name":"Chile"},"distribution":{"@type":"DataDownload","contentUrl":BASE+ROUTE+FILES[4],"encodingFormat":"text/csv"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TechScope Chile","item":BASE},{"@type":"ListItem","position":2,"name":"Conectividad","item":BASE+ROUTE}]}]}
-    graph["@graph"][0]["distribution"] = [{"@type":"DataDownload","contentUrl":BASE+ROUTE+f["path"],"encodingFormat":"text/csv" if f["path"].endswith(".csv") else "application/geo+json" if f["path"].endswith(".geojson") else "application/json" if f["path"].endswith(".json") else "text/plain"} for f in manifest["files"] if f["path"].endswith((".csv",".geojson",".json",".md"))]
+    graph["@graph"][0]["distribution"] = [{"@type":"DataDownload","contentUrl":BASE+ROUTE+f["path"],"encodingFormat":"text/csv" if f["path"].endswith(".csv") else "application/geo+json" if f["path"].endswith(".geojson") else "application/json" if f["path"].endswith(".json") else "text/plain"} for f in manifest["files"] if f["path"].endswith((".csv",".geojson",".json",".md")) and not (private and f["path"].startswith("data/territorial-atlas/"))]
     html = html.replace("</head>", '<script id="connectivity-discovery" type="application/ld+json">'+json.dumps(graph,ensure_ascii=True)+"</script></head>",1)
     mobile_script = """(()=>{const index=document.querySelector('.mobile-section-index');if(index)index.addEventListener('click',e=>{if(e.target.closest('a'))index.open=false});const tables=document.querySelectorAll('.finance-scroll table');function labelRows(table){const heads=[...table.querySelectorAll('thead th')].map(h=>h.textContent.trim());for(const row of table.querySelectorAll('tbody tr')){[...row.cells].forEach((cell,i)=>{if(cell.dataset.column!==heads[i])cell.dataset.column=heads[i]||'';})}}for(const table of tables){labelRows(table);new MutationObserver(()=>labelRows(table)).observe(table,{childList:true,subtree:true});}})();"""
     html = html.replace("</body>",'<script>'+mobile_script+'</script></body>',1)
@@ -402,7 +400,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         resource=dest/item["path"]
         if not resource.is_file() or resource.stat().st_size!=item["bytes"] or hashlib.sha256(resource.read_bytes()).hexdigest()!=item["sha256"]:
             raise RuntimeError("Connectivity publication integrity failure: "+item["path"])
-    for marker in ('id="hallazgos-editoriales"', 'id="gap-editorial-title"', 'id="inteligencia-territorial"', 'id="instrumentos-rnc"', 'id="atlas-integrado"', 'id="datos-abiertos"'):
+    for marker in ('id="hallazgos-editoriales"', 'id="gap-editorial-title"', 'id="inteligencia-territorial"', 'id="atlas-integrado"', 'id="datos-abiertos"'):
         if final_html.count(marker)!=1:
             raise RuntimeError("Missing or duplicated editorial section: "+marker)
     for marker in ("lead-5g","lead-share","lead-speed","lead-latency"):

@@ -1,0 +1,131 @@
+{
+  "matrix": {
+    "rows": 2768,
+    "duplicate_keys": 0,
+    "nulls": {
+      "superficie_cubierta_pct": 8
+    },
+    "out_of_range": {
+      "superficie_cubierta_pct": 0
+    },
+    "operators": [
+      "Claro",
+      "Entel",
+      "Movistar",
+      "Wom"
+    ],
+    "periods": [
+      "2025-06"
+    ],
+    "null_only_antartica": true,
+    "method_counts": {
+      "sin_dato": 8,
+      "vector_original_sin_simplificacion_solicitada": 1725,
+      "vector_pbf_cuantizado": 1035
+    }
+  },
+  "population_4g": {
+    "rows": 1380,
+    "duplicate_keys": 0,
+    "nulls": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "out_of_range": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    }
+  },
+  "union_population_4g": {
+    "rows": 345,
+    "duplicate_keys": 0,
+    "nulls": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "out_of_range": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "checks": {
+      "comparable_groups": 345,
+      "denominator_mismatch": 0,
+      "union_below_max_population": 0,
+      "union_below_max_housing": 0,
+      "missing_groups": 0
+    }
+  },
+  "population_5g": {
+    "rows": 1380,
+    "duplicate_keys": 0,
+    "nulls": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "out_of_range": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    }
+  },
+  "union_population_5g": {
+    "rows": 345,
+    "duplicate_keys": 0,
+    "nulls": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "out_of_range": {
+      "poblacion_estimacion_area_pct": 0,
+      "viviendas_particulares_estimacion_area_pct": 0
+    },
+    "checks": {
+      "comparable_groups": 345,
+      "denominator_mismatch": 0,
+      "union_below_max_population": 0,
+      "union_below_max_housing": 0,
+      "missing_groups": 0
+    }
+  },
+  "union_area_5g": {
+    "rows": 346,
+    "duplicate_keys": 0,
+    "nulls": {
+      "union_4_operadores_pct": 1,
+      "interseccion_4_operadores_pct": 1,
+      "sin_interseccion_con_capas_pct": 1
+    },
+    "out_of_range": {
+      "union_4_operadores_pct": 0,
+      "interseccion_4_operadores_pct": 0,
+      "sin_interseccion_con_capas_pct": 0
+    }
+  },
+  "union_area_4g_checks": {
+    "comparable_groups": 345,
+    "union_below_max": 0,
+    "intersection_above_min": 0,
+    "union_above_sum": 0,
+    "union_complement_error": 0
+  },
+  "union_area_5g_checks": {
+    "comparable_groups": 345,
+    "union_below_max": 0,
+    "intersection_above_min": 0,
+    "union_above_sum": 0,
+    "union_complement_error": 0
+  },
+  "station_grains": {
+    "CRM|2025-07": 58131,
+    "STI|2024-04/05": 50906
+  },
+  "station_duplicates": 0,
+  "territory": {
+    "communes": 346,
+    "provinces": 56,
+    "regions": 16,
+    "geometry": 345,
+    "geometry_missing": [
+      "12202"
+    ]
+  }
+}
