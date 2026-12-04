@@ -1,0 +1,96 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/3",
+  "source_count": 12,
+  "ids_sha256": "ae406a70ca8d4d8f9d6e469e4076c28561e00e87721904f099167a1378763663",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "pages": [
+    {
+      "start": 0,
+      "count": 1,
+      "sha256_cached_response": "2a8938281b59f9b65fb8ef9b218d1bcddeac073e580fa3c817659081662f0423",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 1,
+      "count": 1,
+      "sha256_cached_response": "0f2e6f1ebff0e7cdf3fc23d4a6609253baabe9914188cdb145587d7fc1068607",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 2,
+      "count": 1,
+      "sha256_cached_response": "f55d899c186f9a0b673362adcd43e753a64418c7e0ac4b53a7a1431ec9de0ebf",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 3,
+      "count": 1,
+      "sha256_cached_response": "b2f3f2c6638871b2341ee92b47c8e56349c6967d6d9c1153052a06951a535384",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 4,
+      "count": 1,
+      "sha256_cached_response": "7174b4da8361a8c7d29608eda7b7b3410c6eca2aaf7aea7dc0020cada41f5dea",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 5,
+      "count": 1,
+      "sha256_cached_response": "aea75697f88bee14ba1c71646c960e8c2337879830b200992797f47b7c1dee66",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 6,
+      "count": 1,
+      "sha256_cached_response": "d9495bfb6cf587eacd562d66cc898a22113879c53a30229eeea286b24c9a135b",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 7,
+      "count": 1,
+      "sha256_cached_response": "0983bd01d8ce02df8c06e8a4fa6434e1a36dcde866cc589534a2eb8363109797",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 8,
+      "count": 1,
+      "sha256_cached_response": "b776415eaac9b21dd7abfe6c9e86ec2462621073585633ce48360ff767821b00",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 9,
+      "count": 1,
+      "sha256_cached_response": "5e7e6e405a8e93d56cdeac82e69fcc432943694df49dc0b22ff28b5ded9042bc",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 10,
+      "count": 1,
+      "sha256_cached_response": "0d8adfab61131ee7d00ee8fa2e5ab941534aa0724180faeea96c2cc3f29cb277",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 11,
+      "count": 1,
+      "sha256_cached_response": "f066229a3a4ee732f05c3ce6c698d9b5f85d46c0968d339d62d021ef7598da92",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    }
+  ],
+  "rows": 346,
+  "csv_sha256": "02024c5c24d96f3acab7489b8b9353549c9639c5d63ee0c60790f031ff15c6e7",
+  "limitations": "Full original source query without requested simplification; the individual historical layer may overlap other bands or periods. Not commercial or population coverage."
+}

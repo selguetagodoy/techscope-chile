@@ -1,0 +1,5 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/28",
+  "status": 500,
+  "error": "500 Server Error: Internal Server Error for url: https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/28/query?where=1%3D1&outFields=objectid&returnGeometry=true&outSR=4326&orderByFields=objectid+ASC&resultOffset="
+}

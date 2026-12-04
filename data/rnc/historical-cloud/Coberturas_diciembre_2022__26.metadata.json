@@ -1,0 +1,61 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/26",
+  "source_count": 7,
+  "ids_sha256": "cc9cd81c3110bc37d6c9bfd30bce0267b6cbfc3ffef7fb9abdc8615e42d10575",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "pages": [
+    {
+      "start": 0,
+      "count": 1,
+      "sha256_cached_response": "519a1d4feb9eccdbabfcc7349323806dad8f61b2c5fa95c6861cc0cb118c1353",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 1,
+      "count": 1,
+      "sha256_cached_response": "8263cf52c777dc2c98d8ab462bcbc1e9a12e1c83c25fcf69005edabfb52830d3",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 2,
+      "count": 1,
+      "sha256_cached_response": "8eafd8108e2e636fd97a3368aa29224fe0d026e61adcdf21d0f85a73a9a70c0e",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 3,
+      "count": 1,
+      "sha256_cached_response": "9ac94789879f1279502ca1df89d36c88e5a434cb1a2a442128143085796aff53",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 4,
+      "count": 1,
+      "sha256_cached_response": "7865e3e65df1ecbb36ac36997c804da06a33a5854216a9321d9b8038abea9f70",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 5,
+      "count": 1,
+      "sha256_cached_response": "4ce40eb0dac70feb0e6e2774c0228158a1ba59ffe57e770486d83623c354ea53",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 6,
+      "count": 1,
+      "sha256_cached_response": "ecc166698dc37952ea8575598c1d520bf74ebca9508c662d4b5aa56c4fee3857",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    }
+  ],
+  "rows": 346,
+  "csv_sha256": "edfda4d643aa1b96f4b4f4bced67ffd26629cad601ce2c5228e14f683169c5b1",
+  "limitations": "Full original source query without requested simplification; the individual historical layer may overlap other bands or periods. Not commercial or population coverage."
+}
