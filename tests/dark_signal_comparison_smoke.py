@@ -21,7 +21,7 @@ with sync_playwright() as p:
   expect(page.locator('#ds-series-comparison-panel tbody tr')).to_have_count(12)
   page.wait_for_function("window.Chart && Chart.getChart(document.getElementById('statistics-chart'))?.data.datasets.length===2")
   assert page.evaluate("Chart.getChart(document.getElementById('statistics-chart')).data.datasets[1].data.length") == 12
-  assert not page.locator('#series-svg').is_enabled()
+  assert page.locator('#series-svg').is_enabled()
   with page.expect_download() as d: page.locator('#ds-compare-csv').click()
   with open(d.value.path(),encoding='utf-8-sig',newline='') as f:rows=list(csv.DictReader(f))
   assert len(rows)==12 and rows[-1]['primary_value']=='11323267' and rows[-1]['secondary_value']

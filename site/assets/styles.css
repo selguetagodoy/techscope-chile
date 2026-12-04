@@ -1448,3 +1448,27 @@ html:not([data-theme="light"]) .source-status{color:#B8C7D4!important}
 html:not([data-theme="light"]) .purchase-kpis>div{background:#122231!important;border-color:#243746!important}
 html:not([data-theme="light"]) .purchase-kpis span{color:#B8C7D4!important}
 html:not([data-theme="light"]) .purchase-kpis strong{color:#F1F5F9!important}
+
+/* Final analytical components, visible values and keyboard-friendly overflow. */
+.ds-histogram{display:grid;gap:7px;margin:12px 0}
+.ds-histogram>div{display:grid;grid-template-columns:minmax(92px,1fr) minmax(60px,1.3fr) 32px;align-items:center;gap:8px;font-size:12px}
+.ds-histogram .ds-reg-rail{grid-column:auto;height:12px}
+.ds-histogram strong{text-align:right;font-family:var(--font-mono)}
+.ds-heatmap{min-width:960px;font-variant-numeric:tabular-nums}
+.ds-heatmap th,.ds-heatmap td{text-align:right;padding:8px;font-size:12px}
+.ds-heatmap th:first-child{position:sticky;left:0;z-index:1;background:var(--surface)}
+#ds-advanced>button{margin:10px 0}
+#ds-advanced h3{font-size:16px;margin:18px 0 8px}
+html:not([data-theme="light"]) .ds-heatmap td{color:#F1F5F9}
+html:not([data-theme="light"]) .ds-heatmap th:first-child{background:#0D1A27}
+html:not([data-theme="light"]) #digital-map{background:#09131E}
+html:not([data-theme="light"]) #digital-map .leaflet-tile-pane{filter:brightness(.65) saturate(.55)}
+/* Defer offscreen rendering, not content availability or source retrieval. */
+@supports(content-visibility:auto){
+  .ds-pulse + #editorial-home{content-visibility:auto;contain-intrinsic-size:auto 1000px}
+  #editorial-home .home-intel-section{content-visibility:auto;contain-intrinsic-size:auto 520px}
+  #atlas .atlas-side,#atlas .table-scroll{content-visibility:auto;contain-intrinsic-size:auto 500px}
+}
+.ds-heatmap{min-width:1320px!important;table-layout:auto!important}
+.ds-heatmap :is(th,td){white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important;min-width:96px}
+.ds-heatmap th:first-child{min-width:64px}

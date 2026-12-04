@@ -1,0 +1,468 @@
+{
+  "status": "release candidate; performance acceptance pending",
+  "advanced": [
+    {
+      "width": 390,
+      "xlsx_valid_zip_and_xml": true,
+      "numeric_cell": 11323267,
+      "heatmap_years": 2,
+      "histogram_total": 12,
+      "comparison_svg_png": [
+        "line",
+        "bar"
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "xlsx_valid_zip_and_xml": true,
+      "numeric_cell": 11323267,
+      "heatmap_years": 2,
+      "histogram_total": 12,
+      "comparison_svg_png": [
+        "line",
+        "bar"
+      ],
+      "errors": []
+    }
+  ],
+  "responsive": [
+    {
+      "route": "/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 1920,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": [],
+      "geojson_features": 345
+    },
+    {
+      "route": "radar/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 1440,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 1280,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 1024,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 768,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 430,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": [],
+      "geojson_features": 345
+    },
+    {
+      "route": "radar/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 390,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "datos/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "radar/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "biblioteca/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "ia-datos/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    },
+    {
+      "route": "conectividad/",
+      "width": 360,
+      "http": 200,
+      "overflow": 0,
+      "page_errors": []
+    }
+  ],
+  "lighthouse_final": [
+    {
+      "route": "/",
+      "scores": {
+        "performance": 81,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2564.4203520366923,
+        "cumulative-layout-shift": 0.0002976116588564101,
+        "total-blocking-time": 479.7898239816541
+      }
+    },
+    {
+      "route": "datos/",
+      "scores": {
+        "performance": 80,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 1804.0323,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 739.0000000000009
+      }
+    },
+    {
+      "route": "conectividad/",
+      "scores": {
+        "performance": 69,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2050.5260000000003,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 1982.984
+      }
+    }
+  ],
+  "lighthouse_previous": [
+    {
+      "route": "/",
+      "scores": {
+        "performance": 88,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2554.9907123897583,
+        "cumulative-layout-shift": 0.0002976116588564101,
+        "total-blocking-time": 268.5
+      }
+    },
+    {
+      "route": "datos/",
+      "scores": {
+        "performance": 80,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2861.2828,
+        "cumulative-layout-shift": 0.09092486171625278,
+        "total-blocking-time": 353
+      }
+    },
+    {
+      "route": "conectividad/",
+      "scores": {
+        "performance": 79,
+        "accessibility": 97,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "largest-contentful-paint": 2032.9510376025992,
+        "cumulative-layout-shift": 0,
+        "total-blocking-time": 751.9999999999995
+      }
+    }
+  ],
+  "unit_tests_passed": 103,
+  "links": {
+    "html": 1456,
+    "references": 65976,
+    "broken": 0
+  },
+  "connectivity_resources": 47,
+  "statistics_bytes": {
+    "original": 467290,
+    "gzip": 41699
+  }
+}

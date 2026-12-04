@@ -42,9 +42,16 @@
   const appRoot=appScript?.src?new URL('../',appScript.src):new URL('./',document.baseURI);
   // Share in-flight and completed requests within this page only. A reload always checks the published snapshot.
   const snapshotRequests=new Map();
+  const packedPaths=new Set(['records','search-index','statistics','sector-intelligence','oiv-register','digital-inclusion'].map(n=>'data/'+n+'.json'));
+  async function readSnapshot(path,key){
+    if(packedPaths.has(path)&&typeof DecompressionStream==='function'){
+      try{const packed=new URL(key);packed.pathname+='.gz';const r=await fetch(packed,{cache:'no-store'});if(r.ok&&r.body)return await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json();}catch{/* fall back to canonical bytes */}
+    }
+    const r=await fetch(key,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();
+  }
   window.TechScopeReadJSON=path=>{
     const key=new URL(path,appRoot).href;
-    if(!snapshotRequests.has(key))snapshotRequests.set(key,fetch(key,{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json()}).catch(err=>{snapshotRequests.delete(key);throw err}));
+    if(!snapshotRequests.has(key))snapshotRequests.set(key,readSnapshot(path,key).catch(err=>{snapshotRequests.delete(key);throw err}));
     return snapshotRequests.get(key);
   };
   async function getJSON(path,fallback){try{return await window.TechScopeReadJSON(path)}catch{return fallback}}
@@ -475,7 +482,8 @@
     const changed=()=>{shown=12;const u=new URL(location.href);for(const [k,v] of [['report-q',query.value],['report-kind',select.value],['report-month',month.value]]){if(v)u.searchParams.set(k,v);else u.searchParams.delete(k)}history.replaceState(history.state,'',u);draw()};query.oninput=select.onchange=month.onchange=changed;archive.querySelector('#ds-report-reset').onclick=()=>{query.value=select.value=month.value='';changed()};more.onclick=()=>{shown+=12;draw()};draw();
     target.onclick=async ev=>{const button=ev.target.closest('.copy-report');if(!button)return;try{const response=await fetch(button.dataset.url);if(!response.ok)throw new Error();await navigator.clipboard.writeText(await response.text());button.textContent='Copiado'}catch{button.textContent='Abre el archivo de texto'}};
   }
-  function validObservations(indicator) { return (indicator?.observations || []).filter(x=>x.value!=null&&Number.isFinite(Number(x.value))).slice().sort((a,b)=>String(a.period).localeCompare(String(b.period),'en',{numeric:true})); }
+  const observationCache=new WeakMap(),periodCollator=new Intl.Collator('en',{numeric:true}),monthFormatter=new Intl.DateTimeFormat('es-CL',{month:'short',year:'numeric',timeZone:'UTC'});
+  function validObservations(indicator) {if(!indicator)return [];if(!observationCache.has(indicator))observationCache.set(indicator,(indicator.observations||[]).filter(x=>x.value!=null&&Number.isFinite(Number(x.value))).sort((a,b)=>periodCollator.compare(String(a.period),String(b.period))));return observationCache.get(indicator);}
   function latestIndicator(indicator) { return validObservations(indicator).at(-1); }
   function yearChange(indicator) {
     const points=validObservations(indicator),last=points.at(-1);
@@ -548,7 +556,7 @@
     const link=new URL(location.href);link.searchParams.set('indicator',item.id);link.searchParams.set('from',from.value);link.searchParams.set('to',to.value);link.searchParams.set('view',seriesMode);if(seriesCompareId)link.searchParams.set('compare',seriesCompareId);else link.searchParams.delete('compare');history.replaceState(history.state,'',link);
     return all.filter(x=>x.period>=from.value&&x.period<=to.value);
   }
-  function seriesSVG(item,points){
+  function seriesSVG(item,points,secondary=null,paired=null,mode='line'){
     const ns='http://www.w3.org/2000/svg';
     const node=(tag,attrs={},text)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(text!==undefined)el.textContent=text;return el;};
     const svg=node('svg',{xmlns:ns,viewBox:'0 0 900 470',width:900,height:470,role:'img','aria-label':item.title,style:'width:100%;height:auto;display:block;'});
@@ -556,17 +564,21 @@
     const txt=(x,y,t,size=13,anchor='start',color='#334155')=>node('text',{x,y,'font-size':size,'text-anchor':anchor,fill:color,'font-family':'Arial,sans-serif'},t);
     const wrap=(value,max=92)=>{const words=String(value||'').split(/\s+/),lines=[];let line='';for(const word of words){if(line&&(line+' '+word).length>max){lines.push(line);line=word;}else line+=(line?' ':'')+word;}if(line)lines.push(line);return lines;};
     svg.append(txt(24,25,'TechScope Chile · Estadísticas oficiales',13,'start','#0F766E'));
-    wrap(item.title,90).slice(0,2).forEach((line,j)=>svg.append(txt(24,48+j*18,line,16,'start','#0B2545')));
+    wrap(item.title+(secondary?' / '+secondary.title:''),90).slice(0,2).forEach((line,j)=>svg.append(txt(24,48+j*18,line,16,'start','#0B2545')));
     if(!points.length){svg.append(txt(450,230,'Sin observaciones disponibles',18,'middle'));return svg;}
-    const L=92,R=25,T=94,B=105,W=900,H=470;
-    let min=Math.min(...points.map(x=>Number(x.value))),max=Math.max(...points.map(x=>Number(x.value)));
+    const L=92,R=25,T=110,B=105,W=900,H=470;
+    const values=points.map(x=>Number(x.value)).concat((paired||[]).map(x=>x.secondary).filter(v=>v!==null));let min=Math.min(...values),max=Math.max(...values);if(mode==='bar'){min=Math.min(0,min);max=Math.max(0,max);}
     if(min===max){const pad=Math.max(1,Math.abs(min)*0.05);min-=pad;max+=pad;}
     const pos=(i,v)=>[L+(W-L-R)*(points.length===1?.5:i/(points.length-1)),H-B-(H-B-T)*(v-min)/(max-min)];
     for(let j=0;j<=4;j++){const value=min+(max-min)*j/4,y=pos(0,value)[1];svg.append(node('line',{x1:L,x2:W-R,y1:y,y2:y,stroke:'#CBD5E1','stroke-dasharray':'3 4'}),txt(L-8,y+4,fmtValue(value,item.unit,2),11,'end'));}
     svg.append(txt(L,T-12,item.unit||'Unidad no declarada',11));
-    svg.append(node('polyline',{points:points.map((p,i)=>pos(i,Number(p.value)).join(',')).join(' '),fill:'none',stroke:'#0B4C81','stroke-width':2.5,'stroke-linejoin':'round'}));
-    if(points.length<=12)points.forEach((p,i)=>{const [cx,cy]=pos(i,Number(p.value));svg.append(node('circle',{cx,cy,r:3.5,fill:'#0B4C81'}));});
-    for(const i of [...new Set([0,Math.floor((points.length-1)/2),points.length-1])])svg.append(txt(pos(i,min)[0],H-B+20,points[i].period,11,i===0?'start':i===points.length-1?'end':'middle'));
+    const series=[{values:points.map(p=>Number(p.value)),color:'#0B4C81'}];if(secondary)series.push({values:paired.map(x=>x.secondary),color:'#7653A5'});
+    for(const [j,d] of series.entries()){
+      if(mode==='bar'){const step=(W-L-R)/Math.max(1,points.length),w=Math.min(34,step*.72/series.length),zero=pos(0,0)[1];d.values.forEach((v,i)=>{if(v===null)return;const x=L+step*(i+.5)+(j-(series.length-1)/2)*w,y=pos(i,v)[1];svg.append(node('rect',{x:x-w*.44,y:Math.min(y,zero),width:w*.88,height:Math.max(1,Math.abs(y-zero)),fill:d.color}));});}
+      else{let segment=[];const flush=()=>{if(segment.length>1)svg.append(node('polyline',{points:segment.join(' '),fill:'none',stroke:d.color,'stroke-width':2.5,'stroke-dasharray':j?'6 3':'none','stroke-linejoin':'round'}));segment=[]};d.values.forEach((v,i)=>{if(v===null){flush();return;}const [cx,cy]=pos(i,v);segment.push([cx,cy].join(','));if(points.length<=24||j)svg.append(node('circle',{cx,cy,r:2.7,fill:d.color}));});flush();}
+    }
+    if(secondary){svg.append(txt(L,85,'Azul: serie principal · Violeta: serie secundaria',11));}
+    for(const i of [...new Set([0,Math.floor((points.length-1)/2),points.length-1])])svg.append(txt((mode==='bar'?L+(W-L-R)*(i+.5)/points.length:pos(i,min)[0]),H-B+20,points[i].period,11,i===0?'start':i===points.length-1?'end':'middle'));
     svg.append(txt(24,411,points.length+' observaciones · '+points[0].period+' a '+points.at(-1).period+' · '+(item.frequency||''),12));
     wrap('Fuente: '+(item.source||'Fuente no declarada'),114).slice(0,2).forEach((line,j)=>svg.append(txt(24,430+j*14,line,11)));
     svg.append(txt(24,462,'Sin imputación de valores faltantes · selguetagodoy.github.io/techscope-chile/',10));
@@ -574,7 +586,7 @@
   }
   function saveSeriesImage(png){
     if(!seriesExportSVG||!seriesSelection.length)return;
-    const id=$('indicator-select').value;
+    const id=$('indicator-select').value+(seriesCompareId?'--'+seriesCompareId:'')+(seriesMode==='bar'?'-barras':'');
     const blob=new Blob([new XMLSerializer().serializeToString(seriesExportSVG)],{type:'image/svg+xml;charset=utf-8'});
     const save=(data,name)=>{const url=URL.createObjectURL(data),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);};
     if(!png){save(blob,id+'.svg');return;}
@@ -595,20 +607,51 @@
     $('ds-compare-csv').onclick=()=>{const csv=[['period','primary_indicator','primary_value','secondary_indicator','secondary_value','unit','source'],...rows.map(x=>[x.period,item.id,x.primary,secondary.id,x.secondary??'',item.unit,item.source])].map(r=>r.map(csvCell).join(',')).join('\r\n');const a=document.createElement('a');const href=URL.createObjectURL(new Blob(['\ufeff',csv],{type:'text/csv;charset=utf-8'}));a.href=href;a.download='techscope-comparacion-series.csv';a.click();setTimeout(()=>URL.revokeObjectURL(href),2000)};
     return rows;
   }
+  function saveWorkbook(sheets,name){
+    const enc=new TextEncoder(),xml=v=>String(v??'').replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g,'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]));
+    const files={},ns='http://schemas.openxmlformats.org/spreadsheetml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships',pkg='http://schemas.openxmlformats.org/package/2006/relationships',decl='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+    files['[Content_Types].xml']=decl+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>'+sheets.map((_,i)=>'<Override PartName="/xl/worksheets/sheet'+(i+1)+'.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>').join('')+'</Types>';
+    files['_rels/.rels']=decl+'<Relationships xmlns="'+pkg+'"><Relationship Id="rId1" Type="'+rel+'/officeDocument" Target="xl/workbook.xml"/></Relationships>';
+    files['xl/workbook.xml']=decl+'<workbook xmlns="'+ns+'" xmlns:r="'+rel+'"><sheets>'+sheets.map(([label],i)=>'<sheet name="'+xml(label)+'" sheetId="'+(i+1)+'" r:id="rId'+(i+1)+'"/>').join('')+'</sheets></workbook>';
+    files['xl/_rels/workbook.xml.rels']=decl+'<Relationships xmlns="'+pkg+'">'+sheets.map((_,i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/worksheet" Target="worksheets/sheet'+(i+1)+'.xml"/>').join('')+'</Relationships>';
+    const col=i=>{let a='';for(i++;i;i=Math.floor((i-1)/26))a=String.fromCharCode(65+(i-1)%26)+a;return a;};
+    sheets.forEach(([,rows],i)=>{files['xl/worksheets/sheet'+(i+1)+'.xml']=decl+'<worksheet xmlns="'+ns+'"><sheetData>'+rows.map((row,j)=>'<row r="'+(j+1)+'">'+row.map((v,k)=>v==null?'':typeof v==='number'&&Number.isFinite(v)?'<c r="'+col(k)+(j+1)+'"><v>'+v+'</v></c>':'<c r="'+col(k)+(j+1)+'" t="inlineStr"><is><t xml:space="preserve">'+xml(v)+'</t></is></c>').join('')+'</row>').join('')+'</sheetData></worksheet>';});
+    const crc=b=>{let c=0xffffffff;for(const v of b){c^=v;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}return(c^0xffffffff)>>>0};
+    const parts=[],central=[];let offset=0,centralSize=0;const header=(n,fields)=>{const a=new Uint8Array(n),d=new DataView(a.buffer);for(const [i,v,bytes] of fields)bytes===2?d.setUint16(i,v,true):d.setUint32(i,v,true);return a};
+    for(const [path,value] of Object.entries(files)){const n=enc.encode(path),b=enc.encode(value),c=crc(b),size=b.length;const local=header(30,[[0,0x04034b50,4],[4,20,2],[12,33,2],[14,c,4],[18,size,4],[22,size,4],[26,n.length,2]]);parts.push(local,n,b);const record=header(46,[[0,0x02014b50,4],[4,20,2],[6,20,2],[14,33,2],[16,c,4],[20,size,4],[24,size,4],[28,n.length,2],[42,offset,4]]);central.push(record,n);centralSize+=46+n.length;offset+=30+n.length+size;}
+    const count=Object.keys(files).length,end=header(22,[[0,0x06054b50,4],[8,count,2],[10,count,2],[12,centralSize,4],[16,offset,4]]);
+    const url=URL.createObjectURL(new Blob([...parts,...central,end],{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'})),a=document.createElement('a');a.href=url;a.download=name+'.xlsx';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000);
+  }
+  function updateAdvanced(item,points,secondary,paired,table){
+    let panel=$('ds-advanced');if(!panel){panel=document.createElement('details');panel.id='ds-advanced';panel.className='ds-series-method';table.after(panel);}
+    const summary=document.createElement('summary');summary.textContent='Análisis avanzado · distribución, calendario térmico y Excel';panel.replaceChildren(summary);
+    const button=document.createElement('button');button.type='button';button.className='quiet-button';button.id='ds-series-xlsx';button.textContent='Descargar Excel (.xlsx)';button.disabled=!points.length;
+    button.onclick=()=>{const rows=secondary?[['Periodo',item.title,secondary.title,'Unidad'],...paired.map(x=>[x.period,x.primary,x.secondary,item.unit])]:[['Periodo','Valor','Unidad'],...points.map(x=>[x.period,Number(x.value),item.unit])];const meta=[['Campo','Serie principal','Serie secundaria'],...['id','title','unit','frequency','territorial_level','source','source_url','period_start','period_end'].map(k=>[k,item[k],secondary?.[k]]),['Seleccion desde',points[0]?.period],['Seleccion hasta',points.at(-1)?.period],['Nota','Sin imputación; observaciones alineadas por período exacto.']];saveWorkbook([['Observaciones',rows],['Metadatos',meta]],item.id+(secondary?'--'+secondary.id:''));};panel.append(button);
+    const content=document.createElement('div');content.id='ds-advanced-content';panel.append(content);
+    const render=()=>{if(!panel.open||content.childElementCount||!points.length)return;const h=document.createElement('h3');h.textContent='Distribución de valores de la serie principal';content.append(h);const vals=points.map(x=>Number(x.value)),min=Math.min(...vals),max=Math.max(...vals),bins=min===max?1:Math.min(10,Math.max(3,Math.ceil(Math.sqrt(vals.length)))),step=bins===1?1:(max-min)/bins,counts=Array(bins).fill(0);for(const v of vals)counts[Math.min(bins-1,Math.floor((v-min)/step))]++;
+      const hist=document.createElement('div');hist.className='ds-histogram';hist.setAttribute('aria-label','Distribución de observaciones por intervalo');const largest=Math.max(...counts);counts.forEach((n,i)=>{const lo=min+i*step,hi=bins===1?max:min+(i+1)*step;const row=document.createElement('div');const label=document.createElement('span');label.textContent=fmtValue(lo,item.unit,2)+(bins===1?'':' – '+fmtValue(hi,item.unit,2));const rail=document.createElement('span');rail.className='ds-reg-rail';const fill=document.createElement('i');fill.style.width=(100*n/largest)+'%';rail.append(fill);const count=document.createElement('strong');count.textContent=n;row.append(label,rail,count);hist.append(row)});content.append(hist);
+      const note=document.createElement('p');note.className='data-note';note.textContent='Frecuencia de observaciones en intervalos de igual amplitud; no representa distribución de personas ni hogares.';content.append(note);
+      if(item.frequency!=='mensual')return;
+      const valid=points.filter(x=>/^\d{4}-\d{2}$/.test(x.period));if(!valid.length)return;const by=new Map(valid.map(x=>[x.period,Number(x.value)])),years=[...new Set(valid.map(x=>x.period.slice(0,4)))].sort().reverse();
+      const title=document.createElement('h3');title.textContent='Calendario térmico mensual';content.append(title);const wrap=document.createElement('div');wrap.className='table-scroll';wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Mapa de calor mensual');
+      const t=document.createElement('table');t.className='data-table ds-heatmap';const hd=t.createTHead().insertRow();for(const m of ['Año','Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic']){const th=document.createElement('th');th.scope='col';th.textContent=m;hd.append(th)}const body=t.createTBody();
+      for(const y of years){const tr=body.insertRow();const th=document.createElement('th');th.scope='row';th.textContent=y;tr.append(th);for(let i=1;i<=12;i++){const period=y+'-'+String(i).padStart(2,'0'),v=by.get(period),td=tr.insertCell();td.textContent=v===undefined?'—':fmtValue(v,item.unit,1);if(v!==undefined){const ratio=max===min?.5:(v-min)/(max-min);td.style.backgroundColor='rgba(0,184,212,'+(.10+.35*ratio)+')';td.title=period+' · '+v+' '+item.unit;}}}wrap.append(t);content.append(wrap);const legend=document.createElement('p');legend.className='data-note';legend.textContent='Intensidad relativa al mínimo y máximo del período seleccionado. — = sin observación dentro de la selección.';content.append(legend);
+    };panel.ontoggle=render;render();
+  }
   function drawChart(id) {
     const item=(statistics.indicators||[]).find(x=>x.id===id);if(!item)return;
     const all=validObservations(item),points=seriesControls(item,all),staticChart=$('statistics-chart-static'),canvas=$('statistics-chart'),frame=canvas.closest('.chart-frame');
-    seriesSelection=points;seriesExportSVG=seriesSVG(item,points);
+    seriesSelection=points;
     const periodLabel=value=>{
       const month=String(value||'').match(/^(\d{4})-(\d{2})$/);
-      if(month)return new Intl.DateTimeFormat('es-CL',{month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(month[1]+'-'+month[2]+'-15T12:00:00Z')).replace(/\./g,'');
+      if(month)return monthFormatter.format(new Date(month[1]+'-'+month[2]+'-15T12:00:00Z')).replace(/\./g,'');
       const quarter=String(value||'').match(/^(\d{4})-T([1-4])$/i);
       return quarter?'T'+quarter[2]+' '+quarter[1]:String(value||'');
     };
     const begin=item.period_start||all[0]?.period||'',end=item.period_end||all.at(-1)?.period||'';
     $('indicator-note').innerHTML=esc(item.source||'Fuente no declarada')+' · '+esc(item.frequency||'frecuencia no declarada')+' · '+esc(periodLabel(begin))+' a '+esc(periodLabel(end))+' · <a href="'+esc(item.source_url||'#')+'" target="_blank" rel="noopener noreferrer">Fuente original ↗</a>'+(item.snapshot?' · instantánea '+esc(item.as_of||''):'');
     $('download-series').disabled=!points.length;
-    const unit=item.unit||'Unidad no informada',last=points.at(-1),first=points[0],change=yearChange(item);
+    const unit=item.unit||'Unidad no informada',last=points.at(-1),first=points[0],change=yearChange({...item,observations:points});
     const display=value=>fmtValue(value,unit,2);
     let facts=$('series-facts'),table=$('series-observations');
     if(!facts){facts=document.createElement('div');facts.id='series-facts';facts.className='series-facts';facts.setAttribute('aria-live','polite');$('series-summary').after(facts);table=document.createElement('details');table.id='series-observations';table.className='series-observations';frame.after(table);}
@@ -625,19 +668,21 @@
     if(seriesMode==='table'){table.open=true;}
     const secondary=(statistics.indicators||[]).find(x=>x.id===seriesCompareId);
     const comparisonRows=renderComparisonSeries(item,points,secondary,periodLabel,display,table);
+    seriesExportSVG=seriesSVG(item,points,secondary,comparisonRows,seriesMode);
+    updateAdvanced(item,points,secondary,comparisonRows,table);
+
     canvas.setAttribute('aria-label',item.title+(secondary?' y '+secondary.title:'')+' · '+unit);
     const short=points.length<8;
     $('series-summary').textContent=!points.length?'Sin observaciones disponibles.':short?'Serie corta: se muestra el cambio entre períodos; no se interpreta como tendencia.':item.snapshot?'Instantánea de referencia. No implica una serie continua.':'La variación anual compara períodos equivalentes; los intervalos sin datos no se imputan.';
-    if(secondary)$('series-summary').textContent+=' La comparación dispone de CSV propio; las imágenes corresponden solo a la vista individual.';
-    for(const control of ['series-svg','series-png'])if($(control))$(control).disabled=!!secondary||seriesMode!=='line'||short||!points.length;
-    if(seriesMode==='table'||short||!points.length){frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
+    if(secondary)$('series-summary').textContent+=' La comparación conserva las observaciones faltantes sin imputar.';
+    for(const control of ['series-svg','series-png'])if($(control))$(control).disabled=seriesMode==='table'||short||!points.length;
+    if(seriesMode==='table'||short||!points.length){if(chart){chart.destroy();chart=null;}frame.hidden=true;canvas.hidden=true;if(staticChart)staticChart.hidden=true;return;}
     frame.hidden=false;
     if(!window.Chart){
-      if(secondary||seriesMode==='bar'){frame.hidden=true;table.open=true;$('series-summary').textContent+=' Visualización interactiva pendiente de carga; consulta los valores tabulados.';return;}
       canvas.hidden=true;
       if(staticChart){
         staticChart.hidden=false;
-        staticChart.src=points.length===all.length?new URL('data/series/'+encodeURIComponent(item.id)+'.svg',appRoot).href:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(seriesExportSVG));
+        staticChart.src=!secondary&&seriesMode==='line'&&points.length===all.length?new URL('data/series/'+encodeURIComponent(item.id)+'.svg',appRoot).href:'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(seriesExportSVG));
         staticChart.alt='Gráfico estático de '+item.title+'; unidad '+unit+'; '+points.length+' observaciones; fuente '+(item.source||'no informada');
         staticChart.onerror=()=>{staticChart.hidden=true;frame.hidden=true;$('series-summary').textContent+=' No se pudo cargar el SVG estático; consulta los valores tabulados.';};
       }
@@ -711,6 +756,8 @@
     const useCommune=level==='commune'&&hasCommunes;
     const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
     updateLegend(statsRows);
+    let exportGeo=$('ds-atlas-geojson');if(!exportGeo){exportGeo=document.createElement('button');exportGeo.id='ds-atlas-geojson';exportGeo.type='button';exportGeo.className='quiet-button';exportGeo.textContent='GeoJSON del mapa';$('map-note').after(exportGeo);}
+    exportGeo.onclick=()=>{const by=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));const data={type:'FeatureCollection',metadata:{indicator:service,unit:mapUnit(),level:useCommune?'commune':'region',region:regionCode||null,source:extMetric?.source||'Censo 2024',period:extMetric?.period||statistics.territories?.reference_period||'2024',geometry:window.territoryGeo?.metadata||{},note:'Los valores regionales se repiten en los polígonos comunales; no sumar. Los registros de infraestructura no equivalen a cobertura.'},features:features.map(f=>{const x=by.get(String(useCommune?f.properties?.cut_com:f.properties?.cut_reg).padStart(useCommune?5:2,'0'));return {...f,properties:{...f.properties,indicator:service,value:x?.pct??null,unit:mapUnit(),territorial_level:useCommune?'commune':'region'}}})};const u=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/geo+json'})),a=document.createElement('a');a.href=u;a.download='techscope-'+service+'.geojson';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
     const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
     mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía referencial; atribución disponible en Fuentes y metodología',style:feature=>{
       const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
