@@ -1,0 +1,26 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/1",
+  "source_count": 16,
+  "ids_sha256": "c8aa3562cf53e860d2bff96611bbd511190e1ba0d75e502cbab10a106f04248e",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "pages": [
+    {
+      "start": 0,
+      "count": 8,
+      "sha256_cached_response": "953ae2d9939fb8d0f81c252a773f00e8ebbccca008fbf38f59d9d6a3eb611589",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 8,
+      "count": 8,
+      "sha256_cached_response": "558ef6d1d087491d51a4ea8ca3ed3914549a7de7f7d17bbc030a1410ee9a677c",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    }
+  ],
+  "rows": 346,
+  "csv_sha256": "4221be64b6fb09d8bfbc4970f38155e0c88dc87870e9703e25528ba5bcab4921",
+  "limitations": "Full original source query without requested simplification; the individual historical layer may overlap other bands or periods. Not commercial or population coverage."
+}

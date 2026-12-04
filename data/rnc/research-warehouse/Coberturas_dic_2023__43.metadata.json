@@ -1,0 +1,50 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/43",
+  "source_count": 33,
+  "ids_sha256": "ea75b33f4cbf6b1c2186a072f3def14a1510f55d8766648936b2c8271ec7a93b",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "pages": [
+    {
+      "start": 0,
+      "count": 8,
+      "sha256_cached_response": "25a9e976ade5f0142f71bb16c083d4c438b25ab3e520c32978a9b687575edce1",
+      "response_kind": "composite_verified_pages",
+      "subresponses_sha256": [
+        "9c93b5a6342e57170649e47799a32fdfa792ee378f615eb185ee8aa3fdc47e77",
+        "de572bd4f758b50620e97ab7c572ea6681e7db2fca63231dcc16a684f251d99f"
+      ]
+    },
+    {
+      "start": 8,
+      "count": 8,
+      "sha256_cached_response": "67e6587042b493973f897cb6d68f0c9423fc5fb474f3db7a4671bcf1fad87ef2",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 16,
+      "count": 8,
+      "sha256_cached_response": "890dd287e8ee58e3273e36c76ea2851c526328f437511ec644982a9422913d93",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 24,
+      "count": 8,
+      "sha256_cached_response": "f01984f503bc856e95e8514e9de348ec071597ce182ba99b93b9fe4438e3e436",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    },
+    {
+      "start": 32,
+      "count": 1,
+      "sha256_cached_response": "7ecb2d4334850b90825e03f3a1f18834c1a5d026dc16d403bc6566ac650de2c7",
+      "response_kind": "raw_http",
+      "subresponses_sha256": null
+    }
+  ],
+  "rows": 346,
+  "csv_sha256": "72b31c2208044a84aa6bc78f2caa6810e9960c1844b0344fd1de6626d71cc27e",
+  "limitations": "Full original source query without requested simplification; the individual historical layer may overlap other bands or periods. Not commercial or population coverage."
+}

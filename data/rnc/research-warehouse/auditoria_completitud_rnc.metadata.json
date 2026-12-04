@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "38",
+      "completado_validado": "67",
       "unidad": "capas",
-      "porcentaje": "30.4",
+      "porcentaje": "53.6",
       "criterio": "Matriz comunal completa."
     },
     {
@@ -130,7 +130,7 @@
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "61a18445fc3cccea2e20fc5d4c20e8f3e039a27adb1d08b81e38958e6121d22f",
+  "csv_sha256": "d098e2bb83140783b3734f9d17516b1645b941c5c3347b91a38429dc167f57b4",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }
