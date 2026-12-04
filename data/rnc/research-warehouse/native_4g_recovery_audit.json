@@ -1,0 +1,74 @@
+[
+  {
+    "operator": "Entel",
+    "url": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/0",
+    "native_crs": {
+      "wkid": 32719,
+      "latestWkid": 32719,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -5120900,
+      "falseY": 1900,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "supported_formats": "JSON, geoJSON, PBF",
+    "source_ids": 1,
+    "metadata_sha256": "51b85916c399dec58a1afd1b263d8127d5ff572c76d11b4259517a105e3edbac",
+    "http_status": 200,
+    "status": "pending",
+    "error": "AssertionError: "
+  },
+  {
+    "operator": "Movistar",
+    "url": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/0",
+    "native_crs": {
+      "wkid": 32719,
+      "latestWkid": 32719,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -5120900,
+      "falseY": 1900,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "supported_formats": "JSON, geoJSON, PBF",
+    "source_ids": 1,
+    "metadata_sha256": "9f131928d64be7147f6349d83ca9ec250fd2ff7191c2bb0f6068ded8e8c1534a",
+    "http_status": 200,
+    "status": "pending",
+    "error": "AssertionError: "
+  },
+  {
+    "operator": "Wom",
+    "url": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/0",
+    "native_crs": {
+      "wkid": 32719,
+      "latestWkid": 32719,
+      "xyTolerance": 0.001,
+      "zTolerance": 0.001,
+      "mTolerance": 0.001,
+      "falseX": -5120900,
+      "falseY": 1900,
+      "xyUnits": 10000,
+      "falseZ": -100000,
+      "zUnits": 10000,
+      "falseM": -100000,
+      "mUnits": 10000
+    },
+    "supported_formats": "JSON, geoJSON, PBF",
+    "source_ids": 1,
+    "metadata_sha256": "eb5e1c7b1627241bde2999f0ba29c3ca27185f9564ea8a0cf26151ca2daa5230",
+    "http_status": 200,
+    "status": "pending",
+    "error": "AssertionError: "
+  }
+]

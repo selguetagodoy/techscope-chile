@@ -1,0 +1,74 @@
+{
+  "decision": "98% by each critical measurable family, never pooled across unlike units. Source universes can expand; denominator versioned. Commercial availability remains unmeasurable until authorized official aggregate extract or documented scope. Estimates count separately, not as observed geometry. No migration decision based on count of files or rows.",
+  "official_population": 18480432,
+  "tabulated_population": 18226208,
+  "population_tabulation_ratio": 0.9862436116212002,
+  "population_processed": 8567811.0,
+  "rows": [
+    {
+      "familia": "Geometría original actual 4G/5G",
+      "universo_objetivo": 2760,
+      "completado_validado": 1725,
+      "unidad": "combinaciones operador-tecnologia-comuna",
+      "porcentaje": 62.5,
+      "criterio": "Cuatro operadores, dos tecnologías, 345 comunas con geometría; Antártica excluida explícitamente."
+    },
+    {
+      "familia": "Capas históricas catalogadas",
+      "universo_objetivo": 125,
+      "completado_validado": 6,
+      "unidad": "capas",
+      "porcentaje": 4.8,
+      "criterio": "Procesadas a matriz comunal completa, no solo metadatos."
+    },
+    {
+      "familia": "Unión territorial 5G",
+      "universo_objetivo": 345,
+      "completado_validado": 345,
+      "unidad": "comunas",
+      "porcentaje": 100.0,
+      "criterio": "Originales, sin simplificación solicitada."
+    },
+    {
+      "familia": "Población 5G conjunta",
+      "universo_objetivo": 345,
+      "completado_validado": 60,
+      "unidad": "comunas",
+      "porcentaje": 17.391304,
+      "criterio": "Estimación censal con denominadores validados; no extrapolada."
+    },
+    {
+      "familia": "Población tabulada analizada",
+      "universo_objetivo": 18226208,
+      "completado_validado": 8567811,
+      "unidad": "personas tabuladas",
+      "porcentaje": 47.008193,
+      "criterio": "No equivale al universo oficial ni al número de personas cubiertas."
+    },
+    {
+      "familia": "Denominadores comunales oficiales",
+      "universo_objetivo": 346,
+      "completado_validado": 346,
+      "unidad": "comunas",
+      "porcentaje": 100.0,
+      "criterio": "INE 2024."
+    },
+    {
+      "familia": "Inventarios STI/CRM conciliados",
+      "universo_objetivo": 109037,
+      "completado_validado": 109037,
+      "unidad": "registros fuente",
+      "porcentaje": 100.0,
+      "criterio": "Universos distintos; conteo de registros, no sitios únicos."
+    },
+    {
+      "familia": "Factibilidad comercial por dirección",
+      "universo_objetivo": 0,
+      "completado_validado": 0,
+      "unidad": "universo no acreditado",
+      "porcentaje": null,
+      "criterio": "No medible con catálogo público; no equivale a accesos o presencia de red."
+    }
+  ],
+  "csv_sha256": "d4c51093bc9c0997930eea2f4891ae996442e821f42c0ec8f08dbb6b4e681007"
+}

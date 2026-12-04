@@ -61,6 +61,17 @@
       "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
     },
     {
+      "file": "auditoria_completitud_rnc.csv",
+      "bytes": 1059,
+      "sha256": "d4c51093bc9c0997930eea2f4891ae996442e821f42c0ec8f08dbb6b4e681007",
+      "rows": 8
+    },
+    {
+      "file": "auditoria_completitud_rnc.metadata.json",
+      "bytes": 2816,
+      "sha256": "729ead321a825ceeb4f64a8f559d6f368c660cc933baf52acb80b88ce03881fc"
+    },
+    {
       "file": "catalogo_fuentes_upstream.csv",
       "bytes": 64515,
       "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
@@ -175,6 +186,12 @@
       "rows": 28
     },
     {
+      "file": "native_4g_recovery_audit.json",
+      "bytes": 2096,
+      "sha256": "c3a175c15d57f35e8bc72a619ab901401cfdae06a1d1a46a9caffea0d73933c7",
+      "sha256_before_line_ending_normalization": "90944a083585e32fbf43c74cf25c9ed3fceeedc455fc46784fbd1d486ce18de0"
+    },
+    {
       "file": "piloto_union_5g_poblacion.csv",
       "bytes": 3133,
       "sha256": "61c7d16c1df592b9568ce9e5dff8babbfd3145bd7ded561b70334938f61fc881",
@@ -246,6 +263,17 @@
       "file": "union_5g_original_comunal.metadata.json",
       "bytes": 1397,
       "sha256": "9d9913ac47342d0f1598f3b767d94598df9647c7402444f9c3924769e5a4132a"
+    },
+    {
+      "file": "union_5g_poblacion_avance_comunal.csv",
+      "bytes": 7044,
+      "sha256": "5c599f74faa3ec27d499815a7c5fcf7d21e11a83bf327bb1c5fcd80f8aef7627",
+      "rows": 60
+    },
+    {
+      "file": "union_5g_poblacion_avance_comunal.metadata.json",
+      "bytes": 686,
+      "sha256": "9e9ae3a1abf7974c3a8bfe59a0b9b886fb02551383d5516b1cae3463e4d5794d"
     },
     {
       "file": "upstream_commune_fixed_access_linework.csv",
