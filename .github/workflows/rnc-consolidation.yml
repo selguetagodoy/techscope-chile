@@ -1,0 +1,49 @@
+name: RNC · consolidate validated coverage
+on:
+  push:
+    branches: ['feature/rnc-diversidad-20261204']
+    paths: ['.github/workflows/rnc-consolidation.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  consolidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: feature/rnc-diversidad-20261204
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '47320057747'
+          pattern: coverage-*
+          path: artifacts
+      - name: Consolidate and validate
+        run: |
+          python scripts/consolidate_rnc_coverage.py artifacts data/rnc
+          node --check data/rnc/instruments.js
+          PYTHONPATH=src python - <<'PY'
+          import tempfile,pathlib,json,hashlib
+          from techscope.rnc_instruments import integrate
+          with tempfile.TemporaryDirectory() as d:
+              p=pathlib.Path(d); (p/'assets').mkdir()
+              html, manifest=integrate(p)
+              assert 'value="territorial"' in html and 'value="diversidad"' in html
+              rows=json.loads((p/'data/rnc/cobertura_territorial_2025_06.json').read_text())
+              assert len(rows)==2768
+              assert sum(r['cobertura_territorial_pct'] is None for r in rows)==8
+              assert all(hashlib.sha256((p/r['path']).read_bytes()).hexdigest()==r['sha256'] for r in manifest)
+              print('Integrated eight layers and verified all generated file hashes.')
+          PY
+      - name: Commit validated data to research feature branch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/rnc/cobertura_territorial_2025_06.csv data/rnc/cobertura_territorial_2025_06.metadata.json
+          git diff --cached --check
+          if ! git diff --cached --quiet; then
+            git commit -m 'Consolidate eight validated RNC territorial coverage layers'
+            git push origin HEAD:refs/heads/feature/rnc-diversidad-20261204
+          fi

@@ -1,0 +1,37 @@
+name: RNC instrument validation
+on:
+  push:
+    branches: ['feature/rnc-diversidad-20261204']
+    paths: ['src/techscope/rnc_instruments.py','data/rnc/**','.github/workflows/rnc-instrument-validation.yml']
+  pull_request:
+    paths: ['src/techscope/rnc_instruments.py','data/rnc/**']
+permissions:
+  contents: read
+jobs:
+  instrument:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate derived dataset and static integration
+        run: |
+          node --check data/rnc/instruments.js
+          PYTHONPATH=src python - <<'PY'
+          import tempfile, pathlib, json, hashlib
+          from techscope.rnc_instruments import integrate
+          with tempfile.TemporaryDirectory() as d:
+              p=pathlib.Path(d); (p/'assets').mkdir()
+              html, manifest=integrate(p)
+              assert 'value="diversidad"' in html
+              rows=json.loads((p/'data/rnc/diversidad_empresas_comunal.json').read_text())
+              assert len(rows)==346
+              assert sum(r['empresas_distintas_union_nominal'] is not None for r in rows)==345
+              assert sum(r['empresas_distintas_union_nominal']==1 for r in rows)==11
+              assert all(hashlib.sha256((p/r['path']).read_bytes()).hexdigest()==r['sha256'] for r in manifest)
+              print('Verified 346 rows, 345 observed, 11 single-name communes and all manifest hashes.')
+          PY
