@@ -1,0 +1,478 @@
+periodo,inventario,codigo_region,region,empresa_original,tecnologia,registros
+2024-04/05,STI,01,Tarapacá,Claro,2G,35
+2024-04/05,STI,01,Tarapacá,Claro,3G,54
+2024-04/05,STI,01,Tarapacá,Claro,4G,37
+2024-04/05,STI,01,Tarapacá,Entel,2G,69
+2024-04/05,STI,01,Tarapacá,Entel,3G,135
+2024-04/05,STI,01,Tarapacá,Entel,4G,95
+2024-04/05,STI,01,Tarapacá,Entel,5G,24
+2024-04/05,STI,01,Tarapacá,Movistar,2G,2
+2024-04/05,STI,01,Tarapacá,Movistar,3G,77
+2024-04/05,STI,01,Tarapacá,Movistar,4G,77
+2024-04/05,STI,01,Tarapacá,Movistar,5G,19
+2024-04/05,STI,01,Tarapacá,Vtr,3G,2
+2024-04/05,STI,01,Tarapacá,Wom,3G,51
+2024-04/05,STI,01,Tarapacá,Wom,4G,75
+2024-04/05,STI,01,Tarapacá,Wom,5G,16
+2024-04/05,STI,02,Antofagasta,Claro,2G,56
+2024-04/05,STI,02,Antofagasta,Claro,3G,71
+2024-04/05,STI,02,Antofagasta,Claro,4G,68
+2024-04/05,STI,02,Antofagasta,Entel,2G,163
+2024-04/05,STI,02,Antofagasta,Entel,3G,277
+2024-04/05,STI,02,Antofagasta,Entel,4G,162
+2024-04/05,STI,02,Antofagasta,Entel,5G,28
+2024-04/05,STI,02,Antofagasta,Movistar,2G,35
+2024-04/05,STI,02,Antofagasta,Movistar,3G,160
+2024-04/05,STI,02,Antofagasta,Movistar,4G,140
+2024-04/05,STI,02,Antofagasta,Movistar,5G,36
+2024-04/05,STI,02,Antofagasta,Vtr,3G,7
+2024-04/05,STI,02,Antofagasta,Wom,3G,103
+2024-04/05,STI,02,Antofagasta,Wom,4G,135
+2024-04/05,STI,02,Antofagasta,Wom,5G,12
+2024-04/05,STI,03,Atacama,Claro,2G,39
+2024-04/05,STI,03,Atacama,Claro,3G,55
+2024-04/05,STI,03,Atacama,Claro,4G,40
+2024-04/05,STI,03,Atacama,Entel,2G,80
+2024-04/05,STI,03,Atacama,Entel,3G,151
+2024-04/05,STI,03,Atacama,Entel,4G,84
+2024-04/05,STI,03,Atacama,Entel,5G,27
+2024-04/05,STI,03,Atacama,Movistar,2G,11
+2024-04/05,STI,03,Atacama,Movistar,3G,96
+2024-04/05,STI,03,Atacama,Movistar,4G,112
+2024-04/05,STI,03,Atacama,Movistar,5G,22
+2024-04/05,STI,03,Atacama,Vtr,3G,6
+2024-04/05,STI,03,Atacama,Wom,3G,64
+2024-04/05,STI,03,Atacama,Wom,4G,110
+2024-04/05,STI,03,Atacama,Wom,5G,28
+2024-04/05,STI,04,Coquimbo,Claro,2G,81
+2024-04/05,STI,04,Coquimbo,Claro,3G,147
+2024-04/05,STI,04,Coquimbo,Claro,4G,108
+2024-04/05,STI,04,Coquimbo,Entel,2G,208
+2024-04/05,STI,04,Coquimbo,Entel,3G,424
+2024-04/05,STI,04,Coquimbo,Entel,4G,274
+2024-04/05,STI,04,Coquimbo,Entel,5G,54
+2024-04/05,STI,04,Coquimbo,Movistar,2G,48
+2024-04/05,STI,04,Coquimbo,Movistar,3G,241
+2024-04/05,STI,04,Coquimbo,Movistar,4G,243
+2024-04/05,STI,04,Coquimbo,Movistar,5G,55
+2024-04/05,STI,04,Coquimbo,Vtr,3G,11
+2024-04/05,STI,04,Coquimbo,Wom,3G,180
+2024-04/05,STI,04,Coquimbo,Wom,4G,290
+2024-04/05,STI,04,Coquimbo,Wom,5G,73
+2024-04/05,STI,05,Valparaíso,Claro,2G,249
+2024-04/05,STI,05,Valparaíso,Claro,3G,327
+2024-04/05,STI,05,Valparaíso,Claro,4G,327
+2024-04/05,STI,05,Valparaíso,Entel,2G,448
+2024-04/05,STI,05,Valparaíso,Entel,3G,793
+2024-04/05,STI,05,Valparaíso,Entel,4G,634
+2024-04/05,STI,05,Valparaíso,Entel,5G,128
+2024-04/05,STI,05,Valparaíso,Movistar,2G,112
+2024-04/05,STI,05,Valparaíso,Movistar,3G,487
+2024-04/05,STI,05,Valparaíso,Movistar,4G,537
+2024-04/05,STI,05,Valparaíso,Movistar,5G,211
+2024-04/05,STI,05,Valparaíso,Vtr,3G,27
+2024-04/05,STI,05,Valparaíso,Wom,3G,412
+2024-04/05,STI,05,Valparaíso,Wom,4G,763
+2024-04/05,STI,05,Valparaíso,Wom,5G,165
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Claro,2G,116
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Claro,3G,148
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Claro,4G,138
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Entel,2G,277
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Entel,3G,451
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Entel,4G,339
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Entel,5G,102
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Movistar,2G,16
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Movistar,3G,216
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Movistar,4G,246
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Movistar,5G,117
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Vtr,3G,15
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Wom,3G,154
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Wom,4G,327
+2024-04/05,STI,06,Libertador General Bernardo O'Higgins,Wom,5G,134
+2024-04/05,STI,07,Maule,Claro,2G,121
+2024-04/05,STI,07,Maule,Claro,3G,201
+2024-04/05,STI,07,Maule,Claro,4G,178
+2024-04/05,STI,07,Maule,Entel,2G,346
+2024-04/05,STI,07,Maule,Entel,3G,634
+2024-04/05,STI,07,Maule,Entel,4G,394
+2024-04/05,STI,07,Maule,Entel,5G,87
+2024-04/05,STI,07,Maule,Movistar,2G,29
+2024-04/05,STI,07,Maule,Movistar,3G,199
+2024-04/05,STI,07,Maule,Movistar,4G,227
+2024-04/05,STI,07,Maule,Movistar,5G,101
+2024-04/05,STI,07,Maule,Vtr,3G,13
+2024-04/05,STI,07,Maule,Wom,3G,193
+2024-04/05,STI,07,Maule,Wom,4G,374
+2024-04/05,STI,07,Maule,Wom,5G,96
+2024-04/05,STI,08,Biobío,Claro,2G,166
+2024-04/05,STI,08,Biobío,Claro,3G,278
+2024-04/05,STI,08,Biobío,Claro,4G,231
+2024-04/05,STI,08,Biobío,Entel,2G,346
+2024-04/05,STI,08,Biobío,Entel,3G,702
+2024-04/05,STI,08,Biobío,Entel,4G,440
+2024-04/05,STI,08,Biobío,Entel,5G,114
+2024-04/05,STI,08,Biobío,Movistar,2G,72
+2024-04/05,STI,08,Biobío,Movistar,3G,286
+2024-04/05,STI,08,Biobío,Movistar,4G,354
+2024-04/05,STI,08,Biobío,Movistar,5G,134
+2024-04/05,STI,08,Biobío,Vtr,3G,27
+2024-04/05,STI,08,Biobío,Wom,3G,333
+2024-04/05,STI,08,Biobío,Wom,4G,556
+2024-04/05,STI,08,Biobío,Wom,5G,130
+2024-04/05,STI,09,La Araucanía,Claro,2G,125
+2024-04/05,STI,09,La Araucanía,Claro,3G,214
+2024-04/05,STI,09,La Araucanía,Claro,4G,186
+2024-04/05,STI,09,La Araucanía,Entel,2G,215
+2024-04/05,STI,09,La Araucanía,Entel,3G,501
+2024-04/05,STI,09,La Araucanía,Entel,4G,301
+2024-04/05,STI,09,La Araucanía,Entel,5G,107
+2024-04/05,STI,09,La Araucanía,Movistar,2G,14
+2024-04/05,STI,09,La Araucanía,Movistar,3G,246
+2024-04/05,STI,09,La Araucanía,Movistar,4G,254
+2024-04/05,STI,09,La Araucanía,Movistar,5G,109
+2024-04/05,STI,09,La Araucanía,Vtr,3G,15
+2024-04/05,STI,09,La Araucanía,Wom,3G,301
+2024-04/05,STI,09,La Araucanía,Wom,4G,455
+2024-04/05,STI,09,La Araucanía,Wom,5G,72
+2024-04/05,STI,10,Los Lagos,Claro,2G,133
+2024-04/05,STI,10,Los Lagos,Claro,3G,224
+2024-04/05,STI,10,Los Lagos,Claro,4G,198
+2024-04/05,STI,10,Los Lagos,Entel,2G,262
+2024-04/05,STI,10,Los Lagos,Entel,3G,557
+2024-04/05,STI,10,Los Lagos,Entel,4G,282
+2024-04/05,STI,10,Los Lagos,Entel,5G,89
+2024-04/05,STI,10,Los Lagos,Movistar,2G,50
+2024-04/05,STI,10,Los Lagos,Movistar,3G,275
+2024-04/05,STI,10,Los Lagos,Movistar,4G,258
+2024-04/05,STI,10,Los Lagos,Movistar,5G,107
+2024-04/05,STI,10,Los Lagos,Vtr,3G,15
+2024-04/05,STI,10,Los Lagos,Wom,3G,326
+2024-04/05,STI,10,Los Lagos,Wom,4G,515
+2024-04/05,STI,10,Los Lagos,Wom,5G,96
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Claro,2G,17
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Claro,3G,37
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Claro,4G,24
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Entel,2G,49
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Entel,3G,106
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Entel,4G,42
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Entel,5G,15
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Movistar,3G,48
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,35
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,21
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Vtr,3G,2
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Wom,3G,28
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Wom,4G,43
+2024-04/05,STI,11,Aysén del General Carlos Ibáñez del Campo,Wom,5G,11
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Claro,2G,29
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Claro,3G,34
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Claro,4G,31
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Entel,2G,70
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Entel,3G,111
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Entel,4G,50
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Entel,5G,16
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Movistar,3G,84
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Movistar,4G,72
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Movistar,5G,25
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Vtr,3G,3
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Wom,3G,34
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Wom,4G,45
+2024-04/05,STI,12,Magallanes y de la Antártica Chilena,Wom,5G,11
+2024-04/05,STI,13,Metropolitana de Santiago,Claro,2G,598
+2024-04/05,STI,13,Metropolitana de Santiago,Claro,3G,1198
+2024-04/05,STI,13,Metropolitana de Santiago,Claro,4G,1079
+2024-04/05,STI,13,Metropolitana de Santiago,Entel,2G,1171
+2024-04/05,STI,13,Metropolitana de Santiago,Entel,3G,2284
+2024-04/05,STI,13,Metropolitana de Santiago,Entel,4G,2014
+2024-04/05,STI,13,Metropolitana de Santiago,Entel,5G,570
+2024-04/05,STI,13,Metropolitana de Santiago,Movistar,2G,67
+2024-04/05,STI,13,Metropolitana de Santiago,Movistar,3G,1839
+2024-04/05,STI,13,Metropolitana de Santiago,Movistar,4G,2084
+2024-04/05,STI,13,Metropolitana de Santiago,Movistar,5G,531
+2024-04/05,STI,13,Metropolitana de Santiago,Vtr,3G,34
+2024-04/05,STI,13,Metropolitana de Santiago,Wom,3G,1856
+2024-04/05,STI,13,Metropolitana de Santiago,Wom,4G,2472
+2024-04/05,STI,13,Metropolitana de Santiago,Wom,5G,402
+2024-04/05,STI,14,Los Ríos,Claro,2G,57
+2024-04/05,STI,14,Los Ríos,Claro,3G,91
+2024-04/05,STI,14,Los Ríos,Claro,4G,77
+2024-04/05,STI,14,Los Ríos,Entel,2G,176
+2024-04/05,STI,14,Los Ríos,Entel,3G,333
+2024-04/05,STI,14,Los Ríos,Entel,4G,151
+2024-04/05,STI,14,Los Ríos,Entel,5G,39
+2024-04/05,STI,14,Los Ríos,Movistar,3G,114
+2024-04/05,STI,14,Los Ríos,Movistar,4G,105
+2024-04/05,STI,14,Los Ríos,Movistar,5G,51
+2024-04/05,STI,14,Los Ríos,Vtr,3G,5
+2024-04/05,STI,14,Los Ríos,Wom,3G,134
+2024-04/05,STI,14,Los Ríos,Wom,4G,198
+2024-04/05,STI,14,Los Ríos,Wom,5G,37
+2024-04/05,STI,15,Arica y Parinacota,Claro,2G,13
+2024-04/05,STI,15,Arica y Parinacota,Claro,3G,34
+2024-04/05,STI,15,Arica y Parinacota,Claro,4G,25
+2024-04/05,STI,15,Arica y Parinacota,Entel,2G,44
+2024-04/05,STI,15,Arica y Parinacota,Entel,3G,85
+2024-04/05,STI,15,Arica y Parinacota,Entel,4G,58
+2024-04/05,STI,15,Arica y Parinacota,Entel,5G,9
+2024-04/05,STI,15,Arica y Parinacota,Movistar,3G,67
+2024-04/05,STI,15,Arica y Parinacota,Movistar,4G,53
+2024-04/05,STI,15,Arica y Parinacota,Movistar,5G,9
+2024-04/05,STI,15,Arica y Parinacota,Vtr,3G,1
+2024-04/05,STI,15,Arica y Parinacota,Wom,3G,33
+2024-04/05,STI,15,Arica y Parinacota,Wom,4G,49
+2024-04/05,STI,15,Arica y Parinacota,Wom,5G,13
+2024-04/05,STI,16,Ñuble,Claro,2G,71
+2024-04/05,STI,16,Ñuble,Claro,3G,113
+2024-04/05,STI,16,Ñuble,Claro,4G,82
+2024-04/05,STI,16,Ñuble,Entel,2G,174
+2024-04/05,STI,16,Ñuble,Entel,3G,316
+2024-04/05,STI,16,Ñuble,Entel,4G,181
+2024-04/05,STI,16,Ñuble,Entel,5G,57
+2024-04/05,STI,16,Ñuble,Movistar,2G,31
+2024-04/05,STI,16,Ñuble,Movistar,3G,113
+2024-04/05,STI,16,Ñuble,Movistar,4G,137
+2024-04/05,STI,16,Ñuble,Movistar,5G,61
+2024-04/05,STI,16,Ñuble,Vtr,3G,7
+2024-04/05,STI,16,Ñuble,Wom,3G,105
+2024-04/05,STI,16,Ñuble,Wom,4G,202
+2024-04/05,STI,16,Ñuble,Wom,5G,40
+2025-07,CRM,01,Tarapacá,CLARO,2G,35
+2025-07,CRM,01,Tarapacá,CLARO,3G,53
+2025-07,CRM,01,Tarapacá,CLARO,4G,36
+2025-07,CRM,01,Tarapacá,ENTEL,2G,2
+2025-07,CRM,01,Tarapacá,ENTEL,3G,106
+2025-07,CRM,01,Tarapacá,ENTEL,4G,386
+2025-07,CRM,01,Tarapacá,ENTEL,5G,84
+2025-07,CRM,01,Tarapacá,MOVISTAR,3G,79
+2025-07,CRM,01,Tarapacá,MOVISTAR,4G,78
+2025-07,CRM,01,Tarapacá,MOVISTAR,5G,23
+2025-07,CRM,01,Tarapacá,VTR,3G,2
+2025-07,CRM,01,Tarapacá,WOM,3G,39
+2025-07,CRM,01,Tarapacá,WOM,4G,52
+2025-07,CRM,01,Tarapacá,WOM,5G,6
+2025-07,CRM,02,Antofagasta,CLARO,2G,53
+2025-07,CRM,02,Antofagasta,CLARO,3G,72
+2025-07,CRM,02,Antofagasta,CLARO,4G,67
+2025-07,CRM,02,Antofagasta,CLARO,5G,17
+2025-07,CRM,02,Antofagasta,ENTEL,2G,6
+2025-07,CRM,02,Antofagasta,ENTEL,3G,223
+2025-07,CRM,02,Antofagasta,ENTEL,4G,775
+2025-07,CRM,02,Antofagasta,ENTEL,5G,134
+2025-07,CRM,02,Antofagasta,MOVISTAR,2G,8
+2025-07,CRM,02,Antofagasta,MOVISTAR,3G,152
+2025-07,CRM,02,Antofagasta,MOVISTAR,4G,143
+2025-07,CRM,02,Antofagasta,MOVISTAR,5G,68
+2025-07,CRM,02,Antofagasta,VTR,3G,7
+2025-07,CRM,02,Antofagasta,WOM,3G,88
+2025-07,CRM,02,Antofagasta,WOM,4G,104
+2025-07,CRM,02,Antofagasta,WOM,5G,7
+2025-07,CRM,03,Atacama,CLARO,2G,39
+2025-07,CRM,03,Atacama,CLARO,3G,55
+2025-07,CRM,03,Atacama,CLARO,4G,40
+2025-07,CRM,03,Atacama,ENTEL,2G,2
+2025-07,CRM,03,Atacama,ENTEL,3G,133
+2025-07,CRM,03,Atacama,ENTEL,4G,364
+2025-07,CRM,03,Atacama,ENTEL,5G,92
+2025-07,CRM,03,Atacama,MOVISTAR,2G,8
+2025-07,CRM,03,Atacama,MOVISTAR,3G,96
+2025-07,CRM,03,Atacama,MOVISTAR,4G,110
+2025-07,CRM,03,Atacama,MOVISTAR,5G,23
+2025-07,CRM,03,Atacama,VTR,3G,6
+2025-07,CRM,03,Atacama,WOM,3G,47
+2025-07,CRM,03,Atacama,WOM,4G,65
+2025-07,CRM,03,Atacama,WOM,5G,11
+2025-07,CRM,04,Coquimbo,CLARO,2G,83
+2025-07,CRM,04,Coquimbo,CLARO,3G,148
+2025-07,CRM,04,Coquimbo,CLARO,4G,112
+2025-07,CRM,04,Coquimbo,ENTEL,2G,7
+2025-07,CRM,04,Coquimbo,ENTEL,3G,297
+2025-07,CRM,04,Coquimbo,ENTEL,4G,902
+2025-07,CRM,04,Coquimbo,ENTEL,5G,152
+2025-07,CRM,04,Coquimbo,MOVISTAR,2G,22
+2025-07,CRM,04,Coquimbo,MOVISTAR,3G,240
+2025-07,CRM,04,Coquimbo,MOVISTAR,4G,242
+2025-07,CRM,04,Coquimbo,MOVISTAR,5G,57
+2025-07,CRM,04,Coquimbo,VTR,3G,11
+2025-07,CRM,04,Coquimbo,WOM,3G,139
+2025-07,CRM,04,Coquimbo,WOM,4G,193
+2025-07,CRM,04,Coquimbo,WOM,5G,46
+2025-07,CRM,05,Valparaíso,CLARO,2G,245
+2025-07,CRM,05,Valparaíso,CLARO,3G,330
+2025-07,CRM,05,Valparaíso,CLARO,4G,337
+2025-07,CRM,05,Valparaíso,CLARO,5G,38
+2025-07,CRM,05,Valparaíso,ENTEL,2G,19
+2025-07,CRM,05,Valparaíso,ENTEL,3G,502
+2025-07,CRM,05,Valparaíso,ENTEL,4G,2130
+2025-07,CRM,05,Valparaíso,ENTEL,5G,338
+2025-07,CRM,05,Valparaíso,MOVISTAR,3G,502
+2025-07,CRM,05,Valparaíso,MOVISTAR,4G,545
+2025-07,CRM,05,Valparaíso,MOVISTAR,5G,238
+2025-07,CRM,05,Valparaíso,VTR,3G,27
+2025-07,CRM,05,Valparaíso,WOM,3G,286
+2025-07,CRM,05,Valparaíso,WOM,4G,448
+2025-07,CRM,05,Valparaíso,WOM,5G,79
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,CLARO,2G,116
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,CLARO,3G,153
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,CLARO,4G,140
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,CLARO,5G,14
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,ENTEL,2G,11
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,ENTEL,3G,360
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,ENTEL,4G,1172
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,ENTEL,5G,248
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,MOVISTAR,3G,245
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,MOVISTAR,4G,245
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,MOVISTAR,5G,125
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,VTR,3G,14
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,WOM,3G,98
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,WOM,4G,168
+2025-07,CRM,06,Libertador General Bernardo O'Higgins,WOM,5G,48
+2025-07,CRM,07,Maule,CLARO,2G,120
+2025-07,CRM,07,Maule,CLARO,3G,202
+2025-07,CRM,07,Maule,CLARO,4G,186
+2025-07,CRM,07,Maule,CLARO,5G,4
+2025-07,CRM,07,Maule,ENTEL,2G,9
+2025-07,CRM,07,Maule,ENTEL,3G,481
+2025-07,CRM,07,Maule,ENTEL,4G,1298
+2025-07,CRM,07,Maule,ENTEL,5G,176
+2025-07,CRM,07,Maule,MOVISTAR,2G,5
+2025-07,CRM,07,Maule,MOVISTAR,3G,227
+2025-07,CRM,07,Maule,MOVISTAR,4G,230
+2025-07,CRM,07,Maule,MOVISTAR,5G,129
+2025-07,CRM,07,Maule,VTR,3G,12
+2025-07,CRM,07,Maule,VTR,4G,13
+2025-07,CRM,07,Maule,WOM,3G,141
+2025-07,CRM,07,Maule,WOM,4G,203
+2025-07,CRM,07,Maule,WOM,5G,46
+2025-07,CRM,08,Biobío,CLARO,2G,166
+2025-07,CRM,08,Biobío,CLARO,3G,286
+2025-07,CRM,08,Biobío,CLARO,4G,246
+2025-07,CRM,08,Biobío,CLARO,5G,67
+2025-07,CRM,08,Biobío,ENTEL,2G,10
+2025-07,CRM,08,Biobío,ENTEL,3G,528
+2025-07,CRM,08,Biobío,ENTEL,4G,1644
+2025-07,CRM,08,Biobío,ENTEL,5G,272
+2025-07,CRM,08,Biobío,MOVISTAR,2G,43
+2025-07,CRM,08,Biobío,MOVISTAR,3G,289
+2025-07,CRM,08,Biobío,MOVISTAR,4G,358
+2025-07,CRM,08,Biobío,MOVISTAR,5G,144
+2025-07,CRM,08,Biobío,VTR,3G,25
+2025-07,CRM,08,Biobío,VTR,4G,9
+2025-07,CRM,08,Biobío,WOM,3G,255
+2025-07,CRM,08,Biobío,WOM,4G,362
+2025-07,CRM,08,Biobío,WOM,5G,55
+2025-07,CRM,09,La Araucanía,CLARO,2G,125
+2025-07,CRM,09,La Araucanía,CLARO,3G,216
+2025-07,CRM,09,La Araucanía,CLARO,4G,189
+2025-07,CRM,09,La Araucanía,ENTEL,2G,10
+2025-07,CRM,09,La Araucanía,ENTEL,3G,375
+2025-07,CRM,09,La Araucanía,ENTEL,4G,1082
+2025-07,CRM,09,La Araucanía,ENTEL,5G,220
+2025-07,CRM,09,La Araucanía,MOVISTAR,3G,247
+2025-07,CRM,09,La Araucanía,MOVISTAR,4G,259
+2025-07,CRM,09,La Araucanía,MOVISTAR,5G,169
+2025-07,CRM,09,La Araucanía,VTR,3G,15
+2025-07,CRM,09,La Araucanía,WOM,3G,247
+2025-07,CRM,09,La Araucanía,WOM,4G,320
+2025-07,CRM,09,La Araucanía,WOM,5G,32
+2025-07,CRM,10,Los Lagos,CLARO,2G,129
+2025-07,CRM,10,Los Lagos,CLARO,3G,227
+2025-07,CRM,10,Los Lagos,CLARO,4G,200
+2025-07,CRM,10,Los Lagos,ENTEL,2G,15
+2025-07,CRM,10,Los Lagos,ENTEL,3G,396
+2025-07,CRM,10,Los Lagos,ENTEL,4G,976
+2025-07,CRM,10,Los Lagos,ENTEL,5G,220
+2025-07,CRM,10,Los Lagos,MOVISTAR,3G,277
+2025-07,CRM,10,Los Lagos,MOVISTAR,4G,259
+2025-07,CRM,10,Los Lagos,MOVISTAR,5G,134
+2025-07,CRM,10,Los Lagos,VTR,3G,15
+2025-07,CRM,10,Los Lagos,WOM,3G,258
+2025-07,CRM,10,Los Lagos,WOM,4G,341
+2025-07,CRM,10,Los Lagos,WOM,5G,54
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,CLARO,2G,17
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,CLARO,3G,37
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,CLARO,4G,24
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,ENTEL,2G,2
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,ENTEL,3G,94
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,ENTEL,4G,183
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,ENTEL,5G,32
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,MOVISTAR,3G,46
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,MOVISTAR,4G,35
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,MOVISTAR,5G,21
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,VTR,3G,2
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,WOM,3G,24
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,WOM,4G,35
+2025-07,CRM,11,Aysén del General Carlos Ibáñez del Campo,WOM,5G,6
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,CLARO,2G,29
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,CLARO,3G,38
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,CLARO,4G,33
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,ENTEL,2G,8
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,ENTEL,3G,77
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,ENTEL,4G,192
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,ENTEL,5G,34
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,MOVISTAR,3G,84
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,MOVISTAR,4G,72
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,MOVISTAR,5G,25
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,VTR,3G,3
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,WOM,3G,24
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,WOM,4G,23
+2025-07,CRM,12,Magallanes y de la Antártica Chilena,WOM,5G,3
+2025-07,CRM,13,Metropolitana de Santiago,CLARO,2G,599
+2025-07,CRM,13,Metropolitana de Santiago,CLARO,3G,1168
+2025-07,CRM,13,Metropolitana de Santiago,CLARO,4G,1069
+2025-07,CRM,13,Metropolitana de Santiago,CLARO,5G,522
+2025-07,CRM,13,Metropolitana de Santiago,ENTEL,2G,5
+2025-07,CRM,13,Metropolitana de Santiago,ENTEL,3G,1344
+2025-07,CRM,13,Metropolitana de Santiago,ENTEL,4G,7534
+2025-07,CRM,13,Metropolitana de Santiago,ENTEL,5G,1512
+2025-07,CRM,13,Metropolitana de Santiago,MOVISTAR,2G,4
+2025-07,CRM,13,Metropolitana de Santiago,MOVISTAR,3G,1784
+2025-07,CRM,13,Metropolitana de Santiago,MOVISTAR,4G,2045
+2025-07,CRM,13,Metropolitana de Santiago,MOVISTAR,5G,644
+2025-07,CRM,13,Metropolitana de Santiago,VTR,3G,30
+2025-07,CRM,13,Metropolitana de Santiago,VTR,4G,36
+2025-07,CRM,13,Metropolitana de Santiago,WOM,3G,1502
+2025-07,CRM,13,Metropolitana de Santiago,WOM,4G,1864
+2025-07,CRM,13,Metropolitana de Santiago,WOM,5G,181
+2025-07,CRM,14,Los Ríos,CLARO,2G,56
+2025-07,CRM,14,Los Ríos,CLARO,3G,92
+2025-07,CRM,14,Los Ríos,CLARO,4G,76
+2025-07,CRM,14,Los Ríos,ENTEL,2G,4
+2025-07,CRM,14,Los Ríos,ENTEL,3G,268
+2025-07,CRM,14,Los Ríos,ENTEL,4G,522
+2025-07,CRM,14,Los Ríos,ENTEL,5G,78
+2025-07,CRM,14,Los Ríos,MOVISTAR,3G,113
+2025-07,CRM,14,Los Ríos,MOVISTAR,4G,104
+2025-07,CRM,14,Los Ríos,MOVISTAR,5G,51
+2025-07,CRM,14,Los Ríos,VTR,3G,5
+2025-07,CRM,14,Los Ríos,WOM,3G,107
+2025-07,CRM,14,Los Ríos,WOM,4G,142
+2025-07,CRM,14,Los Ríos,WOM,5G,17
+2025-07,CRM,15,Arica y Parinacota,CLARO,2G,13
+2025-07,CRM,15,Arica y Parinacota,CLARO,3G,34
+2025-07,CRM,15,Arica y Parinacota,CLARO,4G,25
+2025-07,CRM,15,Arica y Parinacota,ENTEL,3G,68
+2025-07,CRM,15,Arica y Parinacota,ENTEL,4G,208
+2025-07,CRM,15,Arica y Parinacota,ENTEL,5G,20
+2025-07,CRM,15,Arica y Parinacota,MOVISTAR,3G,64
+2025-07,CRM,15,Arica y Parinacota,MOVISTAR,4G,51
+2025-07,CRM,15,Arica y Parinacota,MOVISTAR,5G,8
+2025-07,CRM,15,Arica y Parinacota,VTR,3G,1
+2025-07,CRM,15,Arica y Parinacota,WOM,3G,28
+2025-07,CRM,15,Arica y Parinacota,WOM,4G,30
+2025-07,CRM,15,Arica y Parinacota,WOM,5G,9
+2025-07,CRM,16,Ñuble,CLARO,2G,71
+2025-07,CRM,16,Ñuble,CLARO,3G,115
+2025-07,CRM,16,Ñuble,CLARO,4G,83
+2025-07,CRM,16,Ñuble,CLARO,5G,2
+2025-07,CRM,16,Ñuble,ENTEL,2G,5
+2025-07,CRM,16,Ñuble,ENTEL,3G,239
+2025-07,CRM,16,Ñuble,ENTEL,4G,634
+2025-07,CRM,16,Ñuble,ENTEL,5G,114
+2025-07,CRM,16,Ñuble,MOVISTAR,2G,7
+2025-07,CRM,16,Ñuble,MOVISTAR,3G,109
+2025-07,CRM,16,Ñuble,MOVISTAR,4G,134
+2025-07,CRM,16,Ñuble,MOVISTAR,5G,63
+2025-07,CRM,16,Ñuble,VTR,3G,7
+2025-07,CRM,16,Ñuble,VTR,4G,3
+2025-07,CRM,16,Ñuble,WOM,3G,69
+2025-07,CRM,16,Ñuble,WOM,4G,101
+2025-07,CRM,16,Ñuble,WOM,5G,19
