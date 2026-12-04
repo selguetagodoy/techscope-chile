@@ -774,6 +774,23 @@
       "sha256": "0b35d31b86e15a8b9737894aaed26bb94f870b2cd9a969d157959b3cb6c979a6"
     },
     {
+      "file": "prioridades_historicas_rnc.csv",
+      "bytes": 27720,
+      "sha256": "a03fd716ef2c928f646d938a764be3fb3c4bb105612fd050a0c9d970d1ef22a7",
+      "rows": 125
+    },
+    {
+      "file": "prioridades_historicas_rnc.metadata.json",
+      "bytes": 567,
+      "sha256": "74283d8c1b5e95a7f5169156d48ac29b0cab86131c5525ffc2579fe9d7912fa1"
+    },
+    {
+      "file": "prioridades_historicas_rnc_resumen.csv",
+      "bytes": 226,
+      "sha256": "c80abed192880c25cf423f5c2c0b08b989ba7b9f5af9043ef5fd31afc1925a94",
+      "rows": 5
+    },
+    {
       "file": "redes_fijas_clasificacion_multidimensional.csv",
       "bytes": 26402,
       "sha256": "af2d9627c3be49c562eb06d6959c01fc60d05ee9952799daa5be25b45dd036c0",
