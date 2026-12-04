@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'regulatory_mcp/**'
+      - 'src/techscope/api_export.py'
+      - 'tests/test_api_topic_relevance.py'
       - '.github/workflows/mcp-ci.yml'
   workflow_dispatch:
   schedule:
@@ -16,7 +18,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-24.04
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,3 +31,18 @@ jobs:
         env:
           MCP_LIVE_TESTS: '1'
         run: python -m unittest discover -s regulatory_mcp/tests -p 'test_live_api.py' -v
+      - name: Check thematic relevance
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -p 'test_api_topic_relevance.py' -v
+      - name: Build and smoke-test portable MCP container
+        run: |
+          docker build -t regulatory-mcp-test regulatory_mcp
+          docker run -d --name regulatory-mcp-test -p 127.0.0.1:8765:8000 regulatory-mcp-test
+          trap 'docker logs regulatory-mcp-test; docker rm -f regulatory-mcp-test' EXIT
+          for i in $(seq 1 25); do
+            if curl -fsS http://127.0.0.1:8765/health; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8765/health
+          curl -fsS http://127.0.0.1:8765/mcp -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' -H 'MCP-Protocol-Version: 2025-11-25' -d '{"jsonrpc":"2.0","id":1,"method":"tools/list","params":{}}' | python -c 'import json,sys; d=json.load(sys.stdin); assert len(d["result"]["tools"])>=15; print("Container MCP tool discovery: PASS")'
