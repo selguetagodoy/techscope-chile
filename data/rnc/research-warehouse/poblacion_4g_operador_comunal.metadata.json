@@ -1,7 +1,7 @@
 {
-  "rows": 690,
+  "rows": 785,
   "target_rows": 1380,
   "source": "INE 2024 public tabulated units and Claro original geometry / Entel, Movistar, WOM quantized source PBF",
-  "csv_sha256": "486fe62533c52f149f1123ea64ff054f1b15c7a5e8ce238591001958584cc162",
+  "csv_sha256": "db4b9697b5fd0175427dc34027019b834abe38a53bc2ef35d1c7997448be081e",
   "limitations": "Area-allocation estimates, not official measured coverage or commercial availability; no national extrapolation from incomplete groups."
 }
