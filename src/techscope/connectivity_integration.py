@@ -150,6 +150,11 @@ def build(site, source):
     write(css, read(css)+'''
 .ts-native-header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:14px clamp(16px,4vw,56px);border-bottom:1px solid #dfe3e8;background:#fff}.ts-native-brand{display:flex;align-items:center;gap:12px;color:#17354a;text-decoration:none}.ts-native-brand strong,.ts-native-brand small{display:block}.ts-native-brand small{font-size:10px;letter-spacing:.06em;color:#526b79}.ts-native-header nav{display:flex;flex-wrap:wrap;gap:16px}.ts-native-header nav a{font-size:13px;font-weight:650;color:#17354a;text-decoration:none}.ts-native-header nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}.ts-native-header a:focus-visible{outline:3px solid #187c83;outline-offset:3px}@media(max-width:620px){.ts-native-header nav{gap:12px}}
 ''')
+    # Hash the final branded stylesheet, including the TechScope-specific CSS.
+    css_version = hashlib.sha256(css.read_bytes()).hexdigest()[:12]
+    final_html = read(dest/"index.html")
+    final_html = re.sub(r'(assets/dashboard\.css\?v=)[0-9a-f]+', lambda match: match.group(1)+css_version, final_html)
+    write(dest/"index.html", final_html)
     link = '<a href="'+BASE+ROUTE+'">Conectividad y 5G</a>'
     updated = 0
     for p in site.rglob("*.html"):
