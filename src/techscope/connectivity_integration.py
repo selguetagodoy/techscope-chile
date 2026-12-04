@@ -92,6 +92,19 @@ def build(site, source):
             if m:
                 block = '<section id="connectivity-module-link" class="wrap"><p><a class="button" href="'+BASE+ROUTE+'">Explorar conectividad, 5G y brechas comunales →</a></p></section>'
                 write(p,h[:m.end()]+block+h[m.end():])
+    # The runtime home renderer replaces hero-actions; retain the native CTA.
+    nav_script=site/"assets/navigation.js"
+    nav_js=read(nav_script)
+    old="""if(actions)actions.innerHTML='<a class="button" href="radar/">Explorar el radar &rarr;</a>';"""
+    new="""if(actions)actions.innerHTML='<a class="button" href="radar/">Explorar el radar &rarr;</a><a id="connectivity-spotlight" class="button" href="conectividad/">Explorar conectividad y 5G &rarr;</a>';"""
+    if old in nav_js:
+        write(nav_script,nav_js.replace(old,new,1))
+    elif new not in nav_js:
+        raise RuntimeError("Home runtime navigation changed; verify connectivity CTA")
+    # Ensure the new runtime asset is fetched rather than a cached version.
+    h=read(home)
+    h=re.sub(r'(assets/navigation\.js\?v=)[^"]+',r'\g<1>20261203-connectivity',h)
+    write(home,h)
     sitemap=site/"sitemap.xml"
     ns="http://www.sitemaps.org/schemas/sitemap/0.9"
     ET.register_namespace("",ns)
