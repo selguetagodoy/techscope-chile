@@ -30,6 +30,17 @@ with sync_playwright() as p:
         with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
             rows=list(csv.DictReader(handle))
         assert len(rows)==3 and all(row["min_tests"]=="100" for row in rows)
+        for chart in ("trend-adoption","trend-quality"):
+            for ext in ("SVG","PNG"):
+                with page.expect_download(timeout=20000) as event:
+                    page.locator("#"+chart).get_by_role("button",name="Descargar "+ext).click()
+                assert event.value.suggested_filename.endswith("."+ext.lower())
+                with open(event.value.path(),"rb") as handle:
+                    data=handle.read()
+                if ext=="SVG":
+                    assert b"TECHSCOPE CHILE" in data and b"Fuente:" in data and b"<svg" in data
+                else:
+                    assert data.startswith(bytes.fromhex("89504e470d0a1a0a"))
         if width<720:
             index=page.locator(".mobile-section-index")
             expect(index).to_be_visible()
