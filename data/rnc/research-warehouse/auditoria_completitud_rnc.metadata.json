@@ -1,25 +1,45 @@
 {
-  "decision": "98% by each critical measurable family, never pooled across unlike units. Source universes can expand; denominator versioned. Commercial availability remains unmeasurable until authorized official aggregate extract or documented scope. Estimates count separately, not as observed geometry. No migration decision based on count of files or rows.",
-  "official_population": 18480432,
-  "tabulated_population": 18226208,
-  "population_tabulation_ratio": 0.9862436116212002,
-  "population_processed": 8567811.0,
+  "decision": "98% por familia crítica medible, no promediar unidades heterogéneas; catálogo no equivale a cobertura. Estimaciones diferenciadas. No migración por número de filas.",
   "rows": [
     {
-      "familia": "Geometría original actual 4G/5G",
+      "familia": "Geometría original 4G/5G nominal 2025",
       "universo_objetivo": 2760,
       "completado_validado": 1725,
-      "unidad": "combinaciones operador-tecnologia-comuna",
+      "unidad": "combinaciones comuna/operador/tecnologia",
       "porcentaje": 62.5,
-      "criterio": "Cuatro operadores, dos tecnologías, 345 comunas con geometría; Antártica excluida explícitamente."
+      "criterio": "No incluye estimaciones."
     },
     {
-      "familia": "Capas históricas catalogadas",
+      "familia": "Estimaciones raster 4G con control de referencia",
+      "universo_objetivo": 1035,
+      "completado_validado": 465,
+      "unidad": "combinaciones comuna/operador",
+      "porcentaje": 44.927536,
+      "criterio": "Control de referencia, no validación independiente de capas faltantes."
+    },
+    {
+      "familia": "Disponibilidad matriz 4G/5G original o estimada",
+      "universo_objetivo": 2760,
+      "completado_validado": 2190,
+      "unidad": "combinaciones comuna/operador/tecnologia",
+      "porcentaje": 79.347826,
+      "criterio": "Separación obligatoria de observados y estimados."
+    },
+    {
+      "familia": "Catalogación histórica metadatos y recuento",
       "universo_objetivo": 125,
-      "completado_validado": 6,
+      "completado_validado": 125,
       "unidad": "capas",
-      "porcentaje": 4.8,
-      "criterio": "Procesadas a matriz comunal completa, no solo metadatos."
+      "porcentaje": 100.0,
+      "criterio": "No equivale a geometrías procesadas."
+    },
+    {
+      "familia": "Capas históricas procesadas originales",
+      "universo_objetivo": 125,
+      "completado_validado": 7,
+      "unidad": "capas",
+      "porcentaje": 5.6,
+      "criterio": "Matriz comunal completa."
     },
     {
       "familia": "Unión territorial 5G",
@@ -27,23 +47,23 @@
       "completado_validado": 345,
       "unidad": "comunas",
       "porcentaje": 100.0,
-      "criterio": "Originales, sin simplificación solicitada."
+      "criterio": "Cuatro originales disponibles, sin simplificación solicitada."
     },
     {
       "familia": "Población 5G conjunta",
       "universo_objetivo": 345,
-      "completado_validado": 60,
+      "completado_validado": 256,
       "unidad": "comunas",
-      "porcentaje": 17.391304,
-      "criterio": "Estimación censal con denominadores validados; no extrapolada."
+      "porcentaje": 74.202899,
+      "criterio": "Estimación censal, sin extrapolación."
     },
     {
       "familia": "Población tabulada analizada",
       "universo_objetivo": 18226208,
-      "completado_validado": 8567811,
+      "completado_validado": 16549449,
       "unidad": "personas tabuladas",
-      "porcentaje": 47.008193,
-      "criterio": "No equivale al universo oficial ni al número de personas cubiertas."
+      "porcentaje": 90.800286,
+      "criterio": "No equivale a personas cubiertas."
     },
     {
       "familia": "Denominadores comunales oficiales",
@@ -59,7 +79,7 @@
       "completado_validado": 109037,
       "unidad": "registros fuente",
       "porcentaje": 100.0,
-      "criterio": "Universos distintos; conteo de registros, no sitios únicos."
+      "criterio": "No sitios únicos."
     },
     {
       "familia": "Factibilidad comercial por dirección",
@@ -67,8 +87,10 @@
       "completado_validado": 0,
       "unidad": "universo no acreditado",
       "porcentaje": null,
-      "criterio": "No medible con catálogo público; no equivale a accesos o presencia de red."
+      "criterio": "Solicitar agregado oficial; no inferir a partir de presencia."
     }
   ],
-  "csv_sha256": "d4c51093bc9c0997930eea2f4891ae996442e821f42c0ec8f08dbb6b4e681007"
+  "csv_sha256": "af52ac38706e1a72577c1ab045ead71b823fe080f02c91150e912453994fc61b",
+  "population_official": 18480432,
+  "population_tabulated": 18226208
 }

@@ -1,9 +1,12 @@
 familia,universo_objetivo,completado_validado,unidad,porcentaje,criterio
-Geometría original actual 4G/5G,2760,1725,combinaciones operador-tecnologia-comuna,62.5,"Cuatro operadores, dos tecnologías, 345 comunas con geometría; Antártica excluida explícitamente."
-Capas históricas catalogadas,125,6,capas,4.8,"Procesadas a matriz comunal completa, no solo metadatos."
-Unión territorial 5G,345,345,comunas,100.0,"Originales, sin simplificación solicitada."
-Población 5G conjunta,345,60,comunas,17.391304,Estimación censal con denominadores validados; no extrapolada.
-Población tabulada analizada,18226208,8567811,personas tabuladas,47.008193,No equivale al universo oficial ni al número de personas cubiertas.
+Geometría original 4G/5G nominal 2025,2760,1725,combinaciones comuna/operador/tecnologia,62.5,No incluye estimaciones.
+Estimaciones raster 4G con control de referencia,1035,465,combinaciones comuna/operador,44.927536,"Control de referencia, no validación independiente de capas faltantes."
+Disponibilidad matriz 4G/5G original o estimada,2760,2190,combinaciones comuna/operador/tecnologia,79.347826,Separación obligatoria de observados y estimados.
+Catalogación histórica metadatos y recuento,125,125,capas,100.0,No equivale a geometrías procesadas.
+Capas históricas procesadas originales,125,7,capas,5.6,Matriz comunal completa.
+Unión territorial 5G,345,345,comunas,100.0,"Cuatro originales disponibles, sin simplificación solicitada."
+Población 5G conjunta,345,256,comunas,74.202899,"Estimación censal, sin extrapolación."
+Población tabulada analizada,18226208,16549449,personas tabuladas,90.800286,No equivale a personas cubiertas.
 Denominadores comunales oficiales,346,346,comunas,100.0,INE 2024.
-Inventarios STI/CRM conciliados,109037,109037,registros fuente,100.0,"Universos distintos; conteo de registros, no sitios únicos."
-Factibilidad comercial por dirección,0,0,universo no acreditado,,No medible con catálogo público; no equivale a accesos o presencia de red.
+Inventarios STI/CRM conciliados,109037,109037,registros fuente,100.0,No sitios únicos.
+Factibilidad comercial por dirección,0,0,universo no acreditado,,Solicitar agregado oficial; no inferir a partir de presencia.

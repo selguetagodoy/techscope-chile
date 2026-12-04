@@ -1,0 +1,27 @@
+# Criterio de adquisición, acceso y completitud RNC
+
+## Fuentes y límites
+El objetivo es completar al menos el 98% de cada familia crítica cuantificable, con el denominador versionado y sin sumar unidades heterogéneas. El catálogo histórico completo no sustituye matrices geográficas calculadas. Las estimaciones de cobertura obtenidas del mapa público no sustituyen polígonos vectoriales originales.
+
+- Resolución Exenta 2012/2024 y modificación 2171/2026 (publicada 27-11-2026): https://www.bcn.cl/leychile/navegar?idNorma=1230717
+- Artículo 6: el portal ciudadano publica la existencia de oferta comercial fija y cobertura móvil comprometida por concesionario y tecnología al consultar una dirección; permite indicadores agregados sin individualización de usuarios.
+- Artículos 7 y 8: resguardo de confidencialidad e identificación fundamentada de antecedentes cuya publicidad podría afectar derechos comerciales o seguridad de infraestructura crítica. La identificación no establece automáticamente reserva; se mantiene el procedimiento de la Ley 20.285.
+- Disposición transitoria: instrucciones operativas por oficio circular dentro de 30 días de publicación.
+- Portal público: https://rnc.subtel.gob.cl/
+- Exportación cartográfica oficial documentada: https://developers.arcgis.com/rest/services-reference/enterprise/export-map/
+
+Los scripts utilizan servicios públicos y consultas de solo lectura. Los productos publicados deben ser comunales o más agregados, sin datos personales, direcciones individuales, microdatos censales, trazados precisos, nodos ni coordenadas individuales. Los archivos temporales vectoriales de cobertura y censales permanecen locales; no deben publicarse íntegros. Revisar licencia y condiciones de reutilización antes de la publicación definitiva. No eludir CAPTCHA ni autenticación.
+
+## Solicitud de acceso a información pública (borrador, no presentada)
+Solicitar a SUBTEL, conforme Ley 20.285 y artículo 6 de la Resolución 2012/2024 modificada por 2171/2026, una versión pública agregada comunal de los indicadores del RNC, por fecha de corte, CUT, concesionario y tecnología:
+- Número de manzanas o entidades con oferta comercial fija, universo de unidades consideradas y porcentaje, con reglas de supresión o agregación que impidan identificar suscriptores.
+- Si puede entregarse en versión pública, hogares pasados y accesos agregados por comuna, diferenciando tecnología y período; en caso de restricciones, totales comunales o regionales de mayor agregación.
+- Cobertura móvil comprometida agregada por comuna, concesionario y tecnología, y descripción del método, versión cartográfica y fechas.
+- Diccionario, unidades, universo, criterios de supresión, nulos y reglas de comparabilidad.
+- Archivos CSV/JSON o documentación de una API pública y condiciones de reutilización.
+No solicitar direcciones, suscriptores, capacidad de nodos, detalles de infraestructura crítica ni información individual de usuarios. Pedir aplicación de divisibilidad y entrega parcial en caso de antecedentes sujetos a reserva. La solicitud no está enviada ni se presume concedida.
+
+## Métodos de sustitución
+La rasterización usa Export Map público, renderer de relleno sin contorno, transparencia 0, proyección equivalente EPSG:6933 y promedio de alfa/255 de píxeles dentro de cada comuna. Se conserva el tamaño del píxel, error relativo de área de la máscara, hash de respuesta y contraste contra Claro 5G original. El umbral de control 0,5 pp y máscara 1% es una regla de revisión, no intervalo de confianza; los resultados de otros operadores no están validados independientemente. No equiparar esta estimación con cobertura comercial. Las capas originales faltantes siguen pendientes.
+
+El avance poblacional es una estimación por asignación uniforme dentro de unidades censales tabuladas, no medición oficial. No imputar unidades protegidas o fuera de universo.

@@ -1,0 +1,11 @@
+{
+  "layers": 125,
+  "validated_counts": 125,
+  "sum_records_over_layers_nonunique": 8763262,
+  "field_rows": 892,
+  "limitations": "Source feature counts may overlap across layers and bands, not unique observations. Catalog only, no territorial coverage inference.",
+  "files": {
+    "historical_catalog_complete.csv": "efc7873610d17ea1a3c85d8597ab52aa3f25a5b350e988c9c287d61be0cec45e",
+    "historical_catalog_fields.csv": "50244a3c74a2b6bb741d3c814af5a108f532dd18bf6610babb0c9ea7078466f8"
+  }
+}

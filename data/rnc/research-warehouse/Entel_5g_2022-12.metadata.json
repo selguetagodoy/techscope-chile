@@ -1,0 +1,194 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/34",
+  "source_count": 58193,
+  "ids_sha256": "70d91753f04267df2abf37ca7e9885dd9b062ec7d3366ab449d4f7bf30fbaede",
+  "period_nominal": "2022-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "start": 0,
+      "count": 2000,
+      "sha256_http": "43fd0b115c0acfd727a9fd077aba2a15783dffdb390e3f58880d12a612f1fecb",
+      "bytes": 631550
+    },
+    {
+      "start": 2000,
+      "count": 2000,
+      "sha256_http": "73b783166ec2a51f1e9a2953aa168ec3e2dd367c34d8d37d6bd8c349908890a0",
+      "bytes": 633886
+    },
+    {
+      "start": 4000,
+      "count": 2000,
+      "sha256_http": "35a1118e218d36e7cf07df1e45c5ecdcdc261ad7f06c27541f0517e053f6fde4",
+      "bytes": 633856
+    },
+    {
+      "start": 6000,
+      "count": 2000,
+      "sha256_http": "23f489005afe6790e13391e221de8106952da9a8f2310a209db02790e2c78666",
+      "bytes": 633875
+    },
+    {
+      "start": 8000,
+      "count": 2000,
+      "sha256_http": "9ffc64a9ed70a80d87dff8fb631f83541c51a249e3b0d9d227b2e943b73827c7",
+      "bytes": 633954
+    },
+    {
+      "start": 10000,
+      "count": 2000,
+      "sha256_http": "d5d2a08a1d025d33ba560d4b08abb48b30f1d6083557adabf32f129a03059569",
+      "bytes": 637841
+    },
+    {
+      "start": 12000,
+      "count": 2000,
+      "sha256_http": "8cd11524e547947ce580ec1a9087bcab13c4c6ce1988fff7a178064f881497f9",
+      "bytes": 637920
+    },
+    {
+      "start": 14000,
+      "count": 2000,
+      "sha256_http": "ef3440d2bf51d9958e62a69de769ce88988dd9c867adbee9020ebb7d634c43e9",
+      "bytes": 637782
+    },
+    {
+      "start": 16000,
+      "count": 2000,
+      "sha256_http": "508e332a0c00cababbcf2470d2035a09a91f41a4bef2a2f0083759290f517649",
+      "bytes": 637871
+    },
+    {
+      "start": 18000,
+      "count": 2000,
+      "sha256_http": "455b0ee9da13ef2b9f8e7a1e8d78a57509563bdfdb01e0eb94a9dfb712affe5b",
+      "bytes": 637945
+    },
+    {
+      "start": 20000,
+      "count": 2000,
+      "sha256_http": "5dfc82ff5f7be9dbc92515991bc232eca12a1b70c878c07c657d2e80b33db8c7",
+      "bytes": 637918
+    },
+    {
+      "start": 22000,
+      "count": 2000,
+      "sha256_http": "cfab3a7aa13492be5f1ea0dd7b64fc3dc909427d66c61e09ca6567dc6335a7de",
+      "bytes": 637891
+    },
+    {
+      "start": 24000,
+      "count": 2000,
+      "sha256_http": "0ce969a2de8c9940ea2633074534d1421ada6c5bbca98b84eaa7a69d8f9a9ec6",
+      "bytes": 637879
+    },
+    {
+      "start": 26000,
+      "count": 2000,
+      "sha256_http": "6457fd14dc129c44518c7582a65c204fbc921f597f44ea59b36c51b43fbaf427",
+      "bytes": 637965
+    },
+    {
+      "start": 28000,
+      "count": 2000,
+      "sha256_http": "c9e6f03b83691b233dc9d908d214a5ccca357f79087793fc3093106d140eb2fc",
+      "bytes": 637936
+    },
+    {
+      "start": 30000,
+      "count": 2000,
+      "sha256_http": "6997039b357e5a55aa698197771a53db1298bae4335d25c6a738673e2810e735",
+      "bytes": 719156
+    },
+    {
+      "start": 32000,
+      "count": 2000,
+      "sha256_http": "b5e9d6393345abc803da7cd9b3ed4cf1f1d35076e2d9883c051ec75aff94c5ac",
+      "bytes": 755840
+    },
+    {
+      "start": 34000,
+      "count": 2000,
+      "sha256_http": "a1da2693949308e142abafa425c455c9f613e634341161ef0154a0559c81d960",
+      "bytes": 755639
+    },
+    {
+      "start": 36000,
+      "count": 2000,
+      "sha256_http": "4dd76a82734492527a744e0a46673507dda7e65bec86b1180f520225114f6158",
+      "bytes": 750904
+    },
+    {
+      "start": 38000,
+      "count": 2000,
+      "sha256_http": "ef8d76917b5e4b95d6f1a3636cbf7fa113d95d0c59344d1c1e346df78d488be4",
+      "bytes": 745856
+    },
+    {
+      "start": 40000,
+      "count": 2000,
+      "sha256_http": "df53e0988030238bb373aae341778c918fcfd73648a12f752f10dfaadb174b3c",
+      "bytes": 863986
+    },
+    {
+      "start": 42000,
+      "count": 2000,
+      "sha256_http": "f7722013aa4d7c400653f2a7294b5cd780b7396232f8a76a5c5c189ff08a0a9c",
+      "bytes": 901128
+    },
+    {
+      "start": 44000,
+      "count": 2000,
+      "sha256_http": "6be78a20be7f3dfc649afcb5c872b7bf80b4b98436fbd20d01b171c73fbcdd40",
+      "bytes": 953174
+    },
+    {
+      "start": 46000,
+      "count": 2000,
+      "sha256_http": "b3c67eac14164e201836306e3d3e7362517da75973778fee5ab21e103df1c682",
+      "bytes": 1030843
+    },
+    {
+      "start": 48000,
+      "count": 2000,
+      "sha256_http": "8c5bdc548a23a5dbc4f918f631e4d429c906cf289b1b957e1942728fb6508cc2",
+      "bytes": 1162374
+    },
+    {
+      "start": 50000,
+      "count": 2000,
+      "sha256_http": "96bcadade0b3caa26fa535aa97d7c59eee90f9d6653a8a82c51f2912fcbafdb1",
+      "bytes": 1326218
+    },
+    {
+      "start": 52000,
+      "count": 2000,
+      "sha256_http": "0a86d4a617252ec2ba1a885cb7ad2ebb0d61c6abb20fe5c1c5a81c5f0ad1d243",
+      "bytes": 1628628
+    },
+    {
+      "start": 54000,
+      "count": 2000,
+      "sha256_http": "cbe4a77b9f8868de64fc6e4e077dcaf5b3b3928d4274cba48744be307c1aaa79",
+      "bytes": 2356252
+    },
+    {
+      "start": 56000,
+      "count": 2000,
+      "sha256_http": "5fb6ef4f5d8875babf35aa4094d8050fdddd5527bd746592eed85b9b2d4494da",
+      "bytes": 20257341
+    },
+    {
+      "start": 58000,
+      "count": 193,
+      "sha256_http": "5c050e7cf9dc5c5364343dda9258118a53b53f186279e59678c5669d49245d60",
+      "bytes": 21343590
+    }
+  ],
+  "csv_sha256": "22deced240a7d0def5f9f64f8d9cb53419b630a9d647e384ec13e7789ba6a738",
+  "rows": 346,
+  "positive_communes": 302,
+  "limitations": "Original query without requested simplification; historical scope and completeness not homologated; not commercial or population coverage."
+}

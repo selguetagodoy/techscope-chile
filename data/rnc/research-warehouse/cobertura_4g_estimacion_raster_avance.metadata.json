@@ -1,0 +1,224 @@
+{
+  "communes": 155,
+  "target_communes": 345,
+  "rows": 465,
+  "rows_control_ok": 465,
+  "max_control_error_pp": 0.131705,
+  "groups": [
+    {
+      "group": "05_05104",
+      "bbox_6933": [
+        -8125144.052711758,
+        -4081886.415207515,
+        -7274764.836000343,
+        -3231507.198496101
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030"
+        }
+      ],
+      "max_control_error_pp": 0.0,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
+      "group": "05_05606",
+      "bbox_6933": [
+        -6948444.190745449,
+        -4090478.4524436896,
+        -6736404.663839323,
+        -3878438.9255375653
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "a7cc41eba0155ab799dbdc66f9fbf7c6c295c9cfd88c534c25ddb7b6ea2677e0"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "03ec8778f1e1c18e56026992d69e1f3344404105aedf5f1839a990f6e7ca8adc"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "c0813c8fe3564f5f9c74a757451f6d1df938e247903abf0f549d150b522bc7bd"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "8c824785c324a84b601beeba02ba809ef99bd2f2304a23c0c1054ecf389f7012"
+        }
+      ],
+      "max_control_error_pp": 0.006234,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
+      "group": "06_06302",
+      "bbox_6933": [
+        -6954415.300186614,
+        -4238939.700868297,
+        -6752985.292681197,
+        -4037509.693362881
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "d21a2887675c7c20a1929daf3da2b87ea59588d9bef5eb91f5d4d39e88b8be5c"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "c2c2fa06d362c20d14a08eab59d602571932e06af3b908b2f521a53e8d46b78a"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "a829ed9f4839e4b190bfda42292584ab7f21b609b990b94278a3d9c9be17919f"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "fcca62edea831726b6237b0c1bc68381d0291f72ae977b08e93bec2429e42ecc"
+        }
+      ],
+      "max_control_error_pp": 0.0,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
+      "group": "08_08207",
+      "bbox_6933": [
+        -7139137.753052415,
+        -4599642.222659353,
+        -6846038.156892506,
+        -4306542.626499444
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "9815320d80f363bdc3ac7ac909c4450b5143f7ec2fe822a1a1e29bddc1ee577c"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "6fcc248c6ec584a2ebe5c8c2ea2b591bca19de3dd57eff2d04368e217daf4190"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "ca0fda3d5647ff34dda697d2e51054b1d49bccc13fafdd2d3884bb0bbe312094"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "c8b6612a042579c7788e83d5107c73493b959e5e8972b0bc3347c3a2495d4a22"
+        }
+      ],
+      "max_control_error_pp": 0.006722,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
+      "group": "13_13203",
+      "bbox_6933": [
+        -6834454.260618863,
+        -4125226.013625296,
+        -6699701.356607257,
+        -3990473.1096136905
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "4b32455c444c2b0d3452087815dfa6ad6e342da668a2e837a203047a4ff49014"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "19e54a21157a0ceb4684b92443b6c8f5a75d7cb52c7fbd69dbebfafc6a6cf406"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "6f7ef9f87dd140d49db759a4ce6d978441488cae824a146a9828bcb8cc02d9f1"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "bedec1468b1c1ab899624dd194b1981d82e8eaa2d10c057d5194c1ea9b3befb8"
+        }
+      ],
+      "max_control_error_pp": 0.0,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
+      "group": "13_13502",
+      "bbox_6933": [
+        -6921028.847332617,
+        -4121036.6242567706,
+        -6769523.311277786,
+        -3969531.0882019405
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "110686f1df8131c759f20e1eca6a293b5094d0511160d54455184fcb0130313f"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "0b188bc7ac0c6149d5f85074d505fcf1132031f647bd3e4a6fd586db6bc820e2"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "36ee184d0ed11ee2912ce803c629d1850a247fd5a51f8d149c3821c72478407d"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "47be460966aeae10a0d3e399ce18ffb37ef3b6dd09c830f9e3b35dff9c8b42cc"
+        }
+      ],
+      "max_control_error_pp": 0.131705,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    }
+  ],
+  "method": "Public ArcGIS Export Map, equal-area EPSG:6933, solid fill without outline, normalized alpha and center-of-pixel communal mask. Control is original Claro 5G geometry, not independent validation of other operator layers. Thresholds 0.5 pp control and 1% mask area are screening criteria, not confidence bounds. Estimates distinct from original geometries, not commercial coverage.",
+  "files": {
+    "cobertura_4g_estimacion_raster_avance.csv": "596a9e67e5ceee191df4027cfd06ae3ad5a7c899bf9d16853d0d24ef004e51d7",
+    "cobertura_raster_control_claro_5g.csv": "666c7e05ecaec0d3c5194b75393b9255f1b77fbd0179c0e114822561709e99c2"
+  }
+}
