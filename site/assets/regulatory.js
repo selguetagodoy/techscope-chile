@@ -55,7 +55,7 @@
   if(filters){
     const ids=[...filters.querySelectorAll('input,select')];
     const reset=document.createElement('button');reset.type='button';reset.className='quiet-button reg-reset';reset.textContent='Limpiar filtros';
-    reset.addEventListener('click',()=>{[...filters.querySelectorAll("input,select")].forEach(el=>{el.value=el.id==='reg-month'?today().slice(0,7):el.id==='reg-period'?'7':''});persistFilters();ids[0]?.dispatchEvent(new Event('change'));});
+    reset.addEventListener('click',()=>{[...filters.querySelectorAll("input,select")].forEach(el=>{el.value=el.id==='reg-month'?today().slice(0,7):el.id==='reg-period'?'7':''});persistFilters();ids[0]?.dispatchEvent(new Event('change',{bubbles:true}));});
     filters.append(reset);
   }
   document.querySelectorAll('.regulatory-table').forEach(table=>{
@@ -69,6 +69,31 @@
     $(id).addEventListener("change", () => { persistFilters(); render(); });
   });
 
+  function workspace(doc,items,filtered,field,label,unit){
+    const panel=document.querySelector('.regulatory-panel'),form=document.querySelector('.reg-filters');if(!panel||!form)return;
+    const overview=document.createElement('section');overview.className='ds-reg-overview';overview.setAttribute('aria-label','Resumen del universo documental');
+    const group=document.createElement('div');group.className='ds-reg-facets';
+    const metrics=document.createElement('div');metrics.className='ds-reg-metrics';
+    const head=document.createElement('h3');head.textContent=label;
+    const info=document.createElement('p');info.className='data-note';info.textContent='Conteo de '+unit+' en el archivo publicado; no representa cobertura exhaustiva ni cumplimiento.';
+    overview.append(metrics,head,info,group);form.before(overview);
+    const controls=document.createElement('div');controls.className='ds-reg-actions';
+    const json=document.createElement('button');json.className='quiet-button';json.type='button';json.textContent='JSON filtrado';
+    const share=document.createElement('button');share.className='quiet-button';share.type='button';share.textContent='Copiar enlace';
+    const feedback=document.createElement('span');feedback.setAttribute('role','status');controls.append(json,share,feedback);form.after(controls);
+    json.onclick=()=>{const rows=filtered();const href=URL.createObjectURL(new Blob([JSON.stringify({source_generated_at:doc.generated_at||null,source_verified_on:doc.verified_on||null,selection_count:rows.length,items:rows},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=href;a.download='techscope-'+view+'-seleccion.json';a.click();setTimeout(()=>URL.revokeObjectURL(href),2000)};
+    share.onclick=async()=>{try{await navigator.clipboard.writeText(location.href);feedback.textContent='Enlace copiado.'}catch{feedback.textContent='Copia la dirección del navegador.'}};
+    const select=form.querySelector('#'+({instrument_type:'reg-type',subject_group:'reg-group',sector:'reg-sector'}[field]));
+    const counts=new Map();for(const x of items){const v=x[field];if(v)counts.set(v,(counts.get(v)||0)+1);}
+    for(const [key,n] of [...counts].sort((a,b)=>b[1]-a[1]).slice(0,8)){
+      const b=document.createElement('button');b.type='button';b.className='ds-reg-facet';b.setAttribute('aria-pressed','false');
+      const name=document.createElement('span');name.textContent=key;const val=document.createElement('strong');val.textContent=n.toLocaleString('es-CL');
+      const rail=document.createElement('span');rail.className='ds-reg-rail';rail.setAttribute('aria-hidden','true');const fill=document.createElement('i');fill.style.width=(100*n/Math.max(1,items.length))+'%';rail.append(fill);b.append(name,val,rail);
+      b.onclick=()=>{if(select){select.value=select.value===key?'':key;select.dispatchEvent(new Event('change',{bubbles:true}));}};b.dataset.value=key;group.append(b);
+    }
+    const update=()=>{const n=filtered().length;metrics.replaceChildren();for(const [title,val] of [['Universo del archivo',items.length.toLocaleString('es-CL')],['Selección actual',n.toLocaleString('es-CL')],['Categorías',counts.size.toLocaleString('es-CL')]]){const div=document.createElement('div');const small=document.createElement('span');small.textContent=title;const strong=document.createElement('strong');strong.textContent=val;div.append(small,strong);metrics.append(div);}for(const b of group.querySelectorAll('button'))b.setAttribute('aria-pressed',String(select?.value===b.dataset.value));json.disabled=!n;};
+    form.addEventListener('input',update);form.addEventListener('change',update);update();
+  }
   async function library() {
     const doc = await readJSON("data/regulatory-library.json"), items = doc.items || [];
     setOptions($("reg-type"), distinct(items, "instrument_type"), "Tipo de instrumento");
@@ -95,6 +120,7 @@
         return '<tr><td>' + dates + '<small>' + escapeHTML(x.date_label || "Fecha de referencia") + '</small></td><td><strong>' + escapeHTML(x.instrument_number) + '</strong><br>' + escapeHTML(x.title) + '<small>' + escapeHTML(x.instrument_type) + '</small></td><td>' + escapeHTML(x.authority) + '<small>' + escapeHTML(subjects) + '</small>' + related + '</td><td><strong>' + escapeHTML(x.status) + '</strong><small>' + escapeHTML(x.validation_status || "") + '</small></td><td>' + link(x.url, "Fuente oficial") + (x.verified_on ? '<small>Verificada: ' + escapeHTML(x.verified_on) + '</small>' : '') + '</td></tr>';
       }).join("") : '<tr><td colspan="5"><p class="empty-state">No hay instrumentos que coincidan con la búsqueda.</p></td></tr>';
     };
+    workspace(doc,items,filtered,"instrument_type","Distribución por tipo de instrumento","instrumentos");
     wire(["reg-query","reg-type","reg-sector","reg-status"], render);
     $("reg-export").onclick = () => downloadCSV("techscope-biblioteca-normativa.csv", ["id","numero","tipo","titulo","autoridad","publicacion","vigencia","estado","sector","sujetos","normas_relacionadas","fuente"], filtered().map(x => [x.id,x.instrument_number,x.instrument_type,x.title,x.authority,x.publication_date,x.effective_date,x.status,x.sector,(x.subjects||[]).join(" | "),(x.related_instruments||[]).join(" | "),x.url]));
     render();
@@ -118,6 +144,7 @@
       const rows=filtered(); $("reg-meta").textContent=rows.length+" de "+items.length+" obligaciones · ley y reglamentos identificados por artículo";
       $("reg-results").innerHTML=rows.length ? rows.map(x => '<article class="obligation-card"><div class="obligation-top"><span class="source-badge">'+escapeHTML(x.subject_group||"Ámbito")+'</span><strong>'+escapeHTML(x.deadline||"Plazo no informado")+'</strong></div><h3>'+escapeHTML(x.obligation)+'</h3><dl><div><dt>Sujetos obligados</dt><dd>'+escapeHTML(x.subjects||"No detallado")+'</dd></div><div><dt>Fundamento jurídico</dt><dd>'+escapeHTML(x.legal_basis||"No informado")+'</dd></div><div><dt>Autoridad</dt><dd>'+escapeHTML(x.authority||"No informada")+'</dd></div><div><dt>Estado</dt><dd>'+escapeHTML(x.status||"Por verificar")+'</dd></div></dl><p>'+escapeHTML(x.detail||"")+'</p>'+(x.trigger?'<p class="data-note"><strong>Aplicación:</strong> '+escapeHTML(x.trigger)+'</p>':'')+'<p>'+link(x.source_url,"Consultar fundamento oficial")+'</p></article>').join("") : '<p class="empty-state">No hay obligaciones que coincidan con los filtros.</p>';
     };
+    workspace(doc,items,filtered,"subject_group","Distribución por categoría de sujeto","fichas de obligaciones");
     wire(["reg-query","reg-group","reg-sector","reg-status"],render);
     $("reg-export").onclick=()=>downloadCSV("techscope-obligaciones-ciberseguridad.csv",["id","obligacion","sujetos","categoria","fundamento","plazo","autoridad","estado","detalle","condicion","fuente"],filtered().map(x=>[x.id,x.obligation,x.subjects,x.subject_group,x.legal_basis,x.deadline,x.authority,x.status,x.detail,x.trigger,x.source_url]));
     render();
@@ -149,6 +176,7 @@
       const nav=$("reg-pagination");nav.replaceChildren();
       if(pages>1){const prev=document.createElement("button");prev.type="button";prev.className="quiet-button";prev.textContent="Anterior";prev.disabled=page===1;prev.onclick=()=>{page--;render();};const info=document.createElement("span");info.textContent="Página "+page+" de "+pages;const next=document.createElement("button");next.type="button";next.className="quiet-button";next.textContent="Siguiente";next.disabled=page===pages;next.onclick=()=>{page++;render();};nav.append(prev,info,next);}
     };
+    workspace(doc,items,filtered,"sector","Distribución de registros por sector","registros de resoluciones (no entidades únicas)");
     wire(["reg-query","reg-sector","reg-resolution","reg-stage","reg-status"],()=>{page=1;render();});
     $("reg-export").onclick=()=>downloadCSV("techscope-registro-oiv.csv",["nombre","sector","procedimiento","resolucion","fecha_resolucion","estado","pagina","posicion_nomina","fuente"],filtered().map(x=>[x.name,x.sector,x.stage,x.resolution,x.resolution_date,x.status,x.source_page,x.source_list_number,x.resolution_url]));
     render();

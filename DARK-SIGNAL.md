@@ -32,3 +32,14 @@ Rama: redesign/dark-signal-20261204. No merge a main.
 - Versionado de CSS/JS compartidos por hash en el pipeline de despliegue (1405 HTML actualizados en build local; segunda ejecución 0 cambios). No se publica desde esta rama.
 - Evidencia: iteration3-map-qa.json, iteration3-comparison-qa.json, iteration3-sector-qa.json, iteration3-sector-final-qa.json, iteration3-navigation-qa.json, iteration3-final-lighthouse-mobile-*.json y capturas iteration3-*.png en techscope-dark-signal-evidence; copia integrada preview-site-iteration3.
 - Pendientes: ampliar Data Explorer con exportación comparativa SVG/PNG, Excel y visualizaciones adicionales; optimizar LCP y TBT; auditoría de biblioteca, obligaciones, OIV, homologaciones, reportes y buscador; pruebas completas de flujos, auditoría visual contra maqueta original y despliegue. La versión pública sigue sin intervenir.
+
+## Iteración 4 — espacios regulatorios y editoriales
+
+- Biblioteca normativa (23 instrumentos), matriz de obligaciones (19 fichas), OIV (1.154 registros de resoluciones, no empresas únicas): resúmenes y distribuciones por categoría, filtros interactivos sincronizados, JSON y CSV de selección, enlaces compartibles. Universo procedente exclusivamente de los archivos locales del corte.
+- Homologaciones: filtros persistentes, reset y JSON filtrado. Se conserva clasificación automática y advertencia de cobertura.
+- Buscador: carga efectiva de las series estadísticas y agenda; enlaces a indicadores concretos, filtros por categoría y ampliación de resultados. Eliminado límite arbitrario de 100 coincidencias OIV; resultados agrupados no son entidades únicas.
+- Centro de reportes: búsqueda por título y fecha, filtros de periodicidad y mes, URL reproducible y formatos publicados preservados.
+- Boletín Oficial, Contraloría y Voces: búsqueda local sobre el archivo visible; no equivale a nuevos datos ni mejora de cobertura de fuentes.
+- Corrección metodológica: variación interanual requiere observación del período equivalente del año anterior, no posición en arreglo con posibles lagunas.
+- Sistema visual transversal en 15 rutas, 30 casos navegador (390 y 1440 px): cero errores JavaScript y cero desbordamientos documentales en esa ronda. Revisión adicional de cinco rutas tras ajustes, incluida prueba de filtros de reportes. Axe-core móvil: sin infracciones detectadas en los estados evaluados de esas 15 rutas tras correcciones. No equivale a certificación WCAG ni revisión de todos los estados.
+- Evidencia consolidada: qa/dark-signal-iteration4.json; prueba reproducible tests/dark_signal_workspace_smoke.py. El resultado de Lighthouse de iteración 3 sigue siendo referencia, no nueva medición. Pendientes: auditoría independiente de Work, fidelidad a la referencia original, revisión visual completa, exportaciones comparativas avanzadas y rendimiento estable >=90 en portada y Datos. Sin despliegue a producción.

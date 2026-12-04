@@ -397,3 +397,29 @@ function enhanceHomeIntelligence(){
 enhanceHomeIntelligence();
 
 })();
+
+/* Dark Signal shared document archive tools. Data remains in the existing static records. */
+(()=>{
+ const route=location.pathname.split('/').filter(Boolean).at(-1)||'';
+ const names=['biblioteca','obligaciones','oiv','homologaciones','buscar','reportes','boletin-oficial','contraloria-reglamentos','voces','fuentes','metodologia','licitaciones','comparador','dashboard','calendario'];
+ if(!names.includes(route))return;
+ const main=document.querySelector('main');if(!main)return;main.classList.add('ds-workspace');main.dataset.workspace=route;
+ const fold=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const label=(text,child)=>{const el=document.createElement('label');el.append(document.createTextNode(text),child);return el};
+ const tables=main.querySelectorAll('.table-scroll');for(const [i,t] of [...tables].entries()){if(!t.hasAttribute('tabindex'))t.tabIndex=0;if(!t.hasAttribute('role'))t.setAttribute('role','region');if(!t.hasAttribute('aria-label'))t.setAttribute('aria-label','Tabla desplazable '+(i+1))}
+ if(route==='buscar'){
+  const original=document.getElementById('search'),result=document.getElementById('global-results');if(!original||!result)return;
+  const form=document.createElement('form');form.className='ds-archive-tools';const input=document.createElement('input');input.type='search';input.placeholder='Ley, proyecto, entidad, indicador...';input.value=original.value||new URLSearchParams(location.search).get('q')||'';input.setAttribute('aria-label','Consulta de búsqueda');
+  const submit=document.createElement('button');submit.type='submit';submit.className='quiet-button';submit.textContent='Buscar';
+  form.append(label('Consulta',input),submit);result.before(form);
+  form.onsubmit=ev=>{ev.preventDefault();original.value=input.value;original.dispatchEvent(new Event('input',{bubbles:true}));};return;
+ }
+ const selectors={'boletin-oficial':'.weekly-card','contraloria-reglamentos':'.cgr-card','voces':'table tbody tr'};
+ if(!selectors[route])return;
+ const rows=[...main.querySelectorAll(selectors[route])];if(!rows.length)return;
+ const tools=document.createElement('div');tools.className='ds-archive-tools';const input=document.createElement('input');input.type='search';input.placeholder='Buscar en los documentos de esta página';input.value=new URLSearchParams(location.search).get('archivo')||'';
+ const status=document.createElement('span');status.setAttribute('role','status');const clear=document.createElement('button');clear.type='button';clear.className='quiet-button';clear.textContent='Limpiar';tools.append(label('Buscar en el archivo',input),clear,status);
+ const target=route==='boletin-oficial'?main.querySelector('section[id^="mes-"]'):route==='voces'?main.querySelector('.table-scroll'):main.querySelector('.weekly-list');if(!target)return;target.before(tools);
+ const update=()=>{let n=0;for(const r of rows){r.hidden=!fold(r.textContent).includes(fold(input.value));if(!r.hidden)n++;}if(route==='boletin-oficial')for(const sec of main.querySelectorAll('section[id^="mes-"]'))sec.hidden=!!input.value&&!sec.querySelector('.weekly-card:not([hidden])');status.textContent=n+' de '+rows.length+' registros de esta página';const u=new URL(location.href);if(input.value)u.searchParams.set('archivo',input.value);else u.searchParams.delete('archivo');history.replaceState(history.state,'',u)};
+ input.oninput=update;clear.onclick=()=>{input.value='';update()};update();
+})();

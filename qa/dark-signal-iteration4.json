@@ -1,0 +1,215 @@
+{
+  "scope": "Local Chromium browser; tested states only; axe mobile; not WCAG certification",
+  "cases": [
+    {
+      "route": "biblioteca",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "biblioteca",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "obligaciones",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "obligaciones",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "oiv",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "oiv",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "homologaciones",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "homologaciones",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "buscar",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "buscar",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "reportes",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "reportes",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "boletin-oficial",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "boletin-oficial",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "contraloria-reglamentos",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "contraloria-reglamentos",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "voces",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "voces",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "fuentes",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "fuentes",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "metodologia",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "metodologia",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "licitaciones",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "licitaciones",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "comparador",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "comparador",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "dashboard",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "dashboard",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    },
+    {
+      "route": "calendario",
+      "width": 390,
+      "overflow": 0,
+      "axe": [],
+      "errors": []
+    },
+    {
+      "route": "calendario",
+      "width": 1440,
+      "overflow": 0,
+      "axe": null,
+      "errors": []
+    }
+  ]
+}

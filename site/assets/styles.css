@@ -1395,3 +1395,56 @@ html:not([data-theme="light"]) .agenda-undated article>a{text-decoration:underli
 html:not([data-theme="light"]) .record-meta .tag{background:var(--ds-raised)!important;color:var(--ds-muted)!important;border-color:var(--ds-active)!important}
 html:not([data-theme="light"]) .record-meta .semantic-status{background:#163A32!important;color:#B4E7D8!important}
 html:not([data-theme="light"]) .record-meta .editorial-badge{background:#122231!important;color:#43E8C5!important;border-color:#356176!important}
+
+/* Dark Signal: legal intelligence, research and editorial workspaces. */
+html:not([data-theme="light"]) :is(.regulatory-main,.ds-workspace){--ds-work-accent:#00E5F0}
+html:not([data-theme="light"]) body[data-regulatory-view="obligaciones"]{--ds-work-accent:#43E8C5}
+html:not([data-theme="light"]) body[data-regulatory-view="oiv"]{--ds-work-accent:#38A5FF}
+html:not([data-theme="light"]) .regulatory-hero{background:#09131E!important;border:1px solid #243746;border-left:4px solid var(--ds-work-accent,#00E5F0);box-shadow:none;border-radius:8px;padding:clamp(20px,3vw,32px)!important}
+html:not([data-theme="light"]) .regulatory-hero .eyebrow{color:#00E5F0}
+html:not([data-theme="light"]) :is(.regulatory-hero h1,.ds-workspace h1){font-family:var(--font-display);letter-spacing:-.035em;color:#F1F5F9}
+html:not([data-theme="light"]) .regulatory-hero>p:not(.eyebrow){color:#B8C7D4}
+html:not([data-theme="light"]) :is(.regulatory-shortcuts a,.report-format,.sector-links>a){background:#122231!important;color:#9BD9FF!important;border-color:#356176!important}
+html:not([data-theme="light"]) .regulatory-panel{background:transparent;border-color:#243746}
+.ds-reg-overview{margin:16px 0;padding:16px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.ds-reg-overview h3{margin:14px 0 4px;font-size:16px}
+.ds-reg-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.ds-reg-metrics>div{display:grid;gap:5px;padding:12px;border:1px solid var(--line);border-radius:6px;min-width:0}
+.ds-reg-metrics span{font-size:12px;color:var(--muted)}
+.ds-reg-metrics strong{font-family:var(--font-mono);font-size:clamp(20px,3vw,32px);font-variant-numeric:tabular-nums;line-height:1.1}
+.ds-reg-facets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ds-reg-facet{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;text-align:left;padding:9px;min-width:0;min-height:44px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer}
+.ds-reg-facet span:first-child{overflow-wrap:anywhere}
+.ds-reg-rail{grid-column:1/-1;height:5px;background:var(--line);border-radius:3px;overflow:hidden}
+.ds-reg-rail i{display:block;height:100%;background:#087F80}
+.ds-reg-actions,.ds-search-facets,.ds-archive-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.ds-reg-facet[aria-pressed=true],.ds-search-facets button[aria-pressed=true]{border:2px solid #087F80}
+html:not([data-theme="light"]) :is(.ds-reg-overview,.ds-reg-metrics>div,.ds-reg-facet,.ds-archive-tools,.ds-workspace .report-edition,.ds-workspace .weekly-card){background:#0D1A27!important;border-color:#243746!important;color:#F1F5F9}
+html:not([data-theme="light"]) :is(.ds-reg-facet strong,.ds-reg-metrics strong){color:#00E5F0}
+html:not([data-theme="light"]) .ds-reg-rail{background:#243746}
+html:not([data-theme="light"]) .ds-reg-rail i{background:#00B8D4}
+html:not([data-theme="light"]) :is(.ds-reg-facet,.ds-search-facets button)[aria-pressed=true]{border-color:#00E5F0!important;background:#162A38!important;color:#F1F5F9!important}
+html:not([data-theme="light"]) :is(.obligation-card dt,.report-edition-meta,.report-count,.search-reference-note,.ds-reg-metrics span,.ds-workspace .weekly-meta){color:#B8C7D4!important}
+html:not([data-theme="light"]) :is(.obligation-card dd,.obligation-top strong,.oiv-kpis strong){color:#F1F5F9!important}
+html:not([data-theme="light"]) .oiv-kpis>div{background:#122231!important;border-color:#356176!important;color:#F1F5F9}
+html:not([data-theme="light"]) .oiv-kpis span{color:#B8C7D4!important}
+html:not([data-theme="light"]) :is(.regulatory-main,.ds-workspace) a:not(.button):not(.quiet-button):not(.brand){text-underline-offset:3px}
+html:not([data-theme="light"]) :is(.regulatory-main,.ds-workspace) :is(p,li,td,dd)>a{text-decoration:underline}
+html:not([data-theme="light"]) .ds-workspace :is(.report-edition h3,.search-group h3,.weekly-card h3){color:#F1F5F9!important}
+.ds-workspace .ds-archive-tools{padding:12px;border:1px solid var(--line);border-radius:8px}
+.ds-archive-tools label{flex:1 1 180px;display:grid;gap:4px}
+.ds-archive-tools input,.ds-archive-tools select{width:100%;min-height:42px}
+.ds-workspace .ds-archive-tools [role=status]{flex:1 1 160px;color:var(--muted);font-size:13px}
+.ds-workspace :is(.weekly-card,.search-group,.report-edition){border-radius:8px;min-width:0}
+.ds-workspace .search-result-item{border-bottom:1px solid var(--line);padding:8px 0}
+.ds-workspace .search-result-item:last-child{border-bottom:0}
+.ds-workspace .ds-search-facets button{min-height:40px}
+.ds-workspace [hidden]{display:none!important}
+@media(max-width:650px){.ds-reg-overview{padding:10px}.ds-reg-facets{grid-template-columns:minmax(0,1fr)}.ds-reg-metrics{gap:4px}.ds-reg-metrics>div{padding:8px}.ds-reg-metrics span{font-size:11px}.ds-reg-actions button{min-height:44px}.ds-workspace .ds-archive-tools{padding:8px}}
+html:not([data-theme="light"]) .obligation-card dl>div{background:#122231!important;border-color:#243746!important}
+html:not([data-theme="light"]) #reg-pagination span{color:#B8C7D4!important}
+html:not([data-theme="light"]) .ds-workspace .report-archive .section-heading{background:#09131E}
+html:not([data-theme="light"]) .source-status{color:#B8C7D4!important}
+html:not([data-theme="light"]) .purchase-kpis>div{background:#122231!important;border-color:#243746!important}
+html:not([data-theme="light"]) .purchase-kpis span{color:#B8C7D4!important}
+html:not([data-theme="light"]) .purchase-kpis strong{color:#F1F5F9!important}
