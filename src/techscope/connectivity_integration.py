@@ -306,6 +306,10 @@ def build(site, source):
     atlas_html, atlas_files = integrate_atlas(dest)
     instruments += atlas_html
     instrument_files.extend(atlas_files)
+    from .rnc_warehouse import integrate as integrate_warehouse
+    warehouse_html, warehouse_files = integrate_warehouse(dest)
+    instruments += warehouse_html
+    instrument_files.extend(warehouse_files)
     html = html.replace("</main>", intelligence+instruments+open_data_html()+"</main>", 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)

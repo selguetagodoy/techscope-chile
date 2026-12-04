@@ -38,8 +38,8 @@
     },
     {
       "file": "catalogo_fuentes_upstream.csv",
-      "bytes": 33404,
-      "sha256": "d50552755640cf00a05900f0fd2223e98e280a49e28966e35b3e3a316d4d11a1",
+      "bytes": 64515,
+      "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
       "rows": 155
     },
     {
@@ -108,6 +108,12 @@
       "file": "estaciones_long_2024_2025.metadata.json",
       "bytes": 628,
       "sha256": "39f1f2adeee3c3937dd62f7b6c9826529bf2f2ddfa138bb7430f11bdb2d53587"
+    },
+    {
+      "file": "fuentes_complementarias_versionadas.zip",
+      "bytes": 4379934,
+      "sha256": "52532cd9152b09a0aa71a4601da76aa66bde9f6765f8274479a1990cbbe22298",
+      "entries": 156
     },
     {
       "file": "redes_fijas_perfil_publico.csv",
