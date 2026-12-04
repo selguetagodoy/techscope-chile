@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "10",
+      "completado_validado": "11",
       "unidad": "capas",
-      "porcentaje": "8.0",
+      "porcentaje": "8.8",
       "criterio": "Matriz comunal completa."
     },
     {
@@ -100,9 +100,9 @@
     {
       "familia": "Disponibilidad matriz 4G/5G original o estimada",
       "universo_objetivo": 2760,
-      "completado_validado": 2754,
+      "completado_validado": 2757,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 99.782609,
+      "porcentaje": 99.891304,
       "criterio": "Separación estricta de métodos, faltantes explícitos."
     },
     {
@@ -114,7 +114,7 @@
       "criterio": "Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
     }
   ],
-  "csv_sha256": "821461d568fa455c1ca2043d55538d1236efe60e67fe096ef3f6c186776e0fc7",
+  "csv_sha256": "81a7396bd3d9246b144941211a908310f67d47a91838a2b73ad75087deb8eaed",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

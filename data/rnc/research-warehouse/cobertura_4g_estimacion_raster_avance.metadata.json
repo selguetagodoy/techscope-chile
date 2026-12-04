@@ -1,8 +1,8 @@
 {
-  "communes": 343,
+  "communes": 344,
   "target_communes": 345,
-  "rows": 1029,
-  "rows_control_ok": 1029,
+  "rows": 1032,
+  "rows_control_ok": 1032,
   "max_control_error_pp": 0.131705,
   "groups": [
     {
@@ -951,6 +951,41 @@
       "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
     },
     {
+      "group": "12_12201",
+      "bbox_6933": [
+        -6971123.057447422,
+        -6321604.022112097,
+        -6402876.912915839,
+        -5753357.877580513
+      ],
+      "resolution": 4096,
+      "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+      "images": [
+        {
+          "operator": "Claro",
+          "technology": "5G",
+          "sha256": "addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030"
+        },
+        {
+          "operator": "Entel",
+          "technology": "4G",
+          "sha256": "238d09fb6c8f0a2cd0da77afd883e16d4dbf7d83780374d1430dbb92c728b5f2"
+        },
+        {
+          "operator": "Movistar",
+          "technology": "4G",
+          "sha256": "1caab80409d389632e2e28a0aa7cbb64167e06d3bd17e42e828f23c6728b0a92"
+        },
+        {
+          "operator": "Wom",
+          "technology": "4G",
+          "sha256": "debdcf074f22fbe237c9a73ddcf4b64518e26ee068f437c4d969ea7d79077737"
+        }
+      ],
+      "max_control_error_pp": 0.0,
+      "limitations": "Raster estimate from public rendered polygons; map-scale generalization, mask discretization and different operator geometry complexity can affect results. Control only Claro 5G; no guarantee of same error in other layers. Not original vector nor commercial coverage."
+    },
+    {
       "group": "12_12303",
       "bbox_6933": [
         -6919452.155378408,
@@ -1163,7 +1198,7 @@
   ],
   "method": "Public ArcGIS Export Map, equal-area EPSG:6933, solid fill without outline, normalized alpha and center-of-pixel communal mask. Control is original Claro 5G geometry, not independent validation of other operator layers. Thresholds 0.5 pp control and 1% mask area are screening criteria, not confidence bounds. Estimates distinct from original geometries, not commercial coverage.",
   "files": {
-    "cobertura_4g_estimacion_raster_avance.csv": "c8116031418af5d64afd4ee27139d8ea4f52a23481c737ba45dcd315a1624e9c",
-    "cobertura_raster_control_claro_5g.csv": "f691921af77cd20d38b87856f49150fc3f90e159733970ef1c92ffb562bcec90"
+    "cobertura_4g_estimacion_raster_avance.csv": "2eb6ce94dbc6d2f9d334265f408289d8d4e89b9c5abf6d5fb37da917fe9e705b",
+    "cobertura_raster_control_claro_5g.csv": "e00cad47c9ec3affa4c4df07f49c859fe9824dad4a16dfff63c32709e17a2608"
   }
 }

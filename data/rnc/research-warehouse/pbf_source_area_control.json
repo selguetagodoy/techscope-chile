@@ -1,0 +1,46 @@
+[
+  {
+    "operator": "Claro",
+    "technology": "5G",
+    "source": "https://licancabur.subtel.gob.cl/server/rest/services/Claro_5G_jun25_RNC/MapServer/0",
+    "native_crs": 32719,
+    "area_field": "st_area(shape)",
+    "reported_area": 939680900.8631022,
+    "source_objectid": 1,
+    "response_sha256": "e96c0493fb27e03e3a1d4c577270770d7520d652c729f366fe4cade51f6b86e1",
+    "status": "attribute_projected_3857_control_verified_for_claro_5g; others_checked_when_geometry_ready"
+  },
+  {
+    "operator": "Entel",
+    "technology": "4G",
+    "source": "https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/0",
+    "native_crs": 32719,
+    "area_field": "st_area(shape)",
+    "reported_area": 111872515306.29808,
+    "source_objectid": 1,
+    "response_sha256": "95c33129e7585da68c463f1e123ff249efe8974eb51806eecaa7ae514286e63e",
+    "status": "attribute_projected_3857_control_verified_for_claro_5g; others_checked_when_geometry_ready"
+  },
+  {
+    "operator": "Movistar",
+    "technology": "4G",
+    "source": "https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/0",
+    "native_crs": 32719,
+    "area_field": "st_area(shape)",
+    "reported_area": 57842951164.02822,
+    "source_objectid": 1,
+    "response_sha256": "10226fa4b1f33eb1828618bdf2b6dd56f8c216718c971ab0ae086f9af5cf6601",
+    "status": "attribute_projected_3857_control_verified_for_claro_5g; others_checked_when_geometry_ready"
+  },
+  {
+    "operator": "Wom",
+    "technology": "4G",
+    "source": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/0",
+    "native_crs": 32719,
+    "area_field": "st_area(shape)",
+    "reported_area": 40546189475.77347,
+    "source_objectid": 1,
+    "response_sha256": "e44feaef5a48a3878f2a23eef4a3a1c17e44ba1f0ab4d8b664e866f5fce06560",
+    "status": "attribute_projected_3857_control_verified_for_claro_5g; others_checked_when_geometry_ready"
+  }
+]

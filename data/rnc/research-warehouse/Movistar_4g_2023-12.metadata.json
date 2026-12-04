@@ -1,0 +1,80 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/40",
+  "source_count": 21749,
+  "ids_sha256": "013ffba34a6938f8456f7a2245f8e24c57b207add76dcb4b02cc8495e082f3dd",
+  "period_nominal": "2023-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "start": 0,
+      "count": 2000,
+      "sha256_http": "a9e1af1eaa09ca2ad816a1b35e516b406f667a3841bf3fcc2700cad4e9826507",
+      "bytes": 8479060
+    },
+    {
+      "start": 2000,
+      "count": 2000,
+      "sha256_http": "6f086f00bb61f1fa2a087269b1e9b3bc89e0e0c220775daadefa69253c461ed9",
+      "bytes": 8266456
+    },
+    {
+      "start": 4000,
+      "count": 2000,
+      "sha256_http": "ccce1642deba98d9548d6f0c1c034ab80b169b20908798a4ba71c25056183d63",
+      "bytes": 8611095
+    },
+    {
+      "start": 6000,
+      "count": 2000,
+      "sha256_http": "fb14ab56bfd90a5b86298ac3ef6fdf7cb816d83811b8112df9c3f97bec9d51ba",
+      "bytes": 9298838
+    },
+    {
+      "start": 8000,
+      "count": 2000,
+      "sha256_http": "5c8402592de6abe1d7a3dd7c3482f58d2ffdb07148f6c2e67af185f9ac59d630",
+      "bytes": 11982605
+    },
+    {
+      "start": 10000,
+      "count": 2000,
+      "sha256_http": "6791b4540f1aee6a2c5211a5520aa68d28651fbfeca75412bff3748d86d2a689",
+      "bytes": 16585507
+    },
+    {
+      "start": 12000,
+      "count": 2000,
+      "sha256_http": "b38714b6c3d02d8295f70d70ccaf21976895700c89e6f224ec239eac516e6975",
+      "bytes": 16140643
+    },
+    {
+      "start": 14000,
+      "count": 2000,
+      "sha256_http": "306c26fa4080166f806379e4d2cfe5d5284105ee8b4bff38d7f1f09d102613db",
+      "bytes": 39539636
+    },
+    {
+      "start": 16000,
+      "count": 2000,
+      "sha256_http": "5586c31c065d641f70c25f0ffe8a205b88448cf04fcc5b4cb27c2b96a0e34979",
+      "bytes": 48662895
+    },
+    {
+      "start": 18000,
+      "count": 2000,
+      "sha256_http": "285831f02c64eb0b98cea0d60e7999f9a862227227049029e856936efd79d377",
+      "bytes": 61305455
+    },
+    {
+      "start": 20000,
+      "count": 1749,
+      "sha256_http": "77658e0a25194b905d73625dbb65a51a3e273a6eed781e0cbd8a5a9ae13188eb",
+      "bytes": 98936719
+    }
+  ],
+  "csv_sha256": "c809180b457c6fb3beb9abefbf806a04b52012042ec14d38945164a06cadf9a1",
+  "rows": 346,
+  "positive_communes": 339,
+  "limitations": "Original query without requested simplification; historical scope and completeness not homologated; not commercial or population coverage."
+}

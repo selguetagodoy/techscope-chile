@@ -1,7 +1,7 @@
 familia,universo_objetivo,completado_validado,unidad,porcentaje,criterio
 Geometría original 4G/5G nominal 2025,2760,1725,combinaciones comuna/operador/tecnologia,62.5,No incluye estimaciones.
 Catalogación histórica metadatos y recuento,125,125,capas,100.0,No equivale a geometrías procesadas.
-Capas históricas procesadas originales,125,10,capas,8.0,Matriz comunal completa.
+Capas históricas procesadas originales,125,11,capas,8.8,Matriz comunal completa.
 Unión territorial 5G,345,345,comunas,100.0,"Cuatro originales disponibles, sin simplificación solicitada."
 Población 5G conjunta,345,345,comunas,100.0,"Estimación censal, sin extrapolación."
 Población tabulada analizada,18226208,18226208,personas tabuladas,100.0,No equivale a personas cubiertas.
@@ -11,5 +11,5 @@ Factibilidad comercial por dirección,0,0,universo no acreditado,,Solicitar agre
 Población 5G por operador,1380,1380,combinaciones comuna/operador/tecnologia,100.0,"Estimación censal en unidades tabuladas; cuatro operadores, 345 comunas."
 Geometría vectorial PBF 4G,1035,0,combinaciones comuna/operador/tecnologia,0.0,"Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
 Geometría vectorial 4G/5G original o cuantizada,2760,1725,combinaciones comuna/operador/tecnologia,62.5,No incluye estimaciones raster.
-Disponibilidad matriz 4G/5G original o estimada,2760,2754,combinaciones comuna/operador/tecnologia,99.782609,"Separación estricta de métodos, faltantes explícitos."
+Disponibilidad matriz 4G/5G original o estimada,2760,2757,combinaciones comuna/operador/tecnologia,99.891304,"Separación estricta de métodos, faltantes explícitos."
 Disponibilidad matriz 4G/5G con control positivo,2760,2511,combinaciones comuna/operador/tecnologia,90.978261,"Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."

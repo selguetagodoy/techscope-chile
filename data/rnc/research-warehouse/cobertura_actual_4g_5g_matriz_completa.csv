@@ -2001,11 +2001,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,0.022082,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,138.732,0.001263,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,238d09fb6c8f0a2cd0da77afd883e16d4dbf7d83780374d1430dbb92c728b5f2
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.02252,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,138.732,0.001263,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,1caab80409d389632e2e28a0aa7cbb64167e06d3bd17e42e828f23c6728b0a92
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.030189,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,138.732,0.001263,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,debdcf074f22fbe237c9a73ddcf4b64518e26ee068f437c4d969ea7d79077737
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12202,Antártica,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,,sin_dato,sin_geometria_comunal,,,,,,
 12202,Antártica,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,,sin_dato,sin_geometria_comunal,,,,,,
