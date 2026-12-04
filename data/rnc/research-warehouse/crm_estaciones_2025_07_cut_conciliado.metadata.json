@@ -1,0 +1,15 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_CRM_Julio2025_dpa/MapServer/0",
+  "source_response_sha256": "561cb47a54e7c5f916a04c90b3432a47eb589c2fed4688f992a77bb448f87381",
+  "method": "Exact normalized commune name and source region code matched against INE 2024; historic numerical codes preserved; unresolved names remain null. No coordinates used. Explicit aliases Coihayque/Coihaique and El Olivar/Olivar verified by region and both source codes.",
+  "rows": 1526,
+  "records_total": 58131,
+  "records_valid_cut": 58131,
+  "records_unassigned": 0,
+  "communes": 346,
+  "files": {
+    "crm_estaciones_2025_07_cut_audit.csv": "3cfdc94295b1695a8d4197e4ec830b4b70307eae798ee63bd5283bb70d68d54e",
+    "crm_estaciones_2025_07_cut_conciliado.csv": "c5a7d0ba49b554201ae376adee2260fdb2ab2e6e9fcf9fd5726f30b396d63f7e"
+  },
+  "limitations": "Nominal period from layer name; records not unique physical sites or active stations."
+}

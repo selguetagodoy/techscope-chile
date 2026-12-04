@@ -1,0 +1,20 @@
+servicio,campo_clasificacion,valor_original,registros,suma_longitud_atributo_sin_unidad_verificada,registros_con_longitud,periodo,fuente
+Of468_Claro_RedAcceso_HFC,tecno_empl,DWDM,326,810007.7847543372,326,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso_HFC/MapServer/0
+Of468_Claro_RedAcceso_HFC,tecno_empl,HFC Docsis,23480,14042896.458213922,23480,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso_HFC/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,Canalizado,3775,895050.858929608,3775,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,En azotea,16,2271.0784188505386,16,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,Mixto,8880,3219835.515009113,8880,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,Desconocida,1200,175901.4106745752,1200,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,En interior,5088,288886.0047137477,5088,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Claro_RedAcceso,tipo_tendi,Aereo,57258,15835521.117509704,57258,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0
+Of468_Entel_RedAcceso_distribucion,tipo_red,Red de Distribución,53654,17939641.7922834,53654,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_distribucion/MapServer/0
+Of468_Entel_RedAcceso_primarias,tipo_red,Red Primaria,9334,5856760.179870684,9334,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_primarias/MapServer/0
+Of468_Entel_RedAcceso_primarias,tipo_red,Red Uso Restringido,292,499888.4817323932,292,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_primarias/MapServer/0
+Of468_GTD_RED_ACCESO_CN,tecno, ,51,13472.900068976982,51,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0
+Of468_GTD_RED_ACCESO_CN,tecno,GPON-MPLS,65622,26572827.18308599,65622,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0
+Of468_GTD_RED_ACCESO_CN,tecno,GPON,69248,13982512.913302125,69245,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0
+Of468_GTD_RED_ACCESO_TS,tecno,GPON-MPLS,12683,7119267.6806468945,12679,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0
+Of468_GTD_RED_ACCESO_TS,tecno, ,30923,7974162.851234069,30901,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0
+Of468_GTD_RED_ACCESO_TS,tecno,GPON,64718,9832724.087240327,64691,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0
+Of468_VTR_RedAcceso_FTTH,tecnologia, ,1,536.4560226138402,1,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_VTR_RedAcceso_FTTH/MapServer/0
+Of468_VTR_RedAcceso_FTTH,tecnologia,Gpon,32336,7475157.442001185,32336,no_acreditado,https://licancabur.subtel.gob.cl/server/rest/services/Of468_VTR_RedAcceso_FTTH/MapServer/0

@@ -1,0 +1,27 @@
+# RNC research warehouse — acquisition-first snapshot
+
+This branch intentionally leaves the public connectivity UI unchanged. Data products are independent of presentation.
+
+## New acquisition
+- CRM July 2025: 58,131 source records, 1,526 commune/company groups, 346 CUT after reconciliation by official commune name and region. Original codes use historical administrative boundaries; two explicit aliases verified by both source codes. Raw-code grouping remains an audit input, not the preferred matrix.
+- Fixed-network profiles: seven public Of468 layers, 19 categories; record counts reconcile against source counts. Length attributes are kept without an accredited unit, never interpreted as kilometers. Do not sum possibly overlapping layers.
+- SIET 2025 edition: all 33 columns of 345 commune records (26 indicator columns and seven identifiers/classification), 56 provincial rows, original dictionary positions. Reference years vary; blanks and source "Sin datos" retained.
+- Historical original geometry: WOM 5G December 2022, 346 rows, 313 positive commune intersections; source scope and completeness not homologated with other periods.
+- Coverage long table combines seven complete original layer/period/operator series (plus additional completed historical layers if present at snapshot build); each has 346 commune rows. Missing Antarctic geography remains null. Never infer a temporal change without validating source scope and methods.
+- Upstream registry: 155 existing version-pinned data assets. Five fixed-access linework and quality tables are copied as separate evidence, not added to estimated InfraCo lengths.
+
+## Provenance and QA
+- Every warehouse asset has a SHA-256 and file size in manifest.json; CSV row counts supplied.
+- Sources: public ArcGIS read-only query endpoints and official SIET workbook. No CAPTCHA bypass, restricted layers, addresses, individual coordinates, or census microdata in published files.
+- Original RNC citizen portal is a separate service; the date or scope of a cataloged ArcGIS layer cannot be assumed to match the portal.
+- Source date "nominal" is extracted from layer name where present.
+- Use the reconciled CRM table, not the raw historical-code table, for current CUT joins. Station records are not unique physical sites or active stations.
+- Preserve separate variables for original territorial coverage, generalized territorial coverage, population pilot, registered access counts, and estimated network length.
+- Historical layers and source catalog entries are not observations of comparable geographic coverage until geometry processing and review are complete.
+- Upstream linework inherits its source methodology and QA; no assumption that its lengths equal the independent GPON correction estimate.
+
+## Open work
+Original 4G layers for Entel, Movistar, WOM are not recovered; historical Movistar 2022/2023 and Entel 2022/2023 remain pending until full source counts and valid outputs are reconciled. National population coverage remains incomplete. No commercial availability per operator/address inferred from access, station, or network counts.
+
+## Reproduction
+Scripts in scripts/ plus previous RNC research scripts. Use a separate local working directory with the same declared input file names and public sources; Python requests, openpyxl, shapely, numpy and pyproj. The local scripts assume the RNC-Chile workspace and a clone of TechScope and upstream. This is a research snapshot, not a turnkey production ETL. No change to atlas HTML or frontend.
