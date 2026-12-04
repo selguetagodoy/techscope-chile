@@ -1,0 +1,44 @@
+"""Validate the actual integrated connectivity edition before publishing."""
+import os, re, csv
+from playwright.sync_api import sync_playwright, expect
+
+ROOT=os.environ.get("TECHSCOPE_TEST_URL","http://127.0.0.1:8765/").rstrip("/")+"/"
+with sync_playwright() as p:
+    browser=p.chromium.launch(channel=os.environ.get("TECHSCOPE_BROWSER_CHANNEL") or None)
+    for width in (390,1440):
+        context=browser.new_context(viewport={"width":width,"height":900},accept_downloads=True)
+        context.route(re.compile(r"https://(?:[^/]+\.)?tile\.openstreetmap\.org/"),lambda route:route.abort())
+        page=context.new_page()
+        errors=[]
+        page.on("pageerror",lambda error:errors.append(str(error)))
+        response=page.goto(ROOT+"conectividad/",wait_until="domcontentloaded",timeout=60000)
+        assert response and response.ok
+        expect(page.locator("#trend-adoption svg")).to_be_visible(timeout=30000)
+        expect(page.locator("#comparison-visual .compare-history svg")).to_be_visible(timeout=45000)
+        ticks=page.locator("#trend-adoption .chart-x-axis .tick text").all_text_contents()
+        assert ticks and len(ticks)==len(set(ticks)),ticks
+        expect(page.locator("#map-scale")).to_have_value("quantile")
+        page.locator("#compare-a").select_option("13101")
+        page.locator("#compare-b").select_option("5101")
+        page.locator("#compare-c").select_option("14101")
+        page.locator("#tests-filter").select_option("100")
+        expect(page.locator(".compare-history .history-legend span")).to_have_count(4)
+        expect(page.locator(".compare-history svg path[stroke-dasharray]")).to_have_count(1)
+        expect(page.locator(".compare-history tbody tr").first).to_be_attached()
+        with page.expect_download() as event:
+            page.locator("#compare-export").click()
+        with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
+            rows=list(csv.DictReader(handle))
+        assert len(rows)==3 and all(row["min_tests"]=="100" for row in rows)
+        if width<720:
+            index=page.locator(".mobile-section-index")
+            expect(index).to_be_visible()
+            index.locator("summary").click()
+            expect(index.locator("nav a:visible")).to_have_count(8)
+            index.locator('a[href="#territorial-comparison"]').click()
+            assert index.get_attribute("open") is None
+        assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
+        assert not errors,errors
+        print("PASS connectivity",width,flush=True)
+        context.close()
+    browser.close()
