@@ -2,14 +2,14 @@
   "datasets": [
     {
       "file": "auditoria_completitud_rnc.csv",
-      "bytes": 2134,
-      "sha256": "ac96f9eda888d83e48297b5ba8dfa5098a95e6974605cf49f295ceee800416e2",
+      "bytes": 2137,
+      "sha256": "0f9394bb8be20a7af23862a862af135e180891643911b187656f80adede32f20",
       "rows": 16
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 4910,
-      "sha256": "2324fd66c57e60cd71250602815d23d0e361e92431cd0aa3d289ad034e44715a"
+      "bytes": 4913,
+      "sha256": "b914dfd0488bd03f1aba47ef201b2c62f90b92e81a33b7fd076531bb0d9e7f95"
     },
     {
       "file": "auditoria_historica_integridad.metadata.json",
@@ -445,25 +445,25 @@
     },
     {
       "file": "poblacion_4g_agregados_avance.csv",
-      "bytes": 9905,
-      "sha256": "cc9015de6ada3e0a4ea1d46c696f43ecd6da47e103871c9cd2f2bb35747aa41f",
-      "rows": 68
+      "bytes": 10539,
+      "sha256": "662afc4bc3d18142d25ab5b5a398e8d1d45135891daa429a5f36a4d8351932e4",
+      "rows": 73
     },
     {
       "file": "poblacion_4g_agregados_avance.metadata.json",
       "bytes": 253,
-      "sha256": "8fc175e1104b17869a144a82100cd2aa9317294dd2264928ad6e4c0528c95f8c"
+      "sha256": "4d0a83e62563a0fd134b9d0f7969fe5feb72f9309482d0541a35a4de5ad5bfd3"
     },
     {
       "file": "poblacion_4g_operador_comunal.csv",
-      "bytes": 287526,
-      "sha256": "83cf82e52cf35062400fbc44a7156eb6d932540ef646c849d617c9ce9ae9278d",
-      "rows": 1345
+      "bytes": 294946,
+      "sha256": "0a1f7d91a3008052622871d6253595716d773464b3ffbb154351373a806cf325",
+      "rows": 1380
     },
     {
       "file": "poblacion_4g_operador_comunal.metadata.json",
       "bytes": 401,
-      "sha256": "8283e6e026aa0fe92e67f50ff08b488fd0a440ce8e0df21eda2cbcb6418a2d1b"
+      "sha256": "346fcfb2d711f6076fab9c48ba89ee7826de6fb1bdea92ad4986bf14a43fc73c"
     },
     {
       "file": "poblacion_5g_operador_agregados.csv",
@@ -559,6 +559,17 @@
       "file": "sti_estaciones_2024_04_05_comuna_empresa_tecnologia.metadata.json",
       "bytes": 1352,
       "sha256": "99ffcd26598f752bd0c985feabd91520d5b3f121913266770e88abe3e150cc28"
+    },
+    {
+      "file": "union_4g_poblacion_comunal.csv",
+      "bytes": 6866,
+      "sha256": "0c907730500c5e220954bbe39a3a0564074e803e25b0bcca7d6716275c949655",
+      "rows": 37
+    },
+    {
+      "file": "union_4g_poblacion_comunal.metadata.json",
+      "bytes": 311,
+      "sha256": "0e91bc3a23bee4f185da90c6b7294d5b5d3279be828c97f5f03397f0c27b20b3"
     },
     {
       "file": "union_5g_original_comunal.csv",
