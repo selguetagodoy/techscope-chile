@@ -1,0 +1,146 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_dic_2023/MapServer/39",
+  "source_count": 11410,
+  "ids_sha256": "fa1518769984140e4e7781e9e60827c309ae944888c09ad6b12244d00394a82f",
+  "period_nominal": "2023-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "offset": 0,
+      "count": 2000,
+      "file": "00000000.geojson",
+      "sha256": "c2fed4cbb779552dbcc55f3e05409535b0b125d74ed60af2c96044801083f363"
+    },
+    {
+      "offset": 2000,
+      "count": 2000,
+      "file": "00002000.geojson",
+      "sha256": "fec21bfc848054c785f0ec1d162980ef0ed81e08372f14c94d038ff6767c658e"
+    },
+    {
+      "offset": 4000,
+      "count": 2000,
+      "file": "00004000.geojson",
+      "sha256": "9ba50c1d80bfd196dec119cabc5cabb2e7fab212e4e6af2633f4cbb2a2c99db9"
+    },
+    {
+      "offset": 6000,
+      "count": 2000,
+      "file": "00006000.geojson",
+      "sha256": "c067694244d0b0e878d521d354b11c0c2384643b15b360ca2a33c649fdd7c578"
+    },
+    {
+      "offset": 8000,
+      "count": 200,
+      "file": "resume_00008000_0200.geojson",
+      "sha256": "aebc2b86688c89a0068689dfa8c02aa15006d51d38519f5e5bbb19b4496c814a"
+    },
+    {
+      "offset": 8200,
+      "count": 200,
+      "file": "resume_00008200_0200.geojson",
+      "sha256": "32f67de4077ad48dc4ce3b273938250cab843072e5cb2e7f0fe29a92a544f077"
+    },
+    {
+      "offset": 8400,
+      "count": 200,
+      "file": "resume_00008400_0200.geojson",
+      "sha256": "b5c4aa6144752f941e82f8c1852a67d3d9387d57c6208b73fdae9fbfd576d766"
+    },
+    {
+      "offset": 8600,
+      "count": 200,
+      "file": "resume_00008600_0200.geojson",
+      "sha256": "c37827ecce90b4ae509b7eed03158051beca11cfb7fcbde80ec2d4655b1c4404"
+    },
+    {
+      "offset": 8800,
+      "count": 200,
+      "file": "resume_00008800_0200.geojson",
+      "sha256": "ccf056d97e0769ebe874a6280b6fb9f87dc1f34cb57c19bcd74f9829dac895f0"
+    },
+    {
+      "offset": 9000,
+      "count": 200,
+      "file": "resume_00009000_0200.geojson",
+      "sha256": "58c219689cd6f5580e3b13e2def40a388c9160bd44000f78d3b979347eb40725"
+    },
+    {
+      "offset": 9200,
+      "count": 200,
+      "file": "resume_00009200_0200.geojson",
+      "sha256": "ab5c878685d1a523955224234a8ca89a3322a8f12f86828bec93690d099af570"
+    },
+    {
+      "offset": 9400,
+      "count": 200,
+      "file": "resume_00009400_0200.geojson",
+      "sha256": "c692873c2e5baa3bc89105face3c5462f86f248b4589d0b9b14fc1e8bfee40f2"
+    },
+    {
+      "offset": 9600,
+      "count": 200,
+      "file": "resume_00009600_0200.geojson",
+      "sha256": "683370fb9f8179cbaa92b5480ec48e45e7099092920106b83e987a7d811d4cd0"
+    },
+    {
+      "offset": 9800,
+      "count": 200,
+      "file": "resume_00009800_0200.geojson",
+      "sha256": "5e677c0b89f01a6cc8842a3c7c2d03ec02f8b5aad13f1878ff1f5b09c8c27873"
+    },
+    {
+      "offset": 10000,
+      "count": 200,
+      "file": "resume_00010000_0200.geojson",
+      "sha256": "6dd244f6a2dd1631c3e9743105fe915d37324e981714151fd0056d3cd2487a88"
+    },
+    {
+      "offset": 10200,
+      "count": 200,
+      "file": "resume_00010200_0200.geojson",
+      "sha256": "fbe9aef1223c25b0fda9b0d3eae4334c11add450578426b39c2dd2d438aba357"
+    },
+    {
+      "offset": 10400,
+      "count": 200,
+      "file": "resume_00010400_0200.geojson",
+      "sha256": "c4933f9807ea35a00a9cf661f3d1a3f8402d4f8cde3a4a58a37412af3aacafaf"
+    },
+    {
+      "offset": 10600,
+      "count": 200,
+      "file": "resume_00010600_0200.geojson",
+      "sha256": "4ecfb59c3ac88bd7c80294f597bdbbc725b110c35159476b045643ffd2b929b1"
+    },
+    {
+      "offset": 10800,
+      "count": 200,
+      "file": "resume_00010800_0200.geojson",
+      "sha256": "0eda04021d1558859adeb8cae3c2159f97806d5e90c629004358b7a981ab7d21"
+    },
+    {
+      "offset": 11000,
+      "count": 200,
+      "file": "resume_00011000_0200.geojson",
+      "sha256": "32e4121eaa76417a1aeee332ee9059cdda94e9d0ead4b323315ae394ad973890"
+    },
+    {
+      "offset": 11200,
+      "count": 200,
+      "file": "resume_00011200_0200.geojson",
+      "sha256": "ced0ef8542012ecfdfe7d320c9b634c95ff4a8d89a2a984a3b48e570bfa66f1c"
+    },
+    {
+      "offset": 11400,
+      "count": 10,
+      "file": "resume_00011400_0010.geojson",
+      "sha256": "15d01324167407783295c43b3530b4b6592458b081d498d3dbe66c42929e6b09"
+    }
+  ],
+  "rows": 346,
+  "csv_sha256": "c4160430f0e9c166bc546b22f68f5eb3c34dd068939a02c4fc5921b5f1177ae8",
+  "positive_communes": 344,
+  "limitations": "Streamed original GeoJSON query without requested simplification. Historical coverage not commercial availability; overlapping polygons unioned."
+}

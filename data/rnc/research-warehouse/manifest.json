@@ -3,29 +3,29 @@
     {
       "file": "auditoria_completitud_rnc.csv",
       "bytes": 2134,
-      "sha256": "c9def258978fbb3665b12a0620c0c438484d1520ab82ede0ea58c2aaaf236604",
+      "sha256": "61a18445fc3cccea2e20fc5d4c20e8f3e039a27adb1d08b81e38958e6121d22f",
       "rows": 16
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
       "bytes": 4910,
-      "sha256": "2127f88c0b7211b8f31bd4de0c3e5d14a6168f702ab8866b0f11565b26898dc8"
+      "sha256": "43e75ead5506bb49d21a07fc6fc680d06994b6caa8d4f5e1a8327b935e642424"
     },
     {
       "file": "auditoria_historica_integridad.metadata.json",
       "bytes": 571,
-      "sha256": "178c6c92fe46f211784bab38c8d24fdb14fbe1cf912a548fbca30e510926ec7d"
+      "sha256": "5e2884d8e2f68f7bdc491eca58e29e3136b35b7ce7aee587bd1586125f468043"
     },
     {
       "file": "auditoria_historica_por_fuente.csv",
-      "bytes": 22447,
-      "sha256": "39dd9b293b237d3e52e5e078d91957686c7cb9aad58205d6115370867cc94a13",
+      "bytes": 24754,
+      "sha256": "331a6c3cc8458d433fa2097bc061565453da7601c1039af3952c697f3e68d24a",
       "rows": 125
     },
     {
       "file": "auditoria_historica_por_periodo.csv",
-      "bytes": 438,
-      "sha256": "dddf5741793263c9f20db94b351003e7cac009c568136f8cf7f581655361781a",
+      "bytes": 457,
+      "sha256": "a6796e6a4c613b0b4b9e2487025b008264a78eb9ab9100c7bcc9b84251be28ea",
       "rows": 7
     },
     {
@@ -121,14 +121,14 @@
     },
     {
       "file": "cobertura_historica_original_por_capa.csv",
-      "bytes": 3062330,
-      "sha256": "ee34ce4b292c32167d0ba42ea3027c1df3de3559030c369f68f4185d2ce366bb",
-      "rows": 12802
+      "bytes": 3140727,
+      "sha256": "9ace1fd28da7b29413e54146bb038c2689cf7279284ebc7709a4aea9e40120d2",
+      "rows": 13148
     },
     {
       "file": "cobertura_historica_original_por_capa.metadata.json",
       "bytes": 277,
-      "sha256": "7e64a891165fd039d8e86ce39bc5e435a7ff122a6bf785c3800bf46df1131d9a"
+      "sha256": "be4a5933f928b1de63f14fa44a5e99be98d0c9607f7071c7fda40328e265777c"
     },
     {
       "file": "cobertura_raster_control_adicional.csv",
@@ -144,9 +144,9 @@
     },
     {
       "file": "cobertura_territorial_original_long.csv",
-      "bytes": 1051056,
-      "sha256": "550e9e06a3556c2305f287bcb9413ba8a466f1795ec3eaa7d5c1d3d09fcaeb8e",
-      "rows": 6228
+      "bytes": 1110476,
+      "sha256": "fc02ed5556326372860b945aab9250873265727e8a77fbc0b3584a979aa09a95",
+      "rows": 6574
     },
     {
       "file": "Coberturas_dic_2023__23.csv",
@@ -626,6 +626,17 @@
       "sha256_before_line_ending_normalization": "34c121158eb79aa3fd086c22ce13a4d9e186d79cfe5bd47fb38f25426924d0fb"
     },
     {
+      "file": "Movistar_3g_2023-12.csv",
+      "bytes": 26829,
+      "sha256": "c4160430f0e9c166bc546b22f68f5eb3c34dd068939a02c4fc5921b5f1177ae8",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_3g_2023-12.metadata.json",
+      "bytes": 4682,
+      "sha256": "cc0b864990809a9952de8cc77f9a826f206b80809bd49dc51dc12bff84685d89"
+    },
+    {
       "file": "Movistar_4g_2022-12.csv",
       "bytes": 26196,
       "sha256": "9ca42c87de1781a10eb1fba40053cfbfd69c6687e1034292bbeadbe92d7ee6e9",
@@ -786,8 +797,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21555,
-      "sha256": "7cc584a283fc7988ae755d266783fe3474708a86abbac514155e726b64963119",
+      "bytes": 21564,
+      "sha256": "156d6018c8f9e1ff74e61f2cd931e9ff42f7579b4d1d8f6031d9a50c349941d9",
       "rows": 125
     },
     {

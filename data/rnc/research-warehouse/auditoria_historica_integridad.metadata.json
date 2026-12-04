@@ -1,9 +1,9 @@
 {
   "files": {
-    "auditoria_historica_por_fuente.csv": "39dd9b293b237d3e52e5e078d91957686c7cb9aad58205d6115370867cc94a13",
-    "auditoria_historica_por_periodo.csv": "dddf5741793263c9f20db94b351003e7cac009c568136f8cf7f581655361781a"
+    "auditoria_historica_por_fuente.csv": "331a6c3cc8458d433fa2097bc061565453da7601c1039af3952c697f3e68d24a",
+    "auditoria_historica_por_periodo.csv": "a6796e6a4c613b0b4b9e2487025b008264a78eb9ab9100c7bcc9b84251be28ea"
   },
-  "validated_sources": 13,
+  "validated_sources": 38,
   "target_sources": 125,
   "notes": "Source feature counts are not unique across overlapping bands and layers. Completion by source-layer is distinct from completion weighted by feature count. CSV integrity, metadata and batch counts validated; this does not independently re-download raw geometries."
 }
