@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "11",
+      "completado_validado": "12",
       "unidad": "capas",
-      "porcentaje": "8.8",
+      "porcentaje": "9.6",
       "criterio": "Matriz comunal completa."
     },
     {
@@ -84,37 +84,37 @@
     {
       "familia": "Geometría vectorial PBF 4G",
       "universo_objetivo": 1035,
-      "completado_validado": 0,
+      "completado_validado": 345,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 0.0,
+      "porcentaje": 33.333333,
       "criterio": "Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
     },
     {
       "familia": "Geometría vectorial 4G/5G original o cuantizada",
       "universo_objetivo": 2760,
-      "completado_validado": 1725,
+      "completado_validado": 2070,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 62.5,
+      "porcentaje": 75.0,
       "criterio": "No incluye estimaciones raster."
     },
     {
       "familia": "Disponibilidad matriz 4G/5G original o estimada",
       "universo_objetivo": 2760,
-      "completado_validado": 2757,
+      "completado_validado": 2760,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 99.891304,
+      "porcentaje": 100.0,
       "criterio": "Separación estricta de métodos, faltantes explícitos."
     },
     {
       "familia": "Disponibilidad matriz 4G/5G con control positivo",
       "universo_objetivo": 2760,
-      "completado_validado": 2511,
+      "completado_validado": 2594,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 90.978261,
+      "porcentaje": 93.985507,
       "criterio": "Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
     }
   ],
-  "csv_sha256": "81a7396bd3d9246b144941211a908310f67d47a91838a2b73ad75087deb8eaed",
+  "csv_sha256": "ede788412d35b0b6f9090f27a80b68b4a997dd88e0a055eb9548247cf3f423cf",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

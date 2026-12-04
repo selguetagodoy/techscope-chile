@@ -2,11 +2,11 @@
   "rows": 2768,
   "status_counts": {
     "original_preliminar": 1725,
-    "estimacion_control_no_positivo_o_pendiente": 246,
-    "estimacion_control_positivo": 786,
-    "sin_geometria_comunal": 8,
-    "pendiente": 3
+    "vector_pbf_cuantizado_validado": 345,
+    "estimacion_control_no_positivo_o_pendiente": 166,
+    "estimacion_control_positivo": 524,
+    "sin_geometria_comunal": 8
   },
-  "csv_sha256": "ec9c38b28b9526476d41e49bd1e2d9deb888d6625473b8af472e27184a067dd2",
+  "csv_sha256": "e4393843048f5f939d6e33df8448ec9da30adc797a618dea24e15fd3dec9792a",
   "notes": "Separate vector original, quantized vector, raster estimates and null. No commercial coverage. Raster source table retained separately even where quantized geometry now exists."
 }

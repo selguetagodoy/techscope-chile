@@ -1,0 +1,7 @@
+{
+  "rows": 346,
+  "source_control": "Claro_5G_pbf_comunal.metadata.json",
+  "control_max_error_pp": 1.0000000116860974e-06,
+  "csv_sha256": "cc5937fb552501795c5f09d8b2071b6f037e0df3a332a7807243af2c0275b4b8",
+  "limitations": "Vector geometries decoded from public quantized PBF response, not identical original GeoJSON representations. Preserve separate method flags; control is a different layer."
+}

@@ -1,0 +1,15 @@
+{
+  "rows": 345,
+  "csv_sha256": "a1c5f179f99466f57c3b1c9ba963492bdb96b318bdc230bd8a610357355c18a7",
+  "summary": [
+    {
+      "operador": "Entel",
+      "comunas_con_ambos_metodos": 345,
+      "mae_pp": 0.00639,
+      "mediana_pp": 0.003504,
+      "p95_empirico_pp": 0.020842,
+      "max_error_pp": 0.040368
+    }
+  ],
+  "notes": "Comparison between two different representations of source coverage: quantized vector and rendered-map estimate. No inference of commercial coverage or statistical uncertainty."
+}

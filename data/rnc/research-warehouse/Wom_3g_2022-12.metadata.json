@@ -1,0 +1,61 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Coberturas_diciembre_2022/MapServer/35",
+  "source_count": 16,
+  "period_nominal": "2022-12",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": "EPSG:6933",
+  "batches": [
+    {
+      "start": 0,
+      "count": 2,
+      "sha256_http": "ba9dc9583b072f26b5e11795a0506065de86f9262d3c12b5f16874559bba21de",
+      "bytes": 13986410
+    },
+    {
+      "start": 2,
+      "count": 2,
+      "sha256_http": "8fc274dc2d8e6770bd2e7ab26b456a1cfcfd114f78fd7334fd4a8d17f8fa07cb",
+      "bytes": 34694902
+    },
+    {
+      "start": 4,
+      "count": 2,
+      "sha256_http": "066810d965725461f7d64baceffaefc7966bfc4f820a390b4007610875633752",
+      "bytes": 90599092
+    },
+    {
+      "start": 6,
+      "count": 2,
+      "sha256_http": "5ca9b9b819c792cecbcd451393a806a4edf072ca74cf8d6cce982eab2d24c7bc",
+      "bytes": 108442563
+    },
+    {
+      "start": 8,
+      "count": 2,
+      "sha256_http": "93b1065cf2e4df1fa2d423ea0d79117214188476b318300f251fb8b5a8bfb1f6",
+      "bytes": 87489990
+    },
+    {
+      "start": 10,
+      "count": 2,
+      "sha256_http": "077ed637813070ca79ab37d813beb98f0ecd93f93a9f36f5f59d49be65749c0f",
+      "bytes": 7989528
+    },
+    {
+      "start": 12,
+      "count": 2,
+      "sha256_http": "a06dd9e8dcbc3386988c8c1f159c49a0d8b2296e356b780695b8e219aa6e8410",
+      "bytes": 74098818
+    },
+    {
+      "start": 14,
+      "count": 2,
+      "sha256_http": "fae84233477d506c0b147298f87ed253da5cb8cd4f42d183b4afe9a0e49901e9",
+      "bytes": 43694221
+    }
+  ],
+  "csv_sha256": "0623532f27e8be2044f2c4e4ca7f8993ba5885f6d0ef056dc797d5a7fc529836",
+  "rows": 346,
+  "positive_communes": 319,
+  "limitations": "Original query without requested simplification; historical scope and completeness not homologated; not commercial or population coverage."
+}
