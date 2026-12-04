@@ -33,11 +33,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 01402,Camiña,Tarapacá,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 01403,Colchane,Tarapacá,Claro,4G,2025-06,0.058249,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 01403,Colchane,Tarapacá,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-01403,Colchane,Tarapacá,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+01403,Colchane,Tarapacá,Entel,4G,2025-06,2.593806,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,24.463,3.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,544e9135e4b9ed3d050be3b98dd530c54c303e7ef18542333646260f421678db
 01403,Colchane,Tarapacá,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-01403,Colchane,Tarapacá,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+01403,Colchane,Tarapacá,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,24.463,3.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 01403,Colchane,Tarapacá,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-01403,Colchane,Tarapacá,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+01403,Colchane,Tarapacá,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,24.463,3.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 01403,Colchane,Tarapacá,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 01404,Huara,Tarapacá,Claro,4G,2025-06,1.272491,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 01404,Huara,Tarapacá,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -57,11 +57,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 01405,Pica,Tarapacá,Wom,5G,2025-06,0.229936,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02101,Antofagasta,Antofagasta,Claro,4G,2025-06,1.2122,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02101,Antofagasta,Antofagasta,Claro,5G,2025-06,0.000712,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02101,Antofagasta,Antofagasta,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+02101,Antofagasta,Antofagasta,Entel,4G,2025-06,2.915023,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,82.179,0.000468,-6.7e-05,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,d274e13962a9f851bef4f8e432938be8e473dc68d07d2039c80c83345775731a
 02101,Antofagasta,Antofagasta,Entel,5G,2025-06,0.094029,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02101,Antofagasta,Antofagasta,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+02101,Antofagasta,Antofagasta,Movistar,4G,2025-06,1.508376,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,82.179,0.000468,-6.7e-05,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,5766ff51ac260056cdd98de035ce0873a77fcf2ee352b3e16118e8ce72f4118d
 02101,Antofagasta,Antofagasta,Movistar,5G,2025-06,0.209738,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02101,Antofagasta,Antofagasta,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+02101,Antofagasta,Antofagasta,Wom,4G,2025-06,0.126827,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,82.179,0.000468,-6.7e-05,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,be59956e582fe0dbf13f79f88c7b7b3babc9d5712c8b99cefdc15129ce1ae537
 02101,Antofagasta,Antofagasta,Wom,5G,2025-06,0.124025,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02102,Mejillones,Antofagasta,Claro,4G,2025-06,2.284458,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02102,Mejillones,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -73,19 +73,19 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 02102,Mejillones,Antofagasta,Wom,5G,2025-06,1.082789,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02103,Sierra Gorda,Antofagasta,Claro,4G,2025-06,2.985678,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02103,Sierra Gorda,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02103,Sierra Gorda,Antofagasta,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+02103,Sierra Gorda,Antofagasta,Entel,4G,2025-06,6.482063,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,0.000199,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,a59af2210e068447ab2c595fb4268b9b92df0bb5c71ac9e779e70b231d325318
 02103,Sierra Gorda,Antofagasta,Entel,5G,2025-06,0.129277,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02103,Sierra Gorda,Antofagasta,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+02103,Sierra Gorda,Antofagasta,Movistar,4G,2025-06,2.7771,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,0.000199,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,53dc1155a8bac20c715da3fea5d87ce73121a2235c233cf62f091194517b0f5f
 02103,Sierra Gorda,Antofagasta,Movistar,5G,2025-06,0.444447,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02103,Sierra Gorda,Antofagasta,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+02103,Sierra Gorda,Antofagasta,Wom,4G,2025-06,0.251205,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,0.000199,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,95b5a11f2e6d5b8884eb92637d5340b06583874d02dc15cfb6986302bc8eab50
 02103,Sierra Gorda,Antofagasta,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02104,Taltal,Antofagasta,Claro,4G,2025-06,0.102302,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02104,Taltal,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02104,Taltal,Antofagasta,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+02104,Taltal,Antofagasta,Entel,4G,2025-06,1.966439,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,43.361,0.000481,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,52b1909ba3eb3cdd4a1686b98fb0488afc2f454576f5bcbcdd31d69dff43da51
 02104,Taltal,Antofagasta,Entel,5G,2025-06,0.132273,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02104,Taltal,Antofagasta,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+02104,Taltal,Antofagasta,Movistar,4G,2025-06,0.266421,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,43.361,0.000481,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,a2206d508ca8a5e3875c4c1b45fcb56d0b0ebf7efdb91b0385d88c53d107f1af
 02104,Taltal,Antofagasta,Movistar,5G,2025-06,0.209524,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02104,Taltal,Antofagasta,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+02104,Taltal,Antofagasta,Wom,4G,2025-06,0.642521,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,43.361,0.000481,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,50e43ec651ae1bba72017d3d1c3f3014f33ccc1078738340ad24d1c7a73d8b99
 02104,Taltal,Antofagasta,Wom,5G,2025-06,0.340533,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02201,Calama,Antofagasta,Claro,4G,2025-06,1.33103,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02201,Calama,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -105,11 +105,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 02202,Ollagüe,Antofagasta,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02203,San Pedro de Atacama,Antofagasta,Claro,4G,2025-06,0.908067,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02203,San Pedro de Atacama,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02203,San Pedro de Atacama,Antofagasta,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+02203,San Pedro de Atacama,Antofagasta,Entel,4G,2025-06,4.969977,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,8.4e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,a59af2210e068447ab2c595fb4268b9b92df0bb5c71ac9e779e70b231d325318
 02203,San Pedro de Atacama,Antofagasta,Entel,5G,2025-06,0.25468,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02203,San Pedro de Atacama,Antofagasta,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+02203,San Pedro de Atacama,Antofagasta,Movistar,4G,2025-06,0.319032,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,8.4e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,53dc1155a8bac20c715da3fea5d87ce73121a2235c233cf62f091194517b0f5f
 02203,San Pedro de Atacama,Antofagasta,Movistar,5G,2025-06,0.095403,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-02203,San Pedro de Atacama,Antofagasta,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+02203,San Pedro de Atacama,Antofagasta,Wom,4G,2025-06,0.106981,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,73.464,8.4e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,95b5a11f2e6d5b8884eb92637d5340b06583874d02dc15cfb6986302bc8eab50
 02203,San Pedro de Atacama,Antofagasta,Wom,5G,2025-06,0.108764,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 02301,Tocopilla,Antofagasta,Claro,4G,2025-06,1.411707,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 02301,Tocopilla,Antofagasta,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -129,19 +129,19 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 02302,María Elena,Antofagasta,Wom,5G,2025-06,0.41741,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03101,Copiapó,Atacama,Claro,4G,2025-06,0.781257,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03101,Copiapó,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03101,Copiapó,Atacama,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+03101,Copiapó,Atacama,Entel,4G,2025-06,4.17238,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000883,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,8880b37fb5b6b5562e8adfeadcd5c653531a5d4ce68c3d20a6db8f02d7dad38c
 03101,Copiapó,Atacama,Entel,5G,2025-06,0.366318,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03101,Copiapó,Atacama,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+03101,Copiapó,Atacama,Movistar,4G,2025-06,1.640975,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000883,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,6e720ac908d315e047c3909237afd1e19334d37f7bed12207897456df0f0daca
 03101,Copiapó,Atacama,Movistar,5G,2025-06,0.286154,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03101,Copiapó,Atacama,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+03101,Copiapó,Atacama,Wom,4G,2025-06,0.795696,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000883,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,a15a6c057c58215a6a4cbe757796d49090e737fa8058987c20a21679f2f7c739
 03101,Copiapó,Atacama,Wom,5G,2025-06,0.209413,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03102,Caldera,Atacama,Claro,4G,2025-06,2.728247,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03102,Caldera,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03102,Caldera,Atacama,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+03102,Caldera,Atacama,Entel,4G,2025-06,5.674111,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.001829,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,8880b37fb5b6b5562e8adfeadcd5c653531a5d4ce68c3d20a6db8f02d7dad38c
 03102,Caldera,Atacama,Entel,5G,2025-06,1.792104,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03102,Caldera,Atacama,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+03102,Caldera,Atacama,Movistar,4G,2025-06,4.503503,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.001829,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,6e720ac908d315e047c3909237afd1e19334d37f7bed12207897456df0f0daca
 03102,Caldera,Atacama,Movistar,5G,2025-06,1.38666,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03102,Caldera,Atacama,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+03102,Caldera,Atacama,Wom,4G,2025-06,0.181165,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.001829,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,a15a6c057c58215a6a4cbe757796d49090e737fa8058987c20a21679f2f7c739
 03102,Caldera,Atacama,Wom,5G,2025-06,0.14085,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03103,Tierra Amarilla,Atacama,Claro,4G,2025-06,0.691381,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03103,Tierra Amarilla,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -153,19 +153,19 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 03103,Tierra Amarilla,Atacama,Wom,5G,2025-06,0.030565,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03201,Chañaral,Atacama,Claro,4G,2025-06,1.693042,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03201,Chañaral,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03201,Chañaral,Atacama,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+03201,Chañaral,Atacama,Entel,4G,2025-06,1.759072,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000567,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,8880b37fb5b6b5562e8adfeadcd5c653531a5d4ce68c3d20a6db8f02d7dad38c
 03201,Chañaral,Atacama,Entel,5G,2025-06,0.628162,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03201,Chañaral,Atacama,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+03201,Chañaral,Atacama,Movistar,4G,2025-06,2.626141,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000567,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,6e720ac908d315e047c3909237afd1e19334d37f7bed12207897456df0f0daca
 03201,Chañaral,Atacama,Movistar,5G,2025-06,0.768566,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03201,Chañaral,Atacama,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+03201,Chañaral,Atacama,Wom,4G,2025-06,0.351818,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,69.224,0.000567,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,a15a6c057c58215a6a4cbe757796d49090e737fa8058987c20a21679f2f7c739
 03201,Chañaral,Atacama,Wom,5G,2025-06,0.32337,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03202,Diego de Almagro,Atacama,Claro,4G,2025-06,0.992608,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03202,Diego de Almagro,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03202,Diego de Almagro,Atacama,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+03202,Diego de Almagro,Atacama,Entel,4G,2025-06,1.613952,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,46.778,4.2e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,0e468c7c2e7e946549b6e38a1254bde0baf5b848419f24e8245e90ddd59abd9f
 03202,Diego de Almagro,Atacama,Entel,5G,2025-06,0.126394,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03202,Diego de Almagro,Atacama,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+03202,Diego de Almagro,Atacama,Movistar,4G,2025-06,1.691874,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,46.778,4.2e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,50367f5052b00feb7ffc6581cd332ea3b79b50262fb2a5426c85566dafea1c57
 03202,Diego de Almagro,Atacama,Movistar,5G,2025-06,0.167198,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-03202,Diego de Almagro,Atacama,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+03202,Diego de Almagro,Atacama,Wom,4G,2025-06,0.241322,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,46.778,4.2e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,c96746733d09b9c1d5e8073649f4f44e7f90e38240156b308ba2d9ce3af8f42f
 03202,Diego de Almagro,Atacama,Wom,5G,2025-06,0.242185,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 03301,Vallenar,Atacama,Claro,4G,2025-06,3.201489,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 03301,Vallenar,Atacama,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -225,11 +225,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 04103,Andacollo,Coquimbo,Wom,5G,2025-06,4.300017,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 04104,La Higuera,Coquimbo,Claro,4G,2025-06,1.763593,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 04104,La Higuera,Coquimbo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04104,La Higuera,Coquimbo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+04104,La Higuera,Coquimbo,Entel,4G,2025-06,9.328142,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.002288,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,1f172f89134d2b3a51ecf577e9ba8751584e416f441429e2b7b409feb2cc29e5
 04104,La Higuera,Coquimbo,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04104,La Higuera,Coquimbo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+04104,La Higuera,Coquimbo,Movistar,4G,2025-06,0.783704,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.002288,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,d1424a88d2b4ab498969640a1b35430cff9d93a8ca7de14d569ac9a3ef038631
 04104,La Higuera,Coquimbo,Movistar,5G,2025-06,0.524204,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04104,La Higuera,Coquimbo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+04104,La Higuera,Coquimbo,Wom,4G,2025-06,2.838369,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.002288,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,e550a0d6a83b2a287f4bcb51841f6c6af729e6c6e8fc4116c5060455a9f84a5d
 04104,La Higuera,Coquimbo,Wom,5G,2025-06,0.596015,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 04105,Paiguano,Coquimbo,Claro,4G,2025-06,2.980533,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 04105,Paiguano,Coquimbo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -241,11 +241,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 04105,Paiguano,Coquimbo,Wom,5G,2025-06,0.633872,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 04106,Vicuña,Coquimbo,Claro,4G,2025-06,1.874916,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 04106,Vicuña,Coquimbo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04106,Vicuña,Coquimbo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+04106,Vicuña,Coquimbo,Entel,4G,2025-06,6.546391,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.000433,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,1f172f89134d2b3a51ecf577e9ba8751584e416f441429e2b7b409feb2cc29e5
 04106,Vicuña,Coquimbo,Entel,5G,2025-06,0.297715,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04106,Vicuña,Coquimbo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+04106,Vicuña,Coquimbo,Movistar,4G,2025-06,0.809936,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.000433,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,d1424a88d2b4ab498969640a1b35430cff9d93a8ca7de14d569ac9a3ef038631
 04106,Vicuña,Coquimbo,Movistar,5G,2025-06,0.35204,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-04106,Vicuña,Coquimbo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+04106,Vicuña,Coquimbo,Wom,4G,2025-06,0.875631,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,41.89,0.000433,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,e550a0d6a83b2a287f4bcb51841f6c6af729e6c6e8fc4116c5060455a9f84a5d
 04106,Vicuña,Coquimbo,Wom,5G,2025-06,0.621123,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 04201,Illapel,Coquimbo,Claro,4G,2025-06,7.101715,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 04201,Illapel,Coquimbo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -377,11 +377,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 05109,Viña del Mar,Valparaíso,Wom,5G,2025-06,35.989788,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 05201,Isla de Pascua,Valparaíso,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 05201,Isla de Pascua,Valparaíso,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-05201,Isla de Pascua,Valparaíso,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+05201,Isla de Pascua,Valparaíso,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,98.381,0.086109,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 05201,Isla de Pascua,Valparaíso,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-05201,Isla de Pascua,Valparaíso,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+05201,Isla de Pascua,Valparaíso,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,98.381,0.086109,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 05201,Isla de Pascua,Valparaíso,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-05201,Isla de Pascua,Valparaíso,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+05201,Isla de Pascua,Valparaíso,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,98.381,0.086109,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 05201,Isla de Pascua,Valparaíso,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 05301,Los Andes,Valparaíso,Claro,4G,2025-06,6.875441,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 05301,Los Andes,Valparaíso,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -1889,115 +1889,115 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 10404,Palena,Los Lagos,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,4.732852,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,8.756495,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001811,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,293f9a97fdbee13c5788b5e09c9d27fd87dd0fda9fe473c5f9e92b8729aa3df0
 11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.588681,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,3.905847,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001811,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,dab365910164413d312d490d82a9188405d48738476492927f7f8fff394f56d5
 11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.593714,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.511414,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001811,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,47779ef6a4407c69f28dc2d7d1698efa43a1915673cd9189abbcd7ccfe353532
 11101,Coihaique,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.538109,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001784,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,293f9a97fdbee13c5788b5e09c9d27fd87dd0fda9fe473c5f9e92b8729aa3df0
 11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,1.560207,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001784,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,dab365910164413d312d490d82a9188405d48738476492927f7f8fff394f56d5
 11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.265723,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,1.088281,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.001784,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,47779ef6a4407c69f28dc2d7d1698efa43a1915673cd9189abbcd7ccfe353532
 11102,Lago Verde,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.429593,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.35247,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,88.719,0.001127,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,1d8f91f4b7d3c7b76e55cbb6ff757baa470fedea7d6b741f6ea1ac89271e0476
 11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.099002,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,0.491729,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,88.719,0.001127,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,3e0f09b3d3230a3b16aecea25501b120d25a7801f82f96b6ddf716a2ab4f6af9
 11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.100323,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.160087,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,88.719,0.001127,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,f5055de711976cc828743267b188e4a8265f38668c861f892983e8c8ae6b0bc0
 11201,Aisén,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.08384,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.58777,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.400815,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,75.797,0.00157,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,dcef97e38345de499fbe0dd15637f29b1c86294e87f59e0a4f91ccd03876f3aa
 11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.015418,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,0.48456,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,75.797,0.00157,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,590c403546150f1c9a09ac90ad70117c924404461515de8fd8981fcaeb631fc6
 11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.103157,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.273432,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,75.797,0.00157,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,c4a2c54edbef1c0cca32376841b3536829340c57f492efef207bc405cdac3e84
 11202,Cisnes,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.026301,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.338148,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.018204,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,293f9a97fdbee13c5788b5e09c9d27fd87dd0fda9fe473c5f9e92b8729aa3df0
 11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,5.228593,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.018204,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,dab365910164413d312d490d82a9188405d48738476492927f7f8fff394f56d5
 11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,74.085,0.018204,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,47779ef6a4407c69f28dc2d7d1698efa43a1915673cd9189abbcd7ccfe353532
 11203,Guaitecas,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.645538,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.476691,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000287,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,c5bf566e256dd20750d4fc972de178f1fa0eb3646c92380355c4c78dd749dbcf
 11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.062055,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,0.887492,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000287,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,da499fb63738f2bdfb446dde273bb189519baec3dd167e3a0102cbb4c1911c21
 11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.183196,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000287,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,aab697f15dcefae70a7ddd3e7832478acc0d3e968b799cfa5b8499bdd83af4d7
 11301,Cochrane,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.003,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,c5bf566e256dd20750d4fc972de178f1fa0eb3646c92380355c4c78dd749dbcf
 11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.003,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,da499fb63738f2bdfb446dde273bb189519baec3dd167e3a0102cbb4c1911c21
 11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.003,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,aab697f15dcefae70a7ddd3e7832478acc0d3e968b799cfa5b8499bdd83af4d7
 11302,O'Higgins,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,0.064476,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,63.366,9.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,fecbc0ee2b50aa6baa8ac82e7fb5c8c57787a074a0cf4766a00a2166ad72d995
 11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,63.366,9.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,63.366,9.7e-05,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,addaa45492b050e29a705f3ceeb7b08e8f25211f733181499bbc1239c1f67030
 11303,Tortel,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,1.113567,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,1.745564,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000896,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,c5bf566e256dd20750d4fc972de178f1fa0eb3646c92380355c4c78dd749dbcf
 11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,1.122313,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,2.22455,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000896,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,da499fb63738f2bdfb446dde273bb189519baec3dd167e3a0102cbb4c1911c21
 11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.505157,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,1.330292,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000896,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,aab697f15dcefae70a7ddd3e7832478acc0d3e968b799cfa5b8499bdd83af4d7
 11401,Chile Chico,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.792835,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Claro,4G,2025-06,1.030693,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Entel,4G,2025-06,5.095969,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000319,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,c5bf566e256dd20750d4fc972de178f1fa0eb3646c92380355c4c78dd749dbcf
 11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Entel,5G,2025-06,1.317536,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Movistar,4G,2025-06,1.851297,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000319,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,da499fb63738f2bdfb446dde273bb189519baec3dd167e3a0102cbb4c1911c21
 11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Movistar,5G,2025-06,0.151455,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Wom,4G,2025-06,0.629656,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,71.133,0.000319,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,aab697f15dcefae70a7ddd3e7832478acc0d3e968b799cfa5b8499bdd83af4d7
 11402,Río Ibáñez,Aysén del General Carlos Ibáñez del Campo,Wom,5G,2025-06,0.200909,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12101,Punta Arenas,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,1.348219,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12101,Punta Arenas,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12101,Punta Arenas,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12101,Punta Arenas,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,1.342182,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,108.915,0.002674,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,97bfdbf060aa649097e6828480d514816380002f7671248018744a089efb7691
 12101,Punta Arenas,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.117604,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12101,Punta Arenas,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12101,Punta Arenas,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.327357,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,108.915,0.002674,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,71143be5cdbeec0ec9e756db1c2d509c2e072c7dbda978cd84a6b871cfd5a6a4
 12101,Punta Arenas,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.143612,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12101,Punta Arenas,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12101,Punta Arenas,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.795644,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,108.915,0.002674,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,ef1638fbc9ac3eb82f1664673ed3a2c193547500ff71feba426732208cfc5aba
 12101,Punta Arenas,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.321068,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,1.540431,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,1.237241,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.059082,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,bcfa7190bd06dd3213139cacebfeb94e741b6869e66d19159bd5d79aa99ebc26
 12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,2.050891,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.059082,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,8d7742f6d059260c9fe5a3374052165ad24312fa8a0d17bebf1f2e0ef70c244e
 12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.514571,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.059082,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,52b085686a7ec021c3a0ebde645c21a62c4606a4e933829d34791fc8c75d6245
 12102,Laguna Blanca,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12103,Río Verde,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.061385,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12103,Río Verde,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12103,Río Verde,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12103,Río Verde,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.002474,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,afed2320b2349e93c0f7d13016f798417ab7346a352d0ec8afe72305ad0a2e4e
 12103,Río Verde,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12103,Río Verde,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12103,Río Verde,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.889723,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.002474,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,feec5646978ffbbb5e692e5025a9cb7a1d0f658c67c519090545d9a9f3f52825
 12103,Río Verde,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.155014,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12103,Río Verde,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12103,Río Verde,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.002474,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,7ad3c352832ccce02254dc7b224b83de447fcb563be8d33a83af2bf75441b3e1
 12103,Río Verde,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,1.566659,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12104,San Gregorio,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12104,San Gregorio,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,1.034894,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.002634,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,bcfa7190bd06dd3213139cacebfeb94e741b6869e66d19159bd5d79aa99ebc26
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12104,San Gregorio,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12104,San Gregorio,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.002634,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,8d7742f6d059260c9fe5a3374052165ad24312fa8a0d17bebf1f2e0ef70c244e
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.529361,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12104,San Gregorio,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12104,San Gregorio,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.913211,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.002634,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,52b085686a7ec021c3a0ebde645c21a62c4606a4e933829d34791fc8c75d6245
 12104,San Gregorio,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12201,Cabo de Hornos,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -2017,27 +2017,27 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 12202,Antártica,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,,sin_dato,sin_geometria_comunal,,,,,,
 12301,Porvenir,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,1.413854,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12301,Porvenir,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12301,Porvenir,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12301,Porvenir,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,0.382058,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.023537,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,bcfa7190bd06dd3213139cacebfeb94e741b6869e66d19159bd5d79aa99ebc26
 12301,Porvenir,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.497206,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12301,Porvenir,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12301,Porvenir,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.043116,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.023537,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,8d7742f6d059260c9fe5a3374052165ad24312fa8a0d17bebf1f2e0ef70c244e
 12301,Porvenir,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.23958,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12301,Porvenir,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12301,Porvenir,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.171715,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.023537,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,52b085686a7ec021c3a0ebde645c21a62c4606a4e933829d34791fc8c75d6245
 12301,Porvenir,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.208001,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12302,Primavera,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,2.92981,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12302,Primavera,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12302,Primavera,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12302,Primavera,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,1.494034,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.004688,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,bcfa7190bd06dd3213139cacebfeb94e741b6869e66d19159bd5d79aa99ebc26
 12302,Primavera,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12302,Primavera,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12302,Primavera,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.057771,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.004688,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,8d7742f6d059260c9fe5a3374052165ad24312fa8a0d17bebf1f2e0ef70c244e
 12302,Primavera,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.323393,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12302,Primavera,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12302,Primavera,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.004688,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,52b085686a7ec021c3a0ebde645c21a62c4606a4e933829d34791fc8c75d6245
 12302,Primavera,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12303,Timaukel,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12303,Timaukel,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12303,Timaukel,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12303,Timaukel,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.008569,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,bcfa7190bd06dd3213139cacebfeb94e741b6869e66d19159bd5d79aa99ebc26
 12303,Timaukel,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12303,Timaukel,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12303,Timaukel,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.008569,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,8d7742f6d059260c9fe5a3374052165ad24312fa8a0d17bebf1f2e0ef70c244e
 12303,Timaukel,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.094776,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12303,Timaukel,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12303,Timaukel,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.336891,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,78.409,0.008569,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,52b085686a7ec021c3a0ebde645c21a62c4606a4e933829d34791fc8c75d6245
 12303,Timaukel,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12401,Natales,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.22256,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12401,Natales,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -2049,11 +2049,11 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 12401,Natales,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.018368,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 12402,Torres del Paine,Magallanes y de la Antártica Chilena,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 12402,Torres del Paine,Magallanes y de la Antártica Chilena,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12402,Torres del Paine,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+12402,Torres del Paine,Magallanes y de la Antártica Chilena,Entel,4G,2025-06,7.659929,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.000525,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,afed2320b2349e93c0f7d13016f798417ab7346a352d0ec8afe72305ad0a2e4e
 12402,Torres del Paine,Magallanes y de la Antártica Chilena,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12402,Torres del Paine,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+12402,Torres del Paine,Magallanes y de la Antártica Chilena,Movistar,4G,2025-06,0.962571,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.000525,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,feec5646978ffbbb5e692e5025a9cb7a1d0f658c67c519090545d9a9f3f52825
 12402,Torres del Paine,Magallanes y de la Antártica Chilena,Movistar,5G,2025-06,0.070121,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-12402,Torres del Paine,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+12402,Torres del Paine,Magallanes y de la Antártica Chilena,Wom,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,61.396,0.000525,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,7ad3c352832ccce02254dc7b224b83de447fcb563be8d33a83af2bf75441b3e1
 12402,Torres del Paine,Magallanes y de la Antártica Chilena,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 13101,Santiago,Metropolitana de Santiago,Claro,4G,2025-06,99.359657,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 13101,Santiago,Metropolitana de Santiago,Claro,5G,2025-06,67.733012,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
@@ -2569,35 +2569,35 @@ codigo_comuna,comuna,region,operador,tecnologia,periodo_nominal,superficie_cubie
 14204,Río Bueno,Los Ríos,Wom,5G,2025-06,0.731675,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 15101,Arica,Arica y Parinacota,Claro,4G,2025-06,3.080228,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 15101,Arica,Arica y Parinacota,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15101,Arica,Arica y Parinacota,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+15101,Arica,Arica y Parinacota,Entel,4G,2025-06,13.4008,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001443,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,9413a35c0a15f243982beed8c3b477e68fa8e29a1a900d452bfc942dfdf1b541
 15101,Arica,Arica y Parinacota,Entel,5G,2025-06,0.690543,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15101,Arica,Arica y Parinacota,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+15101,Arica,Arica y Parinacota,Movistar,4G,2025-06,4.51613,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001443,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,9a5a77e585c111fc5f33b49b06c7890ab86e9c021e8a111d44c028b14a037e47
 15101,Arica,Arica y Parinacota,Movistar,5G,2025-06,0.73474,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15101,Arica,Arica y Parinacota,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+15101,Arica,Arica y Parinacota,Wom,4G,2025-06,3.414983,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001443,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,10b1478e34eb57783f9f19f477feb08122f32a9fe94d7c9cfcde6deccdba1dff
 15101,Arica,Arica y Parinacota,Wom,5G,2025-06,1.216656,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 15102,Camarones,Arica y Parinacota,Claro,4G,2025-06,4.01859,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 15102,Camarones,Arica y Parinacota,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15102,Camarones,Arica y Parinacota,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+15102,Camarones,Arica y Parinacota,Entel,4G,2025-06,6.090582,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001379,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,9413a35c0a15f243982beed8c3b477e68fa8e29a1a900d452bfc942dfdf1b541
 15102,Camarones,Arica y Parinacota,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15102,Camarones,Arica y Parinacota,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+15102,Camarones,Arica y Parinacota,Movistar,4G,2025-06,0.272893,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001379,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,9a5a77e585c111fc5f33b49b06c7890ab86e9c021e8a111d44c028b14a037e47
 15102,Camarones,Arica y Parinacota,Movistar,5G,2025-06,1.181027,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15102,Camarones,Arica y Parinacota,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+15102,Camarones,Arica y Parinacota,Wom,4G,2025-06,1.093092,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.001379,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,10b1478e34eb57783f9f19f477feb08122f32a9fe94d7c9cfcde6deccdba1dff
 15102,Camarones,Arica y Parinacota,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 15201,Putre,Arica y Parinacota,Claro,4G,2025-06,0.878814,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 15201,Putre,Arica y Parinacota,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15201,Putre,Arica y Parinacota,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+15201,Putre,Arica y Parinacota,Entel,4G,2025-06,0.840656,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.000348,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,9413a35c0a15f243982beed8c3b477e68fa8e29a1a900d452bfc942dfdf1b541
 15201,Putre,Arica y Parinacota,Entel,5G,2025-06,0.201682,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15201,Putre,Arica y Parinacota,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+15201,Putre,Arica y Parinacota,Movistar,4G,2025-06,0.550314,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.000348,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,9a5a77e585c111fc5f33b49b06c7890ab86e9c021e8a111d44c028b14a037e47
 15201,Putre,Arica y Parinacota,Movistar,5G,2025-06,0.23456,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15201,Putre,Arica y Parinacota,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+15201,Putre,Arica y Parinacota,Wom,4G,2025-06,0.264624,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.000348,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,10b1478e34eb57783f9f19f477feb08122f32a9fe94d7c9cfcde6deccdba1dff
 15201,Putre,Arica y Parinacota,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 15202,General Lagos,Arica y Parinacota,Claro,4G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 15202,General Lagos,Arica y Parinacota,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15202,General Lagos,Arica y Parinacota,Entel,4G,2025-06,,sin_dato,pendiente,,,,,,
+15202,General Lagos,Arica y Parinacota,Entel,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.005091,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/export,9413a35c0a15f243982beed8c3b477e68fa8e29a1a900d452bfc942dfdf1b541
 15202,General Lagos,Arica y Parinacota,Entel,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15202,General Lagos,Arica y Parinacota,Movistar,4G,2025-06,,sin_dato,pendiente,,,,,,
+15202,General Lagos,Arica y Parinacota,Movistar,4G,2025-06,0.0,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.005091,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/export,9a5a77e585c111fc5f33b49b06c7890ab86e9c021e8a111d44c028b14a037e47
 15202,General Lagos,Arica y Parinacota,Movistar,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
-15202,General Lagos,Arica y Parinacota,Wom,4G,2025-06,,sin_dato,pendiente,,,,,,
+15202,General Lagos,Arica y Parinacota,Wom,4G,2025-06,0.005502,estimacion_raster_export_map,estimacion_control_no_positivo_o_pendiente,52.257,0.005091,0.0,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/export,10b1478e34eb57783f9f19f477feb08122f32a9fe94d7c9cfcde6deccdba1dff
 15202,General Lagos,Arica y Parinacota,Wom,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,
 16101,Chillán,Ñuble,Claro,4G,2025-06,52.582294,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-fixed/cobertura_claro_4g_original.csv,
 16101,Chillán,Ñuble,Claro,5G,2025-06,0.0,vector_original_sin_simplificacion_solicitada,original_preliminar,,,,,data/rnc/rnc-original/cobertura_5g_geometria_original.csv,

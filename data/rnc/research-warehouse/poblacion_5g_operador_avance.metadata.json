@@ -1,7 +1,7 @@
 {
-  "rows": 416,
-  "communes": 104,
+  "rows": 1380,
+  "communes": 345,
   "target_communes": 345,
-  "csv_sha256": "a43938f8ba198141eaadbad6fdf5d3d6b07ea97c19ad0fb046c93315a9b5a810",
+  "csv_sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
   "notes": "Estimates using original coverage clipped to each commune and disclosed census units. Same method as joint national union. No extrapolation from incomplete per-operator series."
 }

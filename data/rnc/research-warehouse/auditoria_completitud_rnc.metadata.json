@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "9",
+      "completado_validado": "10",
       "unidad": "capas",
-      "porcentaje": "7.2",
+      "porcentaje": "8.0",
       "criterio": "Matriz comunal completa."
     },
     {
@@ -74,12 +74,36 @@
       "criterio": "Solicitar agregado oficial; no inferir a partir de presencia."
     },
     {
+      "familia": "Población 5G por operador",
+      "universo_objetivo": "1380",
+      "completado_validado": "1380",
+      "unidad": "combinaciones comuna/operador/tecnologia",
+      "porcentaje": "100.0",
+      "criterio": "Estimación censal en unidades tabuladas; cuatro operadores, 345 comunas."
+    },
+    {
+      "familia": "Geometría vectorial PBF 4G",
+      "universo_objetivo": 1035,
+      "completado_validado": 0,
+      "unidad": "combinaciones comuna/operador/tecnologia",
+      "porcentaje": 0.0,
+      "criterio": "Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
+    },
+    {
+      "familia": "Geometría vectorial 4G/5G original o cuantizada",
+      "universo_objetivo": 2760,
+      "completado_validado": 1725,
+      "unidad": "combinaciones comuna/operador/tecnologia",
+      "porcentaje": 62.5,
+      "criterio": "No incluye estimaciones raster."
+    },
+    {
       "familia": "Disponibilidad matriz 4G/5G original o estimada",
       "universo_objetivo": 2760,
-      "completado_validado": 2652,
+      "completado_validado": 2754,
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 96.086957,
-      "criterio": "Disponibilidad estructural de valores, no todos con control positivo. Estimaciones no equivalen a vectores."
+      "porcentaje": 99.782609,
+      "criterio": "Separación estricta de métodos, faltantes explícitos."
     },
     {
       "familia": "Disponibilidad matriz 4G/5G con control positivo",
@@ -87,18 +111,10 @@
       "completado_validado": 2511,
       "unidad": "combinaciones comuna/operador/tecnologia",
       "porcentaje": 90.978261,
-      "criterio": "Originales o estimación con referencia positiva y controles disponibles; no validación independiente de capas faltantes."
-    },
-    {
-      "familia": "Población 5G por operador",
-      "universo_objetivo": 1380,
-      "completado_validado": 416,
-      "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 30.144928,
-      "criterio": "Estimación censal en unidades tabuladas; cuatro operadores, 345 comunas."
+      "criterio": "Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
     }
   ],
-  "csv_sha256": "7375ccb485c534f1f521002344f9cff220a8a11f12841028afa1836ecb158091",
+  "csv_sha256": "821461d568fa455c1ca2043d55538d1236efe60e67fe096ef3f6c186776e0fc7",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

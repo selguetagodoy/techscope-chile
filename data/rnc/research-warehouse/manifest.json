@@ -13,6 +13,18 @@
       "sha256_before_line_ending_normalization": "cfe195d4c490b98c7cc3126db5e0c436938741a9aa59cbf784789287becdf346"
     },
     {
+      "file": "Claro_5G_pbf_comunal.csv",
+      "bytes": 32995,
+      "sha256": "b74a120122d52d912e3707f764b63cd0587853949cc45bad06c7fc8462a83a90",
+      "rows": 346
+    },
+    {
+      "file": "Claro_5G_pbf_comunal.metadata.json",
+      "bytes": 1033,
+      "sha256": "669c8af31dd8114c79999ea8b0e15382b23ae2090b6e2b4762b11b1f43c46da7",
+      "sha256_before_line_ending_normalization": "29079a10abf7e346501d1253a6c338b38f6cd14cc9df0745e526fd9bb1182415"
+    },
+    {
       "file": "Entel_5g_2022-12.csv",
       "bytes": 24669,
       "sha256": "22deced240a7d0def5f9f64f8d9cb53419b630a9d647e384ec13e7789ba6a738",
@@ -47,6 +59,18 @@
       "bytes": 911,
       "sha256": "be4ec8cdeeca5eebb520ed4479e17e0cb2fef0a7621dc36a203619fcc38431e3",
       "sha256_before_line_ending_normalization": "8243a48dd8756ea7140d5f85486782abf284e3e3ab72945bdf3b56c840849a3e"
+    },
+    {
+      "file": "Movistar_2g_2023-12.csv",
+      "bytes": 26237,
+      "sha256": "2c91b8c0a886fd6be7b43d110989b52a7dfcc33ae845e198d3ca93be91d5ab39",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_2g_2023-12.metadata.json",
+      "bytes": 1167,
+      "sha256": "7fa1fe4168ac77d79243bd75a937a7f8190865e5f239f9408a48655a0576c4f9",
+      "sha256_before_line_ending_normalization": "34c121158eb79aa3fd086c22ce13a4d9e186d79cfe5bd47fb38f25426924d0fb"
     },
     {
       "file": "Movistar_4g_2022-12.csv",
@@ -98,14 +122,20 @@
     },
     {
       "file": "auditoria_completitud_rnc.csv",
-      "bytes": 1578,
-      "sha256": "7375ccb485c534f1f521002344f9cff220a8a11f12841028afa1836ecb158091",
-      "rows": 12
+      "bytes": 1853,
+      "sha256": "821461d568fa455c1ca2043d55538d1236efe60e67fe096ef3f6c186776e0fc7",
+      "rows": 14
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 3724,
-      "sha256": "1af6c902f347f81d19fbeba88e0dc942d1195406b92395966e73b1c355b07e52"
+      "bytes": 4303,
+      "sha256": "491bb8f902bd0397aa5e07b6eb8343fc322c9db90c983b492307f4d21af38a01"
+    },
+    {
+      "file": "auditoria_recuperacion_pbf.csv",
+      "bytes": 359,
+      "sha256": "3545518dc7b2ed2e23c8e40f733b53ac29054df654333528f1b5660227296a26",
+      "rows": 1
     },
     {
       "file": "catalogo_fuentes_upstream.csv",
@@ -115,25 +145,25 @@
     },
     {
       "file": "cobertura_4g_estimacion_raster_avance.csv",
-      "bytes": 146944,
-      "sha256": "2c2c165eff1adad86b29e6263b7336fe16fe24345b7cad01927aceefac0a4f4f",
-      "rows": 927
+      "bytes": 163025,
+      "sha256": "c8116031418af5d64afd4ee27139d8ea4f52a23481c737ba45dcd315a1624e9c",
+      "rows": 1029
     },
     {
       "file": "cobertura_4g_estimacion_raster_avance.metadata.json",
-      "bytes": 22072,
-      "sha256": "d8aba265728741a77cf5cba68cd30b08f7e467f99ddab80f2c385e8bd2954f6f"
+      "bytes": 44684,
+      "sha256": "bdcbd9c6848c810bd4232639c5d9a8dc03e624d1c41122fd771c0597e1336fb7"
     },
     {
       "file": "cobertura_actual_4g_5g_matriz_completa.csv",
-      "bytes": 610390,
-      "sha256": "8c1d20e7c4bc58996aa7284a99a88c75aed366c278f8fba118e868fc3965c052",
+      "bytes": 633851,
+      "sha256": "c6eae735cd85b0e2653eb247294a5480e1fda6540cf7465d948449390868716f",
       "rows": 2768
     },
     {
       "file": "cobertura_actual_4g_5g_matriz_completa.metadata.json",
-      "bytes": 614,
-      "sha256": "7378d90d6cbe9be75b35d6c9721d4c83de02e3b2fa3d51b7c49f5107be5b0ffa"
+      "bytes": 499,
+      "sha256": "2096a9b4b88e1f162e23fa302bbabc66e0cf375fc27675a29c875954c1326436"
     },
     {
       "file": "cobertura_raster_control_adicional.csv",
@@ -143,15 +173,15 @@
     },
     {
       "file": "cobertura_raster_control_claro_5g.csv",
-      "bytes": 49998,
-      "sha256": "5b72a2bb933eb4807ffe869d9c517e901ed22775d58a1975d209a7c37c9f9329",
-      "rows": 309
+      "bytes": 55437,
+      "sha256": "f691921af77cd20d38b87856f49150fc3f90e159733970ef1c92ffb562bcec90",
+      "rows": 343
     },
     {
       "file": "cobertura_territorial_original_long.csv",
-      "bytes": 821118,
-      "sha256": "5b5ada449101f66a1429a6dfb21054344f64c970c6483695917e01ace51d9568",
-      "rows": 4844
+      "bytes": 880275,
+      "sha256": "fc587158f3f18fc79e856be711b5b5d49637f5f02e54d81fd7c8d39cf7370ae4",
+      "rows": 5190
     },
     {
       "file": "crm_2025_07_perfil_campos.csv",
@@ -307,15 +337,37 @@
       "sha256": "4ff1b1f0b008a75dfd2a87172410398a78551dd67226405a110e39d33754014c"
     },
     {
+      "file": "poblacion_5g_operador_agregados.csv",
+      "bytes": 8576,
+      "sha256": "9966f84bd8bcf9fca2cfb68e3bb05c72f9a5806bea1761d40205c05062e56e89",
+      "rows": 68
+    },
+    {
+      "file": "poblacion_5g_operador_agregados.metadata.json",
+      "bytes": 412,
+      "sha256": "3458bf47bde2c19e685686c757db20a4a83c4c0ba808c8c24eff0ee100e03a5f"
+    },
+    {
       "file": "poblacion_5g_operador_avance.csv",
-      "bytes": 68813,
-      "sha256": "a43938f8ba198141eaadbad6fdf5d3d6b07ea97c19ad0fb046c93315a9b5a810",
-      "rows": 416
+      "bytes": 241227,
+      "sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
+      "rows": 1380
     },
     {
       "file": "poblacion_5g_operador_avance.metadata.json",
-      "bytes": 338,
-      "sha256": "6ef3139c58ae065d1cff7ed1a82ccd6ddb2e0ea16e633fa9cea17239ddaebb0d"
+      "bytes": 339,
+      "sha256": "77977f17a7853138da0148c06de049f1497b83b5d782ea59e3f400292835600c"
+    },
+    {
+      "file": "poblacion_5g_operador_comunal.csv",
+      "bytes": 241227,
+      "sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
+      "rows": 1380
+    },
+    {
+      "file": "poblacion_5g_operador_comunal.metadata.json",
+      "bytes": 475,
+      "sha256": "0b35d31b86e15a8b9737894aaed26bb94f870b2cd9a969d157959b3cb6c979a6"
     },
     {
       "file": "redes_fijas_perfil_publico.csv",
@@ -330,8 +382,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21303,
-      "sha256": "7ee4b8decba883672c2d578d009d6054b536ef7446221aa1817bf2ac6b5e24f1",
+      "bytes": 21312,
+      "sha256": "5c2b65fd0bb4e249f3130b4335b6ef1a8514b22505f514c6f4e58d8317360896",
       "rows": 125
     },
     {

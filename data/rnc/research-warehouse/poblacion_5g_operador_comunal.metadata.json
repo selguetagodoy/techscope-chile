@@ -1,0 +1,8 @@
+{
+  "rows": 1380,
+  "communes": 345,
+  "operators": 4,
+  "csv_sha256": "e0c6e4cbe67f297409d064fe7793120514042c51b7c9c3475264e9e2894e83f0",
+  "sources": "INE Censo 2024 and four original-response 5G layers; SHA256 per operator row",
+  "limitations": "Area allocation estimates in disclosed census polygons, not measured coverage or commercial availability. No inference for people omitted from tabulation. Operators overlap, do not sum. Antartica has no communal geometry."
+}
