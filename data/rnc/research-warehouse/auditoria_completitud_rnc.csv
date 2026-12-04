@@ -1,7 +1,7 @@
 familia,universo_objetivo,completado_validado,unidad,porcentaje,criterio
 Geometría original 4G/5G nominal 2025,2760,1725,combinaciones comuna/operador/tecnologia,62.5,No incluye estimaciones.
 Catalogación histórica metadatos y recuento,125,125,capas,100.0,No equivale a geometrías procesadas.
-Capas históricas procesadas originales,125,13,capas,10.4,Matriz comunal completa.
+Capas históricas procesadas originales,125,37,capas,29.6,Matriz comunal completa.
 Unión territorial 5G,345,345,comunas,100.0,"Cuatro originales disponibles, sin simplificación solicitada."
 Población 5G conjunta,345,345,comunas,100.0,"Estimación censal, sin extrapolación."
 Población tabulada analizada,18226208,18226208,personas tabuladas,100.0,No equivale a personas cubiertas.
@@ -14,4 +14,4 @@ Geometría vectorial 4G/5G original o cuantizada,2760,2760,combinaciones comuna/
 Disponibilidad matriz 4G/5G original o estimada,2760,2760,combinaciones comuna/operador/tecnologia,100.0,"Separación estricta de métodos, faltantes explícitos."
 Disponibilidad matriz 4G/5G con control positivo,2760,2760,combinaciones comuna/operador/tecnologia,100.0,"Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
 Población 4G por operador,1380,1380,combinaciones comuna/operador,100.0,Estimación censal con geometría fuente; no medición directa ni extrapolación.
-Población 4G conjunta,345,138,comunas,40.0,Estimación censal con geometría fuente; no medición directa ni extrapolación.
+Población 4G conjunta,345,178,comunas,51.594203,Estimación censal con geometría fuente; no medición directa ni extrapolación.

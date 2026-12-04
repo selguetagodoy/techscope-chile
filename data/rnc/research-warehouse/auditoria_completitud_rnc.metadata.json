@@ -20,9 +20,9 @@
     {
       "familia": "Capas históricas procesadas originales",
       "universo_objetivo": "125",
-      "completado_validado": "13",
+      "completado_validado": "37",
       "unidad": "capas",
-      "porcentaje": "10.4",
+      "porcentaje": "29.6",
       "criterio": "Matriz comunal completa."
     },
     {
@@ -124,13 +124,13 @@
     {
       "familia": "Población 4G conjunta",
       "universo_objetivo": 345,
-      "completado_validado": 138,
+      "completado_validado": 178,
       "unidad": "comunas",
-      "porcentaje": 40.0,
+      "porcentaje": 51.594203,
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "a4068ba0ce5bfbe25d98a2fe070ca1b763ba3b9cc4a48667b9edc87cefb135ce",
+  "csv_sha256": "35c1345712cc8271c77f110063eb7b4d3f94521d9bafc9adc859e97f54c0a81e",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

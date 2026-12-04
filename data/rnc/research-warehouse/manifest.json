@@ -2,14 +2,14 @@
   "datasets": [
     {
       "file": "auditoria_completitud_rnc.csv",
-      "bytes": 2133,
-      "sha256": "a4068ba0ce5bfbe25d98a2fe070ca1b763ba3b9cc4a48667b9edc87cefb135ce",
+      "bytes": 2138,
+      "sha256": "35c1345712cc8271c77f110063eb7b4d3f94521d9bafc9adc859e97f54c0a81e",
       "rows": 16
     },
     {
       "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 4909,
-      "sha256": "ebbfd22c6b94f05afcc3e93d0c44d0417e522cdbbd37bb6181d45da28f770bec"
+      "bytes": 4914,
+      "sha256": "b8f64d88458439da1e2dfce222a17cdb6ff060ef86af4af0e57d7d6c987645de"
     },
     {
       "file": "auditoria_historica_integridad.metadata.json",
@@ -121,14 +121,14 @@
     },
     {
       "file": "cobertura_historica_original_por_capa.csv",
-      "bytes": 1034609,
-      "sha256": "b47da7f0198fc09ed3c8f1acafbd1902f59580cd20491ce6b51c608fd3f6626d",
-      "rows": 4498
+      "bytes": 3062330,
+      "sha256": "ee34ce4b292c32167d0ba42ea3027c1df3de3559030c369f68f4185d2ce366bb",
+      "rows": 12802
     },
     {
       "file": "cobertura_historica_original_por_capa.metadata.json",
-      "bytes": 276,
-      "sha256": "2ad0c64c0afe67cf8da59f52ead59307ac7d85e0791c094749b3688d94be7bcd"
+      "bytes": 277,
+      "sha256": "7e64a891165fd039d8e86ce39bc5e435a7ff122a6bf785c3800bf46df1131d9a"
     },
     {
       "file": "cobertura_raster_control_adicional.csv",
@@ -147,6 +147,270 @@
       "bytes": 1051056,
       "sha256": "550e9e06a3556c2305f287bcb9413ba8a466f1795ec3eaa7d5c1d3d09fcaeb8e",
       "rows": 6228
+    },
+    {
+      "file": "Coberturas_dic_2023__23.csv",
+      "bytes": 55921,
+      "sha256": "2e80719f36ca3e80b382e26cd24bed693f195b6012e6c0417196226423c810c9",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__23.metadata.json",
+      "bytes": 1940,
+      "sha256": "462a85d615f1fbd871ce29601718ff5f8c06436b9d781c162ccd29ca61839d32"
+    },
+    {
+      "file": "Coberturas_dic_2023__25.csv",
+      "bytes": 56012,
+      "sha256": "b65ece2aed3c326d33e12a8c14a3dd18f249d10a144b8158e0cf4792038f450d",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__25.metadata.json",
+      "bytes": 2813,
+      "sha256": "b0eea7415e9f658464d0b46dfe2f8573b594f12d6256886498fdcd007ffa5827"
+    },
+    {
+      "file": "Coberturas_dic_2023__26.csv",
+      "bytes": 55596,
+      "sha256": "17345563cf57c25c70ac437713ebac83765e96fd9bce9680d60634e809d17fa9",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__26.metadata.json",
+      "bytes": 2813,
+      "sha256": "0da73f78e284fb7617d6fe5f04e2ee489e0da90df15f49da408c18cee5495009"
+    },
+    {
+      "file": "Coberturas_dic_2023__28.csv",
+      "bytes": 55669,
+      "sha256": "531d9204230c60553edd176523600e9a0b0715de16266dc87048259c04c3d435",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__28.metadata.json",
+      "bytes": 1722,
+      "sha256": "cabd0f0b9d5c404c7a99a1d58f606e93b48c14bd705bb5bb4b37b6792201e6f5"
+    },
+    {
+      "file": "Coberturas_dic_2023__3.csv",
+      "bytes": 50259,
+      "sha256": "02024c5c24d96f3acab7489b8b9353549c9639c5d63ee0c60790f031ff15c6e7",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__3.metadata.json",
+      "bytes": 3250,
+      "sha256": "92e66e44cca30f8aaee4c680dec93277d56dcd0a3830d105344fee7ca7846297"
+    },
+    {
+      "file": "Coberturas_dic_2023__6.csv",
+      "bytes": 53369,
+      "sha256": "025704851d7f6c816626b01fc7e6504a893db33d83528701abfa7dcc9120cdc6",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__6.metadata.json",
+      "bytes": 849,
+      "sha256": "d5eb9765efd609d07be5a13b9e1052b733f9afc3f8a1c0e55988e910d98dcf38"
+    },
+    {
+      "file": "Coberturas_dic_2023__7.csv",
+      "bytes": 49943,
+      "sha256": "c9841ff314a94b570fba0904630b8cf56bc5801a091e1aefe80e1040b9635c71",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_dic_2023__7.metadata.json",
+      "bytes": 849,
+      "sha256": "c97daba7fc20843ebaa6a2f89a465fbf89acdbab767c64c6b16c4ce508f369fb"
+    },
+    {
+      "file": "Coberturas_diciembre_2018__1.csv",
+      "bytes": 55122,
+      "sha256": "159f758daa3bfaf42710d59905f3b7cce09742a8e37c6fb81ff27ecaf964f147",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2018__1.metadata.json",
+      "bytes": 1073,
+      "sha256": "c909110ece3c8daeba8196d780f2d733e125308fae6505a96a49e3cb619858ed"
+    },
+    {
+      "file": "Coberturas_diciembre_2018__2.csv",
+      "bytes": 55210,
+      "sha256": "de2a0fc5179245c22cbaf9497ebc53ded23c4ad012b833e403eae7307ada23cc",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2018__2.metadata.json",
+      "bytes": 1073,
+      "sha256": "62ae50c781d044a6c8f2b5207000ad69de0a2e7f3dd548cca9beebccbbdf67cb"
+    },
+    {
+      "file": "Coberturas_diciembre_2018__3.csv",
+      "bytes": 55066,
+      "sha256": "fdc781fa6c376527bd3106d95746a07d0e5bcf6d1d2e076c0916afd40727d2d5",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2018__3.metadata.json",
+      "bytes": 1073,
+      "sha256": "73926ff4d0fe35d18e5f36f3e985fb5b6f2220447ab7900ea7b9cc210ec4ea80"
+    },
+    {
+      "file": "Coberturas_diciembre_2021__11.csv",
+      "bytes": 53695,
+      "sha256": "97ac9b3f3067c950fa25ab043019c8e7843fe082bc1e82c7cd2750cd8ed24cd0",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2021__11.metadata.json",
+      "bytes": 1292,
+      "sha256": "34418946b90b7d2bc8428ff33e91e343ecfc9a1f1bd4f3f31060eaf4a23e2ebd"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__10.csv",
+      "bytes": 58399,
+      "sha256": "adf97910746f132a026427bf6ce06c350f2e60ca27f010d1b753e44df7e5d8f3",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__10.metadata.json",
+      "bytes": 1292,
+      "sha256": "0580e344a19dc4d598ba7edd70053f50d7bca69672ce11364fdb687dc20a4d21"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__11.csv",
+      "bytes": 58564,
+      "sha256": "d44a054cbfdef92dbfec5b3d4743b72f4b89cd655cf9965cd98f0b434109995d",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__11.metadata.json",
+      "bytes": 1074,
+      "sha256": "c49a10ff79607c26014758930e97a1e0216359e645fdb60581eda08193e06490"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__12.csv",
+      "bytes": 58820,
+      "sha256": "3ec4812a61e50c1b875a76b697b67461622885be12ffb2944c866fc488e3b01f",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__12.metadata.json",
+      "bytes": 856,
+      "sha256": "0db0dd4c3167dd879bccbff85cd4127ded365048a38b3c583adf8481e63d94fa"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__21.csv",
+      "bytes": 58038,
+      "sha256": "5221804b16b40bb20dddfb8bf7b40742ad18325cd05f825bf54787049650aff2",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__21.metadata.json",
+      "bytes": 1728,
+      "sha256": "bbde34f7bcd9687fd6700d7475dce717cf427eb6d421fd90612f9f2b16afd400"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__22.csv",
+      "bytes": 57547,
+      "sha256": "945f73da836f6b6ec3e9731661a2dc9373b055b8eea508bb777f36d54f2e1940",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__22.metadata.json",
+      "bytes": 1728,
+      "sha256": "45479a7483269c0e8522d67c37d61f2bf87192825f4e12c749a04eccf47055f0"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__24.csv",
+      "bytes": 58014,
+      "sha256": "f1b4838046b54fbd88ae8a00887fe12e209f0459560c0f9cbfa01658c121c078",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__24.metadata.json",
+      "bytes": 1946,
+      "sha256": "83a7bda7c3cfa092f079d8c783c171496b7c4052b01c832aee371642d14b1753"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__25.csv",
+      "bytes": 57973,
+      "sha256": "1d608edf1eb7880531eb1f96a5b1217574ca89a3e4495231736c371317d4aa32",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__25.metadata.json",
+      "bytes": 2600,
+      "sha256": "26798508ef9e5ad25ba35818d3a2e802067971e2e17a9935a6a0d0210cc93061"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__26.csv",
+      "bytes": 56087,
+      "sha256": "edfda4d643aa1b96f4b4f4bced67ffd26629cad601ce2c5228e14f683169c5b1",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__26.metadata.json",
+      "bytes": 2164,
+      "sha256": "1663ecf34ae68b50700e461fa9f57f688770c30ed2497599d639d70961324c52"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__27.csv",
+      "bytes": 57930,
+      "sha256": "912c759a3c5784797eba4ae391eb36ca6ea9fb2560dff057a14ee6656a8a97ea",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__27.metadata.json",
+      "bytes": 2600,
+      "sha256": "053a7217d14e982c7d7043f14b663d4e0781772b87712234bc1a9dd33ccf55d6"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__5.csv",
+      "bytes": 57898,
+      "sha256": "747afb1aa24a329e596874e178d86bc5c9214e1822be1fe44ac56c5f7483b231",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__5.metadata.json",
+      "bytes": 1291,
+      "sha256": "00144cecab8d697b55f990e92b132e521d0a752d2970eb8eb95d4243844007f6"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__7.csv",
+      "bytes": 57177,
+      "sha256": "7141bed624dd4d618e5b20123fba6632c69ae9cd5477e907024b3a31a208889d",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__7.metadata.json",
+      "bytes": 1073,
+      "sha256": "eac40c09e972b08910671b406522392331127995d2a9fe65fe4ce8bac248c3f7"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__8.csv",
+      "bytes": 54917,
+      "sha256": "f3e23c1a6725411ed35f5248a59f71fb30f0dab898d8e30fdbe87733df3bdef3",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__8.metadata.json",
+      "bytes": 1291,
+      "sha256": "0d0612366c356620a85b17c9b84505fb7199a94b5fcb76998f33dce42ee3d031"
+    },
+    {
+      "file": "Coberturas_diciembre_2022__9.csv",
+      "bytes": 57596,
+      "sha256": "ec1beb6810eb550909e75a61fa30b4ee125c41fa3fcec8889b9df3febc700396",
+      "rows": 346
+    },
+    {
+      "file": "Coberturas_diciembre_2022__9.metadata.json",
+      "bytes": 1073,
+      "sha256": "ff05fa566ca5f51705603d8d01367e8a77ca9f3d6178ed46146173575ca8df8e"
     },
     {
       "file": "comparacion_vector_pbf_raster_4g.csv",
@@ -445,14 +709,14 @@
     },
     {
       "file": "poblacion_4g_agregados_avance.csv",
-      "bytes": 10965,
-      "sha256": "2e1693da091fd955664ba7618ada53ece805d831b8bd8c1c00c33db8145b67d7",
-      "rows": 76
+      "bytes": 11227,
+      "sha256": "8c86b9241a0e4a9d530b38a9af138d759d50e42ed6b96370b7bc3985371375fa",
+      "rows": 78
     },
     {
       "file": "poblacion_4g_agregados_avance.metadata.json",
       "bytes": 253,
-      "sha256": "bde245d5a3fd20809a6d53a1cd0508ab4971465054f41f91ff9ede8cb1f2c4dc"
+      "sha256": "04a56a964ffb40dfc1526d23605a3ab405a0b95b6eeadbd8849cb9434154af04"
     },
     {
       "file": "poblacion_4g_operador_comunal.csv",
@@ -522,8 +786,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21339,
-      "sha256": "722979618230f7df1b2d8d78f6103c863fcf8d1acc1add372444f060511d0554",
+      "bytes": 21555,
+      "sha256": "7cc584a283fc7988ae755d266783fe3474708a86abbac514155e726b64963119",
       "rows": 125
     },
     {
@@ -562,14 +826,14 @@
     },
     {
       "file": "union_4g_poblacion_comunal.csv",
-      "bytes": 23994,
-      "sha256": "dd319a570e9485167435b101ebbc5306eda7060fb96200e8616ddae0bb464e8b",
-      "rows": 138
+      "bytes": 30869,
+      "sha256": "06722ca10ac6671b2f220b8cc95a13cacfc1e99667206768df57bdb7acebe512",
+      "rows": 178
     },
     {
       "file": "union_4g_poblacion_comunal.metadata.json",
       "bytes": 312,
-      "sha256": "67d050896557e8f5cba307856e8d8fa9c17ad1a1ead95d0113f2589a6b065911"
+      "sha256": "d0970f48e1e9143ce844e166f1c57fce22fd52fee580ef175da6f96c1cfe5975"
     },
     {
       "file": "union_5g_original_comunal.csv",
