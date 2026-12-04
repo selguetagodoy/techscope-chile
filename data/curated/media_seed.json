@@ -1,5 +1,34 @@
 [
   {
+    "id": "corfo-manual:convocatoria-ia-20261201",
+    "source_id": "corfo-manual",
+    "external_id": "convocatoria-ia-20261201",
+    "record_type": "noticia",
+    "title": "CORFO abre 388 becas para desarrollar agentes conversacionales y sistemas de IA",
+    "summary": "Convocatoria nacional de 388 becas para diplomado online de 140 horas impartido por la UDD. Postulaciones del 1 al 15 de diciembre de 2026 a las 15:00; webinar el 10 de diciembre y resultados el 11 de enero de 2027. Matrícula de $190.000. Requiere formación afín o experiencia acreditable en programación; la convocatoria no implica adjudicación.",
+    "url": "https://www.corfo.gob.cl/sites/becascapitalhumano/convocatoria/inteligencia-artificial-2026/",
+    "organization": "CORFO",
+    "published_at": "2026-12-01T18:00:00Z",
+    "category_ids": [
+      "c04",
+      "c07"
+    ],
+    "tags": [
+      "Inteligencia artificial",
+      "Talento digital",
+      "Formación",
+      "CORFO"
+    ],
+    "status": "Postulaciones abiertas",
+    "source_state": "ok",
+    "first_seen_at": "2026-12-04T01:21:00Z",
+    "last_seen_at": "2026-12-04T01:21:00Z",
+    "last_change_at": "2026-12-04T01:21:00Z",
+    "updated_at": "2026-12-04T01:21:00Z",
+    "capture_method": "manual_source_index",
+    "content_hash": "verified-corfo-ia-20261201-v1"
+  },
+  {
     "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
     "source_id": "press-manual-eldesconcierto",
     "external_id": "puchuncavi-lampa-20261203",
