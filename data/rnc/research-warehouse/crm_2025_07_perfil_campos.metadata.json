@@ -1,0 +1,42 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_CRM_Julio2025_dpa/MapServer/0",
+  "fields": [
+    {
+      "field": "caes_perio",
+      "groups": 5,
+      "sha256_response": "e0c425a38c73cb58314c748b5b3fd303b616bf4d156252e03c7de0b550f08354"
+    },
+    {
+      "field": "tite_cod",
+      "groups": 17,
+      "sha256_response": "eaf70203b1974588669646e79bdfb7cc1544a6d1c83360d8712a504c5fe20eac"
+    },
+    {
+      "field": "tiem_cod",
+      "groups": 10,
+      "sha256_response": "62061639319a2828d5cca47e1c8156fa1f9801570cc81fc9dbec98823af84538"
+    },
+    {
+      "field": "tsu_codigo",
+      "groups": 14,
+      "sha256_response": "4ca7a5e4a01045fd13bbf417043d6ee1c3a6ca88dea56f13c6dd74c66053fcf2"
+    },
+    {
+      "field": "tee_codigo",
+      "groups": 17,
+      "sha256_response": "42c35058390a72e006a3c2e4a2fc7f60b050ea994ce1f76dcb388d41b68b6b6d"
+    },
+    {
+      "field": "tzce_codig",
+      "groups": 17,
+      "sha256_response": "9a2f7c0510b39d6f001acfa97bb8d6b89d73d59fcffcad5137f7102e13602ec9"
+    },
+    {
+      "field": "tpe_codigo",
+      "groups": 12,
+      "sha256_response": "02a14f451578b0b266d8109630563230f9e7c0dca29dad0b360b4f2fe81de4a0"
+    }
+  ],
+  "csv_sha256": "49c8256d8c34ac300d673704cbd89e6035d5694a185cf300ea9f34a2123b964a",
+  "limitations": "Source codes without confirmed codebook, no inferred technology or activity categories. Each field independently partitions the same 58,131 records; do not sum across fields."
+}

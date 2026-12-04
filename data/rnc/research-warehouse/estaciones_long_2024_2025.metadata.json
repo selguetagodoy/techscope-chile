@@ -1,0 +1,17 @@
+{
+  "rows": 8881,
+  "sources": {
+    "STI": {
+      "period": "2024-04/05 nominal",
+      "records": 50906,
+      "file": "sti_estaciones_2024_04_05_comuna_empresa_tecnologia.csv"
+    },
+    "CRM": {
+      "period": "2025-07 confirmed source field",
+      "records": 58131,
+      "file": "crm_estaciones_2025_07_comuna_empresa_tecnologia.csv"
+    }
+  },
+  "csv_sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
+  "notes": "Do not add inventories across periods or infer growth without source universe reconciliation. Record counts are not unique sites or connections. Keep original company labels."
+}

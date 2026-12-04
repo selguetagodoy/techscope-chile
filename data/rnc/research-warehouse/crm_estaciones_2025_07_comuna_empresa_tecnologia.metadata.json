@@ -1,0 +1,36 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_CRM_Julio2025_dpa/MapServer/0",
+  "source_period_field": "caes_perio=202507",
+  "source_technology_field": "tite_cod",
+  "records": 58131,
+  "rows": 4249,
+  "communes": 346,
+  "layers": [
+    {
+      "technology": "2G",
+      "source_count": 2108,
+      "groups": 450,
+      "response_sha256": "0b0cbfba295b2fa4799bbbd766b3a208c710bb4d6ba4fadfe3c707aec7d86c5e"
+    },
+    {
+      "technology": "3G",
+      "source_count": 16805,
+      "groups": 1471,
+      "response_sha256": "8cea3a8b867c52d79a7d6e71cbf3c15416a9c3ab1016ddba3e79750f3cedb2af"
+    },
+    {
+      "technology": "4G",
+      "source_count": 32287,
+      "groups": 1360,
+      "response_sha256": "dceb26574107d91097e7c7745dd9643adc428834469122b8b2530d98d89f80c6"
+    },
+    {
+      "technology": "5G",
+      "source_count": 6931,
+      "groups": 968,
+      "response_sha256": "866f516124aaaaf34bd4b3ada0e42b9627c87eae621d790c19b3cfd162f80c1d"
+    }
+  ],
+  "csv_sha256": "10e966776ef742d5bfd0deafad9f84b1800fb58199a297b3f57176ba132fd9c5",
+  "limitations": "Observed records by source-coded technology, not unique physical sites, active radio installations, commercial coverage, subscribers or bandwidth; no rows for unreported combinations."
+}

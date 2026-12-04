@@ -83,6 +83,18 @@ with sync_playwright() as p:
         with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
             atlas=list(csv.DictReader(handle))
         assert len(atlas)==1 and atlas[0]["codigo_comuna"]=="13101"
+        expect(page.locator("#rnc-almacen-datos")).to_be_visible()
+        with page.expect_download() as event:
+            page.locator("#rnc-almacen-datos").get_by_role("link",name="Descargar todas las matrices RNC (ZIP)").click()
+        import zipfile
+        with zipfile.ZipFile(event.value.path()) as archive:
+            assert archive.testzip() is None
+            assert "research-warehouse/estaciones_long_2024_2025.csv" in archive.namelist()
+            assert "atlas_comunal_integrado.csv" in archive.namelist()
+        with page.expect_download() as event:
+            page.locator("#rnc-almacen-datos").get_by_role("link",name="Descargar 155 fuentes complementarias (ZIP)").click()
+        with zipfile.ZipFile(event.value.path()) as archive:
+            assert len(archive.namelist())==156 and archive.testzip() is None
         assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
         assert not errors,errors
         print("PASS connectivity",width,flush=True)

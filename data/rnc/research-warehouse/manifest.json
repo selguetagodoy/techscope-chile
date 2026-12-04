@@ -1,0 +1,207 @@
+{
+  "datasets": [
+    {
+      "file": "Movistar_5g_2022-12.csv",
+      "bytes": 26315,
+      "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2022-12.metadata.json",
+      "bytes": 749,
+      "sha256": "3985d8e52b7351b9848c9fb97b11acc2ce76c912d3a9d150c292801fc683bfca",
+      "sha256_before_line_ending_normalization": "f03567cb2e2e44690f99d80fe7b7387d4a052821637f5714ae81b96851fa867b"
+    },
+    {
+      "file": "Movistar_5g_2023-12.csv",
+      "bytes": 26529,
+      "sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2023-12.metadata.json",
+      "bytes": 3903,
+      "sha256": "48dba77c808ddb65c72c703fd88f1fa05191b8afe796e7c5602b2948a71eae49",
+      "sha256_before_line_ending_normalization": "856d21392dc48599cd2aeda2cda3bcdda484f2afd575c780545c0e10fe398499"
+    },
+    {
+      "file": "Wom_5g_2022-12.csv",
+      "bytes": 24421,
+      "sha256": "c196fe9121c48da3060f48239ada7fff7a65e259b38a5967f4687507b94c65ab",
+      "rows": 346
+    },
+    {
+      "file": "Wom_5g_2022-12.metadata.json",
+      "bytes": 1882,
+      "sha256": "748e1cd5113ffc7596441f6b43fc3803f2a4fb2c935c3345e90e8ddd7e03f179",
+      "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
+    },
+    {
+      "file": "catalogo_fuentes_upstream.csv",
+      "bytes": 64515,
+      "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
+      "rows": 155
+    },
+    {
+      "file": "cobertura_territorial_original_long.csv",
+      "bytes": 531780,
+      "sha256": "fd7aad9334c521a986073178aec203a0d4bdc6fae12e593c979e922c7fd9a48d",
+      "rows": 3114
+    },
+    {
+      "file": "crm_2025_07_perfil_campos.csv",
+      "bytes": 2411,
+      "sha256": "49c8256d8c34ac300d673704cbd89e6035d5694a185cf300ea9f34a2123b964a",
+      "rows": 92
+    },
+    {
+      "file": "crm_2025_07_perfil_campos.metadata.json",
+      "bytes": 1483,
+      "sha256": "7d531b5fea79d306621a35f5fa1f63e0acc6ff8645977b492de19ffdef14319f"
+    },
+    {
+      "file": "crm_estaciones_2025_07_comuna_empresa.csv",
+      "bytes": 59932,
+      "sha256": "56ffb3f9878c5b2f6f91d497e9402d108981a0a4e43014d29221431a34c70a74",
+      "rows": 1526
+    },
+    {
+      "file": "crm_estaciones_2025_07_comuna_empresa.metadata.json",
+      "bytes": 723,
+      "sha256": "afaacf069f239d597c4539bacbbd53d5662d2f7289fd6c3f3fa3a34877278a28"
+    },
+    {
+      "file": "crm_estaciones_2025_07_comuna_empresa_tecnologia.csv",
+      "bytes": 108741,
+      "sha256": "10e966776ef742d5bfd0deafad9f84b1800fb58199a297b3f57176ba132fd9c5",
+      "rows": 4249
+    },
+    {
+      "file": "crm_estaciones_2025_07_comuna_empresa_tecnologia.metadata.json",
+      "bytes": 1285,
+      "sha256": "3fac88ab841b1459f495af569753f2c340b845d9194d5d9c393d08e5675540e9"
+    },
+    {
+      "file": "crm_estaciones_2025_07_cut_audit.csv",
+      "bytes": 111436,
+      "sha256": "3cfdc94295b1695a8d4197e4ec830b4b70307eae798ee63bd5283bb70d68d54e",
+      "rows": 1526
+    },
+    {
+      "file": "crm_estaciones_2025_07_cut_conciliado.csv",
+      "bytes": 34801,
+      "sha256": "c5a7d0ba49b554201ae376adee2260fdb2ab2e6e9fcf9fd5726f30b396d63f7e",
+      "rows": 1526
+    },
+    {
+      "file": "crm_estaciones_2025_07_cut_conciliado.metadata.json",
+      "bytes": 960,
+      "sha256": "fc7ab2e26b9b91242ae140803a9348d05e42bb9c3c90833fbfbe5b32d529a2be"
+    },
+    {
+      "file": "estaciones_long_2024_2025.csv",
+      "bytes": 498715,
+      "sha256": "306e34906b99f5c8c07ff2126d3270c58768108b686348ee5b5af48be55a8310",
+      "rows": 8881
+    },
+    {
+      "file": "estaciones_long_2024_2025.metadata.json",
+      "bytes": 628,
+      "sha256": "39f1f2adeee3c3937dd62f7b6c9826529bf2f2ddfa138bb7430f11bdb2d53587"
+    },
+    {
+      "file": "fuentes_complementarias_versionadas.zip",
+      "bytes": 4379934,
+      "sha256": "52532cd9152b09a0aa71a4601da76aa66bde9f6765f8274479a1990cbbe22298",
+      "entries": 156
+    },
+    {
+      "file": "redes_fijas_perfil_publico.csv",
+      "bytes": 3488,
+      "sha256": "ed0807605e32b01f1e5b63d99913258ef60640dbe1835a078e7eb87333c1559b",
+      "rows": 19
+    },
+    {
+      "file": "redes_fijas_perfil_publico.metadata.json",
+      "bytes": 2457,
+      "sha256": "c4bb006fef249aa6055413904203ce5c3e6161f23be7d70b0939db2d1bc059cd"
+    },
+    {
+      "file": "registro_estado_capas_historicas.csv",
+      "bytes": 21258,
+      "sha256": "8bf751e8a3a8eeb77fbc72e48139811dba524e33b10c016cf606f2a5516ac873",
+      "rows": 125
+    },
+    {
+      "file": "siet_2025.metadata.json",
+      "bytes": 481,
+      "sha256": "9ded24f48ef0cbdac1dfdabb46a77a43009a706b2310725f5977c12233d21a4e"
+    },
+    {
+      "file": "siet_2025_diccionario_original.csv",
+      "bytes": 7345,
+      "sha256": "75800f6de3cc8fd04da5c49090675a512500f478b62b4f248f77c7ec45e7bb0d",
+      "rows": 38
+    },
+    {
+      "file": "siet_2025_variables_comunales.csv",
+      "bytes": 74419,
+      "sha256": "63b176248f96a0cc0c038dcd885d4bd11a9a87c227f40da569a17b98040fa31d",
+      "rows": 345
+    },
+    {
+      "file": "siet_2025_variables_provinciales.csv",
+      "bytes": 2377,
+      "sha256": "ef1ddb381ef55108a4ae86e23f4d2a0ad6815a5fa4d16fa0af5940b8eabfd08c",
+      "rows": 56
+    },
+    {
+      "file": "sti_estaciones_2024_04_05_comuna_empresa_tecnologia.csv",
+      "bytes": 358764,
+      "sha256": "8f5f287f68ac80ffef2cb3f964bb0abf847a44fbf86243effac176e74c6fbc51",
+      "rows": 4632
+    },
+    {
+      "file": "sti_estaciones_2024_04_05_comuna_empresa_tecnologia.metadata.json",
+      "bytes": 1352,
+      "sha256": "99ffcd26598f752bd0c985feabd91520d5b3f121913266770e88abe3e150cc28"
+    },
+    {
+      "file": "upstream_commune_fixed_access_linework.csv",
+      "bytes": 39015,
+      "sha256": "90412b53b227949efce2732c1605c69bd21c2669f6b4de385924032b2d0b1f85",
+      "rows": 346,
+      "sha256_before_line_ending_normalization": "39e979994eeb53dbb881361dd348c5067efb24bb1459a72994c6ebab50c12c68"
+    },
+    {
+      "file": "upstream_commune_operator_linework.csv",
+      "bytes": 236905,
+      "sha256": "3f79be170c27738c82fb11ceb230ae95f54455127b0f736d409e1d0bd519dc49",
+      "rows": 1084,
+      "sha256_before_line_ending_normalization": "dc6823c3120356987d157b81134f8242be6c2b81fa56d5552a92a346fb6c4b51"
+    },
+    {
+      "file": "upstream_presence_query_qa.csv",
+      "bytes": 132327,
+      "sha256": "d5edd383d7058315d57dfbcce4dd3a5eb09297007d254f5c85a1b23cbddb799d",
+      "rows": 2076,
+      "sha256_before_line_ending_normalization": "4ade0da60f5df3308f1222d748eb185dfec24243232335b660f1ef4f335d9780"
+    },
+    {
+      "file": "upstream_service_catalog.csv",
+      "bytes": 1712,
+      "sha256": "137e32ef3de92470cc449b74a9ea6835fb53bc58a12be102b64ff4629fa370ba",
+      "rows": 8,
+      "sha256_before_line_ending_normalization": "11b045ebee9b57b9320e1272e28634cc5b4cebb98b0e1709ad8c00363ffb1ce3"
+    },
+    {
+      "file": "upstream_spatial_assignment_coverage.csv",
+      "bytes": 2275,
+      "sha256": "bbb6551c85ec8e6fba5189fc011bf9393c18264d19ceef7fc5cc7e47e27ac0d2",
+      "rows": 6,
+      "sha256_before_line_ending_normalization": "15c822e5c521bb043486a4f27b56f81115d3f6b7d380943f68834422afc3ed78"
+    }
+  ],
+  "upstream_revision": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+  "notes": "Research warehouse only. Do not join without grain, period and source checks. No microdata or individual coordinates. The upstream catalog points to already published files; copied linework retains original methodology."
+}

@@ -1,0 +1,18 @@
+{
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Estaciones_CRM_Julio2025_dpa/MapServer/0",
+  "source_response_sha256": "34a808e145b5cb165a83dd8fa46a73397dcc48e66450f5be5d9ac2b399fd0495",
+  "csv_sha256": "56ffb3f9878c5b2f6f91d497e9402d108981a0a4e43014d29221431a34c70a74",
+  "rows": 1526,
+  "records_total": 58131,
+  "records_valid_cut": 53191,
+  "records_unassigned": 4940,
+  "communes_with_records": 300,
+  "companies_original": [
+    "CLARO",
+    "ENTEL",
+    "MOVISTAR",
+    "VTR",
+    "WOM"
+  ],
+  "limitations": "Nominal date from layer name, not independently verified. Records not unique sites, active base stations, spectrum or commercial coverage. Do not sum with other station inventories."
+}
