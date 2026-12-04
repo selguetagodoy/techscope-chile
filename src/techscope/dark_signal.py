@@ -28,16 +28,22 @@ def enrich_home(body, site):
         cards.append(f'<article class="ds-kpi"><span>{esc(label)}</span><strong>{esc(value)}</strong><small>{esc(meta)}</small><a href="{esc(href)}">Ver datos y fuente</a></article>')
     if obs:
         last=obs[-1]
-        card("Conexiones móviles 5G",fmt(last["value"]),f'SUBTEL · {last["period"]}',"datos/")
+        prior=next((o for o in obs if o["period"]==str(int(last["period"][:4])-1)+last["period"][4:]),None)
+        growth=f' · {100*(last["value"]/prior["value"]-1):+.1f}% interanual'.replace(".",",") if prior and prior["value"] else ""
+        card("Conexiones móviles 5G",fmt(last["value"]),f'SUBTEL · {last["period"]}'+growth,"datos/?indicator=subtel-5g-connections")
+        mobile=next((i for i in stats.get("indicators",[]) if i.get("id")=="subtel-mobile-internet"),{})
+        total=next((o.get("value") for o in mobile.get("observations",[]) if o.get("period")==last["period"]),None)
+        if isinstance(total,(int,float)) and total>0 and 0<=last["value"]<=total:
+            card("Participación 5G",f'{100*last["value"]/total:.1f}%'.replace(".",","),f'Conexiones 5G / Internet móvil · {last["period"]}',"datos/?indicator=subtel-5g-connections&compare=subtel-mobile-internet")
     if isinstance(communes,list) and communes:
         card("Comunas en el atlas",fmt(len(communes)),"Chile Digital Inclusion · universo territorial","territorio/")
-    if isinstance(records,list):
+    if isinstance(records,list) and len(cards)<3:
         card("Registros indexados",fmt(len(records)),"TechScope · no equivale a registros validados","radar/")
     if cards:
         pulse='<section class="ds-pulse section" aria-labelledby="ds-pulse-title"><div class="section-heading"><h2 id="ds-pulse-title">Pulso digital</h2><a href="datos/">Explorar datos abiertos</a></div><div class="ds-kpi-grid">'+''.join(cards)+'</div></section>'
         body=body.replace('<!-- editorial-home:start -->','<!-- editorial-home:start -->'+pulse,1)
     if len(obs)>=2:
-        points=obs[-12:]; peak=max(o["value"] for o in points) or 1
+        points=obs[-24:]; peak=max(o["value"] for o in points) or 1
         ceiling=max(1,((int(peak)+999999)//1000000)*1000000)
         coords=[(44+i*268/(len(points)-1),16+132*(1-o["value"]/ceiling)) for i,o in enumerate(points)]
         line=" ".join(f"{x:.1f},{y:.1f}" for x,y in coords)

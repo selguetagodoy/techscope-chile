@@ -46,7 +46,12 @@ jobs:
         with:
           ref: main
       - name: Fetch upstream connectivity data and dashboard
-        run: git clone --depth 1 --branch main https://github.com/selguetagodoy/Chile-Digital-Inclusion.git "$RUNNER_TEMP/chile-digital-inclusion"
+        run: |
+          git init "$RUNNER_TEMP/chile-digital-inclusion"
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" remote add origin https://github.com/selguetagodoy/Chile-Digital-Inclusion.git
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" fetch --depth 1 origin d371c94288ad5e5f40424fefa5abf6685dac9196
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/chile-digital-inclusion" rev-parse HEAD)" = "d371c94288ad5e5f40424fefa5abf6685dac9196"
       - name: Integrate connectivity into TechScope
         run: PYTHONPATH=src python3 -m techscope.connectivity_integration --site site --source "$RUNNER_TEMP/chile-digital-inclusion"
       - name: Apply search and AI discovery metadata

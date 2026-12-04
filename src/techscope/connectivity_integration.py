@@ -220,8 +220,7 @@ def territorial_intelligence(source, dest):
 
 def premium_editorial(html, period, values, latest_quality):
     # The public edition remains independent from the scientific legacy page.
-    fonts = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&amp;family=Source+Serif+4:wght@400;500;550;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">'
-    html = html.replace("</head>", fonts+"</head>", 1)
+
     hero = '<header class="hero"><div class="hero-inner"><div><p class="eyebrow">Observatorio de conectividad · Chile</p><h1>Conectividad e infraestructura digital en Chile</h1><p>Datos para comprender la transición tecnológica, las desigualdades territoriales y el desempeño de las redes. Una mirada nacional y comunal, con fuentes abiertas y metodología reproducible.</p><div class="hero-actions-editorial"><a href="#explorar">Explorar el territorio</a><a href="#datos-abiertos">Consultar datos abiertos</a></div></div><div class="hero-stat"><strong>346</strong><span>comunas analizadas</span><small>SUBTEL · '+escape(period)+'<br>OOKLA · '+escape(latest_quality["period"])+'</small></div></div></header>'
     html, n = re.subn(r'<header class="hero">[\s\S]*?</header>', lambda _:hero, html, count=1)
     if n != 1:
@@ -287,15 +286,19 @@ def build(site, source):
     print(f"GeoJSON transport: {len(raw_geo)} -> {len(packed_geo)} bytes")
     html = read(source/"index.html")
     html = html.replace("</head>", '<meta name="techscope-geo-gzip" content="true"></head>', 1)
-    # Ensure the Leaflet CSS is accepted; the map must not expand to tile dimensions.
-    html = html.replace("sha256-p4NxAoJBhIINfQ3ynxNVZB9cfE0q4Jm9MZQnMDJ7G3s=", "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=")
-    if "sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" not in html:
-        raise RuntimeError("Unexpected Leaflet stylesheet integrity")
+    # Critical libraries are local, versioned and licensed; no CDN needed.
+    html = re.sub(r'<link[^>]*rel="preconnect"[^>]*href="https://(?:unpkg\.com|cdn\.jsdelivr\.net|fonts\.googleapis\.com|fonts\.gstatic\.com)"[^>]*>', '', html)
+    html = re.sub(r'<link[^>]*href="https://unpkg\.com/leaflet@1\.9\.4/dist/leaflet\.css"[^>]*>', '<link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">', html)
+    html = re.sub(r'<script[^>]*src="https://unpkg\.com/leaflet@1\.9\.4/dist/leaflet\.js"[^>]*></script>', '<script src="../assets/vendor/leaflet/leaflet.js"></script>', html)
+    html = re.sub(r'<script[^>]*src="https://cdn\.jsdelivr\.net/npm/d3@7"[^>]*></script>', '<script src="../assets/vendor/d3/d3.min.js"></script>', html)
+    for asset in ("leaflet/leaflet.css", "leaflet/leaflet.js", "d3/d3.min.js"):
+        if not (site/"assets/vendor"/asset).is_file():
+            raise RuntimeError("Critical local asset missing: "+asset)
     html = html.replace('<html lang="es">', '<html lang="es-CL">')
     html = re.sub(r'<title>.*?</title>', '<title>Conectividad e infraestructura digital | TechScope Chile</title>', html, count=1)
     html = re.sub(r'<link[^>]+rel="canonical"[^>]*>', '', html)
     html = html.replace('</head>', '<link rel="canonical" href="'+BASE+ROUTE+'">\n</head>', 1)
-    brand = '<header class="ts-native-header"><a class="ts-native-brand" href="'+BASE+'"><img src="'+BASE+'assets/brand.svg" width="38" height="38" alt=""><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a><nav aria-label="Navegación TechScope"><a href="'+BASE+'">Inicio</a><a href="'+BASE+'telecomunicaciones/">Telecomunicaciones</a><a href="'+BASE+'datos/">Estadísticas y Atlas</a><a href="'+BASE+ROUTE+'" aria-current="page">Conectividad</a></nav></header>'
+    brand = '<header class="ts-native-header"><a class="ts-native-brand" href="'+BASE+'"><img src="../assets/brand.svg" width="38" height="38" alt=""><span><strong>TECHSCOPE CHILE</strong><small>INTELIGENCIA REGULATORIA DIGITAL</small></span></a><nav aria-label="Navegación TechScope"><a href="'+BASE+'">Inicio</a><a href="'+BASE+'telecomunicaciones/">Telecomunicaciones</a><a href="'+BASE+'datos/">Estadísticas y Atlas</a><a href="'+BASE+ROUTE+'" aria-current="page">Conectividad</a></nav></header>'
     html = html.replace('<body>', '<body>\n'+brand, 1)
     html = re.sub(r'<a class="platform-back"[^>]*>.*?</a>', '', html, count=1)
     html = html.replace('</main>', '<footer class="footer-note"><p>TechScope Chile · Investigación y datos abiertos por <a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a>. <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Repositorio científico, metodología y versiones citables.</a></p></footer></main>', 1)
@@ -426,7 +429,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         anchor = '<div class="hero-actions">'
         if anchor not in h:
             raise RuntimeError("Missing home navigation anchor")
-        h = h.replace(anchor, anchor+'<a id="connectivity-spotlight" class="button" href="'+BASE+ROUTE+'">Explorar conectividad y 5G →</a>',1)
+        h = h.replace('</figure></section>', '</figure></section><a id="connectivity-spotlight" class="ds-connectivity-link" href="'+BASE+ROUTE+'">Observatorio de conectividad y 5G →</a>',1)
         write(home,h)
     for route in ("telecomunicaciones", "datos", "territorio"):
         p = site/route/"index.html"

@@ -500,14 +500,31 @@
     if(/banco mundial|world bank|world development indicators/i.test(source+' '+item.id))return 'Comparación internacional · Banco Mundial';
     return 'Otras fuentes · '+(source||'no identificada');
   }
+  let statisticsLoadState='loading';
+  async function loadStatistics(){
+    const key='techscope.statistics.last-valid.v1';
+    const valid=d=>d&&Array.isArray(d.indicators)&&d.territories&&typeof d.territories==='object';
+    try{const data=await window.TechScopeReadJSON('data/statistics.json');if(!valid(data))throw Error('Esquema inválido');statisticsLoadState='live';try{localStorage.setItem(key,JSON.stringify({data,stored_at:new Date().toISOString()}));}catch{}return data;}
+    catch{try{const cached=JSON.parse(localStorage.getItem(key));if(valid(cached?.data)){statisticsLoadState='cached';return cached.data;}}catch{}statisticsLoadState='error';return {indicators:[],territories:{regions:[],communes:[]}};}
+  }
+  function statisticsStatus(){
+    const meta=$('statistics-meta');if(!meta)return;
+    let status=$('ds-statistics-status');if(!status){status=document.createElement('div');status.id='ds-statistics-status';status.setAttribute('role','status');status.className='ds-data-state';meta.after(status);}
+    status.replaceChildren();status.hidden=statisticsLoadState==='live';
+    if(statisticsLoadState==='live'){status.hidden=false;status.textContent='Archivo publicado: '+(statistics.generated_at||'fecha de actualización no informada')+'. Los períodos de referencia varían por serie.';return;}
+    status.append(document.createTextNode(statisticsLoadState==='cached'?'Sin conexión con la fuente. Se muestra la última copia local válida; puede estar desactualizada. Fecha del archivo: '+(statistics.generated_at||'no informada')+'. ':'Error de carga del archivo estadístico. No es posible determinar si existen series disponibles. '));
+    const retry=document.createElement('button');retry.type='button';retry.className='quiet-button';retry.textContent='Reintentar';retry.onclick=()=>location.reload();status.append(retry);
+  }
   function renderStatistics() {
     const indicators = (statistics.indicators || []).slice().sort((a,b)=>Number(b.id.startsWith('subtel-'))-Number(a.id.startsWith('subtel-'))), select = $('indicator-select'); select.replaceChildren();
     const grouped=new Map();for(const item of indicators){const key=seriesGroup(item);if(!grouped.has(key))grouped.set(key,[]);grouped.get(key).push(item)}
     for(const [label,items] of grouped){const group=document.createElement('optgroup');group.label=label;for(const item of items){const opt=document.createElement('option');opt.value=item.id;opt.textContent=item.title+(item.unit?' · '+item.unit:'');group.appendChild(opt)}select.appendChild(group)}
+    statisticsStatus();
+    if(statisticsLoadState==='error'){select.innerHTML='<option>Error de carga</option>';select.disabled=true;$('indicator-note').textContent='No se pudo consultar el archivo. Reintenta la descarga.';$('key-metrics').textContent='Cobertura no determinada.';for(const id of ['download-series','series-svg','series-png'])if($(id))$(id).disabled=true;return;}
     if (!indicators.length) { select.innerHTML='<option value="">Sin series disponibles</option>'; $('indicator-note').textContent='No hay series disponibles para este período.'; $('key-metrics').innerHTML='<p class="empty-state">Sin indicadores publicados.</p>'; return; }
     const requested=new URLSearchParams(location.search).get('indicator'); const current = indicators.find(x=>x.id===requested) || indicators.find(x=>x.id===select.value) || indicators[0]; select.value=current.id;
     $('statistics-meta').textContent=`${indicators.length} series · datos con período y fuente identificados`;
-    const blocks=[['Chile · SUBTEL',indicators.filter(item=>seriesGroup(item)==='Chile · SUBTEL')],['Comparación internacional · UIT / Banco Mundial',indicators.filter(item=>seriesGroup(item).startsWith('Comparación internacional'))],['Otras fuentes',indicators.filter(item=>seriesGroup(item).startsWith('Chile ·')&&seriesGroup(item)!=='Chile · SUBTEL')]];
+    const blocks=[['Chile · SUBTEL',indicators.filter(item=>seriesGroup(item)==='Chile · SUBTEL')],['Comparación internacional · UIT / Banco Mundial',indicators.filter(item=>seriesGroup(item).startsWith('Comparación internacional'))],['Otras fuentes',indicators.filter(item=>seriesGroup(item).startsWith('Otras fuentes'))]];
     const card=item=>{const latest=latestIndicator(item),change=yearChange(item);return '<article class="metric-card"><span>'+esc(item.title)+'</span><strong>'+fmtValue(latest?.value,item.unit,1)+'</strong><small>'+esc(item.unit||'unidad no declarada')+' · '+esc(latest?.period||'sin período')+(change==null?'':' · '+(change>=0?'+':'')+fmtPercent(change)+' a 12 meses')+'</small></article>'};
     $('key-metrics').innerHTML=blocks.filter(([,rows])=>rows.length).map(([label,rows])=>'<section class="stats-source-group"><h3>'+esc(label)+'</h3><div class="metric-rail">'+rows.slice(0,3).map(card).join('')+'</div></section>').join('');
     $('key-metrics').querySelectorAll('.stats-source-group .metric-rail').forEach((rail,i)=>{rail.tabIndex=0;rail.setAttribute('role','region');rail.setAttribute('aria-label','Indicadores: '+(rail.previousElementSibling?.textContent||i+1))});
@@ -739,25 +756,27 @@
     const communeOption=$('map-level').querySelector('option[value="commune"]');communeOption.disabled=!hasCommunes;
     if(!hasCommunes&&$('map-level').value==='commune')$('map-level').value='region';
     const extMetric=window.TechScopeInclusion?.metric($('map-service').value);if(extMetric&&extMetric.aggregation==='none')$('map-level').value='commune';
+    const level=$('map-level').value,service=$('map-service').value,regionCode=$('territory-region').value;
+    const useCommune=level==='commune'&&hasCommunes;
+    const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
+    let exportGeo=$('ds-atlas-geojson');if(!exportGeo){exportGeo=document.createElement('button');exportGeo.id='ds-atlas-geojson';exportGeo.type='button';exportGeo.className='quiet-button';exportGeo.textContent='GeoJSON del mapa';$('map-note').after(exportGeo);}
+    exportGeo.onclick=()=>{const by=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));const data={type:'FeatureCollection',metadata:{indicator:service,unit:mapUnit(),level:useCommune?'commune':'region',region:regionCode||null,source:extMetric?.source||'Censo 2024',period:extMetric?.period||statistics.territories?.reference_period||'2024',geometry:window.territoryGeo?.metadata||{},note:'Los valores regionales se repiten en los polígonos comunales; no sumar. Los registros de infraestructura no equivalen a cobertura.'},features:features.map(f=>{const x=by.get(String(useCommune?f.properties?.cut_com:f.properties?.cut_reg).padStart(useCommune?5:2,'0'));return {...f,properties:{...f.properties,indicator:service,value:x?.pct??null,unit:mapUnit(),territorial_level:useCommune?'commune':'region'}}})};const u=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/geo+json'})),a=document.createElement('a');a.href=u;a.download='techscope-'+service+'.geojson';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
+    exportGeo.disabled=!features.length;
     if(!features.length||!window.L){
       $('digital-map').hidden=true;$('atlas-fallback').hidden=false;$('map-legend').hidden=true;
       const sortOrder=['15','01','02','03','04','05','13','06','07','16','08','09','14','10','11','12'];
       const rows=territoryRows($('map-level').value,$('map-service').value,$('territory-region').value).sort((a,b)=>sortOrder.indexOf(a.regionCode)-sortOrder.indexOf(b.regionCode));
       $('atlas-fallback').innerHTML='<h3>Consulta territorial</h3><p>Cartografía no disponible; consulta los valores en la tabla:</p>'+rows.map(r=>'<div class="atlas-bar"><span>'+esc(r.name)+'</span><div class="inline-bar"><span style="width:'+Math.max(0,Math.min(100,mapUnit()==='%'?(r.pct||0):0))+'%"></span><b>'+esc(mapValue(r.pct))+'</b></div></div>').join('');
-      $('atlas-meta').textContent='Comparación regional';$('map-note').textContent='Detalle comunal disponible cuando se incorporen los datos correspondientes.';renderTerritoryTable();return;
+      $('atlas-meta').textContent='Cartografía no disponible';$('map-note').textContent='El mapa no pudo cargar. Consulta la tabla territorial y descarga las geometrías si están disponibles.';renderTerritoryTable();return;
     }
     $('digital-map').hidden=false;$('atlas-fallback').hidden=true;$('map-legend').hidden=false;
     if(!map){
+      $('digital-map').setAttribute('role','region');$('digital-map').removeAttribute('tabindex');
       map=window.L.map('digital-map',{zoomControl:true,scrollWheelZoom:false,attributionControl:true}).setView([-35.5,-71],4);
       window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
     }
     if(mapLayer){map.removeLayer(mapLayer);mapLayer=null;}
-    const level=$('map-level').value,service=$('map-service').value,regionCode=$('territory-region').value;
-    const useCommune=level==='commune'&&hasCommunes;
-    const statsRows=territoryRows(useCommune?'commune':'region',service,regionCode);
     updateLegend(statsRows);
-    let exportGeo=$('ds-atlas-geojson');if(!exportGeo){exportGeo=document.createElement('button');exportGeo.id='ds-atlas-geojson';exportGeo.type='button';exportGeo.className='quiet-button';exportGeo.textContent='GeoJSON del mapa';$('map-note').after(exportGeo);}
-    exportGeo.onclick=()=>{const by=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));const data={type:'FeatureCollection',metadata:{indicator:service,unit:mapUnit(),level:useCommune?'commune':'region',region:regionCode||null,source:extMetric?.source||'Censo 2024',period:extMetric?.period||statistics.territories?.reference_period||'2024',geometry:window.territoryGeo?.metadata||{},note:'Los valores regionales se repiten en los polígonos comunales; no sumar. Los registros de infraestructura no equivalen a cobertura.'},features:features.map(f=>{const x=by.get(String(useCommune?f.properties?.cut_com:f.properties?.cut_reg).padStart(useCommune?5:2,'0'));return {...f,properties:{...f.properties,indicator:service,value:x?.pct??null,unit:mapUnit(),territorial_level:useCommune?'commune':'region'}}})};const u=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/geo+json'})),a=document.createElement('a');a.href=u;a.download='techscope-'+service+'.geojson';a.click();setTimeout(()=>URL.revokeObjectURL(u),2000)};
     const lookup=new Map(statsRows.map(x=>[String(x.code).padStart(useCommune?5:2,'0'),x]));
     mapLayer=window.L.geoJSON({type:'FeatureCollection',features},{attribution:window.territoryGeo?.metadata?.attribution||'Cartografía referencial; atribución disponible en Fuentes y metodología',style:feature=>{
       const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
@@ -766,7 +785,7 @@
       const p=feature.properties||{};const key=String(useCommune?p.cut_com:p.cut_reg).padStart(useCommune?5:2,'0');const data=lookup.get(key);
       const name=useCommune?(p.comuna||data?.name):(p.region||data?.name);
       layer.bindTooltip(`${esc(name||'Territorio')} · ${data?.pct==null?'Sin dato':mapValue(data.pct)}`);
-      layer.on('click',()=>{if(data)showTerritory(data);});layer.on('mouseover',()=>layer.setStyle({weight:2,color:'#087F80',fillOpacity:.9}));layer.on('mouseout',()=>mapLayer?.resetStyle(layer));
+      layer.on('click',()=>{if(data)showTerritory(data);});layer.on('add',()=>{const e=layer.getElement?.();if(e){e.setAttribute('role','button');e.setAttribute('aria-label',(name||'Territorio')+' · '+(data?.pct==null?'Sin dato':mapValue(data.pct)));e.setAttribute('tabindex','-1');e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();if(data)showTerritory(data);}});}});layer.on('mouseover',()=>layer.setStyle({weight:2,color:'#087F80',fillOpacity:.9}));layer.on('mouseout',()=>mapLayer?.resetStyle(layer));
     }}).addTo(map);
     const bounds=mapLayer.getBounds();if(bounds.isValid())map.fitBounds(bounds,{padding:[8,8]});
     const mapYear=window.territoryGeo?.metadata?.reference_year||'referencial';
@@ -854,7 +873,7 @@
       needsStatus?getJSON('data/source_status.json',{overall:'not_run',sources:[]}):Promise.resolve({overall:'not_run',sources:[]}),
       view==='reportes'?getJSON('reportes/index.json',[]):Promise.resolve([]),
       view==='radar'?getJSON('data/weekly.json',{items:[],message:'Consulta el radar documental y las fuentes disponibles.'}):Promise.resolve({items:[]}),
-      ['datos','licitaciones','buscar'].includes(view)?getJSON('data/statistics.json',emptyStats):Promise.resolve(emptyStats),
+      ['datos','licitaciones','buscar'].includes(view)?loadStatistics():Promise.resolve(emptyStats),
       ['radar','buscar'].includes(view)?getJSON('data/events.json',{items:[]}):Promise.resolve({items:[]}),
       view==='radar'?getJSON('data/deadlines.json',{items:[]}):Promise.resolve({items:[]}),
       view==='radar'?getJSON('data/pipeline_normativo.json',{items:[]}):Promise.resolve({items:[]}),

@@ -1,0 +1,79 @@
+{
+  "audited_commit": "54b645384b89952e10b0546d0ed96f9db107afbb",
+  "main_observed": "af112601e078c25682ab960d6d03a4961c121aa0",
+  "data_differences_vs_main": 97,
+  "last_complete_browser_round": [
+    {
+      "width": 390,
+      "header_height": 66.546875,
+      "cta": 2,
+      "drawer_axe": [],
+      "atlas_axe": [],
+      "connectivity_axe": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#comparison-visual > p:nth-child(2)"
+            ],
+            [
+              ".compare-plot-row:nth-child(3) > strong"
+            ],
+            [
+              ".compare-plot-row:nth-child(4) > strong"
+            ],
+            [
+              ".compare-plot-key"
+            ],
+            [
+              ".history-metric"
+            ]
+          ]
+        }
+      ],
+      "local_cdn_blocked": true,
+      "cache_and_error_states": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "header_height": 69.796875,
+      "cta": 2,
+      "drawer_axe": [],
+      "atlas_axe": [],
+      "connectivity_axe": [
+        {
+          "id": "color-contrast",
+          "nodes": [
+            [
+              "#comparison-visual > p:nth-child(2)"
+            ],
+            [
+              ".compare-plot-row:nth-child(3) > strong"
+            ],
+            [
+              ".compare-plot-row:nth-child(4) > strong"
+            ],
+            [
+              ".compare-plot-key"
+            ],
+            [
+              ".history-metric"
+            ]
+          ]
+        }
+      ],
+      "local_cdn_blocked": true,
+      "cache_and_error_states": true,
+      "errors": []
+    }
+  ],
+  "latest_round": "390 home and drawer passed; Datos selector timeout; isolated follow-up confirmed statistical loading; latest connectivity contrast edits not revalidated",
+  "unit_tests_passed": 103,
+  "upstream": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+  "critical_libraries": {
+    "leaflet": "1.9.4",
+    "d3": "7.9.0"
+  },
+  "acceptance": "not approved; independent P1 gates remain"
+}

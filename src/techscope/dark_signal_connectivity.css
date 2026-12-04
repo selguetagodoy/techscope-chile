@@ -32,3 +32,16 @@ select,input,.toolbar select,.toolbar input,.quick-actions button,.map-views but
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #00E5F0;outline-offset:3px}
 @media(max-width:720px){.finance-scroll tbody tr,.finance-scroll tbody td:first-child,.insight-strip article{border-color:#243746}.mobile-section-index nav a:hover{background:#162A38}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+/* Work audit: interactive states, not only initial view. */
+.ts-native-header a[aria-current="page"],.dark.eyebrow,.gap-context .eyebrow{color:#43E8C5!important}
+.lead-kpis .card .label,.gap-context p{color:#B8C7D4!important}
+.gap-editorial,.gap-context{background:#0D1A27!important;color:#F1F5F9!important}
+.gap-number,.gap-number span{color:#00E5F0!important}
+.leaflet-control-zoom a{min-width:30px;min-height:30px}
+@media(max-width:720px){.ts-native-header nav a,.quick-actions button,.map-views button,.mobile-section-index summary{min-height:32px;padding:6px 8px}.dashboard-nav a{min-height:32px}}
+.toolbar,.toolbar label,.toolbar>div,.toolbar .control-group{background:#0D1A27!important;color:#B8C7D4!important}
+.toolbar select,.toolbar input{background:#122231!important;color:#F1F5F9!important}
+.ranking td small,.ranking .value-cell small,.ranking tr small{color:#B8C7D4!important}
+#comparison-visual,.comparison-visual,.compare-history{background:#0D1A27!important;color:#F1F5F9!important}
+#comparison-visual p,.comparison-visual p,.compare-plot-key,.compare-history p,.compare-history .history-metric{color:#B8C7D4!important}
+.compare-plot-row strong,.compare-history strong{color:#00E5F0!important}
