@@ -9,3 +9,4 @@ Rama: redesign/dark-signal-20261204. No merge a main.
 - Pendientes: revisión visual contra imagen de referencia (no adjunta en esta conversación), fuentes Space Grotesk/Geist/IBM Plex Mono autoalojadas, Explorer completo, conectividad integrada por workflow, accesibilidad manual/axe, Lighthouse, funcionalidades, filtros, mapas, descargas y validación de todos los módulos. No aprobar producción.
 - Rollback: descartar esta rama; main sigue intacta. Si se integra en el futuro, revertir el commit de merge después de revisar las actualizaciones concurrentes.
 
+- Segunda prueba: servidor en puerto efimero, igualdad byte a byte HTML local/servido, 24 casos verificados, 8 resoluciones de portada con tema oscuro, hero definitivo y 3 KPIs; sin overflow ni pageerror. Evidencia: dark-signal-qa-verified.json y verified-after-*.png. Se corrigieron las funciones JS que sobrescribian el hero y CTA. La primera evidencia de navegador queda reemplazada por la segunda.

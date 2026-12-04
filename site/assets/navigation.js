@@ -73,9 +73,8 @@ async function home(){
  const h=hero.querySelector('h1'),copy=hero.querySelector('.hero-copy'),brief=document.getElementById('homepage-brief');
 
  hero.querySelector('.executive-metrics')?.remove();
- const actions=hero.querySelector('.hero-actions');if(actions)actions.innerHTML='<a class="button" href="radar/">Explorar el radar &rarr;</a>';
  const dot=document.querySelector('.coverage-dot'),statusLink=document.getElementById('header-update');
- try{const homeData=await load('data/home.json'),health=homeData.source_health||{},coverage=health.state==='active'||health.state==='ok'?'activa':health.state==='manual'?'manual':'parcial';if(h)h.textContent=homeData.headline||'¿Qué cambió hoy?';if(copy)copy.textContent=homeData.dek||'Normas, dictámenes, consultas y publicaciones recientes, con fecha, organismo y fuente original.';if(dot){dot.classList.toggle('is-ok',coverage==='activa');dot.classList.toggle('is-partial',coverage==='parcial');dot.classList.toggle('is-manual',coverage==='manual');}if(statusLink)statusLink.setAttribute('aria-label','Cobertura '+coverage+'. Consultar fuentes y metodología.');if(brief)brief.dataset.cut=homeData.generated_at||'';}
+ try{const homeData=await load('data/home.json'),health=homeData.source_health||{},coverage=health.state==='active'||health.state==='ok'?'activa':health.state==='manual'?'manual':'parcial';if(dot){dot.classList.toggle('is-ok',coverage==='activa');dot.classList.toggle('is-partial',coverage==='parcial');dot.classList.toggle('is-manual',coverage==='manual');}if(statusLink)statusLink.setAttribute('aria-label','Cobertura '+coverage+'. Consultar fuentes y metodología.');if(brief)brief.dataset.cut=homeData.generated_at||'';}
  catch{if(dot)dot.classList.add('is-partial');if(statusLink)statusLink.setAttribute('aria-label','No se pudo consultar el estado de las fuentes. Abrir fuentes y metodología.');}
 }
 async function dataCenterMap(main,anchor,nav){
@@ -240,8 +239,6 @@ function enrichHomepage(){
  if(location.pathname!==root.pathname||document.body.dataset.defaultView)return;
  const editorial=document.querySelector('#editorial-home');if(!editorial||document.querySelector('#home-sector-monitor'))return;
  const hero=document.querySelector('.hero');const title=hero?.querySelector('h1');
- const setTitle=()=>{if(title)title.textContent='La agenda digital de Chile';};
- setTitle();load('data/home.json').then(setTitle).catch(()=>{});
  const num=v=>new Intl.NumberFormat('es-CL',{maximumFractionDigits:2}).format(v);
  const make=(id,title,desc,path,label)=>{const section=document.createElement('section');section.id=id;section.className='home-intel-section';section.innerHTML='<div class="section-heading"><div><h2>'+e(title)+'</h2><p>'+e(desc)+'</p></div><a href="'+url(path)+'">'+e(label)+'</a></div><div class="home-intel-body"><p class="data-note" role="status">Consultando datos disponibles...</p></div>';return section;};
  const render=(section,fn)=>{const body=section.querySelector('.home-intel-body');Promise.resolve().then(fn).then(html=>{body.innerHTML=html;}).catch(()=>{body.innerHTML='<p class="data-note">No se pudo cargar este resumen. Consulta el enlace del módulo para acceder a su contenido.</p>';});};
