@@ -5,6 +5,8 @@ import csv
 import json
 import hashlib
 import gzip
+import math
+import statistics
 from html import escape
 import re
 import shutil
@@ -101,6 +103,108 @@ def open_data_html():
     downloads = [("Maestro comunal integrado",FILES[4]),("Maestro comunal base",FILES[5]),("Cartografía GeoJSON",FILES[3]),("Indicadores sectoriales SUBTEL",FILES[6]),("Serie mensual 4G y 5G",FILES[10]),("Serie trimestral nacional Ookla",FILES[11]),("Datos comunales Ookla Q3 2026",FILES[12]),("Uso de Internet por edad",FILES[7]),("Economía de operadores",FILES[8]),("Diccionario de variables",FILES[13]),("Manifiesto de fuentes SUBTEL",FILES[14]),("Datos regionales Ookla Q3 2026",FILES[15]),("Datos comunales Ookla Q2 2026",FILES[16]),("Datos comunales Ookla Q1 2026",FILES[17]),("Serie móvil por tecnología",FILES[18]),("Serie histórica fija",FILES[19])]
     return '<section id="datos-abiertos" class="panel detail" aria-labelledby="open-data-title"><h2 id="open-data-title">Centro de datos abiertos</h2><p>Descargas del corte publicado. Las unidades y universos se documentan en los archivos y en el repositorio científico; consultar licencias y términos de las fuentes originales antes de reutilizar.</p><ul>' + "".join(f'<li><a href="{url}" download>{escape(label)}</a></li>' for label,url in downloads) + '</ul><p><a href="manifest.json">Manifiesto de procedencia, versión y SHA-256</a> · <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Metodología, scripts y versiones científicas</a></p></section>'
 
+
+def numeric(row, key):
+    try:
+        value = float(row.get(key, ""))
+        return value if math.isfinite(value) else None
+    except (TypeError, ValueError):
+        return None
+
+def avg_ranks(values):
+    order = sorted(range(len(values)), key=values.__getitem__)
+    result = [0.0] * len(values)
+    i = 0
+    while i < len(order):
+        j = i + 1
+        while j < len(order) and values[order[j]] == values[order[i]]:
+            j += 1
+        for k in order[i:j]:
+            result[k] = (i + 1 + j) / 2
+        i = j
+    return result
+
+def spearman(points):
+    if len(points) < 3:
+        return None
+    try:
+        return statistics.correlation(avg_ranks([p[1] for p in points]), avg_ranks([p[2] for p in points]))
+    except statistics.StatisticsError:
+        return None
+
+def scatter_svg(points, ylabel, yunit, y_max):
+    w, h, left, top, right, bottom = 640, 300, 64, 20, 18, 50
+    pw, ph = w-left-right, h-top-bottom
+    sx = lambda x: left + pw*x/100
+    sy = lambda y: top + ph*(1-y/y_max)
+    xm, ym = statistics.median(p[1] for p in points), statistics.median(p[2] for p in points)
+    grid = []
+    for i in range(6):
+        x, y = i*20, i*y_max/5
+        grid.append(f'<line x1="{sx(x):.2f}" x2="{sx(x):.2f}" y1="{top}" y2="{top+ph}" stroke="#e5eaf0"/><text x="{sx(x):.2f}" y="{top+ph+19}" text-anchor="middle">{x}</text>')
+        grid.append(f'<line x1="{left}" x2="{left+pw}" y1="{sy(y):.2f}" y2="{sy(y):.2f}" stroke="#e5eaf0"/><text x="{left-9}" y="{sy(y)+4:.2f}" text-anchor="end">{fmt(y,0)}</text>')
+    dots = []
+    for row,x,y in points:
+        name = row["comuna_nombre"]
+        dots.append(f'<circle cx="{sx(x):.2f}" cy="{sy(y):.2f}" r="3.2" fill="#187c83" fill-opacity=".55"><title>{escape(name)}: {fmt(x,1)} % rural; {fmt(y,1)} {escape(yunit)}</title></circle>')
+    median_lines = f'<path d="M {sx(xm):.2f} {top} V {top+ph} M {left} {sy(ym):.2f} H {left+pw}" stroke="#53677c" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>'
+    label = f'{ylabel} frente a ruralidad de hogares, {len(points)} comunas. Medianas: {fmt(xm,1)} por ciento rural y {fmt(ym,1)} {yunit}.'
+    return f'<svg viewBox="0 0 {w} {h}" role="img" aria-label="{escape(label,quote=True)}" style="display:block;width:100%;height:auto;font-size:12px;fill:#43566b">{"".join(grid)}{median_lines}{"".join(dots)}<text x="{left+pw/2}" y="{h-8}" text-anchor="middle">Hogares rurales (%)</text><text x="12" y="{top+ph/2}" text-anchor="middle" transform="rotate(-90 12 {top+ph/2})">{escape(ylabel)} ({escape(yunit)})</text></svg>'
+
+def territorial_intelligence(source, dest):
+    rows = csv_rows(source/FILES[4])
+    # Discover only quarters with corresponding measured-value and sample-size columns.
+    columns = set(rows[0])
+    quarters = sorted(m.group(1) for key in columns if (m := re.fullmatch(r"ookla_mobile_download_mbps_(\d{4}q[1-4])", key)) and f"ookla_mobile_tests_{m.group(1)}" in columns)
+    if not quarters:
+        raise RuntimeError("No complete Ookla commune fields")
+    latest = quarters[-1]
+    previous = quarters[-2] if len(quarters)>1 else None
+    def valid_pct(v):
+        return v is not None and 0 <= v <= 100
+    def points_for(key, measured=False):
+        pts=[]
+        for row in rows:
+            x,y=numeric(row,"hogares_rurales_pct"),numeric(row,key)
+            if not valid_pct(x) or y is None or y<0 or (not measured and not valid_pct(y)):
+                continue
+            if measured and (numeric(row,f"ookla_mobile_tests_{latest}") or 0)<100:
+                continue
+            pts.append((row,x,y))
+        return pts
+    access=points_for("hogares_sin_internet_pct")
+    speed=points_for(f"ookla_mobile_download_mbps_{latest}",True)
+    def card(points,title,unit,note,maximum):
+        if not points:
+            return f'<article class="panel"><h3>{escape(title)}</h3><p>Sin datos comparables.</p></article>'
+        rho=spearman(points)
+        stat="N/D" if rho is None else fmt(rho,2)
+        xm,ym=statistics.median(p[1] for p in points),statistics.median(p[2] for p in points)
+        return f'<article class="panel trend-panel"><div class="panel-header"><h3>{escape(title)}</h3><p>{len(points)} comunas · Spearman ρ = {stat}</p></div><div class="trend-chart">{scatter_svg(points,title,unit,maximum)}</div><p class="trend-note">Medianas: ruralidad {fmt(xm,1)} %; {fmt(ym,1)} {escape(unit)}. {escape(note)}</p></article>'
+    charts=card(access,"Hogares sin Internet","%","Censo/Atlas 2024. Asociación ecológica descriptiva, no causal; cada comuna pesa igual.",max(10,math.ceil(max((p[2] for p in access),default=0)/10)*10))
+    charts+=card(speed,"Descarga móvil observada","Mbps",f"Ookla {latest.upper()}; mínimo 100 tests por comuna. No representa toda la población.",max(25,math.ceil(max((p[2] for p in speed),default=0)/25)*25))
+    changes=[]
+    if previous:
+        for row in rows:
+            a,b=numeric(row,f"ookla_mobile_download_mbps_{previous}"),numeric(row,f"ookla_mobile_download_mbps_{latest}")
+            ta,tb=numeric(row,f"ookla_mobile_tests_{previous}"),numeric(row,f"ookla_mobile_tests_{latest}")
+            if a is not None and a>0 and b is not None and b>=0 and ta is not None and ta>=100 and tb is not None and tb>=100:
+                changes.append({"comuna":str(row["comuna"]).zfill(5),"nombre":row["comuna_nombre"],"region":row["region_nombre"],"periodo_anterior":previous,"periodo_actual":latest,"mbps_anterior":a,"mbps_actual":b,"tests_anterior":ta,"tests_actual":tb,"variacion_mbps":round(b-a,3),"variacion_pct":round(100*(b-a)/a,3)})
+    output=dest/"data/territorial-insights.csv"
+    keys=["comuna","nombre","region","periodo_anterior","periodo_actual","mbps_anterior","mbps_actual","tests_anterior","tests_actual","variacion_mbps","variacion_pct"]
+    with output.open("w",encoding="utf-8-sig",newline="") as handle:
+        writer=csv.DictWriter(handle,fieldnames=keys);writer.writeheader();writer.writerows(sorted(changes,key=lambda x:x["variacion_mbps"],reverse=True))
+    change_html=""
+    if changes:
+        up=sum(r["variacion_mbps"]>0 for r in changes);down=sum(r["variacion_mbps"]<0 for r in changes)
+        med=statistics.median(r["variacion_mbps"] for r in changes)
+        ordered=sorted(changes,key=lambda r:r["variacion_mbps"])
+        examples=ordered[-3:][::-1]+ordered[:3]
+        trs="".join(f'<tr><td>{escape(r["nombre"])}</td><td>{fmt(r["mbps_anterior"],1)}</td><td>{fmt(r["mbps_actual"],1)}</td><td>{fmt(r["variacion_mbps"],1)}</td><td>{fmt(r["tests_anterior"])} / {fmt(r["tests_actual"])}</td></tr>' for r in examples)
+        change_html=f'<h3>Variación de desempeño observado: {previous.upper()} → {latest.upper()}</h3><p>{len(changes)} comunas con al menos 100 tests en ambos trimestres; {up} aumentaron, {down} disminuyeron y {len(changes)-up-down} no cambiaron a la precisión disponible. Mediana de cambios: {fmt(med,1)} Mbps. Variaciones observadas, no mejoras o deterioros causales de la red; cambia la composición de tests.</p><div class="finance-scroll"><table><caption>Mayores aumentos y disminuciones en Mbps; tests por trimestre</caption><thead><tr><th scope="col">Comuna</th><th scope="col">Anterior</th><th scope="col">Actual</th><th scope="col">Δ Mbps</th><th scope="col">Tests</th></tr></thead><tbody>{trs}</tbody></table></div><p><a href="data/territorial-insights.csv" download>Descargar todas las variaciones comparables y sus tests (CSV)</a></p>'
+    html=f'<section id="inteligencia-territorial" class="panel detail" aria-labelledby="territorial-intel-title"><h2 id="territorial-intel-title">Inteligencia territorial y brechas digitales</h2><p>Relaciones entre ruralidad, acceso y desempeño observado. Las medianas dividen el universo de cada gráfico; no son umbrales normativos.</p><div class="trend-grid">{charts}</div>{change_html}<p class="footer-note">Fuentes: <a href="{FILES[4]}">maestro comunal integrado</a> · <a href="{FILES[13]}">diccionario de variables</a> · Censo/Atlas y Ookla Open Data. No se utiliza una variable de pobreza ni población que no esté validada en el maestro.</p></section>'
+    return html, {"latest_quarter":latest,"previous_quarter":previous,"minimum_tests":100,"access_communes":len(access),"mobile_communes":len(speed),"paired_communes":len(changes),"access_spearman":spearman(access),"mobile_spearman":spearman(speed)}
+
 def build(site, source):
     required = ("index.html",) + FILES
     missing = [p for p in required if not (source/p).is_file()]
@@ -138,10 +242,15 @@ def build(site, source):
     html, count = re.subn(r'<section class="insight-strip"[^>]*>[\s\S]*?</section>', lambda _: editorial_html(period, values, latest_quality), html, count=1)
     if count != 1:
         raise RuntimeError("Missing dashboard insight section")
-    html = html.replace("</main>", open_data_html()+"</main>", 1)
+    intelligence, intelligence_meta = territorial_intelligence(source, dest)
+    html = html.replace("</main>", intelligence+open_data_html()+"</main>", 1)
+    html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#inteligencia-territorial">Brechas territoriales</a>', 1)
     html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
     revision = subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
     manifest = {"source_repository":"https://github.com/selguetagodoy/Chile-Digital-Inclusion","source_commit":revision,"subtel_period":period,"ookla_period":latest_quality["period"],"statistical_communes":346,"cartographic_communes":345,"files":[{"path":name,"bytes":(dest/name).stat().st_size,"sha256":hashlib.sha256((dest/name).read_bytes()).hexdigest()} for name in FILES if name.startswith(("data/","geo/"))]}
+    derived = dest/"data/territorial-insights.csv"
+    manifest["territorial_intelligence"] = intelligence_meta
+    manifest["files"].append({"path":"data/territorial-insights.csv","bytes":derived.stat().st_size,"sha256":hashlib.sha256(derived.read_bytes()).hexdigest()})
     manifest["geometry_transport"] = {"path":"geo/chile_communes.geojson.gz","bytes":len(packed_geo),"sha256":hashlib.sha256(packed_geo).hexdigest(),"original_bytes":len(raw_geo),"lossless":True}
     write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     # Version static assets by their actual content, not by a fixed date.
