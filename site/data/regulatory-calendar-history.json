@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T23:01-03:00",
-  "item_count": 36,
+  "generated_at": "2026-12-04T00:01-03:00",
+  "item_count": 37,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -469,6 +469,22 @@
       "evidence": "Aviso TDLC del 25/11/2026: audiencia a las 12:00 horas del 1 de diciembre.",
       "related_instruments": [],
       "url": "https://www.tdlc.cl/tdlc-fija-fecha-de-audiencia-en-causa-ae-n42-26-acuerdo-extrajudicial-entre-fiscalia-nacional-economica-e-i-med-s-a-para-el-1-de-diciembre-de-2026/"
+    },
+    {
+      "id": "primera-propuesta-consejeros-datos-2026",
+      "date": "2026-12-03",
+      "title": "Plazo legal para proponer al Senado la primera designación del Consejo de la Agencia de Protección de Datos",
+      "organization": "Presidencia / Senado",
+      "kind": "Plazo transitorio",
+      "sector": "ia-datos",
+      "date_basis": "calculated",
+      "status": "Fecha identificada",
+      "evidence": "Ley 21.855, artículo segundo: propuesta dentro de los diez días siguientes a su publicación (23-11-2026). Fecha final calculada; el cumplimiento del hito debe verificarse por separado.",
+      "related_instruments": [
+        "Ley 21.719",
+        "Ley 21.855"
+      ],
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520"
     }
   ]
 }
