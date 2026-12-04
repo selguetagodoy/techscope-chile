@@ -8,6 +8,8 @@ on:
       - 'site/**'
       - 'src/techscope/search_discovery.py'
       - 'src/techscope/connectivity_integration.py'
+      - 'src/techscope/rnc_instruments.py'
+      - 'data/rnc/**'
       - 'src/techscope/indexnow.py'
       - '.github/workflows/deploy-pages.yml'
   workflow_run:
