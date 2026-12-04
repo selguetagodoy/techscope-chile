@@ -24,6 +24,13 @@ FILES = (
     "data/subtel_sector_series/mobile_4g_5g_convergence_monthly.csv",
     "data/ookla/chile_2024q1_2026q3_longitudinal.csv",
     "data/ookla/territorial/chile_2026q3_communes.csv",
+    "data/metadata/communal_master_dictionary.csv",
+    "data/subtel_sector_series/source_manifest_2026_09.csv",
+    "data/ookla/territorial/chile_2026q3_regions.csv",
+    "data/ookla/territorial/chile_2026q2_communes.csv",
+    "data/ookla/territorial/chile_2026q1_communes.csv",
+    "data/subtel_sector_series/mobile_connections_by_technology_monthly.csv",
+    "data/subtel_sector_series/fixed_connections_monthly.csv",
 )
 def read(p):
     return p.read_text(encoding="utf-8")
@@ -90,7 +97,7 @@ def editorial_html(period, v, q):
     return '<section class="insight-strip" aria-label="Hallazgos del último corte">' + "".join(f'<article><h3>{escape(title)}</h3><p>{escape(body)} <a href="{url}" download>{label}</a>.</p></article>' for title,body,url,label in cards) + '</section>'
 
 def open_data_html():
-    downloads = [("Maestro comunal integrado",FILES[4]),("Maestro comunal base",FILES[5]),("Cartografía GeoJSON",FILES[3]),("Indicadores sectoriales SUBTEL",FILES[6]),("Serie mensual 4G y 5G",FILES[10]),("Serie trimestral nacional Ookla",FILES[11]),("Datos comunales Ookla Q3 2026",FILES[12]),("Uso de Internet por edad",FILES[7]),("Economía de operadores",FILES[8])]
+    downloads = [("Maestro comunal integrado",FILES[4]),("Maestro comunal base",FILES[5]),("Cartografía GeoJSON",FILES[3]),("Indicadores sectoriales SUBTEL",FILES[6]),("Serie mensual 4G y 5G",FILES[10]),("Serie trimestral nacional Ookla",FILES[11]),("Datos comunales Ookla Q3 2026",FILES[12]),("Uso de Internet por edad",FILES[7]),("Economía de operadores",FILES[8]),("Diccionario de variables",FILES[13]),("Manifiesto de fuentes SUBTEL",FILES[14]),("Datos regionales Ookla Q3 2026",FILES[15]),("Datos comunales Ookla Q2 2026",FILES[16]),("Datos comunales Ookla Q1 2026",FILES[17]),("Serie móvil por tecnología",FILES[18]),("Serie histórica fija",FILES[19])]
     return '<section id="datos-abiertos" class="panel detail" aria-labelledby="open-data-title"><h2 id="open-data-title">Centro de datos abiertos</h2><p>Descargas del corte publicado. Las unidades y universos se documentan en los archivos y en el repositorio científico; consultar licencias y términos de las fuentes originales antes de reutilizar.</p><ul>' + "".join(f'<li><a href="{url}" download>{escape(label)}</a></li>' for label,url in downloads) + '</ul><p><a href="manifest.json">Manifiesto de procedencia, versión y SHA-256</a> · <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Metodología, scripts y versiones científicas</a></p></section>'
 
 def build(site, source):
@@ -126,7 +133,19 @@ def build(site, source):
     revision = subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
     manifest = {"source_repository":"https://github.com/selguetagodoy/Chile-Digital-Inclusion","source_commit":revision,"subtel_period":period,"ookla_period":latest_quality["period"],"statistical_communes":346,"cartographic_communes":345,"files":[{"path":name,"bytes":(dest/name).stat().st_size,"sha256":hashlib.sha256((dest/name).read_bytes()).hexdigest()} for name in FILES if name.startswith(("data/","geo/"))]}
     write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
+    # Version static assets by their actual content, not by a fixed date.
+    for name in FILES[:3]:
+        version = hashlib.sha256((dest/name).read_bytes()).hexdigest()[:12]
+        html = re.sub(re.escape(name)+r'(?:\?v=[^"\s]+)?', name+"?v="+version, html)
+    graph = {"@context":"https://schema.org","@graph":[{"@type":"Dataset","@id":BASE+ROUTE+"#communal-dataset","name":"Conectividad e inclusión digital comunal de Chile","description":"Maestro estadístico de 346 comunas que distingue conexiones, infraestructura registrada, condiciones de hogares y desempeño observado.","url":BASE+ROUTE,"creator":{"@id":"https://selguetagodoy.github.io/#person"},"spatialCoverage":{"@type":"Place","name":"Chile"},"distribution":{"@type":"DataDownload","contentUrl":BASE+ROUTE+FILES[4],"encodingFormat":"text/csv"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TechScope Chile","item":BASE},{"@type":"ListItem","position":2,"name":"Conectividad","item":BASE+ROUTE}]}]}
+    html = html.replace("</head>", '<script id="connectivity-discovery" type="application/ld+json">'+json.dumps(graph,ensure_ascii=True)+"</script></head>",1)
     write(dest/"index.html", html)
+    search = site/"data/search-index.json"
+    if search.is_file():
+        index = json.loads(read(search))
+        item = {"id":"techscope-connectivity-observatory","title":"Conectividad, infraestructura digital y 5G en Chile","summary":"Observatorio comunal de conectividad: 346 comunas, brecha digital, acceso fijo y móvil, infraestructura, SUBTEL y Ookla Open Data; datos abiertos y comparador territorial.","organization":"TechScope Chile","published_at":"","document_date":"","source_id":"techscope","record_type":"dataset","bulletin":"","tags":["telecomunicaciones","5G","conectividad","datos abiertos"],"url":BASE+ROUTE,"detail_url":ROUTE}
+        index["items"] = [row for row in index["items"] if row.get("id") != item["id"]]+[item]
+        write(search,json.dumps(index,ensure_ascii=False,separators=(",",":")))
     css = dest/"assets/dashboard.css"
     write(css, read(css)+'''
 .ts-native-header{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:14px clamp(16px,4vw,56px);border-bottom:1px solid #dfe3e8;background:#fff}.ts-native-brand{display:flex;align-items:center;gap:12px;color:#17354a;text-decoration:none}.ts-native-brand strong,.ts-native-brand small{display:block}.ts-native-brand small{font-size:10px;letter-spacing:.06em;color:#526b79}.ts-native-header nav{display:flex;flex-wrap:wrap;gap:16px}.ts-native-header nav a{font-size:13px;font-weight:650;color:#17354a;text-decoration:none}.ts-native-header nav a[aria-current]{text-decoration:underline;text-underline-offset:5px}.ts-native-header a:focus-visible{outline:3px solid #187c83;outline-offset:3px}@media(max-width:620px){.ts-native-header nav{gap:12px}}
