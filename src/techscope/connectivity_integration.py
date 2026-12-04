@@ -1,6 +1,10 @@
 """Publish the existing connectivity dashboard as a native TechScope route."""
 from pathlib import Path
 import argparse
+import csv
+import json
+import hashlib
+from html import escape
 import re
 import shutil
 import subprocess
@@ -27,11 +31,74 @@ def read(p):
 def write(p, text):
     p.write_text(text, encoding="utf-8")
 
+
+def csv_rows(path):
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    if not rows:
+        raise RuntimeError(f"Empty connectivity dataset: {path}")
+    return rows
+
+def validate_data(source):
+    for name in FILES:
+        if name.endswith(".csv"):
+            csv_rows(source/name)
+    master = csv_rows(source/FILES[4])
+    codes = [int(row["comuna"]) for row in master]
+    geo = json.loads(read(source/"geo/chile_communes.geojson"))
+    features = [int(f["properties"]["commune_code"]) for f in geo["features"]]
+    if len(codes) != 346 or len(set(codes)) != len(codes):
+        raise RuntimeError("Expected 346 unique statistical communes")
+    if len(features) != 345 or len(set(features)) != len(features) or set(codes)-set(features) != {12202} or set(features)-set(codes):
+        raise RuntimeError("Unexpected cartographic universe; verify territorial codes")
+    snapshot = csv_rows(source/"data/subtel_sector_2026/sector_snapshot_2026q3.csv")
+    periods = sorted({row["period"] for row in snapshot})
+    latest = periods[-1]
+    current = [row for row in snapshot if row["period"] == latest]
+    if len({row["indicator"] for row in current}) != len(current):
+        raise RuntimeError("Duplicated sector indicators")
+    values = {row["indicator"]: float(row["value"]) for row in current if row["value"].strip()}
+    total = values["mobile_internet_all_technologies"]
+    if total <= 0 or sum(values[f"accesses_{n}g"] for n in range(2,6)) != total:
+        raise RuntimeError("Mobile technology totals do not reconcile")
+    if values["fiber_connections"] > values["fixed_internet_accesses"] or values["fixed_internet_accesses"] <= 0:
+        raise RuntimeError("Invalid fixed access denominator")
+    adoption = csv_rows(source/"data/subtel_sector_series/mobile_4g_5g_convergence_monthly.csv")
+    last = max(adoption, key=lambda row: row["period"])
+    if last["period"] != latest or any(float(last[f"connections_{n}g"]) != values[f"accesses_{n}g"] for n in (4,5)):
+        raise RuntimeError("Adoption series and snapshot do not reconcile")
+    quality = csv_rows(source/"data/ookla/chile_2024q1_2026q3_longitudinal.csv")
+    mobile = sorted((row for row in quality if row["network"] == "mobile"), key=lambda row: (int(row["year"]), int(row["quarter"])))
+    if not mobile or any(float(row["tests"]) <= 0 for row in mobile):
+        raise RuntimeError("Invalid mobile measurements")
+    if len({row["period"] for row in mobile}) != len(mobile):
+        raise RuntimeError("Duplicate Ookla mobile period")
+    return latest, values, mobile[-1]
+
+def fmt(value, decimals=0):
+    return f"{value:,.{decimals}f}".replace(",", "@").replace(".", ",").replace("@", ".")
+
+def editorial_html(period, v, q):
+    gap = v["accesses_5g"] - v["accesses_4g"]
+    relation = "supera" if gap > 0 else "queda por debajo de" if gap < 0 else "iguala"
+    adoption = f"En {period}, el 5G {relation} al 4G" + (f" por {fmt(abs(gap))} conexiones" if gap else "") + f". Participación del 5G: {fmt(100*v['accesses_5g']/v['mobile_internet_all_technologies'],1)} % del total 2G–5G. Son conexiones, no personas únicas."
+    quality = f"En {q['period']}, la descarga móvil observada fue de {fmt(float(q['download_mbps_test_weighted']),2)} Mbps, sobre {fmt(float(q['tests']))} tests. La media pondera tiles por tests y no representa exclusivamente 5G ni a toda la población."
+    urban = v["fixed_household_penetration_urban"]
+    rural = v["fixed_household_penetration_rural"]
+    social = f"En {period}, SUBTEL estima {fmt(urban,1)} % urbano y {fmt(rural,1)} % rural de penetración fija: diferencia de {fmt(urban-rural,1)} puntos porcentuales. No equivale a hogares únicos observados."
+    cards = [("Adopción tecnológica",adoption,"data/subtel_sector_series/mobile_4g_5g_convergence_monthly.csv","Serie SUBTEL"),("Desempeño observado",quality,"data/ookla/chile_2024q1_2026q3_longitudinal.csv","Serie Ookla"),("Brecha urbano-rural",social,"data/subtel_sector_2026/sector_snapshot_2026q3.csv","Datos SUBTEL")]
+    return '<section class="insight-strip" aria-label="Hallazgos del último corte">' + "".join(f'<article><h3>{escape(title)}</h3><p>{escape(body)} <a href="{url}" download>{label}</a>.</p></article>' for title,body,url,label in cards) + '</section>'
+
+def open_data_html():
+    downloads = [("Maestro comunal integrado",FILES[4]),("Maestro comunal base",FILES[5]),("Cartografía GeoJSON",FILES[3]),("Indicadores sectoriales SUBTEL",FILES[6]),("Serie mensual 4G y 5G",FILES[10]),("Serie trimestral nacional Ookla",FILES[11]),("Datos comunales Ookla Q3 2026",FILES[12]),("Uso de Internet por edad",FILES[7]),("Economía de operadores",FILES[8])]
+    return '<section id="datos-abiertos" class="panel detail" aria-labelledby="open-data-title"><h2 id="open-data-title">Centro de datos abiertos</h2><p>Descargas del corte publicado. Las unidades y universos se documentan en los archivos y en el repositorio científico; consultar licencias y términos de las fuentes originales antes de reutilizar.</p><ul>' + "".join(f'<li><a href="{url}" download>{escape(label)}</a></li>' for label,url in downloads) + '</ul><p><a href="manifest.json">Manifiesto de procedencia, versión y SHA-256</a> · <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Metodología, scripts y versiones científicas</a></p></section>'
+
 def build(site, source):
     required = ("index.html",) + FILES
     missing = [p for p in required if not (source/p).is_file()]
     if missing:
         raise RuntimeError("Missing upstream connectivity files: " + ", ".join(missing))
+    period, values, latest_quality = validate_data(source)
     dest = site/ROUTE
     dest.mkdir(parents=True, exist_ok=True)
     for name in FILES:
@@ -51,6 +118,14 @@ def build(site, source):
     html = html.replace('<body>', '<body>\n'+brand, 1)
     html = re.sub(r'<a class="platform-back"[^>]*>.*?</a>', '', html, count=1)
     html = html.replace('</main>', '<footer class="footer-note"><p>TechScope Chile · Investigación y datos abiertos por <a href="https://selguetagodoy.github.io/">Sebastián Elgueta Godoy</a>. <a href="https://github.com/selguetagodoy/Chile-Digital-Inclusion">Repositorio científico, metodología y versiones citables.</a></p></footer></main>', 1)
+    html, count = re.subn(r'<section class="insight-strip"[^>]*>[\s\S]*?</section>', lambda _: editorial_html(period, values, latest_quality), html, count=1)
+    if count != 1:
+        raise RuntimeError("Missing dashboard insight section")
+    html = html.replace("</main>", open_data_html()+"</main>", 1)
+    html = html.replace('<nav class="dashboard-nav" aria-label="Secciones del observatorio">', '<nav class="dashboard-nav" aria-label="Secciones del observatorio"><a href="#datos-abiertos">Datos abiertos</a>', 1)
+    revision = subprocess.check_output(["git","-C",str(source),"rev-parse","HEAD"],text=True).strip()
+    manifest = {"source_repository":"https://github.com/selguetagodoy/Chile-Digital-Inclusion","source_commit":revision,"subtel_period":period,"ookla_period":latest_quality["period"],"statistical_communes":346,"cartographic_communes":345,"files":[{"path":name,"bytes":(dest/name).stat().st_size,"sha256":hashlib.sha256((dest/name).read_bytes()).hexdigest()} for name in FILES if name.startswith(("data/","geo/"))]}
+    write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
     write(dest/"index.html", html)
     css = dest/"assets/dashboard.css"
     write(css, read(css)+'''
@@ -72,7 +147,7 @@ def build(site, source):
         if n != amended:
             write(p, h[:nav.start()]+amended+h[nav.end():])
             updated += 1
-    if not updated:
+    if not updated and link not in read(site/"index.html"):
         raise RuntimeError("No TechScope navigation entry was installed")
     home = site/"index.html"
     h = read(home)
