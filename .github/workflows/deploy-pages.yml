@@ -8,6 +8,8 @@ on:
       - 'site/**'
       - 'src/techscope/search_discovery.py'
       - 'src/techscope/connectivity_integration.py'
+      - 'src/techscope/connectivity_insights.py'
+      - 'src/techscope/connectivity_check.py'
       - 'src/techscope/indexnow.py'
       - '.github/workflows/deploy-pages.yml'
   workflow_run:
@@ -41,6 +43,8 @@ jobs:
         run: git clone --depth 1 --branch main https://github.com/selguetagodoy/Chile-Digital-Inclusion.git "$RUNNER_TEMP/chile-digital-inclusion"
       - name: Integrate connectivity into TechScope
         run: PYTHONPATH=src python3 -m techscope.connectivity_integration --site site --source "$RUNNER_TEMP/chile-digital-inclusion"
+      - name: Verify connectivity route (findings, KPIs, JSON-LD, checksums)
+        run: PYTHONPATH=src python3 -m techscope.connectivity_check --site site
       - name: Apply search and AI discovery metadata
         run: PYTHONPATH=src python3 -m techscope.search_discovery --site site
       - name: Validate static links before publication
