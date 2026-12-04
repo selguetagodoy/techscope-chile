@@ -13,6 +13,18 @@
       "sha256_before_line_ending_normalization": "8243a48dd8756ea7140d5f85486782abf284e3e3ab72945bdf3b56c840849a3e"
     },
     {
+      "file": "Movistar_4g_2022-12.csv",
+      "bytes": 26196,
+      "sha256": "9ca42c87de1781a10eb1fba40053cfbfd69c6687e1034292bbeadbe92d7ee6e9",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_4g_2022-12.metadata.json",
+      "bytes": 1073,
+      "sha256": "07c607c982f834993978ae04ce7619c0e5b39fbb3ee30fdc1f518e07187faf57",
+      "sha256_before_line_ending_normalization": "29bf957f3b027b47d2d67d91c4306bdb4f83ee8d7190fc765225307a06191013"
+    },
+    {
       "file": "Movistar_5g_2022-12.csv",
       "bytes": 26315,
       "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
@@ -56,9 +68,9 @@
     },
     {
       "file": "cobertura_territorial_original_long.csv",
-      "bytes": 590891,
-      "sha256": "cf8708232c326246f148e5bdffbcdf40662650f6368c9946bd1bc4c9f3099b50",
-      "rows": 3460
+      "bytes": 650011,
+      "sha256": "1307abbafbcd1bb9effd1417d8774bc8846d96a1851094466210786f18ce999b",
+      "rows": 3806
     },
     {
       "file": "crm_2025_07_perfil_campos.csv",
@@ -163,6 +175,17 @@
       "rows": 28
     },
     {
+      "file": "piloto_union_5g_poblacion.csv",
+      "bytes": 3133,
+      "sha256": "61c7d16c1df592b9568ce9e5dff8babbfd3145bd7ded561b70334938f61fc881",
+      "rows": 24
+    },
+    {
+      "file": "piloto_union_5g_poblacion.metadata.json",
+      "bytes": 1393,
+      "sha256": "4ff1b1f0b008a75dfd2a87172410398a78551dd67226405a110e39d33754014c"
+    },
+    {
       "file": "redes_fijas_perfil_publico.csv",
       "bytes": 3488,
       "sha256": "ed0807605e32b01f1e5b63d99913258ef60640dbe1835a078e7eb87333c1559b",
@@ -175,8 +198,8 @@
     },
     {
       "file": "registro_estado_capas_historicas.csv",
-      "bytes": 21267,
-      "sha256": "32a67d82ecdfac322f145a38eaf24ea4edce65344fb7c6adc4eb8e3743f1bc22",
+      "bytes": 21276,
+      "sha256": "e8b6a3964b1c79c0d10ad63ddc2ad5169b43ce1c4860dff4d09f027a699c6b0f",
       "rows": 125
     },
     {
@@ -212,6 +235,17 @@
       "file": "sti_estaciones_2024_04_05_comuna_empresa_tecnologia.metadata.json",
       "bytes": 1352,
       "sha256": "99ffcd26598f752bd0c985feabd91520d5b3f121913266770e88abe3e150cc28"
+    },
+    {
+      "file": "union_5g_original_comunal.csv",
+      "bytes": 27648,
+      "sha256": "4584cb4d5af241a711cab5dd6ac012c47b3d4ae6bc66cc970e1eb99cb01de35c",
+      "rows": 346
+    },
+    {
+      "file": "union_5g_original_comunal.metadata.json",
+      "bytes": 1397,
+      "sha256": "9d9913ac47342d0f1598f3b767d94598df9647c7402444f9c3924769e5a4132a"
     },
     {
       "file": "upstream_commune_fixed_access_linework.csv",
