@@ -124,13 +124,13 @@
     {
       "familia": "Población 4G conjunta",
       "universo_objetivo": 345,
-      "completado_validado": 331,
+      "completado_validado": 345,
       "unidad": "comunas",
-      "porcentaje": 95.942029,
+      "porcentaje": 100.0,
       "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "da7542c4228d3167eab1b6f061d5f15112c2c1eab665e2c02115e269806b212c",
+  "csv_sha256": "c9def258978fbb3665b12a0620c0c438484d1520ab82ede0ea58c2aaaf236604",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }
