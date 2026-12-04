@@ -30,6 +30,28 @@ with sync_playwright() as p:
         with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
             rows=list(csv.DictReader(handle))
         assert len(rows)==3 and all(row["min_tests"]=="100" for row in rows)
+        expect(page.locator(".scatter-panel .scatter-callout")).to_have_count(2)
+        expect(page.locator(".scatter-panel .scatter-examples")).to_have_count(2)
+        with page.expect_download() as event:
+            page.locator(".history-csv").click()
+        with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
+            history=list(csv.DictReader(handle))
+        periods={row["periodo"] for row in history}
+        assert len(periods)>=2 and len(history)==len(periods)*3
+        assert all(row["min_tests"]=="100" for row in history)
+        assert {row["comuna"] for row in history}=={"13101","05101","14101"}
+        assert all(row["comunas_referencia"] for row in history)
+        for ext in ("SVG","PNG"):
+            with page.expect_download(timeout=20000) as event:
+                page.locator(".compare-history").get_by_role("button",name="Descargar "+ext).click()
+            with open(event.value.path(),"rb") as handle:
+                data=handle.read()
+            if ext=="SVG":
+                assert b"Referencia Chile" in data and b"Santiago" in data and b"Fuente:" in data
+                assert b"100 tests" in data
+            else:
+                assert data.startswith(bytes.fromhex("89504e470d0a1a0a"))
+                assert int.from_bytes(data[16:20],"big")==2400
         for chart in ("trend-adoption","trend-quality"):
             for ext in ("SVG","PNG"):
                 with page.expect_download(timeout=20000) as event:
