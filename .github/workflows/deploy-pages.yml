@@ -8,6 +8,7 @@ on:
       - 'site/**'
       - 'src/techscope/search_discovery.py'
       - 'src/techscope/connectivity_integration.py'
+      - 'tests/connectivity_smoke.py'
       - 'src/techscope/rnc_instruments.py'
       - 'data/rnc/**'
       - 'src/techscope/indexnow.py'
@@ -47,6 +48,20 @@ jobs:
         run: PYTHONPATH=src python3 -m techscope.search_discovery --site site
       - name: Validate static links before publication
         run: PYTHONPATH=src python3 -m techscope.link_audit --site site
+      - name: Install browser validation
+        run: pip install playwright==1.51.0
+      - name: Validate connectivity before publication
+        env:
+          TECHSCOPE_BROWSER_CHANNEL: chrome
+        run: |
+          python -m http.server 8765 --bind 127.0.0.1 --directory site > /tmp/techscope-connectivity-http.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:8765/conectividad/ > /dev/null; then break; fi
+            sleep 1
+          done
+          python tests/connectivity_smoke.py
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload static site
