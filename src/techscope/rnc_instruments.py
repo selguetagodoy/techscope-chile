@@ -25,8 +25,9 @@ def integrate(dest):
             positive=float(row.get('total_accesos') or 0)>0
         except (ValueError,TypeError):
             positive=False
+        nameset=grouped[row['codigo_comuna']][row['fuente']]
         if positive and row.get('operador_original'):
-            grouped[row['codigo_comuna']][row['fuente']].add(row['operador_original'])
+            nameset.add(row['operador_original'])
     with (source/'diversidad_empresas_comunal.csv').open(encoding='utf-8-sig',newline='') as handle:
         diversity=list(csv.DictReader(handle))
     assert len(diversity)==346 and len({r['codigo_comuna'] for r in diversity})==346
@@ -42,8 +43,8 @@ def integrate(dest):
             row[key]=value
         for key in ('cobertura_5g_viviendas_siet_2024_pct','conexiones_fijas_siet_2024_por_100_viviendas'):
             row[key]=float(row[key]) if row[key] else None
-    raw['diversidad']=diversity
-    (target/'instrumentos.json').write_text(json.dumps(raw,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    (target/'diversidad_empresas_comunal.json').write_text(json.dumps(diversity,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+    names+=('diversidad_empresas_comunal.json',)
     shutil.copyfile(ROOT/'data/rnc/instruments.js',dest/'assets/rnc-instruments.js')
     html="""<section id="instrumentos-rnc" class="panel detail" aria-labelledby="rnc-title">
     <p class="eyebrow">Instrumentos de investigación · SUBTEL / SIET-Chile</p>
