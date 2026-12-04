@@ -5,7 +5,8 @@ from pathlib import Path
 import csv,json,hashlib,gc,sys
 import numpy as np,shapely
 from shapely import STRtree,union_all
-from census_sensitivity import get_census,read_layer
+from census_sensitivity import get_census
+from original_coverage_pilot import layer as read_layer
 import decode_pbf_coverage_fast as pbf
 D=Path(__file__).parent
 OUT=D/'national_population_4g';OUT.mkdir(exist_ok=True)

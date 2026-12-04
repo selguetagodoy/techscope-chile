@@ -9,7 +9,9 @@ Denominadores comunales oficiales,346,346,comunas,100.0,INE 2024.
 Inventarios STI/CRM conciliados,109037,109037,registros fuente,100.0,No sitios únicos.
 Factibilidad comercial por dirección,0,0,universo no acreditado,,Solicitar agregado oficial; no inferir a partir de presencia.
 Población 5G por operador,1380,1380,combinaciones comuna/operador/tecnologia,100.0,"Estimación censal en unidades tabuladas; cuatro operadores, 345 comunas."
-Geometría vectorial PBF 4G,1035,345,combinaciones comuna/operador/tecnologia,33.333333,"Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
-Geometría vectorial 4G/5G original o cuantizada,2760,2070,combinaciones comuna/operador/tecnologia,75.0,No incluye estimaciones raster.
+Geometría vectorial PBF 4G,1035,1035,combinaciones comuna/operador/tecnologia,100.0,"Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
+Geometría vectorial 4G/5G original o cuantizada,2760,2760,combinaciones comuna/operador/tecnologia,100.0,No incluye estimaciones raster.
 Disponibilidad matriz 4G/5G original o estimada,2760,2760,combinaciones comuna/operador/tecnologia,100.0,"Separación estricta de métodos, faltantes explícitos."
-Disponibilidad matriz 4G/5G con control positivo,2760,2594,combinaciones comuna/operador/tecnologia,93.985507,"Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
+Disponibilidad matriz 4G/5G con control positivo,2760,2760,combinaciones comuna/operador/tecnologia,100.0,"Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
+Población 4G por operador,1380,0,combinaciones comuna/operador,0.0,Estimación censal con geometría fuente; no medición directa ni extrapolación.
+Población 4G conjunta,345,0,comunas,0.0,Estimación censal con geometría fuente; no medición directa ni extrapolación.

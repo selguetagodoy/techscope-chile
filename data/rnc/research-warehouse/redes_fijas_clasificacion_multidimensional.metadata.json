@@ -1,0 +1,86 @@
+{
+  "sources": [
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_CN/MapServer/0",
+      "fields": [
+        "tecno",
+        "niv_red",
+        "tip_ten"
+      ],
+      "records": 134921,
+      "groups": 31,
+      "sha256_response": "6b932babf2af263945d7c3839e238e8f657732bed7dec3f2f35832ba3873bdae",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_GTD_RED_ACCESO_TS/MapServer/0",
+      "fields": [
+        "tecno",
+        "niv_red",
+        "tip_ten"
+      ],
+      "records": 108324,
+      "groups": 40,
+      "sha256_response": "0e219863dde4619f54edca64679095543bd8491c841399df20a164394829f17c",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso/MapServer/0",
+      "fields": [
+        "tipo_tendi"
+      ],
+      "records": 76217,
+      "groups": 6,
+      "sha256_response": "aebb06c43a6b6b0ae3e8f2f2ee26b07f07ea81fbd60b69a673d67045731d5dc9",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Claro_RedAcceso_HFC/MapServer/0",
+      "fields": [
+        "tecno_empl",
+        "nivel_red"
+      ],
+      "records": 23806,
+      "groups": 4,
+      "sha256_response": "7ba60037ae0803ca63d27dac6ace03d8e128bc9e2cdd200a27c7d24f4ad430c0",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_distribucion/MapServer/0",
+      "fields": [
+        "tipo_red",
+        "fijacion"
+      ],
+      "records": 53654,
+      "groups": 4,
+      "sha256_response": "6e65e53289b699a9d012b608d290824615f374b2df786c8449d311a48b114ada",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_Entel_RedAcceso_primarias/MapServer/0",
+      "fields": [
+        "tipo_red",
+        "fijacion"
+      ],
+      "records": 9626,
+      "groups": 7,
+      "sha256_response": "7e2985f11e92004e0e043ee1c12e4d943c628aead27164045d5bbfdcbabeba71",
+      "status": "reconciled"
+    },
+    {
+      "source": "https://licancabur.subtel.gob.cl/server/rest/services/Of468_VTR_RedAcceso_FTTH/MapServer/0",
+      "fields": [
+        "tecnologia",
+        "tipo_fibra",
+        "tipo_ruta"
+      ],
+      "records": 32337,
+      "groups": 20,
+      "sha256_response": "3ad95b3a8ef005c82053d23a4d91dbefb18c3ff15136102d44c0b1063fba4039",
+      "status": "reconciled"
+    }
+  ],
+  "rows": 112,
+  "csv_sha256": "af2d9627c3be49c562eb06d6959c01fc60d05ee9952799daa5be25b45dd036c0",
+  "limitations": "Original aggregate technology, network role and installation classifications. Source layers may overlap; counts are not unique routes, addresses, active service, commercial availability or network capacity. No individual coordinates or identifying attributes."
+}

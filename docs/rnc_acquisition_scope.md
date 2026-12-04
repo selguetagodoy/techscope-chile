@@ -31,3 +31,12 @@ Se probó el formato binario PBF documentado por Esri (https://github.com/Esri/a
 
 ## Población por operador
 Se completaron 345 comunas para los cuatro operadores 5G: 1.380 combinaciones, 68 agregados regionales/nacionales, 18.226.208 personas tabuladas y 7.540.110 viviendas particulares por operador. Las estimaciones de asignación uniforme no son medidas directas de cobertura. El universo oficial de Antártica (60 personas) se mantiene separado sin geometría. No sumar operadores; la unión efectiva se calcula de forma independiente.
+
+## Cierre del universo territorial 4G/5G nominal junio 2025
+Las ocho combinaciones operador-tecnología tienen matrices comunales completas: 1.725 valores de respuestas vectoriales originales sin simplificación solicitada y 1.035 valores de respuesta vectorial PBF cuantizada (Entel, Movistar y WOM 4G). Las ocho filas de Antártica permanecen nulas. No se utiliza raster en la matriz principal; sus 1.035 estimaciones se conservan como control independiente. La recuperación PBF no equivale a recuperar el GeoJSON original. Los controles de superficie fuente se hicieron en Web Mercator, no se interpretan como kilómetros cuadrados terrestres. Las tres capas cuantizadas superaron los controles de integridad, asignación de anillos y área. El error absoluto medio raster/PBF fue 0,006390 pp Entel, 0,007009 pp Movistar y 0,010198 pp WOM; son diferencias entre representaciones de la fuente, no intervalos de confianza.
+
+## Nuevas matrices complementarias
+Se añadieron 136 agregados regionales/nacionales y 1.384 comparaciones comunales por operador, conservando método de cada tecnología, además de 4.152 filas históricas de 12 capas identificadas por servicio/capa/CUT. Se añadieron 112 perfiles multidimensionales de siete capas fijas (438.885 registros fuente no únicos), sin individualizar infraestructura ni inferir factibilidad comercial.
+
+## Procesamiento pendiente
+El cruce poblacional 4G reutiliza el censo local y procesa por operador y unión, sin extrapolar. El lote histórico independiente en GitHub Actions (run 47353871073) intenta recuperar hasta 30 capas originales en dos trabajadores, conserva fallos separados y no modifica main. Los resultados pendientes no se incluyen en la completitud. No se ha presentado solicitud formal de información comercial.

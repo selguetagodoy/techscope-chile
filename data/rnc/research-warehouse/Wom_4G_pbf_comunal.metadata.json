@@ -1,0 +1,32 @@
+{
+  "pbf_sha256": "a411f4d0c7634561ace32d36e6375a511a59a910b48d57dfb944f12c278eedc3",
+  "version_field": "",
+  "native_crs": 32719,
+  "scale_m": [
+    0.0001,
+    0.0001
+  ],
+  "translate": [
+    -5120900.0,
+    1900.0
+  ],
+  "origin": 0,
+  "rings": 215107,
+  "vertices": 4920420,
+  "shells": 65534,
+  "holes": 149573,
+  "attributes": [
+    "uint_value: 1\n"
+  ],
+  "native_area_m2": 26030779200.0,
+  "source_reported_area": 40546189475.77347,
+  "area_projected_3857_m2": 40546189478.14004,
+  "source_area_relative_error": 5.836724855382538e-11,
+  "source_area_response_sha256": "e44feaef5a48a3878f2a23eef4a3a1c17e44ba1f0ab4d8b664e866f5fce06560",
+  "source": "https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/0",
+  "boundary_sha256": "ada06271e5f6d31e823910c9b63f20401e9076baa8ee07fcdf6a27b645d9cbe1",
+  "projection": 6933,
+  "rows": 346,
+  "csv_sha256": "1049314982836f2f0c6bd18bb3c79b03c99c4978070b35a47b769645fa565cc9",
+  "limitations": "Public binary response with declared quantization, decoded and polygon topology reconstructed. No requested simplification; PBF may still differ from original vector response. Not commercial coverage."
+}

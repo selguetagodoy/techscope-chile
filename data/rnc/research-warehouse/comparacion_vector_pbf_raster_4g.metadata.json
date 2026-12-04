@@ -1,6 +1,6 @@
 {
-  "rows": 345,
-  "csv_sha256": "a1c5f179f99466f57c3b1c9ba963492bdb96b318bdc230bd8a610357355c18a7",
+  "rows": 1035,
+  "csv_sha256": "287744bc0f052f9fa96bc17612088dbeeb54f50e8eca2d1166e01f16d5ee741c",
   "summary": [
     {
       "operador": "Entel",
@@ -9,6 +9,22 @@
       "mediana_pp": 0.003504,
       "p95_empirico_pp": 0.020842,
       "max_error_pp": 0.040368
+    },
+    {
+      "operador": "Movistar",
+      "comunas_con_ambos_metodos": 345,
+      "mae_pp": 0.007009,
+      "mediana_pp": 0.003032,
+      "p95_empirico_pp": 0.029542,
+      "max_error_pp": 0.078304
+    },
+    {
+      "operador": "Wom",
+      "comunas_con_ambos_metodos": 345,
+      "mae_pp": 0.010198,
+      "mediana_pp": 0.003339,
+      "p95_empirico_pp": 0.046557,
+      "max_error_pp": 0.129573
     }
   ],
   "notes": "Comparison between two different representations of source coverage: quantized vector and rendered-map estimate. No inference of commercial coverage or statistical uncertainty."

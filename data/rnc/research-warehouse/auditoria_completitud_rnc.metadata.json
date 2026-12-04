@@ -83,38 +83,54 @@
     },
     {
       "familia": "Geometría vectorial PBF 4G",
-      "universo_objetivo": 1035,
-      "completado_validado": 345,
+      "universo_objetivo": "1035",
+      "completado_validado": "1035",
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 33.333333,
+      "porcentaje": "100.0",
       "criterio": "Recuperación vectorial con cuantización explícita, validación topológica y control contra Claro 5G; no GeoJSON exacto."
     },
     {
       "familia": "Geometría vectorial 4G/5G original o cuantizada",
-      "universo_objetivo": 2760,
-      "completado_validado": 2070,
+      "universo_objetivo": "2760",
+      "completado_validado": "2760",
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 75.0,
+      "porcentaje": "100.0",
       "criterio": "No incluye estimaciones raster."
     },
     {
       "familia": "Disponibilidad matriz 4G/5G original o estimada",
-      "universo_objetivo": 2760,
-      "completado_validado": 2760,
+      "universo_objetivo": "2760",
+      "completado_validado": "2760",
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 100.0,
+      "porcentaje": "100.0",
       "criterio": "Separación estricta de métodos, faltantes explícitos."
     },
     {
       "familia": "Disponibilidad matriz 4G/5G con control positivo",
-      "universo_objetivo": 2760,
-      "completado_validado": 2594,
+      "universo_objetivo": "2760",
+      "completado_validado": "2760",
       "unidad": "combinaciones comuna/operador/tecnologia",
-      "porcentaje": 93.985507,
+      "porcentaje": "100.0",
       "criterio": "Originales, PBF cuantizado validado o estimaciones con control positivo; diferentes niveles de evidencia."
+    },
+    {
+      "familia": "Población 4G por operador",
+      "universo_objetivo": 1380,
+      "completado_validado": 0,
+      "unidad": "combinaciones comuna/operador",
+      "porcentaje": 0.0,
+      "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
+    },
+    {
+      "familia": "Población 4G conjunta",
+      "universo_objetivo": 345,
+      "completado_validado": 0,
+      "unidad": "comunas",
+      "porcentaje": 0.0,
+      "criterio": "Estimación censal con geometría fuente; no medición directa ni extrapolación."
     }
   ],
-  "csv_sha256": "ede788412d35b0b6f9090f27a80b68b4a997dd88e0a055eb9548247cf3f423cf",
+  "csv_sha256": "ea03b1bc9620a42ea2156c62120ecb7302794493ef049dfa55beecf7b757d744",
   "population_official": 18480432,
   "population_tabulated": 18226208
 }

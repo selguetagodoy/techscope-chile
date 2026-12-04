@@ -1,3 +1,5 @@
 operador,tecnologia,estado,respuesta_sha256,cuantizacion_x_m,cuantizacion_y_m,vertices,anillos,control_error_pp,fuente
 Claro,5G,vector_pbf_cuantizado_validado,02c8518c8b94ab31900195572fb8284ce98f28d84e4d69dab87d852f22a41730,0.0001,0.0001,239138,13841,1.0000000116860974e-06,https://licancabur.subtel.gob.cl/server/rest/services/Claro_5G_jun25_RNC/MapServer/0
 Entel,4G,vector_pbf_cuantizado_validado,50bd8609d68d5421d5ea6092fab127dc274ac0bf30c6eaad38426566f120844b,0.0001,0.0001,5445067,226885,,https://licancabur.subtel.gob.cl/server/rest/services/Entel_4G_jun25_RNC/MapServer/0
+Movistar,4G,vector_pbf_cuantizado_validado,aa430a2f795241f64b95c4e4e52c5f1cb751c17530d1174683295c3087f2dbca,0.0001,0.0001,6419929,201476,,https://licancabur.subtel.gob.cl/server/rest/services/Movistar_4G_jun25_RNC/MapServer/0
+Wom,4G,vector_pbf_cuantizado_validado,a411f4d0c7634561ace32d36e6375a511a59a910b48d57dfb944f12c278eedc3,0.0001,0.0001,4920420,215107,,https://licancabur.subtel.gob.cl/server/rest/services/Wom_4G_jun25_RNC/MapServer/0

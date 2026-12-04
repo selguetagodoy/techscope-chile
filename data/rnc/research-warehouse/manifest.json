@@ -1,6 +1,29 @@
 {
   "datasets": [
     {
+      "file": "auditoria_completitud_rnc.csv",
+      "bytes": 2124,
+      "sha256": "ea03b1bc9620a42ea2156c62120ecb7302794493ef049dfa55beecf7b757d744",
+      "rows": 16
+    },
+    {
+      "file": "auditoria_completitud_rnc.metadata.json",
+      "bytes": 4900,
+      "sha256": "4532deec5a0a9d1da973276bfbe0bf2e9fd286cd0d8a9e0ac8c0bc9ebb2bc3f4"
+    },
+    {
+      "file": "auditoria_recuperacion_pbf.csv",
+      "bytes": 1021,
+      "sha256": "2c8b9ad07963b605b5760d188f901dc71235360c2756222e6ab518bacff47a72",
+      "rows": 4
+    },
+    {
+      "file": "catalogo_fuentes_upstream.csv",
+      "bytes": 64515,
+      "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
+      "rows": 155
+    },
+    {
       "file": "Claro_3g_2023-12.csv",
       "bytes": 25809,
       "sha256": "a1e1fd1a977baf28af274b14721d10924802ee971f96db0f790eccbde3c20fa7",
@@ -25,161 +48,6 @@
       "sha256_before_line_ending_normalization": "29079a10abf7e346501d1253a6c338b38f6cd14cc9df0745e526fd9bb1182415"
     },
     {
-      "file": "Entel_4G_pbf_comunal.csv",
-      "bytes": 37137,
-      "sha256": "cc5937fb552501795c5f09d8b2071b6f037e0df3a332a7807243af2c0275b4b8",
-      "rows": 346
-    },
-    {
-      "file": "Entel_4G_pbf_comunal.metadata.json",
-      "bytes": 1184,
-      "sha256": "ccae8b0ee205ed718e8f5dbb31a7e1774a6aef851e4c01846e211b0e1c2094e4",
-      "sha256_before_line_ending_normalization": "a6484497bc7ee6fe3e93ceac5602be6a72a743091de46492ee9ea46aa947926c"
-    },
-    {
-      "file": "Entel_5g_2022-12.csv",
-      "bytes": 24669,
-      "sha256": "22deced240a7d0def5f9f64f8d9cb53419b630a9d647e384ec13e7789ba6a738",
-      "rows": 346
-    },
-    {
-      "file": "Entel_5g_2022-12.metadata.json",
-      "bytes": 5684,
-      "sha256": "431a032078a41fde49c889e5bfc824c9218f343fa8f54bc6623cdd6cfd2c0ed3",
-      "sha256_before_line_ending_normalization": "778f9160cf7e9a017269c88fc968129ceb5ef32ab09e55613d348b89864de1c4"
-    },
-    {
-      "file": "Entel_5g_2023-12.csv",
-      "bytes": 24983,
-      "sha256": "0e1077b8409ef89668db8dceeb7e5a0820e1b410157ef018d16b642386f78b1a",
-      "rows": 346
-    },
-    {
-      "file": "Entel_5g_2023-12.metadata.json",
-      "bytes": 8352,
-      "sha256": "1ac53c93ed4c8854d25f5288f5081b5a07e5dd83e2d382956413787b0eda5a59",
-      "sha256_before_line_ending_normalization": "ccde9d615cd772102b31a9543348eee9b3a922dc2222c790be9d284f379aa74e"
-    },
-    {
-      "file": "Movistar_2g_2022-12.csv",
-      "bytes": 26143,
-      "sha256": "50acb2da6d3e668e85e3cd7b98b32fd87e8049c35fe4774051220a425b607eb7",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_2g_2022-12.metadata.json",
-      "bytes": 911,
-      "sha256": "be4ec8cdeeca5eebb520ed4479e17e0cb2fef0a7621dc36a203619fcc38431e3",
-      "sha256_before_line_ending_normalization": "8243a48dd8756ea7140d5f85486782abf284e3e3ab72945bdf3b56c840849a3e"
-    },
-    {
-      "file": "Movistar_2g_2023-12.csv",
-      "bytes": 26237,
-      "sha256": "2c91b8c0a886fd6be7b43d110989b52a7dfcc33ae845e198d3ca93be91d5ab39",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_2g_2023-12.metadata.json",
-      "bytes": 1167,
-      "sha256": "7fa1fe4168ac77d79243bd75a937a7f8190865e5f239f9408a48655a0576c4f9",
-      "sha256_before_line_ending_normalization": "34c121158eb79aa3fd086c22ce13a4d9e186d79cfe5bd47fb38f25426924d0fb"
-    },
-    {
-      "file": "Movistar_4g_2022-12.csv",
-      "bytes": 26196,
-      "sha256": "9ca42c87de1781a10eb1fba40053cfbfd69c6687e1034292bbeadbe92d7ee6e9",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_4g_2022-12.metadata.json",
-      "bytes": 1073,
-      "sha256": "07c607c982f834993978ae04ce7619c0e5b39fbb3ee30fdc1f518e07187faf57",
-      "sha256_before_line_ending_normalization": "29bf957f3b027b47d2d67d91c4306bdb4f83ee8d7190fc765225307a06191013"
-    },
-    {
-      "file": "Movistar_4g_2023-12.csv",
-      "bytes": 26471,
-      "sha256": "c809180b457c6fb3beb9abefbf806a04b52012042ec14d38945164a06cadf9a1",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_4g_2023-12.metadata.json",
-      "bytes": 2515,
-      "sha256": "225b61f73cd6f9fd64fa1fa7bbf8ed3e7385853649b4eec39b2ab4ef6094f84c",
-      "sha256_before_line_ending_normalization": "fd4a573afb99e150f61744c6381c830ea8fc632e4e92666645cee0ad5b75cdc3"
-    },
-    {
-      "file": "Movistar_5g_2022-12.csv",
-      "bytes": 26315,
-      "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_5g_2022-12.metadata.json",
-      "bytes": 749,
-      "sha256": "3985d8e52b7351b9848c9fb97b11acc2ce76c912d3a9d150c292801fc683bfca",
-      "sha256_before_line_ending_normalization": "f03567cb2e2e44690f99d80fe7b7387d4a052821637f5714ae81b96851fa867b"
-    },
-    {
-      "file": "Movistar_5g_2023-12.csv",
-      "bytes": 26529,
-      "sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
-      "rows": 346
-    },
-    {
-      "file": "Movistar_5g_2023-12.metadata.json",
-      "bytes": 3903,
-      "sha256": "48dba77c808ddb65c72c703fd88f1fa05191b8afe796e7c5602b2948a71eae49",
-      "sha256_before_line_ending_normalization": "856d21392dc48599cd2aeda2cda3bcdda484f2afd575c780545c0e10fe398499"
-    },
-    {
-      "file": "Wom_3g_2022-12.csv",
-      "bytes": 24579,
-      "sha256": "0623532f27e8be2044f2c4e4ca7f8993ba5885f6d0ef056dc797d5a7fc529836",
-      "rows": 346
-    },
-    {
-      "file": "Wom_3g_2022-12.metadata.json",
-      "bytes": 1886,
-      "sha256": "2152e20760fa31e387cbdefe6104543b20702fe895bf5e6ad5ec10b972245778",
-      "sha256_before_line_ending_normalization": "b8e5bc3fb3feb9c41bce8b0cb05e3071fb0d9dfd2b5caa5614859d34259010ec"
-    },
-    {
-      "file": "Wom_5g_2022-12.csv",
-      "bytes": 24421,
-      "sha256": "c196fe9121c48da3060f48239ada7fff7a65e259b38a5967f4687507b94c65ab",
-      "rows": 346
-    },
-    {
-      "file": "Wom_5g_2022-12.metadata.json",
-      "bytes": 1882,
-      "sha256": "748e1cd5113ffc7596441f6b43fc3803f2a4fb2c935c3345e90e8ddd7e03f179",
-      "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
-    },
-    {
-      "file": "auditoria_completitud_rnc.csv",
-      "bytes": 1857,
-      "sha256": "ede788412d35b0b6f9090f27a80b68b4a997dd88e0a055eb9548247cf3f423cf",
-      "rows": 14
-    },
-    {
-      "file": "auditoria_completitud_rnc.metadata.json",
-      "bytes": 4307,
-      "sha256": "016bbd0fc176cfb5bfaabe5f5bbbf51d8ec93990d5a15616502ceb4522151ecf"
-    },
-    {
-      "file": "auditoria_recuperacion_pbf.csv",
-      "bytes": 579,
-      "sha256": "b7b737d2e26a883ea351313701fcb9aee4b6df6f75d939649eafe4c411ff863e",
-      "rows": 2
-    },
-    {
-      "file": "catalogo_fuentes_upstream.csv",
-      "bytes": 64515,
-      "sha256": "2d5c84ea5349e33a8b72099d1de19644654e753108d65fd167aa20ec815733b0",
-      "rows": 155
-    },
-    {
       "file": "cobertura_4g_estimacion_raster_avance.csv",
       "bytes": 163971,
       "sha256": "741bec2b8e2038df65c154abb77239237d10ca2763a28be758f458e266db01fb",
@@ -192,25 +60,58 @@
     },
     {
       "file": "cobertura_4g_vector_pbf_avance.csv",
-      "bytes": 37137,
-      "sha256": "cc5937fb552501795c5f09d8b2071b6f037e0df3a332a7807243af2c0275b4b8",
-      "rows": 346
+      "bytes": 110867,
+      "sha256": "182b871aeb9fcda50396ef2799a7e6df1dff2e75908997ccf7c9374531af2122",
+      "rows": 1038
     },
     {
       "file": "cobertura_4g_vector_pbf_avance.metadata.json",
-      "bytes": 402,
-      "sha256": "2729ab93d04624058a1055b95f620c6b78f300684897d151e10e4c4421c6ab4e"
+      "bytes": 403,
+      "sha256": "9c9d2df9a2449f0f4fa57b9d5d10007049eef319ef0f784c591107081de68408"
+    },
+    {
+      "file": "cobertura_actual_4g_5g_agregados_regionales.csv",
+      "bytes": 11813,
+      "sha256": "df62c9991ff644effe6a28abb1a2d4f4ab0f0ae907ef412e1c452ff177671e55",
+      "rows": 136
+    },
+    {
+      "file": "cobertura_actual_4g_5g_agregados_regionales.metadata.json",
+      "bytes": 476,
+      "sha256": "48eea5a814333d628f528a44b87d25273aa057ff77ef2ccfe64029ba3c11e66e"
     },
     {
       "file": "cobertura_actual_4g_5g_matriz_completa.csv",
-      "bytes": 589540,
-      "sha256": "e4393843048f5f939d6e33df8448ec9da30adc797a618dea24e15fd3dec9792a",
+      "bytes": 498102,
+      "sha256": "7d7ec22b706f095f62e6bd118b4b396f37abe0e86bce92cd7429427b0dce1a45",
       "rows": 2768
     },
     {
       "file": "cobertura_actual_4g_5g_matriz_completa.metadata.json",
-      "bytes": 522,
-      "sha256": "6903761e560b99ad736962640af2e1980acfa5870bf55a7640852499f33d9348"
+      "bytes": 428,
+      "sha256": "d356d8dc12e4f10e6f35a2926a787be2367be8dad9f9fe20634658937ec60562"
+    },
+    {
+      "file": "cobertura_actual_comparacion_4g_5g_comunal.csv",
+      "bytes": 233738,
+      "sha256": "3665bbcde90aa382836d6913cbb3d7b6e0a8b4b8db33490e771d5a26f2c4659e",
+      "rows": 1384
+    },
+    {
+      "file": "cobertura_actual_comparacion_4g_5g_comunal.metadata.json",
+      "bytes": 347,
+      "sha256": "d6e46e1bc9ee3a159f385b51c65b4137c924682f378908f15f8a4faadb7f7fd0"
+    },
+    {
+      "file": "cobertura_historica_original_por_capa.csv",
+      "bytes": 959851,
+      "sha256": "ae3f160dfff6b83652f70455dd9c10826b8f54139f0830d81c06d5835004731e",
+      "rows": 4152
+    },
+    {
+      "file": "cobertura_historica_original_por_capa.metadata.json",
+      "bytes": 261,
+      "sha256": "070f8040aa8aee3ee5b94c210f7b08ebbd4803251242c4830bfd4589dcab61d7"
     },
     {
       "file": "cobertura_raster_control_adicional.csv",
@@ -232,20 +133,20 @@
     },
     {
       "file": "comparacion_vector_pbf_raster_4g.csv",
-      "bytes": 20427,
-      "sha256": "a1c5f179f99466f57c3b1c9ba963492bdb96b318bdc230bd8a610357355c18a7",
-      "rows": 345
+      "bytes": 60659,
+      "sha256": "287744bc0f052f9fa96bc17612088dbeeb54f50e8eca2d1166e01f16d5ee741c",
+      "rows": 1035
     },
     {
       "file": "comparacion_vector_pbf_raster_4g.metadata.json",
-      "bytes": 513,
-      "sha256": "7efbbec927e07fc9879d9fbb342c41d9a5ecbea193c350316a8ac35397265f1d"
+      "bytes": 919,
+      "sha256": "72a6faf8f8032f96e9ecc6d0f9ef3cb4abfd0e0ec90bfb3e88f10cae97477976"
     },
     {
       "file": "comparacion_vector_pbf_raster_4g_resumen.csv",
-      "bytes": 127,
-      "sha256": "de6ba744df98040bff49186da1fd3d25b128e5d45369c2dcbb961457981c0630",
-      "rows": 1
+      "bytes": 220,
+      "sha256": "bdeed64b2310a49d293b7da9808c25842a7b61d8dfac745807a41771b5bf85be",
+      "rows": 3
     },
     {
       "file": "crm_2025_07_perfil_campos.csv",
@@ -296,6 +197,42 @@
       "file": "crm_estaciones_2025_07_cut_conciliado.metadata.json",
       "bytes": 960,
       "sha256": "fc7ab2e26b9b91242ae140803a9348d05e42bb9c3c90833fbfbe5b32d529a2be"
+    },
+    {
+      "file": "Entel_4G_pbf_comunal.csv",
+      "bytes": 37137,
+      "sha256": "cc5937fb552501795c5f09d8b2071b6f037e0df3a332a7807243af2c0275b4b8",
+      "rows": 346
+    },
+    {
+      "file": "Entel_4G_pbf_comunal.metadata.json",
+      "bytes": 1184,
+      "sha256": "ccae8b0ee205ed718e8f5dbb31a7e1774a6aef851e4c01846e211b0e1c2094e4",
+      "sha256_before_line_ending_normalization": "a6484497bc7ee6fe3e93ceac5602be6a72a743091de46492ee9ea46aa947926c"
+    },
+    {
+      "file": "Entel_5g_2022-12.csv",
+      "bytes": 24669,
+      "sha256": "22deced240a7d0def5f9f64f8d9cb53419b630a9d647e384ec13e7789ba6a738",
+      "rows": 346
+    },
+    {
+      "file": "Entel_5g_2022-12.metadata.json",
+      "bytes": 5684,
+      "sha256": "431a032078a41fde49c889e5bfc824c9218f343fa8f54bc6623cdd6cfd2c0ed3",
+      "sha256_before_line_ending_normalization": "778f9160cf7e9a017269c88fc968129ceb5ef32ab09e55613d348b89864de1c4"
+    },
+    {
+      "file": "Entel_5g_2023-12.csv",
+      "bytes": 24983,
+      "sha256": "0e1077b8409ef89668db8dceeb7e5a0820e1b410157ef018d16b642386f78b1a",
+      "rows": 346
+    },
+    {
+      "file": "Entel_5g_2023-12.metadata.json",
+      "bytes": 8352,
+      "sha256": "1ac53c93ed4c8854d25f5288f5081b5a07e5dd83e2d382956413787b0eda5a59",
+      "sha256_before_line_ending_normalization": "ccde9d615cd772102b31a9543348eee9b3a922dc2222c790be9d284f379aa74e"
     },
     {
       "file": "estaciones_agregados.metadata.json",
@@ -384,6 +321,90 @@
       "rows": 28
     },
     {
+      "file": "Movistar_2g_2022-12.csv",
+      "bytes": 26143,
+      "sha256": "50acb2da6d3e668e85e3cd7b98b32fd87e8049c35fe4774051220a425b607eb7",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_2g_2022-12.metadata.json",
+      "bytes": 911,
+      "sha256": "be4ec8cdeeca5eebb520ed4479e17e0cb2fef0a7621dc36a203619fcc38431e3",
+      "sha256_before_line_ending_normalization": "8243a48dd8756ea7140d5f85486782abf284e3e3ab72945bdf3b56c840849a3e"
+    },
+    {
+      "file": "Movistar_2g_2023-12.csv",
+      "bytes": 26237,
+      "sha256": "2c91b8c0a886fd6be7b43d110989b52a7dfcc33ae845e198d3ca93be91d5ab39",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_2g_2023-12.metadata.json",
+      "bytes": 1167,
+      "sha256": "7fa1fe4168ac77d79243bd75a937a7f8190865e5f239f9408a48655a0576c4f9",
+      "sha256_before_line_ending_normalization": "34c121158eb79aa3fd086c22ce13a4d9e186d79cfe5bd47fb38f25426924d0fb"
+    },
+    {
+      "file": "Movistar_4g_2022-12.csv",
+      "bytes": 26196,
+      "sha256": "9ca42c87de1781a10eb1fba40053cfbfd69c6687e1034292bbeadbe92d7ee6e9",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_4g_2022-12.metadata.json",
+      "bytes": 1073,
+      "sha256": "07c607c982f834993978ae04ce7619c0e5b39fbb3ee30fdc1f518e07187faf57",
+      "sha256_before_line_ending_normalization": "29bf957f3b027b47d2d67d91c4306bdb4f83ee8d7190fc765225307a06191013"
+    },
+    {
+      "file": "Movistar_4g_2023-12.csv",
+      "bytes": 26471,
+      "sha256": "c809180b457c6fb3beb9abefbf806a04b52012042ec14d38945164a06cadf9a1",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_4g_2023-12.metadata.json",
+      "bytes": 2515,
+      "sha256": "225b61f73cd6f9fd64fa1fa7bbf8ed3e7385853649b4eec39b2ab4ef6094f84c",
+      "sha256_before_line_ending_normalization": "fd4a573afb99e150f61744c6381c830ea8fc632e4e92666645cee0ad5b75cdc3"
+    },
+    {
+      "file": "Movistar_4G_pbf_comunal.csv",
+      "bytes": 37877,
+      "sha256": "1d35cff60de54b7265df4589018fd872efa80caecad0b2140968b8164b208fc3",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_4G_pbf_comunal.metadata.json",
+      "bytes": 1182,
+      "sha256": "3b50a67eb8906503147255c0288259717f72494bbf052f4954f8131d79e1450e",
+      "sha256_before_line_ending_normalization": "8f4546e968e7aa5f12fd800f7d16e33ad6531dcc188ecf75ba7a07867218ae0f"
+    },
+    {
+      "file": "Movistar_5g_2022-12.csv",
+      "bytes": 26315,
+      "sha256": "34ce392537dc5f684e213660267df7129b8e286a1fb94b3c1e85f5ec118216e0",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2022-12.metadata.json",
+      "bytes": 749,
+      "sha256": "3985d8e52b7351b9848c9fb97b11acc2ce76c912d3a9d150c292801fc683bfca",
+      "sha256_before_line_ending_normalization": "f03567cb2e2e44690f99d80fe7b7387d4a052821637f5714ae81b96851fa867b"
+    },
+    {
+      "file": "Movistar_5g_2023-12.csv",
+      "bytes": 26529,
+      "sha256": "4bb9f3aa7577f314de3f6a5981adfb8cd9b509100a616e4ef88f2961989513c2",
+      "rows": 346
+    },
+    {
+      "file": "Movistar_5g_2023-12.metadata.json",
+      "bytes": 3903,
+      "sha256": "48dba77c808ddb65c72c703fd88f1fa05191b8afe796e7c5602b2948a71eae49",
+      "sha256_before_line_ending_normalization": "856d21392dc48599cd2aeda2cda3bcdda484f2afd575c780545c0e10fe398499"
+    },
+    {
       "file": "native_4g_recovery_audit.json",
       "bytes": 2096,
       "sha256": "c3a175c15d57f35e8bc72a619ab901401cfdae06a1d1a46a9caffea0d73933c7",
@@ -437,6 +458,17 @@
       "file": "poblacion_5g_operador_comunal.metadata.json",
       "bytes": 475,
       "sha256": "0b35d31b86e15a8b9737894aaed26bb94f870b2cd9a969d157959b3cb6c979a6"
+    },
+    {
+      "file": "redes_fijas_clasificacion_multidimensional.csv",
+      "bytes": 26402,
+      "sha256": "af2d9627c3be49c562eb06d6959c01fc60d05ee9952799daa5be25b45dd036c0",
+      "rows": 112
+    },
+    {
+      "file": "redes_fijas_clasificacion_multidimensional.metadata.json",
+      "bytes": 2936,
+      "sha256": "dd8c6c5989fe99ce8646a0b4324a532defb04226d2edd5b546e26611bab0550e"
     },
     {
       "file": "redes_fijas_perfil_publico.csv",
@@ -556,6 +588,42 @@
       "sha256": "bbb6551c85ec8e6fba5189fc011bf9393c18264d19ceef7fc5cc7e47e27ac0d2",
       "rows": 6,
       "sha256_before_line_ending_normalization": "15c822e5c521bb043486a4f27b56f81115d3f6b7d380943f68834422afc3ed78"
+    },
+    {
+      "file": "Wom_3g_2022-12.csv",
+      "bytes": 24579,
+      "sha256": "0623532f27e8be2044f2c4e4ca7f8993ba5885f6d0ef056dc797d5a7fc529836",
+      "rows": 346
+    },
+    {
+      "file": "Wom_3g_2022-12.metadata.json",
+      "bytes": 1886,
+      "sha256": "2152e20760fa31e387cbdefe6104543b20702fe895bf5e6ad5ec10b972245778",
+      "sha256_before_line_ending_normalization": "b8e5bc3fb3feb9c41bce8b0cb05e3071fb0d9dfd2b5caa5614859d34259010ec"
+    },
+    {
+      "file": "Wom_4G_pbf_comunal.csv",
+      "bytes": 36127,
+      "sha256": "1049314982836f2f0c6bd18bb3c79b03c99c4978070b35a47b769645fa565cc9",
+      "rows": 346
+    },
+    {
+      "file": "Wom_4G_pbf_comunal.metadata.json",
+      "bytes": 1176,
+      "sha256": "7d9166ef593875ade69a5048f24b6666098c08da308b66842e44f79d85a2b898",
+      "sha256_before_line_ending_normalization": "fdc57b18a5dc1bfebf8a2462bc274c937a59ff06a779b9d7688f21ff5c968946"
+    },
+    {
+      "file": "Wom_5g_2022-12.csv",
+      "bytes": 24421,
+      "sha256": "c196fe9121c48da3060f48239ada7fff7a65e259b38a5967f4687507b94c65ab",
+      "rows": 346
+    },
+    {
+      "file": "Wom_5g_2022-12.metadata.json",
+      "bytes": 1882,
+      "sha256": "748e1cd5113ffc7596441f6b43fc3803f2a4fb2c935c3345e90e8ddd7e03f179",
+      "sha256_before_line_ending_normalization": "d9059033790ff5c054dc48b59934fc4d70da5faef478b2eb9059bb9c22d79c00"
     }
   ],
   "upstream_revision": "d371c94288ad5e5f40424fefa5abf6685dac9196",

@@ -1,0 +1,7 @@
+{
+  "rows": 136,
+  "source": "cobertura_actual_4g_5g_matriz_completa.csv",
+  "source_sha256": "7d7ec22b706f095f62e6bd118b4b396f37abe0e86bce92cd7429427b0dce1a45",
+  "csv_sha256": "df62c9991ff644effe6a28abb1a2d4f4ab0f0ae907ef412e1c452ff177671e55",
+  "method": "Area-weighted percentages using common projected commune geometry area; simple mean separately. Only nonnull rows. Method counts per group, no merging operators or technologies, not population or service coverage."
+}
