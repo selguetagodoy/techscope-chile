@@ -62,5 +62,28 @@ def integrate(dest):
     <p><a href="data/rnc/accesos_manzanas.csv" download>Accesos manzanas (CSV)</a> · <a href="data/rnc/accesos_entidades.csv" download>Accesos entidades (CSV)</a> · <a href="data/rnc/siet_cobertura_viviendas_2024.csv" download>SIET cobertura 2024 (CSV)</a> · <a href="data/rnc/universo_comunal.csv" download>Universo comunal (CSV)</a> · <a href="data/rnc/metadata.json">Metadatos y hashes</a>.</p>
     <p><a href="data/rnc/diversidad_empresas_comunal.csv" download>Diversidad territorial de empresas (CSV)</a>. Conteo de nombres originales con accesos positivos, sin homologar grupos económicos; la unión cuenta nombres distintos y no suma accesos. No mide proveedores disponibles, concentración ni monopolios. Cruce exploratorio con SIET 2024; períodos no necesariamente comparables.</p><p>Fuentes: <a href="https://licancabur.subtel.gob.cl/server/rest/services/Of214_Accesos_Manzanas/MapServer/0">SUBTEL manzanas</a> · <a href="https://licancabur.subtel.gob.cl/server/rest/services/Of214_Accesos_Entidades/MapServer/0">SUBTEL entidades</a> · <a href="https://www.siet-chile.cl/descargables/">SIET-Chile, línea de base</a>.</p>
     <script src="assets/rnc-instruments.js" defer></script></section>"""
+    # A spatial dataset is only exposed once all eight source artifacts are consolidated.
+    spatial=source/'cobertura_territorial_2025_06.csv'
+    spatial_meta=source/'cobertura_territorial_2025_06.metadata.json'
+    if spatial.exists() or spatial_meta.exists():
+        manifest=json.loads(spatial_meta.read_text(encoding='utf-8'))
+        assert manifest['status']=='preliminary_simplified' and manifest['rows']==2768
+        assert hashlib.sha256(spatial.read_bytes()).hexdigest()==manifest['csv_sha256']
+        with spatial.open(encoding='utf-8',newline='') as f:
+            coverage=list(csv.DictReader(f))
+        assert len(coverage)==2768 and len({(x['codigo_comuna'],x['operador'],x['tecnologia']) for x in coverage})==2768
+        for row in coverage:
+            for key in ('superficie_comunal_km2','superficie_cubierta_km2','cobertura_territorial_pct'):
+                row[key]=float(row[key]) if row[key] else None
+            row['operador_original']=row['operador']
+            row['tecnologia_original']=row['tecnologia']
+        assert sum(x['cobertura_territorial_pct'] is None for x in coverage)==8
+        assert all(x['cobertura_territorial_pct'] is None or 0<=x['cobertura_territorial_pct']<=100 for x in coverage)
+        for p in (spatial,spatial_meta):
+            shutil.copyfile(p,target/p.name)
+        (target/'cobertura_territorial_2025_06.json').write_text(json.dumps(coverage,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+        names+=(spatial.name,spatial_meta.name,'cobertura_territorial_2025_06.json')
+        html=html.replace('<option value="diversidad">Diversidad de empresas reportadas</option>','<option value="diversidad">Diversidad de empresas reportadas</option><option value="territorial">Superficie cubierta por operador · junio 2025</option>')
+        html=html.replace('<p>Fuentes:', '<p><strong>Investigación geoespacial preliminar:</strong> 2.768 filas (2.760 con geometría), polígonos SUBTEL de fecha nominal junio 2025 simplificados a 0,001 grados. La superficie cubierta no mide cobertura de viviendas, población ni disponibilidad comercial. Cero significa ausencia de intersección en esa capa; no ausencia de servicio. Alcance y vigencia de las capas no acreditados. No sumar áreas de operadores.</p><p><a href="data/rnc/cobertura_territorial_2025_06.csv" download>Cobertura territorial por operador (CSV)</a> · <a href="data/rnc/cobertura_territorial_2025_06.metadata.json">Metadatos geoespaciales y trazabilidad</a></p><p>Fuentes:')
     files=[{'path':'data/rnc/'+n,'bytes':(target/n).stat().st_size,'sha256':hashlib.sha256((target/n).read_bytes()).hexdigest()} for n in names]
     return html,files
