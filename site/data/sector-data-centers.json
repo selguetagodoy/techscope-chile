@@ -1,7 +1,29 @@
 {
   "sector": "data-centers",
-  "count": 30,
+  "count": 32,
   "items": [
+    {
+      "slug": "3198766489f335f4a8bcc195",
+      "title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
+      "official_title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 17:21 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "Panthalassa presentó al gobierno un proyecto para instalar en la región una planta para generar energía con las olas y procesar IA en alta mar. Representantes ya se reunieron con l",
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/startup-respaldada-por-peter-thiel-evalua-instalar-una-fabrica-de-centros"
+    },
+    {
+      "slug": "d12db8368ae1c911f20c785d",
+      "title": "Millicom invertirá en un nuevo data center en Chile y sumará 14 en América Latina",
+      "official_title": "Millicom invertirá en un nuevo data center en Chile y sumará 14 en América Latina",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 15:09 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "Un data center más. Y no cualquiera. Esta semana, y a medida que toma forma la nueva conducción, Millicom anunció que invertirá en un centro de datos en Chile, que estará listo en 2027. Será el número 14 en América Latina. La expectativa es",
+      "url": "https://www.telesemana.com/blog/2026/12/04/millicom-invertira-en-un-nuevo-data-center-en-chile-y-suma-14-en-america-latina/"
+    },
     {
       "slug": "5b721d104e1a4a4aa4a36585",
       "title": "Millicom prepara la apertura de su primer data center en Chile para clientes de Movistar Empresas",

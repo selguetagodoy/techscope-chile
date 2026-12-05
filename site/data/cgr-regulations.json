@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T13:02:26.215743+00:00",
+  "generated_at": "2026-12-05T02:07:58.535508+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 39
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -1118,7 +1118,51 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "270080072bed1afa45e0",
+      "title": "Modifica decreto supremo N° 7 de 2019, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria y su Vigilancia",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Reunión",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Salud.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto52+salud.pdf/8343a2d7-18b4-1b6c-c102-1db677976d24"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "254b8f750be3ad491974",
+      "title": "Aprueba Reglamento del artículo 10 de la Ley N° 21.809, sobre convivencia, buen trato y bienestar de las comunidades educativas, con el objetico de prevenir y erradicar el acoso escolar, la discriminación y todo tipo de violencia en los establecimientos educacionales",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-03",
+        "action": "Reunión",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Educación",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto209educ.pdf/b31edf30-0eb7-9e2e-7fc1-91d77538c495"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "99c35e34758cfcc5f071",
+      "title": "Establece limitaciones a la publicidad directa e indirecta y restricciones de la publicidad de SEAN, SESN, sus accesorios y líquidos de vapeo.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-02",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false,
-  "total_regulations": 132
+  "total_regulations": 133
 }

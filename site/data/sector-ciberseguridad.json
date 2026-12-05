@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 291,
+  "count": 292,
   "items": [
+    {
+      "slug": "67218ecdec77369de9535a87",
+      "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
+      "official_title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 12:22 h de Chile",
+      "organization": "Agencia Nacional de Ciberseguridad",
+      "summary": "La ANCI informó el 4 de diciembre que el Comité acordó avanzar en la implementación de autenticación multifactor en los servicios de las carteras participantes. La medida anticipa un estándar obligatorio que la Agencia prepara para 2027; no es una nueva obligación ya vigente.",
+      "url": "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/"
+    },
     {
       "slug": "ba23c80e2262c58474ecd9d7",
       "title": "Dólar cierra con fuerte alza a niveles de $ 1.030 tras un sólido índice de servicios en EEUU y temores globales de ciberseguridad",

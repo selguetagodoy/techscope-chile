@@ -1,5 +1,68 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204212709.html",
+    "title": "Quién es Natalia Aguilar, la ingeniera que asumirá el mando de Vivienda en calidad de subrogante",
+    "url": "http://www.df.cl/empresas/construccion/quien-es-natalia-aguilar-la-ingeniera-que-asumira-el-mando-de-vivienda",
+    "content_hash": "b1752194b2c7f7040e9f8dd2d2e014d317be7a9d23ac4b4e0a4162d2e07df9c9",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=87332",
+    "title": "Privilegio legal y IA: ¿se pierde la confidencialidad?",
+    "url": "https://veredictum.cl/privilegio-legal-y-ia-se-pierde-la-confidencialidad/",
+    "content_hash": "01ba6ee1d7f1bb09819ee6a651da5fe7e5d05f54d3ab0d19e7e530912783d62e",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279531",
+    "title": "Qualcomm prepara un chip de inteligencia artificial dedicado para smartphones y tablets",
+    "url": "https://pisapapeles.net/qualcomm-prepara-un-chip-de-inteligencia-artificial-dedicado-para-smartphones-y-tablets/",
+    "content_hash": "e3e4c2a45d8848897b41bd88c5ca86c48e520ddfcd336fd80fc3c435852dfb42",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-dpl:https://dplnews.com/?p=339579",
+    "title": "Melonn proyecta mover 20 millones de ítems en México mientras se expande en Chile",
+    "url": "https://dplnews.com/melonn-proyecta-mover-20-millones-items-en-mexico/",
+    "content_hash": "a38d6996fd4d5fed50135f216207cf37d80b14f238449fe7f0a7d9ecae4db230",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204175113.html",
+    "title": "Rosita Gutiérrez, la historia de la bailarina chilena qué ganó la beca de Carolina Herrera for Women in the Arts",
+    "url": "http://www.df.cl/rosita-gutierrez-la-historia-de-la-bailarina-chilena-que-gano-la-beca-de",
+    "content_hash": "d6d48b5c8767104d5aa05f1509b1ce50c5ce063f31b844ed28fcc3c0f4792709",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085157.html",
+    "title": "Batera, startup de tres ingenieros uc levantó US$ 1,1 millones con Taram capital, Reciprocal, Plug and Play y Add ventures",
+    "url": "http://www.df.cl/df-mas/coffee-break/batera-startup-de-tres-ingenieros-uc-levanto-us-1-1-millones-con-taram",
+    "content_hash": "d80b4be5c6d82fe821071571be6a5c56a486d5e9bd3f10eee4889228a6f32607",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204095102.html",
+    "title": "Industria pisquera entra a la era digital: dueña de pisco Waqar desarrolla proyecto con Inteligencia Artificial en Valle del Limarí",
+    "url": "http://www.df.cl/regiones/coquimbo/pisquera-tulahuen-apuesta-por-la-inteligencia-artificial-con-proyecto-de",
+    "content_hash": "79eb63245f99ba9e64d1962ee05acf5388427bbd7abf62a40bcebb083dc0316e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=330335",
+    "title": "Black Friday 2026: Ventas cayeron un 7,8% y se ubicaron por debajo de las expectativas",
+    "url": "https://chocale.cl/2026/12/black-friday-2026-ventas-cayeron-un-78-y-se-ubicaron-por-debajo-de-las-expectativas/",
+    "content_hash": "ddbc7e45922d28a3867bcf416aeda3db6380f5ed6dfda8e7ba8cf28676eeb53c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204121946.html",
+    "title": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
+    "url": "http://www.df.cl/internacional/multinacionales/la-ia-se-apodera-de-linkedin-40-de-las-publicaciones-son-generadas-por",
+    "content_hash": "a0d0b16fa30c846c102c4965f209bd3f72f13c1fbce9ecd02984bea3cee3f5c8",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204095230.html",
     "title": "La bolsa chilena abre la temporada de dividendos: las acciones que ofrecen retornos de hasta 47%",
     "url": "http://www.df.cl/senal-df/senales-financieras/la-bolsa-chilena-abre-la-temporada-de-dividendos-las-acciones-que-ofrecen",
@@ -25,6 +88,13 @@
     "title": "Google deberá pagar por avatares IA que fingían ser médicos",
     "url": "https://veredictum.cl/google-debera-pagar-por-avatares-ia-que-fingian-ser-medicos/",
     "content_hash": "479fe9bc79bc8f30df865debfc85d0b69caacd66680b6b580a78e2c65b77e2d9",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/12/04/openai-enfrente-la-primera-denuncia-por-el-impacto-de-su-ia-en-el-medio-ambiente.shtml",
+    "title": "OpenAI enfrenta primera denuncia por el impacto de su IA en el medio ambiente",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/12/04/openai-enfrente-la-primera-denuncia-por-el-impacto-de-su-ia-en-el-medio-ambiente.shtml",
+    "content_hash": "6d82a8949013336c91a63a7de10e2e965bdba88a3f114b712ded10a6b46e8257",
     "reason": "editorial_review_required"
   },
   {
@@ -486,7 +556,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "6074d16dba5e9e84c7040892ba59143f5763b0287d449a808980fe1ad76b6541",
+    "content_hash": "c0e269ecb8b7c89966fa73c7291ab46ace4c61cdebb6f53aa91eefa1be8998e3",
     "reason": "editorial_review_required"
   },
   {
@@ -3013,7 +3083,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "82072b3f81c2bfa325ae290a5d209d22a00708065b248b09fbdf6ded7a4a5dc9",
+    "content_hash": "ab1b54d49dc81166992660d49afd02b104df7c302aaa471552fdd4a0ee525325",
     "reason": "editorial_review_required"
   },
   {

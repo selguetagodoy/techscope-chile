@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-04T13:06:06Z",
-  "period_start": "2026-11-27T13:06:06Z",
-  "period_end": "2026-12-04T13:06:06Z",
+  "generated_at": "2026-12-05T02:10:58Z",
+  "period_start": "2026-11-28T02:10:58Z",
+  "period_end": "2026-12-05T02:10:58Z",
   "coverage": "parcial",
-  "item_count": 58,
+  "item_count": 62,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "anci-news:curated:cics-mfa-20261204",
+      "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
+      "summary": "La ANCI informó el 4 de diciembre que el Comité acordó avanzar en la implementación de autenticación multifactor en los servicios de las carteras participantes. La medida anticipa un estándar obligatorio que la Agencia prepara para 2027; no es una nueva obligación ya vigente.",
+      "url": "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/",
+      "organization": "Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-04T15:22:00Z",
+      "last_change_at": "2026-12-05T02:05:14Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
     {
       "id": "camara-open-data:18932-07",
       "title": "Proyecto de ley que modifica el Código Penal y el Código Procesal Penal para agravar la responsabilidad penal por el uso de inteligencia artificial en la comisión de delitos y sancionar la generación y difusión no consentidas de representaciones íntimas o sexuales sintéticas",
@@ -86,18 +98,6 @@
       "organization": "Diario Financiero Online",
       "published_at": "2026-12-04T12:41:00Z",
       "last_change_at": "2026-12-04T13:02:26Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
-      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
-      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
-      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-02T12:43:26Z",
-      "last_change_at": "2026-12-02T15:05:29Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

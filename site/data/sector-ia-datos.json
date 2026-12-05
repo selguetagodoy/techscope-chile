@@ -1,7 +1,62 @@
 {
   "sector": "ia-datos",
-  "count": 69,
+  "count": 75,
   "items": [
+    {
+      "slug": "8d9b9894010e714292f7982b",
+      "title": "Qualcomm prepara un chip de inteligencia artificial dedicado para smartphones y tablets",
+      "official_title": "Qualcomm prepara un chip de inteligencia artificial dedicado para smartphones y tablets",
+      "type": "noticia",
+      "date": "2026-12-05",
+      "date_label": "Publicado: 4 dic 2026, 22:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: Qualcomm prepara un chip de inteligencia artificial dedicado para smartphones y tablets Cristiano Amon, confirmó que la compañía presentará este componente durante el Mobile World Congress de marzo. Lee la nota original en el siguiente link: Qualcomm prepar",
+      "url": "https://pisapapeles.net/qualcomm-prepara-un-chip-de-inteligencia-artificial-dedicado-para-smartphones-y-tablets/"
+    },
+    {
+      "slug": "3198766489f335f4a8bcc195",
+      "title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
+      "official_title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 17:21 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "Panthalassa presentó al gobierno un proyecto para instalar en la región una planta para generar energía con las olas y procesar IA en alta mar. Representantes ya se reunieron con l",
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/startup-respaldada-por-peter-thiel-evalua-instalar-una-fabrica-de-centros"
+    },
+    {
+      "slug": "ea93d8db48905cf3f0edd805",
+      "title": "Industria pisquera entra a la era digital: dueña de pisco Waqar desarrolla proyecto con Inteligencia Artificial en Valle del Limarí",
+      "official_title": "Industria pisquera entra a la era digital: dueña de pisco Waqar desarrolla proyecto con Inteligencia Artificial en Valle del Limarí",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 16:11 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "Pisquera Tulahuén logró reducir en 26% el consumo de energía y en 16% el uso de agua para enfriamiento luego de instalar sensores digitales en sus alambiques. La firma ahora busca",
+      "url": "http://www.df.cl/regiones/coquimbo/pisquera-tulahuen-apuesta-por-la-inteligencia-artificial-con-proyecto-de"
+    },
+    {
+      "slug": "9e99c017cd178097f8dfaa08",
+      "title": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
+      "official_title": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 12:50 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "La plataforma laboral busca contener el contenido de bajo esfuerzo sin frenar el uso legítimo de la herramienta.",
+      "url": "http://www.df.cl/internacional/multinacionales/la-ia-se-apodera-de-linkedin-40-de-las-publicaciones-son-generadas-por"
+    },
+    {
+      "slug": "d657dd1259a55b24c864aecf",
+      "title": "OpenAI enfrenta primera denuncia por el impacto de su IA en el medio ambiente",
+      "official_title": "OpenAI enfrenta primera denuncia por el impacto de su IA en el medio ambiente",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 09:00 h de Chile",
+      "organization": "BioBioChile",
+      "summary": "",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/12/04/openai-enfrente-la-primera-denuncia-por-el-impacto-de-su-ia-en-el-medio-ambiente.shtml"
+    },
     {
       "slug": "664910d6b8c1a291acd35d07",
       "title": "Presión sobre Nvidia y dudas por OpenAI desatan ola vendedora",
@@ -34,6 +89,17 @@
       "organization": "Pisapapeles",
       "summary": "Lee la nota original en el siguiente link: Claude llega al Apple Watch: permite usar inteligencia artificial desde la muñeca sin tener el iPhone cerca Para utilizarla se necesita un Apple Watch compatible con watchOS 26 o posterior y tener instalada la versión más reciente de Claude en el iPhone vin",
       "url": "https://pisapapeles.net/claude-llega-al-apple-watch-permite-usar-inteligencia-artificial-desde-la-muneca-sin-tener-el-iphone-cerca/"
+    },
+    {
+      "slug": "878a812f2701411de23e1bbb",
+      "title": "Senado abre observaciones sobre los candidatos a la Agencia de Protección de Datos Personales",
+      "official_title": "Senado abre observaciones sobre los candidatos a la Agencia de Protección de Datos Personales",
+      "type": "noticia",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026",
+      "organization": "Senado de Chile",
+      "summary": "El Senado recibe antecedentes sobre los cinco candidatos hasta el sábado 12 de diciembre a las 12:00. Se prevé que la comisión los escuche el 16 de diciembre. La Sala debe aprobar la nómina en bloque por dos tercios de sus integrantes en ejercicio; aún no hay nombramientos.",
+      "url": "https://www.senado.cl/comunicaciones/noticias/llego-al-senado-propuesta-para-consejo-de-la-agencia-de-proteccion-de-datos"
     },
     {
       "slug": "e596c10a68689216ed6b68cc",
