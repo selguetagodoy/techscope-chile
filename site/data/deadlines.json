@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "senado-apdp-observaciones-20261212",
+      "organization": "Senado de Chile",
+      "title": "Agencia de Protección de Datos · Cierre de observaciones (12:00)",
+      "kind": "Participación ciudadana",
+      "closing_date": "2026-12-12",
+      "date_basis": "explicit",
+      "url": "https://www.senado.cl/nombramientos",
+      "evidence": "El Senado recibe opiniones y antecedentes sobre cinco candidatos hasta el 12 de diciembre a las 12:00, hora de Chile.",
+      "sector": "ia-datos",
+      "checked_on": "2026-12-04"
+    },
+    {
       "id": "anci-mfa-2026",
       "organization": "ANCI",
       "title": "Estándar obligatorio de autenticación multifactor (MFA)",
@@ -10,6 +22,18 @@
       "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
       "evidence": "La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada; confirmar cierre y hora en Portal de Reportes.",
       "checked_on": "2026-11-28"
+    },
+    {
+      "id": "subtel-caf-gobernanza-cierre-20261229",
+      "organization": "SUBTEL",
+      "title": "Estudio de gobernanza digital · Cierre de ofertas (23:59)",
+      "kind": "Licitación pública",
+      "closing_date": "2026-12-29",
+      "date_basis": "explicit",
+      "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/",
+      "evidence": "Resolución Exenta N.º 2.263: cierre el martes 29 de diciembre a las 23:59, hora de Chile.",
+      "sector": "telecomunicaciones",
+      "checked_on": "2026-12-04"
     },
     {
       "id": "tdlc-nc-556-25-audiencia",

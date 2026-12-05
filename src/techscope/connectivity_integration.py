@@ -427,7 +427,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
         if n != amended:
             write(p, h[:nav.start()]+amended+h[nav.end():])
             updated += 1
-    if not updated and link not in read(site/"index.html"):
+    home_nav = re.search(r'<nav\b[^>]*id="main-nav"[^>]*>[\s\S]*?</nav>', read(site/"index.html"))
+    if not updated and not (home_nav and re.search(r'href="(?:\./|'+re.escape(BASE)+r')?'+re.escape(ROUTE)+r'"', home_nav.group())):
         raise RuntimeError("No TechScope navigation entry was installed")
     home = site/"index.html"
     h = read(home)

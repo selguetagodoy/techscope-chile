@@ -120,7 +120,14 @@ jobs:
           PYTHONPATH: src
         run: |
           python -m unittest discover -s tests -p "test_*.py"
-          python -m techscope.link_audit --site site
+          # Validate the same integrated routes that the Pages workflow publishes.
+          cp -a site "$RUNNER_TEMP/techscope-validation-site"
+          git init "$RUNNER_TEMP/chile-digital-inclusion"
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" remote add origin https://github.com/selguetagodoy/Chile-Digital-Inclusion.git
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" fetch --depth 1 origin d371c94288ad5e5f40424fefa5abf6685dac9196
+          git -C "$RUNNER_TEMP/chile-digital-inclusion" checkout --detach FETCH_HEAD
+          python -m techscope.connectivity_integration --site "$RUNNER_TEMP/techscope-validation-site" --source "$RUNNER_TEMP/chile-digital-inclusion"
+          python -m techscope.link_audit --site "$RUNNER_TEMP/techscope-validation-site"
       - name: Publish GitHub Actions status snapshot
         continue-on-error: true
         env:

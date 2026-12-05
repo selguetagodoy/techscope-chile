@@ -318,13 +318,13 @@
     "id": "Art. 2 · Ley 21.855",
     "title": "Primera propuesta de consejeros al Senado",
     "authority": "Presidencia / Senado",
-    "status": "Plazo legal calculado; nombramiento no confirmado",
+    "status": "Nómina ingresada al Senado; nombramientos pendientes",
     "scope": "Instalación institucional",
-    "summary": "Regla transitoria: propuesta dentro de los diez días siguientes a la publicación, dada la distancia menor a doce meses. Fecha orientativa calculada, verificar cómputo legal y cumplimiento.",
+    "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. La propuesta requiere el pronunciamiento del Senado y no equivale a nombramientos confirmados. El Senado abrió la recepción de observaciones ciudadanas hasta el 12 de diciembre a las 12:00.",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "date": "2026-11-23",
     "deadline": "2026-12-03",
-    "verified_on": "2026-11-28",
+    "verified_on": "2026-12-04",
     "publication_date": "2026-11-23",
     "instrument_number": "Art. 2 / Ley 21.855",
     "instrument_type": "Plazo transitorio",
@@ -339,7 +339,7 @@
       "title": "Plazo legal para proponer al Senado la primera designación del Consejo de la Agencia de Protección de Datos",
       "kind": "Plazo transitorio",
       "date_basis": "calculated",
-      "evidence": "Ley 21.855, artículo segundo: propuesta dentro de los diez días siguientes a su publicación (23-11-2026). Fecha final calculada; el cumplimiento del hito debe verificarse por separado.",
+      "evidence": "Fecha calculada a partir de la ley. La propuesta ingresó el 1 de diciembre y se dio cuenta el día 2 (S 2.778-05).",
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
       "related_instruments": [
         "Ley 21.719",
@@ -350,7 +350,10 @@
     "subjects": [
       "Instalación institucional"
     ],
-    "related_urls": [],
+    "related_urls": [
+      "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087",
+      "https://www.senado.cl/nombramientos"
+    ],
     "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {
@@ -359,13 +362,13 @@
     "id": "16821-19 / 15869-19",
     "title": "Regula los sistemas de inteligencia artificial",
     "authority": "Congreso Nacional",
-    "status": "Segundo trámite constitucional",
+    "status": "Segundo trámite · pendiente de votación general en Sala",
     "scope": "Proveedores y usuarios según texto en tramitación",
-    "summary": "Último hito visible en expediente: primer informe de comisión del Senado, 10 de noviembre de 2026. No constituye ley vigente.",
-    "url": "https://www.camara.cl/legislacion/proyectosdeley/tramitacion.aspx?prmID=17429",
-    "date": "2026-11-10",
+    "summary": "Primer informe de la Comisión de Desafíos del Futuro fechado el 10 de noviembre, con cuenta el 11. La comisión propuso el 4 de diciembre para indicaciones una vez aprobada la idea de legislar en Sala. No se verificó que esa condición se cumpliera ni un cierre efectivo.",
+    "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
+    "date": "2026-11-11",
     "deadline": null,
-    "verified_on": "2026-11-28",
+    "verified_on": "2026-12-04",
     "instrument_number": "Boletines 16.821-19 y 15.869-19",
     "instrument_type": "Proyecto de ley",
     "date_label": "Último hito legislativo verificado",
@@ -378,7 +381,9 @@
     "subjects": [
       "Proveedores y usuarios según texto en tramitación"
     ],
-    "related_urls": [],
+    "related_urls": [
+      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=28382&tipodoc=info"
+    ],
     "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
   },
   {

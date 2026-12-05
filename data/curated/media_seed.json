@@ -338,7 +338,7 @@
     "external_id": "subtel-caf-respuestas-gobernanza-digital-20261201",
     "record_type": "noticia",
     "title": "SUBTEL publica respuestas para la licitación del estudio de gobernanza digital",
-    "summary": "La Resolución Exenta N.º 2.261 aprueba las respuestas y aclaraciones al estudio de fortalecimiento institucional de SUBTEL en el marco de la cooperación con CAF. Las respuestas anuncian extender el cierre al 29 de diciembre a las 23:59, sujeto a un acto separado; el cronograma oficial consultado el 2 de diciembre aún muestra el 17 de diciembre a las 23:59.",
+    "summary": "La Resolución Exenta N.º 2.261 aprobó las respuestas y aclaraciones al estudio de fortalecimiento institucional de SUBTEL en cooperación con CAF. La posterior Resolución Exenta N.º 2.263 formalizó el cierre para el 29 de diciembre a las 23:59, hora de Chile.",
     "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/RE-2.261-de-26-Aprueba-Respustas-a-Consultas-Estudio-Gobernanza.pdf",
     "organization": "Subsecretaría de Telecomunicaciones",
     "published_at": "2026-12-01",
@@ -356,8 +356,8 @@
     "source_state": "ok",
     "first_seen_at": "2026-12-02T21:49:01Z",
     "last_seen_at": "2026-12-02T21:49:01Z",
-    "last_change_at": "2026-12-02T21:49:01Z",
-    "updated_at": "2026-12-02T21:49:01Z",
+    "last_change_at": "2026-12-05T02:05:14Z",
+    "updated_at": "2026-12-05T02:05:14Z",
     "capture_method": "manual_source_index",
     "editorial_status": "source_validated"
   },
@@ -952,5 +952,117 @@
     "updated_at": "2026-12-02T02:55:00Z",
     "capture_method": "manual_source_index",
     "content_hash": "95e6429a2d071ff2f874ef959b2cfc64bdf99527"
+  },
+  {
+    "id": "anci-news:curated:cics-mfa-20261204",
+    "source_id": "anci-news",
+    "external_id": "cics-mfa-20261204",
+    "record_type": "noticia",
+    "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
+    "summary": "La ANCI informó el 4 de diciembre que el Comité acordó avanzar en la implementación de autenticación multifactor en los servicios de las carteras participantes. La medida anticipa un estándar obligatorio que la Agencia prepara para 2027; no es una nueva obligación ya vigente.",
+    "url": "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/",
+    "organization": "Agencia Nacional de Ciberseguridad",
+    "published_at": "2026-12-04T15:22:00Z",
+    "category_ids": [
+      "c03"
+    ],
+    "tags": [
+      "Ciberseguridad",
+      "ANCI",
+      "Autenticación multifactor"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-05T02:05:14Z",
+    "last_seen_at": "2026-12-05T02:05:14Z",
+    "last_change_at": "2026-12-05T02:05:14Z",
+    "updated_at": "2026-12-05T02:05:14Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
+    "id": "subtel-rss:curated:gobernanza-digital-prorroga-2263",
+    "source_id": "subtel-rss",
+    "external_id": "gobernanza-digital-prorroga-2263",
+    "record_type": "noticia",
+    "title": "SUBTEL amplía al 29 de diciembre el plazo del estudio de gobernanza digital",
+    "summary": "La Resolución Exenta N.º 2.263 fija el cierre de ofertas el 29 de diciembre a las 23:59 y exige una declaración individual de incompatibilidades (Anexo 9) por cada integrante del equipo. La oferta económica debe indicar el total con impuestos incluidos.",
+    "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Re-2263-Modifica-Bases-Estudio-Gobernanza.pdf",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-04",
+    "category_ids": [
+      "c01",
+      "c02"
+    ],
+    "tags": [
+      "SUBTEL",
+      "CAF",
+      "Gobernanza digital",
+      "Licitación pública"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-05T02:05:14Z",
+    "last_seen_at": "2026-12-05T02:05:14Z",
+    "last_change_at": "2026-12-05T02:05:14Z",
+    "updated_at": "2026-12-05T02:05:14Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
+    "id": "subtel-rss:curated:entel-espectro-2242",
+    "source_id": "subtel-rss",
+    "external_id": "entel-espectro-2242",
+    "record_type": "noticia",
+    "title": "SUBTEL autoriza a Entel a ampliar el uso de su espectro para datos móviles",
+    "summary": "La Resolución Exenta N.º 2.242 autoriza datos móviles en un bloque de 50 MHz que Entel ya tenía concesionado. El plan de contraprestaciones supera los CLP 18.000 millones e incluye 45 localidades, cinco rutas y cinco unidades móviles de emergencia. No es inversión ejecutada ni una nueva concesión.",
+    "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia/",
+    "organization": "Subsecretaría de Telecomunicaciones",
+    "published_at": "2026-12-03",
+    "category_ids": [
+      "c01",
+      "c08"
+    ],
+    "tags": [
+      "SUBTEL",
+      "Entel",
+      "Espectro",
+      "Conectividad rural"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-05T02:05:14Z",
+    "last_seen_at": "2026-12-05T02:05:14Z",
+    "last_change_at": "2026-12-05T02:05:14Z",
+    "updated_at": "2026-12-05T02:05:14Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
+  },
+  {
+    "id": "senado-documentos:curated:consejo-proteccion-datos-s2778-05",
+    "source_id": "senado-documentos",
+    "external_id": "consejo-proteccion-datos-s2778-05",
+    "record_type": "noticia",
+    "title": "Senado abre observaciones sobre los candidatos a la Agencia de Protección de Datos Personales",
+    "summary": "El Senado recibe antecedentes sobre los cinco candidatos hasta el sábado 12 de diciembre a las 12:00. Se prevé que la comisión los escuche el 16 de diciembre. La Sala debe aprobar la nómina en bloque por dos tercios de sus integrantes en ejercicio; aún no hay nombramientos.",
+    "url": "https://www.senado.cl/comunicaciones/noticias/llego-al-senado-propuesta-para-consejo-de-la-agencia-de-proteccion-de-datos",
+    "organization": "Senado de Chile",
+    "published_at": "2026-12-04",
+    "category_ids": [
+      "c04"
+    ],
+    "tags": [
+      "Datos personales",
+      "Agencia de Protección de Datos",
+      "Senado"
+    ],
+    "status": null,
+    "source_state": "ok",
+    "first_seen_at": "2026-12-05T02:05:14Z",
+    "last_seen_at": "2026-12-05T02:05:14Z",
+    "last_change_at": "2026-12-05T02:05:14Z",
+    "updated_at": "2026-12-05T02:05:14Z",
+    "capture_method": "manual_source_index",
+    "editorial_status": "source_validated"
   }
 ]

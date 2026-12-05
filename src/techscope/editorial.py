@@ -168,6 +168,11 @@ def is_relevant(record):
 
 def rejection(record):
     title = normalized(record.get("title"))
+    if (record.get("source_id") == "press-special-telesemana"
+            and "subtel-autorizo-a-entel-chile-a-cambiar-el-uso-de-50-mhz-de-espectro" in (record.get("url") or "")
+            and "us$18.000 millones" in title):
+        # SUBTEL states more than CLP 18,000 million, not USD 18 billion.
+        return "source_currency_conflict"
     if record.get("source_id") == "subtel-consultations" and not record.get("attachments"):
         return "legacy_consultation_link"
     if not title or title in {"english version","menu principal","inicio","ver mas","leer mas","clic aqui","aqui","contacto para temas de participacion ciudadana","cuenta publica participativa anual","norma general de participacion ciudadana del mtt"} or re.fullmatch(r"(?:descargar|ver|abrir)(?:\s+(?:el|la))?\s+(?:archivo|comentario|documento|pdf|anexo|respuesta|presentacion)(?:s)?",title):
@@ -208,7 +213,13 @@ def automatic_documentary(record):
                 and any(t in title for t in ("data center", "centro de datos", "centros de datos")))
     if source=="investchile-blog":
         return record.get("record_type")=="noticia" and any(t in title for t in ("data center","centro de datos","tecnolog","servicios globales","inteligencia artificial","fintech","software","telecomunic","nube"))
-    if source=="senado-documentos":return record.get("record_type") in {"indicacion","informe_legislativo"} and bool(record.get("bulletin") and record.get("document_kind") and record.get("official_identifier"))
+    if source=="senado-documentos":
+        if (record.get("capture_method") == "manual_source_index"
+                and record.get("record_type") == "noticia"
+                and urlparse(record.get("url", "")).path.startswith("/comunicaciones/noticias/")
+                and "proteccion de datos personales" in title):
+            return True
+        return record.get("record_type") in {"indicacion","informe_legislativo"} and bool(record.get("bulletin") and record.get("document_kind") and record.get("official_identifier"))
     if source=="camara-votaciones":return record.get("record_type")=="votacion" and bool(record.get("vote_totals") and record.get("official_identifier") and record.get("bulletin"))
     terms=("telecomunic","internet","conectividad","5g","espectro","subtel","digital","ciberseguridad","autenticacion","multifactor","inteligencia artificial","datos personales","apple","plataforma","software","i-med","interoperabilidad","elevenlabs","openai","medios de pago","tarjetas de pago","finanzas abiertas","fintech","fintec","violencia digital","seguridad de la informacion","economia digital","derechos digitales")
     return any(t in title for t in terms) and len(title)>24
