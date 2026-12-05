@@ -1,5 +1,6 @@
 """Local exact overlays from already recovered communal clips. Never export geometry or census units."""
 import argparse,csv,hashlib,json,math,time
+from concurrent.futures import ThreadPoolExecutor,wait,FIRST_COMPLETED
 from pathlib import Path
 import numpy as np,shapely
 from shapely.geometry import shape
@@ -33,17 +34,26 @@ def census(c,root,control):
     features=read(root/"census_cache"/(c+".geojson"))["features"]
     gg=[];p=[];v=[]
     for f in features:
-        g=poly(transform(T,shape(f["geometry"])))
+        g=poly(shapely.transform(shape(f["geometry"]),T,interleaved=False))
         if g.area<=0:raise ValueError("nonpositive census geometry")
         z=f["properties"];gg.append(g);p.append(max(0,z["n_per"] or 0));v.append(max(0,z["n_vp"] or 0))
     cc=control[c]
     assert len(gg)==int(cc["unidades_tabuladas"]) and sum(p)==int(cc["poblacion_tabulada"]) and sum(v)==int(cc["viviendas_tabuladas"])
     return np.array(gg,dtype=object),np.array(p),np.array(v)
-def weights(g,units):
+def weights(g,units,spatial_index=False):
     if g.is_empty:return np.zeros(len(units))
     shapely.prepare(g);full=shapely.covers(g,units);partial=shapely.intersects(g,units)&~full
     f=full.astype(float)
-    if partial.any():f[partial]=shapely.area(shapely.intersection(units[partial],g))/shapely.area(units[partial])
+    if partial.any():
+        u=units[partial]
+        parts=shapely.get_parts(g)
+        if spatial_index and len(parts)>16:
+            # Only intersect geometries whose envelopes and interiors touch.
+            a,b=shapely.STRtree(parts).query(u,predicate="intersects")
+            sums=np.zeros(len(u))
+            if len(a):np.add.at(sums,a,shapely.area(shapely.intersection(u[a],parts[b])))
+            f[partial]=sums/shapely.area(u)
+        else:f[partial]=shapely.area(shapely.intersection(u,g))/shapely.area(u)
     if not np.all((f>=-1e-8)&(f<=1+1e-8)):raise ValueError("fraction out of bounds")
     return np.clip(f,0,1)
 def describe(vals):
@@ -58,7 +68,8 @@ def describe(vals):
     assert abs(sum(result["individual_"+o.lower()] for o in OPS)-sum(i*result[f"exactly_{i}"] for i in range(5)))<1e-4
     return {k:round(float(v),6) for k,v in result.items()}
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--cache",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--cuts",nargs="+");p.add_argument("--all",action="store_true");p.add_argument("--seconds",type=float,default=45);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--cache",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--cuts",nargs="+");p.add_argument("--all",action="store_true");p.add_argument("--seconds",type=float,default=120);p.add_argument("--workers",type=int,default=2);p.add_argument("--spatial-index",action="store_true");a=p.parse_args()
+    if not 1<=a.workers<=4:raise ValueError("workers must be 1..4")
     if bool(a.cuts)==a.all:raise ValueError("choose --cuts or --all")
     started=time.monotonic()
     root=a.cache.resolve();out=a.out.resolve();repo=Path(__file__).resolve().parents[1]
@@ -85,17 +96,18 @@ def main():
     for row in results:counts[row["cut"]]=counts.get(row["cut"],0)+1
     assert all(v==3 for v in counts.values()),"incomplete checkpoint"
     pending=[c for c in (sorted(commons,key=lambda c:int(control[c]["unidades_tabuladas"])) if a.all else a.cuts) if c not in counts]
-    for c in pending:
-        if time.monotonic()-started>=a.seconds:break
+    def compute(c):
+        began=time.monotonic()
         batch=[]
-        b=poly(transform(T,shape(commons[c])));units,pop,viv=census(c,root,control)
-        union={}
+        b=poly(shapely.transform(shape(commons[c]),T,interleaved=False));units,pop,viv=census(c,root,control)
+        union={};netsets={}
         for t in ("4g","5g"):
             nets=[poly(shapely.from_wkb((metadata[t,o][1]/(c+".wkb")).read_bytes())) for o in OPS]
+            netsets[t]=nets
             masks=split(b,nets);u=shapely.union_all(nets);union[t]=u
             area={m:100*g.area/b.area for m,g in masks.items()}
             assert abs(sum(area.values())-100)<1e-4
-            f={m:weights(g,units) for m,g in masks.items() if m}
+            f={m:weights(g,units,a.spatial_index) for m,g in masks.items() if m}
             z=sum(f.values(),np.zeros(len(units)))
             if not np.all(z<=1+1e-7):raise ValueError("census partition overlap")
             f[0]=np.clip(1-z,0,1) # includes any part of a census unit outside boundary
@@ -105,17 +117,61 @@ def main():
             for i,o in enumerate(OPS):assert abs(ar["individual_"+o.lower()]-100*nets[i].area/b.area)<1e-4
             assert abs(ar["union"]-100*u.area/b.area)<1e-4
             for w,res in [(pop,pr),(viv,vr)]:
-                if res is not None:assert abs(res["union"]-100*float(np.dot(w,weights(u,units)))/w.sum())<1e-4
+                if res is not None:assert abs(res["union"]-100*float(np.dot(w,weights(u,units,a.spatial_index)))/w.sum())<1e-4
             batch.append({"cut":c,"technology":t,"period":"2025-06","area_km2":b.area/1e6,"population_denominator":int(pop.sum()),"housing_denominator":int(viv.sum()),"area":ar,"population_estimate":pr,"housing_estimate":vr,"publication":"review_required","method":"original 5G; 4G original Claro and quantized PBF remaining; EPSG:6933; areal census allocation"})
             print("VALIDATED",c,t,flush=True)
         a4,a5=union["4g"],union["5g"]
         cross={"both":a4.intersection(a5),"only_4g":a4.difference(a5),"only_5g":a5.difference(a4),"neither":b.difference(a4.union(a5))}
         areas={k:100*g.area/b.area for k,g in cross.items()}
+        # Compare the same operator over technology, not a temporal transition.
+        op_cross={}
+        for i,op in enumerate(OPS):
+            x,y=netsets["4g"][i],netsets["5g"][i];both=x.intersection(y).area
+            vals={"both":both,"only_4g":x.area-both,"only_5g":y.area-both,"neither":b.area-x.area-y.area+both}
+            assert min(vals.values())>=-b.area*1e-8
+            op_cross[op.lower()]={k:100*max(0,v)/b.area for k,v in vals.items()}
+        cross_f={k:weights(poly(g),units,a.spatial_index) for k,g in cross.items() if k!="neither"}
+        total=sum(cross_f.values(),np.zeros(len(units)))
+        assert np.all(total<=1+1e-7)
+        cross_f["neither"]=np.clip(1-total,0,1)
+        def cross_weight(w):
+            return {k:100*float(np.dot(w,v))/w.sum() for k,v in cross_f.items()} if w.sum()>0 else None
         assert abs(sum(areas.values())-100)<1e-4
-        batch.append({"cut":c,"technology":"4g_5g","period":"2025-06","area":areas,"publication":"review_required","method":"actual set intersections of two collective layer unions"})
+        for t,row in zip(("4g","5g"),batch):
+            assert abs(areas["both"]+areas["only_"+t]-row["area"]["union"])<1e-4
+            for name,w in (("population_estimate",pop),("housing_estimate",viv)):
+                v=cross_weight(w)
+                if v is not None:assert abs(v["both"]+v["only_"+t]-row[name]["union"])<1e-4
+        batch.append({"cut":c,"technology":"4g_5g","period":"2025-06","area":areas,"operator_area":op_cross,"population_estimate":cross_weight(pop),"housing_estimate":cross_weight(viv),"population_denominator":int(pop.sum()),"housing_denominator":int(viv.sum()),"publication":"review_required","method":"actual set intersections of two collective layer unions"})
+        return batch,round(time.monotonic()-began,2)
+    timing=prev.get("timing_seconds",{}) if dest.exists() else {}
+    errors=prev.get("errors",{}) if dest.exists() else {}
+    def save(c,batch,elapsed):
         results.extend(batch);counts[c]=3
+        timing[c]=elapsed
         tmp=dest.with_suffix(".tmp")
-        tmp.write_text(json.dumps({**provenance,"rows":results,"communes_completed":len(counts),"communes_target":len(commons),"scope":"national complete" if len(counts)==len(commons) else "partial nonrepresentative; no geometry published"},indent=2),encoding="utf8")
+        tmp.write_text(json.dumps({**provenance,"rows":results,"timing_seconds":timing,"errors":errors,"communes_completed":len(counts),"communes_target":len(commons),"scope":"national complete" if len(counts)==len(commons) else "partial nonrepresentative; no geometry published"},indent=2),encoding="utf8")
         tmp.replace(dest)
+    # At most a small number of in-flight communes; finish them before exit.
+    it=iter(pending)
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        running={}
+        def submit():
+            if time.monotonic()-started>=a.seconds:return
+            c=next(it,None)
+            if c:running[pool.submit(compute,c)]=c
+        for _ in range(a.workers):submit()
+        while running:
+            finished,_=wait(running,return_when=FIRST_COMPLETED)
+            for job in finished:
+                c=running.pop(job)
+                try:
+                    batch,elapsed=job.result();errors.pop(c,None);save(c,batch,elapsed)
+                    print("CHECKPOINT",len(counts),c,elapsed,flush=True)
+                except Exception as ex:
+                    errors[c]=type(ex).__name__+": "+str(ex)[:300]
+                    print("FAILED",c,errors[c],flush=True)
+                submit()
+    (out/"overlap-run-summary.json").write_text(json.dumps({"completed":len(counts),"target":len(commons),"errors":errors,"workers":a.workers,"elapsed_seconds":round(time.monotonic()-started,2)},indent=2),encoding="utf8")
     print("DONE",len(results),"communes",len(counts),"of",len(commons),"elapsed_s",round(time.monotonic()-started,1),flush=True)
 if __name__=="__main__":main()

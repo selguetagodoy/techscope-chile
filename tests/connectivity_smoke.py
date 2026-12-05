@@ -67,34 +67,35 @@ with sync_playwright() as p:
             index=page.locator(".mobile-section-index")
             expect(index).to_be_visible()
             index.locator("summary").click()
-            expect(index.locator("nav a:visible")).to_have_count(9)
+            expect(index.locator("nav a:visible")).to_have_count(8)
             index.locator('a[href="#territorial-comparison"]').click()
             assert index.get_attribute("open") is None
         page.locator("#atlas-open").click()
         expect(page.locator("#atlas-workspace")).to_be_visible(timeout=30000)
-        expect(page.locator("#atlas-metric option")).to_have_count(57)
-        expect(page.locator("#atlas-ranking tbody tr")).to_have_count(345)
-        page.locator("#atlas-search").fill("13101")
-        expect(page.locator("#atlas-ranking tbody tr")).to_have_count(1)
-        page.locator("#atlas-ranking tbody button").click()
-        expect(page.locator("#atlas-detail h3")).to_contain_text("Santiago")
+        manifest=page.request.get(ROOT+"conectividad/data/territorial-atlas/index.json").json()
+        private=manifest["mode"]=="private_research"
+        expect(page.locator("#ta-metric option")).to_have_count(len(manifest["indicators"]))
+        expect(page.locator("#ta-ranking tr")).to_have_count(346)
+        page.locator("#ta-metric").select_option("no_internet")
+        page.locator("#ta-search").fill("13101")
+        expect(page.locator("#ta-ranking tr")).to_have_count(1)
+        page.locator("#ta-ranking button").click()
+        expect(page.locator("#ta-profile-title")).to_contain_text("Santiago")
         with page.expect_download() as event:
-            page.locator("#atlas-export").click()
+            page.locator("#ta-export").click()
         with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
             atlas=list(csv.DictReader(handle))
-        assert len(atlas)==1 and atlas[0]["codigo_comuna"]=="13101"
-        expect(page.locator("#rnc-almacen-datos")).to_be_visible()
-        with page.expect_download() as event:
-            page.locator("#rnc-almacen-datos").get_by_role("link",name="Descargar todas las matrices RNC (ZIP)").click()
-        import zipfile
-        with zipfile.ZipFile(event.value.path()) as archive:
-            assert archive.testzip() is None
-            assert "research-warehouse/estaciones_long_2024_2025.csv" in archive.namelist()
-            assert "atlas_comunal_integrado.csv" in archive.namelist()
-        with page.expect_download() as event:
-            page.locator("#rnc-almacen-datos").get_by_role("link",name="Descargar 155 fuentes complementarias (ZIP)").click()
-        with zipfile.ZipFile(event.value.path()) as archive:
-            assert len(archive.namelist())==156 and archive.testzip() is None
+        assert len(atlas)==1 and atlas[0]["cut"]=="13101"
+        assert atlas[0]["publication"]!="review_required"
+        assert page.locator("#rnc-almacen-datos").count()==0
+        assert page.request.get(ROOT+"conectividad/data/rnc/research-warehouse/manifest.json").status==404
+        if private:
+            page.locator("#ta-metric").select_option("pop")
+            expect(page.locator("#ta-export")).to_be_disabled()
+        else:
+            assert set(manifest["families"])=={"adoption","inclusion","performance"}
+            assert "typology" not in manifest and "diagnostics" not in manifest
+            assert page.request.get(ROOT+"conectividad/data/territorial-atlas/overlap.json").status==404
         assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
         assert not errors,errors
         print("PASS connectivity",width,flush=True)

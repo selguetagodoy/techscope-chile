@@ -1,0 +1,20 @@
+[
+  {
+    "width": 1440,
+    "stats": "n=52; excluidas=0; Pearson -0,86; Spearman -0,77. Asociación exploratoria, sin inferencia causal.",
+    "overflow": false,
+    "errors": [],
+    "axe": [],
+    "deep": "http://127.0.0.1:44415/conectividad/?atlas_metric=download&atlas_period=2026Q3&atlas_region=13&atlas_cut=13101&atlas_network=mobile#atlas-integrado",
+    "checks": "passed"
+  },
+  {
+    "width": 390,
+    "stats": "n=52; excluidas=0; Pearson -0,86; Spearman -0,77. Asociación exploratoria, sin inferencia causal.",
+    "overflow": false,
+    "errors": [],
+    "axe": [],
+    "deep": "http://127.0.0.1:44415/conectividad/?atlas_metric=download&atlas_period=2026Q3&atlas_region=13&atlas_cut=13101&atlas_network=mobile#atlas-integrado",
+    "checks": "passed"
+  }
+]

@@ -171,10 +171,20 @@ def model(source,private=False):
             for r in obj["rows"]:
                 c=cut(r["cut"]);t=r["technology"];p=r["period"]
                 if t=="4g_5g":
-                    for k,v in r["area"].items():
-                        id="cross_"+k
-                        if id not in catalog:metric(id,"overlap","Transicion espacial "+k,"%","superficie comunal","interseccion de uniones 4G y 5G; piloto","none","technology")
-                        emit(id,c,p,v,s,technology=t,validation="pilot_local")
+                    for kind in ("area","population_estimate","housing_estimate"):
+                        vals=r.get(kind)
+                        if vals is None:continue
+                        d=r.get({"area":"area_km2","population_estimate":"population_denominator","housing_estimate":"housing_denominator"}[kind])
+                        if kind=="area":d=area_den.get(c)
+                        for k,v in vals.items():
+                            id="cross_"+k if kind=="area" else "cross_"+kind+"_"+k
+                            if id not in catalog:metric(id,"overlap","Coexistencia espacial "+kind+" "+k,"%","superficie o universo censal indicado","interseccion de uniones contemporaneas 4G y 5G; no transicion temporal","ratio","technology")
+                            emit(id,c,p,v,s,technology=t,numerator=v*d/100 if d is not None else None,denominator=d,validation="partial_local")
+                    for op,vals in r.get("operator_area",{}).items():
+                        for k,v in vals.items():
+                            id="cross_operator_area_"+k;d=area_den.get(c)
+                            if id not in catalog:metric(id,"overlap","Coexistencia 4G/5G por operador "+k,"%","superficie comunal","interseccion contemporanea por operador; no transicion temporal","ratio","operator_technology")
+                            emit(id,c,p,v,s,operator=op,technology=t,numerator=v*d/100 if d is not None else None,denominator=d,validation="partial_local")
                     continue
                 for kind in ("area","population_estimate","housing_estimate"):
                     vals=r[kind]
@@ -187,8 +197,9 @@ def model(source,private=False):
                     for k,v in vals.items():
                         if k.startswith("individual_") or k=="union":continue
                         id="overlap_"+kind+"_"+k
-                        if id not in catalog:metric(id,"overlap",kind+" | "+k,"%","superficie o unidades censales tabuladas","particiones geoespaciales; piloto no representativo","none","technology")
-                        emit(id,c,p,v,s,technology=t,validation="pilot_local")
+                        if id not in catalog:metric(id,"overlap",kind+" | "+k,"%","superficie o unidades censales tabuladas","particiones geoespaciales; universo procesado parcial","ratio","technology")
+                        d=r[{"area":"area_km2","population_estimate":"population_denominator","housing_estimate":"housing_denominator"}[kind]]
+                        emit(id,c,p,v,s,technology=t,numerator=v*d/100,denominator=d,validation="partial_local")
         metric("stations","infrastructure","Registros de inventario (no sitios unicos)","registros","inventario STI o CRM separado","recuento de registros","sum","operator_technology")
         s,rows=rload("estaciones_long_2024_2025.csv")
         for r in rows:emit("stations",cut(r["codigo_comuna"]),r["periodo"],num(r["registros"]),s,operator=r["empresa_original"],technology=r["tecnologia"],network=r["inventario"])
@@ -207,20 +218,27 @@ def model(source,private=False):
     if private:
         from .territorial_typology import analyze
         result["typology"]=analyze(territories,facts)
+        from .territorial_diagnostics import diagnostics
+        result["diagnostics"]=diagnostics(territories,facts,result["typology"])
     return result
 def export(source,dest,private=False):
     if private and (dest.resolve().is_relative_to(ROOT.resolve()) or dest.resolve().is_relative_to(source.resolve())):
         raise ValueError("Research preview must be outside repository trees")
     obj=model(source,private)
     dest.mkdir(parents=True,exist_ok=True)
+    if not private:
+        for existing in dest.glob("*.json"):
+            if existing.name not in {"index.json",*(f+".json" for f in obj["facts"])}:
+                raise ValueError("Unexpected pre-existing artifact in public output: "+existing.name)
     for family,rows in obj["facts"].items():
         if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
         (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
-    index={k:v for k,v in obj.items() if k not in ("facts","typology")}
-    if private and "typology" in obj:
-        payload=json.dumps(obj["typology"],ensure_ascii=False,separators=(",",":")).encode("utf8")
-        (dest/"typology.json").write_bytes(payload)
-        index["typology"]={"path":"typology.json","sha256":sha(payload),"publication":"review_required"}
+    index={k:v for k,v in obj.items() if k not in ("facts","typology","diagnostics")}
+    if private:
+        for name in ("typology","diagnostics"):
+            payload=json.dumps(obj[name],ensure_ascii=False,separators=(",",":")).encode("utf8")
+            (dest/(name+".json")).write_bytes(payload)
+            index[name]={"path":name+".json","sha256":sha(payload),"publication":"review_required"}
     # Publish only small selector metadata at startup, not all family observations.
     index["series"]=[]
     seen_series=set()
