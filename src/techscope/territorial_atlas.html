@@ -15,6 +15,9 @@
 <label>Red o inventario<select id="ta-network"></select></label>
 </div>
 <p id="ta-note"></p><p id="ta-summary" aria-live="polite"></p>
+<details><summary>Perfil territorial agregado · regiones, provincias y PNDR</summary>
+<label>Nivel de agrupación<select id="ta-group"><option value="region">Región</option><option value="province">Provincia</option><option value="pndr">Tipología PNDR</option></select></label>
+<p>Se conserva la selección de indicador, período, operador y tecnología. Los agregados ponderados usan exclusivamente observaciones con denominadores disponibles y compatibles.</p><div id="ta-groups" class="ta-table" tabindex="0" role="region" aria-label="Perfiles territoriales agregados"></div></details>
 <div class="ta-layout"><div><h3>Mapa territorial</h3><div id="ta-map" aria-label="Mapa comunal del indicador"></div><p id="ta-legend"></p></div><div><h3>Ranking y selección</h3><div class="ta-table"><table><thead><tr><th scope="col">Comuna</th><th scope="col">Valor</th><th scope="col">Comparar</th></tr></thead><tbody id="ta-ranking"></tbody></table></div></div></div>
 <p><button id="ta-export" type="button">Descargar selección autorizada</button> <button id="ta-clear" type="button">Limpiar comparación</button></p>
 <h3>Comparador territorial (2–5 comunas)</h3><div id="ta-comparison" class="ta-table" aria-live="polite"></div>
@@ -23,5 +26,6 @@
 <div class="ta-controls"><label>Variable X<select id="ta-x"></select></label><label>Variable Y<select id="ta-y"></select></label></div>
 <p>El laboratorio utiliza el período, operador y red seleccionados para cada variable; operadores y tecnologías se mantienen explícitos en los indicadores seleccionados. Solo se incluyen pares observados.</p>
 <button id="ta-lab" type="button">Calcular relación</button><p id="ta-stats" role="status"></p><p>Color PNDR cuando esté disponible: azul urbana, turquesa mixta, ámbar rural, gris sin clasificación. Tamaño limitado según población censada.</p><div id="ta-scatter"></div><div id="ta-lab-details" class="ta-table" tabindex="0" role="region" aria-label="Estadística descriptiva y regresión"></div>
+<section id="ta-typology-section" hidden aria-labelledby="ta-typology-title"><h3 id="ta-typology-title">Tipologías exploratorias de desigualdad digital</h3><p>Hipótesis analíticas y conglomerados no oficiales; no corresponden a una clasificación causal. Solo casos completos y al menos 100 pruebas móviles Ookla Q3 2026 (umbral exploratorio).</p><button id="ta-typology" type="button">Consultar tipologías de investigación</button><p id="ta-typology-status" role="status"></p><div id="ta-typology-results" class="ta-table" tabindex="0" role="region" aria-label="Resultados de tipologías"></div></section>
 <p><a href="https://rnc.subtel.gob.cl/">Consultar factibilidad domiciliaria en RNC oficial</a> · <a href="data/territorial-atlas/index.json">Diccionario y trazabilidad</a></p>
 </div></section>

@@ -125,6 +125,14 @@ def model(source,private=False):
         # Same equal-area boundary used for 5G union and the pinned 4G vector clips.
         s,rows=rload("union_5g_original_comunal.csv")
         area_den={cut(r["codigo_comuna"]):num(r["superficie_comunal_km2"]) for r in rows}
+        # Fill area numerators and denominators on the existing percentage facts.
+        for row in facts["coverage"]+facts["diversity"]:
+            if row["indicator"] not in ("area","union_area","all_area","no_union_area"):continue
+            d=area_den.get(row["cut"]);v=row["value"]
+            if v is not None and d is not None:
+                row["denominator"]=d;row["numerator"]=v*d/100
+        for id in ("area","union_area","all_area","no_union_area"):
+            catalog[id]["aggregation"]="ratio"
         metric("covered_km2","coverage","Superficie cubierta estimada","km2","superficie comunal EPSG:6933","porcentaje por area comunal; no sumar operadores","sum","operator_technology")
         for (c,o,t),v in area.items():
             d=area_den.get(c)
@@ -185,7 +193,7 @@ def model(source,private=False):
         s,rows=rload("estaciones_long_2024_2025.csv")
         for r in rows:emit("stations",cut(r["codigo_comuna"]),r["periodo"],num(r["registros"]),s,operator=r["empresa_original"],technology=r["tecnologia"],network=r["inventario"])
         s,rows=rload("estaciones_tasa_registros_comunal.csv")
-        metric("station_rate","infrastructure","Registros por 10.000 habitantes","tasa","registros por poblacion INE 2024","inventarios separados, no sitios unicos","none","technology")
+        metric("station_rate","infrastructure","Registros por 10.000 habitantes","tasa","registros por poblacion INE 2024","inventarios separados, no sitios unicos","ratio10000","technology")
         for r in rows:emit("station_rate",cut(r["codigo_comuna"]),r["periodo"],num(r["registros_por_10000_habitantes"]),s,technology=r["tecnologia"],network=r["inventario"],numerator=num(r["registros"]),denominator=num(r["poblacion_ine_2024"]))
     for key,item in sources.items():
         if key.startswith("rnc/"):
@@ -195,7 +203,11 @@ def model(source,private=False):
             item["original_portal"]="https://github.com/teamookla/ookla-open-data"
         else:
             item["original_portal"]="https://www.subtel.gob.cl/estudios-y-estadisticas/internet/" if "fixed_" in key else "https://censo2024.ine.gob.cl/resultados/"
-    return {"territories":list(territories.values()),"indicators":catalog,"sources":sources,"facts":dict(facts),"mode":"private_research" if private else "existing_public_sources_only"}
+    result={"territories":list(territories.values()),"indicators":catalog,"sources":sources,"facts":dict(facts),"mode":"private_research" if private else "existing_public_sources_only"}
+    if private:
+        from .territorial_typology import analyze
+        result["typology"]=analyze(territories,facts)
+    return result
 def export(source,dest,private=False):
     if private and (dest.resolve().is_relative_to(ROOT.resolve()) or dest.resolve().is_relative_to(source.resolve())):
         raise ValueError("Research preview must be outside repository trees")
@@ -204,7 +216,11 @@ def export(source,dest,private=False):
     for family,rows in obj["facts"].items():
         if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
         (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
-    index={k:v for k,v in obj.items() if k!="facts"}
+    index={k:v for k,v in obj.items() if k not in ("facts","typology")}
+    if private and "typology" in obj:
+        payload=json.dumps(obj["typology"],ensure_ascii=False,separators=(",",":")).encode("utf8")
+        (dest/"typology.json").write_bytes(payload)
+        index["typology"]={"path":"typology.json","sha256":sha(payload),"publication":"review_required"}
     # Publish only small selector metadata at startup, not all family observations.
     index["series"]=[]
     seen_series=set()
@@ -215,7 +231,7 @@ def export(source,dest,private=False):
             if key in seen_series:continue
             seen_series.add(key)
             index["series"].append(dict(zip(("indicator","period","operator","technology","network"),key)))
-    index["families"]={k:{"rows":len(v),"sha256":sha((dest/(k+".json")).read_bytes())} for k,v in obj["facts"].items()}
+    index["families"]={k:{"rows":len(v),"valid_rows":sum(x["value"] is not None for x in v),"communes_with_data":len({x["cut"] for x in v if x["value"] is not None}),"sha256":sha((dest/(k+".json")).read_bytes())} for k,v in obj["facts"].items()}
     (dest/"index.json").write_text(json.dumps(index,ensure_ascii=False,separators=(",",":")),encoding="utf8")
     return index
 
