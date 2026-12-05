@@ -1,7 +1,7 @@
 """Normalized atlas model. RNC facts are research-only until individual release approval."""
 from pathlib import Path
 from collections import defaultdict
-import csv, hashlib, io, json, math, subprocess
+import csv, hashlib, io, json, math, subprocess, os
 ROOT=Path(__file__).resolve().parents[2]
 RNC="67bd402d4616e6e32bbcde871aae2adaacf1ea4a"
 CDI="d371c94288ad5e5f40424fefa5abf6685dac9196"
@@ -122,9 +122,71 @@ def model(source,private=False):
                     comparable=v is not None and None not in xs
                     emit("complementarity_"+kind,c,p,v-max(xs) if comparable else None,s,technology=t,validation="derived_private")
                     emit("redundancy_"+kind,c,p,sum(xs)/v if comparable and v>0 else None,s,technology=t,validation="derived_private")
+        # Same equal-area boundary used for 5G union and the pinned 4G vector clips.
+        s,rows=rload("union_5g_original_comunal.csv")
+        area_den={cut(r["codigo_comuna"]):num(r["superficie_comunal_km2"]) for r in rows}
+        metric("covered_km2","coverage","Superficie cubierta estimada","km2","superficie comunal EPSG:6933","porcentaje por area comunal; no sumar operadores","sum","operator_technology")
+        for (c,o,t),v in area.items():
+            d=area_den.get(c)
+            emit("covered_km2",c,"2025-06",v*d/100 if v is not None and d is not None else None,area_source,o,t,denominator=d,validation="derived_private")
+        # INE denominators for all 346 CUT, including Antartica; no geometry fabricated.
+        path="data/rnc/census-research/censo2024_reconciliacion_comunal.csv"
+        b=gitblob(ROOT,RNC,path);s="rnc/census-research/censo2024_reconciliacion_comunal.csv"
+        sources[s]={"version":RNC,"sha256":sha(b),"bytes":len(b),"publication":"review_required","url":f"https://github.com/selguetagodoy/techscope-chile/blob/{RNC}/{path}"}
+        dem=records(b)
+        for id,label,unit,field in [("population_official","Poblacion censada oficial","personas","poblacion_oficial_ine"),("population_tabulated","Poblacion tabulada analizada","personas","poblacion_tabulada"),("housing_tabulated","Viviendas particulares tabuladas","viviendas","viviendas_tabuladas"),("population_representation","Representacion censal de poblacion","%","poblacion_representacion_pct")]:
+            metric(id,"demography",label,unit,"INE 2024; universo indicado","conciliacion comunal INE","ratio" if id=="population_representation" else "sum")
+            for r in dem:
+                c=cut(r["codigo_comuna"]);territories[c]["population"]=num(r["poblacion_oficial_ine"])
+                emit(id,c,"2024",num(r[field]),s,numerator=num(r["poblacion_tabulada"]) if id=="population_representation" else None,denominator=num(r["poblacion_oficial_ine"]) if id=="population_representation" else None)
+        # Historic source-layer grains stay separate, never splice nominal series automatically.
+        s,rows=rload("cobertura_historica_original_por_capa.csv")
+        metric("historical_layer_area","history","Cobertura territorial historica por capa","%","superficie comunal","geometria original; alcance no homologado","none","source_layer")
+        for r in rows:
+            layer=r["servicio"]+"/"+r["capa"]+" | "+r["nombre_capa_original"]
+            emit("historical_layer_area",cut(r["codigo_comuna"]),r["periodo_catalogo"],num(r["superficie_cubierta_pct"]),s,network=layer,method=r["metodo"],validation="source_layer_not_homologated")
+        s,rows=rload("upstream_commune_operator_linework.csv")
+        metric("fixed_linework_km","fixed","Longitud de trazados por capa","km","segmentos de capa en comuna","linework recortado; no red unica, hogares pasados ni factibilidad","sum","source_layer")
+        metric("fixed_linework_segments","fixed","Segmentos de origen intersectados","registros","segmentos de capa en comuna","no nodos ni trazados unicos; no sumar capas","none","source_layer")
+        for r in rows:
+            c=cut(r["comuna"]);o=r["operator"];layer=r["service_key"]+" | "+r["network_role"]
+            emit("fixed_linework_km",c,"no acreditado",num(r["line_length_km"]),s,operator=o,network=layer)
+            emit("fixed_linework_segments",c,"no acreditado",num(r["source_segments_intersecting"]),s,operator=o,network=layer)
+        # Local pilot is optional, never part of a public build or Git artifact.
+        pilot=os.environ.get("TECHSCOPE_OVERLAP_PILOT")
+        if pilot:
+            pp=Path(pilot).resolve()
+            if pp.is_relative_to(ROOT.resolve()) or pp.is_relative_to(source.resolve()):raise ValueError("local research input only")
+            b=pp.read_bytes();obj=json.loads(b);s="local/overlap-pilot.json"
+            sources[s]={"version":"local-overlay-v1","sha256":sha(b),"bytes":len(b),"publication":"review_required","url":None,"original_portal":"https://rnc.subtel.gob.cl/","reuse_basis":None,"boundary_sha256":obj["boundary_sha256"],"source_sha256":obj["source_sha256"]}
+            ref={(x["indicator"],x["cut"],x["technology"],x["operator"]):x["value"] for family in ("coverage","diversity") for x in facts[family]}
+            for r in obj["rows"]:
+                c=cut(r["cut"]);t=r["technology"];p=r["period"]
+                if t=="4g_5g":
+                    for k,v in r["area"].items():
+                        id="cross_"+k
+                        if id not in catalog:metric(id,"overlap","Transicion espacial "+k,"%","superficie comunal","interseccion de uniones 4G y 5G; piloto","none","technology")
+                        emit(id,c,p,v,s,technology=t,validation="pilot_local")
+                    continue
+                for kind in ("area","population_estimate","housing_estimate"):
+                    vals=r[kind]
+                    if vals is None:continue
+                    baseid={"area":"area","population_estimate":"pop","housing_estimate":"housing"}[kind]
+                    unionid={"area":"union_area","population_estimate":"union_pop","housing_estimate":"union_housing"}[kind]
+                    assert abs(vals["union"]-ref[unionid,c,t,None])<0.0002,(c,t,kind,"union")
+                    for op in ("claro","entel","movistar","wom"):
+                        assert abs(vals["individual_"+op]-ref[baseid,c,t,op])<0.0002,(c,t,kind,op)
+                    for k,v in vals.items():
+                        if k.startswith("individual_") or k=="union":continue
+                        id="overlap_"+kind+"_"+k
+                        if id not in catalog:metric(id,"overlap",kind+" | "+k,"%","superficie o unidades censales tabuladas","particiones geoespaciales; piloto no representativo","none","technology")
+                        emit(id,c,p,v,s,technology=t,validation="pilot_local")
         metric("stations","infrastructure","Registros de inventario (no sitios unicos)","registros","inventario STI o CRM separado","recuento de registros","sum","operator_technology")
         s,rows=rload("estaciones_long_2024_2025.csv")
         for r in rows:emit("stations",cut(r["codigo_comuna"]),r["periodo"],num(r["registros"]),s,operator=r["empresa_original"],technology=r["tecnologia"],network=r["inventario"])
+        s,rows=rload("estaciones_tasa_registros_comunal.csv")
+        metric("station_rate","infrastructure","Registros por 10.000 habitantes","tasa","registros por poblacion INE 2024","inventarios separados, no sitios unicos","none","technology")
+        for r in rows:emit("station_rate",cut(r["codigo_comuna"]),r["periodo"],num(r["registros_por_10000_habitantes"]),s,technology=r["tecnologia"],network=r["inventario"],numerator=num(r["registros"]),denominator=num(r["poblacion_ine_2024"]))
     for key,item in sources.items():
         if key.startswith("rnc/"):
             item["original_portal"]="https://rnc.subtel.gob.cl/"
@@ -143,6 +205,16 @@ def export(source,dest,private=False):
         if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
         (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
     index={k:v for k,v in obj.items() if k!="facts"}
+    # Publish only small selector metadata at startup, not all family observations.
+    index["series"]=[]
+    seen_series=set()
+    for family,rows in obj["facts"].items():
+        for r in rows:
+            if r["value"] is None:continue
+            key=tuple(r[k] or "" for k in ("indicator","period","operator","technology","network"))
+            if key in seen_series:continue
+            seen_series.add(key)
+            index["series"].append(dict(zip(("indicator","period","operator","technology","network"),key)))
     index["families"]={k:{"rows":len(v),"sha256":sha((dest/(k+".json")).read_bytes())} for k,v in obj["facts"].items()}
     (dest/"index.json").write_text(json.dumps(index,ensure_ascii=False,separators=(",",":")),encoding="utf8")
     return index
