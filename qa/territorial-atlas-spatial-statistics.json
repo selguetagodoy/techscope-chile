@@ -1,0 +1,320 @@
+{
+  "geometries": 345,
+  "communes": 346,
+  "method": "Approximate spherical cylindrical equal-area centroid of largest polygon (subtract holes); haversine distances; symmetric union k-nearest neighbors then row standardization; observed-subset weights recomputed; fixed-seed two-sided permutation tests centered on randomization expectation; local conditional randomization with BH adjusted q within each k=6 indicator. Geographic proximity, NOT administrative contiguity. Island distances may be large. Local q exploratory, spatial dependence may affect FDR control; cross-indicator multiplicity not adjusted.",
+  "results": [
+    {
+      "indicator": "no_internet",
+      "k": 4,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.5493436752688067,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 4,
+      "degree_max": 8,
+      "distance_median_km": 28.027854766809284,
+      "distance_max_km": 3552.1802653517175
+    },
+    {
+      "indicator": "no_internet",
+      "k": 6,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.53704897065986,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 23,
+        "LL": 31,
+        "HL": 0,
+        "LH": 2
+      },
+      "degree_min": 6,
+      "degree_max": 12,
+      "distance_median_km": 31.992399704249273,
+      "distance_max_km": 3559.0018026149028
+    },
+    {
+      "indicator": "no_internet",
+      "k": 8,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.48442113779446777,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 8,
+      "degree_max": 14,
+      "distance_median_km": 35.99466712482197,
+      "distance_max_km": 3559.939725906105
+    },
+    {
+      "indicator": "rural_households",
+      "k": 4,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.357094330091823,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 4,
+      "degree_max": 8,
+      "distance_median_km": 28.027854766809284,
+      "distance_max_km": 3552.1802653517175
+    },
+    {
+      "indicator": "rural_households",
+      "k": 6,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.33739839069997385,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 3,
+        "LL": 39,
+        "HL": 2,
+        "LH": 7
+      },
+      "degree_min": 6,
+      "degree_max": 12,
+      "distance_median_km": 31.992399704249273,
+      "distance_max_km": 3559.0018026149028
+    },
+    {
+      "indicator": "rural_households",
+      "k": 8,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.33699930847278237,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 8,
+      "degree_max": 14,
+      "distance_median_km": 35.99466712482197,
+      "distance_max_km": 3559.939725906105
+    },
+    {
+      "indicator": "fixed_internet",
+      "k": 4,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.5098257342446135,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 4,
+      "degree_max": 8,
+      "distance_median_km": 28.027854766809284,
+      "distance_max_km": 3552.1802653517175
+    },
+    {
+      "indicator": "fixed_internet",
+      "k": 6,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.49251536571010324,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 61,
+        "LL": 13,
+        "HL": 5,
+        "LH": 0
+      },
+      "degree_min": 6,
+      "degree_max": 12,
+      "distance_median_km": 31.992399704249273,
+      "distance_max_km": 3559.0018026149028
+    },
+    {
+      "indicator": "fixed_internet",
+      "k": 8,
+      "n": 345,
+      "excluded": 1,
+      "I": 0.4722036324791302,
+      "expected": -0.0029069767441860465,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 8,
+      "degree_max": 14,
+      "distance_median_km": 35.99466712482197,
+      "distance_max_km": 3559.939725906105
+    },
+    {
+      "indicator": "mobile_download_q3_min50",
+      "k": 4,
+      "n": 300,
+      "excluded": 46,
+      "I": 0.3043679206493043,
+      "expected": -0.0033444816053511705,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 4,
+      "degree_max": 8,
+      "distance_median_km": 26.230572807453058,
+      "distance_max_km": 948.4112388392915
+    },
+    {
+      "indicator": "mobile_download_q3_min50",
+      "k": 6,
+      "n": 300,
+      "excluded": 46,
+      "I": 0.2789268516308597,
+      "expected": -0.0033444816053511705,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 18,
+        "LL": 1,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 6,
+      "degree_max": 12,
+      "distance_median_km": 31.093243928844725,
+      "distance_max_km": 1025.564672227992
+    },
+    {
+      "indicator": "mobile_download_q3_min50",
+      "k": 8,
+      "n": 300,
+      "excluded": 46,
+      "I": 0.27195364632101665,
+      "expected": -0.0033444816053511705,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 8,
+      "degree_max": 15,
+      "distance_median_km": 34.883062335009946,
+      "distance_max_km": 1387.1375055726594
+    },
+    {
+      "indicator": "mobile_download_q3_min100",
+      "k": 4,
+      "n": 264,
+      "excluded": 82,
+      "I": 0.2975703325921109,
+      "expected": -0.0038022813688212928,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 4,
+      "degree_max": 8,
+      "distance_median_km": 28.599426430824284,
+      "distance_max_km": 1025.564672227992
+    },
+    {
+      "indicator": "mobile_download_q3_min100",
+      "k": 6,
+      "n": 264,
+      "excluded": 82,
+      "I": 0.2871084537166586,
+      "expected": -0.0038022813688212928,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 18,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 6,
+      "degree_max": 12,
+      "distance_median_km": 32.87076091605102,
+      "distance_max_km": 1387.1375055726594
+    },
+    {
+      "indicator": "mobile_download_q3_min100",
+      "k": 8,
+      "n": 264,
+      "excluded": 82,
+      "I": 0.26714869675663916,
+      "expected": -0.0038022813688212928,
+      "p": 0.001,
+      "permutations": 999,
+      "local_summary": {
+        "HH": 0,
+        "LL": 0,
+        "HL": 0,
+        "LH": 0
+      },
+      "degree_min": 8,
+      "degree_max": 16,
+      "distance_median_km": 37.302934125558345,
+      "distance_max_km": 1462.8650269069528
+    }
+  ],
+  "sources": {
+    "repo": "selguetagodoy/Chile-Digital-Inclusion",
+    "ref": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+    "csv": {
+      "path": "data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv",
+      "blob_sha": "fb42acef624121c727654be2cb865a50c2c6f912"
+    },
+    "geo": {
+      "path": "geo/chile_communes.geojson",
+      "blob_sha": "423a083fcebede497053237cf82b9bed9e77599f"
+    }
+  },
+  "synthetic_tests": "Moran I=0.4, local mean identity, square centroid passed"
+}
