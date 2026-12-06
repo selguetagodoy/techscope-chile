@@ -36,7 +36,7 @@ function moran(values,neighbors,{permutations=999,seed=20261206,local=true}={}){
  }
  let prev=1;const ordered=[...locals].sort((a,b)=>a.p-b.p);for(let i=n-1;i>=0;i--){prev=Math.min(prev,ordered[i].p*n/(i+1));ordered[i].q=prev;}
  }
- return {n,I:observed,expected,p:globalP,permutations,seed,local:locals,local_summary:Object.fromEntries(["HH","LL","HL","LH"].map(k=>[k,locals.filter(x=>x.q<=.05&&x.quadrant===k).length]))};
+ return {n,I:observed,expected,p:globalP,permutations,seed,local:locals,local_summary:local?Object.fromEntries(["HH","LL","HL","LH"].map(k=>[k,locals.filter(x=>x.q<=.05&&x.quadrant===k).length])):null};
 }
 function parseCSV(t){const rows=[];let row=[],field="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'&&t[i+1]==='"'){field+='"';i++;}else if(c==='"')q=false;else field+=c;}else if(c==='"'&&field==="")q=true;else if(c===','){row.push(field);field="";}else if(c==='\n'){row.push(field.replace(/\r$/,""));rows.push(row);row=[];field="";}else field+=c;}if(q)throw Error("CSV quote");if(field||row.length){row.push(field);rows.push(row);}const h=rows.shift();return rows.filter(r=>r.some(Boolean)).map(r=>{if(r.length!==h.length)throw Error("CSV width");return Object.fromEntries(h.map((v,i)=>[v,r[i]]));});}
 function analyze(csv,geo,{permutations=999,local=true}={}){
