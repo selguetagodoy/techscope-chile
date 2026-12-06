@@ -2,15 +2,13 @@
   "report_id": "20261206-daily",
   "kind": "daily",
   "title": "Corte del 6 de diciembre",
-  "generated_at": "2026-12-06T13:31:30Z",
+  "generated_at": "2026-12-06T19:09:48Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-05T13:31:30Z",
-  "period_end": "2026-12-06T13:31:30Z",
+  "period_start": "2026-12-05T19:09:48Z",
+  "period_end": "2026-12-06T19:09:48Z",
   "coverage": "cobertura parcial",
   "record_ids": [
-    "press-special-veredictum:https://veredictum.cl/?p=87882",
-    "press-general-df:http://www.df.cl/noticias/site/artic/20261205/pags/20261205110839.html",
-    "press-general-chocale:https://chocale.cl/?p=328695"
+    "press-special-veredictum:https://veredictum.cl/?p=87882"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 4,
@@ -20,9 +18,9 @@
     "agenda-3e39a392ad80a1e9",
     "agenda-7bca050c351c163d"
   ],
-  "record_item_count": 3,
+  "record_item_count": 1,
   "regulatory_item_count": 0,
-  "item_count": 3,
+  "item_count": 1,
   "markdown_url": "reportes/2026/12/20261206-daily.md",
   "text_url": "reportes/2026/12/20261206-daily.txt",
   "html_url": "reportes/2026/12/20261206-daily.html",
