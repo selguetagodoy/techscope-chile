@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T08:47-03:00",
+  "generated_at": "2026-12-06T10:26-03:00",
   "items": [
     {
       "id": "agenda-93c56cb580118d05",
@@ -1689,6 +1689,32 @@
       "original_title": "Seminario Confianza Inteligente"
     },
     {
+      "id": "agenda-9f26f860fcaba06b",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "title": "Exposiciones candidatos Agencia de Datos",
+      "original_title": "Exposiciones candidatos Agencia de Datos",
+      "organization": "Senado",
+      "category": "Legislativo",
+      "kind": "Legislativo",
+      "sector": "Protección de datos personales",
+      "observatories": [
+        "Protección de datos personales"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+      "start_time": "09:30",
+      "end_time": "11:00",
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-12-06",
+      "evidence": "S 2778-05. Constitución y Economía, unidas. Sala 10, Senado en Valparaíso. Se estudia la nómina; no es votación de Sala.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "alta"
+    },
+    {
       "id": "agenda-47f4c975fa5128a0",
       "date": "2026-12-16",
       "end_date": "2026-12-16",
@@ -1763,32 +1789,6 @@
       "event_category": "sectorial",
       "timezone": "America/Santiago",
       "priority": "normal",
-      "region": null,
-      "confidence": "pendiente"
-    },
-    {
-      "id": "agenda-9f26f860fcaba06b",
-      "date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "title": "Exposiciones candidatos Agencia de Datos",
-      "original_title": "Exposiciones candidatos Agencia de Datos",
-      "organization": "Senado",
-      "category": "Legislativo",
-      "kind": "Legislativo",
-      "sector": "Protección de datos personales",
-      "observatories": [
-        "Protección de datos personales"
-      ],
-      "url": "https://copesa-la-tercera-prod.web.arc-cdn.net/politica/noticia/ejecutivo-presenta-su-nomina-de-candidatos-para-conformar-el-consejo-directivo-de-la-agencia-de-proteccion-de-datos-personales/",
-      "start_time": null,
-      "end_time": null,
-      "status": "Pendiente de confirmación",
-      "date_basis": "candidate",
-      "verified_on": null,
-      "evidence": "Fecha informada por La Tercera; pendiente citación oficial.",
-      "event_category": "agenda",
-      "timezone": "America/Santiago",
-      "priority": "alta",
       "region": null,
       "confidence": "pendiente"
     },

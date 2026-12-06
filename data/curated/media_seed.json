@@ -210,7 +210,7 @@
     "external_id": "agencia-datos-quina-20261202",
     "record_type": "noticia",
     "title": "Ejecutivo presenta cinco candidatos al Consejo de la Agencia de Protección de Datos",
-    "summary": "Según La Tercera y Diario Financiero, la nómina dada a conocer el 2 de diciembre incluye a Juan Francisco Galli y Roberto Godoy (6 años), Carmen Domínguez y Leonardo Soto (4 años), y Sandra Quijada (2 años). Requiere acuerdo de dos tercios del Senado; se informaron exposiciones para el 16 de diciembre. No constituye nombramiento definitivo.",
+    "summary": "Según La Tercera y Diario Financiero, la nómina dada a conocer el 2 de diciembre incluye a Juan Francisco Galli y Roberto Godoy (6 años), Carmen Domínguez y Leonardo Soto (4 años), y Sandra Quijada (2 años). Requiere acuerdo de dos tercios del Senado. La citación oficial del 16 de diciembre corresponde a comisiones unidas. No constituye nombramiento definitivo.",
     "url": "https://copesa-la-tercera-prod.web.arc-cdn.net/politica/noticia/ejecutivo-presenta-su-nomina-de-candidatos-para-conformar-el-consejo-directivo-de-la-agencia-de-proteccion-de-datos-personales/",
     "organization": "La Tercera",
     "published_at": "2026-12-02",
@@ -1044,12 +1044,13 @@
     "external_id": "consejo-proteccion-datos-s2778-05",
     "record_type": "noticia",
     "title": "Senado abre observaciones sobre los candidatos a la Agencia de Protección de Datos Personales",
-    "summary": "El Senado recibe antecedentes sobre los cinco candidatos hasta el sábado 12 de diciembre a las 12:00. Se prevé que la comisión los escuche el 16 de diciembre. La Sala debe aprobar la nómina en bloque por dos tercios de sus integrantes en ejercicio; aún no hay nombramientos.",
+    "summary": "El Senado recibe antecedentes sobre los cinco candidatos hasta el sábado 12 de diciembre a las 12:00. Constitución y Economía, unidas, están citadas el 16 de diciembre de 09:30 a 11:00, en Valparaíso. La Sala debe aprobar la nómina en bloque por dos tercios de sus integrantes en ejercicio; aún no hay nombramientos.",
     "url": "https://www.senado.cl/comunicaciones/noticias/llego-al-senado-propuesta-para-consejo-de-la-agencia-de-proteccion-de-datos",
     "organization": "Senado de Chile",
     "published_at": "2026-12-04",
     "category_ids": [
-      "c04"
+      "c03",
+      "c02"
     ],
     "tags": [
       "Datos personales",
@@ -1060,8 +1061,8 @@
     "source_state": "ok",
     "first_seen_at": "2026-12-05T02:05:14Z",
     "last_seen_at": "2026-12-05T02:05:14Z",
-    "last_change_at": "2026-12-05T02:05:14Z",
-    "updated_at": "2026-12-05T02:05:14Z",
+    "last_change_at": "2026-12-06T13:25:00Z",
+    "updated_at": "2026-12-06T13:25:00Z",
     "capture_method": "manual_source_index",
     "editorial_status": "source_validated"
   }
