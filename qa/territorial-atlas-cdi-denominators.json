@@ -1,0 +1,583 @@
+{
+  "source": {
+    "repository": "selguetagodoy/Chile-Digital-Inclusion",
+    "ref": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+    "path": "data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv",
+    "blob_sha": "fb42acef624121c727654be2cb865a50c2c6f912"
+  },
+  "communes": 346,
+  "regions": 16,
+  "denominatorChecks": [
+    {
+      "indicator": "no_internet",
+      "denominator": "hogares_validos_internet",
+      "compared": 345,
+      "missing": 1,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.000049781386633362956,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "mobile_dependence",
+      "denominator": "hogares_validos_internet",
+      "compared": 345,
+      "missing": 1,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004986502305115437,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "fixed_internet",
+      "denominator": "hogares_total",
+      "compared": 346,
+      "missing": 0,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004992882101362284,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "mobile_internet",
+      "denominator": "hogares_total",
+      "compared": 346,
+      "missing": 0,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004996751137298361,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "computer",
+      "denominator": "hogares_total",
+      "compared": 346,
+      "missing": 0,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004997709574183773,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "rural_households",
+      "denominator": "hogares_total",
+      "compared": 346,
+      "missing": 0,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.000049979660777133006,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "urban_households",
+      "denominator": "hogares_total",
+      "compared": 346,
+      "missing": 0,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.000049979660772692114,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "fixed_per_households_2026m03",
+      "denominator": "hogares_total",
+      "compared": 345,
+      "missing": 1,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004970760233824478,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "fixed_per_households_2026m06",
+      "denominator": "hogares_total",
+      "compared": 345,
+      "missing": 1,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004994720168838285,
+      "examples": [],
+      "arithmetically_consistent": true
+    },
+    {
+      "indicator": "fixed_per_households_2026m09",
+      "denominator": "hogares_total",
+      "compared": 345,
+      "missing": 1,
+      "invalid": 0,
+      "nonmatching": 0,
+      "max_absolute_error_pp": 0.00004987893462526927,
+      "examples": [],
+      "arithmetically_consistent": true
+    }
+  ],
+  "national": {
+    "communes": 346,
+    "no_internet_weighted": {
+      "n": 345,
+      "denominator": 6578219,
+      "value": 6.777518352611854
+    },
+    "no_internet_commune_mean": 11.75401101449276,
+    "rural_household_share": {
+      "n": 346,
+      "denominator": 6622597,
+      "value": 13.418406706613736
+    },
+    "regions": 16
+  },
+  "sample": [
+    {
+      "threshold": 0,
+      "included": {
+        "communes": 339,
+        "no_internet_weighted": {
+          "n": 339,
+          "denominator": 6574569,
+          "value": 6.776870088366249
+        },
+        "no_internet_commune_mean": 11.806198820059,
+        "rural_household_share": {
+          "n": 339,
+          "denominator": 6618858,
+          "value": 13.407373296118454
+        },
+        "regions": 16
+      },
+      "excluded": {
+        "communes": 7,
+        "no_internet_weighted": {
+          "n": 6,
+          "denominator": 3650,
+          "value": 7.945205479452055
+        },
+        "no_internet_commune_mean": 8.8054,
+        "rural_household_share": {
+          "n": 7,
+          "denominator": 3739,
+          "value": 32.949986627440495
+        },
+        "regions": 3
+      }
+    },
+    {
+      "threshold": 30,
+      "included": {
+        "communes": 316,
+        "no_internet_weighted": {
+          "n": 316,
+          "denominator": 6540971,
+          "value": 6.733128766355943
+        },
+        "no_internet_commune_mean": 11.54989525316456,
+        "rural_household_share": {
+          "n": 316,
+          "denominator": 6585131,
+          "value": 13.213100847955797
+        },
+        "regions": 16
+      },
+      "excluded": {
+        "communes": 30,
+        "no_internet_weighted": {
+          "n": 29,
+          "denominator": 37248,
+          "value": 14.572594501718212
+        },
+        "no_internet_commune_mean": 13.97816896551724,
+        "rural_household_share": {
+          "n": 30,
+          "denominator": 37466,
+          "value": 49.503549885229276
+        },
+        "regions": 12
+      }
+    },
+    {
+      "threshold": 50,
+      "included": {
+        "communes": 300,
+        "no_internet_weighted": {
+          "n": 300,
+          "denominator": 6494765,
+          "value": 6.662981647526893
+        },
+        "no_internet_commune_mean": 11.098419000000009,
+        "rural_household_share": {
+          "n": 300,
+          "denominator": 6538645,
+          "value": 12.930201899629052
+        },
+        "regions": 16
+      },
+      "excluded": {
+        "communes": 46,
+        "no_internet_weighted": {
+          "n": 45,
+          "denominator": 83454,
+          "value": 15.691279027967504
+        },
+        "no_internet_commune_mean": 16.124624444444443,
+        "rural_household_share": {
+          "n": 46,
+          "denominator": 83952,
+          "value": 51.44249094720793
+        },
+        "regions": 13
+      }
+    },
+    {
+      "threshold": 100,
+      "included": {
+        "communes": 264,
+        "no_internet_weighted": {
+          "n": 264,
+          "denominator": 6355451,
+          "value": 6.473718387569978
+        },
+        "no_internet_commune_mean": 10.397621969696972,
+        "rural_household_share": {
+          "n": 264,
+          "denominator": 6398865,
+          "value": 12.132636022169557
+        },
+        "regions": 16
+      },
+      "excluded": {
+        "communes": 82,
+        "no_internet_weighted": {
+          "n": 81,
+          "denominator": 222768,
+          "value": 15.444767650650004
+        },
+        "no_internet_commune_mean": 16.174834567901236,
+        "rural_household_share": {
+          "n": 82,
+          "denominator": 223732,
+          "value": 50.19219423238518
+        },
+        "regions": 16
+      }
+    },
+    {
+      "threshold": 200,
+      "included": {
+        "communes": 170,
+        "no_internet_weighted": {
+          "n": 170,
+          "denominator": 5775997,
+          "value": 5.827980866333553
+        },
+        "no_internet_commune_mean": 8.59074705882353,
+        "rural_household_share": {
+          "n": 170,
+          "denominator": 5817194,
+          "value": 9.310210386657209
+        },
+        "regions": 16
+      },
+      "excluded": {
+        "communes": 176,
+        "no_internet_weighted": {
+          "n": 175,
+          "denominator": 802222,
+          "value": 13.614186596727588
+        },
+        "no_internet_commune_mean": 14.826895999999994,
+        "rural_household_share": {
+          "n": 176,
+          "denominator": 805403,
+          "value": 43.09072600921526
+        },
+        "regions": 16
+      }
+    }
+  ],
+  "regional": [
+    {
+      "region": "1",
+      "name": "Tarapacá",
+      "communes": 7,
+      "no_internet_weighted": {
+        "n": 7,
+        "denominator": 121211,
+        "value": 4.617567712501341
+      },
+      "no_internet_commune_mean": 15.990128571428569,
+      "rural_household_share": {
+        "n": 7,
+        "denominator": 123483,
+        "value": 3.794044524347481
+      },
+      "regions": 1
+    },
+    {
+      "region": "2",
+      "name": "Antofagasta",
+      "communes": 9,
+      "no_internet_weighted": {
+        "n": 9,
+        "denominator": 212761,
+        "value": 3.450820404115416
+      },
+      "no_internet_commune_mean": 6.721977777777777,
+      "rural_household_share": {
+        "n": 9,
+        "denominator": 215435,
+        "value": 2.4531761320119756
+      },
+      "regions": 1
+    },
+    {
+      "region": "3",
+      "name": "Atacama",
+      "communes": 9,
+      "no_internet_weighted": {
+        "n": 9,
+        "denominator": 102655,
+        "value": 6.649456918805709
+      },
+      "no_internet_commune_mean": 9.91508888888889,
+      "rural_household_share": {
+        "n": 9,
+        "denominator": 103739,
+        "value": 11.58677064556242
+      },
+      "regions": 1
+    },
+    {
+      "region": "4",
+      "name": "Coquimbo",
+      "communes": 15,
+      "no_internet_weighted": {
+        "n": 15,
+        "denominator": 291883,
+        "value": 7.911731755532182
+      },
+      "no_internet_commune_mean": 13.525893333333332,
+      "rural_household_share": {
+        "n": 15,
+        "denominator": 293653,
+        "value": 20.513326953921805
+      },
+      "regions": 1
+    },
+    {
+      "region": "5",
+      "name": "Valparaíso",
+      "communes": 38,
+      "no_internet_weighted": {
+        "n": 38,
+        "denominator": 698809,
+        "value": 5.998777920719395
+      },
+      "no_internet_commune_mean": 7.306452631578948,
+      "rural_household_share": {
+        "n": 38,
+        "denominator": 704138,
+        "value": 10.075581775163391
+      },
+      "regions": 1
+    },
+    {
+      "region": "6",
+      "name": "Libertador General Bernardo O'Higgins",
+      "communes": 33,
+      "no_internet_weighted": {
+        "n": 33,
+        "denominator": 349747,
+        "value": 8.812656005626925
+      },
+      "no_internet_commune_mean": 11.528115151515152,
+      "rural_household_share": {
+        "n": 33,
+        "denominator": 351381,
+        "value": 26.68954781277303
+      },
+      "regions": 1
+    },
+    {
+      "region": "7",
+      "name": "Maule",
+      "communes": 30,
+      "no_internet_weighted": {
+        "n": 30,
+        "denominator": 405910,
+        "value": 10.578699711758764
+      },
+      "no_internet_commune_mean": 13.927446666666667,
+      "rural_household_share": {
+        "n": 30,
+        "denominator": 408095,
+        "value": 28.645045883924087
+      },
+      "regions": 1
+    },
+    {
+      "region": "8",
+      "name": "Biobío",
+      "communes": 33,
+      "no_internet_weighted": {
+        "n": 33,
+        "denominator": 578419,
+        "value": 8.045205983897485
+      },
+      "no_internet_commune_mean": 12.947275757575753,
+      "rural_household_share": {
+        "n": 33,
+        "denominator": 580660,
+        "value": 13.519098956360004
+      },
+      "regions": 1
+    },
+    {
+      "region": "9",
+      "name": "La Araucanía",
+      "communes": 32,
+      "no_internet_weighted": {
+        "n": 32,
+        "denominator": 372359,
+        "value": 12.681578798954773
+      },
+      "no_internet_commune_mean": 17.777624999999997,
+      "rural_household_share": {
+        "n": 32,
+        "denominator": 373947,
+        "value": 32.40860335822991
+      },
+      "regions": 1
+    },
+    {
+      "region": "10",
+      "name": "Los Lagos",
+      "communes": 30,
+      "no_internet_weighted": {
+        "n": 30,
+        "denominator": 331368,
+        "value": 9.17077086502016
+      },
+      "no_internet_commune_mean": 13.961870000000001,
+      "rural_household_share": {
+        "n": 30,
+        "denominator": 333344,
+        "value": 29.77764711529231
+      },
+      "regions": 1
+    },
+    {
+      "region": "11",
+      "name": "Aysén del General Carlos Ibáñez del Campo",
+      "communes": 10,
+      "no_internet_weighted": {
+        "n": 10,
+        "denominator": 39845,
+        "value": 8.871878529301041
+      },
+      "no_internet_commune_mean": 11.31284,
+      "rural_household_share": {
+        "n": 10,
+        "denominator": 40185,
+        "value": 25.18850317282568
+      },
+      "regions": 1
+    },
+    {
+      "region": "12",
+      "name": "Magallanes y de la Antártica Chilena",
+      "communes": 11,
+      "no_internet_weighted": {
+        "n": 10,
+        "denominator": 62828,
+        "value": 4.650792640224104
+      },
+      "no_internet_commune_mean": 8.09015,
+      "rural_household_share": {
+        "n": 11,
+        "denominator": 63344,
+        "value": 7.332975498863349
+      },
+      "regions": 1
+    },
+    {
+      "region": "13",
+      "name": "Metropolitana de Santiago",
+      "communes": 52,
+      "no_internet_weighted": {
+        "n": 52,
+        "denominator": 2591517,
+        "value": 4.362657084634212
+      },
+      "no_internet_commune_mean": 5.384544230769231,
+      "rural_household_share": {
+        "n": 52,
+        "denominator": 2609441,
+        "value": 3.4324209667894388
+      },
+      "regions": 1
+    },
+    {
+      "region": "14",
+      "name": "Los Ríos",
+      "communes": 12,
+      "no_internet_weighted": {
+        "n": 12,
+        "denominator": 148272,
+        "value": 10.070680910758606
+      },
+      "no_internet_commune_mean": 13.186366666666666,
+      "rural_household_share": {
+        "n": 12,
+        "denominator": 149025,
+        "value": 32.77034054688811
+      },
+      "regions": 1
+    },
+    {
+      "region": "15",
+      "name": "Arica y Parinacota",
+      "communes": 4,
+      "no_internet_weighted": {
+        "n": 4,
+        "denominator": 80461,
+        "value": 5.5915288152023965
+      },
+      "no_internet_commune_mean": 26.07865,
+      "rural_household_share": {
+        "n": 4,
+        "denominator": 81943,
+        "value": 8.739001501043408
+      },
+      "regions": 1
+    },
+    {
+      "region": "16",
+      "name": "Ñuble",
+      "communes": 21,
+      "no_internet_weighted": {
+        "n": 21,
+        "denominator": 190174,
+        "value": 12.729395185461735
+      },
+      "no_internet_commune_mean": 17.290814285714287,
+      "rural_household_share": {
+        "n": 21,
+        "denominator": 190784,
+        "value": 34.33621268030862
+      },
+      "regions": 1
+    }
+  ],
+  "limitations": [
+    "Arithmetic agreement does not independently establish semantic provenance or reuse permission.",
+    "Sample test thresholds refer only to observed Q3 mobile tests, not eight-variable complete cases.",
+    "Households and tests are distinct universes; no causal or representative sampling inference."
+  ]
+}
