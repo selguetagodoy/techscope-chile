@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=88216",
+    "title": "Reino Unido no puede legislar para eliminar riesgos de la IA",
+    "url": "https://veredictum.cl/reino-unido-no-puede-legislar-para-eliminar-riesgos-de-la-ia/",
+    "content_hash": "e9742822a0ff477e84996d1cbf3b8bcb6dd0306f6ad59a6910e0986c4307fccc",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279590",
+    "title": "Intel lanza la Arc Pro B65 Super, una GPU de 32 GB para estaciones de trabajo",
+    "url": "https://pisapapeles.net/intel-arc-pro-b65-super-gpu-32-gb-estaciones-de-trabajo/",
+    "content_hash": "bd630c3547d74ac82db75a7de99b9ede03408f48276c160f4757aa0f288c4173",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=329781",
     "title": "Black Friday 2026: Mercado Libre y Falabella encabezan reclamos en el SERNAC",
     "url": "https://chocale.cl/2026/12/black-friday-2026-mercado-libre-y-falabella-encabezan-reclamos-en-el-sernac/",
@@ -626,7 +640,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "c3f9ae4afd4a92c4623f30ba3bd04d7adee433d23e2d5f661087833931b95448",
+    "content_hash": "09719a7afbc640e8c7320cf36c4da5113ccc02fe89fcbda46bdc1a9d5e7b17d2",
     "reason": "editorial_review_required"
   },
   {
@@ -3153,7 +3167,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "df2cb0f29a0fb6037da57610c55a35ec4597959120bc8c5f70491f96c80dc555",
+    "content_hash": "056ec5f6bcd689881c7af90972b3353a9651c8c91fe1d5ed107f3c6177a4ab30",
     "reason": "editorial_review_required"
   },
   {
