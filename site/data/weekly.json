@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-06T01:09:51Z",
-  "period_start": "2026-11-29T01:09:51Z",
-  "period_end": "2026-12-06T01:09:51Z",
+  "generated_at": "2026-12-06T02:21:06Z",
+  "period_start": "2026-11-29T02:21:06Z",
+  "period_end": "2026-12-06T02:21:06Z",
   "coverage": "parcial",
-  "item_count": 64,
+  "item_count": 66,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=87882",
+      "title": "Ley de Protección de Datos: se aplaza, exigencias siguen",
+      "summary": "La protección de datos personales en Chile deberá esperar un poco más. La entrada en vigencia de la La entrada Ley de Protección de Datos: se aplaza, exigencias siguen se publicó primero en Veredictum .",
+      "url": "https://veredictum.cl/ley-de-proteccion-de-datos-se-aplaza-exigencias-siguen/",
+      "organization": "Veredictum",
+      "published_at": "2026-12-06T00:06:11Z",
+      "last_change_at": "2026-12-06T02:18:39Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
     {
       "id": "anci-news:curated:cics-mfa-20261204",
       "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
@@ -87,18 +99,6 @@
       "published_at": "2026-12-01T21:30:25Z",
       "last_change_at": "2026-12-01T23:50:33Z",
       "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
-      "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
-      "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
-      "url": "http://www.df.cl/df-sud/millicom-da-su-primer-paso-al-mando-de-entel-peru-y-designa-a-nuevo-ceo",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-04T12:41:00Z",
-      "last_change_at": "2026-12-04T13:02:26Z",
-      "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
     }

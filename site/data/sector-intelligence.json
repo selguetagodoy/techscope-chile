@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-04T23:07:58-03:00",
+    "captured_at": "2026-12-05T23:18:39-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1185,6 +1185,14 @@
       "url": "https://www.df.cl/empresas/industria/nuevo-proyecto-para-levantar-un-data-center-ahora-en-la-zona-de-puchuncavi",
       "published_at": "2026-11-27T22:15:36Z",
       "organization": "Diario Financiero",
+      "record_type": "noticia",
+      "editorial_status": "attributed_media"
+    },
+    {
+      "title": "Cable Humboldt: la cuenta regresiva para instalar la conexión submarina que busca convertir a Chile en un hub digital (y la preocupación de Google)",
+      "url": "http://www.df.cl/df-mas/por-dentro/cable-humboldt-la-cuenta-regresiva-para-instalar-la-conexion-submarina-que",
+      "published_at": "2026-12-05T14:52:32Z",
+      "organization": "Diario Financiero Online",
       "record_type": "noticia",
       "editorial_status": "attributed_media"
     },
@@ -7504,14 +7512,14 @@
       },
       {
         "period": "2026-12",
-        "value": 1
+        "value": 2
       }
     ]
   },
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-04T23:07:58-03:00",
+    "captured_at": "2026-12-05T23:18:39-03:00",
     "observations": [
       {
         "period": "2026-08",
