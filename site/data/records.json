@@ -31174,6 +31174,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "f73bcc29db5f8063af4f5907ec1dd29b55c60f3f1ba07d9399cac661f28f6a14",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-firma-acuerdo-con-incibe/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/5c1a9704d15aa17999af3905/"
   },
@@ -31207,6 +31213,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "bb5285fdcf5cf10c12b618a584695d39f792e9c5fe9243a020eed14602da157f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-presenta-la-experiencia-de-chile-en-ciberseguridad-en-evento-internacional/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/205b95fe7a847f0593f50a2d/"
   },
@@ -31230,6 +31242,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "d1fd79534be8fdfad29a7e0ea537e0dad109a6ca005361789340c9d98e26bb9d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96563.html"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/dd33b55a625f9299510e231d/"
   },
@@ -31257,6 +31275,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "79fbb327f09162f25fa6e3034245cf7c39b5fe094bd8f7ded082db9662581a16",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-96458.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/c2c29f8271940c6dbcfb77bb/"
   },
@@ -31290,6 +31314,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "24169f59ddd0db0c8a676f3f91c3363e2155a246aaa73b79bc98fe18589957fe",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/concurso-adp-divisi%C3%B3n-de-vinculacion-con-el-medio/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e570d30baa045356bd029a85/"
   },
@@ -31323,6 +31353,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "5cb708c20b273af4e2c4fe90d6f715523f1918d6a580b2a4de62e5ab6f10b635",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/convocatoria-adp-para-jefea-division-administracion-y-finanzas/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e00506b3ca55b050238651bb/"
   },
@@ -31357,6 +31393,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "56393eab51b9c27e746e482a8e17a088cf9afa9517aa7f5e0d58e4773c0f5b72",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=27346&tipodoc=info"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/841f2a8383251bf4ff14af5e/"
   },
@@ -31385,6 +31427,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "81c7f1d5712fc3fa92caa4a9247d4926e4a2ee5b3cb75e7468010015b5204c16",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/camara-de-diputados-idea/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/cf1c1d35f7c3205ebabc7f0f/"
   },
@@ -31418,6 +31466,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "4beaafd16393e8b38b0ffba307203b266482ce83f292ee0cf68cbb64819d8ff0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/chillan-hacksecure-2025/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/ed35cfdbd2196707a10673cb/"
   },
@@ -31451,6 +31505,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "e6ad69769e026e48ab2092dc60ef1d60c0a12e8fcc7bf8d92e32f4c22b83ff1f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-acuerdo-alianza-chilena-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/a051aab044c816060ca3d2e1/"
   },
@@ -31482,6 +31542,11 @@
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
     "content_hash": "4c615cb4e118ab547c7d6cb51146adecd36ca105e7828c1c6154d04dbeb144d9",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-article-86271.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x7fcd5dd7fef0>, 'C"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/9fa3e253c6625837ef279592/"
   },
@@ -31515,6 +31580,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d1695d0380592902a6c97250bed27c539d605a74a9a68cdd9b8e8d170497ecf7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/legal-500-2025/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/1f45a65c5e3fd3f8331a7784/"
   },
@@ -31550,6 +31621,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "0c097e2f3d1c092bf8aebc6e40df465d4dbc0bb0c815f28598755c89dd2c9b71",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-realiza-primera-charla-de-ciclo-de-capacitaci%C3%B3n-en-ciberseguridad-presentado-por-la-contralor%C3%ADa/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/4fd7f69b1cac825e903273fe/"
   },
@@ -31573,6 +31650,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "cc8582655ed36ee09c9099a676d6eced8f7df36205e5df6cd1297388dd00f2e6",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-95680.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fae23c34dcc9df91afff2556/"
   },
@@ -31606,6 +31689,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8d8ff2f5159f4b808e0fe61da03a5bc3e958cd954775f36d7693b35ab2b81eec",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-nacional-anci-lideres-digitales-de-penalolen/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/22070e551d77529e4d60dafb/"
   },
@@ -31639,6 +31728,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1d2c9fef673f246c567bb261e58d0bcd44cfe9be11d792a01928af56b2daedeb",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/concurso-adp-busca-jefea-de-la-division-juridica-de-la-anci/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c28c9aa81e346e28b2b69599/"
   },
@@ -31672,6 +31767,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "b67fadbaa6c3f5920e9018dad42eb032ec977a2cb31720a7b014085849ff09a2",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/quinta-edicion-88-gobierno/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/e20fe086c3e47b941227de33/"
   },
@@ -31705,6 +31806,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "48bbfe2c7b7238b151d51093881dd8ea72bdd70bc5822d4992eba6bf97af1e98",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/88-gobierno-2025/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/a8b24ec2344d29eab0e4c178/"
   },
@@ -31738,6 +31845,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "419da07c29a45c8e750035e930e3c0200c289aff4447766e213f33d00193abee",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/concurso-adp-busca-subdirector-a-nacional-para-la-anci/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/b82855277bfde50a0e81ca5c/"
   },
@@ -31771,6 +31884,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "03028a32bdf084fd600eff07ef749f9b41e348cd7c1640b527b16a264574af14",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-es-parte-de-nueva-comisi%C3%B3n-asesora-ministerial-de-segpres-datos/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/89dfae8725392d0985a9ae50/"
   },
@@ -31807,6 +31926,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "6adec6abc999f8329f1c647ec279809cdbb64ca36ed8bd9d237ceb41a3a57b32",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-anci-ips/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b8df3b29473c7a2e5cb58cbb/"
   },
@@ -31835,6 +31960,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a037ded262ed19f7c016f493c426ca36cf03b20a796cf553bf91245638c5cca2",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/cuanto-tiempo-tenemos-para-cambiar-claves/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/0c4e163cd9493f78a7f5dcad/"
   },
@@ -31868,6 +31999,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "f2ab7276f52d4e4202559a48879fb3a06aac460dc396ba23e0f2db8b9736b45b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/inscripcion-obligatoria-de-prestadores-de-servicios-esenciales-en-portal-anci/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/37ec856b7e55593751de7acf/"
   },
@@ -31898,6 +32035,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "5f6ffef7e82db5a61e95aa910c62d401dcdbde148315224e6c243864f346439e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/06/04/44165/01/2653447.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/8d20aa8489514cdc15cb4acc/"
   },
@@ -31932,6 +32075,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "ebe78f296d82ff8fc6c02536e0fc399de3416962a1f08a29704e16068c93aeae",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-lanza-en-la-patagonia-chilena-proyecto-de-fortalecimiento-de-la-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/6873edd664c18f21f01ae136/"
   },
@@ -31960,6 +32109,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "dbdea1553d122882df2770e68b98bf4c5e31d7875998e4a5e17bbe920508648a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/en/news/anci-launches-first-cybersecurity-strengthening/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/fde8d17a2fdcf4887a75ceb3/"
   },
@@ -31994,6 +32149,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "96a60d17f39ed5535154ac4e70a5bef054da6609905cfbe2f81c0b7f82719596",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/puerto-varas-es-sede-del-primer-evento-nacional-anci/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/8cf9119b8c9da29a53b0dcc6/"
   },
@@ -32026,6 +32187,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "6266e8d07743eac6dd0700cb77623891bfcbf65e15b4a9446d4456514725037e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/se-abre-concurso-para-jefe-del-csirt-nacional/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/303ff89ff32026496393755a/"
   },
@@ -32060,6 +32227,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "7cdf14217ca5adfcb5876cdc36b3505099f7fcef5811a907f0b801ff718bd105",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=27260&tipodoc=info"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/82e9c698a34d4a775837a971/"
   },
@@ -32093,6 +32266,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "c432711a3792dfd7777b7cbbde84bd34a6bfc5038dc30447fdedee27da24fdb1",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/cyberuk-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/14f9fe59e252a8b7eef2c7ef/"
   },
@@ -32126,6 +32305,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "0e02620bbdc926c19104d7bf548edb8f447b6613bb48115544d8e4244ebd4381",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-anci-expone-claves-de-la-ley-marco-de-ciberseguridad-a-miembros-de-la-ccs/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/6316c296222a5bd17b7a3cd7/"
   },
@@ -32160,6 +32345,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "e06dddb413e5b1f39572da89013b0e0b494d783ce24849fd164f405f850262f9",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-super-salud-2025/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/47ecb5c677461f997766eafc/"
   },
@@ -32201,6 +32392,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "40f446d50ff4e35828d33cdd8c9f2365205019f2b8c70db606a277eba9ad3534",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/fraude-infostealers/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/6c1a228f6c837a9fec777e97/"
   },
@@ -32242,6 +32439,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "43e93fd2b7a6b7baa94187d29d61e4211570c615a071ca864004f516d615f014",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/agenda-patagonia-ciber-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/63e384d46db2d64ee3c149e0/"
   },
@@ -32275,6 +32478,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "022cd6ed3640b7821aa6d618a3bc3be476cd66de998a84c86d152d0e3348c623",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-participa-en-jornada-de-la-anepe/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/dda51e2fdc6d9d6896710486/"
   },
@@ -32316,6 +32525,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "4b8a33360773c2f9a9fad29bfdae7b2240bc4291bbd5c0e4a1d597cdd6cc76e8",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/patagonia-ciber-2025-un-evento-imperdible/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/1e9fd8e010c3ff5a6108efc9/"
   },
@@ -32350,6 +32565,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "19dd0562ed0016f4a6c6edd115a073ecddc5202175a702f9e87a1afa5f576e67",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/deber-de-reportar-taxonomia/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e2361f827ed4c20fe2f8535b/"
   },
@@ -32373,6 +32594,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "89ff2fe51cfedd1f181839d8bc11b85ec18c8def2232e4002bbfadb564329824",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-94016.html"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/6b05d9665ce7f71307dec5cc/"
   },
@@ -32405,6 +32632,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "3a9fe340b296f0d227db29609444b9630db8b2b4f7ac1fb1b97a6ef078bb6271",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/profesionales-anci-destacadas/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/82d5f8ff382161f7310f371c/"
   },
@@ -32438,6 +32671,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "6cc6c68b887bab38a0805f2192f20b350784e25509927f3a27be310ad1c6965b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/la-importancia-de-reportar/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/33acd6e7ca31d26cef0bb260/"
   },
@@ -32476,6 +32715,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "4359e7865390c88fec4842474d587625f8f0de73bd053eb8c398fe3f7b619a44",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/analisis-anci-ransomware-vanhelsing/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/b8159456145fd74e0f1bbb0f/"
   },
@@ -32509,6 +32754,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "04d29ffa03455deb6b8bb4435deb771254e6658aa71258177e8a1c1639036f1a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/inicia-iv-foro-nacional-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/9e58c6f818080d6de597b442/"
   },
@@ -32532,6 +32783,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "90cde3467b3ca288639e4080a05f01f80964a0b53dd4cf07adc8a9b8eb7268e0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-93382.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/86a99c3c698bc3275622485e/"
   },
@@ -32568,6 +32825,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2004aa9920e2381d449010aa77e5ac88f5a56733bac6482b05235d952f65ea3d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/diario-oficial-reglamento-rcse/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/2e6c7b895a1a2f783c710862/"
   },
@@ -32597,6 +32860,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "4e17975a3250d4db3c060e01b3236a77e3c2dceb15e1bc6842c046f81495e745",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/04/11/44123/01/2631206.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/d9b05b5140b04597cc6660cb/"
   },
@@ -32631,6 +32900,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d475b179c6c4a27e683b2f291397fa76c0d2eee07031c3a5104574d3c68b1e06",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-en-charla-biblioteca-del-congreso-nacional/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/aff83bb28db00445444d6248/"
   },
@@ -32665,6 +32940,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a9b9007a46610cf064b3ee447e5f9384f9002c740f7b3972d34edaef6de639ca",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-y-superintendencia-del-medio-ambiente/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/3a16ddb769d8cbd9340fb080/"
   },
@@ -32700,6 +32981,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "0b167545a0b9d089668fe04948e777d279d3fb0456d967f506a19d0f49997154",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-y-suseso-ciberseguridad-en-el-sistema-de-seguridad-social/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/e23d967980495fb63caba8bb/"
   },
@@ -32728,6 +33015,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "0a152a5dd6380e7073a4492f52265a6d9ff55e9b075c121cf8b1d277b8940187",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/horario-de-invierno-prepara-tus-activos-digitales/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/6bf2337aff3976c16ad05ffb/"
   },
@@ -32762,6 +33055,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7060cf58fdcaf4f322e4edf12a71ccd5c234bbaef7c41527a3aaf87b8fb808d8",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-pdi-trabajo-conjunto-por-la-seguridad-digital/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/36c5c6fdd2b2a82f3b6f433d/"
   },
@@ -32795,6 +33094,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7f9aaa88ff0b88fc1cfff5cd364c27e40ef76fe5b5a04cf080c6e0bd4f5a970d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-banco-central-refuerzan-coordinacion/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/efcd61f9486f2b8147c0d0aa/"
   },
@@ -32827,6 +33132,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "86a72bf3f0ef80b5b77f84eef81d6cde941c6af576efaeb019d65fe5c2bf1a5a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/primer-comite-interministerial-ciberseguridad-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/55e533c8b2033c15bc85ff7b/"
   },
@@ -32862,6 +33173,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "9f178d6c89c93b111f6879dc62ac7ce9cc4b6313698d530cd8425bf7954f19c7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/video-dia-copia-de-seguridad/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e4ef9e364abd41fea43160c2/"
   },
@@ -32897,6 +33214,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2fb996a313e71abe8f2663fc76f55a426bcd38ffb68519e16db3da08eb78119b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-superir-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/bfca2cfb0feafb4cbe11fcbc/"
   },
@@ -32924,6 +33247,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "6ef6ba5425a9cff34ea3aef4b775331412fadae9f5ce159466d5736ffb6940b1",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-92449.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/160f6e3a223342ec68cf8983/"
   },
@@ -32957,6 +33286,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "3584fec4bc6e9a874c1c6518ff44d5fc1c1495a80e1e6d2b6cff96c23807dde6",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/profesionales-anci-nominadas-premiacion/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/eb7d0b0301e16e7bac0f14f7/"
   },
@@ -32992,6 +33327,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "ed1e3b0ee19463f48146abd95ac49d1041d81af1212ff0f6064d8df263b7c0df",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-en-global-digital-summit-banco-mundial/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/8348e1c75c3acde7e9abe65c/"
   },
@@ -33025,6 +33366,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7b17121609b88262fe40ec22165afaee1377b1f3dc789b71b7319c36bb286408",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/video-ley-marco-de-ciberseguridad-se-oiv/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b32de03ed7c9c79ef6b3b18a/"
   },
@@ -33060,6 +33407,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "3ffb23818997f9b2ebaa7e40b03071274bed27b8ab9db79d7407df07c3b84166",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/analisis-anci-ransomware-medusa/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/44fdfd00954f10c79196ea3a/"
   },
@@ -33094,6 +33447,12 @@
     "last_change_at": "2026-11-29T04:14:35Z",
     "last_seen_at": "2026-11-29T04:14:35Z",
     "content_hash": "3ddfd187492c5ae368f6ba85dcd26f8cc171173d2e80feecb009404cb50bb06b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1211764"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/26b90272987eba879689dae8/"
   },
@@ -33119,6 +33478,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "747ec5923c194b0cf8300c83b4fdef170e54e13eec6b688a97dd3d8c52da3f83",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/13/44098/01/2620188.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/d065bf87519f1b1f65cb5e23/"
   },
@@ -33147,6 +33512,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "20a4de78b8444d6097c6a95313a995720743b9316db856cfe9bbe06d43d5ffc7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/procedimiento-calificacion-operadores-de-importancia-vital/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c34a3d1b8783120ceae5a653/"
   },
@@ -33181,6 +33552,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "011f9670de8448258eca66c8576baab51ab0667c7190d58e80094ec93119c957",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/charlas-anci-ciberseguridad-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/719ac2ebfef64845839e1caa/"
   },
@@ -33215,6 +33592,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8812e3dc19f2ab7f4cbc317a111264b561580a11c19e161acf00521af95af124",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-carabineros-refuerzan-colaboraci%C3%B3n/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/af492f4f85278a87a6b03a24/"
   },
@@ -33245,6 +33628,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "aef3b438242f436cbfa4693ee0816405df8378834f63ccad928997e1a5e5aee3",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/11/44096/01/2619332.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/3642f87943841cdd3ed4f257/"
   },
@@ -33278,6 +33667,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "898fd470355dac85f3599d4502311f0da6e0373b119d7204ea2262ef807c2874",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-de-la-anci-y-superintendente-de-la-siss-trabajan-para-fortalecer-la-seguridad-digital-en-el-sector/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fdfa0ed2ec70d85d8612ce69/"
   },
@@ -33312,6 +33707,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1acd3b226bd67a371a4466b5df7f0ee06b3ffcbe3be04d91723b25e85e8b915a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-y-sec-se-re%C3%BAnen-para-fortalecer-la-seguridad-digital-en-el-sector-energ%C3%A9tico/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/3661657ccecbb56af5222faf/"
   },
@@ -33346,6 +33747,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "10bf7bab91ffcca5b3598addd5daae43bb9311049233cc359d13173badf04a6f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=34552&tipodoc=ofic"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/727533b96839c489566e1f8d/"
   },
@@ -33380,6 +33787,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "3f1c833dd0ef4af421dbfd27a466fdfa281da6422fda04bf7b53f6ef92e4ff88",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/cmf-reunion-anci-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/9161fe9b86674ccc3e6298d1/"
   },
@@ -33418,6 +33831,12 @@
     "last_change_at": "2026-11-29T04:14:35Z",
     "last_seen_at": "2026-11-29T04:14:35Z",
     "content_hash": "c09dc73b0ba4348fb15ef4248319a3e9a37ac8ce931f51e7896931fb30b5cd0c",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1211466"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/018c57bac87cbcd8fa819273/"
   },
@@ -33448,6 +33867,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "cb6792d94157c2d7201078f4efbd694a8f7bf8c58608e825809f0fbba5e0bf16",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617388.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/8e602694c928a2b81b83a14a/"
   },
@@ -33477,6 +33902,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "40cf849f1ebe2c87d5b02a181c8e0a8af18cd505363d23668576abd987d43228",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/03/01/44088/01/2617387.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/6e6c016543d532c67b521763/"
   },
@@ -33511,6 +33942,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2672ca775d3fc66ac9dde95b640d05d89d9bf196a2fcd96548850986aecb2495",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/obligacion-de-reportar/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/1c6f74981eb01b7c1e73f56b/"
   },
@@ -33544,6 +33981,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "0c7cc1e25e5c478cab92e69a87e31e84ec4607402d5bf79e2f5524b3d99e2603",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-aborda-proceso-de-implementaci%C3%B3n-de-la-ley-marco-de-ciberseguridad-con-gremios-de-servicios-esenciales/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/408f60f8f8eb4bc56959404e/"
   },
@@ -33578,6 +34021,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "770f544dffb3477495a4aaf50e052c2b765790f2de65deeb63300c25cc77a28d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-y-contralor%C3%ADa-refuerzan-coordinaci%C3%B3n-en-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b021edb79233c6e4137e1a52/"
   },
@@ -33607,6 +34056,11 @@
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
     "content_hash": "3b900e4c4a4187624522d7cf69282f2f3a13264a4a1d82bc98cb77f624e0c1f7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-article-84209.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x7fcd5dc09c10>, 'C"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c0ecaac784d98f20eda47410/"
   },
@@ -33645,6 +34099,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2397303488a9f17bd1f7506aee3c3c19f390361db06ad7f27782a2dc37c4bba3",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/anci-y-subtel-se-re%C3%BAnen-para-fortalecer-la-coordinaci%C3%B3n-en-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/d16fab890cfce1dc3605b65e/"
   },
@@ -33678,6 +34138,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d7499e418b9ee7af71848493d0fd1ba884e19a2e8c5cdaba73053e1b39d444b9",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/aprobado-reglamento-estructura-anci/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/602ee784af279a2456a434ba/"
   },
@@ -33708,6 +34174,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "0f0aee9c0ce450353576ddfe888a4571028308dbbc942432fef2a2eb92d3b144",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/21/44081/01/2612475.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/9c6caa6a1f5146c2ee50cb64/"
   },
@@ -33742,6 +34214,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "732f12fd093b27c0a524ac0c416141b1b68bdf506abca100b316606aec80ba61",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-anci-se-reune-con-el-subsecretario-del-interior/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/672ccb7f357cd59874253b56/"
   },
@@ -33775,6 +34253,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "abbcc9c91d877a5d230400e386d433d95098737d0d45f4f51dbe22807f8ad0c3",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/notas-de-prensa/primera-reunion-anci-minrel/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/3ae6e5c574ca85cd85c628d8/"
   },
@@ -33810,6 +34294,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "fede0e1fbe12d1c1cdec559046f726eac29517613341439b190f606569b15eb8",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/reglamentos-comite-interministerial-y-consejo-multisectorial/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/5fe1819f25bc401de8551fc0/"
   },
@@ -33839,6 +34329,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "009e724cbc73195e820ea23208eb0ddf2ef3eedeb198f600bd3b335c2d8cbf6c",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608697.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/35a6225622cfdb67b21fb935/"
   },
@@ -33868,6 +34364,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "6827e4ae81642fb6ab42d2874166139c7faee0760699b34c58ae5f945fdb89ca",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608696.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/02051e1970ed10f54f74daf3/"
   },
@@ -33898,6 +34400,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "639cfc6201c87294c6cffa62126dced615a89e40bc4d4b3217244f52a676c6be",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2025/02/12/44073/01/2608380.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f3b47311660a0322d71ff510/"
   },
@@ -33931,6 +34439,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "4f3a6b34182e0df31b88cb891f19dfff6132c9f2ec23ac298d53c324e47b231c",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/notas-de-prensa/medio-iberoamericano-destaca-avances-de-chile/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/f9509ea614e1b1a75940036c/"
   },
@@ -33964,6 +34478,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "6b8494e5a868751b069b959fd17788f6858b1c26418a7708bbd46e8c5db2ce96",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/charla-ley-marco-funcionarios-publicos-2025/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/95785505abf1df43afb4cf28/"
   },
@@ -33986,6 +34506,12 @@
     "updated_at": "2026-11-30T02:22:08Z",
     "last_change_at": "2026-11-30T02:22:08Z",
     "content_hash": "bfaf597352e21c879ba7a8b0f41736917d629e3b26985948c4735638aa958036",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://chiletelcos.cl/nuevos-contratos-de-planes-de-telefonia-movil-exigen-verificacion-de-identidad-entrevista-alfie-ulloa-en-las-ultimas-noticias/"
+    },
     "editorial_status": "attributed_media",
     "detail_url": "registro/5154cbabaab6a4d8c2ae8bc1/"
   },
@@ -34009,6 +34535,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "4202f02e451e5acdfd9ad4a2fe08e01f3d31af50db5f90d6b96cfcc108c1d354",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-90522.html"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/ca89f2107b3d6191d40313d1/"
   },
@@ -34042,6 +34574,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "db62c0dcf0129daff9d0dbf19b5e21243ed99af8ca55e9308992653acc70b4c7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/video-director-nacional-88-replica/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e9db92f045f290174ed7e0d6/"
   },
@@ -34077,6 +34615,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8d8ce25b3a8e3100d201857c654cf5e10d9f7ad7b99dbc8d17c93fe8d53c2e00",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-nacional-amdd/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/1d92758a42c6b27f130e7457/"
   },
@@ -34111,6 +34655,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "6ddd584b7f055f84d5ae5f62e940d11d698a357c0f83c016510f4940192802db",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/notas-de-prensa/director-anci-emoltv/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/a3577c1744942567fce9c89e/"
   },
@@ -34144,6 +34694,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "75b72e1e80744bebc67482b9e1f5e8adfcd5d8b666a770bee68bec08d21fef33",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/notas-de-prensa/director-nacional-diario-concepcion-2025/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c3cdfe8ff23ded97662d7fe8/"
   },
@@ -34177,6 +34733,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a6117ed0a76203515dae147183c43829ce10e15c1543b82f285659f2af78ca32",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-anci-primer-podcast/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/99f67d60f72b6a4d3d48ba97/"
   },
@@ -34200,6 +34762,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "dcf5698a7b235690235491ce2df836367c2d90e2eb4ed6695d18af47fc0ec626",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89761.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/ad3f338126a2077bec9c9030/"
   },
@@ -34229,6 +34797,11 @@
     "updated_at": "2026-11-29T19:45:22Z",
     "last_change_at": "2026-11-29T19:45:22Z",
     "content_hash": "0a1bafad33a7f36c80517e8c3a6b72cdcae173cfdb6b6c00c92af155f2fa5778",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='www.sernac.cl', port=443): Max retries exceeded with url: /portal/604/w3-article-83893.html (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.sernac.cl', port=443) at 0x7fcd5dc09970>, 'C"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c0f304ce9df34c743a6fd46b/"
   },
@@ -34252,6 +34825,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "a92b8061d51dcb1f974984f9754217339db0eb14fa0a66d69d01a4f0e456a851",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89516.html"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/82d048d424b9534a7bacb946/"
   },
@@ -34284,6 +34863,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "5feb7449b7e0901468e9e7c0acc663a778165101c6b84eaaaf1ba8de6312b58e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/senador-pugh-destaca-nombramiento-del-director-de-la-anci-en-visita-a-sus-instalaciones/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/7146af5395c1dfa54cbd452b/"
   },
@@ -34307,6 +34892,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "62009483d2d10365ccd1798f225a36f215674a0350e5d594c5dbe718a1ae5f8a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89379.html"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/a87e1203d090e36169fa406e/"
   },
@@ -34340,6 +34931,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "167daf26de34203f9bb91879aa62fab175e389c32e43467245b6fa3e015a3045",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/notas-de-prensa/director-%C3%A1lvarez-explica-datos-clave-de-la-anci-a-agenda-econ%C3%B3mica-de-cnn-chile/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/80c45898429853596e4a50ee/"
   },
@@ -34373,6 +34970,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "ae89c24fabea100a98726303577cb93003f94e6adc57cc04b8cbdabc03939637",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/comienza-sus-funciones-la-agencia-nacional-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/afeb8db03d75c0130bf10fa5/"
   },
@@ -34406,6 +35009,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d83541facd3b4ab72f0c7d52eafd9cae9b2c982d7b78cdb13c2c8b59ea66eab0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/daniel-alvarez-nuevo-director-anci/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/c27629216b1e1986bcf9edba/"
   },
@@ -34429,6 +35038,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "b5068dded1685208cf7266add5a185b33aa690ce03f822a7551b587c5e954c20",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.cmfchile.cl/portal/prensa/625/w4-article-89148.html"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f87e6fd4dc34bfa25f918e70/"
   },
@@ -34459,6 +35074,12 @@
     "last_change_at": "2026-11-29T01:29:44Z",
     "last_seen_at": "2026-11-29T01:29:44Z",
     "content_hash": "071ba946de59188463ae0181d981a295509855cc12e227f23e54797c952bb2c2",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.diariooficial.interior.gob.cl/publicaciones/2024/12/24/44032/01/2588834.pdf"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/9678c89afb212caeac950aca/"
   },
@@ -34492,6 +35113,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "df0d338cd06ee0301430967dbd3ac0093d6c6e48dea1a794844644b2c0279d55",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/dfl-de-la-ley-21663-fue-publicado-en-el-diario-oficial/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/fa6d20a4a431a81cd1d0c75a/"
   },
@@ -34524,6 +35151,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "26979eaca0b95beaa2538c30f72c97dfc4faa923af6b33652bcbe4958c16633d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/finaliz%C3%B3-segundo-diplomado-de-seguridad-digital-ciudadano/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b8fb160e122b0298bdc4c2a7/"
   },
@@ -34563,6 +35196,12 @@
     "updated_at": "2026-11-29T04:14:35Z",
     "last_change_at": "2026-11-29T04:14:35Z",
     "content_hash": "c913146371ee6c559576e333023fb4bada5e4c2322ceb8a2e3d3850e5a4438e4",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1209272"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/8a31055a2bde7e66fb23ca19/"
   },
@@ -34595,6 +35234,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "033e424a3caed3b5fa79018098a8a1d53c0a4a30c16b448d985e927a228ff8ae",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-realiza-charla-concientizaci%C3%B3n-instituto-aiep/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/350e7b6160397af2a400403b/"
   },
@@ -34627,6 +35272,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "72f0bb0174972fa14d5b313d10639c53c27fcdbc943ad446e7e08f65e4eabe3f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinaci%C3%B3n-recibe-delegaci%C3%B3n-empresarial-espa%C3%B1ola/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/28f98c066df0bf8247649d60/"
   },
@@ -34659,6 +35310,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a81809ab6abd6a2491c88f8f836a43f86a67722cd6f20fbcbc3b5b67cde56d4f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/desarrollo-talentos-prioridad-coordinacion/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/55c16d181e0aaed5a3128f30/"
   },
@@ -34693,6 +35350,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "f62cfc9d2fc096b50e743c5909b5493d9f25b3e260b34ec81b84d45e79a04d93",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-obtiene-3er-lugar-en-competencia-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/3bada04eb21e5c5edc951602/"
   },
@@ -34725,6 +35388,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "b9c7967ef924ef8c6cd766b51cf7b662ceb0d34c0425ee2cc92c381ca9cad7ae",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-de-gobierno-realiz%C3%B3-charla-para-preparar-a-los-servicios-p%C3%BAblicos-para-la-pronta-implementaci%C3%B3n-de-la-ley-21663/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/48a1df8f6bee0b5b57bad57e/"
   },
@@ -34757,6 +35426,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "78b7f728daf7c1b79fee214813df02c6d25db68885711c106b81893f988428b7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinaci%C3%B3n-nacional-de-ciberseguridad-particip%C3%B3-en-charla-en-el-d%C3%ADa-de-la-eliminaci%C3%B3n-de-la-violencia-contra-la-mujer/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/cfa3411e865393c3759525b9/"
   },
@@ -34785,6 +35460,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1f08e47d1ab3cd0b9899186872afc8f5d7dc99961fdd0e8915ff5082197d1ca9",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/reaparece-el-ransomware-meow/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/36c179add7433f8580c25a47/"
   },
@@ -34818,6 +35499,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "31011d255c7f4fdc96f1f37ff6645c27f72284d46761117ed71d3f083e4d76d5",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-anepe/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/90830acc620f4374f2ad1258/"
   },
@@ -34850,6 +35537,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "690507aecfc04597d6ff146ddcd52a10b7cf297d6067c190a85b1a2aee2e1669",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/repositorios-git-para-proyectos-misp/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/4fbce1b716f8f2ee400c9f7a/"
   },
@@ -34884,6 +35577,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2ea54295fc1bc07be247970e2fa75cc4230a43a1009ffc8e73159564aa236922",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/cwe-en-el-mapeo-de-debilidades/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/20b161a7ffd8700504b07efb/"
   },
@@ -34916,6 +35615,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "179a97b18cb6526c6b62590a11cf76a1dbac68580f02251537c248f705190c70",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/con-%C3%A9xito-finaliz%C3%B3-taller-she-hacks-impulsado-por-la-coordinaci%C3%B3n-nacional-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/3d55c4a96116db9b17a0c11a/"
   },
@@ -34948,6 +35653,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "50da3a43e2f0d6159bfa6e5d710435835746e1eb0af93365646123a0f174f7ca",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/pa%C3%ADses-de-latinoam%C3%A9rica-fortalecer%C3%A1n-capacidades-en-ciberseguridad-con-apoyo-de-chile-y-la-uni%C3%B3n-europea/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/a95fbd3d33e7d398079e428b/"
   },
@@ -34980,6 +35691,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "41b50e2dbc00424dca90bbfe49122c730459dc1f8c15d698a59a855f9bcaa451",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/feria-de-mentor%C3%ADas-en-ciberseguridad-girlsincyber-y-foro-mujeresciber-impulsa-la-inclusi%C3%B3n-femenina-en-el-sector/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/1403262cedafca4c77b89f46/"
   },
@@ -35013,6 +35730,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "9e1c286e1bded9b13752f665f27017458a660cc32576ca3b12ff1bc6265b4778",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/se-reinician-los-escaneos-masivos-de-vulnerabilidades-en-la-rce/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/26223f485e7676b928033ac9/"
   },
@@ -35045,6 +35768,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "011b5bc9d49e9c00689f69faed14d2b5514ca325550fc630a56fadd8bcd2245a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/cnc-particip%C3%B3-en-seminario-internacional-del-gobierno-de-brasil/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/102d26ed12f9ce2dee283efb/"
   },
@@ -35077,6 +35806,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "f9cbb46cacb3fbd28bd0b39c00efd13d6ece7c6cc8e23cac0d8a1ff74629e316",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/director-del-csirt-en-evento-de-concientizaci%C3%B3n/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/ea60daec384bb55e2adbad27/"
   },
@@ -35111,6 +35846,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "85bd45f5094ebdfecb31f88feea053f7568ea232b7222243e634ad727924aab3",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-alvarez-expone-sector-electrico/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/9eb64bbb143bb64ef701f40a/"
   },
@@ -35145,6 +35886,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "0f70c007605d863aacbff4c70a6228c12f322327906acd43faafb8e276b9b717",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=34127&tipodoc=ofic"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/0e57ad776307a2cf0645f791/"
   },
@@ -35179,6 +35926,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "65981888d0e2936da5c38e8c5a5f8aadc8c3b95f37ba809b1bb6bfc915f5becd",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=34125&tipodoc=ofic"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/bad4af7c1cf5f74ce9361006/"
   },
@@ -35211,6 +35964,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7c00992263b82a7e5319f8f8c5fbab53c32c152e9762f3a90ed615bc4f129d16",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/mes-de-la-ciberseguridad-avanza-con-charlas-ante-la-tgr-chilecompra-y-amcham/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/7653cab83599ce2f8f42d80e/"
   },
@@ -35243,6 +36002,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "442bd9a8ec2704c0d83102c373c7c0769120180beb8e365573d2bcac33dc6cf8",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/los-desaf%C3%ADos-para-la-ciberseguridad-en-chile-se-abordaron-en-conversatorio-con-la-amcham/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/eb893bd852cc66fd127fe049/"
   },
@@ -35271,6 +36036,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "bab45c5f8e90e4c5aee3b93f8219b0f70997009cec20c900f9d0f95be927c46a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/chilecompra-expone-sus-lecciones-aprendidas-tras-el-ciberataque-de-2023/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/b315727cbd960ad4659a160f/"
   },
@@ -35303,6 +36074,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8da9cccfbf1184789aca2a78ffe4f26256c1a54a531e5fa89444e172d642401f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/tgr-invita-al-coordinador-nacional-a-exponer-sobre-ley-marco/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/60c17e697e1e0490dd190ab3/"
   },
@@ -35337,6 +36114,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "df31c2db82fc71c9b096bdbcca1c2b3033d1e70e269b3c3d634686cf88287efd",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=34085&tipodoc=ofic"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/c275ecf9d2b3337f3b639884/"
   },
@@ -35369,6 +36152,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "c13d8a8c360243cfa5015574ccd9ce2114e785a60c75f67147f8068f12ba50d0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/inscr%C3%ADbete-feria-de-mentor%C3%ADas-en-ciberseguridad-girlsincyber-y-foro-mujeresciber/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/014dd4a9d96ae624610d0a98/"
   },
@@ -35401,6 +36190,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "218e90d345615711a177ebace29b18094f685a84de8cc9d6414d5657039c8bf0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/comienza-she-hacks-2024/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/5423d3f8f198f965c7be2e9d/"
   },
@@ -35433,6 +36228,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "9d56283a7ed7f00126a1c3eafad5cb16d391ea229903cc71ad116726332248d4",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/intensa-agenda-cnc-segunda-semana-octubre/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/61cb6f9755c70bb954ff62c0/"
   },
@@ -35467,6 +36268,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "31460cd3e77e5e80cd2c62661ae5655a6bc001fc5797ac7f44218862216809cb",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/cnc-en-el-s%C3%A9ptimo-seminario-pdi/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/634b0e772dbd4c2d5b17ba68/"
   },
@@ -35507,6 +36314,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "030fc198f41a328be9bc63e3b6f7af2a2d431d5952cdf156e228a67f6b5cf54c",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/tercer-foro-nacional-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/93d9160a4ab89aa9266bed2b/"
   },
@@ -35539,6 +36352,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "53461a0cc693e922f601197fa63b4c58d2990449be8bed925813a812d5d23729",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-particip%C3%B3-en-la-x-edici%C3%B3n-del-simposio-de-ciberseguridad-de-la-oea/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fc8cb9b778573bb5c1175854/"
   },
@@ -35572,6 +36391,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "e07e78ddbd14ce6b718b26aea91fbecad5794a34fa055e4d94076a943ae94607",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/mes-de-la-ciberseguridad-sentando-las-bases-de-la-nueva-institucionalidad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/298a6e8c6233ea45ea51e568/"
   },
@@ -35604,6 +36429,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "57e1e6bff87afb8bf113d6d5dad76295f85b9f96bee5aaea3a051abf89c17370",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/comisi%C3%B3n-experta-en-tecnolog%C3%ADas-cu%C3%A1nticas-entreg%C3%B3-informe-con-recomendaciones-para-fortalecer-el-ecosistema/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/3f947303dfe08a1d30cd13bc/"
   },
@@ -35632,6 +36463,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "71bd5b2981de588ccc96a0dbdc535ab49a6fd0ce9606da9ee5d29f96772f9973",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/mekotio-c%C3%B3mo-trabaja-el-troyano-bancario-m%C3%A1s-efectivo-de-latinoam%C3%A9rica/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/bc22fddb9cc1186fd388ce9e/"
   },
@@ -35664,6 +36501,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "054cc2b5ba20b1e6d7453348c6e0769c4d2ce89b06b72cef18e2f5c20da2fd80",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-los-pa%C3%ADses-que-han-avanzado-fuertemente-son-los-que-fortalecieron-su-institucionalidad/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/01009015775ff9f7e880f26a/"
   },
@@ -35698,6 +36541,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "4b88a69555c58712c07174fa7bc3a40635bd3f8c07cbed7b63e04067a8a59d07",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/tenemos-institucionalidad-que-nos-permite-responder-a-los-desaf%C3%ADos-tecnol%C3%B3gicos/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/5ae4c45d4f4b6759e4af34c7/"
   },
@@ -35726,6 +36575,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "907e317f5f0d5e7f70971ac3ba5336f6aa51513e7e14c5a2a6048c597eefef8e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/que-hacer-dominio-abusado/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/9e0ec939eb52e48e696c7a0a/"
   },
@@ -35758,6 +36613,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "ce2e2ee0799b807a3c8322cf21f5cc4fd3d967689141dc937fb9fb914ecd4ba0",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/c%C3%B3mo-garantizar-que-la-gente-se-equivoque-y-se-enoje-cuando-ingresa-su-pin/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/d6b459ad7d639df946769e1e/"
   },
@@ -35790,6 +36651,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1f701ff4a439c735e0c128e9983006e07b9e79966123098bde6224f6a1a89a56",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/latam-ciso-summit-2024-costa-rica-estrechando-v%C3%ADnculos-de-cooperaci%C3%B3n-y-colaboraci%C3%B3n-t%C3%A9cnica/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/a8b2718c657a172acedd2b0b/"
   },
@@ -35822,6 +36689,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7099c6705865b5a7a5c55fcc1916a2cb3156c8efe015c94eecab741e3829e154",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/como-priorizar-parches-de-vulnerabilidades/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/1bed82a0d57beeed5487acab/"
   },
@@ -35854,6 +36727,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d29ba85300b1d41f98bb905a151bdb923664865b91d37b543190153aea666019",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirtamericas-week-chile-potenciando-el-factor-humano-para-la-gesti%C3%B3n-de-respuesta-a-incidentes-en-el-estado/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/8c20b2bff9b3c381fac8adae/"
   },
@@ -35889,6 +36768,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "13a1f274896c0160b037cb0ee96232065e43be66c06d7bce8ba544a870d6f49d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-participa-en-seminario-hacia-la-criptograf%C3%ADa-postcu%C3%A1ntica-profundizando-en-los-desaf%C3%ADos-y-oportunidades-en-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b864c8af0b09a188caf676da/"
   },
@@ -35921,6 +36806,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a2fb0423638b935ed973910f2841e7174d4b4b808bb8cde19a27bf8da29b5515",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/capturar-la-bandera-c%C3%B3mo-descubrir-y-motivar-futuros-talentos-en-ciberseguridad/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f6c884f5392b36881d29ff51/"
   },
@@ -35953,6 +36844,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "edc70615406f87a7f2b203519974507dcb0c9a192ae6f1e66b1559a9d02ea1e1",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-csirtamericas-chile-2024/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/29c64d00357f2cf8b31d246d/"
   },
@@ -35985,6 +36882,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1ac6b25de88e75e3af9902d884f59ecb15600cd2d5558467f0ea73c8742f94ca",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-csirtamericas-oea-rep-dom/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/044553dee110c8fb43d4d8ea/"
   },
@@ -36020,6 +36923,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8be81013e1f4021fb6f7bc7825a3961f95b78134790b1a0c697c189a21b307d5",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/daniel-%C3%A1lvarez-abord%C3%B3-la-implementaci%C3%B3n-de-la-ley-marco-de-ciberseguridad-en-webinar-del-igf/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/68bf76245ebc0ebc2d98e736/"
   },
@@ -36052,6 +36961,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "344243f0e573a251dd45f943b4ed0dc923852e0bcb56327e934a1b0d198ab41e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-particip%C3%B3-en-conversatorio-y-en-la-presentaci%C3%B3n-del-noc-de-carabineros/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/c2b4528fbb4f95850778dc64/"
   },
@@ -36084,6 +36999,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "14bf853b128f04526ca7f57c66c3db01d2c322e72c345de5b200ce42aa65d937",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/ejercicio-escudo-cibern%C3%A9tico-entre-chile-y-brasil/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/000fd091bfa7b2115d37cd7b/"
   },
@@ -36116,6 +37037,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "e9609913bd26b2d1c551e980b01e90f75d6b2bbcc70c803bec8ac90b5c3323e9",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/workshop-mitre-chile-2024/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/1536cc32472c93d47161224c/"
   },
@@ -36158,6 +37085,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a2e0b9c02b58630573029e85ffc277f546012893ad00ee61196bd554ff2f4c4f",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/chile-y-brasil-acuerdo-2024/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/c876a13d0aea1314fa2ea461/"
   },
@@ -36200,6 +37133,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a853f10748ff7353c9e07a36b1b3b1dddc34f9b2ab5393b3d450eec9f1725086",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/especialista-csirt-incibe-2024/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/57d9220e3325f3b5def542cd/"
   },
@@ -36232,6 +37171,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "dd6b933d0c8ebeaa936dc2925e4623aa9ce9c6ecf19d7ae3289ba021910d4e0b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/chile-escala-30-puestos-en-ranking-mundial-de-ciberseguridad-y-queda-25-en-2024/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b205ab224be1077f7176e8b7/"
   },
@@ -36264,6 +37209,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a44bb017c53217e402d4023f53e8b2b11ef11961db618ad8bf8ce2c93db9d864",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/obligar-a-cambiar-claves-cada-90-dias-es-mala-idea/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f3ad70d30c9d3d40eb3dce24/"
   },
@@ -36296,6 +37247,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "58f4a84de5933db7c220e4cb18b6f53d25259329bda0ba6946cbd9fd2eee57f2",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-de-gobierno-realiza-plan-de-capacitaciones-para-reforzar-ciberseguridad-del-estado/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/795cce1e6e1b48fd076823a7/"
   },
@@ -36330,6 +37287,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "cfe32cdda3026617d26f817ee8518fe24fe90625a3cf3c089584e50d049c995d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/infostealer-un-esp%C3%ADa-en-tus-dispositivos/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f8c7ee7368ccf5f72423599f/"
   },
@@ -36362,6 +37325,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "f94db9d288cd48554c1383112bc1f8e2c6572d8a95c40cb9a176bf4d745a49d8",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/video-exitoso-primer-episodio-de-csirt-podcast/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/d4a3e7b38f84e0cc6fef9c8a/"
   },
@@ -36394,6 +37363,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "931e27886806531f10ceb977a221927526b931438e3b20d04e3157420c1a9df2",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/opini%C3%B3n-lo-p%C3%BAblico-y-privado/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/3e002899b6fe318703257c5b/"
   },
@@ -36432,6 +37407,12 @@
     "updated_at": "2026-11-30T02:25:51Z",
     "last_change_at": "2026-11-30T02:25:51Z",
     "content_hash": "79606bd20fe555d899180f9c990f2c8c08b43269da886524dd1d29262c3037d5",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://opendata.camara.cl/mantencion.html?aspxerrorpath=/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionDetalle"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fd5e716f65417029a9fa2a49/"
   },
@@ -36470,6 +37451,12 @@
     "updated_at": "2026-11-30T02:25:51Z",
     "last_change_at": "2026-11-30T02:25:51Z",
     "content_hash": "6d63139eea0e4159e074e3caac39e4a8b141ae7945b916d2f443940adb3f8f29",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://opendata.camara.cl/mantencion.html?aspxerrorpath=/camaradiputados/WServices/WSLegislativo.asmx/retornarVotacionDetalle"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/09a9f39e3740b587dc94362d/"
   },
@@ -36500,6 +37487,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "deabbbc846cef76da928769621a26708695dae239c6542541e5c858534c36c5a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=26608&tipodoc=info"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/0bb8efd32cd43176d6c7f9ee/"
   },
@@ -36532,6 +37525,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d7cc70c2bb922b7a1b02c23092d429cbaa9b2c32c98c4990d4567dc280bc71c7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-colabora-con-estrategia-nacional-de-ciberseguridad-de-uruguay/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/a3532025151036a14079b1cd/"
   },
@@ -36564,6 +37563,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "bad4501d046466401de55aeff940fbbb35a7f6d2e2755966c50ac6fdaa132394",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/la-importancia-de-resguardar-nuestros-activos-ics-e-infraestructura-cr%C3%ADtica/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/67708374d2fc24607423721b/"
   },
@@ -36597,6 +37602,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8ba43818e71590387d520959fa4f6218f8b8d23e8f087237a4d6cf15cd13bc81",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/para-mejorar-la-madurez-de-la-ciberseguridad-es-fundamental-involucrar-a-los-directivos-en-el-proceso-de-identificaci%C3%B3n-y-mitigaci%C3%B3n-de-riesgos/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fe2e627476b68c9cd34e4c39/"
   },
@@ -36631,6 +37642,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8b7ca9f51c54c172d8a37871d1ec3319ac25a1e8c18b2e575f0b0e7570dfc3de",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/brecha-expertos-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/0ee067b417da4c7dddf44a15/"
   },
@@ -36666,6 +37683,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8fbdabd4138348ddf201185dcf8c031bc664b73772673599f7de8196d88f0463",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/informe-id-en-ciberseguridad-en-chile/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/62f657ba3f87e8e31f29abc0/"
   },
@@ -36701,6 +37724,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "90d9fd5106e5501343b344007d46b7c8e2b8c968700e2485bb9b199cfc67184a",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/ministerios-de-ciencia-y-del-interior-y-seguridad-p%C3%BAblica-avanzan-en-la-estrategia-de-ciberseguridad-presentando-resultados-de-estudio-sobre-id-en-ciberseguridad-en-chile/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/31eda4f7baf505c693eb80a9/"
   },
@@ -36733,6 +37762,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1fafe2a6fe39295d3b57427a79465e3a3f37604683cb9db7178dfa1c8acfe7c3",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/comienza-segundo-diplomado-de-seguridad-digital-ciudadano/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/879ff77118fe026f8c8d7deb/"
   },
@@ -36765,6 +37800,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "3d06fd6ef23d43d5b5a6c8899815f45cbfcefbd8c99c3ea1dc9c81107c279558",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinaci%C3%B3n-nacional-se-re%C3%BAne-con-diversos-sectores-de-cara-a-los-nuevos-desaf%C3%ADos-que-trae-la-ley-marco-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/a448d9b93a9d5d9823defdb0/"
   },
@@ -36797,6 +37838,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "83bcdc9bdf380ea96acd44df445f8934baf759f508423c329f8ee07a46bc6ffd",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/que-es-ciberseguridad/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e4a17e0d9768da4bcc30b0dd/"
   },
@@ -36830,6 +37877,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "1b0d04cd0051b2196121720b4cba4cf5552951d32b602f3558ddbb8e8694a038",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/csirt-tele13radio/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e02cf947f4a5a249124422be/"
   },
@@ -36862,6 +37915,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2aa66bf09170b222f165daad0a1f56405311a6d0c9f700bd799334069ca32dac",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/exitosa-cuarta-versi%C3%B3n-de-conferencia-88-gobierno-evidencia-avances-y-desaf%C3%ADos-del-sector-p%C3%BAblico-en-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/94715adcb51731ece93f9496/"
   },
@@ -36893,6 +37952,12 @@
     "updated_at": "2026-11-29T13:29:35Z",
     "last_change_at": "2026-11-29T13:29:35Z",
     "content_hash": "90edd79395c43b824b7bf42848a2feb57b5bc4e011704182ee6b0617c73d3382",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/f0810e8c852a9b9717d75514/"
   },
@@ -36925,6 +37990,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "c664b198e684ff3fab63655cb0607d3c7f13d0a45cb2cc64c7de4dce28b7c143",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/los-primeros-pasos-para-armar-un-plan-de-respaldo-en-infraestructuras/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/edd9593c14538f34d1169f3c/"
   },
@@ -36957,6 +38028,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8b3ed1c9753ceb9bd9ee7c4bf1c76fbb535eb08ae1eda3d70689252557a3d08d",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/comienza-un-nuevo-ciclo-que-estara-marcado-por-el-desafio-de-desarrollar-las-capacidades-nacionales-para-incrementar-el-nivel-de-madurez-en-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/c150c6e11246cfd072ca72d2/"
   },
@@ -36992,6 +38069,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "8701d87e7a7323b42b027d75a6ab79418b8f2c1660285302c270bfe782f83a6c",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/reconocimiento-y-exploracion-en-la-red-de-conectividad-del-estado/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/cb9c5537de07bc0c6a100cb3/"
   },
@@ -37024,6 +38107,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "66e3de910d83951e8d47fbc991facc0034db1d04a4ef8ee2e38f79a11850051e",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/video-coordinador-nacional-explica-principales-alcances-de-nueva-ley-marco/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/956ea02cf7f7aa1c372be9be/"
   },
@@ -37056,6 +38145,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "a7eac45037438d39536fc5ba4943e2eab261f3f76478b3ef5fd83bce5815d2ff",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://csirt.gob.cl/articulo/las-metricas-en-ciberseguridad-importan/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/07ba50356814d51840ca63e3/"
   },
@@ -37089,6 +38184,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "2bf509d61e47e1103c8a5f76326974d7d412e1ef2f0e0bbd9d354f627318ce93",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/equipo-de-la-coordinacion-nacional-explica-los-alcances-de-la-ley-21663/"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/e6ef730b82a9277e8a61fb4c/"
   },
@@ -37122,6 +38223,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "50e92b09e671fcaa7393377d81e50544359e195ce2733d15cf1db9914accc08b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-presento-en-panama-los-avances-legislativos-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/ae40a4209b23159f4565f090/"
   },
@@ -37154,6 +38261,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "cb52fcc8e78f345acbc52e2338646a710433f722a08795d5cd552b1663542246",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/shesecures-chile-2024/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/827c93a1f6f51a3237ed4ac4/"
   },
@@ -37190,6 +38303,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "d750603942e30b26b35a8db0916bce28d76b6da478585a3fb8b9e69127d1b8dd",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/ley-marco-de-ciberseguridad-es-publicada-en-el-diario-oficial/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/743580099efdcc73332cb38b/"
   },
@@ -37220,6 +38339,12 @@
     "updated_at": "2026-11-30T02:30:57Z",
     "last_change_at": "2026-11-30T02:30:57Z",
     "content_hash": "806af44a4fe9ef09199d9e7b6f6f8e7128bb2fc43aae4cb32aa64f2877536a35",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://www.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=26387&tipodoc=info"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/b4c49d72a0e13a3374899fe9/"
   },
@@ -37259,6 +38384,12 @@
     "updated_at": "2026-11-29T04:14:35Z",
     "last_change_at": "2026-11-29T04:14:35Z",
     "content_hash": "43da19d04661129fc0a369168de5057011ccfb9476e6a8fbc58ac3708abdff84",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 200,
+      "status": "ok",
+      "final_url": "https://www.bcn.cl/leychile/navegar?idNorma=1202434"
+    },
     "editorial_status": "pending_review",
     "detail_url": "registro/b52ef487e33a214d61b7b876/"
   },
@@ -37291,6 +38422,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "e297b21aa0c4c280d8acccbdb2292ce761f4cc1cbaed6ca7dcf0a895ea040ed7",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/avance-de-la-perspectiva-de-genero-en-la-politica-nacional-de-ciberseguridad/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/d8a7ce85b5729786bd683231/"
   },
@@ -37324,6 +38461,12 @@
     "last_change_at": "2026-11-29T16:05:57Z",
     "last_seen_at": "2026-11-29T16:05:57Z",
     "content_hash": "7aec0f74bcef90249daac27f6b43b8043c39455b34efeb93f99422a2e544fa4b",
+    "link_check": {
+      "checked_at": "2026-12-07T21:00:43Z",
+      "status_code": 403,
+      "status": "http_error",
+      "final_url": "https://anci.gob.cl/noticias/coordinador-nacional-cnn-ley-marco/"
+    },
     "editorial_status": "source_validated",
     "detail_url": "registro/fced7f65f97bd9bf13e363dd/"
   },

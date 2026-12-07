@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:14-03:00",
+  "generated_at": "2026-12-07T18:00-03:00",
   "sources": [
     {
       "source": "ICARE",
@@ -34,14 +34,16 @@
     {
       "source": "UAI",
       "url": "https://www.uai.cl/negocios/agenda-y-noticias/eventos",
-      "state": "ok",
+      "state": "error",
+      "reason": "HTTPError",
       "count": 0
     },
     {
       "source": "GobLab UAI",
       "url": "https://www.uai.cl/goblab/agenda-y-noticias",
-      "state": "ok",
-      "count": 2
+      "state": "error",
+      "reason": "HTTPError",
+      "count": 0
     },
     {
       "source": "ACTI",
