@@ -1,9 +1,37 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204181959.html",
+    "title": "Claro Chile lleva a la justicia civil disputa por licitación de la PDI de US$ 55 millones",
+    "url": "http://www.df.cl/empresas/telecom-tecnologia/claro-chile-lleva-a-la-justicia-civil-disputa-por-licitacion-de-la-pdi-de",
+    "content_hash": "beb093a511ff796aef6422bbb957812c067fad7ed6e017bc0aa692056252ded0",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279589",
+    "title": "NVIDIA presenta un servidor y nuevos controles de seguridad para agentes de IA",
+    "url": "https://pisapapeles.net/nvidia-servidor-seguridad-para-agentes-de-ia/",
+    "content_hash": "3185cc9aecacc539508c2b35853ce8d429386fe34bae9921a91a5407d451ca0d",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261206/pags/20261206173615.html",
+    "title": "Agencia de Seguridad Nacional de EEUU valora imponer restricciones a los trabajos de criptografía basados en IA",
+    "url": "http://www.df.cl/internacional/multinacionales/agenda-seguridad-nacional-de-eeuu-valora-imponer-restricciones-a-los",
+    "content_hash": "2fecffedada21880569ba8d51bfaad9fdcc4e664f3bee9155bea4910d2bb09b4",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=88216",
     "title": "Reino Unido no puede legislar para eliminar riesgos de la IA",
     "url": "https://veredictum.cl/reino-unido-no-puede-legislar-para-eliminar-riesgos-de-la-ia/",
     "content_hash": "e9742822a0ff477e84996d1cbf3b8bcb6dd0306f6ad59a6910e0986c4307fccc",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=88219",
+    "title": "IA judicial: China consulta su regulación",
+    "url": "https://veredictum.cl/ia-judicial-china-consulta-su-regulacion/",
+    "content_hash": "c615363c82a417a6fa7b2a9786442287d4de347162bb7200d9679b7ddc2e901f",
     "reason": "out_of_scope"
   },
   {
@@ -103,6 +131,13 @@
     "url": "https://pisapapeles.net/qualcomm-prepara-un-chip-de-inteligencia-artificial-dedicado-para-smartphones-y-tablets/",
     "content_hash": "e3e4c2a45d8848897b41bd88c5ca86c48e520ddfcd336fd80fc3c435852dfb42",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df-index:https://www.df.cl/empresas/telecom-tecnologia/claro-chile-lleva-a-la-justicia-civil-disputa-por-licitacion-de-la-pdi-de",
+    "title": "Claro Chile lleva a la justicia civil disputa por licitación de la PDI de US$ 55 millones",
+    "url": "https://www.df.cl/empresas/telecom-tecnologia/claro-chile-lleva-a-la-justicia-civil-disputa-por-licitacion-de-la-pdi-de",
+    "content_hash": "2b4028ed78f07b706bcca1865669ef8bf8d06e96f118bd97148e76f750c74c10",
+    "reason": "out_of_scope"
   },
   {
     "id": "press-special-dpl:https://dplnews.com/?p=339579",
@@ -640,7 +675,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "09719a7afbc640e8c7320cf36c4da5113ccc02fe89fcbda46bdc1a9d5e7b17d2",
+    "content_hash": "6cdbd238589acfd1a8e772dcd60bbecb596deececb3cb2a7fae8ed3f72763d35",
     "reason": "editorial_review_required"
   },
   {
@@ -3167,7 +3202,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "056ec5f6bcd689881c7af90972b3353a9651c8c91fe1d5ed107f3c6177a4ab30",
+    "content_hash": "8ba66ec23cf28fcb3f97073792b3a012c209af86ab0eace4cc1803221d5a56d4",
     "reason": "editorial_review_required"
   },
   {

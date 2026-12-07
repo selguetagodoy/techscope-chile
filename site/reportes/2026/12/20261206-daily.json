@@ -2,12 +2,14 @@
   "report_id": "20261206-daily",
   "kind": "daily",
   "title": "Corte del 6 de diciembre",
-  "generated_at": "2026-12-07T01:27:34Z",
+  "generated_at": "2026-12-07T02:18:31Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-06T01:27:34Z",
-  "period_end": "2026-12-07T01:27:34Z",
+  "period_start": "2026-12-06T02:18:31Z",
+  "period_end": "2026-12-07T02:18:31Z",
   "coverage": "cobertura parcial",
-  "record_ids": [],
+  "record_ids": [
+    "press-general-ciper:https://www.ciperchile.cl/?p=202740"
+  ],
   "regulatory_item_ids": [],
   "agenda_item_count": 4,
   "agenda_ids": [
@@ -16,9 +18,9 @@
     "agenda-3e39a392ad80a1e9",
     "agenda-7bca050c351c163d"
   ],
-  "record_item_count": 0,
+  "record_item_count": 1,
   "regulatory_item_count": 0,
-  "item_count": 0,
+  "item_count": 1,
   "markdown_url": "reportes/2026/12/20261206-daily.md",
   "text_url": "reportes/2026/12/20261206-daily.txt",
   "html_url": "reportes/2026/12/20261206-daily.html",
