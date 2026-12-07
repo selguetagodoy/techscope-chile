@@ -16,3 +16,5 @@ Branch integration/territorial-atlas-20261204; public production unchanged.
 Sources: CDI commit d371c94288ad5e5f40424fefa5abf6685dac9196; CSV blob fb42acef624121c727654be2cb865a50c2c6f912; geometry blob 423a083fcebede497053237cf82b9bed9e77599f.
 
 Reproduction: use existing RNC virtual environment in Downloads/RNC-Chile/.venv/Scripts/python.exe (Windows Store python alias failed). Resume with territorial_overlap_pilot.py --all --workers 2 --seconds 120 --spatial-index and original private cache/output paths from continuity ledger; verify current process/checkpoint before any restart. Do not stage scratch patch scripts or private outputs. No main merge or release.
+
+Private browser attempt failed at overlap indicator selection because optional TECHSCOPE_OVERLAP_PILOT was not set in that build. Retest with explicit checkpoint launched; not yet verified. New --overlap-pilot CLI guard rejects private input for public-safe builds (tested).
