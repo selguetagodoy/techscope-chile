@@ -7,3 +7,5 @@
 - Remaining: 273 communes, urban/rural scaling beyond three pilot communes, external spatial model cross-validation, private V7 browser and Lighthouse, public rights review and main reconciliation. No production merge.
 
 V7 private build passed with 43 resource checks; Playwright and axe-core assessed panel passed at 1440/390, including spatial threshold control, three diagnostic tables and prior V6 functionality. Only non-data QA summary committed.
+
+Public V7 loopback mobile Lighthouse: performance 73, accessibility 97, best practices 100, SEO 100; LCP 5.0 s, FCP 3.4 s, TBT 150 ms, CLS 0. Performance acceptance not met; initial route profiling remains necessary. Transfer gains apply to on-demand atlas data, not necessarily initial route.
