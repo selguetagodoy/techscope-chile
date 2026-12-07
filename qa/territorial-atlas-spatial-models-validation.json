@@ -1,0 +1,6 @@
+{
+  "checks": 27,
+  "max_abs_log_likelihood_delta": 1.1368683772161603e-13,
+  "method": "Direct matrix determinant and innovations against eigenvalue-profile likelihood; same data and weights, not external package replication.",
+  "sem_lowest_aic": 9
+}

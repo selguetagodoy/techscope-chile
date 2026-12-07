@@ -1,0 +1,493 @@
+{
+  "method": "Gaussian profile ML; symmetric union kNN then row standardization; common sample per threshold; fixed stable search interval [-0.98,0.98]; AIC within same sample and weights; innovations, not prediction errors. No formal inference, independent implementation cross-check pending. Cross-period descriptive association only; SAR coefficients not marginal effects. No private RNC inputs.",
+  "predictors": [
+    "hogares_rurales_pct",
+    "subtel_fixed_residential_per_100_censo_households_2026m09",
+    "ookla_mobile_download_mbps_2026q3"
+  ],
+  "outcome": "hogares_sin_internet_pct",
+  "results": [
+    {
+      "threshold": 50,
+      "k": 4,
+      "n": 300,
+      "raw_moran": 0.548622923068115,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -809.211419236305,
+          "aic": 1628.42283847261,
+          "innovation_moran": 0.3797979757240595,
+          "innovation_rmse": 3.591007717087873,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.098418999999994,
+            2.3340225233970866,
+            -2.405099314903153,
+            -0.777204927641062
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.4092583923302817,
+          "log_likelihood": -773.8099021033876,
+          "aic": 1559.6198042067751,
+          "innovation_moran": 0.0775120801506061,
+          "innovation_rmse": 3.1299655382006986,
+          "boundary_optimum": false,
+          "coefficients": [
+            6.5681353909469165,
+            1.9503976095285163,
+            -1.7805635793875443,
+            -0.41094809778543395
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.6103688849181845,
+          "log_likelihood": -766.3853196420507,
+          "aic": 1544.7706392841014,
+          "innovation_moran": -0.05318543823177101,
+          "innovation_rmse": 2.965541093917833,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.14487268848722,
+            2.290914041279808,
+            -2.1350233078498655,
+            -0.2385848087575102
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 50,
+      "k": 6,
+      "n": 300,
+      "raw_moran": 0.5443900774241492,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -809.211419236305,
+          "aic": 1628.42283847261,
+          "innovation_moran": 0.3630440353260647,
+          "innovation_rmse": 3.591007717087873,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.098418999999994,
+            2.3340225233970866,
+            -2.405099314903153,
+            -0.777204927641062
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.46661140917979926,
+          "log_likelihood": -766.4710977643253,
+          "aic": 1544.9421955286507,
+          "innovation_moran": 0.09032956164554821,
+          "innovation_rmse": 3.058684683402058,
+          "boundary_optimum": false,
+          "coefficients": [
+            5.953817886354622,
+            1.8919659097987722,
+            -1.7268520126057214,
+            -0.3781096236474
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.7047412705732028,
+          "log_likelihood": -758.4064341729639,
+          "aic": 1528.8128683459279,
+          "innovation_moran": -0.028735983174847123,
+          "innovation_rmse": 2.886322378263933,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.181499451724713,
+            2.1332508062080415,
+            -2.1477465731299774,
+            -0.17408402534122236
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 50,
+      "k": 8,
+      "n": 300,
+      "raw_moran": 0.5094100801966409,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -809.211419236305,
+          "aic": 1628.42283847261,
+          "innovation_moran": 0.3418589267028656,
+          "innovation_rmse": 3.591007717087873,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.098418999999994,
+            2.3340225233970866,
+            -2.405099314903153,
+            -0.777204927641062
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.46201955152761487,
+          "log_likelihood": -771.1475149767991,
+          "aic": 1554.2950299535983,
+          "innovation_moran": 0.0926812049515672,
+          "innovation_rmse": 3.121059017421577,
+          "boundary_optimum": false,
+          "coefficients": [
+            6.000352088493392,
+            1.9239937973389307,
+            -1.782456745481669,
+            -0.3692882371134212
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.7201612051811979,
+          "log_likelihood": -760.7758475224359,
+          "aic": 1533.5516950448718,
+          "innovation_moran": -0.019006416058493673,
+          "innovation_rmse": 2.9357009903307683,
+          "boundary_optimum": false,
+          "coefficients": [
+            11.162276902038249,
+            2.2245725154023805,
+            -2.164279100719317,
+            -0.2008085224443078
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 100,
+      "k": 4,
+      "n": 264,
+      "raw_moran": 0.5758544134907784,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -691.8319737967739,
+          "aic": 1393.6639475935478,
+          "innovation_moran": 0.3842119553186789,
+          "innovation_rmse": 3.3255568212225084,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.397621969696969,
+            2.0383529269194764,
+            -2.4074297281349764,
+            -0.589579544385775
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.43832671816242885,
+          "log_likelihood": -655.0534191258746,
+          "aic": 1322.1068382517492,
+          "innovation_moran": 0.06689269298881756,
+          "innovation_rmse": 2.8290806102861144,
+          "boundary_optimum": false,
+          "coefficients": [
+            5.868302511276779,
+            1.513091185805402,
+            -1.8784770860034574,
+            -0.24325044367775855
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.6290918558629035,
+          "log_likelihood": -652.0509071164439,
+          "aic": 1316.1018142328878,
+          "innovation_moran": -0.04266624927354472,
+          "innovation_rmse": 2.7156950476824737,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.425452900356127,
+            1.8606708167254165,
+            -2.0746479383150565,
+            -0.16776430426108868
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 100,
+      "k": 6,
+      "n": 264,
+      "raw_moran": 0.5782265885148161,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -691.8319737967739,
+          "aic": 1393.6639475935478,
+          "innovation_moran": 0.38418083842657985,
+          "innovation_rmse": 3.3255568212225084,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.397621969696969,
+            2.0383529269194764,
+            -2.4074297281349764,
+            -0.589579544385775
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.496650508292232,
+          "log_likelihood": -648.1501482625457,
+          "aic": 1308.3002965250914,
+          "innovation_moran": 0.08985851212264104,
+          "innovation_rmse": 2.76096863531851,
+          "boundary_optimum": false,
+          "coefficients": [
+            5.259489013098011,
+            1.394740020707059,
+            -1.8540320674922892,
+            -0.213351814368336
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.7233416710977405,
+          "log_likelihood": -642.3836410818367,
+          "aic": 1296.7672821636734,
+          "innovation_moran": -0.012458046198292591,
+          "innovation_rmse": 2.616798277251228,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.462550079543691,
+            1.6689777422168164,
+            -2.167388349726033,
+            -0.09625233615863915
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 100,
+      "k": 8,
+      "n": 264,
+      "raw_moran": 0.5289745241426445,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -691.8319737967739,
+          "aic": 1393.6639475935478,
+          "innovation_moran": 0.3485167944385145,
+          "innovation_rmse": 3.3255568212225084,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.397621969696969,
+            2.0383529269194764,
+            -2.4074297281349764,
+            -0.589579544385775
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.4959562433574284,
+          "log_likelihood": -653.4149790635679,
+          "aic": 1318.8299581271358,
+          "innovation_moran": 0.08583389691071466,
+          "innovation_rmse": 2.830576663291115,
+          "boundary_optimum": false,
+          "coefficients": [
+            5.257695284302518,
+            1.391723898308355,
+            -1.9573800480888903,
+            -0.22444921230041354
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.7360997428818934,
+          "log_likelihood": -646.8334794369381,
+          "aic": 1305.6669588738762,
+          "innovation_moran": -0.011768631815273529,
+          "innovation_rmse": 2.6880279664871054,
+          "boundary_optimum": false,
+          "coefficients": [
+            10.396297461877438,
+            1.6524407409784478,
+            -2.256876116693374,
+            -0.16018420246203313
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 200,
+      "k": 4,
+      "n": 170,
+      "raw_moran": 0.5758916581156661,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -414.2010432114569,
+          "aic": 838.4020864229138,
+          "innovation_moran": 0.3731413118286557,
+          "innovation_rmse": 2.7663760862952707,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.590747058823526,
+            2.129902098993935,
+            -1.969488231206866,
+            -0.41451779894195484
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.4203269139877044,
+          "log_likelihood": -392.3972464304327,
+          "aic": 796.7944928608654,
+          "innovation_moran": 0.08683074592803307,
+          "innovation_rmse": 2.3846308582930402,
+          "boundary_optimum": false,
+          "coefficients": [
+            4.999776794817404,
+            1.5351124155473683,
+            -1.651168310793234,
+            -0.13384949292686343
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.6133907680516502,
+          "log_likelihood": -390.5907901312741,
+          "aic": 793.1815802625482,
+          "innovation_moran": -0.03176672869011446,
+          "innovation_rmse": 2.292815249127964,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.640214231949171,
+            1.766972110389907,
+            -1.8518607237892164,
+            -0.2765550806059027
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 200,
+      "k": 6,
+      "n": 170,
+      "raw_moran": 0.5570448536484167,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -414.2010432114569,
+          "aic": 838.4020864229138,
+          "innovation_moran": 0.35179528400680155,
+          "innovation_rmse": 2.7663760862952707,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.590747058823526,
+            2.129902098993935,
+            -1.969488231206866,
+            -0.41451779894195484
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.44755311409931964,
+          "log_likelihood": -391.7882703831848,
+          "aic": 795.5765407663696,
+          "innovation_moran": 0.061553995774603056,
+          "innovation_rmse": 2.3852889406435183,
+          "boundary_optimum": false,
+          "coefficients": [
+            4.770797629649301,
+            1.5020505129102872,
+            -1.6457283506915068,
+            -0.13858192543092573
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.6641908868789648,
+          "log_likelihood": -389.1747306838075,
+          "aic": 790.349461367615,
+          "innovation_moran": -0.034693353076866044,
+          "innovation_rmse": 2.288125812559905,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.644476580658683,
+            1.7073582800121914,
+            -1.8710160975929617,
+            -0.30320325371206036
+          ]
+        }
+      ]
+    },
+    {
+      "threshold": 200,
+      "k": 8,
+      "n": 170,
+      "raw_moran": 0.5262838701553213,
+      "models": [
+        {
+          "model": "OLS",
+          "parameter": null,
+          "log_likelihood": -414.2010432114569,
+          "aic": 838.4020864229138,
+          "innovation_moran": 0.3298229757917957,
+          "innovation_rmse": 2.7663760862952707,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.590747058823526,
+            2.129902098993935,
+            -1.969488231206866,
+            -0.41451779894195484
+          ]
+        },
+        {
+          "model": "SAR",
+          "parameter": 0.4738798291078039,
+          "log_likelihood": -391.73790535290016,
+          "aic": 795.4758107058003,
+          "innovation_moran": 0.031222728569104068,
+          "innovation_rmse": 2.3898774067918995,
+          "boundary_optimum": false,
+          "coefficients": [
+            4.5308755542243215,
+            1.4859539932390402,
+            -1.6950508291245483,
+            -0.0887478276715008
+          ]
+        },
+        {
+          "model": "SEM",
+          "parameter": 0.6838846275652246,
+          "log_likelihood": -390.03276366513046,
+          "aic": 792.0655273302609,
+          "innovation_moran": -0.03880914356693679,
+          "innovation_rmse": 2.316815115701648,
+          "boundary_optimum": false,
+          "coefficients": [
+            8.605780878310535,
+            1.6616432312324876,
+            -1.9551778012429537,
+            -0.2725608802215045
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "cdi_commit": "d371c94288ad5e5f40424fefa5abf6685dac9196",
+    "csv_blob": "fb42acef624121c727654be2cb865a50c2c6f912",
+    "geometry_blob": "423a083fcebede497053237cf82b9bed9e77599f"
+  }
+}

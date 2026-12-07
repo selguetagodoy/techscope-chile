@@ -68,7 +68,7 @@ def describe(vals):
     assert abs(sum(result["individual_"+o.lower()] for o in OPS)-sum(i*result[f"exactly_{i}"] for i in range(5)))<1e-4
     return {k:round(float(v),6) for k,v in result.items()}
 def main():
-    p=argparse.ArgumentParser();p.add_argument("--cache",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--cuts",nargs="+");p.add_argument("--all",action="store_true");p.add_argument("--seconds",type=float,default=120);p.add_argument("--workers",type=int,default=2);p.add_argument("--spatial-index",action="store_true");a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument("--cache",type=Path,required=True);p.add_argument("--out",type=Path,required=True);p.add_argument("--cuts",nargs="+");p.add_argument("--all",action="store_true");p.add_argument("--seconds",type=float,default=120);p.add_argument("--workers",type=int,default=2);p.add_argument("--spatial-index",action="store_true");p.add_argument("--backfill",action="store_true",help="Recompute legacy communes and replace only after reconciliation");a=p.parse_args()
     if not 1<=a.workers<=4:raise ValueError("workers must be 1..4")
     if bool(a.cuts)==a.all:raise ValueError("choose --cuts or --all")
     started=time.monotonic()
@@ -95,7 +95,25 @@ def main():
     counts={}
     for row in results:counts[row["cut"]]=counts.get(row["cut"],0)+1
     assert all(v==3 for v in counts.values()),"incomplete checkpoint"
-    pending=[c for c in (sorted(commons,key=lambda c:int(control[c]["unidades_tabuladas"])) if a.all else a.cuts) if c not in counts]
+    legacy={r["cut"] for r in results if r["technology"]=="4g_5g" and ("operator_area" not in r or "population_estimate" not in r or "housing_estimate" not in r)}
+    selected=sorted(commons,key=lambda c:int(control[c]["unidades_tabuladas"])) if a.all else a.cuts
+    pending=([c for c in selected if c in legacy] if a.backfill else [])+[c for c in selected if c not in counts]
+    def reconcile(old,new):
+        # Compare existing quantitative fields before adding newly computed fields.
+        def compare(x,y):
+            if isinstance(x,dict):
+                for k,v in x.items():
+                    if k not in y:raise ValueError("missing legacy key "+k)
+                    compare(v,y[k])
+            elif isinstance(x,(int,float)) and not isinstance(x,bool):
+                if not isinstance(y,(int,float)) or abs(x-y)>1e-4:raise ValueError("legacy numeric mismatch")
+            elif x is None and y is not None:raise ValueError("legacy null changed")
+        old_by={r["technology"]:r for r in old}
+        for r in new:
+            before=old_by[r["technology"]]
+            for k in ("area","population_estimate","housing_estimate","population_denominator","housing_denominator","area_km2"):
+                if k in before:compare(before[k],r[k])
+
     def compute(c):
         began=time.monotonic()
         batch=[]
@@ -147,10 +165,16 @@ def main():
     timing=prev.get("timing_seconds",{}) if dest.exists() else {}
     errors=prev.get("errors",{}) if dest.exists() else {}
     def save(c,batch,elapsed):
+        if c in counts:
+            old=[r for r in results if r["cut"]==c]
+            reconcile(old,batch)
+            results[:]=[r for r in results if r["cut"]!=c]
+            legacy.discard(c)
+            print("BACKFILLED",c,flush=True)
         results.extend(batch);counts[c]=3
         timing[c]=elapsed
         tmp=dest.with_suffix(".tmp")
-        tmp.write_text(json.dumps({**provenance,"rows":results,"timing_seconds":timing,"errors":errors,"communes_completed":len(counts),"communes_target":len(commons),"scope":"national complete" if len(counts)==len(commons) else "partial nonrepresentative; no geometry published"},indent=2),encoding="utf8")
+        tmp.write_text(json.dumps({**provenance,"rows":results,"timing_seconds":timing,"errors":errors,"communes_completed":len(counts),"communes_target":len(commons),"legacy_remaining":len(legacy),"scope":"national complete" if len(counts)==len(commons) else "partial nonrepresentative; no geometry published"},indent=2),encoding="utf8")
         tmp.replace(dest)
     # At most a small number of in-flight communes; finish them before exit.
     it=iter(pending)
@@ -172,6 +196,6 @@ def main():
                     errors[c]=type(ex).__name__+": "+str(ex)[:300]
                     print("FAILED",c,errors[c],flush=True)
                 submit()
-    (out/"overlap-run-summary.json").write_text(json.dumps({"completed":len(counts),"target":len(commons),"errors":errors,"workers":a.workers,"elapsed_seconds":round(time.monotonic()-started,2)},indent=2),encoding="utf8")
+    (out/"overlap-run-summary.json").write_text(json.dumps({"completed":len(counts),"target":len(commons),"legacy_remaining":len(legacy),"errors":errors,"workers":a.workers,"elapsed_seconds":round(time.monotonic()-started,2)},indent=2),encoding="utf8")
     print("DONE",len(results),"communes",len(counts),"of",len(commons),"elapsed_s",round(time.monotonic()-started,1),flush=True)
 if __name__=="__main__":main()

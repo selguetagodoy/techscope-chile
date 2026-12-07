@@ -222,6 +222,13 @@ def model(source,private=False):
         result["diagnostics"]=diagnostics(territories,facts,result["typology"])
         from .territorial_multivariate import advanced
         result["multivariate"]=advanced(territories,facts,result["typology"])
+        # Public-source aggregate research evidence, pinned separately from live data.
+        evidence={}
+        for name,file in (("residual","territorial-atlas-residual-moran.json"),("regional_cv","territorial-atlas-regional-cv.json"),("models","territorial-atlas-spatial-models.json")):
+            item=json.loads((ROOT/"qa"/file).read_text(encoding="utf8"))
+            if item.get("provenance",{}).get("cdi_commit")!="d371c94288ad5e5f40424fefa5abf6685dac9196":raise ValueError("Unexpected spatial evidence version")
+            evidence[name]=item
+        result["spatial_diagnostics"]=evidence
     return result
 def export(source,dest,private=False):
     if private and (dest.resolve().is_relative_to(ROOT.resolve()) or dest.resolve().is_relative_to(source.resolve())):
@@ -229,15 +236,15 @@ def export(source,dest,private=False):
     obj=model(source,private)
     dest.mkdir(parents=True,exist_ok=True)
     if not private:
-        for existing in dest.glob("*.json"):
-            if existing.name not in {"index.json",*(f+".json" for f in obj["facts"])}:
+        for existing in [*dest.glob("*.json"),*dest.glob("*.json.gz")]:
+            if existing.name not in {"index.json",*(f+".json" for f in obj["facts"]),*(f+".json.gz" for f in obj["facts"])}:
                 raise ValueError("Unexpected pre-existing artifact in public output: "+existing.name)
     for family,rows in obj["facts"].items():
         if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
         (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
-    index={k:v for k,v in obj.items() if k not in ("facts","typology","diagnostics","multivariate")}
+    index={k:v for k,v in obj.items() if k not in ("facts","typology","diagnostics","multivariate","spatial_diagnostics")}
     if private:
-        for name in ("typology","diagnostics","multivariate"):
+        for name in ("typology","diagnostics","multivariate","spatial_diagnostics"):
             payload=json.dumps(obj[name],ensure_ascii=False,separators=(",",":")).encode("utf8")
             (dest/(name+".json")).write_bytes(payload)
             index[name]={"path":name+".json","sha256":sha(payload),"publication":"review_required"}
@@ -251,7 +258,15 @@ def export(source,dest,private=False):
             if key in seen_series:continue
             seen_series.add(key)
             index["series"].append(dict(zip(("indicator","period","operator","technology","network"),key)))
+    import gzip
+    # Deterministic gzip for data on static hosts; original JSON remains fallback.
+    for k in obj["facts"]:
+        raw=(dest/(k+".json")).read_bytes()
+        (dest/(k+".json.gz")).write_bytes(gzip.compress(raw,compresslevel=6,mtime=0))
     index["families"]={k:{"rows":len(v),"valid_rows":sum(x["value"] is not None for x in v),"communes_with_data":len({x["cut"] for x in v if x["value"] is not None}),"sha256":sha((dest/(k+".json")).read_bytes())} for k,v in obj["facts"].items()}
+    for k,meta in index["families"].items():
+        gz=dest/(k+".json.gz")
+        meta["gzip"]={"bytes":gz.stat().st_size,"sha256":sha(gz.read_bytes())}
     (dest/"index.json").write_text(json.dumps(index,ensure_ascii=False,separators=(",",":")),encoding="utf8")
     return index
 
@@ -268,6 +283,6 @@ def integrate(dest,source,private=False):
         shutil.copyfile(base/("territorial_atlas."+suffix),dest/"assets"/("territorial-atlas."+suffix))
     html=(base/"territorial_atlas.html").read_text(encoding="utf8")
     html+='<link rel="stylesheet" href="assets/territorial-atlas.css"><script defer src="assets/territorial-atlas.js"></script>'
-    files=[{"path":p.relative_to(dest).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p.read_bytes())} for p in sorted(target.glob("*.json"))]
+    files=[{"path":p.relative_to(dest).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p.read_bytes())} for p in sorted([*target.glob("*.json"),*target.glob("*.json.gz")])]
     # Private preview is never suitable for Pages artifact or public indexing.
     return html,files
