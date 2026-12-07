@@ -1,0 +1,234 @@
+{
+    "method":  "Leave-one-region-out, unweighted commune estimand, scaling and mean baseline fitted on training folds only; same complete-case sample across nested models. Cross-period descriptive geographic transfer, not prospective prediction. Fixed internet is compositionally related to outcome; regional boundaries do not guarantee separation from nearby training communes.",
+    "results":  [
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct"
+                                       ],
+                        "n":  316,
+                        "regions":  16,
+                        "fold_min":  3,
+                        "fold_max":  51,
+                        "rmse":  4.483152368091131,
+                        "mae":  3.3036608108777727,
+                        "skill_vs_training_mean":  0.5549918963864173
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  316,
+                        "regions":  16,
+                        "fold_min":  3,
+                        "fold_max":  51,
+                        "rmse":  4.420180046229496,
+                        "mae":  3.274326453198361,
+                        "skill_vs_training_mean":  0.5674056526996518
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "n":  316,
+                        "regions":  16,
+                        "fold_min":  3,
+                        "fold_max":  51,
+                        "rmse":  3.704680363083623,
+                        "mae":  2.549350623042692,
+                        "skill_vs_training_mean":  0.6961197972815327
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  316,
+                        "regions":  16,
+                        "fold_min":  3,
+                        "fold_max":  51,
+                        "rmse":  3.7244872064956365,
+                        "mae":  2.588823873913778,
+                        "skill_vs_training_mean":  0.6928617577976666
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct"
+                                       ],
+                        "n":  300,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  4.251052973982143,
+                        "mae":  3.1682668053558256,
+                        "skill_vs_training_mean":  0.54541078275954
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  300,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  4.182918332792243,
+                        "mae":  3.1324253491694125,
+                        "skill_vs_training_mean":  0.5598660521172123
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "n":  300,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  3.4355061422462327,
+                        "mae":  2.381715772938923,
+                        "skill_vs_training_mean":  0.70310180657104
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  300,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  3.45869302928316,
+                        "mae":  2.419376045267749,
+                        "skill_vs_training_mean":  0.6990806371766533
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct"
+                                       ],
+                        "n":  264,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  4.001469126034897,
+                        "mae":  3.0260531854025974,
+                        "skill_vs_training_mean":  0.5336269455083382
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  264,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  3.959174831241998,
+                        "mae":  3.0070064191986003,
+                        "skill_vs_training_mean":  0.5434336818214149
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "n":  264,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  3.15946572260777,
+                        "mae":  2.233563946526321,
+                        "skill_vs_training_mean":  0.709248605982578
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  264,
+                        "regions":  16,
+                        "fold_min":  2,
+                        "fold_max":  51,
+                        "rmse":  3.180948697852789,
+                        "mae":  2.2502642403120565,
+                        "skill_vs_training_mean":  0.7052812005591655
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct"
+                                       ],
+                        "n":  170,
+                        "regions":  16,
+                        "fold_min":  1,
+                        "fold_max":  46,
+                        "rmse":  3.42861401898775,
+                        "mae":  2.5149419248998806,
+                        "skill_vs_training_mean":  0.5617642984650257
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  170,
+                        "regions":  16,
+                        "fold_min":  1,
+                        "fold_max":  46,
+                        "rmse":  3.4472206300673522,
+                        "mae":  2.553061411573157,
+                        "skill_vs_training_mean":  0.5569949037495956
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "n":  170,
+                        "regions":  16,
+                        "fold_min":  1,
+                        "fold_max":  46,
+                        "rmse":  2.8562813396582847,
+                        "mae":  1.9089176480986265,
+                        "skill_vs_training_mean":  0.695860710391089
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "n":  170,
+                        "regions":  16,
+                        "fold_min":  1,
+                        "fold_max":  46,
+                        "rmse":  2.883633394073584,
+                        "mae":  1.9320632025495532,
+                        "skill_vs_training_mean":  0.6900078797855023
+                    }
+                ],
+    "provenance":  {
+                       "cdi_commit":  "d371c94288ad5e5f40424fefa5abf6685dac9196",
+                       "csv_blob":  "fb42acef624121c727654be2cb865a50c2c6f912",
+                       "geometry_blob":  "423a083fcebede497053237cf82b9bed9e77599f"
+                   }
+}

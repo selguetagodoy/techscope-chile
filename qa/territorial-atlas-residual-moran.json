@@ -1,0 +1,383 @@
+{
+    "method":  "OLS projection via reorthogonalized Gram-Schmidt; same complete-case sample for nested models and raw Moran; residual shuffle p is exploratory, not calibrated regression-residual inference; no causal claim. Fixed internet and no internet are compositionally related. No RNC inputs or commune-level output.",
+    "permutations":  999,
+    "results":  [
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  4,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.69328904166505,
+                        "adjusted_r2":  0.6913292272347947,
+                        "raw_I":  0.548003981244462,
+                        "residual_I":  0.3481877782450289,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  6,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.69328904166505,
+                        "adjusted_r2":  0.6913292272347947,
+                        "raw_I":  0.5203371579527892,
+                        "residual_I":  0.31059128704949684,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  8,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.69328904166505,
+                        "adjusted_r2":  0.6913292272347947,
+                        "raw_I":  0.47547594814960215,
+                        "residual_I":  0.27695076860651613,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  4,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.6946583487081588,
+                        "adjusted_r2":  0.6917223712918911,
+                        "raw_I":  0.548003981244462,
+                        "residual_I":  0.3518997563574586,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  6,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.6946583487081588,
+                        "adjusted_r2":  0.6917223712918911,
+                        "raw_I":  0.5203371579527892,
+                        "residual_I":  0.3139344335327824,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  30,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  8,
+                        "n":  316,
+                        "excluded":  30,
+                        "r2":  0.6946583487081588,
+                        "adjusted_r2":  0.6917223712918911,
+                        "raw_I":  0.47547594814960215,
+                        "residual_I":  0.2808413601027766,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  4,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.703927761027073,
+                        "adjusted_r2":  0.7019340085760768,
+                        "raw_I":  0.5486229230681151,
+                        "residual_I":  0.3787564229483016,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  6,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.703927761027073,
+                        "adjusted_r2":  0.7019340085760768,
+                        "raw_I":  0.5443900774241492,
+                        "residual_I":  0.35595434313478724,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  8,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.703927761027073,
+                        "adjusted_r2":  0.7019340085760768,
+                        "raw_I":  0.5094100801966409,
+                        "residual_I":  0.3362118422030879,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  4,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.7051785553427659,
+                        "adjusted_r2":  0.702190500160429,
+                        "raw_I":  0.5486229230681151,
+                        "residual_I":  0.38307991727243107,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  6,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.7051785553427659,
+                        "adjusted_r2":  0.702190500160429,
+                        "raw_I":  0.5443900774241492,
+                        "residual_I":  0.3602844640681931,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  50,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  8,
+                        "n":  300,
+                        "excluded":  46,
+                        "r2":  0.7051785553427659,
+                        "adjusted_r2":  0.702190500160429,
+                        "raw_I":  0.5094100801966409,
+                        "residual_I":  0.341080630914902,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  4,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140908080595594,
+                        "adjusted_r2":  0.7118999330255329,
+                        "raw_I":  0.5758544134907784,
+                        "residual_I":  0.4060874057741328,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  6,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140908080595594,
+                        "adjusted_r2":  0.7118999330255329,
+                        "raw_I":  0.5782265885148167,
+                        "residual_I":  0.4039806988743058,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  8,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140908080595594,
+                        "adjusted_r2":  0.7118999330255329,
+                        "raw_I":  0.5289745241426448,
+                        "residual_I":  0.36541577256294505,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  4,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140960190445149,
+                        "adjusted_r2":  0.7107971269565669,
+                        "raw_I":  0.5758544134907784,
+                        "residual_I":  0.40553236420603306,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  6,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140960190445149,
+                        "adjusted_r2":  0.7107971269565669,
+                        "raw_I":  0.5782265885148167,
+                        "residual_I":  0.4035362730332404,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  100,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  8,
+                        "n":  264,
+                        "excluded":  82,
+                        "r2":  0.7140960190445149,
+                        "adjusted_r2":  0.7107971269565669,
+                        "raw_I":  0.5289745241426448,
+                        "residual_I":  0.3649664606732567,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  4,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.7274349783054546,
+                        "adjusted_r2":  0.7241707265486336,
+                        "raw_I":  0.5758916581156659,
+                        "residual_I":  0.4238120262531274,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  6,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.7274349783054546,
+                        "adjusted_r2":  0.7241707265486336,
+                        "raw_I":  0.5570448536484164,
+                        "residual_I":  0.3939038929701907,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct"
+                                       ],
+                        "k":  8,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.7274349783054546,
+                        "adjusted_r2":  0.7241707265486336,
+                        "raw_I":  0.5262838701553211,
+                        "residual_I":  0.3981255447847969,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  4,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.727451854428433,
+                        "adjusted_r2":  0.7225262855325612,
+                        "raw_I":  0.5758916581156659,
+                        "residual_I":  0.42475583518192755,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  6,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.727451854428433,
+                        "adjusted_r2":  0.7225262855325612,
+                        "raw_I":  0.5570448536484164,
+                        "residual_I":  0.3950799360848861,
+                        "residual_permutation_p_exploratory":  0.001
+                    },
+                    {
+                        "threshold":  200,
+                        "predictors":  [
+                                           "hogares_rurales_pct",
+                                           "hogares_con_internet_fija_pct",
+                                           "ookla_mobile_download_mbps_2026q3"
+                                       ],
+                        "k":  8,
+                        "n":  170,
+                        "excluded":  176,
+                        "r2":  0.727451854428433,
+                        "adjusted_r2":  0.7225262855325612,
+                        "raw_I":  0.5262838701553211,
+                        "residual_I":  0.39927375387948005,
+                        "residual_permutation_p_exploratory":  0.001
+                    }
+                ],
+    "provenance":  {
+                       "cdi_commit":  "d371c94288ad5e5f40424fefa5abf6685dac9196",
+                       "csv_blob":  "fb42acef624121c727654be2cb865a50c2c6f912",
+                       "geometry_blob":  "423a083fcebede497053237cf82b9bed9e77599f"
+                   }
+}
