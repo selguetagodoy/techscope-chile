@@ -220,6 +220,8 @@ def model(source,private=False):
         result["typology"]=analyze(territories,facts)
         from .territorial_diagnostics import diagnostics
         result["diagnostics"]=diagnostics(territories,facts,result["typology"])
+        from .territorial_multivariate import advanced
+        result["multivariate"]=advanced(territories,facts,result["typology"])
     return result
 def export(source,dest,private=False):
     if private and (dest.resolve().is_relative_to(ROOT.resolve()) or dest.resolve().is_relative_to(source.resolve())):
@@ -233,9 +235,9 @@ def export(source,dest,private=False):
     for family,rows in obj["facts"].items():
         if not private and any(r["publication"]=="review_required" for r in rows):raise ValueError("Unapproved RNC data")
         (dest/(family+".json")).write_text(json.dumps(rows,ensure_ascii=False,separators=(",",":")),encoding="utf8")
-    index={k:v for k,v in obj.items() if k not in ("facts","typology","diagnostics")}
+    index={k:v for k,v in obj.items() if k not in ("facts","typology","diagnostics","multivariate")}
     if private:
-        for name in ("typology","diagnostics"):
+        for name in ("typology","diagnostics","multivariate"):
             payload=json.dumps(obj[name],ensure_ascii=False,separators=(",",":")).encode("utf8")
             (dest/(name+".json")).write_bytes(payload)
             index[name]={"path":name+".json","sha256":sha(payload),"publication":"review_required"}
