@@ -139,6 +139,92 @@ def build_dataset_catalog(folder):
         home.write_text(content.replace("</main>",'<section id="dataset-catalog-link"><p><a href="'+base+'">Catálogo de datos y archivos descargables</a></p></section></main>',1),encoding="utf-8")
     return urls
 
+
+def build_communal_discovery(site):
+    """Publish stable, indexable Censo 2024 profiles from the public dashboard CSV."""
+    import csv
+    import math
+    from collections import defaultdict
+    source = site/"conectividad/data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv"
+    if not source.is_file():
+        return []
+    with source.open(encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    codes = [str(int(r["comuna"])).zfill(5) for r in rows]
+    if len(codes) != 346 or len(set(codes)) != 346:
+        raise ValueError("Unexpected commune universe in public connectivity dataset")
+    prefix = "conectividad/fichas/"
+    base = BASE + prefix
+    data_url = BASE+"conectividad/data/communal_master/chile_digital_inclusion_communes_2026_integrated.csv"
+    dictionary = BASE+"conectividad/data/metadata/communal_master_dictionary.csv"
+    groups = defaultdict(list)
+    urls = []
+    def number(raw):
+        try:
+            v = float(raw)
+            return v if math.isfinite(v) else None
+        except (TypeError, ValueError):
+            return None
+    def fmt(v, digits=0):
+        return f"{v:,.{digits}f}".replace(",", "@").replace(".", ",").replace("@", ".")
+    def e(v):
+        return escape(str(v), quote=True)
+    def link(url, label):
+        return '<a href="'+e(url)+'">'+e(label)+'</a>'
+    def publish(route, title, desc, body):
+        url = BASE+route
+        graph = {"@context":"https://schema.org","@type":"WebPage","@id":url+"#webpage","url":url,"name":title,"description":desc,"inLanguage":"es-CL","isPartOf":{"@id":BASE+"#website"},"creator":{"@type":"Person","@id":"https://selguetagodoy.github.io/#person","name":"Sebastián Elgueta Godoy","url":"https://selguetagodoy.github.io/"}}
+        document = '<!doctype html><html lang="es-CL"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+e(title)+' | TechScope Chile</title><meta name="description" content="'+e(desc)+'"><meta name="robots" content="index,follow"><link rel="canonical" href="'+e(url)+'"><link rel="stylesheet" href="'+BASE+'assets/styles.css"><script type="application/ld+json">'+json.dumps(graph,ensure_ascii=True).replace("<","\\u003c")+'</script></head><body><main class="wrap shell" style="max-width:960px;margin:2rem auto;padding:1.5rem"><nav aria-label="Ruta">'+link(BASE,"TechScope Chile")+' · '+link(BASE+"conectividad/","Conectividad")+' · '+link(base,"Fichas comunales")+'</nav>'+body+'</main></body></html>'
+        target = site/route/"index.html"
+        target.parent.mkdir(parents=True,exist_ok=True)
+        target.write_text(document,encoding="utf-8")
+        urls.append(url)
+    for row,code in zip(rows,codes):
+        name, region = row["comuna_nombre"], row["region_nombre"]
+        households = number(row.get("hogares_total"))
+        valid = number(row.get("hogares_validos_internet"))
+        offline = number(row.get("hogares_sin_internet_n"))
+        pct = number(row.get("hogares_sin_internet_pct"))
+        cells = []
+        if households is not None and households > 0:
+            cells.append(("Hogares totales",fmt(households),"Censo 2024"))
+        if valid is not None and valid > 0 and offline is not None and pct is not None and 0 <= offline <= valid and abs(100*offline/valid-pct)<0.011:
+            cells.extend([("Hogares con respuesta válida de internet",fmt(valid),"Censo 2024"),("Hogares sin internet",fmt(offline),"Censo 2024"),("Hogares sin internet entre respuestas válidas",fmt(pct,2)+" %","Censo 2024")])
+        else:
+            pct = None
+        for key,label in (("hogares_con_internet_fija_pct","Hogares con internet fija"),("hogares_con_internet_movil_pct","Hogares con internet móvil"),("hogares_con_computador_pct","Hogares con computador")):
+            v = number(row.get(key))
+            if v is not None and 0<=v<=100:
+                cells.append((label,fmt(v,2)+" %","Censo 2024; denominador en diccionario"))
+        if not cells:
+            continue
+        title = "Conectividad y brecha digital en "+name+", "+region
+        summary = ("En "+name+", "+fmt(pct,2)+" % de los hogares con respuesta válida declaró no tener internet en el Censo 2024." if pct is not None else "Indicadores censales de conectividad de "+name+"; el porcentaje de hogares sin internet no está disponible o no supera la validación.")
+        body = '<h1>'+e(title)+'</h1><p>'+e(summary)+'</p><p>Comuna '+e(code)+' · Provincia: '+e(row["provincia_nombre"])+' · Región: '+e(region)+'</p><h2>Indicadores de hogares</h2><table><thead><tr><th scope="col">Indicador</th><th scope="col">Valor</th><th scope="col">Fuente</th></tr></thead><tbody>'+''.join('<tr><th scope="row">'+e(k)+'</th><td>'+e(v)+'</td><td>'+e(s)+'</td></tr>' for k,v,s in cells)+'</tbody></table><h2>Interpretación y límites</h2><p>El acceso declarado por hogares no equivale a cobertura de redes, número de suscripciones ni velocidad observada. Los indicadores pueden tener denominadores diferentes; las categorías fija y móvil pueden coexistir. Los datos corresponden al Censo 2024, no a la situación actual de cada hogar. Los valores ausentes no se imputan.</p><h2>Fuentes y cita</h2><p>'+link("https://censo2024.ine.gob.cl/","INE · Censo 2024")+' · '+link(data_url,"Base comunal integrada (CSV)")+' · '+link(dictionary,"Diccionario de indicadores")+' · '+link(BASE+"conectividad/","Explorar dashboard")+'</p><p>Compilación y ficha: '+link("https://selguetagodoy.github.io/","Sebastián Elgueta Godoy")+'. Citar TechScope Chile, el código de comuna, Censo 2024 y fecha de consulta.</p>'
+        route = prefix+code+"/"
+        publish(route,title,summary,body)
+        groups[region].append((name,BASE+route))
+    if not groups:
+        return []
+    body = '<h1>Conectividad y brecha digital por comuna de Chile</h1><p>Fichas estáticas con datos del Censo 2024, organizadas por región. Consultar cada ficha para conocer la base y sus limitaciones.</p>'+''.join('<h2>'+e(region)+'</h2><ul>'+''.join('<li>'+link(url,name)+'</li>' for name,url in sorted(items))+'</ul>' for region,items in sorted(groups.items()))+'<p>'+link(data_url,"Base integrada")+' · '+link(dictionary,"Diccionario")+'</p>'
+    publish(prefix,"Conectividad por comuna de Chile","Consulta fichas comunales de acceso a internet y brecha digital basadas en el Censo 2024.",body)
+    home = site/"conectividad/index.html"
+    if home.is_file():
+        html = home.read_text(encoding="utf-8")
+        if 'id="communal-seo-directory"' not in html:
+            html = html.replace("</main>",'<section id="communal-seo-directory"><h2>Fichas comunales de conectividad</h2><p>'+link(base,"Consultar fichas por comuna y región")+'</p></section></main>',1)
+            if 'id="communal-seo-directory"' not in html:
+                html = html.replace("</body>",'<p id="communal-seo-directory">'+link(base,"Consultar fichas comunales")+'</p></body>',1)
+            home.write_text(html,encoding="utf-8")
+    guide = site/"llms.txt"
+    if guide.is_file():
+        content = guide.read_text(encoding="utf-8")
+        if base not in content:
+            guide.write_text(content+"\n- [Fichas comunales de conectividad (Censo 2024)]("+base+")\n",encoding="utf-8")
+    print(f"Public communal discovery: {len(urls)-1} profiles and directory.")
+    return urls
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--site", type=Path, default=Path("site"))
@@ -147,7 +233,7 @@ def main():
     for path in sorted(site.rglob("*.html")):
         rel = path.relative_to(site).as_posix()
         route = rel[:-len("index.html")] if rel.endswith("index.html") else rel
-        if route in ("guia/","en/") or route.startswith("datasets/"):
+        if route in ("guia/","en/") or route.startswith(("datasets/","conectividad/fichas/")):
             continue
         before = path.read_text(encoding="utf-8")
         after = enrich(before, route)
@@ -173,7 +259,7 @@ def main():
             if stamp is not None:
                 node.remove(stamp)
     existing = {n.text for n in root.findall(f".//{{{ns}}}loc")}
-    for url in build_bilingual_guides(site)+build_dataset_catalog(site):
+    for url in build_bilingual_guides(site)+build_dataset_catalog(site)+build_communal_discovery(site):
         if url not in existing:
             ET.SubElement(ET.SubElement(root,f"{{{ns}}}url"),f"{{{ns}}}loc").text=url
     tree.write(sitemap, encoding="utf-8", xml_declaration=True)
