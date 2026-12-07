@@ -1,6 +1,72 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130110545.html",
+      "title": "Daniel Llorente, líder de grupo empresarial de Atacama, busca ingresar al mercado de EEUU exportando estructuras metálicas para data centers",
+      "summary": "El empresario, cuyos negocios abarcan desde la metalmecánica hasta la producción de vinos y la hotelería, cierra 2026 con un reconocimiento a su trayectoria empresarial en España y",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-07T21:36:19Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "http://www.df.cl/regiones/atacama/daniel-llorente-lider-de-holding-regional-de-atacama-busca-ingresar-al",
+      "detail_url": "registro/ff7e9ac0dad35578b4a59ec5/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=330635",
+      "title": "El plan de Tigo y Millicom para renovar la apuesta de Movistar Empresas",
+      "summary": "La compañía presentó su estrategia para 2027, que contempla servicios de nube, ciberseguridad, redes gestionadas e IoT, además de apoyarse en la operación regional de Millicom.",
+      "organization": "Chócale",
+      "published_at": "2026-12-07T20:13:52Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad",
+        "nube"
+      ],
+      "url": "https://chocale.cl/2026/12/el-plan-de-tigo-y-millicom-para-renovar-la-apuesta-de-movistar-empresas/",
+      "detail_url": "registro/3381e79230322aa5313a7c98/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261207/pags/20261207112255.html",
+      "title": "Hernández de Cos promete “actuar con decisión” al frente del BCE y consigue el respaldo de los eurodiputados",
+      "summary": "El economista español instó a los gobiernos europeos a cumplir las reglas fiscales y advirtió sobre los riesgos que plantea la inteligencia artificial para la estabilidad financier",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-07T19:36:00Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/internacional/economia/hernandez-de-cos-alerta-sobre-un-entorno-estructuralmente-cambiante-en-su",
+      "detail_url": "registro/36353ae677625dc6e08017a9/"
+    },
+    {
+      "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-y-anthropic-restringen-acceso-a-sus-hallazgos-tras-descubrir-debilidades-en-la-seguridad-de-internet/",
+      "title": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",
+      "summary": "Las compañías encontraron debilidades en los sistemas criptográficos que protegen las comunicaciones digitales mientras probaban modelos de inteligencia artificial que aún no han s",
+      "organization": "La Tercera",
+      "published_at": "2026-12-07T13:16:01Z",
+      "document_date": null,
+      "source_id": "press-general-latercera",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial",
+        "internet"
+      ],
+      "url": "https://www.latercera.com/tecnologia/noticia/openai-y-anthropic-restringen-acceso-a-sus-hallazgos-tras-descubrir-debilidades-en-la-seguridad-de-internet/",
+      "detail_url": "registro/d43170d973e4446c5c68be03/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261207/pags/20261207094058.html",
       "title": "Tesla y SpaceX suspenden las negociaciones de fusión al entrar en un punto muerto en la valoración",
       "summary": "Esto supone un revés para los planes del multimillonario Elon Musk de unificar su imperio empresarial y acelerar sus ambiciones en el campo de la inteligencia artificial.",
@@ -1929,8 +1995,8 @@
     },
     {
       "id": "cgr-dictamenes:OF216532N26",
-      "title": "Dictamen OF216532N26 · Cursa con alcance el decreto N° 180, de 2026, del Ministerio de Transportes y Telecomunicaciones",
-      "summary": "Cursa con alcance el decreto N° 180, de 2026, del Ministerio de Transportes y Telecomunicaciones",
+      "title": "Dictamen OF216532N26 · Cursa con alcance el decreto N° 180, de 2026, del Ministerio de Transportes y Telecomunicaciones.",
+      "summary": "Cursa con alcance el decreto N° 180, de 2026, del Ministerio de Transportes y Telecomunicaciones.",
       "organization": "Contraloría General de la República",
       "published_at": null,
       "document_date": "2026-11-12",

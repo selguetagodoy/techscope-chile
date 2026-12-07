@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 78,
+  "count": 79,
   "items": [
+    {
+      "slug": "d43170d973e4446c5c68be03",
+      "title": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",
+      "official_title": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",
+      "type": "noticia",
+      "date": "2026-12-07",
+      "date_label": "Publicado: 7 dic 2026, 10:16 h de Chile",
+      "organization": "La Tercera",
+      "summary": "Las compañías encontraron debilidades en los sistemas criptográficos que protegen las comunicaciones digitales mientras probaban modelos de inteligencia artificial que aún no han s",
+      "url": "https://www.latercera.com/tecnologia/noticia/openai-y-anthropic-restringen-acceso-a-sus-hallazgos-tras-descubrir-debilidades-en-la-seguridad-de-internet/"
+    },
     {
       "slug": "6c0aee2fceba7b2f3cb85964",
       "title": "OpenAI y Anthropic detectan debilidades en los sistemas criptográficos que protegen internet",
