@@ -1,0 +1,15 @@
+{
+    "metrics":  {
+                    "tbt_ms":  75,
+                    "lcp_ms":  4965.37095,
+                    "fcp_ms":  2415.37095,
+                    "cls":  0.000465439190061327
+                },
+    "scores":  {
+                   "accessibility":  0.97,
+                   "performance":  0.78,
+                   "seo":  1,
+                   "best_practices":  1
+               },
+    "mode":  "public-safe loopback mobile Lighthouse lab"
+}

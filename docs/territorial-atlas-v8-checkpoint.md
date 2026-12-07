@@ -1,0 +1,6 @@
+# V8 checkpoint — 2026-12-07
+- Private RNC checkpoint: 77/345 communes, 231 technology rows, 5 new communes, 268 pending, legacy_remaining 0, no recorded errors, 122.55 s. One indexed worker because initial free physical RAM ~0.5 GB; no application processes stopped.
+- V8 public build passed 40 resource checks. Lossless CSV gzip plus raw fallback; master 327786 -> 135046 bytes; compressed files included in integrity manifest. D3, Leaflet, dashboard and trends scripts use defer in dependency order. Existing raw downloads remain.
+- Playwright 1440 and 390 passed; desktop compressed CSV and atlas JSON, mobile forced raw fallback; trend and comparison charts visible; no JS errors; private endpoints 404. Public preview only; private V8 browser not executed.
+- Single mobile Lighthouse loopback run: performance 78 vs V7 73; FCP 2.4 vs 3.4 s, TBT 80 vs 150 ms, LCP 5.0 s unchanged, CLS 0; accessibility 97, best practices 100, SEO 100. These are lab runs, not field metrics or controlled multi-run benchmarks.
+- Remaining initial render bottlenecks: headline H1 render delay, dashboard CSS, Leaflet CSS, unused vendor JS. Next optimize critical CSS and load Atlas script on actual demand without changing deep links, validate map and chart flows, repeat Lighthouse under matched conditions. No main merge or public deployment.

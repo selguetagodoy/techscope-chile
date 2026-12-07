@@ -1,0 +1,28 @@
+[
+  {
+    "width": 1440,
+    "checks": "passed",
+    "indicators": 26,
+    "protected_urls": 404,
+    "compressed_responses": 1,
+    "raw_fallback": false,
+    "master_transport": [
+      "gzip"
+    ],
+    "trend_and_comparison": true,
+    "errors": []
+  },
+  {
+    "width": 390,
+    "checks": "passed",
+    "indicators": 26,
+    "protected_urls": 404,
+    "compressed_responses": 0,
+    "raw_fallback": true,
+    "master_transport": [
+      "raw"
+    ],
+    "trend_and_comparison": true,
+    "errors": []
+  }
+]

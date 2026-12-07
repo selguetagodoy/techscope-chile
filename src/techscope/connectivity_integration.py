@@ -275,7 +275,28 @@ def build(site, source):
         shutil.copyfile(source/name, target)
     from .dark_signal_map import optimize_dashboard
     dashboard=dest/'assets/dashboard.js'
-    write(dashboard, optimize_dashboard(read(dashboard)))
+    dashboard_js = optimize_dashboard(read(dashboard))
+    # Lossless CSV transport. d3.csvParse retains the original d3.csv semantics.
+    csv_names = [name for name in FILES if name.endswith(".csv")]
+    for name in csv_names:
+        csv_path = dest/name
+        raw_csv = csv_path.read_bytes()
+        packed_csv = gzip.compress(raw_csv, compresslevel=6, mtime=0)
+        if gzip.decompress(packed_csv) != raw_csv:
+            raise RuntimeError("Lossless CSV compression check failed")
+        csv_path.with_suffix(".csv.gz").write_bytes(packed_csv)
+    dashboard_js = dashboard_js.replace("d3.csv(", "loadCompressedCsv(")
+    helper = """async function loadCompressedCsv(url) {
+      if (typeof DecompressionStream !== 'undefined') {
+        try {
+          const r = await fetch(url+'.gz');
+          if (r.ok && r.body) return d3.csvParse(await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).text());
+        } catch (e) { /* original CSV fallback */ }
+      }
+      return d3.csv(url);
+    }
+    """
+    write(dashboard, helper+dashboard_js)
     # Preserve the original scientific geometry and offer a byte-identical compressed transport.
     geometry = dest/"geo/chile_communes.geojson"
     raw_geo = geometry.read_bytes()
@@ -291,6 +312,8 @@ def build(site, source):
     html = re.sub(r'<link[^>]*href="https://unpkg\.com/leaflet@1\.9\.4/dist/leaflet\.css"[^>]*>', '<link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">', html)
     html = re.sub(r'<script[^>]*src="https://unpkg\.com/leaflet@1\.9\.4/dist/leaflet\.js"[^>]*></script>', '<script src="../assets/vendor/leaflet/leaflet.js"></script>', html)
     html = re.sub(r'<script[^>]*src="https://cdn\.jsdelivr\.net/npm/d3@7"[^>]*></script>', '<script src="../assets/vendor/d3/d3.min.js"></script>', html)
+    # Preserve script execution order while allowing HTML parsing to finish.
+    html = re.sub(r'<script(?![^>]*\bdefer\b)([^>]*src="(?:\.\./assets/vendor/(?:leaflet/leaflet\.js|d3/d3\.min\.js)|assets/(?:dashboard|connectivity-trends)\.js)(?:\?[^"]*)?"[^>]*)>', r'<script defer\1>', html)
     for asset in ("leaflet/leaflet.css", "leaflet/leaflet.js", "d3/d3.min.js"):
         if not (site/"assets/vendor"/asset).is_file():
             raise RuntimeError("Critical local asset missing: "+asset)
@@ -336,6 +359,9 @@ def build(site, source):
     derived = dest/"data/territorial-insights.csv"
     manifest["territorial_intelligence"] = intelligence_meta
     manifest["files"].extend(instrument_files)
+    for name in csv_names:
+        packed=(dest/name).with_suffix(".csv.gz")
+        manifest["files"].append({"path":packed.relative_to(dest).as_posix(),"bytes":packed.stat().st_size,"sha256":hashlib.sha256(packed.read_bytes()).hexdigest()})
     manifest["files"].append({"path":"data/territorial-insights.csv","bytes":derived.stat().st_size,"sha256":hashlib.sha256(derived.read_bytes()).hexdigest()})
     manifest["geometry_transport"] = {"path":"geo/chile_communes.geojson.gz","bytes":len(packed_geo),"sha256":hashlib.sha256(packed_geo).hexdigest(),"original_bytes":len(raw_geo),"lossless":True}
     write(dest/"manifest.json",json.dumps(manifest,ensure_ascii=False,indent=2)+"\n")
