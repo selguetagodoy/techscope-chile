@@ -1,5 +1,47 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261207/pags/20261207094058.html",
+    "title": "Tesla y SpaceX suspenden las negociaciones de fusión al entrar en un punto muerto en la valoración",
+    "url": "http://www.df.cl/empresas/telecom-tecnologia/tesla-y-spacex-suspenden-las-negociaciones-de-fusion-al-entrar-en-un-punto",
+    "content_hash": "d194ce358b4a9a203b08f4e2a55bbdda2f636c5fe625f79abf6d84de3b2e8837",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/07/openai-y-anthropic-detectan-debilidades-en-los-sistemas-criptograficos-que-protegen-internet.shtml",
+    "title": "OpenAI y Anthropic detectan debilidades en los sistemas criptográficos que protegen internet",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/07/openai-y-anthropic-detectan-debilidades-en-los-sistemas-criptograficos-que-protegen-internet.shtml",
+    "content_hash": "ae6ab959515bda00940cbc4ae27afba688d31fcd0c41ab723313e4db97f17a74",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279684",
+    "title": "Ciberataque a LG: LG Energy Solution detiene sus 15 plantas de baterías en el mundo",
+    "url": "https://pisapapeles.net/ciberataque-a-lg-lg-energy-solution-detiene-sus-15-plantas-de-baterias-en-el-mundo/",
+    "content_hash": "fb2dae844148e65f62ebb7cf81f6afa4c457216e46abce09c41d68f01b89081f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=330009",
+    "title": "Estrés financiero resta casi una hora laboral al día a los trabajadores chilenos",
+    "url": "https://chocale.cl/2026/12/estres-financiero-resta-casi-una-hora-laboral-al-dia-a-los-trabajadores-chilenos/",
+    "content_hash": "e0f531c72cafa2714ab80362384b7bb8cbb8b4d5d005ad952f21811e2c393a81",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279578",
+    "title": "Google lanza MedGemma 2, su IA abierta para aplicaciones médicas",
+    "url": "https://pisapapeles.net/google-medgemma-2-ia-abierta-aplicaciones-medicas/",
+    "content_hash": "265ffad993f04796d0dda765c04f5aeb165d046208042b448eccc6f1e42b6c25",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=88481",
+    "title": "IA jurídica: verificar fuentes ante tribunales",
+    "url": "https://veredictum.cl/ia-juridica-verificar-fuentes-ante-tribunales/",
+    "content_hash": "104e37914263a371ba442542d36e5da577b6bd95f37e75f889aeb99506a311d2",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204181959.html",
     "title": "Claro Chile lleva a la justicia civil disputa por licitación de la PDI de US$ 55 millones",
     "url": "http://www.df.cl/empresas/telecom-tecnologia/claro-chile-lleva-a-la-justicia-civil-disputa-por-licitacion-de-la-pdi-de",
@@ -675,7 +717,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "6cdbd238589acfd1a8e772dcd60bbecb596deececb3cb2a7fae8ed3f72763d35",
+    "content_hash": "857e1ccde37b2642f9cd2bbd3a668bded7369dd6a768c235d4a38e3693f9045f",
     "reason": "editorial_review_required"
   },
   {
@@ -3202,7 +3244,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "8ba66ec23cf28fcb3f97073792b3a012c209af86ab0eace4cc1803221d5a56d4",
+    "content_hash": "1582d29ba9cd36a5024cfb5bd29c58e4b4af56e60bf49d4ef1e01fba89f26890",
     "reason": "editorial_review_required"
   },
   {
