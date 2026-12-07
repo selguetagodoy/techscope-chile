@@ -281,8 +281,12 @@ def integrate(dest,source,private=False):
     base=Path(__file__).parent
     for suffix in ("js","css"):
         shutil.copyfile(base/("territorial_atlas."+suffix),dest/"assets"/("territorial-atlas."+suffix))
+    loader=dest/"assets"/"territorial-atlas-loader.js"
+    shutil.copyfile(base/"territorial_atlas_loader.js",loader)
+    script_version=sha((dest/"assets"/"territorial-atlas.js").read_bytes())[:12]
+    loader_version=sha(loader.read_bytes())[:12]
     html=(base/"territorial_atlas.html").read_text(encoding="utf8")
-    html+='<link rel="stylesheet" href="assets/territorial-atlas.css"><script defer src="assets/territorial-atlas.js"></script>'
+    html+=f'<link rel="stylesheet" href="assets/territorial-atlas.css"><script defer src="assets/territorial-atlas-loader.js?v={loader_version}" data-atlas-src="assets/territorial-atlas.js?v={script_version}"></script>'
     files=[{"path":p.relative_to(dest).as_posix(),"bytes":p.stat().st_size,"sha256":sha(p.read_bytes())} for p in sorted([*target.glob("*.json"),*target.glob("*.json.gz")])]
     # Private preview is never suitable for Pages artifact or public indexing.
     return html,files
