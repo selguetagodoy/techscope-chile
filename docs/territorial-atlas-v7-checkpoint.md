@@ -5,3 +5,5 @@
 - Private spatial diagnostics UI with threshold/k selectors and aggregate residual Moran, regional CV, SAR/SEM comparison. Public output denies the spatial research artifact. V7 public Playwright passes 1440 (gzip) and 390 (forced raw fallback); private V7 build/browser retest launched, not yet verified at this checkpoint.
 - Public family JSON transfer bytes: adoption 755902 -> 26836; inclusion 2198762 -> 62111; performance 7138896 -> 310496. Raw files retained as fallback, so repository/build storage increases. No measured Lighthouse improvement claimed.
 - Remaining: 273 communes, urban/rural scaling beyond three pilot communes, external spatial model cross-validation, private V7 browser and Lighthouse, public rights review and main reconciliation. No production merge.
+
+V7 private build passed with 43 resource checks; Playwright and axe-core assessed panel passed at 1440/390, including spatial threshold control, three diagnostic tables and prior V6 functionality. Only non-data QA summary committed.
