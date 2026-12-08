@@ -2,14 +2,12 @@
   "report_id": "20261208-daily",
   "kind": "daily",
   "title": "Corte del 8 de diciembre",
-  "generated_at": "2026-12-08T06:32:20Z",
+  "generated_at": "2026-12-08T22:17:53Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-07T06:32:20Z",
-  "period_end": "2026-12-08T06:32:20Z",
+  "period_start": "2026-12-07T22:17:53Z",
+  "period_end": "2026-12-08T22:17:53Z",
   "coverage": "cobertura parcial",
-  "record_ids": [
-    "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130110545.html"
-  ],
+  "record_ids": [],
   "regulatory_item_ids": [],
   "agenda_item_count": 4,
   "agenda_ids": [
@@ -18,9 +16,9 @@
     "agenda-3e39a392ad80a1e9",
     "agenda-7bca050c351c163d"
   ],
-  "record_item_count": 1,
+  "record_item_count": 0,
   "regulatory_item_count": 0,
-  "item_count": 1,
+  "item_count": 0,
   "markdown_url": "reportes/2026/12/20261208-daily.md",
   "text_url": "reportes/2026/12/20261208-daily.txt",
   "html_url": "reportes/2026/12/20261208-daily.html",
