@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:29:53Z",
+  "generated_at": "2026-12-08T04:19:18Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -8,7 +8,7 @@
       "name": "Cámara de Diputadas y Diputados · OpenData",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -26,8 +26,8 @@
       "name": "Diario Oficial · ediciones electrónicas",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -35,7 +35,7 @@
       "name": "BCN · Datos abiertos y LeyChile",
       "url": "https://datos.bcn.cl/sparql",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -53,8 +53,8 @@
       "name": "SUBTEL · noticias RSS",
       "url": "https://www.subtel.gob.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -62,8 +62,8 @@
       "name": "SUBTEL · consultas públicas y plazos publicados",
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -71,8 +71,8 @@
       "name": "Fiscalía Nacional Económica · RSS",
       "url": "https://www.fne.gob.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -80,8 +80,8 @@
       "name": "Pisapapeles · RSS",
       "url": "https://pisapapeles.net/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -143,7 +143,7 @@
       "name": "Ministerio de Ciencia · noticias digitales",
       "url": "https://minctci.gob.cl/noticias/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -170,7 +170,7 @@
       "name": "Secretaría de Gobierno Digital · estadísticas de productos",
       "url": "https://datos.gob.cl/api/3/action/package_show",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -179,7 +179,7 @@
       "name": "TDLC · noticias y actuaciones digitales",
       "url": "https://www.tdlc.cl/noticias/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -206,8 +206,8 @@
       "name": "DPL News",
       "url": "https://dplnews.com/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -215,8 +215,8 @@
       "name": "TeleSemana",
       "url": "https://www.telesemana.com/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -224,8 +224,8 @@
       "name": "Chocale",
       "url": "https://chocale.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -252,15 +252,15 @@
       "url": "https://www.cmfchile.cl/portal/prensa/625/w4-propertyvalue-43349.html",
       "frequency_hours": 6,
       "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "active",
-      "diagnostic_code": null
+      "status": "partial",
+      "diagnostic_code": "timeout"
     },
     {
       "id": "contraloria-noticias",
       "name": "Contraloría General · noticias institucionales",
       "url": "https://www.contraloria.cl/web/cgr/noticias",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -269,7 +269,7 @@
       "name": "SERNAC · noticias digitales (respaldo oficial del Ministerio de Economía)",
       "url": "https://www.economia.gob.cl/category/noticias-servicios",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -287,7 +287,7 @@
       "name": "CSIRT Nacional · alertas públicas (RSS oficial)",
       "url": "https://csirt.gob.cl/rss/alertas",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -305,8 +305,8 @@
       "name": "Diario Financiero",
       "url": "https://www.df.cl/noticias/site/list/port/rss.xml",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -350,7 +350,7 @@
       "name": "Coordinador Eléctrico · publicaciones de infraestructura digital",
       "url": "https://www.coordinador.cl/presentaciones/",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -360,8 +360,8 @@
       "url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
       "frequency_hours": 24,
       "last_success_at": "2026-12-07T02:14:30Z",
-      "status": "active",
-      "diagnostic_code": null
+      "status": "partial",
+      "diagnostic_code": "capture_failed"
     },
     {
       "id": "cmf-open-consultations",
@@ -369,8 +369,8 @@
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
       "frequency_hours": 6,
       "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "active",
-      "diagnostic_code": null
+      "status": "partial",
+      "diagnostic_code": "timeout"
     },
     {
       "id": "cmf-recent-normative",
@@ -378,8 +378,8 @@
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa2.php?ultima=mes",
       "frequency_hours": 6,
       "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "active",
-      "diagnostic_code": null
+      "status": "partial",
+      "diagnostic_code": "timeout"
     },
     {
       "id": "senado-agenda",
@@ -404,8 +404,8 @@
       "name": "Ex-Ante",
       "url": "https://www.ex-ante.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -413,8 +413,8 @@
       "name": "ACTI",
       "url": "https://acti.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -422,8 +422,8 @@
       "name": "Chile Data Centers",
       "url": "https://www.chiledatacenters.com/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -431,7 +431,7 @@
       "name": "Chile Telcos",
       "url": "https://chiletelcos.cl/feed/",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -440,7 +440,7 @@
       "name": "SOFOFA",
       "url": "https://www.sofofa.cl/feed/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -458,8 +458,8 @@
       "name": "Ministerio de Economia",
       "url": "https://www.economia.gob.cl/feed",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -467,7 +467,7 @@
       "name": "ITSitio",
       "url": "https://www.itsitio.com/feed/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -476,7 +476,7 @@
       "name": "Ministerio de Hacienda",
       "url": "https://www.hacienda.cl/noticias-y-eventos/noticias",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -485,8 +485,8 @@
       "name": "El Mostrador - Agenda Digital",
       "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -494,7 +494,7 @@
       "name": "Camara - votaciones por proyecto",
       "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -503,8 +503,8 @@
       "name": "BioBioChile - Ciencia y Tecnologia",
       "url": "https://www.biobiochile.cl/lista/categorias/ciencia-y-tecnologia",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -530,7 +530,7 @@
       "name": "La Tercera - tecnologia",
       "url": "https://www.latercera.com/canal/tecnologia/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -539,7 +539,7 @@
       "name": "Diario Financiero - indice publico",
       "url": "https://www.df.cl/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -557,7 +557,7 @@
       "name": "CNN Chile - Negocios",
       "url": "https://www.cnnchile.com/negocios/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -566,7 +566,7 @@
       "name": "INE · empleo en información y comunicaciones",
       "url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
       "frequency_hours": 24,
-      "last_success_at": "2026-12-07T02:14:30Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -584,8 +584,8 @@
       "name": "Veredictum · regulación y justicia",
       "url": "https://veredictum.cl/feed/",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     },
     {
@@ -593,7 +593,7 @@
       "name": "Revista Electricidad · infraestructura digital",
       "url": "https://www.revistaei.cl/feed/",
       "frequency_hours": 6,
-      "last_success_at": "2026-12-07T22:00:34Z",
+      "last_success_at": "2026-12-08T04:19:18Z",
       "status": "active",
       "diagnostic_code": null
     },
@@ -602,8 +602,8 @@
       "name": "Energía Estratégica · infraestructura digital",
       "url": "https://www.energiaestrategica.com/es",
       "frequency_hours": 3,
-      "last_success_at": "2026-12-07T22:00:34Z",
-      "status": "partial",
+      "last_success_at": "2026-12-08T04:19:18Z",
+      "status": "active",
       "diagnostic_code": null
     }
   ]
