@@ -1,5 +1,33 @@
 [
   {
+    "id": "press-general-ciper:https://www.ciperchile.cl/?p=202757",
+    "title": "Cuando ChatGPT resume lo que dicen los compañeros, ¿qué se pierde?",
+    "url": "https://www.ciperchile.cl/2026/12/08/cuando-chatgpt-resume-lo-que-dicen-los-companeros-que-se-pierde/",
+    "content_hash": "b0308b07c036085287b7d12c83b46913513404b3523277befa3a0e4745727bd0",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=327127",
+    "title": "Boris Kraizel, CEO de Buscalibre: \"Las generaciones nuevas están más conectadas con la lectura\"",
+    "url": "https://chocale.cl/2026/12/boris-kraizel-ceo-de-buscalibre-las-generaciones-entrevista/",
+    "content_hash": "06e847292d2a14ff18966b7c26864fbc584616014f9774bac8cf281de833fd10",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-decana-uai-presidira-consejo-asesor-de-idea-internacional-uai/",
+    "title": "Decana UAI presidirá consejo asesor de IDEA Internacional",
+    "url": "https://veredictum.cl/academia-decana-uai-presidira-consejo-asesor-de-idea-internacional-uai/",
+    "content_hash": "f3d62ca0a1a446004e170d2636dea947470bc9e30c2c839dbb12c0285448efd0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-doctorado-udd-cierra-el-ano-con-academica-de-luxemburgo-udd/",
+    "title": "Doctorado UDD cierra el año con académica de Luxemburgo",
+    "url": "https://veredictum.cl/academia-doctorado-udd-cierra-el-ano-con-academica-de-luxemburgo-udd/",
+    "content_hash": "bb69afcd4cf1ce42e7fef6ae0beea2c346317806d34dfb49dc163b26c741f979",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=330635",
     "title": "El plan de los nuevos dueños de Movistar para el segmento empresas",
     "url": "https://chocale.cl/2026/12/el-plan-de-tigo-y-millicom-para-renovar-la-apuesta-de-movistar-empresas/",
@@ -759,7 +787,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "4688100196dbe60d7302bd5debace89c0b07c75b17fa132a14ec6c019f8e1fa1",
+    "content_hash": "1407115213c67ad59486cd1032a51b597097f704ef9082720d5c29d1b869a66b",
     "reason": "editorial_review_required"
   },
   {
@@ -3286,7 +3314,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "56884d6b202d6e6c1f8db59e5ff5bd58a5123dc83bfc23869b6a60d8fbafa060",
+    "content_hash": "f2891591824c7e2af915aca05d631fc64aa1db485c850597c86d279fe9efc381",
     "reason": "editorial_review_required"
   },
   {
