@@ -1,5 +1,33 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209121948.html",
+    "title": "¿Son dependientes o independientes? La DT deja atrás doctrina de la era Boric y redefine los criterios de dependencia laboral en trabajadores de aplicaciones",
+    "url": "http://www.df.cl/economia-y-politica/laboral-personas/son-dependientes-o-independientes-la-dt-deja-atras-doctrina-de-la-era",
+    "content_hash": "979c9e7a4f2e875bf8436036e546e050f6cf92933a27d6e0b5d2d32a2e7d0504",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106811",
+    "title": "Resolución de inicio de investigación por asociación entre Forestal Arauco S.A. y MBI Administradora General de Fondos S.A.",
+    "url": "https://www.fne.gob.cl/resolucion-de-inicio-de-investigacion-por-asociacion-entre-forestal-arauco-s-a-y-mbi-administradora-general-de-fondos-s-a/",
+    "content_hash": "ec1177357930c5f712bf4c49599353fee7d823c367b2905f4504a28b3ac28e73",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106809",
+    "title": "FNE aprueba la adquisición de control de Logisfashion Chile SpA por parte de Logística Industrial SpA",
+    "url": "https://www.fne.gob.cl/fne-aprueba-la-adquisicion-de-control-de-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/",
+    "content_hash": "ea5da04adb81a6761b09dc5edf1885eeaa8ba98e8b4f94ed8c87789de7163e21",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=328808",
+    "title": "Cuenta remunerada de Mercado Pago supera los US$1.200 millones en fondos administrados",
+    "url": "https://chocale.cl/2026/12/cuenta-remunerada-mercado-pago-usd-1200-millones-aum/",
+    "content_hash": "fbf0b13a5c8181c168c80d0c5c4dfac175dbdfda8676eda0ad8536a378d73a5f",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-special-telesemana:https://www.telesemana.com/?p=159419",
     "title": "El 5G se acerca al liderazgo global en 2027 mientras asoma el 6G y persisten las brechas regionales",
     "url": "https://www.telesemana.com/blog/2026/12/09/el-5g-se-acerca-al-liderazgo-global-en-2027-mientras-asoma-el-6g-y-persisten-las-brechas-regionales/",
@@ -21,6 +49,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-general-exante:https://www.ex-ante.cl/?p=393691",
+    "title": "Directorios de Empresas Familiares: la Sangre no basta, la Independencia tampoco",
+    "url": "https://www.ex-ante.cl/afteroffice/directorios-de-empresas-familiares/",
+    "content_hash": "72f8ca2a4ce4cba81369c9fd74c2685a3bf7c08dece39344bc55b80d50d988bf",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:1480067-38-L126",
     "title": "PTR S - 189 SERVICIO DE INVENTARIO Y DIAGNOSTICO",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1480067-38-L126",
@@ -32,13 +67,6 @@
     "title": "Millicom acuerda vender su operación en Costa Rica y apunta a reforzar su presencia en Guatemala y Honduras",
     "url": "http://www.df.cl/df-sud/millicom-acuerda-vender-su-operacion-en-costa-rica-y-apunta-a-reforzar-su",
     "content_hash": "43d4533d2fd30c789e467604b697b632459719126c6f5ff42eeae4612d5dcf4c",
-    "reason": "editorial_review_required"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209121948.html",
-    "title": "¿Son dependientes o independientes? La DT deja atrás doctrina de la era Boric y redefine los criterios de dependencia laboral en trabajadores de aplicaciones",
-    "url": "http://www.df.cl/economia-y-politica/laboral-personas/son-dependientes-o-independientes-la-dt-deja-atras-doctrina-de-la-era",
-    "content_hash": "51e3a295bf65da1c3a14b58237c2319125fe77143795126e730cd2e74a7804c3",
     "reason": "editorial_review_required"
   },
   {

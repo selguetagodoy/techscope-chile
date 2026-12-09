@@ -26,12 +26,12 @@
     },
     "subtel-consultations:index": {},
     "fne-rss": {
-      "etag": "\"905d1594b271ee0c668884a0dcfd5119-gzip\"",
-      "last_modified": "Wed, 09 Dec 2026 18:00:39 GMT"
+      "etag": "\"03c8fa2ea6819308bf2dbcb37310b248-gzip\"",
+      "last_modified": "Wed, 09 Dec 2026 21:22:11 GMT"
     },
     "pisapapeles-rss": {
-      "etag": "\"e9c1a222af95d3c0f8e1ab98f49ce011\"",
-      "last_modified": "Wed, 09 Dec 2026 19:23:48 GMT"
+      "etag": "\"03048eb1c13a1b9560fc528080704c72\"",
+      "last_modified": "Wed, 09 Dec 2026 22:05:02 GMT"
     },
     "world-bank-digital-indicators:IT.NET.USER.ZS": {
       "last_modified": "Wed, 09 Dec 2026 19:25:48 GMT"
@@ -162,8 +162,8 @@
       "last_modified": "Wed, 09 Dec 2026 19:14:25 GMT"
     },
     "press-general-chocale": {
-      "etag": "W/\"5fd7b37aa12187e7ca186c3f726d20c3\"",
-      "last_modified": "Wed, 09 Dec 2026 19:03:49 GMT"
+      "etag": "W/\"21eb0c864beb292f7d3034db1da75169\"",
+      "last_modified": "Wed, 09 Dec 2026 23:05:11 GMT"
     },
     "senado-tramitacion:16821-19:16821": {},
     "senado-tramitacion:18917-15:18917": {},
@@ -1040,8 +1040,8 @@
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129230640:4401-69-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-11:20261129230640:812261-85-LP26": {},
     "press-general-exante": {
-      "etag": "\"75eaa0a51c8a6ee0b03fed8eee0f8d5d-gzip\"",
-      "last_modified": "Wed, 09 Dec 2026 18:06:00 GMT"
+      "etag": "\"095c962b33c87e6831d639b453bbc77a-gzip\"",
+      "last_modified": "Wed, 09 Dec 2026 22:45:47 GMT"
     },
     "guild-sofofa": {
       "etag": "\"a4b1ec175294a6b64669264e630760f5-gzip\"",
@@ -1290,8 +1290,8 @@
     "press-general-df-index:https://www.df.cl/empresas/telecom-tecnologia/accionistas-de-entel-aprueban-la-venta-de-su-filial-peruana-a-millicom-por": {},
     "press-general-df-index:https://www.df.cl/empresas/industria/movistar-chile-eleva-su-ebitda-32-en-el-tercer-trimestre-pero-amplia-su": {},
     "press-special-veredictum": {
-      "etag": "W/\"c585d4c7c569bf2577d7458e3ae88c1a\"",
-      "last_modified": "Wed, 09 Dec 2026 19:20:59 GMT"
+      "etag": "W/\"f6d1cb9ec924e86fa2f67b88d6c62501\"",
+      "last_modified": "Wed, 09 Dec 2026 23:20:23 GMT"
     },
     "press-special-energiaestrategica:index": {},
     "press-special-energiaestrategica:https://www.energiaestrategica.com/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile": {},
@@ -1334,7 +1334,7 @@
       "last_modified": "Wed, 02 Dec 2026 23:37:43 -03"
     },
     "diario-oficial:v3:normas_particulares.php:03-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:52 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:34 -03"
     },
     "press-general-df-index:https://www.df.cl/mercados/bolsa-monedas/dolar-hoy-sc9xe": {},
     "press-general-df-index:https://www.df.cl/empresas/industria/subtel-autoriza-a-entel-para-ofrecer-datos-moviles-en-su-espectro-fijo-a": {},
@@ -1359,7 +1359,7 @@
       "last_modified": "Thu, 03 Dec 2026 23:58:53 -03"
     },
     "diario-oficial:v3:normas_particulares.php:04-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:48 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:29 -03"
     },
     "diario-oficial:v3:index:28-11-2026": {
       "last_modified": "Fri, 04 Dec 2026 23:08:25 -03"
@@ -1369,13 +1369,13 @@
       "last_modified": "Sat, 05 Dec 2026 11:47:15 GMT"
     },
     "diario-oficial:v3:normas_particulares.php:05-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:43 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:21 -03"
     },
     "diario-oficial:v3:index:29-11-2026": {
       "last_modified": "Sat, 05 Dec 2026 23:19:21 -03"
     },
     "diario-oficial:v3:normas_particulares.php:06-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:38 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:17 -03"
     },
     "diario-oficial:v3:index:30-11-2026": {
       "last_modified": "Sun, 06 Dec 2026 23:15:10 -03"
@@ -1392,46 +1392,25 @@
       "last_modified": "Wed, 09 Dec 2026 19:18:48 GMT"
     },
     "diario-oficial:v3:normas_particulares.php:08-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:29 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:09 -03"
     },
     "diario-oficial:v3:index.php:07-12-2026:44618": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:32 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:13 -03"
     },
     "diario-oficial:v3:normas_particulares.php:07-12-2026:44618": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:34 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:14 -03"
     },
     "diario-oficial:v3:index.php:07-12-2026:44618-B": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:35 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:15 -03"
     },
     "diario-oficial:v3:normas_particulares.php:07-12-2026:44618-B": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:36 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:16 -03"
     },
     "diario-oficial:v3:index:02-12-2026": {
       "last_modified": "Tue, 08 Dec 2026 15:11:26 -03"
     },
     "diario-oficial:v3:normas_particulares.php:09-12-2026:default": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:26 -03"
-    },
-    "diario-oficial:v3:index:09-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:24 -03"
-    },
-    "diario-oficial:v3:index:08-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:28 -03"
-    },
-    "diario-oficial:v3:index:07-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:31 -03"
-    },
-    "diario-oficial:v3:index:06-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:37 -03"
-    },
-    "diario-oficial:v3:index:05-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:41 -03"
-    },
-    "diario-oficial:v3:index:04-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:45 -03"
-    },
-    "diario-oficial:v3:index:03-12-2026": {
-      "last_modified": "Wed, 09 Dec 2026 16:24:50 -03"
+      "last_modified": "Wed, 09 Dec 2026 20:35:07 -03"
     },
     "chilecompra-licitaciones:ocds-list:2026-12:20261209162411:initial": {},
     "chilecompra-licitaciones:ocds-list:2026-12:20261209162411:tail": {},
@@ -1554,7 +1533,28 @@
     "chilecompra-licitaciones:ocds-detail:2026-12:20261209162411:1202333-122-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-12:20261209162411:5215-40-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-12:20261209162411:1214062-12-LE26": {},
-    "chilecompra-licitaciones:ocds-detail:2026-12:20261209162411:4377-76-LE26": {}
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261209162411:4377-76-LE26": {},
+    "diario-oficial:v3:index:09-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:05 -03"
+    },
+    "diario-oficial:v3:index:08-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:08 -03"
+    },
+    "diario-oficial:v3:index:07-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:12 -03"
+    },
+    "diario-oficial:v3:index:06-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:16 -03"
+    },
+    "diario-oficial:v3:index:05-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:19 -03"
+    },
+    "diario-oficial:v3:index:04-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:27 -03"
+    },
+    "diario-oficial:v3:index:03-12-2026": {
+      "last_modified": "Wed, 09 Dec 2026 20:35:32 -03"
+    }
   },
   "sources": {
     "camara-open-data": {
@@ -1572,7 +1572,7 @@
       "error": null
     },
     "senado-tramitacion": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-30T19:05:33Z",
@@ -1585,16 +1585,16 @@
       "error": "FetchError: GET https://tramitacion.senado.cl/wspublico/tramitacion.php?boletin=16821: HTTP 403; no se reintenta"
     },
     "diario-oficial": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 1,
       "rss_diagnostics": null,
-      "items_new": 1,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
@@ -1608,7 +1608,7 @@
       "error": "FetchError: GET https://www.leychile.cl/Consulta/obtxml?opt=7&idNorma=1211764: HTTP 401; no se reintenta"
     },
     "anci-news": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-30T17:17:24Z",
@@ -1621,10 +1621,10 @@
       "error": "FetchError: Captura de navegador no utilizable (La captura venció; máximo permitido: 24 horas.); conector automático alternativo también falló (Canales oficiales no disponibles: rss: GET https://anci.gob.cl/rss/noticias: HTTP 403; no se reintenta | anci: API ANCI: GET https://anci.gob.cl/api/v1/news/: HTTP 403; no se reintenta; índice HTML: GET https://anci.gob.cl/noticias/: HTTP 403; no se reintenta)"
     },
     "subtel-rss": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1641,10 +1641,10 @@
       "error": null
     },
     "subtel-consultations": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1655,10 +1655,10 @@
       "error": null
     },
     "fne-rss": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -1675,27 +1675,27 @@
       "error": null
     },
     "pisapapeles-rss": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 2,
+      "items_seen": 1,
       "rss_diagnostics": {
         "received": 10,
-        "topic_discarded": 8,
+        "topic_discarded": 9,
         "country_discarded": 0,
         "invalid": 0,
-        "accepted": 2
+        "accepted": 1
       },
-      "items_new": 2,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "camara-agenda": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-29T22:17:55Z",
@@ -1891,18 +1891,18 @@
       "error": null
     },
     "press-special-dpl": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 0,
       "rss_diagnostics": {
         "received": 10,
-        "topic_discarded": 6,
-        "country_discarded": 4,
+        "topic_discarded": 3,
+        "country_discarded": 7,
         "invalid": 0,
         "accepted": 0
       },
@@ -1911,40 +1911,36 @@
       "error": null
     },
     "press-special-telesemana": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 1,
+      "items_seen": 0,
       "rss_diagnostics": {
-        "received": 10,
-        "topic_discarded": 2,
-        "country_discarded": 7,
-        "invalid": 0,
-        "accepted": 1
+        "not_modified": true
       },
-      "items_new": 1,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "press-general-chocale": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 4,
+      "items_seen": 3,
       "rss_diagnostics": {
         "received": 10,
-        "topic_discarded": 6,
+        "topic_discarded": 7,
         "country_discarded": 0,
         "invalid": 0,
-        "accepted": 4
+        "accepted": 3
       },
       "items_new": 1,
       "items_updated": 0,
@@ -2048,23 +2044,23 @@
       "error": "FetchError: Feed RSS/Atom inválido: XML declaration allowed only at the start of the document, line 2, column 6 (<string>, line 2)"
     },
     "press-general-df": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 5,
+      "items_seen": 4,
       "rss_diagnostics": {
         "received": 50,
-        "topic_discarded": 45,
+        "topic_discarded": 46,
         "country_discarded": 0,
         "invalid": 0,
-        "accepted": 5
+        "accepted": 4
       },
-      "items_new": 5,
-      "items_updated": 0,
+      "items_new": 0,
+      "items_updated": 1,
       "error": null
     },
     "press-special-observacom": {
@@ -2214,7 +2210,7 @@
       "error": null
     },
     "senado-agenda": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-30T19:05:33Z",
@@ -2241,50 +2237,42 @@
       "error": null
     },
     "guild-acti": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 6,
+      "items_seen": 0,
       "rss_diagnostics": {
-        "received": 10,
-        "topic_discarded": 4,
-        "country_discarded": 0,
-        "invalid": 0,
-        "accepted": 6
+        "not_modified": true
       },
       "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "guild-chiledata": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 8,
+      "items_seen": 0,
       "rss_diagnostics": {
-        "received": 10,
-        "topic_discarded": 2,
-        "country_discarded": 0,
-        "invalid": 0,
-        "accepted": 8
+        "not_modified": true
       },
-      "items_new": 1,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "economia-noticias": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2301,10 +2289,10 @@
       "error": null
     },
     "press-general-exante": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2357,7 +2345,7 @@
       "error": null
     },
     "segegob-noticias": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2367,7 +2355,7 @@
       "items_seen": 0,
       "items_new": 0,
       "items_updated": 0,
-      "error": "FetchError: GET https://msgg.gob.cl/wp/feed/: HTTPSConnectionPool(host='msgg.gob.cl', port=443): Max retries exceeded with url: /wp/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msgg.gob.cl', port=443) at 0x7fd24e71d340>, 'Connection to msgg.gob.cl timed out. (connect timeout=8)'))"
+      "error": "FetchError: GET https://msgg.gob.cl/wp/feed/: HTTPSConnectionPool(host='msgg.gob.cl', port=443): Max retries exceeded with url: /wp/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msgg.gob.cl', port=443) at 0x7f969900d6a0>, 'Connection to msgg.gob.cl timed out. (connect timeout=8)'))"
     },
     "press-special-itsitio": {
       "last_attempt_at": "2026-12-09T19:24:11Z",
@@ -2404,16 +2392,16 @@
       "error": null
     },
     "press-general-mostrador": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 7,
       "rss_diagnostics": null,
-      "items_new": 1,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
@@ -2432,21 +2420,21 @@
       "error": null
     },
     "press-general-biobio": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 3,
+      "items_seen": 2,
       "rss_diagnostics": null,
-      "items_new": 2,
+      "items_new": 0,
       "items_updated": 0,
       "error": null
     },
     "gobierno-noticias": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -2561,10 +2549,10 @@
       "error": null
     },
     "press-special-veredictum": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -2601,10 +2589,10 @@
       "error": null
     },
     "press-special-energiaestrategica": {
-      "last_attempt_at": "2026-12-09T19:24:11Z",
+      "last_attempt_at": "2026-12-09T23:35:03Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-09T19:24:11Z",
+      "last_success_at": "2026-12-09T23:35:03Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -3707,18 +3695,10 @@
   },
   "rss_diagnostics": {
     "guild-acti": {
-      "received": 10,
-      "topic_discarded": 4,
-      "country_discarded": 0,
-      "invalid": 0,
-      "accepted": 6
+      "not_modified": true
     },
     "guild-chiledata": {
-      "received": 10,
-      "topic_discarded": 2,
-      "country_discarded": 0,
-      "invalid": 0,
-      "accepted": 8
+      "not_modified": true
     },
     "economia-noticias": {
       "received": 10,
@@ -3743,10 +3723,10 @@
     },
     "pisapapeles-rss": {
       "received": 10,
-      "topic_discarded": 8,
+      "topic_discarded": 9,
       "country_discarded": 0,
       "invalid": 0,
-      "accepted": 2
+      "accepted": 1
     },
     "press-general-ciper": {
       "received": 16,
@@ -3757,24 +3737,20 @@
     },
     "press-special-dpl": {
       "received": 10,
-      "topic_discarded": 6,
-      "country_discarded": 4,
+      "topic_discarded": 3,
+      "country_discarded": 7,
       "invalid": 0,
       "accepted": 0
     },
     "press-special-telesemana": {
-      "received": 10,
-      "topic_discarded": 2,
-      "country_discarded": 7,
-      "invalid": 0,
-      "accepted": 1
+      "not_modified": true
     },
     "press-general-chocale": {
       "received": 10,
-      "topic_discarded": 6,
+      "topic_discarded": 7,
       "country_discarded": 0,
       "invalid": 0,
-      "accepted": 4
+      "accepted": 3
     },
     "cplt-noticias": {
       "received": 10,
@@ -3785,10 +3761,10 @@
     },
     "press-general-df": {
       "received": 50,
-      "topic_discarded": 45,
+      "topic_discarded": 46,
       "country_discarded": 0,
       "invalid": 0,
-      "accepted": 5
+      "accepted": 4
     },
     "guild-derechos-digitales": {
       "received": 2,
