@@ -1,5 +1,47 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=89146",
+    "title": "California presenta ley para regular la IA más potente",
+    "url": "https://veredictum.cl/california-presenta-ley-para-regular-la-ia-mas-potente/",
+    "content_hash": "19f8cd38ad7011a80ba3460e8f82075bfe8862782af2b96d3a0a39e509759d69",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279714",
+    "title": "NVIDIA detalla sus cinco redes para sistemas de inteligencia artificial",
+    "url": "https://pisapapeles.net/cinco-redes-de-nvidia-sistemas-ia/",
+    "content_hash": "4608db6b2278c9f70793d58f274c4ffa7fd34a7bfde1320ace35af524e97bb3b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329580",
+    "title": "El 48% de los chilenos pasa 5 horas o más al día en internet",
+    "url": "https://chocale.cl/2026/12/el-48-de-los-chilenos-pasa-5-horas-o-mas-al-dia-en-internet/",
+    "content_hash": "876014715afe5b9b4d684efbe77245d6cc457b321282b626a81c258ff0faa34b",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279750",
+    "title": "Google lanza Nano Banana 3 con nuevas herramientas para editar imágenes desde Gemini",
+    "url": "https://pisapapeles.net/google-lanza-nano-banana-3-con-nuevas-herramientas-para-editar-imagenes-desde-gemini/",
+    "content_hash": "b5868bf5df0772c9597b2aace9397ff0b7b0f233411adcc837d3f84b9821d1a7",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=89077",
+    "title": "Microsoft pide límites legales para la IA peligrosa",
+    "url": "https://veredictum.cl/microsoft-pide-limites-legales-para-la-ia-peligrosa/",
+    "content_hash": "092f0dee5b22c21d846fb2d2891c0ac00c2910aed51755876dcdff3073f59d17",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "guild-acti:https://acti.cl/?p=4414",
+    "title": "Tech Awards 2026 reconoció seis iniciativas que están transformando Chile a través de la tecnología y la innovación",
+    "url": "https://acti.cl/tech-awards-acti-2026-reconocio-seis-iniciativas-que-estan-transformando-chile-a-traves-de-la-tecnologia-y-la-innovacion/",
+    "content_hash": "c358f4b8e4fb81e3880cdd8cb0653ca7e99f0db1a589d4b6ff22d885a03c8f20",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-ciper:https://www.ciperchile.cl/?p=202757",
     "title": "Cuando ChatGPT resume lo que dicen los compañeros, ¿qué se pierde?",
     "url": "https://www.ciperchile.cl/2026/12/08/cuando-chatgpt-resume-lo-que-dicen-los-companeros-que-se-pierde/",
@@ -787,7 +829,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "1407115213c67ad59486cd1032a51b597097f704ef9082720d5c29d1b869a66b",
+    "content_hash": "83f29d7e81e83d9b8a29c4d3b9617875169c2d3b255950251b75504efd070835",
     "reason": "editorial_review_required"
   },
   {
@@ -3314,7 +3356,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "f2891591824c7e2af915aca05d631fc64aa1db485c850597c86d279fe9efc381",
+    "content_hash": "653571fffb699936d4a2da22eeaf1e79838d5694e6812a22023e53cc9f730d72",
     "reason": "editorial_review_required"
   },
   {

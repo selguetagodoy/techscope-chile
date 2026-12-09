@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 79,
+  "count": 80,
   "items": [
+    {
+      "slug": "3999e698cf68f99aab7086bd",
+      "title": "NVIDIA detalla sus cinco redes para sistemas de inteligencia artificial",
+      "official_title": "NVIDIA detalla sus cinco redes para sistemas de inteligencia artificial",
+      "type": "noticia",
+      "date": "2026-12-08",
+      "date_label": "Publicado: 8 dic 2026, 19:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: NVIDIA detalla sus cinco redes para sistemas de inteligencia artificial Gilad Shainer explicó en GTC Washington las cinco redes de NVIDIA y qué logró Lambda al integrar la óptica en sus switches. Lee la nota original en el siguiente link: NVIDIA detalla sus",
+      "url": "https://pisapapeles.net/cinco-redes-de-nvidia-sistemas-ia/"
+    },
     {
       "slug": "d43170d973e4446c5c68be03",
       "title": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",

@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T01:16:10Z",
-  "period_start": "2026-12-02T01:16:10Z",
-  "period_end": "2026-12-09T01:16:10Z",
+  "generated_at": "2026-12-09T03:44:40Z",
+  "period_start": "2026-12-02T03:44:40Z",
+  "period_end": "2026-12-09T03:44:40Z",
   "coverage": "parcial",
-  "item_count": 44,
+  "item_count": 40,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,18 +67,6 @@
       "regulatory_item": null
     },
     {
-      "id": "enap-comunicados:curated:enap-ignis-magallanes-data-centers-20261202",
-      "title": "ENAP e IGNIS evaluarán suministro para data centers en Magallanes",
-      "summary": "El 2 de diciembre ENAP informó la firma de un memorando no vinculante con IGNIS. Evaluarán la factibilidad técnico-económica de combinar energía eólica y generación a gas natural para futuros centros de datos, incluido el posible uso de infraestructura existente. No implica una inversión aprobada ni el ingreso de un proyecto al SEIA.",
-      "url": "https://www.enap.cl/sala-de-prensa/enap-firma-un-memorandum-de-entendimiento-con-ignis-para-evaluar-el-abastecimiento-energetico-de-data-centers",
-      "organization": "Empresa Nacional del Petróleo (ENAP)",
-      "published_at": "2026-12-02",
-      "last_change_at": "2026-12-02T21:49:01Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
       "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
       "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
@@ -86,6 +74,18 @@
       "organization": "El Desconcierto",
       "published_at": "2026-12-03",
       "last_change_at": "2026-12-03",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "title": "ENAP firma acuerdo con compañía de origen español para evaluar el abastecimiento energético de data centers en la Región de Magallanes",
+      "summary": "La estatal selló un memorando de entendimiento con Ignis, que permitirá analizar la factibilidad técnico-económica de un proyecto para proveer de energía a futuros centros de datos",
+      "url": "https://www.df.cl/empresas/energia/enap-firma-acuerdo-con-compania-de-origen-espanol-para-evaluar-el",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-02T12:43:26Z",
+      "last_change_at": "2026-12-02T15:05:29Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
