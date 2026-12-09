@@ -1,7 +1,40 @@
 {
   "sector": "telecomunicaciones",
-  "count": 188,
+  "count": 192,
   "items": [
+    {
+      "slug": "74b9f60c402b4f84582d1522",
+      "title": "El 5G se acerca al liderazgo global en 2027 mientras asoma el 6G y persisten las brechas regionales",
+      "official_title": "El 5G se acerca al liderazgo global en 2027 mientras asoma el 6G y persisten las brechas regionales",
+      "type": "noticia",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026, 16:14 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "A seis años de que comenzó a publicarse el Ericsson Mobility Report, la tendencia de la industria se muestra en sintonía con las predicciones de actualización tecnológica y adopción, aunque también se reflejan las diferencias estructurales",
+      "url": "https://www.telesemana.com/blog/2026/12/09/el-5g-se-acerca-al-liderazgo-global-en-2027-mientras-asoma-el-6g-y-persisten-las-brechas-regionales/"
+    },
+    {
+      "slug": "2190ac56aa7d70815794382d",
+      "title": "NVIDIA presenta Aerial Sense para detectar objetos con señales 5G",
+      "official_title": "NVIDIA presenta Aerial Sense para detectar objetos con señales 5G",
+      "type": "noticia",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026, 12:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: NVIDIA presenta Aerial Sense para detectar objetos con señales 5G El software de código abierto reúne datos y aplicaciones de ejemplo para que los desarrolladores puedan probar la detección en sus redes inalámbricas. Lee la nota original en el siguiente lin",
+      "url": "https://pisapapeles.net/aerial-sense-nvidia-deteccion-objetos-5g/"
+    },
+    {
+      "slug": "3b82c45e7d292a7b03527382",
+      "title": "SUBTEL modifica la concesión de Interluz para la conectividad escolar en el Maule",
+      "official_title": "SUBTEL modifica la concesión de Interluz para la conectividad escolar en el Maule",
+      "type": "norma",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026",
+      "organization": "Subsecretaría de Telecomunicaciones",
+      "summary": "El Decreto Exento N.º 1.323 modifica las soluciones de acceso para recintos de la zona 42 de Conectividad para la Educación 2030. Comprende cambios a fibra óptica, nuevos nodos y bajas de recintos; no acredita obras ejecutadas.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/02/2914428.pdf"
+    },
     {
       "slug": "d43170d973e4446c5c68be03",
       "title": "OpenAI y Anthropic restringen acceso a sus hallazgos tras descubrir debilidades en la seguridad de Internet",
@@ -23,6 +56,17 @@
       "organization": "BioBioChile",
       "summary": "",
       "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/07/openai-y-anthropic-detectan-debilidades-en-los-sistemas-criptograficos-que-protegen-internet.shtml"
+    },
+    {
+      "slug": "b7866c40ad19cf5f9aa7eaaa",
+      "title": "Servicio de conectividad a Internet y Telefonía IP",
+      "official_title": "Servicio de conectividad a Internet y Telefonía IP",
+      "type": "licitacion",
+      "date": "2026-12-04",
+      "date_label": "Publicado: 4 dic 2026, 12:58 h de Chile",
+      "organization": "SERVICIO LOCAL DE EDUCACION PUBLICA DE VALPARAISO",
+      "summary": "El Servicio Local de Educación Pública de Valparaíso requiere contratar un servicio integral de conectividad a Internet y Telefonía IP para los establecimientos educacionales que forman parte de su red, de conformidad con los requerimientos, condiciones y especificaciones establecidos en las Bases Administrativas, Bases Técnicas y sus respectivos anexos.",
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1172239-25-LR26"
     },
     {
       "slug": "12080477eec0ce8066b94da1",
@@ -351,7 +395,7 @@
       "date": "2026-11-17",
       "date_label": "Publicado: 17 nov 2026, 12:02 h de Chile",
       "organization": "I MUNICIPALIDAD DE SAN CLEMENTE | DEPARTAMENTO SALUD MUNICIPALIDAD DE SAN CLEMENTE",
-      "summary": "SE REQUIERE LA ADQUISICIÓN INTERNET BANDA ANCHA SATELITAL",
+      "summary": "SE REQUIERE LA ADQUISICIÓN INTERNET BANDA ANCHA SATELITAL El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4401-69-LE26"
     },
     {

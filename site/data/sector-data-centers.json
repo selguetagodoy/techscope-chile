@@ -1,7 +1,29 @@
 {
   "sector": "data-centers",
-  "count": 34,
+  "count": 36,
   "items": [
+    {
+      "slug": "13903851c8b83a6e683e62d2",
+      "title": "Chile Data Centers distingue iniciativas que impulsan el talento técnico, el emprendimiento digital y la cultura",
+      "official_title": "Chile Data Centers distingue iniciativas que impulsan el talento técnico, el emprendimiento digital y la cultura",
+      "type": "noticia",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026, 10:32 h de Chile",
+      "organization": "Chile Data Centers",
+      "summary": "En el marco de su segundo aniversario, la asociación reconoció a proyectos de formación técnica, emprendimiento digital y fortalecimiento cultural que se desarrollaron en distintas comunas del país.",
+      "url": "https://www.chiledatacenters.com/chile-data-centers-distingue-iniciativas-que-impulsan-el-talento-tecnico-el-emprendimiento-digital-y-la-cultura/"
+    },
+    {
+      "slug": "68ab79cdf002e56fb1f4aaff",
+      "title": "La contaminación de los data centers ya se puede medir desde el espacio, según un estudio del MIT",
+      "official_title": "La contaminación de los data centers ya se puede medir desde el espacio, según un estudio del MIT",
+      "type": "noticia",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026, 09:00 h de Chile",
+      "organization": "BioBioChile",
+      "summary": "",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/medio-ambiente-cyt/2026/12/09/la-contaminacion-de-los-data-centers-ya-se-puede-medir-desde-el-espacio-segun-un-estudio-del-mit.shtml"
+    },
     {
       "slug": "255ab1bdcb7ee42e63c78840",
       "title": "Qué hay detrás del interés de Enap por el negocio de los data centers en Magallanes (y su potencial a nivel país)",
