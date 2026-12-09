@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-09T20:44:06.963109+00:00",
+  "generated_at": "2026-12-09T22:45:34.803047+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 41
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 40
+      "count": 41
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -9364,7 +9364,7 @@
       "undersecretary": "Subsecretaría de Transportes",
       "title": "Aprueba reglamento de la Ley N° 21.553, que regula a las aplicaciones de transporte remunerado de pasajeros y los servicios que a través de ellas se presten y deja sin efecto el decreto supremo N° 1, de 2024, del Ministerio de Transportes y Telecomunicaciones.",
       "entry_date": "2026-12-01",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-04-27",
@@ -9453,17 +9453,54 @@
           "unit": "División de Infraestructura y Regulación - Comité de Transportes",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-03",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-03",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-04",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación - Jefatura",
+          "observation": "Documento enviado al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-09",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón con alcances, oficio N° 234176, de la CGR, y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/TR+Alc+Dto+95-2026+Sub+Transportes.pdf/6763d6e0-ebdf-e186-6d26-1c5b0ed4d03e"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-12-01",
-        "action": "Análisis",
-        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-09",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
         "documents": []
       },
       "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "fdef7d3716d3610fed7e",
@@ -11474,30 +11511,17 @@
   ],
   "changes": [
     {
-      "id": "129b73da4ef4bce56d36",
-      "title": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano.",
-      "status": "En trámite",
+      "id": "51d5d9b88480b33f8b44",
+      "title": "Aprueba reglamento de la Ley N° 21.553, que regula a las aplicaciones de transporte remunerado de pasajeros y los servicios que a través de ellas se presten y deja sin efecto el decreto supremo N° 1, de 2024, del Ministerio de Transportes y Telecomunicaciones.",
+      "status": "Tramitado",
       "last_action": {
-        "date": "2026-12-07",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-09",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
         "documents": []
       },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    },
-    {
-      "id": "9040f164b0610e9502cc",
-      "title": "Reglamento que regula el acceso, uso y funcionamiento del Sistema de Información Unificado de Permisos Sectoriales, según lo dispuesto en la Ley N° 21.770, que establece una ley marco de autorizaciones sectoriales e introduce modificaciones a los cuerpos legales que indica",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-12-07",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     }
   ],
   "baseline": false
