@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T19:29:14Z",
-  "period_start": "2026-12-02T19:29:14Z",
-  "period_end": "2026-12-09T19:29:14Z",
+  "generated_at": "2026-12-09T20:44:07Z",
+  "period_start": "2026-12-02T20:44:07Z",
+  "period_end": "2026-12-09T20:44:07Z",
   "coverage": "parcial",
-  "item_count": 38,
+  "item_count": 36,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,18 +67,6 @@
       "regulatory_item": null
     },
     {
-      "id": "fne-rss:https://www.fne.gob.cl/?p=106774",
-      "title": "Resolución de archivo sobre informe a SUBTEL sobre solicitud de Entel Telefonía Local S.A. de adicionar prestaciones a concesiones de servicio público telefónico.",
-      "summary": "",
-      "url": "https://www.fne.gob.cl/resolucion-de-archivo-sobre-informe-a-subtel-sobre-solicitud-de-entel-telefonia-local-s-a-de-adicionar-prestaciones-a-concesiones-de-servicio-publico-telefonico/",
-      "organization": "Fiscalía Nacional Económica",
-      "published_at": "2026-12-02T20:32:56Z",
-      "last_change_at": "2026-12-02T21:54:18Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "diario-oficial:CVE-2914428",
       "title": "SUBTEL modifica la concesión de Interluz para la conectividad escolar en el Maule",
       "summary": "El Decreto Exento N.º 1.323 modifica las soluciones de acceso para recintos de la zona 42 de Conectividad para la Educación 2030. Comprende cambios a fibra óptica, nuevos nodos y bajas de recintos; no acredita obras ejecutadas.",
@@ -98,6 +86,18 @@
       "organization": "El Desconcierto",
       "published_at": "2026-12-03",
       "last_change_at": "2026-12-03",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
+      "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
+      "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
+      "url": "http://www.df.cl/df-sud/millicom-da-su-primer-paso-al-mando-de-entel-peru-y-designa-a-nuevo-ceo",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-04T12:41:00Z",
+      "last_change_at": "2026-12-04T13:02:26Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

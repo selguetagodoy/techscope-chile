@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T19:24:11.709066+00:00",
+  "generated_at": "2026-12-09T20:44:06.963109+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 39
+      "count": 41
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -14,7 +14,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 55
+      "count": 53
     }
   ],
   "items": [
@@ -8454,8 +8454,8 @@
       "ministry": "Ministerio de Salud",
       "undersecretary": "Subsecretaría de Salud Pública",
       "title": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano.",
-      "entry_date": "2026-09-11",
-      "status": "Retirado por Ministerio",
+      "entry_date": "2026-12-07",
+      "status": "En trámite",
       "history": [
         {
           "date": "2026-05-27",
@@ -8547,19 +8547,40 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/30841033/Retiro+N%C2%B0+3026+dto45salud.pdf/edede9e5-9f2a-c776-4856-f29983529b7a"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "3er Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/Dto+45-2026+Sub+Salud+3er+ingreso.pdf/e96365c5-4cfe-b8c3-8931-ad37a71bf896"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-10-26",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3026, de 22/10/2026, del Ministerio de Salud",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/30841033/Retiro+N%C2%B0+3026+dto45salud.pdf/edede9e5-9f2a-c776-4856-f29983529b7a"
-        ]
+        "date": "2026-12-07",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     },
     {
       "id": "12e8e3fa4f20b7e6b064",
@@ -8717,8 +8738,8 @@
       "ministry": "Ministerio de Economía, Fomento y Turismo",
       "undersecretary": "Subsecretaría de Economía",
       "title": "Reglamento que regula el acceso, uso y funcionamiento del Sistema de Información Unificado de Permisos Sectoriales, según lo dispuesto en la Ley N° 21.770, que establece una ley marco de autorizaciones sectoriales e introduce modificaciones a los cuerpos legales que indica",
-      "entry_date": "2026-08-07",
-      "status": "Retirado por Ministerio",
+      "entry_date": "2026-12-07",
+      "status": "En trámite",
       "history": [
         {
           "date": "2026-08-07",
@@ -8760,19 +8781,40 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31144092/Reuni%C3%B3n+dto74eco.pdf/2753447c-eb22-b985-7f8d-41d072b83bfd"
           ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "2° Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Reglamento que regula el acceso, uso y funcionamiento del Sistema de Información Unificado de Permisos Sectoriales, según lo dispuesto en la Ley N° 21.770, que establece una ley marco de autorizaciones sectoriales e introduce modificaciones a los cuerpos legales que indica",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/Dto+74-2026+Sub+Econom%C3%ADa+2%C2%B0+ing.pdf/15e916f7-38da-07ef-b3e0-280028c09d6f"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-05",
-        "action": "Reunión",
+        "date": "2026-12-07",
+        "action": "Análisis",
         "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Economía, Fomento y Turismo.",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Reuni%C3%B3n+dto74eco.pdf/2753447c-eb22-b985-7f8d-41d072b83bfd"
-        ]
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
       },
       "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     },
     {
       "id": "6d5a64330fc7f2c6dd92",
@@ -11430,6 +11472,33 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "129b73da4ef4bce56d36",
+      "title": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-07",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "9040f164b0610e9502cc",
+      "title": "Reglamento que regula el acceso, uso y funcionamiento del Sistema de Información Unificado de Permisos Sectoriales, según lo dispuesto en la Ley N° 21.770, que establece una ley marco de autorizaciones sectoriales e introduce modificaciones a los cuerpos legales que indica",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-07",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }
