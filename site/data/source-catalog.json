@@ -41,7 +41,7 @@
       "name": "Ministerio de Ciencia · noticias, estudios y convocatorias",
       "url": "https://www.minciencia.gob.cl/noticias/",
       "category": "Regulatorio",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "ANCI · noticias RSS y API pública documentada",
@@ -71,7 +71,7 @@
       "name": "SERNAC · circulares interpretativas",
       "url": "https://www.sernac.cl/portal/618/w3-propertyvalue-21072.html",
       "category": "Regulatorio",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "FNE · RSS de noticias, estudios y actuaciones",
@@ -95,7 +95,7 @@
       "name": "CMF · normas y normativa en consulta",
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa.php?tpl=alt",
       "category": "Regulatorio",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "Banco Central · API BDE e informes de pagos",
@@ -335,13 +335,13 @@
       "name": "TDLC · noticias y actuaciones",
       "url": "https://www.tdlc.cl/noticias/",
       "category": "Competencia / Telecomunicaciones",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "CMF · normativa en consulta",
       "url": "https://www.cmfchile.cl/portal/normativa/624/w4-propertyvalue-49317.html",
       "category": "Economía digital / Ciberseguridad",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "Secretaría de Gobierno Digital · WikiGuías",
@@ -353,7 +353,7 @@
       "name": "CSIRT Nacional · RSS oficial de alertas",
       "url": "https://csirt.gob.cl/rss/alertas",
       "category": "Ciberseguridad",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "SEA · criterios de evaluación ambiental",
