@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T01:24:51.569496+00:00",
+  "generated_at": "2026-12-10T05:39:51.820560+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
-      "status": "ok",
-      "count": 40
+      "status": "error",
+      "error": "ReadTimeout"
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",

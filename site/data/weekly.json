@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T01:24:52Z",
-  "period_start": "2026-12-03T01:24:52Z",
-  "period_end": "2026-12-10T01:24:52Z",
+  "generated_at": "2026-12-10T05:39:52Z",
+  "period_start": "2026-12-03T05:39:52Z",
+  "period_end": "2026-12-10T05:39:52Z",
   "coverage": "parcial",
-  "item_count": 36,
+  "item_count": 34,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -79,18 +79,6 @@
       "regulatory_item": null
     },
     {
-      "id": "press-manual-eldesconcierto:puchuncavi-lampa-20261203",
-      "title": "Prensa informa antecedentes de proyectos de data centers en Puchuncaví y Lampa",
-      "summary": "El Desconcierto informa capacidades de 200 MW y 80 MW respectivamente. La pertinencia PERTI-2026-12080 de Puchuncaví figura en un índice secundario como ingresada el 26 de noviembre y en análisis. Las cifras son atribuidas a prensa; no se verificó el expediente oficial ni el tipo de potencia, no equivalen a MW TI ni a capacidad operativa.",
-      "url": "https://eldesconcierto.cl/medio-ambiente/en-puchuncavi-y-lampa-detectan-dos-nuevos-data-centers-que-buscan-instalarse-evaluacion-ambiental-n5464620",
-      "organization": "El Desconcierto",
-      "published_at": "2026-12-03",
-      "last_change_at": "2026-12-03",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204085257.html",
       "title": "Millicom da su primer paso al mando de Entel Perú y designa a nuevo CEO",
       "summary": "Fernando Montoya, quien hasta hace poco lideraba la operación del grupo en Uruguay, anunció su llegada al mercado peruano y destacó el potencial del negocio.",
@@ -98,6 +86,18 @@
       "organization": "Diario Financiero Online",
       "published_at": "2026-12-04T12:41:00Z",
       "last_change_at": "2026-12-04T13:02:26Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209094528.html",
+      "title": "Legaltech Magnar abre oficina en Brasil y alista aterrizaje en México",
+      "summary": "La startup chilena de inteligencia artificial instaló un equipo de siete personas en São Paulo y apunta a superar los 70 mil usuarios en ese país en 2027. Ese año también se instal",
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/legaltech-magnar-abre-oficina-en-brasil-y-alista-aterrizaje-en-mexico",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-09T13:43:23Z",
+      "last_change_at": "2026-12-09T19:24:11Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

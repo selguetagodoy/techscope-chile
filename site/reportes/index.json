@@ -1,5 +1,39 @@
 [
   {
+    "report_id": "20261210-daily",
+    "kind": "daily",
+    "title": "Corte del 10 de diciembre",
+    "generated_at": "2026-12-10T05:39:52Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-09T05:39:52Z",
+    "period_end": "2026-12-10T05:39:52Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209094528.html",
+      "guild-chiledata:https://www.chiledatacenters.com/?p=22117"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 8,
+    "agenda_ids": [
+      "agenda-3e39a392ad80a1e9",
+      "agenda-7bca050c351c163d",
+      "goblab-ia-20261215",
+      "agenda-1e81b637a9f81043",
+      "agenda-98fda2665fd9ff0f",
+      "anda-ia-20261215",
+      "agenda-9f26f860fcaba06b",
+      "agenda-67c22e36a368c462"
+    ],
+    "record_item_count": 2,
+    "regulatory_item_count": 0,
+    "item_count": 2,
+    "markdown_url": "reportes/2026/12/20261210-daily.md",
+    "text_url": "reportes/2026/12/20261210-daily.txt",
+    "html_url": "reportes/2026/12/20261210-daily.html",
+    "csv_url": "reportes/2026/12/20261210-daily.csv",
+    "pdf_url": "reportes/2026/12/20261210-daily.pdf"
+  },
+  {
     "report_id": "20261209-daily",
     "kind": "daily",
     "title": "Corte del 9 de diciembre",
