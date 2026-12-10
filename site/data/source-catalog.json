@@ -23,13 +23,13 @@
       "name": "Diario Oficial de la República de Chile",
       "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "SUBTEL · normativa, noticias y consultas",
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Ministerio de Transportes y Telecomunicaciones",
@@ -41,7 +41,7 @@
       "name": "Ministerio de Ciencia · noticias, estudios y convocatorias",
       "url": "https://www.minciencia.gob.cl/noticias/",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "ANCI · noticias RSS y API pública documentada",
@@ -71,13 +71,13 @@
       "name": "SERNAC · circulares interpretativas",
       "url": "https://www.sernac.cl/portal/618/w3-propertyvalue-21072.html",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "FNE · RSS de noticias, estudios y actuaciones",
       "url": "https://www.fne.gob.cl/feed/",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "TDLC · sentencias y archivo jurisprudencial",
@@ -95,7 +95,7 @@
       "name": "CMF · normas y normativa en consulta",
       "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa.php?tpl=alt",
       "category": "Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Banco Central · API BDE e informes de pagos",
@@ -299,7 +299,7 @@
       "name": "Pisapapeles · prensa tecnológica chilena",
       "url": "https://pisapapeles.net/feed/",
       "category": "Especializada TIC y Telco",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "ACTI · publicaciones gremiales",
@@ -335,13 +335,13 @@
       "name": "TDLC · noticias y actuaciones",
       "url": "https://www.tdlc.cl/noticias/",
       "category": "Competencia / Telecomunicaciones",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "CMF · normativa en consulta",
       "url": "https://www.cmfchile.cl/portal/normativa/624/w4-propertyvalue-49317.html",
       "category": "Economía digital / Ciberseguridad",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Secretaría de Gobierno Digital · WikiGuías",
@@ -353,7 +353,7 @@
       "name": "CSIRT Nacional · RSS oficial de alertas",
       "url": "https://csirt.gob.cl/rss/alertas",
       "category": "Ciberseguridad",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "SEA · criterios de evaluación ambiental",
@@ -425,7 +425,7 @@
       "name": "Diario Financiero / DF MAS",
       "url": "https://www.df.cl/",
       "category": "Prensa económica y política",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Pulso · La Tercera",
@@ -455,19 +455,19 @@
       "name": "Chocale",
       "url": "https://chocale.cl/feed/",
       "category": "Prensa económica y política",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "DPL News",
       "url": "https://dplnews.com/feed/",
       "category": "Especializada TIC y Telco",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "TeleSemana",
       "url": "https://www.telesemana.com/feed/",
       "category": "Especializada TIC y Telco",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Data Center Dynamics · Chile",
@@ -557,7 +557,7 @@
       "name": "SUBTEL · Concesiones y permisos",
       "url": "https://www.subtel.gob.cl/concesiones-y-permisos/",
       "category": "Homologaciones y certificaciones",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "SEC · Sistema de certificación de productos",

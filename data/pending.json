@@ -1,5 +1,40 @@
 [
   {
+    "id": "diario-oficial:CVE-2911464",
+    "title": "Decreto exento número 80, de 2026.- Establece nuevo orden de subrogación en el cargo de Subsecretario de Ciencia, Tecnología, Conocimiento e Innovación y deja sin efecto decreto N° 72 exento, de 2026",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911464.pdf",
+    "content_hash": "8a5101a1119dee208b0b3f66913ae737e3a3b04ad2cfda5b8690942f30dc8dd1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911273",
+    "title": "Decreto número 23, de 2026.- Nombra a don Francisco Javier Broudissond Cotaipi en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Tarapacá",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911273.pdf",
+    "content_hash": "d25dc8ef167cc029ea5331b5bed8d01183c75dd70b2b5bdb73e4ce0c63e26165",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911267",
+    "title": "Decreto número 27, de 2026.- Nombra a doña Macarena Alejandra San Martín Freire en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Maule",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911267.pdf",
+    "content_hash": "640b7fee9194a044df06bde1b60c1cbbc953c2baa7906e51091e2b782c57abbd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911255",
+    "title": "Decreto número 28, de 2026.- Nombra a don Pedro Enrique Ramírez Glade en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911255.pdf",
+    "content_hash": "b19550a72f47b91100a2ced94d56bafba3b3dde1786298c20ffbf9ab5f72b419",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=89543",
+    "title": "IA: Microsoft urge ley de seguridad",
+    "url": "https://veredictum.cl/ia-microsoft-urge-ley-de-seguridad/",
+    "content_hash": "4aa077afbb9ccebb1da2e40cfa47fc6f9864a861d2dd2c1fb6c6520b874bac52",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209121948.html",
     "title": "¿Son dependientes o independientes? La DT deja atrás doctrina de la era Boric y redefine los criterios de dependencia laboral en trabajadores de aplicaciones",
     "url": "http://www.df.cl/economia-y-politica/laboral-personas/son-dependientes-o-independientes-la-dt-deja-atras-doctrina-de-la-era",
@@ -1144,7 +1179,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "e1db331b6c2744271e6a9e0f1862f9b953729c45cfb058165e17e37118897251",
+    "content_hash": "2e741c36627ee5c9b54c42f30c07932befad802f7d6782be354ced0442e68964",
     "reason": "editorial_review_required"
   },
   {
@@ -3671,7 +3706,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "ffc5641025b8ff7f39ddf2a8fed553a3a24d11544b2ec430067eb11e65b6e7f6",
+    "content_hash": "52148434b3c6de8a11ccc0ea3c51eb594068c5e6e7a9133b0e51344990fe47b1",
     "reason": "editorial_review_required"
   },
   {
