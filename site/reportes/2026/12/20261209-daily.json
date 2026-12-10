@@ -2,17 +2,16 @@
   "report_id": "20261209-daily",
   "kind": "daily",
   "title": "Corte del 9 de diciembre",
-  "generated_at": "2026-12-09T19:29:13Z",
+  "generated_at": "2026-12-10T01:24:51Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-08T19:29:13Z",
-  "period_end": "2026-12-09T19:29:13Z",
+  "period_start": "2026-12-09T01:24:51Z",
+  "period_end": "2026-12-10T01:24:51Z",
   "coverage": "cobertura parcial",
   "record_ids": [
     "diario-oficial:CVE-2910960",
     "diario-oficial:CVE-2914428",
     "press-general-df:http://www.df.cl/noticias/site/artic/20261209/pags/20261209094528.html",
-    "guild-chiledata:https://www.chiledatacenters.com/?p=22117",
-    "press-general-exante:https://www.ex-ante.cl/?p=392656"
+    "guild-chiledata:https://www.chiledatacenters.com/?p=22117"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 8,
@@ -26,9 +25,9 @@
     "agenda-98fda2665fd9ff0f",
     "anda-ia-20261215"
   ],
-  "record_item_count": 5,
+  "record_item_count": 4,
   "regulatory_item_count": 0,
-  "item_count": 5,
+  "item_count": 4,
   "markdown_url": "reportes/2026/12/20261209-daily.md",
   "text_url": "reportes/2026/12/20261209-daily.txt",
   "html_url": "reportes/2026/12/20261209-daily.html",
