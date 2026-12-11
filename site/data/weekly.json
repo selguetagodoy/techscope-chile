@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T09:51:32Z",
-  "period_start": "2026-12-04T09:51:32Z",
-  "period_end": "2026-12-11T09:51:32Z",
+  "generated_at": "2026-12-11T23:22:35Z",
+  "period_start": "2026-12-04T23:22:35Z",
+  "period_end": "2026-12-11T23:22:35Z",
   "coverage": "parcial",
-  "item_count": 29,
+  "item_count": 19,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -31,18 +31,6 @@
       "regulatory_item": null
     },
     {
-      "id": "anci-news:curated:cics-mfa-20261204",
-      "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
-      "summary": "La ANCI informó el 4 de diciembre que el Comité acordó avanzar en la implementación de autenticación multifactor en los servicios de las carteras participantes. La medida anticipa un estándar obligatorio que la Agencia prepara para 2027; no es una nueva obligación ya vigente.",
-      "url": "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/",
-      "organization": "Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-04T15:22:00Z",
-      "last_change_at": "2026-12-05T02:05:14Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
       "id": "press-general-ciper:https://www.ciperchile.cl/?p=202740",
       "title": "Lo que el acuerdo de Lincolao con OpenAI revela sobre los conservadurismos chilenos",
       "summary": "La entrada Lo que el acuerdo de Lincolao con OpenAI revela sobre los conservadurismos chilenos se publicó primero en CIPER Chile .",
@@ -52,6 +40,18 @@
       "last_change_at": "2026-12-07T02:14:30Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:AVC26-00756",
+      "title": "\"NemesIIS\" (Microsoft .NET Framework) - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00756/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-11T13:26:00Z",
+      "last_change_at": "2026-12-11T23:19:40Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
       "regulatory_item": null
     },
     {
@@ -79,24 +79,24 @@
       "regulatory_item": null
     },
     {
+      "id": "guild-acti:https://acti.cl/?p=4427",
+      "title": "Diario Financiero destaca discurso de Francisco Guzmán en ACTIVA 26",
+      "summary": "En el marco de ACTIVA 26, el Encuentro Anual de Socios de ACTI, el presidente del gremio, Francisco Guzmán, planteó la necesidad de que Chile avance hacia una regulación de inteligencia artificial que promueva la innovación, la inversión y",
+      "url": "https://acti.cl/diario-financiero-destaca-discurso-de-francisco-guzman-en-activa-26/",
+      "organization": "ACTI",
+      "published_at": "2026-12-11T19:15:39Z",
+      "last_change_at": "2026-12-11T23:19:40Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=340180",
       "title": "De la escuela rural a la infraestructura digital: el legado vigente de Gabriela Mistral",
       "summary": "Rodrigo Ramírez Pino – Presidente de la Cámara Chilena de Infraestructura Digital El 10 de diciembre conmemoramos 81 años desde que Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, convirtiéndose en la primera figura de la li",
       "url": "https://dplnews.com/de-la-escuela-rural-a-la-infraestructura-digital-el-legado-vigente-de-gabriela-mistral/",
       "organization": "DPL News",
       "published_at": "2026-12-11T00:09:18Z",
-      "last_change_at": "2026-12-11T01:44:22Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "title": "\"Contradice el marco legal\": TDLC rechaza otra vez la consulta de Movistar contra Entel",
-      "summary": "La telco se opone a la autorización de Subtel que permite a Entel usar 50 MHz adicionales de la Banda 3,5 GHz para servicios móviles. Según el tribunal, revisarla por esa vía es in",
-      "url": "https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-10T21:48:42Z",
       "last_change_at": "2026-12-11T01:44:22Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",

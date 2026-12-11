@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T09:51:30.961023+00:00",
+  "generated_at": "2026-12-11T23:19:40.024614+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 40
+      "count": 42
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -14,7 +14,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 53
+      "count": 52
     }
   ],
   "items": [
@@ -666,14 +666,25 @@
           "unit": "División de Infraestructura y Regulación - Comité de Transportes",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Prórroga",
+          "unit": "División de Infraestructura y Regulación-Comité de Transportes",
+          "observation": "Se prorroga el plazo para la toma de razón del documento, mediante la resolución exenta N° 2875, de la CGR",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/Res+exe+2875-26.pdf/b140fd89-6082-80d3-5096-3d06a96ea820"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-18",
-        "action": "Análisis",
-        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
+        "date": "2026-12-07",
+        "action": "Prórroga",
+        "unit": "División de Infraestructura y Regulación-Comité de Transportes",
+        "observation": "Se prorroga el plazo para la toma de razón del documento, mediante la resolución exenta N° 2875, de la CGR",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/3103767/Res+exe+2875-26.pdf/b140fd89-6082-80d3-5096-3d06a96ea820"
+        ]
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
@@ -710,14 +721,25 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-04",
+          "action": "Prórroga",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Se prorroga el plazo para la toma de razón del documento por medio de la resolución exenta N° 2859, de la CGR.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/resol.+ex.+2859-2026.pdf/8e4c7971-91f2-b745-86b7-d63c81fd8708"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-18",
-        "action": "Análisis",
+        "date": "2026-12-04",
+        "action": "Prórroga",
         "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
+        "observation": "Se prorroga el plazo para la toma de razón del documento por medio de la resolución exenta N° 2859, de la CGR.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/3103767/resol.+ex.+2859-2026.pdf/8e4c7971-91f2-b745-86b7-d63c81fd8708"
+        ]
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
@@ -11507,8 +11529,167 @@
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "927c53c78f37d69abdff",
+      "number": "N° 42",
+      "year": "2026",
+      "ministry": "Ministerio de Energía",
+      "undersecretary": "Subsecretaría de Energía",
+      "title": "Aprueba reglamento para la fijación de precios de nudo promedio y de corto plazo y deroga decreto que indica.",
+      "entry_date": "2026-12-07",
+      "status": "En trámite",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba reglamento para la fijación de precios de nudo promedio y de corto plazo y deroga decreto que indica.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/1796660521891_DECRETO4225-11-2026.pdf/db39b9f0-91fc-f358-f789-9d6ab1adf31c"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        },
+        {
+          "date": "2026-12-09",
+          "action": "Distribución",
+          "unit": "División Jurídica- Comité de Reglamentos",
+          "observation": "Documento distribuido División de Infraestructura y Regulación - Comité de Transportes",
+          "documents": []
+        },
+        {
+          "date": "2026-12-09",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación- Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-09",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación- Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "4eb609e79a0581f68893",
+      "number": "N° 39",
+      "year": "2026",
+      "ministry": "Ministerio del Deporte",
+      "undersecretary": "Subsecretaría del Deporte",
+      "title": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+      "entry_date": "2026-12-04",
+      "status": "En trámite",
+      "history": [
+        {
+          "date": "2026-11-20",
+          "action": "1° Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/1796400296685_Decreto-N---39.pdf/9a6f92fd-305f-86ce-2279-3eb13fa90699"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-11-20",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-11-20",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "6fe73e78c03101f7b747",
+      "title": "Aprueba Reglamento que establece requisitos que se deben cumplir para la transformación de vehículos motorizados en uso de combustión interna a eléctricos y modifica decreto supremo N° 156, de 1990, del Ministerio de Transportes y Telecomunicaciones",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-07",
+        "action": "Prórroga",
+        "unit": "División de Infraestructura y Regulación-Comité de Transportes",
+        "observation": "Se prorroga el plazo para la toma de razón del documento, mediante la resolución exenta N° 2875, de la CGR",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/3103767/Res+exe+2875-26.pdf/b140fd89-6082-80d3-5096-3d06a96ea820"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "e21506a2082ea6874678",
+      "title": "Modifica decretos supremos N° 319, de 2001 y N° 129, de 2013, ambos del actual Ministerio de Economía, Fomento y Turismo y deja sin efecto decreto supremo N° 03, de 2026, de este Ministerio",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Prórroga",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Se prorroga el plazo para la toma de razón del documento por medio de la resolución exenta N° 2859, de la CGR.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/3103767/resol.+ex.+2859-2026.pdf/8e4c7971-91f2-b745-86b7-d63c81fd8708"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "927c53c78f37d69abdff",
+      "title": "Aprueba reglamento para la fijación de precios de nudo promedio y de corto plazo y deroga decreto que indica.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-09",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación- Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "4eb609e79a0581f68893",
+      "title": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-11-20",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }

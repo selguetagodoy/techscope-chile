@@ -1,5 +1,103 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=90814",
+    "title": "IA: California presenta casi 20 proyectos de ley",
+    "url": "https://veredictum.cl/ia-california-presenta-casi-20-proyectos-de-ley/",
+    "content_hash": "68bd8b183608a194dcbdb15c4f5893640a7d9bb0697d145d471959c71361caf5",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106832",
+    "title": "Resolución de inicio de investigación por adquisición de control en Bizarro por parte de Live Nation Entertainment",
+    "url": "https://www.fne.gob.cl/resolucion-de-inicio-de-investigacion-por-adquisicion-de-control-en-bizarro-por-parte-de-live-nation-entertainment/",
+    "content_hash": "d3298c24e9859a8feccf69a43b8c743ac087e98b4f1499b5061f7763c3724818",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279947",
+    "title": "ChatGPT ahora puede terminar conversaciones y bloquear tu cuenta por 24 horas ante intereses violentos",
+    "url": "https://pisapapeles.net/chatgpt-ahora-puede-terminar-conversaciones-y-bloquear-tu-cuenta-por-24-horas-ante-intereses-violentos/",
+    "content_hash": "a448de92337178d36345073de237c30214f4585157157e7f3b9d8bb08311905e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211160347.html",
+    "title": "Gobierno acelera los data center para que no sean otro Hidrógeno Verde",
+    "url": "http://www.df.cl/senal-df/factor-economico/gobierno-acelera-los-data-center-para-que-no-sean-otro-hidrogeno-verde",
+    "content_hash": "16779a25dc72223764c04a8ea6a370c7fa4291d43d47bacd5c7a005c2ca8db43",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106830",
+    "title": "Fiscal Nacional Económico fue reelecto para integrar el Bureau del Comité de Competencia de la OCDE durante 2027",
+    "url": "https://www.fne.gob.cl/fiscal-nacional-economico-fue-reelecto-para-integrar-el-bureau-del-comite-de-competencia-de-la-ocde-durante-2027/",
+    "content_hash": "5f078a373b3861a2a972f6b89cdec60c5d25f394f4fe25a8e46d5f6e9a80822d",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279935",
+    "title": "ChatGPT Dots podría hacer llamadas telefónicas por ti y ya se prueba con un grupo reducido",
+    "url": "https://pisapapeles.net/chatgpt-dots-podria-hacer-llamadas-telefonicas-por-ti-y-ya-se-prueba-con-un-grupo-reducido/",
+    "content_hash": "8b700bf2bf0c27f7ea2105504838724e6d84dbed7ff15d9990af9bfca9fd51c2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=331264",
+    "title": "Cómo sobrevivir a los gastos de fin de año sin dañar el bolsillo",
+    "url": "https://chocale.cl/2026/12/como-sobrevivir-a-los-gastos-de-fin-de-ano-sin-danar-el-bolsillo/",
+    "content_hash": "a64652ffb623d98819d14d990625be669fb5f9c0cebfc516a32795b3c201212b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279782",
+    "title": "Los ingresos de los cinco mayores proveedores de NAND flash suben 25.2%",
+    "url": "https://pisapapeles.net/proveedores-de-nand-flash-ingresos-tercer-trimestre-2026/",
+    "content_hash": "57908744a01101e974cd5e129906ce4b3d3bbfb4b54ba61e80ec1ed4918e4a09",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=332263",
+    "title": "Ley EAT: Contraloría da luz verde al reglamento que regulará las apps de transporte",
+    "url": "https://chocale.cl/2026/12/ley-eat-contraloria-da-luz-verde-al-reglamento-que-regulara-las-apps-de-transporte/",
+    "content_hash": "6b7130808dde564bca43a9a0b36498364739451a74ddc9671ca32383e4d6486c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "diario-oficial:CVE-2911454",
+    "title": "Decreto número 35, de 2026.- Nombra a doña Katherine Andrea Pino Godoy en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Atacama",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2911454.pdf",
+    "content_hash": "f28dc69eedd24a9319b4a88584991edb812e5bbb234994d678826358f3e4c19f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911358",
+    "title": "Decreto número 39, de 2026.- Nombra a doña Sandra Liliana Sepúlveda Soto en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Lagos",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2911358.pdf",
+    "content_hash": "595a7ba9a0747a6288203d144e100a4697ae9dd8111097f5a0b8394fd3d47a59",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911349",
+    "title": "Decreto número 31, de 2026.- Nombra a doña Maité Daniela Arenas Rojas en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Coquimbo",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2911349.pdf",
+    "content_hash": "3789be9dd05fffc9385323a0c995a51ebe31494c59b8d0373af40f29c24ad721",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2911278",
+    "title": "Decreto número 33, de 2026.- Nombra a doña Odilba Saray Salazar Leiva en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de La Araucanía",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/11/44621/01/2911278.pdf",
+    "content_hash": "0f55c19a120354407dc2eab4c683bdcbe6aab09c4964185c85533f39ffd5b960",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=329831",
+    "title": "Diana Palacios, gerenta general de la Cámara Shinkansen: \"Para que el modelo de pagos inmediato funcione, sí o sí tiene que ser un negocio\"",
+    "url": "https://chocale.cl/2026/12/diana-palacios-gerenta-general-de-la-camara-pagos-shinkansen-podcast-entrevista/",
+    "content_hash": "0eb52c81361e22f896f848c4b3a6f3271900b7e87835b4de01814bc882629844",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=331810",
     "title": "¡Cuidado! CMF alerta por correo falso que suplanta a la institución",
     "url": "https://chocale.cl/2026/12/cuidado-cmf-alerta-por-correo-falso-que-suplanta-a-la-institucion/",
@@ -143,7 +241,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "7f8570433a95d1de3a950d94b69d40378912a6a7b1e50c4bb03c9936435e75ad",
+    "content_hash": "efb02b76a65b5b1a7470a038c1fe661d7ac969015a0c74a019c439a8c925568e",
     "reason": "editorial_review_required"
   },
   {
@@ -1326,7 +1424,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "56e1ef9839d7205092bc35ba24250caef606330f4368f2cddc064a23bbf3f98e",
+    "content_hash": "74e18c886a9db292ab36c9b957045538e2fe000b533982204a8eb2ac784748d0",
     "reason": "editorial_review_required"
   },
   {
@@ -3853,7 +3951,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "693a2c8edb46b40d8122434a64d8416342a59a9ce64828a5e1f7b638fe4d3313",
+    "content_hash": "46de2b96a2a5a2c366ed75d5671cf98d26147f726f9c6cb080969f34acc3deea",
     "reason": "editorial_review_required"
   },
   {

@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 293,
+  "count": 294,
   "items": [
+    {
+      "slug": "f3fdbcbd734f36e09e7ffbdb",
+      "title": "\"NemesIIS\" (Microsoft .NET Framework) - Vulnerabilidad Crítica",
+      "official_title": "\"NemesIIS\" (Microsoft .NET Framework) - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-11",
+      "date_label": "Publicado: 11 dic 2026, 10:26 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00756/"
+    },
     {
       "slug": "70cfa56de7f1fdf5ee0ccd24",
       "title": "Microsoft Update Tuesday 2026 Diciembre - Vulnerabilidad Crítica",

@@ -1198,17 +1198,17 @@
       "editorial_status": "attributed_media"
     },
     {
+      "title": "Chile inaugura el Observatorio Vera C. Rubin, hogar de la cámara digital más grande construida para la astronomía",
+      "url": "https://minctci.gob.cl/noticias/chile-inaugura-el-observatorio-vera-c-rubin-hogar-de-la-camara-digital-mas-grande-construida-para-la-astronomia",
+      "published_at": "2026-12-11T16:37:02Z",
+      "organization": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+      "record_type": "noticia",
+      "editorial_status": "source_validated"
+    },
+    {
       "title": "Cable Humboldt: la cuenta regresiva para instalar la conexión submarina que busca convertir a Chile en un hub digital (y la preocupación de Google)",
       "url": "http://www.df.cl/df-mas/por-dentro/cable-humboldt-la-cuenta-regresiva-para-instalar-la-conexion-submarina-que",
       "published_at": "2026-12-05T14:52:32Z",
-      "organization": "Diario Financiero Online",
-      "record_type": "noticia",
-      "editorial_status": "attributed_media"
-    },
-    {
-      "title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
-      "url": "http://www.df.cl/df-lab/innovacion-y-startups/startup-respaldada-por-peter-thiel-evalua-instalar-una-fabrica-de-centros",
-      "published_at": "2026-12-04T20:21:37Z",
       "organization": "Diario Financiero Online",
       "record_type": "noticia",
       "editorial_status": "attributed_media"
@@ -1220,6 +1220,14 @@
       "organization": "InvestChile",
       "record_type": "noticia",
       "editorial_status": "source_validated"
+    },
+    {
+      "title": "Startup estadounidense evalúa instalar una fábrica de centros de datos flotantes para inteligencia artificial en Magallanes",
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/startup-respaldada-por-peter-thiel-evalua-instalar-una-fabrica-de-centros",
+      "published_at": "2026-12-04T20:21:37Z",
+      "organization": "Diario Financiero Online",
+      "record_type": "noticia",
+      "editorial_status": "attributed_media"
     },
     {
       "title": "Chile Data Centers conmemora su segundo aniversario superando el centenar de socios",
@@ -7465,7 +7473,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2
+        "value": 3
       }
     ],
     "ai_regulation": [
@@ -7513,7 +7521,7 @@
       },
       {
         "period": "2026-12",
-        "value": 2
+        "value": 3
       }
     ]
   },
