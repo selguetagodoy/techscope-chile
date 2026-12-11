@@ -1,0 +1,37 @@
+{
+  "report_id": "20261211-daily",
+  "kind": "daily",
+  "title": "Corte del 11 de diciembre",
+  "generated_at": "2026-12-11T04:18:31Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-10T04:18:31Z",
+  "period_end": "2026-12-11T04:18:31Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "press-special-dpl:https://dplnews.com/?p=340180",
+    "press-general-df-index:https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
+    "press-special-itsitio:https://www.itsitio.com/?p=204664"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 10,
+  "agenda_ids": [
+    "agenda-7bca050c351c163d",
+    "goblab-ia-20261215",
+    "agenda-1e81b637a9f81043",
+    "agenda-98fda2665fd9ff0f",
+    "anda-ia-20261215",
+    "agenda-9f26f860fcaba06b",
+    "agenda-67c22e36a368c462",
+    "agenda-698fbbe4e214cb48",
+    "goblab-politicas-20261217",
+    "agenda-d4c32afb2c418f61"
+  ],
+  "record_item_count": 3,
+  "regulatory_item_count": 0,
+  "item_count": 3,
+  "markdown_url": "reportes/2026/12/20261211-daily.md",
+  "text_url": "reportes/2026/12/20261211-daily.txt",
+  "html_url": "reportes/2026/12/20261211-daily.html",
+  "csv_url": "reportes/2026/12/20261211-daily.csv",
+  "pdf_url": "reportes/2026/12/20261211-daily.pdf"
+}
