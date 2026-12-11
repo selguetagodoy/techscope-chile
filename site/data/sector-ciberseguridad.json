@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 292,
+  "count": 293,
   "items": [
+    {
+      "slug": "70cfa56de7f1fdf5ee0ccd24",
+      "title": "Microsoft Update Tuesday 2026 Diciembre - Vulnerabilidad Crítica",
+      "official_title": "Microsoft Update Tuesday 2026 Diciembre - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-09",
+      "date_label": "Publicado: 9 dic 2026, 09:32 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00755/"
+    },
     {
       "slug": "67218ecdec77369de9535a87",
       "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en servicios públicos",
@@ -257,8 +268,8 @@
     },
     {
       "slug": "06812b910400d0d795c8a2af",
-      "title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica - Vulnerabilidad Crítica",
-      "official_title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica - Vulnerabilidad Crítica",
+      "title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica",
+      "official_title": "Microsoft Update Tuesday 2026 Noviembre - Vulnerabilidad Crítica",
       "type": "alerta",
       "date": "2026-11-10",
       "date_label": "Publicado: 10 nov 2026, 15:50 h de Chile",

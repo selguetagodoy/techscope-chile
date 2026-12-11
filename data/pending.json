@@ -1,5 +1,82 @@
 [
   {
+    "id": "press-general-chocale:https://chocale.cl/?p=331810",
+    "title": "¡Cuidado! CMF alerta por correo falso que suplanta a la institución",
+    "url": "https://chocale.cl/2026/12/cuidado-cmf-alerta-por-correo-falso-que-suplanta-a-la-institucion/",
+    "content_hash": "3a685c79c01c11583f4c2933deffc98563375251d5bc375911748a5c7aac7cad",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279780",
+    "title": "Los ingresos mundiales por memoria DRAM crecieron 24.5% en el tercer trimestre de 2026",
+    "url": "https://pisapapeles.net/memoria-dram-ingresos-mundiales-tercer-trimestre-2026/",
+    "content_hash": "3ac31d740c0ed234d0a345d717cd7e17186a27fd8a29d8ab59837e158bf59a7c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106819",
+    "title": "Resolución de aprobación de adquisición de control en ZIM Integrated Shipping Services por parte de Hapag-Lloyd",
+    "url": "https://www.fne.gob.cl/resolucion-de-aprobacion-de-adquisicion-de-control-en-zim-integrated-shipping-services-por-parte-de-hapag-lloyd/",
+    "content_hash": "1107b9119e75bed6009d9e8f700bcfd6c609258d2d5386af263c2e231046fb20",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106815",
+    "title": "Informe de aprobación de adquisición de control en ZIM Integrated Shipping Services por parte de Hapag-Lloyd",
+    "url": "https://www.fne.gob.cl/informe-de-aprobacion-de-adquisicion-de-control-en-zim-integrated-shipping-services-por-parte-de-hapag-lloyd/",
+    "content_hash": "5b69056671a4cddca4367a6aa8d22e0014c51736dc14972944444cb96f1235fa",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=332070",
+    "title": "Mastercard suspende temporalmente la aplicación de tarifas transfronterizas tras medidas cautelares del TDLC",
+    "url": "https://chocale.cl/2026/12/mastercard-suspende-temporalmente-la-aplicacion-de-tarifas-transfronterizas-tras-medidas-cautelares-del-tdlc/",
+    "content_hash": "fe65816e1fb1c3bcf2438fed150c091f81b0bdf5a5ae397026c576a15e640cc1",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279835",
+    "title": "Los Dots de ChatGPT ya pueden tener su propia dirección de correo @dotmail.com",
+    "url": "https://pisapapeles.net/los-dots-de-chatgpt-ya-pueden-tener-su-propia-direccion-de-correo-dotmail-com/",
+    "content_hash": "3f8d3ad9ef2c10a3268d978461b43ccb4b766d033634bda1b3e5c601dfe54bfa",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261210/pags/20261210102041.html",
+    "title": "Fintech Banca.me levanta capital y deuda para aumentar su cartera de créditos hipotecarios no bancarios",
+    "url": "http://www.df.cl/df-lab/innovacion-y-startups/fintech-banca-me-levanta-deuda-y-capital-para-profundizar-su-entrada-al",
+    "content_hash": "e84d86d20bd80106c2de17b7920e22f9f8edb7fb3a656cbe5d9b5ae72f7b1251",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-itsitio:https://www.itsitio.com/?p=204844",
+    "title": "Google cambia las reglas de búsqueda: la IA ya aparece en el 87% de las consultas relevadas en Argentina",
+    "url": "https://www.itsitio.com/inteligencia-artificial/google-cambia-las-reglas-de-busqueda-la-ia-ya-aparece-en-el-87-de-las-consultas-relevadas-en-argentina/",
+    "content_hash": "fdff9c63060a52fea6e983db1df803a8ec67fda79a0c75751470508977707346",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563918",
+    "title": "Proyecto GEF7 Electromovilidad avanza en la expansión de infraestructura de carga rápida en Chile",
+    "url": "https://www.revistaei.cl/proyecto-gef7-electromovilidad-avanza-en-la-expansion-de-infraestructura-de-carga-rapida-en-chile/",
+    "content_hash": "6ba1e4f5796f0632c2dce49de1c819290108b0415951b82ab872e7b9701a7bfc",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/10/openai-revela-cuanta-agua-gasta-chatgpt-segun-estudio-propio-que-contradice-informes-independientes.shtml",
+    "title": "OpenAI revela cuánta agua gasta ChatGPT según estudio propio que contradice informes independientes",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/10/openai-revela-cuanta-agua-gasta-chatgpt-segun-estudio-propio-que-contradice-informes-independientes.shtml",
+    "content_hash": "a624a0fbbc88ad7df625b5fb33368c3d365dd5c0ce1e44011a4abfcd40c27f52",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/10/nestle-denuncia-ciberataque-que-afecto-a-datos-de-empleados-socios-y-consumidores.shtml",
+    "title": "Nestlé denuncia ciberataque que afectó a datos de empleados, socios y consumidores",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/10/nestle-denuncia-ciberataque-que-afecto-a-datos-de-empleados-socios-y-consumidores.shtml",
+    "content_hash": "36ceff3791176b6e5ce1f470d1cf7b9f269b07b1b5e4fce09e956186bc41f8d9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "diario-oficial:CVE-2911464",
     "title": "Decreto exento número 80, de 2026.- Establece nuevo orden de subrogación en el cargo de Subsecretario de Ciencia, Tecnología, Conocimiento e Innovación y deja sin efecto decreto N° 72 exento, de 2026",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911464.pdf",
@@ -25,6 +102,20 @@
     "title": "Decreto número 28, de 2026.- Nombra a don Pedro Enrique Ramírez Glade en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/10/44620/01/2911255.pdf",
     "content_hash": "b19550a72f47b91100a2ced94d56bafba3b3dde1786298c20ffbf9ab5f72b419",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "cmf-recent-normative:CIR-2381-2026-12-10",
+    "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
+    "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
+    "content_hash": "7f8570433a95d1de3a950d94b69d40378912a6a7b1e50c4bb03c9936435e75ad",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261210/pags/20261210082518.html",
+    "title": "De JPMorgan a Nestlé, las empresas y organizaciones que han sufrido los mayores ciberataques e interrupciones técnicas este trimestre",
+    "url": "http://www.df.cl/df-lab/mundo/de-jpmorgan-a-nestle-las-empresas-y-organizaciones-que-han-sufrido-los",
+    "content_hash": "1da49e846ba973e46464a7bd06c2e1f218f7af1f7ba1692c369649ec6c294831",
     "reason": "editorial_review_required"
   },
   {
@@ -1179,7 +1270,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "2e741c36627ee5c9b54c42f30c07932befad802f7d6782be354ced0442e68964",
+    "content_hash": "56e1ef9839d7205092bc35ba24250caef606330f4368f2cddc064a23bbf3f98e",
     "reason": "editorial_review_required"
   },
   {
@@ -3706,7 +3797,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "52148434b3c6de8a11ccc0ea3c51eb594068c5e6e7a9133b0e51344990fe47b1",
+    "content_hash": "693a2c8edb46b40d8122434a64d8416342a59a9ce64828a5e1f7b638fe4d3313",
     "reason": "editorial_review_required"
   },
   {
