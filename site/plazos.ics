@@ -4,7 +4,7 @@ PRODID:-//TechScope Chile//Plazos regulatorios//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:senado-apdp-observaciones-20261212@techscope-chile
-DTSTAMP:20261210T093320Z
+DTSTAMP:20261211T005420Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:Agencia de Protección de Datos · Cierre de observaciones (12:00)
 DESCRIPTION:El Senado recibe opiniones y antecedentes sobre cinco candidatos hasta el 12 de diciembre a las 12:00\, hora de Chile.
@@ -12,7 +12,7 @@ URL:https://www.senado.cl/nombramientos
 END:VEVENT
 BEGIN:VEVENT
 UID:anci-mfa-2026@techscope-chile
-DTSTAMP:20261210T093320Z
+DTSTAMP:20261211T005420Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:Estándar obligatorio de autenticación multifactor (MFA) (fecha calculada)
 DESCRIPTION:La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada\; confirmar cierre y hora en Portal de Reportes.
@@ -20,7 +20,7 @@ URL:https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/
 END:VEVENT
 BEGIN:VEVENT
 UID:subtel-caf-gobernanza-cierre-20261229@techscope-chile
-DTSTAMP:20261210T093320Z
+DTSTAMP:20261211T005420Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:Estudio de gobernanza digital · Cierre de ofertas (23:59)
 DESCRIPTION:Resolución Exenta N.º 2.263: cierre el martes 29 de diciembre a las 23:59\, hora de Chile.
@@ -28,7 +28,7 @@ URL:https://www.subtel.gob.cl/estudio-gobernanza-digital/
 END:VEVENT
 BEGIN:VEVENT
 UID:tdlc-nc-556-25-audiencia@techscope-chile
-DTSTAMP:20261210T093320Z
+DTSTAMP:20261211T005420Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:Audiencia pública · Rol NC 556-25 · límites de tenencia de espectro
 DESCRIPTION:Aviso TDLC del 12/11/2026: audiencia fijada para el 30 de diciembre.
@@ -36,7 +36,7 @@ URL:https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publi
 END:VEVENT
 BEGIN:VEVENT
 UID:proteccion-datos-vigencia-2027@techscope-chile
-DTSTAMP:20261210T093320Z
+DTSTAMP:20261211T005420Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Entrada en vigencia del nuevo régimen de protección de datos personales
 DESCRIPTION:La Ley 21.855 fija expresamente el 15 de octubre de 2027 como nueva fecha de entrada en vigencia de la Ley 21.719.
