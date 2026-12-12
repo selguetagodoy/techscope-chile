@@ -1,10 +1,38 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=91057",
+    "title": "Despachos de abogados aumentarán gasto en IA hasta 2028",
+    "url": "https://veredictum.cl/despachos-de-abogados-aumentaran-gasto-en-ia-hasta-2028/",
+    "content_hash": "482a8ee8b2eacfa1e4b7fc2e06d6c8e8b346dcfd0679d33cb451fc7c9ad8943d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279772",
+    "title": "NVIDIA prepara una supercomputadora Vera Rubin para ponerla en órbita en 2027",
+    "url": "https://pisapapeles.net/vera-rubin-en-orbita-nvidia-kyber-galaxy/",
+    "content_hash": "e473fcba4d766889280ce1c22432b9f114fcfdd217c9d46cbf69e660f62801c4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280101",
+    "title": "OpenAI lanza GPT-6.3 Astra, su nuevo modelo insignia para programación, trabajo profesional y diseño",
+    "url": "https://pisapapeles.net/openai-lanza-gpt-6-3-astra-su-nuevo-modelo-insignia-para-programacion-trabajo-profesional-y-diseno/",
+    "content_hash": "ce688d4264d556355ae3c1df5f4a1185ceb43bdb6b211d89ad284cd40848bc6e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=90814",
     "title": "IA: California presenta casi 20 proyectos de ley",
     "url": "https://veredictum.cl/ia-california-presenta-casi-20-proyectos-de-ley/",
     "content_hash": "68bd8b183608a194dcbdb15c4f5893640a7d9bb0697d145d471959c71361caf5",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=279899",
+    "title": "Centros de datos en Estados Unidos consumieron casi 104 millones de galones de agua al día",
+    "url": "https://pisapapeles.net/agua-en-centros-de-datos-estados-unidos/",
+    "content_hash": "6e25de90f50b957f28b5e4bf67e32792ac8cc0ee120e0b3b01697893cdfc823f",
+    "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:1469-445-L126",
@@ -311,7 +339,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "efb02b76a65b5b1a7470a038c1fe661d7ac969015a0c74a019c439a8c925568e",
+    "content_hash": "355aad817137f4a1ac299b3addbd154bb4606e4d1815fbde5723e9bcba8c97fb",
     "reason": "editorial_review_required"
   },
   {
@@ -1501,7 +1529,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "74e18c886a9db292ab36c9b957045538e2fe000b533982204a8eb2ac784748d0",
+    "content_hash": "a8621435ec7f40382c423e0d65567cb178a2edb638a5733d753943b0de23127a",
     "reason": "editorial_review_required"
   },
   {
@@ -4028,7 +4056,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "46de2b96a2a5a2c366ed75d5671cf98d26147f726f9c6cb080969f34acc3deea",
+    "content_hash": "add741f9a6f9acd9dc4bea23066862a507fa4f59e013a6207b6d00dac76be4de",
     "reason": "editorial_review_required"
   },
   {
