@@ -1,5 +1,40 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280128",
+    "title": "Cofundador de Anthropic prevé que la IA participe en casi todos los descubrimientos científicos clave de 2027",
+    "url": "https://pisapapeles.net/descubrimientos-cientificos-con-ia-anthropic-2027/",
+    "content_hash": "9ac467c1070f09a37a731926279d0f83bd371b27a62d20cea8553a603f467da1",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261213/pags/20261213115252.html",
+    "title": "Rincón rebate a la industria automotriz y advierte que postergar nuevo estándar de eficiencia energética requeriría una ley",
+    "url": "http://www.df.cl/empresas/industria/rincon-rebate-a-la-industria-automotriz-y-advierte-que-postergar-nuevo",
+    "content_hash": "745ee5ee2bef5323e8e4cec5f80e522f465996975d8cad228d685413f236106f",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=331672",
+    "title": "Navidad 2026: Chilenos proyectan gastar un 7% menos",
+    "url": "https://chocale.cl/2026/12/navidad-2026-chilenos-proyectan-gastar-un-7-menos/",
+    "content_hash": "452d1eb9c7a495e59bb0c0a695496257328659cacf6867ad54317aa3a1e8cd62",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=91367",
+    "title": "Corte Suprema de Nuevo México adopta guía IA para abogados",
+    "url": "https://veredictum.cl/corte-suprema-de-nuevo-mexico-adopta-guia-ia-para-abogados/",
+    "content_hash": "6eda38ad0012ce5c8d37dbdf5dd26eac0211692bf839681ce4e4324468c5ccbc",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=330703",
+    "title": "“Vine de mi escuela de monjas a Chile a vender vibradores\": Japi Jane cumple 20 años en el país",
+    "url": "https://chocale.cl/2026/12/japi-jane-cumple-20-anos-en-chile-entrevista/",
+    "content_hash": "2d10e3cc910f7e8fbfc04ace6d964c1e736ad1861901b52bf62c6d6d9e4e359b",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=280135",
     "title": "ASUS presentó la UGen Intel Arc Pro B65 Super de 32 GB para IA local",
     "url": "https://pisapapeles.net/asus-ugen-intel-arc-pro-b65-super-32-gb-ia-local/",
@@ -402,7 +437,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "e2c11ec8dc366a451daca9087e836eda816f5c880aab30d9271525d4ca529582",
+    "content_hash": "fa816f46ed5fd4ca11516b4aeab81a1c92a4213325c626965bbb61e2fdbeb660",
     "reason": "editorial_review_required"
   },
   {
@@ -1620,7 +1655,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "d530beb9dfc33a54aa0b0081a80ab0ecdfb6b524d8b9b382fe9fad32f41c0b45",
+    "content_hash": "470671d5182305b040cac0231182a1c3483b7e659859807bb5955a939406ef3f",
     "reason": "editorial_review_required"
   },
   {
@@ -4147,7 +4182,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "6fc3e6e11fad4b24f374f61e37b34f0c557cd4b2a4229ffc5ad52b51f331d3c3",
+    "content_hash": "91ee005d8cb672073691bad4a56fe5d3d6e661a8f43f306158a7167722656499",
     "reason": "editorial_review_required"
   },
   {

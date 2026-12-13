@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T08:08:22Z",
-  "period_start": "2026-12-06T08:08:22Z",
-  "period_end": "2026-12-13T08:08:22Z",
+  "generated_at": "2026-12-13T21:26:03Z",
+  "period_start": "2026-12-06T21:26:03Z",
+  "period_end": "2026-12-13T21:26:03Z",
   "coverage": "parcial",
-  "item_count": 15,
+  "item_count": 16,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -40,6 +40,18 @@
       "last_change_at": "2026-12-11T23:19:40Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=331766",
+      "title": "Del Mundial a los therian: ¿Qué buscaron los chilenos en Google durante el 2026?",
+      "summary": "La compañía reveló que el fútbol y la inteligencia artificial lideraron las tendencias de búsqueda en Chile. También destacaron el Mepco, las elecciones y la cultura pop.",
+      "url": "https://chocale.cl/2026/12/del-mundial-a-los-therian-que-buscaron-los-chilenos-en-google-durante-el-2026/",
+      "organization": "Chócale",
+      "published_at": "2026-12-13T19:29:38Z",
+      "last_change_at": "2026-12-13T21:23:03Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -85,18 +97,6 @@
       "url": "https://dplnews.com/de-la-escuela-rural-a-la-infraestructura-digital-el-legado-vigente-de-gabriela-mistral/",
       "organization": "DPL News",
       "published_at": "2026-12-11T00:09:18Z",
-      "last_change_at": "2026-12-11T01:44:22Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "title": "\"Contradice el marco legal\": TDLC rechaza otra vez la consulta de Movistar contra Entel",
-      "summary": "La telco se opone a la autorización de Subtel que permite a Entel usar 50 MHz adicionales de la Banda 3,5 GHz para servicios móviles. Según el tribunal, revisarla por esa vía es in",
-      "url": "https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-10T21:48:42Z",
       "last_change_at": "2026-12-11T01:44:22Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
