@@ -1,38 +1,4 @@
 {
-  "generated_at": "2026-12-13T02:42:07Z",
-  "items": [
-    {
-      "id": "senado-nombramientos-manual:agencia-datos-consulta-20261203",
-      "source_id": "senado-nombramientos-manual",
-      "external_id": "agencia-datos-consulta-20261203",
-      "record_type": "consulta",
-      "title": "Senado recibe opiniones sobre candidatos al Consejo de la Agencia de Protección de Datos",
-      "summary": "El portal oficial de nombramientos informa recepción de opiniones hasta el 12 de diciembre de 2026 a las 12:00. La consulta no constituye aprobación ni nombramiento definitivo. Fecha de constatación: 3 de diciembre; el portal no identifica fecha de publicación.",
-      "url": "https://www.senado.cl/nombramientos",
-      "organization": "Senado de Chile",
-      "published_at": null,
-      "event_date": "2026-12-12",
-      "start_time": "12:00",
-      "status": "Abierta",
-      "category_ids": [
-        "c03",
-        "c02"
-      ],
-      "tags": [
-        "Protección de datos",
-        "Nombramientos",
-        "Agencia de Datos"
-      ],
-      "date_basis": "fecha de cierre oficial; publicación no indicada",
-      "source_state": "ok",
-      "first_seen_at": "2026-12-03",
-      "last_seen_at": "2026-12-03",
-      "last_change_at": "2026-12-03",
-      "updated_at": "2026-12-03",
-      "capture_method": "manual_source_index",
-      "content_hash": "manual-source-20261203-agencia-datos-consulta-20261203",
-      "editorial_status": "reviewed",
-      "detail_url": "registro/0784781cc148f2813c2e9eaa/"
-    }
-  ]
+  "generated_at": "2026-12-13T05:55:07Z",
+  "items": []
 }
