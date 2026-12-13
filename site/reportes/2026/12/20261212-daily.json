@@ -2,16 +2,12 @@
   "report_id": "20261212-daily",
   "kind": "daily",
   "title": "Corte del 12 de diciembre",
-  "generated_at": "2026-12-12T10:16:26Z",
+  "generated_at": "2026-12-13T02:42:06Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-11T10:16:26Z",
-  "period_end": "2026-12-12T10:16:26Z",
+  "period_start": "2026-12-12T02:42:06Z",
+  "period_end": "2026-12-13T02:42:06Z",
   "coverage": "cobertura parcial",
-  "record_ids": [
-    "csirt-alerts:AVC26-00756",
-    "guild-acti:https://acti.cl/?p=4427",
-    "minciencia-news:https://minctci.gob.cl/noticias/chile-inaugura-el-observatorio-vera-c-rubin-hogar-de-la-camara-digital-mas-grande-construida-para-la-astronomia"
-  ],
+  "record_ids": [],
   "regulatory_item_ids": [],
   "agenda_item_count": 10,
   "agenda_ids": [
@@ -26,9 +22,9 @@
     "goblab-politicas-20261217",
     "agenda-d4c32afb2c418f61"
   ],
-  "record_item_count": 3,
+  "record_item_count": 0,
   "regulatory_item_count": 0,
-  "item_count": 3,
+  "item_count": 0,
   "markdown_url": "reportes/2026/12/20261212-daily.md",
   "text_url": "reportes/2026/12/20261212-daily.txt",
   "html_url": "reportes/2026/12/20261212-daily.html",
