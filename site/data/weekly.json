@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T23:23:59Z",
-  "period_start": "2026-12-05T23:23:59Z",
-  "period_end": "2026-12-12T23:23:59Z",
+  "generated_at": "2026-12-13T00:21:47Z",
+  "period_start": "2026-12-06T00:21:47Z",
+  "period_end": "2026-12-13T00:21:47Z",
   "coverage": "parcial",
-  "item_count": 16,
+  "item_count": 15,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -16,18 +16,6 @@
       "last_change_at": "2026-12-09T19:21:37Z",
       "editorial_status": "source_validated",
       "record_type": "norma",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-veredictum:https://veredictum.cl/?p=87882",
-      "title": "Ley de Protección de Datos: se aplaza, exigencias siguen",
-      "summary": "La protección de datos personales en Chile deberá esperar un poco más. La entrada en vigencia de la La entrada Ley de Protección de Datos: se aplaza, exigencias siguen se publicó primero en Veredictum .",
-      "url": "https://veredictum.cl/ley-de-proteccion-de-datos-se-aplaza-exigencias-siguen/",
-      "organization": "Veredictum",
-      "published_at": "2026-12-06T00:06:11Z",
-      "last_change_at": "2026-12-06T02:18:39Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -97,6 +85,18 @@
       "url": "https://dplnews.com/de-la-escuela-rural-a-la-infraestructura-digital-el-legado-vigente-de-gabriela-mistral/",
       "organization": "DPL News",
       "published_at": "2026-12-11T00:09:18Z",
+      "last_change_at": "2026-12-11T01:44:22Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
+      "title": "\"Contradice el marco legal\": TDLC rechaza otra vez la consulta de Movistar contra Entel",
+      "summary": "La telco se opone a la autorización de Subtel que permite a Entel usar 50 MHz adicionales de la Banda 3,5 GHz para servicios móviles. Según el tribunal, revisarla por esa vía es in",
+      "url": "https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-10T21:48:42Z",
       "last_change_at": "2026-12-11T01:44:22Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
