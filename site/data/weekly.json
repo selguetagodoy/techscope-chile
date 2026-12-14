@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T10:36:09Z",
-  "period_start": "2026-12-07T10:36:09Z",
-  "period_end": "2026-12-14T10:36:09Z",
+  "generated_at": "2026-12-14T14:01:05Z",
+  "period_start": "2026-12-07T14:01:05Z",
+  "period_end": "2026-12-14T14:01:05Z",
   "coverage": "parcial",
-  "item_count": 15,
+  "item_count": 19,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -31,6 +31,30 @@
       "regulatory_item": null
     },
     {
+      "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "title": "Huawei Pura 90s llega a Chile: es el primer Huawei con 5G desde 2020",
+      "summary": "La serie, que abre su preventa este lunes desde $1.099.990, es la primera de la marca con 5G que se vende fuera de China desde la Mate 40. Su cámara todavía no pasa por DXOMARK, do",
+      "url": "https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "organization": "La Tercera",
+      "published_at": "2026-12-14T11:59:00Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170202.html",
+      "title": "Mercado Libre confirma a Matías Spagui como máximo ejecutivo en Chile y revela los planes de Mercado Pago",
+      "summary": "Tras la renuncia de Alan Meyer a la compañía, en junio de 2026, el ejecutivo tomó las riendas de la firma. ¿Su sello? Seguir democratizando el comercio electrónico y las finanzas.",
+      "url": "http://www.df.cl/mercados/banca-fintech/mercado-libre-confirma-a-matias-spagui-como-maximo-ejecutivo-en-chile-y",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-14T11:09:39Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "press-general-chocale:https://chocale.cl/?p=331766",
       "title": "Del Mundial a los therian: ¿Qué buscaron los chilenos en Google durante el 2026?",
       "summary": "La compañía reveló que el fútbol y la inteligencia artificial lideraron las tendencias de búsqueda en Chile. También destacaron el Mepco, las elecciones y la cultura pop.",
@@ -39,6 +63,18 @@
       "published_at": "2026-12-13T19:29:38Z",
       "last_change_at": "2026-12-13T21:23:03Z",
       "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106839",
+      "title": "FNE participó en seminario internacional sobre mercados digitales",
+      "summary": "El Jefe de la División Anticarteles de la Fiscalía Nacional Económica (FNE), Matías Belmonte, participó la semana pasada en el seminario “Mercados Digitales en Brasil: Dinámicas de Mercado, Instituciones y la Próxima Frontera”, realizado por el Instituto Brasileño de Competencia e Innovación (IBCI) junto con el Centro Internacional para Derecho y Economía (ICLE) y el […]",
+      "url": "https://www.fne.gob.cl/fne-participo-en-seminario-internacional-sobre-mercados-digitales/",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-14T12:47:57Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "editorial_status": "source_validated",
       "record_type": "noticia",
       "regulatory_item": null
     },
@@ -64,42 +100,6 @@
       "last_change_at": "2026-12-09T19:21:37Z",
       "editorial_status": "source_validated",
       "record_type": "norma",
-      "regulatory_item": null
-    },
-    {
-      "id": "guild-acti:https://acti.cl/?p=4427",
-      "title": "Diario Financiero destaca discurso de Francisco Guzmán en ACTIVA 26",
-      "summary": "En el marco de ACTIVA 26, el Encuentro Anual de Socios de ACTI, el presidente del gremio, Francisco Guzmán, planteó la necesidad de que Chile avance hacia una regulación de inteligencia artificial que promueva la innovación, la inversión y",
-      "url": "https://acti.cl/diario-financiero-destaca-discurso-de-francisco-guzman-en-activa-26/",
-      "organization": "ACTI",
-      "published_at": "2026-12-11T19:15:39Z",
-      "last_change_at": "2026-12-11T23:19:40Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-dpl:https://dplnews.com/?p=340180",
-      "title": "De la escuela rural a la infraestructura digital: el legado vigente de Gabriela Mistral",
-      "summary": "Rodrigo Ramírez Pino – Presidente de la Cámara Chilena de Infraestructura Digital El 10 de diciembre conmemoramos 81 años desde que Gabriela Mistral recibió el Premio Nobel de Literatura en 1945, convirtiéndose en la primera figura de la li",
-      "url": "https://dplnews.com/de-la-escuela-rural-a-la-infraestructura-digital-el-legado-vigente-de-gabriela-mistral/",
-      "organization": "DPL News",
-      "published_at": "2026-12-11T00:09:18Z",
-      "last_change_at": "2026-12-11T01:44:22Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "title": "\"Contradice el marco legal\": TDLC rechaza otra vez la consulta de Movistar contra Entel",
-      "summary": "La telco se opone a la autorización de Subtel que permite a Entel usar 50 MHz adicionales de la Banda 3,5 GHz para servicios móviles. Según el tribunal, revisarla por esa vía es in",
-      "url": "https://www.df.cl/empresas/industria/contradice-el-marco-legal-tdlc-rechaza-otra-vez-la-consulta-de-movistar",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-10T21:48:42Z",
-      "last_change_at": "2026-12-11T01:44:22Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
       "regulatory_item": null
     }
   ]

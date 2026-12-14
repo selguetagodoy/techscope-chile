@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 294,
+  "count": 295,
   "items": [
+    {
+      "slug": "d5f67eb48fe298f0bbfbf2d0",
+      "title": "Ciberseguridad en 2027: la IA comprime los ataques de semanas a días",
+      "official_title": "Ciberseguridad en 2027: la IA comprime los ataques de semanas a días",
+      "type": "noticia",
+      "date": "2026-12-14",
+      "date_label": "Publicado: 14 dic 2026, 07:55 h de Chile",
+      "organization": "La Tercera",
+      "summary": "Sophos identifica cuatro tendencias que marcarán el próximo año, desde atacantes que usan IA para acelerar sus operaciones hasta la gestión de identidades que no son humanas. En Ch",
+      "url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/"
+    },
     {
       "slug": "f3fdbcbd734f36e09e7ffbdb",
       "title": "\"NemesIIS\" (Microsoft .NET Framework) - Vulnerabilidad Crítica",

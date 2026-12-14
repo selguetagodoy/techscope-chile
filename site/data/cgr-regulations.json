@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:36:08.278706+00:00",
+  "generated_at": "2026-12-14T13:56:28.276139+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -9,7 +9,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 41
+      "count": 43
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -458,7 +458,7 @@
         ]
       },
       "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "ae6dd508155f0ef9823f",
@@ -1176,7 +1176,36 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "4eb609e79a0581f68893",
+      "title": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "b4ef19379ff1fe7d926a",
+      "title": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
+      "status": "Representado",
+      "last_action": {
+        "date": "2026-03-17",
+        "action": "Representación",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento representado por medio del oficio N° 51365, de la CGR y enviado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/27189312/REP+Dto+139-2025+Sub+FFAA.pdf/c99f206e-03a2-a947-6b63-1d6c43eaec72"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false,
-  "total_regulations": 135
+  "total_regulations": 136
 }

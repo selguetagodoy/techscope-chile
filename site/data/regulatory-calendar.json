@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:36-03:00",
-  "item_count": 4,
+  "generated_at": "2026-12-14T11:01-03:00",
+  "item_count": 5,
   "items": [
     {
       "id": "anci-mfa-2026",
@@ -40,6 +40,19 @@
       "evidence": "Aviso TDLC del 12/11/2026: audiencia fijada para el 30 de diciembre.",
       "related_instruments": [],
       "url": "https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/"
+    },
+    {
+      "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
+      "date": "2027-01-12",
+      "title": "Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)",
+      "organization": "SUBTEL",
+      "kind": "Consulta pública",
+      "sector": "Regulación digital",
+      "date_basis": "extracted",
+      "status": "Fecha identificada",
+      "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original.",
+      "related_instruments": [],
+      "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/"
     },
     {
       "id": "proteccion-datos-vigencia-2027",

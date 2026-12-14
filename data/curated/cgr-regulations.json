@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:36:08.278706+00:00",
+  "generated_at": "2026-12-14T13:56:28.276139+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -9,7 +9,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 41
+      "count": 43
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -8316,7 +8316,7 @@
         ]
       },
       "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "7a0effe2877dac958a93",
@@ -11599,7 +11599,7 @@
       "status": "En trámite",
       "history": [
         {
-          "date": "2026-11-20",
+          "date": "2026-12-04",
           "action": "1° Ingreso CGR",
           "unit": "Oficina General de Partes",
           "observation": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
@@ -11608,14 +11608,14 @@
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-12-04",
           "action": "Distribución",
           "unit": "División Jurídica",
           "observation": "Documento distribuido al Comité de Reglamentos",
           "documents": []
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-12-04",
           "action": "Análisis",
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
@@ -11623,7 +11623,7 @@
         }
       ],
       "last_action": {
-        "date": "2026-11-20",
+        "date": "2026-12-04",
         "action": "Análisis",
         "unit": "División Jurídica - Comité de Reglamentos",
         "observation": "Estudio del documento en la unidad",
@@ -11631,8 +11631,239 @@
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "b4ef19379ff1fe7d926a",
+      "number": "N° 139",
+      "year": "2025",
+      "ministry": "Ministerio de Defensa Nacional",
+      "undersecretary": "Subsecretaría para las Fuerzas Armadas",
+      "title": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
+      "entry_date": "2025-12-24",
+      "status": "Representado",
+      "history": [
+        {
+          "date": "2025-09-25",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/6105059/Dto+139-2025+Sub+FFAA.pdf/db119a91-7b06-e46c-4f2b-1748bca769c"
+          ]
+        },
+        {
+          "date": "2025-09-25",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2025-09-25",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en unidad",
+          "documents": []
+        },
+        {
+          "date": "2025-10-09",
+          "action": "Reunión",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Acta de participantes de la reunión virtual realizada entre representantes del Comité de Reglamentos y representantes del Ministerio de Defensa Nacional",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/24550897/Reuni%C3%B3n+dto139ffaa.pdf/2218ce42-650b-2d6e-1ca9-986c6fcff983"
+          ]
+        },
+        {
+          "date": "2025-10-10",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 5626, de 9/10/25, de la Subsecretaría para las Fuerzas Armadas",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/24842244/Retiro+N+5323+dto139educ.pdf/ff466108-c5cc-9a8b-de11-0b98a567e5bc"
+          ]
+        },
+        {
+          "date": "2025-10-22",
+          "action": "Reunión",
+          "unit": "ODivisión Jurídica - Comité de Reglamentos",
+          "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representante del Ministerio de Defensa Nacional",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/24550897/Reunion+dto139%282%29.pdf/538e0ff3-d661-816d-f431-6061f394bf7f"
+          ]
+        },
+        {
+          "date": "2025-11-25",
+          "action": "Reunión",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representante del Ministerio de Defensa Nacional",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/24842244/Reuni%C3%B3n+dto139ffaa.pdf/4fc30694-c697-c749-a27b-0eaa89391656"
+          ]
+        },
+        {
+          "date": "2025-12-16",
+          "action": "2° Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/25696866/Reingreso+DTO+139+25-05-2025.pdf/9879179e-2f7a-03bc-0c07-93f40fb4f516"
+          ]
+        },
+        {
+          "date": "2025-12-16",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2025-12-16",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en unidad",
+          "documents": []
+        },
+        {
+          "date": "2025-12-18",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 7286, de la Subsecretaría para las Fuerzas Armadas",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/25696866/Oficio+de+retiro+decreto+139+2025+N+7286.pdf/261d9cc8-5022-66f8-be88-2775605f78d3"
+          ]
+        },
+        {
+          "date": "2025-12-24",
+          "action": "3er Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/25696866/Dto+139-2025+Sub+FFAA+3er+ingreso.pdf/e2710904-cad8-1330-9518-9f81d918983e"
+          ]
+        },
+        {
+          "date": "2025-12-24",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2025-12-24",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en unidad",
+          "documents": []
+        },
+        {
+          "date": "2025-12-31",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2025-12-31",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-01-14",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-01-14",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-02-02",
+          "action": "Distribución",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Documento distribuido a la Unidad Jurídica de la División de Función Pública",
+          "documents": []
+        },
+        {
+          "date": "2026-02-02",
+          "action": "Análisis",
+          "unit": "División de Función Pública - Unidad Jurídica",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        },
+        {
+          "date": "2026-03-09",
+          "action": "Distribución",
+          "unit": "División de Función Pública - Unidad Jurídica",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-03-09",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-03-17",
+          "action": "Representación",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento representado por medio del oficio N° 51365, de la CGR y enviado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/27189312/REP+Dto+139-2025+Sub+FFAA.pdf/c99f206e-03a2-a947-6b63-1d6c43eaec72"
+          ]
+        }
+      ],
+      "last_action": {
+        "date": "2026-03-17",
+        "action": "Representación",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento representado por medio del oficio N° 51365, de la CGR y enviado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/27189312/REP+Dto+139-2025+Sub+FFAA.pdf/c99f206e-03a2-a947-6b63-1d6c43eaec72"
+        ]
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "4eb609e79a0581f68893",
+      "title": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "b4ef19379ff1fe7d926a",
+      "title": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
+      "status": "Representado",
+      "last_action": {
+        "date": "2026-03-17",
+        "action": "Representación",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento representado por medio del oficio N° 51365, de la CGR y enviado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/27189312/REP+Dto+139-2025+Sub+FFAA.pdf/c99f206e-03a2-a947-6b63-1d6c43eaec72"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false
 }

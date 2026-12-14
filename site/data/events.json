@@ -1,4 +1,49 @@
 {
-  "generated_at": "2026-12-14T10:36:09Z",
-  "items": []
+  "generated_at": "2026-12-14T14:01:05Z",
+  "items": [
+    {
+      "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
+      "source_id": "subtel-consultations",
+      "external_id": "consulta-2e5c0a7f47c10e244c9818cc",
+      "record_type": "consulta",
+      "title": "Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)",
+      "summary": "Consulta pública de SUBTEL. 3 documentos asociados en la página institucional.",
+      "published_at": null,
+      "organization": "SUBTEL",
+      "category_ids": [
+        "c01"
+      ],
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx",
+      "status": "abierta",
+      "source_state": "ok",
+      "consultation_start": "2026-12-14",
+      "event_date": "2027-01-12",
+      "event_type": "consulta pública",
+      "attachments": [
+        {
+          "title": "Resolución Exenta que convoca a Consulta Ciudadana",
+          "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/RE2305_Convoca_CP.pdf"
+        },
+        {
+          "title": "Texto completo del documento en consulta “Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones”",
+          "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx"
+        },
+        {
+          "title": "Resumen y fundamentos del tema de la consulta",
+          "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Reumen_Consulta_SMS_Fraudulentos.docx"
+        }
+      ],
+      "official_index_url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
+      "first_seen_at": "2026-12-14T13:56:28Z",
+      "updated_at": "2026-12-14T13:56:28Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "last_seen_at": "2026-12-14T13:56:28Z",
+      "content_hash": "ee503d4bf15af8f96030bedb439e0a1530703e3ef8c165ac1f4cd9122925dc06",
+      "editorial_status": "pending_review",
+      "detail_url": "registro/e01121b651ea3d60c99c3250/"
+    }
+  ]
 }

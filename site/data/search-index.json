@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
+      "title": "Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)",
+      "summary": "Consulta pública de SUBTEL. 3 documentos asociados en la página institucional.",
+      "organization": "SUBTEL",
+      "published_at": null,
+      "document_date": null,
+      "source_id": "subtel-consultations",
+      "record_type": "consulta",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx",
+      "detail_url": "registro/e01121b651ea3d60c99c3250/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106839",
+      "title": "FNE participó en seminario internacional sobre mercados digitales",
+      "summary": "El Jefe de la División Anticarteles de la Fiscalía Nacional Económica (FNE), Matías Belmonte, participó la semana pasada en el seminario “Mercados Digitales en Brasil: Dinámicas de Mercado, Instituciones y la Próxima Frontera”, realizado por el Instituto Brasileño de Competencia e Innovación (IBCI) junto con el Centro Internacional para Derecho y Economía (ICLE) y el […]",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-14T12:47:57Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.fne.gob.cl/fne-participo-en-seminario-internacional-sobre-mercados-digitales/",
+      "detail_url": "registro/0d8be5274cc1c65efd6ba976/"
+    },
+    {
+      "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "title": "Huawei Pura 90s llega a Chile: es el primer Huawei con 5G desde 2020",
+      "summary": "La serie, que abre su preventa este lunes desde $1.099.990, es la primera de la marca con 5G que se vende fuera de China desde la Mate 40. Su cámara todavía no pasa por DXOMARK, do",
+      "organization": "La Tercera",
+      "published_at": "2026-12-14T11:59:00Z",
+      "document_date": null,
+      "source_id": "press-general-latercera",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "detail_url": "registro/4d9f0e35c79ddbb17ba832dc/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261214/pags/20261214080128.html",
+      "title": "El CEO Amodei asegura que ninguno de los modelos de Anthropic es demasiado riesgoso para ser lanzado",
+      "summary": "La compañía advirtió que el riesgo de daños catastróficos derivados de sistemas de inteligencia artificial que actúen en contra de las intenciones humanas ha aumentado desde agosto",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-14T11:27:16Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/mundo/el-ceo-amodei-asegura-que-ninguno-de-los-modelos-de-anthropic-es-demasiado",
+      "detail_url": "registro/d4b46c9ecf8a3e6393eda6cf/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170202.html",
+      "title": "Mercado Libre confirma a Matías Spagui como máximo ejecutivo en Chile y revela los planes de Mercado Pago",
+      "summary": "Tras la renuncia de Alan Meyer a la compañía, en junio de 2026, el ejecutivo tomó las riendas de la firma. ¿Su sello? Seguir democratizando el comercio electrónico y las finanzas.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-14T11:09:39Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "comercio electrónico"
+      ],
+      "url": "http://www.df.cl/mercados/banca-fintech/mercado-libre-confirma-a-matias-spagui-como-maximo-ejecutivo-en-chile-y",
+      "detail_url": "registro/7a666ade772b1957cd809e44/"
+    },
+    {
+      "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/",
+      "title": "Ciberseguridad en 2027: la IA comprime los ataques de semanas a días",
+      "summary": "Sophos identifica cuatro tendencias que marcarán el próximo año, desde atacantes que usan IA para acelerar sus operaciones hasta la gestión de identidades que no son humanas. En Ch",
+      "organization": "La Tercera",
+      "published_at": "2026-12-14T10:55:12Z",
+      "document_date": null,
+      "source_id": "press-general-latercera",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/",
+      "detail_url": "registro/d5f67eb48fe298f0bbfbf2d0/"
+    },
+    {
       "id": "press-general-chocale:https://chocale.cl/?p=331766",
       "title": "Del Mundial a los therian: ¿Qué buscaron los chilenos en Google durante el 2026?",
       "summary": "La compañía reveló que el fútbol y la inteligencia artificial lideraron las tendencias de búsqueda en Chile. También destacaron el Mepco, las elecciones y la cultura pop.",
@@ -103,6 +199,38 @@
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-445-L126",
       "detail_url": "registro/6405e54c40aca72e9eab9d9f/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170921.html",
+      "title": "La nueva etapa de la inteligencia artificial",
+      "summary": "",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-11T20:23:36Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/opinion/editorial/la-nueva-etapa-de-la-inteligencia-artificial",
+      "detail_url": "registro/fe0ed352cdea901619cddd98/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211165122.html",
+      "title": "Susana Sierra CEO de BH Compliance: “Los directorios en Chile han asumido muchas decisiones de IA sin entender qué significa gobernarla”",
+      "summary": "La ejecutiva advirtió que las empresas no están preparadas para dar autonomía total a los agentes de inteligencia artificial y planteó definir límites de acción, responsables human",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-11T20:01:25Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/susana-sierra-ceo-de-bh-compliance-los-directorios-en-chile-han-asumido",
+      "detail_url": "registro/7ed7eecb0685370891e821bf/"
     },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=279947",

@@ -1,5 +1,26 @@
 [
   {
+    "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
+    "title": "Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)",
+    "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx",
+    "content_hash": "ee503d4bf15af8f96030bedb439e0a1530703e3ef8c165ac1f4cd9122925dc06",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261214/pags/20261214080128.html",
+    "title": "El CEO Amodei asegura que ninguno de los modelos de Anthropic es demasiado riesgoso para ser lanzado",
+    "url": "http://www.df.cl/df-lab/mundo/el-ceo-amodei-asegura-que-ninguno-de-los-modelos-de-anthropic-es-demasiado",
+    "content_hash": "32a395a962a4625f02a6f31f6564f3e2c94df6cf6c21621205b0eed29aa9127b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/",
+    "title": "Ciberseguridad en 2027: la IA comprime los ataques de semanas a días",
+    "url": "https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/",
+    "content_hash": "a5a1f1d79705b4afd29f7fc7c19d61fb2204fe814add5438cf89f0e59b5462e2",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=280128",
     "title": "Cofundador de Anthropic prevé que la IA participe en casi todos los descubrimientos científicos clave de 2027",
     "url": "https://pisapapeles.net/descubrimientos-cientificos-con-ia-anthropic-2027/",
@@ -88,6 +109,13 @@
     "title": "20-45994 Servicio de Migración de Aplicativos Institucionales de la Universidad de Talca: UtalcaNet, Desarrollado en Php desde 5.X, hacia Php 8.2 o Superior.",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1469-445-L126",
     "content_hash": "a033d2b070c8cbdc6ab4e585bb6599bb07e5dfa7b22ee5969f38fba9fc2c0e3d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170921.html",
+    "title": "La nueva etapa de la inteligencia artificial",
+    "url": "http://www.df.cl/opinion/editorial/la-nueva-etapa-de-la-inteligencia-artificial",
+    "content_hash": "3667531475c4f323e1164651e846702e1e2ff80ec287bb55c1cbb3c1873a19e3",
     "reason": "editorial_review_required"
   },
   {
