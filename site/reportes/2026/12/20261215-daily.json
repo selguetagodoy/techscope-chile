@@ -1,0 +1,36 @@
+{
+  "report_id": "20261215-daily",
+  "kind": "daily",
+  "title": "Corte del 15 de diciembre",
+  "generated_at": "2026-12-15T08:29:34Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-14T08:29:34Z",
+  "period_end": "2026-12-15T08:29:34Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "press-general-latercera:https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+    "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170202.html",
+    "fne-rss:https://www.fne.gob.cl/?p=106839"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 9,
+  "agenda_ids": [
+    "goblab-ia-20261215",
+    "agenda-1e81b637a9f81043",
+    "agenda-98fda2665fd9ff0f",
+    "anda-ia-20261215",
+    "agenda-9f26f860fcaba06b",
+    "agenda-67c22e36a368c462",
+    "agenda-698fbbe4e214cb48",
+    "goblab-politicas-20261217",
+    "agenda-d4c32afb2c418f61"
+  ],
+  "record_item_count": 3,
+  "regulatory_item_count": 0,
+  "item_count": 3,
+  "markdown_url": "reportes/2026/12/20261215-daily.md",
+  "text_url": "reportes/2026/12/20261215-daily.txt",
+  "html_url": "reportes/2026/12/20261215-daily.html",
+  "csv_url": "reportes/2026/12/20261215-daily.csv",
+  "pdf_url": "reportes/2026/12/20261215-daily.pdf"
+}
