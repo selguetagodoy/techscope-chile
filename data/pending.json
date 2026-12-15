@@ -1,5 +1,47 @@
 [
   {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106859",
+    "title": "Resolución de aprobación de adquisición de control en Logisfashion Chile SpA por parte de Logística Industrial SpA",
+    "url": "https://www.fne.gob.cl/resolucion-de-aprobacion-de-adquisicion-de-control-en-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/",
+    "content_hash": "d50e3ff2ab83493c11924e4c3f7c232461b3eaa1f55377335a8665b807aacbd6",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106855",
+    "title": "Informe de aprobación de adquisición de control en Logisfashion Chile SpA por parte de Logística Industrial SpA",
+    "url": "https://www.fne.gob.cl/informe-de-aprobacion-de-adquisicion-de-control-en-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/",
+    "content_hash": "aa4e0434cd111136b937c64a3ae3f8f040d0a3177149d9d520ec65a3c8b5bde0",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280500",
+    "title": "Gemini Agent es oficial y es gratis, pero aún no en Chile: el asistente de Google que hace tareas por ti",
+    "url": "https://pisapapeles.net/gemini-agent-es-oficial-y-es-gratis-pero-aun-no-en-chile-el-asistente-de-google-que-hace-tareas-por-ti/",
+    "content_hash": "26b9119f11dc3d07a7da273e4432005a17e52db351991686b2dd54d9027a50de",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106850",
+    "title": "Informe de aprobación de adquisición de control en Luval S.A. por parte de Valvoline International, Inc.",
+    "url": "https://www.fne.gob.cl/informe-de-aprobacion-de-adquisicion-de-control-en-luval-s-a-por-parte-de-valvoline-international-inc/",
+    "content_hash": "21f8bc97caa3b15891e327592af3e618aa2595e4a74a70d56ccc3492b63e7d5f",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106844",
+    "title": "Resolución de aprobación de adquisición de control en Luval S.A. por parte de Valvoline International, Inc.",
+    "url": "https://www.fne.gob.cl/resolucion-de-aprobacion-por-adquisicion-de-control-en-luval-s-a-por-parte-de-valvoline-international-inc/",
+    "content_hash": "d7c7fcb5c53c064aa2afb4c40e1c30eee05e9ed952290d3287d81185c9b382f2",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555564004",
+    "title": "Agencia Internacional de Energía reúne a gobiernos e industrias para abordar impacto de la IA en el sector energético",
+    "url": "https://www.revistaei.cl/agencia-internacional-de-energia-reune-a-gobiernos-e-industrias-para-abordar-impacto-de-la-ia-en-el-sector-energetico/",
+    "content_hash": "eb2792c508e92aa53029a7d2a878132827c86b65b21606a2bd1aba33f9636667",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
     "title": "Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)",
     "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx",
@@ -493,7 +535,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "fa816f46ed5fd4ca11516b4aeab81a1c92a4213325c626965bbb61e2fdbeb660",
+    "content_hash": "a52b052240b351cb985ba7e2a5e3a16c37abc4a4a94edd7e2efbf1362fa05e82",
     "reason": "editorial_review_required"
   },
   {
@@ -1739,7 +1781,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "470671d5182305b040cac0231182a1c3483b7e659859807bb5955a939406ef3f",
+    "content_hash": "edfe83d1f2e3a622ef8785f3b62fb060188ca692a52099f5ff910f88bb577bb2",
     "reason": "editorial_review_required"
   },
   {
@@ -4266,7 +4308,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "91ee005d8cb672073691bad4a56fe5d3d6e661a8f43f306158a7167722656499",
+    "content_hash": "6d930453715c8bfd98d74dec0a658f0f210ac256ead2187aa2f5b8f30802dff7",
     "reason": "editorial_review_required"
   },
   {

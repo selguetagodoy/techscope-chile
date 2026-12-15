@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T04:02:53.223858+00:00",
+  "generated_at": "2026-12-15T05:24:46.135382+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
-      "status": "ok",
-      "count": 40
+      "status": "error",
+      "error": "ReadTimeout"
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -1176,90 +1176,7 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [
-    {
-      "id": "270080072bed1afa45e0",
-      "title": "Modifica decreto supremo N° 7 de 2019, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria y su Vigilancia",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-12-14",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3708, de 11/12/26, del Ministerio de Salud",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/1797272672029_Oficioderetiro.pdf/37c3814a-6ab8-d19b-5789-9dcf84d6cc68"
-        ]
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    },
-    {
-      "id": "6cffeed07d073f6730a3",
-      "title": "Modifica el decreto supremo N° 265, de 1985, del Ministerio de Justicia, que aprueba el Reglamento de Práctica Profesional de Postulantes al Título de Abogado, para adecuarlo a las disposiciones de la Ley N° 21.780.",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-12-11",
-        "action": "Remisión",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Justicia",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
-    },
-    {
-      "id": "45620ea6e9c2c85f100f",
-      "title": "Modifica el decreto supremo N° 3, de 2010, del Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de los Productos Farmacéuticos de Uso Humano",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-12-14",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3709, de 11/12/26, del Ministerio de Salud",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/1797272881726_Oficioderetirodto.72de2026Minsal.pdf/73bfd333-939f-516b-ae7f-43a63e1f8e4a"
-        ]
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    },
-    {
-      "id": "32d0854c24e63127d046",
-      "title": "Reglamento de calderas, autoclaves y equipos que utilizan vapor de agua",
-      "status": "En Trámite",
-      "last_action": {
-        "date": "2026-12-11",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    },
-    {
-      "id": "837a271e80370196be44",
-      "title": "Modifica reglamento para la tramitación y otorgamiento de permisos de operación de Casinos de Juego, aprobado por el decreto supremo N° 1.722, de 2015, del Ministerio de Hacienda",
-      "status": "En Trámite",
-      "last_action": {
-        "date": "2026-12-07",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    },
-    {
-      "id": "bd19b204d31fab3b45f2",
-      "title": "Aprueba reglamento sobre determinación de la organización de hinchas más representativa de un equipo.",
-      "status": "En Trámite",
-      "last_action": {
-        "date": "2026-12-04",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    }
-  ],
+  "changes": [],
   "baseline": false,
   "total_regulations": 139
 }

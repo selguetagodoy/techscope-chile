@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-13T18:23:03-03:00",
+    "captured_at": "2026-12-15T02:24:46-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1202,6 +1202,14 @@
       "url": "https://minctci.gob.cl/noticias/chile-inaugura-el-observatorio-vera-c-rubin-hogar-de-la-camara-digital-mas-grande-construida-para-la-astronomia",
       "published_at": "2026-12-11T16:37:02Z",
       "organization": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+      "record_type": "noticia",
+      "editorial_status": "source_validated"
+    },
+    {
+      "title": "BHP Ventures se instala en Chile para invertir en startups de tecnología minera",
+      "url": "https://blog.investchile.gob.cl/bhp-ventures-startups",
+      "published_at": "2026-12-11T12:30:00Z",
+      "organization": "InvestChile",
       "record_type": "noticia",
       "editorial_status": "source_validated"
     },
@@ -7521,14 +7529,14 @@
       },
       {
         "period": "2026-12",
-        "value": 3
+        "value": 4
       }
     ]
   },
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-13T18:23:03-03:00",
+    "captured_at": "2026-12-15T02:24:46-03:00",
     "observations": [
       {
         "period": "2026-08",
