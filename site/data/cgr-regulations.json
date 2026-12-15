@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T14:47:56.169977+00:00",
+  "generated_at": "2026-12-15T19:03:21.109305+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -1176,51 +1176,7 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [
-    {
-      "id": "270080072bed1afa45e0",
-      "title": "Modifica decreto supremo N° 7 de 2019, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria y su Vigilancia",
-      "status": "Retirado por Ministerio",
-      "last_action": {
-        "date": "2026-12-14",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3708, de 11/12/26, del Ministerio de Salud",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/1797272672029_Oficioderetiro.pdf/37c3814a-6ab8-d19b-5789-9dcf84d6cc68"
-        ]
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    },
-    {
-      "id": "6cffeed07d073f6730a3",
-      "title": "Modifica el decreto supremo N° 265, de 1985, del Ministerio de Justicia, que aprueba el Reglamento de Práctica Profesional de Postulantes al Título de Abogado, para adecuarlo a las disposiciones de la Ley N° 21.780.",
-      "status": "Tramitado",
-      "last_action": {
-        "date": "2026-12-11",
-        "action": "Remisión",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Justicia",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
-    },
-    {
-      "id": "45620ea6e9c2c85f100f",
-      "title": "Modifica el decreto supremo N° 3, de 2010, del Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de los Productos Farmacéuticos de Uso Humano",
-      "status": "Retirado por Ministerio",
-      "last_action": {
-        "date": "2026-12-14",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3709, de 11/12/26, del Ministerio de Salud",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/1797272881726_Oficioderetirodto.72de2026Minsal.pdf/73bfd333-939f-516b-ae7f-43a63e1f8e4a"
-        ]
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    }
-  ],
+  "changes": [],
   "baseline": false,
   "total_regulations": 139
 }

@@ -1,5 +1,75 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-ii-congreso-de-ayudantes-clinicos-analiza-la-abogacia-uchile/",
+    "title": "II Congreso de Ayudantes Clínicos analiza la abogacía",
+    "url": "https://veredictum.cl/academia-ii-congreso-de-ayudantes-clinicos-analiza-la-abogacia-uchile/",
+    "content_hash": "0dc35abff17d49150cfbfe46439c56537bdae759deec985f6d0abbcbdc7be1ee",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-uach-analiza-discriminacion-algoritmica-en-el-trabajo-uach/",
+    "title": "UACh analiza discriminación algorítmica en el trabajo",
+    "url": "https://veredictum.cl/academia-uach-analiza-discriminacion-algoritmica-en-el-trabajo-uach/",
+    "content_hash": "f9cb7c652cd50cb7a9fb15f1267a538759b03c2e3f44bfe83c9d918b6fe26b39",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-columna-llama-a-retomar-las-bases-de-los-dd-hh-udp/",
+    "title": "Columna llama a retomar las bases de los DD.HH.",
+    "url": "https://veredictum.cl/academia-columna-llama-a-retomar-las-bases-de-los-dd-hh-udp/",
+    "content_hash": "f9e62fceed7dca7f03b3b25a8f328da4530086521a5b91f166c0ee2307ee1626",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-cierre-de-proyecto-fondecyt-sobre-criptoactivos-y-neobanca-ud/",
+    "title": "Cierre de proyecto Fondecyt sobre criptoactivos y neobanca",
+    "url": "https://veredictum.cl/academia-cierre-de-proyecto-fondecyt-sobre-criptoactivos-y-neobanca-ud/",
+    "content_hash": "fbd3039989cfdf5e858bd4b3a94cb7c704da18e17cfcfad5b62378e69e0bf389",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215123655.html",
+    "title": "NASA y agencias de energía y patentes de EEUU sufren nueva ola de ciberataques impulsados por IA",
+    "url": "http://www.df.cl/df-lab/mundo/nasa-y-agencias-de-energia-y-patentes-de-eeuu-sufren-nueva-ola-de",
+    "content_hash": "318d8336dcd8a1e4d3677da08077d03d6baf591bf45595be18ba884a0a446eff",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=332291",
+    "title": "Visa y Transbank se unen para preparar a los comercios para los pagos agénticos",
+    "url": "https://chocale.cl/2026/12/visa-y-transbank-preparar-a-los-comercios-para-los-pagos-agenticos/",
+    "content_hash": "58413129d843cd5e5a705ca14b32ad5dfdd8551b6ed7d40b93d1935eca88c273",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "subtel-rss:https://www.subtel.gob.cl/?p=50214",
+    "title": "Prueba de lectura de documentos",
+    "url": "https://www.subtel.gob.cl/prueba-de-lectura-de-documentos/",
+    "content_hash": "89fe54e2870d52ae66d8746df2fc359262b1c4e684ed12db94aae9f8f980b25d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215085322.html",
+    "title": "La cena de Trump que sentó a la misma mesa al poder político mundial y a los protagonistas de la revolución tecnológica",
+    "url": "http://www.df.cl/internacional/politica/la-cena-de-trump-que-sento-a-la-misma-mesa-al-poder-politico-mundial-y-a",
+    "content_hash": "fd4c83c341290edef47c24275d79e78ac201e8bedd544b0712854a9264bfbe3a",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:552010-13-CO26",
+    "title": "LECTORES DOCUMENTALES BIOMETRICOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=552010-13-CO26",
+    "content_hash": "5d91f05c63ec0fe3478a8bf552dfbec5f423598c1eb531f0acc79f495d0be7dc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2591-227-LE26",
+    "title": "SS RASTREO SATELITAL GPS PARA LA FLOTA VEHICULAR",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2591-227-LE26",
+    "content_hash": "bb1841203a0a9d7564a53da48b4d59833c2e91c336ca944fcd452c7015da3f89",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215081322.html",
     "title": "Ciberataque a la principal plataforma de pagos electrónicos de España afecta a medio millón de tarjetas bancarias",
     "url": "http://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
@@ -32,6 +102,13 @@
     "title": "Jueza Boglio dictó clase sobre protección de la infancia",
     "url": "https://veredictum.cl/academia-jueza-boglio-dicto-clase-sobre-proteccion-de-la-infancia-uach/",
     "content_hash": "26cb67aa3730ccd578f14a957def9257f71f31f05ea46494a0395b7a7bf40cf6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4160-32-LE26",
+    "title": "SITIO WEB MUNICIPAL SOPORTE Y MANTENCION CONTINUA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4160-32-LE26",
+    "content_hash": "9d651983f0f8cbc2cca336f403990067811cd9031ecca6a79eea0f97c494d3a2",
     "reason": "editorial_review_required"
   },
   {
@@ -640,7 +717,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "a52b052240b351cb985ba7e2a5e3a16c37abc4a4a94edd7e2efbf1362fa05e82",
+    "content_hash": "7d2bbe0645e67f85902f9323952b53ceab451f96013bb144fb7aadb132aa7a71",
     "reason": "editorial_review_required"
   },
   {
@@ -752,7 +829,7 @@
     "id": "chilecompra-licitaciones:3382-16-LE26",
     "title": "“Adquisición de licencias de software para el Centro Clínico Militar “Concepción”",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3382-16-LE26",
-    "content_hash": "3859991e3b19e2ef152ace798d0f8777af14b54c42a685705db1550be13ac569",
+    "content_hash": "078528dea43ef3ce6a845d6c32ced7115620c09d134a897509e2212f3020f81d",
     "reason": "editorial_review_required"
   },
   {
@@ -931,6 +1008,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "camara-open-data:18964-02",
+    "title": "Incorpora mecanismos de control destinados a prevenir, detectar y restringir la comercialización de armas por parte de los operadores de comercio electrónico y sus plataformas",
+    "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18964",
+    "content_hash": "7fc55fdb80355cf70e0ab7987531bc56c948020c639f81379e18da800b134d8e",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=279714",
     "title": "NVIDIA detalla sus cinco redes para sistemas de inteligencia artificial",
     "url": "https://pisapapeles.net/cinco-redes-de-nvidia-sistemas-ia/",
@@ -1053,7 +1137,7 @@
     "id": "chilecompra-licitaciones:3784-85-L126",
     "title": "TINTAS TONER E INSUMOS COMPUTACIONALES - MUNICIPALIDAD DE COELEMU",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-85-L126",
-    "content_hash": "fcc89f992371789b97d652e74cfe0dd14bcd95db1288b0a1b83d8974d53a8055",
+    "content_hash": "e0854ffa96ed2fa6cba4470f7188cca74b0b844b963fa62da6977110ec7ca330",
     "reason": "editorial_review_required"
   },
   {
@@ -1365,6 +1449,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:3637-56-LE26",
+    "title": "ADQUISICIÓN DE EQUIPAMIENTO TECNOLÓGICOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3637-56-LE26",
+    "content_hash": "c8149e63c7fabc6497974dbc67219d27dfb415bb4390f71cfac4209588e7f17d",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/academia-egresada-uv-ejerce-comercio-internacional-en-chicago-uv/",
     "title": "Egresada UV ejerce comercio internacional en Chicago",
     "url": "https://veredictum.cl/academia-egresada-uv-ejerce-comercio-internacional-en-chicago-uv/",
@@ -1522,7 +1613,7 @@
     "id": "chilecompra-licitaciones:3729-118-LE26",
     "title": "ARRIENDO DE IMPRESORAS COSTO CARGO FIJO MÁS VARIABLE MENSUAL POR 24 MESES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3729-118-LE26",
-    "content_hash": "a1d460536be074bbce5ff656ec4bb8b5b759b8a010a8d40bfe9d0d810b2ae481",
+    "content_hash": "8dc9dc9d76888ed778df970d1b383fa68a54d43d6aab8b023e31399ae0011af9",
     "reason": "editorial_review_required"
   },
   {
@@ -1690,7 +1781,14 @@
     "id": "chilecompra-licitaciones:2785-112-LE26",
     "title": "SDA 6696 EQUIPAMIENTO COMPUTACIONAL PARA DEPENDENCIAS MUNICIAPALES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2785-112-LE26",
-    "content_hash": "397805ee4e9806bde42014f3ab9c5ad3c3fe773ae3d0308ead0f1f55ac90d08f",
+    "content_hash": "3b213999680e1b10923519fc74600951e7d9e6af19107d08a5a89d4abec1f330",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3958-60-LE26",
+    "title": "ADQUISICIÓN DE COMPUTADORES Y TICS ESC. LA BOCA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3958-60-LE26",
+    "content_hash": "969c4368a7b935417ba450d6114b2c8f2140fa9e19c8426769d2d62611bddf4b",
     "reason": "editorial_review_required"
   },
   {
@@ -1698,6 +1796,13 @@
     "title": "MANTENIMIENTO PREV. Y CORREC. DE PLOTTER",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2766-160-L126",
     "content_hash": "3ebe414f141877b1fbc21dbea60bd80210ba22fb8f47dc7ccd2ff5d18131ca22",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3416-95-LE26",
+    "title": "COMPUTADORES Y PERIFÉRICOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3416-95-LE26",
+    "content_hash": "9800fe93bf5b2ebd90eca9868c6f3ca44f99284bb61aabc409927b633d70c5ed",
     "reason": "editorial_review_required"
   },
   {
@@ -1970,7 +2075,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "edfe83d1f2e3a622ef8785f3b62fb060188ca692a52099f5ff910f88bb577bb2",
+    "content_hash": "428c1a4a0dd0515be2a860e8b5d2b613b0552a021aa194360fba208e309f66a6",
     "reason": "editorial_review_required"
   },
   {
@@ -4497,7 +4602,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "6d930453715c8bfd98d74dec0a658f0f210ac256ead2187aa2f5b8f30802dff7",
+    "content_hash": "10addca9fbbc887aefd3811f5832f6515ef96622ad2936b1847335ea7502ad36",
     "reason": "editorial_review_required"
   },
   {

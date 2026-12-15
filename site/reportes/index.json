@@ -3,13 +3,16 @@
     "report_id": "20261215-daily",
     "kind": "daily",
     "title": "Corte del 15 de diciembre",
-    "generated_at": "2026-12-15T14:47:56Z",
+    "generated_at": "2026-12-15T19:07:48Z",
     "timezone": "America/Santiago",
-    "period_start": "2026-12-14T14:47:56Z",
-    "period_end": "2026-12-15T14:47:56Z",
+    "period_start": "2026-12-14T19:07:48Z",
+    "period_end": "2026-12-15T19:07:48Z",
     "coverage": "cobertura parcial",
     "record_ids": [
-      "guild-acti:https://acti.cl/?p=4436"
+      "press-special-veredictum:https://veredictum.cl/academia-uv-reedita-obra-de-pescio-y-anuncia-centro-de-estudios-uv/",
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215101021.html",
+      "press-general-df-index:https://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
+      "press-general-df-index:https://www.df.cl/empresas/industria/de-caldera-a-punta-arenas-el-plan-de-starlink-para-levantar-183-antenas-en"
     ],
     "regulatory_item_ids": [],
     "agenda_item_count": 9,
@@ -24,9 +27,9 @@
       "goblab-politicas-20261217",
       "agenda-d4c32afb2c418f61"
     ],
-    "record_item_count": 1,
+    "record_item_count": 4,
     "regulatory_item_count": 0,
-    "item_count": 1,
+    "item_count": 4,
     "markdown_url": "reportes/2026/12/20261215-daily.md",
     "text_url": "reportes/2026/12/20261215-daily.txt",
     "html_url": "reportes/2026/12/20261215-daily.html",
