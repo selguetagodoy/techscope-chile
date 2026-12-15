@@ -2,14 +2,13 @@
   "report_id": "20261215-daily",
   "kind": "daily",
   "title": "Corte del 15 de diciembre",
-  "generated_at": "2026-12-15T12:09:52Z",
+  "generated_at": "2026-12-15T14:47:56Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-14T12:09:52Z",
-  "period_end": "2026-12-15T12:09:52Z",
+  "period_start": "2026-12-14T14:47:56Z",
+  "period_end": "2026-12-15T14:47:56Z",
   "coverage": "cobertura parcial",
   "record_ids": [
-    "guild-acti:https://acti.cl/?p=4436",
-    "fne-rss:https://www.fne.gob.cl/?p=106839"
+    "guild-acti:https://acti.cl/?p=4436"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 9,
@@ -24,9 +23,9 @@
     "goblab-politicas-20261217",
     "agenda-d4c32afb2c418f61"
   ],
-  "record_item_count": 2,
+  "record_item_count": 1,
   "regulatory_item_count": 0,
-  "item_count": 2,
+  "item_count": 1,
   "markdown_url": "reportes/2026/12/20261215-daily.md",
   "text_url": "reportes/2026/12/20261215-daily.txt",
   "html_url": "reportes/2026/12/20261215-daily.html",
