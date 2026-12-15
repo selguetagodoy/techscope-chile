@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215081322.html",
+    "title": "Ciberataque a la principal plataforma de pagos electrónicos de España afecta a medio millón de tarjetas bancarias",
+    "url": "http://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
+    "content_hash": "812d5a9cb11edd42a9eab6dbe0a4765dcd818924f1aaf86531c01852b9592da3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df-index:https://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
+    "title": "Ciberataque a la principal plataforma de pagos electrónicos de España afecta a medio millón de tarjetas bancarias",
+    "url": "https://www.df.cl/mercados/banca-fintech/ciberataque-a-la-principal-plataforma-de-pagos-electronicos-de-espana",
+    "content_hash": "0bdffda42adf071716a765a35a6f092b8a2f8a5dbdb25d87750397481171f8f8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-cozzani-expone-sobre-bello-en-curso-de-derecho-romano-uv/",
+    "title": "Cozzani expone sobre Bello en curso de Derecho Romano",
+    "url": "https://veredictum.cl/academia-cozzani-expone-sobre-bello-en-curso-de-derecho-romano-uv/",
+    "content_hash": "9f893246fcb4680f8edc856f204fe4c627671c5962a1431b5b1e5fd61014b3c8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-uah-y-corte-suprema-analizan-caso-almonacid-arellano-uah/",
+    "title": "UAH y Corte Suprema analizan caso Almonacid Arellano",
+    "url": "https://veredictum.cl/academia-uah-y-corte-suprema-analizan-caso-almonacid-arellano-uah/",
+    "content_hash": "b72f084f2aecfaaf04922a3a04a0723892aaa0f17447fa18eb1015642598ee0a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-jueza-boglio-dicto-clase-sobre-proteccion-de-la-infancia-uach/",
+    "title": "Jueza Boglio dictó clase sobre protección de la infancia",
+    "url": "https://veredictum.cl/academia-jueza-boglio-dicto-clase-sobre-proteccion-de-la-infancia-uach/",
+    "content_hash": "26cb67aa3730ccd578f14a957def9257f71f31f05ea46494a0395b7a7bf40cf6",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "fne-rss:https://www.fne.gob.cl/?p=106859",
     "title": "Resolución de aprobación de adquisición de control en Logisfashion Chile SpA por parte de Logística Industrial SpA",
     "url": "https://www.fne.gob.cl/resolucion-de-aprobacion-de-adquisicion-de-control-en-logisfashion-chile-spa-por-parte-de-logistica-industrial-spa/",
@@ -95,6 +130,13 @@
     "title": "HOSTING PLATAFORMA GESTION DOCUMENTAL 2FA RESPALDO SOPORTE MANTENCION Y ACTUALIZACION. ADMINISTRACION MUNICIPAL.",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3784-86-L126",
     "content_hash": "b4e241d38c5a4e53435f2d4e1089f4684f45a347b4f91fd0afc659db8af76233",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4469-279-L126",
+    "title": "SC 41292 (JRA) - EQUIPAMIENTO LAB FAC DE ARTES AIUE 2355",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4469-279-L126",
+    "content_hash": "205253d8a38b0ff3c3176aaff26cd8327cb4f9fcf0df37edc4a7865ac41d184f",
     "reason": "editorial_review_required"
   },
   {
@@ -861,6 +903,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:634-112-LE26",
+    "title": "SUSCRIPCIÓN ANUAL DE SOFTWARE ADOBE AUTODESK",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=634-112-LE26",
+    "content_hash": "b524cb675d839d3406a6e2ce08aeec8547fc6ce715a048270aea16beb1d99232",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:761391-182-LE26",
     "title": "DRH GUB16 KBC INSUMOS CREDENCIALES INSTITUCIONALES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=761391-182-LE26",
@@ -964,6 +1013,20 @@
     "url": "https://chocale.cl/2026/12/con-el-signature-27-nuevos-moto-g-y-accesorios-motorola-amplia-su-oferta-de-equipos-en-chile/",
     "content_hash": "5705c6cdaeb3b4b0442aa7db654c0b35049ded2f0efa3597efe4e0b37259f6d6",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:2585-172-LE26",
+    "title": "ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-172-LE26",
+    "content_hash": "9882de93900a52df0e40f02676af1b56377648e73f5f16b70469c769a62cd9cc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2585-171-LE26",
+    "title": "ADQUISICIÓN DE EQUIPOS INFORMATICOS DE ACUERDO A ORD. N°773 IT N°27 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-171-LE26",
+    "content_hash": "a9095b3939c2e527e64d5f2d7195a1f098ad02840dd2b1e6cc0cfa7083392a2d",
+    "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:3375-17-LE26",
@@ -1400,6 +1463,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:696713-10-LE26",
+    "title": "ADQUISICIÓN DE EQUIPAMIENTO DE CCTV",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=696713-10-LE26",
+    "content_hash": "6113679c6842ef0e3f59a644f039bd17f24ba804f4dcfc089ec45d53a7d41790",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=279443",
     "title": "La Agencia de Seguridad Nacional de EE. UU pide acelerar ya la transición a criptografía poscuántica: Anthropic, OpenAI, Oracle, Google y más concuerdan",
     "url": "https://pisapapeles.net/la-agencia-de-seguridad-nacional-de-ee-uu-pide-acelerar-ya-la-transicion-a-criptografia-poscuantica-anthropic-openai-oracle-google-y-mas-concuerdan/",
@@ -1453,6 +1523,13 @@
     "title": "ARRIENDO DE IMPRESORAS COSTO CARGO FIJO MÁS VARIABLE MENSUAL POR 24 MESES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3729-118-LE26",
     "content_hash": "a1d460536be074bbce5ff656ec4bb8b5b759b8a010a8d40bfe9d0d810b2ae481",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1004823-12-LE26",
+    "title": "Renovación de licencias de la Suite Microsoft Office 365 y Copilot para el Centro de Formación Técnica de la Región de Coquimbo",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1004823-12-LE26",
+    "content_hash": "abcd921831f612413ae380b2dc3bbdc744172d3d9c11ab69631d480cd562df8b",
     "reason": "editorial_review_required"
   },
   {
@@ -1522,7 +1599,14 @@
     "id": "chilecompra-licitaciones:1461054-64-LE26",
     "title": "SERVICIO DE TELEFONÍA PÚBLICA MEDIANTE SIP",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1461054-64-LE26",
-    "content_hash": "bd342eb04cb7554a97b8b59134fb3cf20b05e181f9f9f254fd7c04cfdeaa3c10",
+    "content_hash": "9d1679aeccc2c6c75ffcb4da40a9d525a942395187297b3d23215001d2e70032",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1506668-32-LE26",
+    "title": "ADQUISICIÓN DE MAQUINAS Y EQUIPOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1506668-32-LE26",
+    "content_hash": "a04b2777febbab79b47f40ac581f2fe5f4e8f70cdda2cdc3227698c8dea40741",
     "reason": "editorial_review_required"
   },
   {
@@ -1561,10 +1645,24 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:1561-34-LE26",
+    "title": "Adquisicion de licencias Github",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1561-34-LE26",
+    "content_hash": "e7122cb6ae7895389673155099d0f4699b11ec0d17e29a7978fec46efcbb853f",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/02/nos-estan-robando-el-cielo-jose-maza-critica-el-proyecto-de-1-millon-de-satelites-de-spacex.shtml",
     "title": "\"Nos están robando el cielo\": José Maza critica el proyecto de 1 millón de satélites de SpaceX",
     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/astronomia/2026/12/02/nos-estan-robando-el-cielo-jose-maza-critica-el-proyecto-de-1-millon-de-satelites-de-spacex.shtml",
     "content_hash": "ec39a900b61acbb528412172f3921f5572479ee4bc4ffa688edfcfdfccc3c6e0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2910-33-LE26",
+    "title": "ADQUISICION IMPLEMENTACION RADIOCOMUNICACIONES VHF",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2910-33-LE26",
+    "content_hash": "47ff141d5c4e10c3e135c66f82fa2c77b531274ee16a31805c161474da2ff427",
     "reason": "editorial_review_required"
   },
   {
@@ -1645,6 +1743,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:1079650-98-LE26",
+    "title": "ADQUISICIÓN DE BIOMBOS PLOMADOS Y PORTASUEROS PARA HGGB - COLDAS - CFTST",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1079650-98-LE26",
+    "content_hash": "ccfa4c369f85b2682f9066083558ec202cc5a1deb791b762697900e5c0f4c304",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261130/pags/20261130143915.html",
     "title": "Clínica Alemana y startup Speaknosis crean asistente de inteligencia artificial para médicos",
     "url": "http://www.df.cl/df-lab/innovacion-y-startups/clinica-alemana-y-startup-speaknosis-crean-asistente-de-inteligencia",
@@ -1670,6 +1775,13 @@
     "title": "SERVICIO DE TICKETERIA PEÑA LO GOZA 2027",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1227338-11-L126",
     "content_hash": "fba4fd0d879ddae3421c1f1207c191dc24f3cb156ada339d67b16df90759d0a5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1216085-75-LP26",
+    "title": "Servicio Integral de Registro Clínico Electrónico",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1216085-75-LP26",
+    "content_hash": "651dd590529c89c95e69bcb786398aec125d86a947605c964e66536729c8e6a3",
     "reason": "editorial_review_required"
   },
   {
@@ -1830,7 +1942,7 @@
     "id": "cgr-dictamenes:D481N26",
     "title": "Dictamen D481N26 · Agencia Nacional de Ciberseguridad puede adoptar los ajustes razonables que sean necesarios en relación con una funcionaria con discapacidad, sin embargo, ello no la habilita para financiar el arrendamiento de un espacio de estacionamiento vehicular, por las razones que indica.",
     "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/D481N26/html",
-    "content_hash": "3e9ac8d1ae0d1c960ec7c205ba54e8b3b9ceda729605260982f77c7fb67a859f",
+    "content_hash": "669bd62222e9be778125c0759489cfa13de5b19caedade9bf088ab1e659f179d",
     "reason": "editorial_review_required"
   },
   {
