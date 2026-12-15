@@ -16,6 +16,13 @@ class RSSQuality(unittest.TestCase):
         self.assertEqual(rows[0]['url'],'https://acti.cl/news')
         self.assertEqual(state['rss_diagnostics']['guild-acti']['invalid'],1)
         self.assertTrue(attributed_media(rows[0]))
+    def test_xml_declaration_after_whitespace(self):
+        body = b'\n  <?xml version="1.0"?><rss><channel><item><title>Chile inteligencia artificial</title><link>https://acti.cl/news</link><pubDate>Wed, 25 Nov 2026 10:00:00 GMT</pubDate></item></channel></rss>'
+        with patch.object(rss, 'get_url', return_value=(body, SimpleNamespace(url='https://acti.cl/feed/'))):
+            rows = rss.fetch(dict(id='guild-acti', name='ACTI', url='https://acti.cl/feed/'), {}, datetime.now(timezone.utc), [])
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]['url'], 'https://acti.cl/news')
+
     def test_not_feed(self):
         with patch.object(rss,'get_url',return_value=(b'<html/>',SimpleNamespace(url='https://acti.cl/feed/'))):
             with self.assertRaises(FetchError):

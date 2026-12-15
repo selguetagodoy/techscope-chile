@@ -30,7 +30,9 @@ def fetch(source: dict, state: dict, now: datetime, records: list[dict]) -> list
         diagnostics[source["id"]]={"not_modified":True}
         return []
     try:
-        root = etree.fromstring(body)
+        # Some official feeds prepend whitespace before the XML declaration.
+        # Keep strict XML parsing; normalize only leading ASCII whitespace.
+        root = etree.fromstring(body.lstrip(b" \t\r\n"))
     except etree.XMLSyntaxError as exc:
         raise FetchError(f"Feed RSS/Atom inválido: {exc}") from exc
     if local_name(root) not in {"rss", "feed", "rdf"}:
