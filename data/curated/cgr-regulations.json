@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T13:56:28.276139+00:00",
+  "generated_at": "2026-12-15T04:02:53.223858+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 42
+      "count": 40
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 43
+      "count": 44
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 52
+      "count": 54
     }
   ],
   "items": [
@@ -1111,19 +1111,28 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto52+salud.pdf/8343a2d7-18b4-1b6c-c102-1db677976d24"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 3708, de 11/12/26, del Ministerio de Salud",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797272672029_Oficioderetiro.pdf/37c3814a-6ab8-d19b-5789-9dcf84d6cc68"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-12-04",
-        "action": "Reunión",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Salud.",
+        "date": "2026-12-14",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3708, de 11/12/26, del Ministerio de Salud",
         "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/Reuni%C3%B3n+dto52+salud.pdf/8343a2d7-18b4-1b6c-c102-1db677976d24"
+          "https://www.contraloria.cl/documents/451102/31689178/1797272672029_Oficioderetiro.pdf/37c3814a-6ab8-d19b-5789-9dcf84d6cc68"
         ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "532fa75ee15abd08073f",
@@ -1667,17 +1676,33 @@
           "unit": "Gabinete de la Contralora General de la República",
           "observation": "Revisión del documento",
           "documents": []
+        },
+        {
+          "date": "2026-12-10",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón con y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1793806681939_REINGRESODECRETON94.pdf1796931525126.estampado.pdf/c62a76e5-e466-43e2-cbcc-b08d394f3215"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica a la Subsecretaría de Justicia",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-18",
-        "action": "Análisis",
-        "unit": "Gabinete de la Contralora General de la República",
-        "observation": "Revisión del documento",
+        "date": "2026-12-11",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Justicia",
         "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "064ad7e6a627dd1dc233",
@@ -1819,19 +1844,28 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto72salud.pdf/5ca60269-404e-7c05-a1e0-11a4b5740a67"
           ]
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 3709, de 11/12/26, del Ministerio de Salud",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797272881726_Oficioderetirodto.72de2026Minsal.pdf/73bfd333-939f-516b-ae7f-43a63e1f8e4a"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-19",
-        "action": "Prórroga",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Se prorroga el plazo para la toma de razón del documento por medio de la resolución exenta N° 2660, de la CGR.",
+        "date": "2026-12-14",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3709, de 11/12/26, del Ministerio de Salud",
         "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto72salud.pdf/5ca60269-404e-7c05-a1e0-11a4b5740a67"
+          "https://www.contraloria.cl/documents/451102/31689178/1797272881726_Oficioderetirodto.72de2026Minsal.pdf/73bfd333-939f-516b-ae7f-43a63e1f8e4a"
         ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "dc27869755be2f431bf9",
@@ -11833,15 +11867,190 @@
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "32d0854c24e63127d046",
+      "number": "N° 56",
+      "year": "2026",
+      "ministry": "Ministerio de Salud",
+      "undersecretary": "Subsecretaría de Salud Pública",
+      "title": "Reglamento de calderas, autoclaves y equipos que utilizan vapor de agua",
+      "entry_date": "2026-12-11",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Reglamento de calderas, autoclaves y equipos que utilizan vapor de agua",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797003930823_DECRETOAFECTON56SSP2026ATOMADERAZON.pdf/9b59df03-9bbc-786a-4423-ef89ecb5014d"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-11",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-11",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "837a271e80370196be44",
+      "number": "N° 1487",
+      "year": "2026",
+      "ministry": "Ministerio de Hacienda",
+      "undersecretary": "Subsecretaría de Hacienda",
+      "title": "Modifica reglamento para la tramitación y otorgamiento de permisos de operación de Casinos de Juego, aprobado por el decreto supremo N° 1.722, de 2015, del Ministerio de Hacienda",
+      "entry_date": "2026-12-07",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-07",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica reglamento para la tramitación y otorgamiento de permisos de operación de Casinos de Juego, aprobado por el decreto supremo N° 1.722, de 2015, del Ministerio de Hacienda",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1796415071820_DecretoTomaRaznN1487.pdf/a1d796e6-361d-9a16-f255-889641056f02"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-07",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-07",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "bd19b204d31fab3b45f2",
+      "number": "N° 38",
+      "year": "2026",
+      "ministry": "Ministerio del Deporte",
+      "undersecretary": "Subsecretaría del Deporte",
+      "title": "Aprueba reglamento sobre determinación de la organización de hinchas más representativa de un equipo.",
+      "entry_date": "2026-12-04",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-04",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba reglamento sobre determinación de la organización de hinchas más representativa de un equipo.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1796399478160_Decreto-N---38.pdf/02e60a28-1b1a-e990-4807-f740c87c411c"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-04",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
   "changes": [
     {
-      "id": "4eb609e79a0581f68893",
-      "title": "Aprueba el reglamento del Registro Público de Organizaciones Deportivas Profesionales",
+      "id": "270080072bed1afa45e0",
+      "title": "Modifica decreto supremo N° 7 de 2019, del Ministerio de Salud, que aprueba el Reglamento sobre Notificación de Enfermedades Transmisibles de Declaración Obligatoria y su Vigilancia",
       "status": "En trámite",
       "last_action": {
-        "date": "2026-12-04",
+        "date": "2026-12-14",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3708, de 11/12/26, del Ministerio de Salud",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797272672029_Oficioderetiro.pdf/37c3814a-6ab8-d19b-5789-9dcf84d6cc68"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    },
+    {
+      "id": "6cffeed07d073f6730a3",
+      "title": "Modifica el decreto supremo N° 265, de 1985, del Ministerio de Justicia, que aprueba el Reglamento de Práctica Profesional de Postulantes al Título de Abogado, para adecuarlo a las disposiciones de la Ley N° 21.780.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-11",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Justicia",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "45620ea6e9c2c85f100f",
+      "title": "Modifica el decreto supremo N° 3, de 2010, del Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de los Productos Farmacéuticos de Uso Humano",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-14",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3709, de 11/12/26, del Ministerio de Salud",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797272881726_Oficioderetirodto.72de2026Minsal.pdf/73bfd333-939f-516b-ae7f-43a63e1f8e4a"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    },
+    {
+      "id": "32d0854c24e63127d046",
+      "title": "Reglamento de calderas, autoclaves y equipos que utilizan vapor de agua",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-11",
         "action": "Análisis",
         "unit": "División Jurídica - Comité de Reglamentos",
         "observation": "Estudio del documento en la unidad",
@@ -11850,19 +12059,30 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     },
     {
-      "id": "b4ef19379ff1fe7d926a",
-      "title": "Modifica decreto supremo N° 203, de 2005, del Ministerio de Defensa Nacional, que determina especialidades a que podrá optar el personal de la Fuerza Aérea de Chile",
-      "status": "Representado",
+      "id": "837a271e80370196be44",
+      "title": "Modifica reglamento para la tramitación y otorgamiento de permisos de operación de Casinos de Juego, aprobado por el decreto supremo N° 1.722, de 2015, del Ministerio de Hacienda",
+      "status": "En Trámite",
       "last_action": {
-        "date": "2026-03-17",
-        "action": "Representación",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento representado por medio del oficio N° 51365, de la CGR y enviado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/27189312/REP+Dto+139-2025+Sub+FFAA.pdf/c99f206e-03a2-a947-6b63-1d6c43eaec72"
-        ]
+        "date": "2026-12-07",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
       },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "bd19b204d31fab3b45f2",
+      "title": "Aprueba reglamento sobre determinación de la organización de hinchas más representativa de un equipo.",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-04",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
   "baseline": false
