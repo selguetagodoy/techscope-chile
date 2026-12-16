@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:07:49Z",
+  "generated_at": "2026-12-16T03:13:06Z",
   "items": [
     {
       "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
@@ -42,6 +42,12 @@
       "updated_at": "2026-12-14T13:56:28Z",
       "last_change_at": "2026-12-14T13:56:28Z",
       "content_hash": "ee503d4bf15af8f96030bedb439e0a1530703e3ef8c165ac1f4cd9122925dc06",
+      "link_check": {
+        "checked_at": "2026-12-16T03:11:33Z",
+        "status_code": 200,
+        "status": "ok",
+        "final_url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Propuesta_resolucion_SMS_prevencion_fraude_VF_CDC.docx"
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/e01121b651ea3d60c99c3250/"
     }

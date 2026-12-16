@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T19:03:21.109305+00:00",
+  "generated_at": "2026-12-16T03:11:33.638510+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 40
+      "count": 42
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -11999,8 +11999,123 @@
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "23840bf49d88f62bed66",
+      "number": "N° 238",
+      "year": "2026",
+      "ministry": "Ministerio de Relaciones Exteriores",
+      "undersecretary": "Subsecretaría de Relaciones Exteriores",
+      "title": "Aprueba Reglamento Especial de Calificaciones del Personal de la Dirección General de Promoción de Exportaciones y modifica reglamento que indica.",
+      "entry_date": "2026-12-14",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-14",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba Reglamento Especial de Calificaciones del Personal de la Dirección General de Promoción de Exportaciones y modifica reglamento que indica.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Dto+238-26+Relaciones+Exteriores.pdf/b235b710-f6c7-0660-911c-128b054df6c3"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-14",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "edeb702f0536023284d4",
+      "number": "N° 97",
+      "year": "2026",
+      "ministry": "Ministerio del Trabajo y Previsión Social",
+      "undersecretary": "Subsecretaría de Previsión Social",
+      "title": "Aprueba Reglamento de Cotización con Rentabilidad Protegida del Seguro Social Previsional de la ley N°21.735, que indica.",
+      "entry_date": "2026-12-11",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-11",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba Reglamento de Cotización con Rentabilidad Protegida del Seguro Social Previsional de la ley N°21.735, que indica.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Decreto+N%C2%B0+97-26+Trabajo.pdf/e723df0d-d06d-aa1d-0270-90e75edd19ca"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-11",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-11",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "23840bf49d88f62bed66",
+      "title": "Aprueba Reglamento Especial de Calificaciones del Personal de la Dirección General de Promoción de Exportaciones y modifica reglamento que indica.",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-14",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "edeb702f0536023284d4",
+      "title": "Aprueba Reglamento de Cotización con Rentabilidad Protegida del Seguro Social Previsional de la ley N°21.735, que indica.",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-11",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }

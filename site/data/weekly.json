@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T19:07:49Z",
-  "period_start": "2026-12-08T19:07:49Z",
-  "period_end": "2026-12-15T19:07:49Z",
+  "generated_at": "2026-12-16T03:13:06Z",
+  "period_start": "2026-12-09T03:13:06Z",
+  "period_end": "2026-12-16T03:13:06Z",
   "coverage": "parcial",
-  "item_count": 24,
+  "item_count": 20,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -16,30 +16,6 @@
       "last_change_at": "2026-12-15T19:03:21Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "diario-oficial:CVE-2910960",
-      "title": "Minsal aprueba la versión 4 de los estándares de información e interoperabilidad en salud",
-      "summary": "El Decreto Exento N.º 74 aprueba la Norma Técnica N.º 231 v4 y deja sin efecto la versión aprobada en 2023. Actualiza los estándares de intercambio de datos sanitarios, incluidos perfiles HL7 FHIR y estándares de trazabilidad logística.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/09/44619/01/2910960.pdf",
-      "organization": "Ministerio de Salud",
-      "published_at": "2026-12-09",
-      "last_change_at": "2026-12-09T19:21:37Z",
-      "editorial_status": "source_validated",
-      "record_type": "norma",
-      "regulatory_item": null
-    },
-    {
-      "id": "camara-open-data:18962-03",
-      "title": "Modifica la Ley N.º 19.496 para permitir la compra de bienes corporales muebles por internet sin tener que crear o utilizar una cuenta de usuario",
-      "summary": "Moción. Ingreso: 2026-12-08. Cámara de origen: Cámara de Diputados.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18962",
-      "organization": "Cámara de Diputadas y Diputados",
-      "published_at": "2026-12-08T23:28:37Z",
-      "last_change_at": "2026-12-15T19:03:21Z",
-      "editorial_status": "source_validated",
-      "record_type": "proyecto",
       "regulatory_item": null
     },
     {
@@ -100,6 +76,30 @@
       "last_change_at": "2026-12-11T23:19:40Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-latercera:https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "title": "Huawei Pura 90s llega a Chile: es el primer Huawei con 5G desde 2020",
+      "summary": "La serie, que abre su preventa este lunes desde $1.099.990, es la primera de la marca con 5G que se vende fuera de China desde la Mate 40. Su cámara todavía no pasa por DXOMARK, do",
+      "url": "https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/",
+      "organization": "La Tercera",
+      "published_at": "2026-12-14T11:59:00Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261211/pags/20261211170202.html",
+      "title": "Mercado Libre confirma a Matías Spagui como máximo ejecutivo en Chile y revela los planes de Mercado Pago",
+      "summary": "Tras la renuncia de Alan Meyer a la compañía, en junio de 2026, el ejecutivo tomó las riendas de la firma. ¿Su sello? Seguir democratizando el comercio electrónico y las finanzas.",
+      "url": "http://www.df.cl/mercados/banca-fintech/mercado-libre-confirma-a-matias-spagui-como-maximo-ejecutivo-en-chile-y",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-14T11:09:39Z",
+      "last_change_at": "2026-12-14T13:56:28Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     }
   ]
