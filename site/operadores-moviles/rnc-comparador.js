@@ -7,7 +7,7 @@ const $=id=>document.getElementById(id), root="../conectividad/data/rnc/";
 const paths=["cobertura_5g_geometria_original.csv","cobertura_territorial_2025_06.csv","cobertura_claro_4g_original.csv","research-warehouse/cobertura_territorial_original_long.csv","piloto_poblacional_5g.csv","universo_comunal.csv","research-warehouse/estaciones_long_2024_2025.csv"];
 const safe=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=(v,d=2)=>v===null?"Sin datos":Number(v).toLocaleString("es-CL",{minimumFractionDigits:d,maximumFractionDigits:d});
-const tab=(headers,rows)=>'<table><thead><tr>'+headers.map(x=>'<th scope="col">'+safe(x)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,i)=>i===0?'<th scope="row">'+safe(x)+'</th>':'<td>'+safe(x)+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
+const tab=(headers,rows)=>'<table><thead><tr>'+headers.map(x=>'<th scope="col">'+safe(x)+'</th>').join("")+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map((x,i)=>i===0?'<th scope="row">'+safe(x)+'</th>':'<td data-label="'+safe(headers[i])+'">'+safe(x)+'</td>').join("")+'</tr>').join("")+'</tbody></table>';
 const op=["CLARO","ENTEL","MOVISTAR","WOM"];let exportRows=[],exportHeader=[];
 try{
 const [original,simple,claro,hist,pilot,universe,stations]=await Promise.all(paths.map(async p=>{const r=await fetch(root+p);if(!r.ok)throw Error(p+" HTTP "+r.status);return parseCSV(await r.text())}));

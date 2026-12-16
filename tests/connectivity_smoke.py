@@ -134,6 +134,21 @@ with sync_playwright() as p:
         assert len(exported)==4 and all(row["Modo"]=="station" for row in exported)
         assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
         assert not errors,errors
+        # Test real computed foreground/background contrast under both site themes.
+        for theme in ("dark","light"):
+            page.evaluate("(theme) => document.documentElement.dataset.theme=theme",theme)
+            pairs=page.evaluate("""() => {
+              const selectors=['.op-kpi-grid .op-card h3','.op-kpi-grid .op-card p','.op-note','.op-main select','#op-results tbody th','#op-results tbody td','.rnc-button'];
+              const bg=el=>{while(el){const c=getComputedStyle(el).backgroundColor;if(c!=='rgba(0, 0, 0, 0)'&&c!=='transparent')return c;el=el.parentElement}return 'rgb(255,255,255)'};
+              const lum=c=>{const a=c.match(/[\\d.]+/g).slice(0,3).map(Number).map(x=>{x/=255;return x<=.04045?x/12.92:((x+.055)/1.055)**2.4});return .2126*a[0]+.7152*a[1]+.0722*a[2]};
+              return selectors.map(s=>{const e=document.querySelector(s);const f=lum(getComputedStyle(e).color),b=lum(bg(e));return [s,(Math.max(f,b)+.05)/(Math.min(f,b)+.05)]})
+            }""")
+            assert all(ratio>=4.5 for _,ratio in pairs),(theme,width,pairs)
+            if width<720:
+                assert page.locator("#op-results tbody td").first.get_attribute("data-label")
+                assert page.locator("#op-results tbody td").first.evaluate("(el)=>getComputedStyle(el).display")=="grid"
+                assert page.locator("#op-region").evaluate("(el)=>el.getBoundingClientRect().height")>=44
+            assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),(theme,width)
         print("PASS operator RNC atlas",width,flush=True)
         context.close()
     browser.close()
