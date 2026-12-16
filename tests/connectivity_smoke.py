@@ -98,5 +98,42 @@ with sync_playwright() as p:
         assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
         assert not errors,errors
         print("PASS connectivity",width,flush=True)
+        # Operator atlas: exercise the same generated public RNC assets as connectivity.
+        errors.clear()
+        response=page.goto(ROOT+"operadores-moviles/",wait_until="domcontentloaded",timeout=60000)
+        assert response and response.ok
+        expect(page.locator("#op-results tbody tr")).to_have_count(4,timeout=45000)
+        expect(page.locator("#op-results tbody tr").first).to_contain_text("WOM")
+        expect(page.locator("#op-results tbody tr").first).to_contain_text("1,73")
+        expect(page.locator("#op-region option")).to_have_count(17)
+        expect(page.locator("#op-commune option")).to_have_count(347)
+        page.locator("#op-commune").select_option(label="La Reina")
+        expect(page.locator("#op-results tbody tr").first).to_contain_text("MOVISTAR")
+        expect(page.locator("#op-results tbody tr").first).to_contain_text("85,30")
+        page.locator("#op-mode").select_option("simple")
+        expect(page.locator("#op-status")).to_contain_text("Exploratorio")
+        expect(page.locator("#op-results tbody tr")).to_have_count(4)
+        page.locator("#op-mode").select_option("claro")
+        expect(page.locator("#op-results tbody tr")).to_have_count(1)
+        expect(page.locator("#op-results tbody tr").first).to_contain_text("CLARO")
+        page.locator("#op-commune").select_option("")
+        page.locator("#op-mode").select_option("pilot")
+        expect(page.locator("#op-results")).to_contain_text("Sin datos")
+        page.locator("#op-commune").select_option(label="Iquique")
+        expect(page.locator("#op-results tbody tr")).to_have_count(4)
+        page.locator("#op-commune").select_option("")
+        page.locator("#op-mode").select_option("station")
+        expect(page.locator("#op-results tbody tr").filter(has_text="ENTEL")).to_contain_text("3726")
+        expect(page.locator("#op-history option")).to_have_count(12)
+        page.locator("#op-history").select_option("2025-06|WOM|5G")
+        expect(page.locator("#op-hresults tbody tr")).to_have_count(1)
+        with page.expect_download() as event:
+            page.locator("#op-download").click()
+        with open(event.value.path(),encoding="utf-8-sig",newline="") as handle:
+            exported=list(csv.DictReader(handle,delimiter=";"))
+        assert len(exported)==4 and all(row["Modo"]=="station" for row in exported)
+        assert page.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth+1"),width
+        assert not errors,errors
+        print("PASS operator RNC atlas",width,flush=True)
         context.close()
     browser.close()
