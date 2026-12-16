@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T08:58:48.907999+00:00",
+  "generated_at": "2026-12-16T13:37:55.076735+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 42
+      "count": 43
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -12087,8 +12087,66 @@
       },
       "relevant": false,
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "dd29efa3092997b108ed",
+      "number": "N° 89",
+      "year": "2026",
+      "ministry": "Ministerio de las Culturas, las Artes y El Patrimonio",
+      "undersecretary": "Subsecretaría de las Culturas",
+      "title": "Aprueba Reglamento que regula el Consejo Nacional de Artesanía",
+      "entry_date": "2026-12-15",
+      "status": "En Trámite",
+      "history": [
+        {
+          "date": "2026-12-15",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Aprueba Reglamento que regula el Consejo Nacional de Artesanía",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/3103767/Dto.+89%2C+de+2026+Min+Culturas.pdf/e326f1e0-3821-fa02-e266-842a8220b667"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Distribución",
+          "unit": "División Jurídica",
+          "observation": "Documento distribuido al Comité de Reglamentos",
+          "documents": []
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-15",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": false,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "dd29efa3092997b108ed",
+      "title": "Aprueba Reglamento que regula el Consejo Nacional de Artesanía",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-15",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }

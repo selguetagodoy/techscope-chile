@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-15T16:03:21-03:00",
+    "captured_at": "2026-12-16T10:37:55-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1206,17 +1206,17 @@
       "editorial_status": "source_validated"
     },
     {
-      "title": "BHP Ventures se instala en Chile para invertir en startups de tecnología minera",
-      "url": "https://blog.investchile.gob.cl/bhp-ventures-startups",
-      "published_at": "2026-12-11T12:30:00Z",
+      "title": "Amazon Web Services pone en marcha sus data center en Chile",
+      "url": "https://blog.investchile.gob.cl/amazon-web-services-data-center-chile",
+      "published_at": "2026-11-16T12:30:00Z",
       "organization": "InvestChile",
       "record_type": "noticia",
       "editorial_status": "source_validated"
     },
     {
-      "title": "Amazon Web Services pone en marcha sus data center en Chile",
-      "url": "https://blog.investchile.gob.cl/amazon-web-services-data-center-chile",
-      "published_at": "2026-11-16T12:30:00Z",
+      "title": "BHP Ventures se instala en Chile para invertir en startups de tecnología minera",
+      "url": "https://blog.investchile.gob.cl/bhp-ventures-startups",
+      "published_at": "2026-12-11T12:30:00Z",
       "organization": "InvestChile",
       "record_type": "noticia",
       "editorial_status": "source_validated"
@@ -7536,7 +7536,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-15T16:03:21-03:00",
+    "captured_at": "2026-12-16T10:37:55-03:00",
     "observations": [
       {
         "period": "2026-08",

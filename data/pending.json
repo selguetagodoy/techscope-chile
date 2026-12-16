@@ -1,5 +1,33 @@
 [
   {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/16/la-mayor-cadena-de-supermercados-australianos-para-compras-online-hasta-2027-por-ciberataques.shtml",
+    "title": "La mayor cadena de supermercados australianos frena compras online hasta 2027 por ciberataques",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/16/la-mayor-cadena-de-supermercados-australianos-para-compras-online-hasta-2027-por-ciberataques.shtml",
+    "content_hash": "eb30a1563198705b2ee49c5f632dc4f3aadbc779b73e5d00b6d7c2f28f5a005b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-udec-y-universidad-del-rosario-dictan-curso-de-geopolitica-ud/",
+    "title": "UdeC y Universidad del Rosario dictan curso de geopolítica",
+    "url": "https://veredictum.cl/academia-udec-y-universidad-del-rosario-dictan-curso-de-geopolitica-ud/",
+    "content_hash": "b1c75d91b1e37ad0758e05bdec0f5b901a0699bd16692e8721faf568de316037",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-ucentral-y-rey-juan-carlos-analizan-la-ia-en-las-aulas-ucentr/",
+    "title": "UCentral y Rey Juan Carlos analizan la IA en las aulas",
+    "url": "https://veredictum.cl/academia-ucentral-y-rey-juan-carlos-analizan-la-ia-en-las-aulas-ucentr/",
+    "content_hash": "6b124404944b2861e1bf49cf1cb078d43983a28e00ee547fae53c2020809ba2e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=332234",
+    "title": "Andrés Tocornal, gerente de Desarrollo de Productos de Transbank: \"La competencia lo único que hace es movilizar la capacidad de innovación de la industria\"",
+    "url": "https://chocale.cl/2026/12/andres-tocornal-gerente-de-desarrollo-de-productos-de-transbank-entrevista/",
+    "content_hash": "e23020cba9e04681805e1af1ae55b76af8e54b7dec31ca5cdcf15f4c2aaffc42",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=332195",
     "title": "Huawei presenta su smartwatch más delgado y un nuevo celular plegable",
     "url": "https://chocale.cl/2026/12/huawei-presenta-su-smartwatch-mas-delgado-y-un-nuevo-celular-plegable/",
@@ -1204,6 +1232,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:3348-14-LE26",
+    "title": "SERVICIO DE ARRIENDO DE TÓTEM GESTOR DE FILAS PARA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3348-14-LE26",
+    "content_hash": "eda45b610370455aaa043cbf9eede6ded38bf52fa3522a96dcf84f6a709607f6",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=279587",
     "title": "ASUS presenta el XA P8N-E2X, un servidor para agentes de IA con hasta ocho GPU Blackwell",
     "url": "https://pisapapeles.net/asus-xa-p8n-e2x-servidor-agentes-de-ia-gpu-blackwell/",
@@ -1235,7 +1270,7 @@
     "id": "chilecompra-licitaciones:1305541-7-LE26",
     "title": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE BASE Y SOFTWARE ESPECÍFICO PARA ESTABLECIMIENTOS EDUCACIONALES Y OFICINAS DEL SERVICIO LOCAL DE EDUCACIÓN PÚBLICA LOS LIBERTADORES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1305541-7-LE26",
-    "content_hash": "75eac320808c74f94916d6c9173852b8e2f8e6deff7f1162df3916b9858e8230",
+    "content_hash": "a2072c4f031153e0e7b011b471f5d611ac73af45396064c29896fa23029965c0",
     "reason": "editorial_review_required"
   },
   {
@@ -1342,6 +1377,13 @@
     "url": "https://veredictum.cl/chatgpt-jueza-de-ee-uu-ordena-publicar-chats-del-tirador/",
     "content_hash": "a17d93f496c52ce968bf84b474ef18b048be62b450ae84669f47407150609fd2",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:1976-28-LE26",
+    "title": "ADQUISION DE MOBILIARIO COMPLEJO FRONTERIZO PICHAC",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1976-28-LE26",
+    "content_hash": "1c9c7068fd5bfb81825c476066959868c50ccaa77e94a2adaa0f10b66154eecd",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-special-veredictum:https://veredictum.cl/?p=87884",
@@ -1460,6 +1502,20 @@
     "title": "La IA se apodera de LinkedIn: 40% de las publicaciones son generadas por inteligencia artificial y los usuarios empiezan a rechazarlas",
     "url": "http://www.df.cl/internacional/multinacionales/la-ia-se-apodera-de-linkedin-40-de-las-publicaciones-son-generadas-por",
     "content_hash": "a0d0b16fa30c846c102c4965f209bd3f72f13c1fbce9ecd02984bea3cee3f5c8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1171317-110-LE26",
+    "title": "Adquisición de Equipamiento Materiales y Licencia",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1171317-110-LE26",
+    "content_hash": "b8ee87861ad30c1ae20691f831f3b781f126a883851ce1f0febf7145b0a4db1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:633-86-LE26",
+    "title": "SERVICIO DE ENLACE DEDICADO RED WIFI",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=633-86-LE26",
+    "content_hash": "53614c95dae59fd679b007361a014623c28f5a222d65db232cf57a6f7acf0e5f",
     "reason": "editorial_review_required"
   },
   {
@@ -1610,6 +1666,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:812261-84-LP26",
+    "title": "SERVICIO DE LICENCIAS SOPORTE ORACLE",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=812261-84-LP26",
+    "content_hash": "9b766aa323b12bd850bd4873b3cc083aa3c4af164027e45335bcb3669f10a261",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "cplt-noticias:https://www.consejotransparencia.cl/?p=29860",
     "title": "María Jaraquemada sostuvo su primera reunión con la contralora Dorothy Pérez como presidenta del CPLT",
     "url": "https://www.consejotransparencia.cl/maria-jaraquemada-sostuvo-su-primera-reunion-con-la-contralora-dorothy-perez-como-presidenta-del-cplt/",
@@ -1711,7 +1774,7 @@
     "id": "chilecompra-licitaciones:952751-24-LE26",
     "title": "SERVICIO DE ARRIENDO DE IMPRESORAS - OPI 23861",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=952751-24-LE26",
-    "content_hash": "8198f785fb243215fa3fc4594976e5590e40c8f43018af160b923d2e8879d8d0",
+    "content_hash": "a2e4b6d387b6940d8a6f9f57b63a58d483d35d989ef87612c1442c39b3957a0e",
     "reason": "editorial_review_required"
   },
   {
@@ -1775,6 +1838,13 @@
     "title": "ADQUISICIÓN DE EQUIPAMIENTO COMPUTACIONAL NOTEBOOK",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274188-8-LE26",
     "content_hash": "835be4b0766b210a4bde774573aaf2cf61f49108929c1426994e46406ac3be51",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1230848-83-E226",
+    "title": "EQ. TECNOLÓGICO SALA REHABILITACIÓN PRAPS AIDIA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1230848-83-E226",
+    "content_hash": "ba8caff09a4ffb04297ef1bd779f1b6682c60aa1f3729e0eb734e244b681d863",
     "reason": "editorial_review_required"
   },
   {
@@ -1974,6 +2044,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:606-30-LE26",
+    "title": "Adquisición de Equipamiento Computacional",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=606-30-LE26",
+    "content_hash": "2eba4987c5f38a702c5ff8d4646322bfee4c3d653a69c854af02961553a6c1a5",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:1227338-11-L126",
     "title": "SERVICIO DE TICKETERIA PEÑA LO GOZA 2027",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1227338-11-L126",
@@ -1993,6 +2070,13 @@
     "url": "http://www.df.cl/senal-df/saxo-bank-vuelve-a-soltar-sus-cisnes-negros-de-la-renuncia-de-trump-a-la",
     "content_hash": "c5ab293333732a92a997e8e1efe903f258b81dda1f55afcf530952907c7f7fc3",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:752-51-LE26",
+    "title": "Adquisición y habilitación de Servidores para plataforma tecnológica",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=752-51-LE26",
+    "content_hash": "ac75c7068626062f24e86137458a82df897b67915b17e6fa498794d8897efa7c",
+    "reason": "editorial_review_required"
   },
   {
     "id": "cgr-dictamenes:OF226785N26",
@@ -2027,6 +2111,13 @@
     "title": "Diego González, CEO de Defontana: \"Vamos a tener que aceptar un colaborador digital\"",
     "url": "https://chocale.cl/2026/12/diego-gonzalez-ceo-de-defontana-vamos-a-tener-que-aceptar-un-colaborador-digital/",
     "content_hash": "26995cc71e947bb5dfe69a3b63b8457ab3aaa8f9ed104cfe90dad6d6810acecd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1057389-77-LE26",
+    "title": "MONITOREO EN LÍNEA DE TEMPERATURA Y HUMEDAD HSJV",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057389-77-LE26",
+    "content_hash": "e4da18ac596168f5ac5b3c30c87ce3cd59d504d3e87db46878041bf45cdf2359",
     "reason": "editorial_review_required"
   },
   {
