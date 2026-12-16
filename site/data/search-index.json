@@ -1,6 +1,73 @@
 {
   "items": [
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280574",
+      "title": "Huawei Pura 90s Series es compatible con el 5G de Chile y trae de regreso a la marca a los operadores móviles locales",
+      "summary": "Lee la nota original en el siguiente link: Huawei Pura 90s Series es compatible con el 5G de Chile y trae de regreso a la marca a los operadores móviles locales La nueva serie de Huawei que aterriza en Chile ahora es compatible con las redes 5G, incluyendo servicios agregados y más. Lee la nota orig",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-16T01:55:06Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://pisapapeles.net/huawei-pura-90s-series-es-compatible-con-el-5g-de-chile-y-trae-de-regreso-a-la-marca-a-los-operadores-moviles-locales/",
+      "detail_url": "registro/ad3d97de0a6a35a93de51b26/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280570",
+      "title": "Starlink busca ampliar su infraestructura en Chile y podría potenciar la conexión satelital a celulares",
+      "summary": "Lee la nota original en el siguiente link: Starlink busca ampliar su infraestructura en Chile y podría potenciar la conexión satelital a celulares Starlink presentó un ambicioso plan de expansión en Chile que contempla la instalación de 183 antenas entre las regiones de Atacama y Magallanes. Lee la",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-16T00:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "antena",
+        "satelital"
+      ],
+      "url": "https://pisapapeles.net/starlink-busca-ampliar-su-infraestructura-en-chile-y-podria-potenciar-la-conexion-satelital-a-celulares/",
+      "detail_url": "registro/b5f97ce877761bd13b9f9685/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215124507.html",
+      "title": "Chile se sitúa entre los países de la OCDE con menor uso laboral de la inteligencia artificial pese a su extendida adopción",
+      "summary": "El país ocupa el puesto 29 de 36 en materia de uso en el trabajo de IA, según la Encuesta Económica Mundial sobre IA del organismo multilateral, la cual también arroja que dos terc",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-15T22:13:44Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
+      "detail_url": "registro/c955109f618effd47f8f810e/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215104407.html",
+      "title": "De Caldera a Punta Arenas: el plan de Starlink para levantar 183 antenas en Chile",
+      "summary": "La compañía de Elon Musk pidió a la Subsecretaría de Telecomunicaciones operar 11 estaciones terrenas en bandas de servicio móvil satelital. Esto, mientras se habría terminado el a",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-15T21:49:04Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "antena",
+        "satelital",
+        "telecom"
+      ],
+      "url": "http://www.df.cl/empresas/industria/de-caldera-a-punta-arenas-el-plan-de-starlink-para-levantar-183-antenas-en",
+      "detail_url": "registro/43f5070942276f7bb037dbe2/"
+    },
+    {
       "id": "press-special-veredictum:https://veredictum.cl/academia-uv-reedita-obra-de-pescio-y-anuncia-centro-de-estudios-uv/",
       "title": "UV reedita obra de Pescio y anuncia centro de estudios",
       "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Facultad de Derecho de la Universidad de Valparaíso, a La entrada UV reedita obra de Pescio y anuncia centro de estudios se publicó primero en Vered",
@@ -82,38 +149,20 @@
       "detail_url": "registro/169ff69c8c9b668c3df3a795/"
     },
     {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215104407.html",
-      "title": "De Caldera a Punta Arenas: el plan de Starlink para levantar 183 antenas en Chile",
-      "summary": "La compañía de Elon Musk pidió a la Subsecretaría de Telecomunicaciones operar 11 estaciones terrenas en bandas de servicio móvil satelital, Esto, mientras se habría terminado el a",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-15T18:02:11Z",
+      "id": "csirt-alerts:ACF26-01241",
+      "title": "Banco de Chile - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-15T18:54:00Z",
       "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
       "bulletin": null,
       "tags": [
-        "antena",
-        "satelital",
-        "telecom"
+        "ciberseguridad"
       ],
-      "url": "http://www.df.cl/empresas/industria/de-caldera-a-punta-arenas-el-plan-de-starlink-para-levantar-183-antenas-en",
-      "detail_url": "registro/43f5070942276f7bb037dbe2/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215124507.html",
-      "title": "Chile se sitúa entre los países de la OCDE con menor uso laboral de la inteligencia artificial pese a su extendida adopción",
-      "summary": "El país ocupa el puesto 29 de 36 en materia de uso en el trabajo de IA, según la Encuesta Económica Mundial sobre IA del organismo multilateral, la cual también arroja que dos terc",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-15T16:48:04Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "inteligencia artificial"
-      ],
-      "url": "http://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
-      "detail_url": "registro/c955109f618effd47f8f810e/"
+      "url": "https://csirt.gob.cl/alertas/acf26-01241/",
+      "detail_url": "registro/493385694f4d8bad15eee3bb/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215123655.html",
@@ -167,7 +216,7 @@
     {
       "id": "press-general-df-index:https://www.df.cl/empresas/industria/de-caldera-a-punta-arenas-el-plan-de-starlink-para-levantar-183-antenas-en",
       "title": "De Caldera a Punta Arenas: el plan de Starlink para levantar 183 antenas en Chile",
-      "summary": "La compañía de Elon Musk pidió a la Subsecretaría de Telecomunicaciones operar 11 estaciones terrenas en bandas de servicio móvil satelital, Esto, mientras se habría terminado el a",
+      "summary": "La compañía de Elon Musk pidió a la Subsecretaría de Telecomunicaciones operar 11 estaciones terrenas en bandas de servicio móvil satelital. Esto, mientras se habría terminado el a",
       "organization": "Diario Financiero",
       "published_at": "2026-12-15T13:44:07Z",
       "document_date": null,

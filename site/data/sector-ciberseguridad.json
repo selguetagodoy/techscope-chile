@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 295,
+  "count": 296,
   "items": [
+    {
+      "slug": "493385694f4d8bad15eee3bb",
+      "title": "Banco de Chile - Campaña Fraudulenta",
+      "official_title": "Banco de Chile - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-15",
+      "date_label": "Publicado: 15 dic 2026, 15:54 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01241/"
+    },
     {
       "slug": "d5f67eb48fe298f0bbfbf2d0",
       "title": "Ciberseguridad en 2027: la IA comprime los ataques de semanas a días",
