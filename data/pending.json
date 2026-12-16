@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159539",
+    "title": "La FBA cambia su nombre por FIA para reflejar el nuevo rol de la fibra óptica",
+    "url": "https://www.telesemana.com/blog/2026/12/16/la-fba-cambia-su-nombre-por-fia-para-reflejar-el-nuevo-rol-de-la-fibra-optica/",
+    "content_hash": "6d1877a50736c14448b304d54b762b5b5b2cf7207e835aca4902a7e67317ec03",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280138",
+    "title": "NVIDIA propone bajar el consumo de los centros de datos de IA en horas punta",
+    "url": "https://pisapapeles.net/nvidia-consumo-centros-de-datos-horas-punta/",
+    "content_hash": "c64290eb99b69b2e141d962ff6d8e3817d01f65fcb2876484fd5e177ca06e0d9",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/16/la-mayor-cadena-de-supermercados-australianos-para-compras-online-hasta-2027-por-ciberataques.shtml",
     "title": "La mayor cadena de supermercados australianos frena compras online hasta 2027 por ciberataques",
     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/16/la-mayor-cadena-de-supermercados-australianos-para-compras-online-hasta-2027-por-ciberataques.shtml",
@@ -794,7 +808,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "6ca754c2960186408773cc9d4929065c142e7e8ea091082ac8760323e87eb786",
+    "content_hash": "15fd98473073249ed24bcc2f19913fed663c021507b4dcdbb4e1cc54bcd5d5fd",
     "reason": "editorial_review_required"
   },
   {
@@ -948,7 +962,7 @@
     "id": "chilecompra-licitaciones:1480067-38-L126",
     "title": "PTR S - 189 SERVICIO DE INVENTARIO Y DIAGNOSTICO",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1480067-38-L126",
-    "content_hash": "86b777c29f068cd08708f40d237f0e443d4595d2268ad61ccd883728827c9dff",
+    "content_hash": "d6442e9b65cc3fb6941c89ff7dc2ca2b6e7acee549c85e350b3f41bb665837bf",
     "reason": "editorial_review_required"
   },
   {
@@ -1274,6 +1288,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:4406-30-LE26",
+    "title": "Serv. Plataforma Intranet Gestion Documental",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4406-30-LE26",
+    "content_hash": "adad0890b8be4b6a28a487078f7f0035f079616f07d964d1d908b7e1eb016438",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=279684",
     "title": "Ciberataque a LG: LG Energy Solution detiene sus 15 plantas de baterías en el mundo",
     "url": "https://pisapapeles.net/ciberataque-a-lg-lg-energy-solution-detiene-sus-15-plantas-de-baterias-en-el-mundo/",
@@ -1307,6 +1328,13 @@
     "url": "https://veredictum.cl/ia-juridica-verificar-fuentes-ante-tribunales/",
     "content_hash": "104e37914263a371ba442542d36e5da577b6bd95f37e75f889aeb99506a311d2",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:813-131-LE26",
+    "title": "PP124 Servicios de licencias Red Hat o equivalente",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=813-131-LE26",
+    "content_hash": "0f9f31403cfa6f3084bfaf34a8d33e7a50df410f8b59eefd35dcdd185fd1cd07",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261204/pags/20261204181959.html",
@@ -1481,6 +1509,20 @@
     "title": "Industria pisquera entra a la era digital: dueña de pisco Waqar desarrolla proyecto con Inteligencia Artificial en Valle del Limarí",
     "url": "http://www.df.cl/regiones/coquimbo/pisquera-tulahuen-apuesta-por-la-inteligencia-artificial-con-proyecto-de",
     "content_hash": "79eb63245f99ba9e64d1962ee05acf5388427bbd7abf62a40bcebb083dc0316e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4291-81-LP26",
+    "title": "Adquisición Red Hat OpenShift Platform Plus",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4291-81-LP26",
+    "content_hash": "4a1074a86197d2c23e440e4688f5b03672b7b91e52cbf49eb8847a6359515d3d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:4291-80-LP26",
+    "title": "Renovación Licencias Microsoft 365 UA - ANT2456",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4291-80-LP26",
+    "content_hash": "78912119d9cf47225f6125097b7e718f5b5cccde0c571e75dc8e4e8f4870b8b4",
     "reason": "editorial_review_required"
   },
   {
@@ -1834,6 +1876,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:2467-145-LE26",
+    "title": "EQUIPAMIENTO PARA PRESERVAR DIGITALMENTE PATRIMONI",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2467-145-LE26",
+    "content_hash": "1f71efd737e48c9938a9d8db763f0a6dcac0ce2f8b81b4a05ba15b23537389eb",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:1274188-8-LE26",
     "title": "ADQUISICIÓN DE EQUIPAMIENTO COMPUTACIONAL NOTEBOOK",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1274188-8-LE26",
@@ -1897,6 +1946,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "chilecompra-licitaciones:707412-25-LE26",
+    "title": "Servicio de arriendo de impresoras para el año 27",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=707412-25-LE26",
+    "content_hash": "7e9f444bf9559957ba4835d62d82b9126a903538bdb1d54c37ca67d89e6e32cd",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:1561-34-LE26",
     "title": "Adquisicion de licencias Github",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1561-34-LE26",
@@ -1915,6 +1971,13 @@
     "title": "ADQUISICION IMPLEMENTACION RADIOCOMUNICACIONES VHF",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2910-33-LE26",
     "content_hash": "47ff141d5c4e10c3e135c66f82fa2c77b531274ee16a31805c161474da2ff427",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:548874-102-LP26",
+    "title": "SERV DE APOYO A LA CONTINUIDAD OPERATIVA PS Y PGU",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=548874-102-LP26",
+    "content_hash": "b06ce8e15ad75b735679b214fdf7bb2b80fd9994cc78ce30fac6d4c4043cc1ce",
     "reason": "editorial_review_required"
   },
   {
@@ -1943,6 +2006,13 @@
     "title": "SDA 6696 EQUIPAMIENTO COMPUTACIONAL PARA DEPENDENCIAS MUNICIAPALES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2785-112-LE26",
     "content_hash": "3b213999680e1b10923519fc74600951e7d9e6af19107d08a5a89d4abec1f330",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1110404-304-LE26",
+    "title": "ADQUISICIÓN DE EQUIPAMIENTO HERRAMIENTAS E IMPLEMENTOS PARA EL FORTALECIMIENTO DE LA EDUCACIÓN TÉCNICO-PROFESIONAL DEL SLEP CHINCHORRO PROYECTO TP 2026",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1110404-304-LE26",
+    "content_hash": "2f59a743066182dfafb331b581851930fcbad7525518f04cefddcbc8886f3a46",
     "reason": "editorial_review_required"
   },
   {
@@ -2121,6 +2191,13 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:3656-212-LE26",
+    "title": "RENOVACION DE LICENCIAS DE SOFTWARE DE DISEÑO ASISTIDO POR COMPUTADOR CAD",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3656-212-LE26",
+    "content_hash": "0dddf15f0bd9db7271a7d260a6255ef5d0702995bf2df773cc96e4df820ef354",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555563703",
     "title": "Puerto Varas dispondrá de sistema de transporte urbano regulado con 20 buses eléctricos",
     "url": "https://www.revistaei.cl/puerto-varas-dispondra-de-sistema-de-transporte-urbano-regulado-con-20-buses-electricos/",
@@ -2139,6 +2216,13 @@
     "title": "¿Cuánta deuda puede absorber el mercado de bonos para financiar IA? La proyección de Schroders para 2027",
     "url": "http://www.df.cl/mercados/renta-fija/cuanta-deuda-puede-absorber-el-mercado-de-bonos-para-financiar-ia-la",
     "content_hash": "4a5ca5c4dace2ddfe245c19d6cd518bc771df71ef6cbeba33e3706d0d28f77e7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3729-114-LE26",
+    "title": "CONTRATO DE SUMINISTRO DE SERVICIO DE TELEFONIA CELULAR PARA POSTAS EMR Y DEPENDENCIAS DEL DEPTO DE SALUD POR 24 MESES",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3729-114-LE26",
+    "content_hash": "a61e3f2ebde1849d1d1e3d404bf538c8d2002eff3fb6d0910985c833b86f64e5",
     "reason": "editorial_review_required"
   },
   {
@@ -2264,7 +2348,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "c8265ad94f84664a87ea81933596cd24493f50a66cc684936b811bb472e52571",
+    "content_hash": "fd6404d43372a8fafb7f4214431142c7d486fe3aecf10955ae1405fec927a7aa",
     "reason": "editorial_review_required"
   },
   {
@@ -4791,7 +4875,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "ffc2764adcc9a7e40d30bc59614335735c4c1d2d25223fd62ff833fcc398ae89",
+    "content_hash": "1de8b95b2c507901ddf1e0bbac53e9e0b92bf22307e75bc3aadd6d2568c727d5",
     "reason": "editorial_review_required"
   },
   {

@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 39,
+  "count": 40,
   "items": [
+    {
+      "slug": "9f6da6c351d4d9884a129080",
+      "title": "NVIDIA propone bajar el consumo de los centros de datos de IA en horas punta",
+      "official_title": "NVIDIA propone bajar el consumo de los centros de datos de IA en horas punta",
+      "type": "noticia",
+      "date": "2026-12-16",
+      "date_label": "Publicado: 16 dic 2026, 10:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: NVIDIA propone bajar el consumo de los centros de datos de IA en horas punta Recortar el consumo de centros de datos durante 44 horas al año liberaría cerca de 100 gigavatios en la red eléctrica de Estados Unidos. Lee la nota original en el siguiente link:",
+      "url": "https://pisapapeles.net/nvidia-consumo-centros-de-datos-horas-punta/"
+    },
     {
       "slug": "f8ae7a9e501dd4118aca1cd4",
       "title": "Centros de datos en Estados Unidos consumieron casi 104 millones de galones de agua al día",

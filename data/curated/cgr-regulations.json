@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:37:55.076735+00:00",
+  "generated_at": "2026-12-16T15:01:34.783448+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -13,8 +13,8 @@
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
-      "status": "ok",
-      "count": 54
+      "status": "error",
+      "error": "ReadTimeout"
     }
   ],
   "items": [
@@ -12133,20 +12133,6 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [
-    {
-      "id": "dd29efa3092997b108ed",
-      "title": "Aprueba Reglamento que regula el Consejo Nacional de Artesanía",
-      "status": "En Trámite",
-      "last_action": {
-        "date": "2026-12-15",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    }
-  ],
+  "changes": [],
   "baseline": false
 }
