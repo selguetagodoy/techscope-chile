@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T18:24:33Z",
-  "period_start": "2026-12-09T18:24:33Z",
-  "period_end": "2026-12-16T18:24:33Z",
+  "generated_at": "2026-12-16T19:03:10Z",
+  "period_start": "2026-12-09T19:03:10Z",
+  "period_end": "2026-12-16T19:03:10Z",
   "coverage": "parcial",
-  "item_count": 22,
+  "item_count": 23,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -40,6 +40,18 @@
       "last_change_at": "2026-12-16T03:49:58Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-analiza-responsabilidad-penal-en-trafico-vial-uv/",
+      "title": "Derecho UV analiza responsabilidad penal en tráfico vial",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Escuela de Derecho de la Universidad de Valparaíso llevó La entrada Derecho UV analiza responsabilidad penal en tráfico vial se publicó primero en V",
+      "url": "https://veredictum.cl/academia-derecho-uv-analiza-responsabilidad-penal-en-trafico-vial-uv/",
+      "organization": "Veredictum",
+      "published_at": "2026-12-16T19:00:07Z",
+      "last_change_at": "2026-12-16T19:01:50Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -85,18 +97,6 @@
       "url": "http://www.df.cl/df-lab/innovacion-y-startups/doctor911-busca-escalar-su-clinica-digital-con-ia-de-salud-preventiva-y-de",
       "organization": "Diario Financiero Online",
       "published_at": "2026-12-15T16:00:43Z",
-      "last_change_at": "2026-12-15T19:03:21Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
-      "title": "Chile se sitúa entre los países de la OCDE con menor uso laboral de la inteligencia artificial pese a su extendida adopción",
-      "summary": "El país ocupa el puesto 29 de 36 en materia de uso en el trabajo de IA, según la Encuesta Económica Mundial sobre IA del organismo multilateral, la cual también arroja que dos terc",
-      "url": "https://www.df.cl/economia-y-politica/laboral-personas/chile-se-situa-entre-los-paises-de-la-ocde-con-menor-uso-laboral-de-la",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-15T15:45:07Z",
       "last_change_at": "2026-12-15T19:03:21Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
