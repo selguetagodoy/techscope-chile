@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T22:35:57Z",
-  "period_start": "2026-12-09T22:35:57Z",
-  "period_end": "2026-12-16T22:35:57Z",
+  "generated_at": "2026-12-17T00:01:13Z",
+  "period_start": "2026-12-10T00:01:13Z",
+  "period_end": "2026-12-17T00:01:13Z",
   "coverage": "parcial",
-  "item_count": 23,
+  "item_count": 24,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -40,6 +40,18 @@
       "last_change_at": "2026-12-16T03:49:58Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215172153.html",
+      "title": "Paso atrás para AST SpaceMobile: Gobierno invalida su concesión en Chile por error de tramitación",
+      "summary": "La cartera de Transporte y Telecomunicaciones dejó sin efecto el decreto de octubre que habilitaba a la compañía satelital a usar la banda S. Ahora, deberá publicar el extracto de",
+      "url": "http://www.df.cl/empresas/industria/paso-atras-para-ast-spacemobile-gobierno-invalida-su-concesion-en-chile",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-16T23:46:45Z",
+      "last_change_at": "2026-12-16T23:59:08Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -86,18 +98,6 @@
       "organization": "Pisapapeles",
       "published_at": "2026-12-16T00:00:00Z",
       "last_change_at": "2026-12-16T03:49:58Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215101021.html",
-      "title": "Doctor911 busca escalar su clínica digital con IA de salud preventiva y de urgencia en Chile y la región",
-      "summary": "El CEO Ramón Kong explica que la startup, que combina agentes de inteligencia artificial y consultas médicas remotas vía videomensaje, iniciará en enero de 2027 un piloto con una r",
-      "url": "http://www.df.cl/df-lab/innovacion-y-startups/doctor911-busca-escalar-su-clinica-digital-con-ia-de-salud-preventiva-y-de",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-15T16:00:43Z",
-      "last_change_at": "2026-12-15T19:03:21Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

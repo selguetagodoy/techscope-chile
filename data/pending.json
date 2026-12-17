@@ -1,5 +1,12 @@
 [
   {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106868",
+    "title": "FNE pide al TDLC modificar regulación de cobros por derechos de formación en el fútbol profesional chileno",
+    "url": "https://www.fne.gob.cl/fne-pide-al-tdlc-modificar-regulacion-de-cobros-por-derechos-de-formacion-en-el-futbol-profesional-chileno/",
+    "content_hash": "863238c8a06cf8734770d7f6a093cbe99867154bc105061c8da081485a07010b",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "guild-acti:https://acti.cl/?p=4444",
     "title": "ACTI destaca el aporte de Futuro Mujer para incorporar más talento femenino a la economía digital",
     "url": "https://acti.cl/acti-destaca-el-aporte-de-futuro-mujer-para-incorporar-mas-talento-femenino-a-la-economia-digital/",
@@ -26,13 +33,6 @@
     "url": "https://veredictum.cl/academia-artaza-analiza-como-medir-la-efectividad-del-compliance-udp/",
     "content_hash": "80bcaa499733bf1547a8efd950174e971df6ab040f2fac61db6cef4bc73c96ec",
     "reason": "editorial_review_required"
-  },
-  {
-    "id": "fne-rss:https://www.fne.gob.cl/?p=106871",
-    "title": "Informe por arrendamiento de concesión de radiodifusión entre Nortel Limitada y Emerge Comunicaciones SpA",
-    "url": "https://www.fne.gob.cl/informe-por-arrendamiento-de-concesion-de-radiodifusion-entre-nortel-limitada-y-emerge-comunicaciones-spa/",
-    "content_hash": "b1f030b1e8808aaedb749fa23f27bc10e06bf53bef03ccb788a299cbc1934e73",
-    "reason": "out_of_scope"
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215184002.html",
@@ -305,6 +305,13 @@
     "title": "Resolución de aprobación de adquisición de control en Luval S.A. por parte de Valvoline International, Inc.",
     "url": "https://www.fne.gob.cl/resolucion-de-aprobacion-por-adquisicion-de-control-en-luval-s-a-por-parte-de-valvoline-international-inc/",
     "content_hash": "d7c7fcb5c53c064aa2afb4c40e1c30eee05e9ed952290d3287d81185c9b382f2",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106871",
+    "title": "Informe por arrendamiento de concesión de radiodifusión entre Nortel Limitada y Emerge Comunicaciones SpA",
+    "url": "https://www.fne.gob.cl/informe-por-arrendamiento-de-concesion-de-radiodifusion-entre-nortel-limitada-y-emerge-comunicaciones-spa/",
+    "content_hash": "13996d56d41bf9ea9790df2d8d30b862a35fd7c205333d2001129aab0b2c7ee5",
     "reason": "out_of_scope"
   },
   {
