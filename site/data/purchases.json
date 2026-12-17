@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:56:05Z",
+  "generated_at": "2026-12-17T14:38:48Z",
   "items": [
     {
       "id": "chilecompra-licitaciones:4075-36-LE26",
@@ -5553,6 +5553,12 @@
       "last_change_at": "2026-12-16T13:37:55Z",
       "last_seen_at": "2026-12-16T13:37:55Z",
       "content_hash": "e4da18ac596168f5ac5b3c30c87ce3cd59d504d3e87db46878041bf45cdf2359",
+      "link_check": {
+        "checked_at": "2026-12-17T14:37:19Z",
+        "status_code": 200,
+        "status": "ok",
+        "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=mnWiazNXbxyBs3TDWycyhA=="
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/7812b52dd8b04968a6371243/",
       "active_at_last_cut": false
@@ -5592,6 +5598,12 @@
       "last_change_at": "2026-12-16T15:01:34Z",
       "last_seen_at": "2026-12-16T15:01:34Z",
       "content_hash": "0dddf15f0bd9db7271a7d260a6255ef5d0702995bf2df773cc96e4df820ef354",
+      "link_check": {
+        "checked_at": "2026-12-17T14:37:19Z",
+        "status_code": 200,
+        "status": "ok",
+        "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=yCpKg7sUH0KUHyvRhwxfZw=="
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/0932996f9e09aa97b6b13f70/",
       "active_at_last_cut": false
@@ -5627,6 +5639,12 @@
       "last_change_at": "2026-12-16T15:01:34Z",
       "last_seen_at": "2026-12-16T15:01:34Z",
       "content_hash": "a61e3f2ebde1849d1d1e3d404bf538c8d2002eff3fb6d0910985c833b86f64e5",
+      "link_check": {
+        "checked_at": "2026-12-17T14:37:19Z",
+        "status_code": 200,
+        "status": "ok",
+        "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=cmPG/K3K4yrqgFk8K8KZkw=="
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/428cfd7481931423693aaf2f/",
       "active_at_last_cut": false
@@ -5666,6 +5684,12 @@
       "updated_at": "2026-12-12T02:09:57Z",
       "last_change_at": "2026-12-12T02:09:57Z",
       "content_hash": "cf398697bdb54fefd5c31cb93864c35161307802946d41fa152474aff64643eb",
+      "link_check": {
+        "checked_at": "2026-12-17T14:37:19Z",
+        "status_code": 200,
+        "status": "ok",
+        "final_url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=3zkShEwxiKDi9Eaaa/jeWQ=="
+      },
       "editorial_status": "pending_review",
       "detail_url": "registro/523324c25d6b69078dd3796e/",
       "active_at_last_cut": false
