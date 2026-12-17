@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-17T19:46:54.595961+00:00",
+  "generated_at": "2026-12-17T22:59:59.208190+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 43
+      "count": 39
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 44
+      "count": 46
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 54
+      "count": 56
     }
   ],
   "items": [
@@ -610,7 +610,7 @@
       "undersecretary": "Subsecretaría de Transportes",
       "title": "Aprueba Reglamento que establece requisitos que se deben cumplir para la transformación de vehículos motorizados en uso de combustión interna a eléctricos y modifica decreto supremo N° 156, de 1990, del Ministerio de Transportes y Telecomunicaciones",
       "entry_date": "2026-11-18",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-09-09",
@@ -675,19 +675,33 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/3103767/Res+exe+2875-26.pdf/b140fd89-6082-80d3-5096-3d06a96ea820"
           ]
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1794954719120_decreto149de2016%2813-11%29.pdf1797368853012.estampado.pdf/86563db9-5a44-0111-9af6-c6c94e3c0c82"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-12-07",
-        "action": "Prórroga",
-        "unit": "División de Infraestructura y Regulación-Comité de Transportes",
-        "observation": "Se prorroga el plazo para la toma de razón del documento, mediante la resolución exenta N° 2875, de la CGR",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/3103767/Res+exe+2875-26.pdf/b140fd89-6082-80d3-5096-3d06a96ea820"
-        ]
+        "date": "2026-12-15",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
+        "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "e21506a2082ea6874678",
@@ -1712,7 +1726,7 @@
       "undersecretary": "Subsecretaría de Servicios Sociales",
       "title": "Aprueba Reglamento para la ejecución de la Ley N° 21.805, que establece las normas relativas a los comités regionales y la incorporación de la oferta regional y municipal al sistema",
       "entry_date": "2026-11-03",
-      "status": "En trámite",
+      "status": "Retirado por Ministerio",
       "history": [
         {
           "date": "2026-11-03",
@@ -1736,17 +1750,28 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 3553, de 16/12/2026, de la Subsecretaría de Servicios Sociales.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797451629338_Oficioderetiro.pdf/58c9ed00-3045-0c84-ea6c-e70287feaacd"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-03",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
+        "date": "2026-12-16",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3553, de 16/12/2026, de la Subsecretaría de Servicios Sociales.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797451629338_Oficioderetiro.pdf/58c9ed00-3045-0c84-ea6c-e70287feaacd"
+        ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "1012345bb86e67749b9e",
@@ -1756,7 +1781,7 @@
       "undersecretary": "Subsecretaría para las Fuerzas Armadas",
       "title": "Modifica el decreto supremo N° 378, de 2019, del Ministerio de Defensa Nacional, que aprueba Reglamento sobre Servicios de Información Aeronáutica \"DAR-15\".",
       "entry_date": "2026-11-03",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-11-03",
@@ -1789,19 +1814,33 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto77ffaa.pdf/a6486057-f60a-bc66-b4a3-348a00501f6c"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1793712746547_DS77_MINDEF_PDTE.pdf1797367791164.estampado.pdf/ac3f356e-ac7f-1d41-94b7-7eda3084e461"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-19",
-        "action": "Prórroga",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Se extiende el plazo para la toma de razón del documento, mediante la resolución exenta N° 2658, de la CGR.",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto77ffaa.pdf/a6486057-f60a-bc66-b4a3-348a00501f6c"
-        ]
+        "date": "2026-12-16",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+        "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "45620ea6e9c2c85f100f",
@@ -2165,7 +2204,7 @@
       "undersecretary": "Subsecretaría de Minería",
       "title": "Modifica decreto supremo N° 132, de 2002, del Ministerio de Minería, que aprueba Reglamento de Seguridad Minera.",
       "entry_date": "2026-11-02",
-      "status": "En trámite",
+      "status": "Retirado por Ministerio",
       "history": [
         {
           "date": "2026-07-21",
@@ -2230,19 +2269,28 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto30miner%C3%ADa.pdf/d5beae0d-f0cc-0aee-dda6-1300787cdb9b"
           ]
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 1012, de 16/12/26, de la Subsecretaría de Minería",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797535749819_Oficioderetiro.pdf/0a6ddb5b-6b26-13a3-4431-102e48c95e14"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-18",
-        "action": "Prórroga",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Se prorroga el plazo para la toma de razón del documento por medio de la resolución exenta N° 2650, de la CGR.",
+        "date": "2026-12-17",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 1012, de 16/12/26, de la Subsecretaría de Minería",
         "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto30miner%C3%ADa.pdf/d5beae0d-f0cc-0aee-dda6-1300787cdb9b"
+          "https://www.contraloria.cl/documents/451102/31689178/1797535749819_Oficioderetiro.pdf/0a6ddb5b-6b26-13a3-4431-102e48c95e14"
         ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "254b8f750be3ad491974",
@@ -12133,6 +12181,63 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "6fe73e78c03101f7b747",
+      "title": "Aprueba Reglamento que establece requisitos que se deben cumplir para la transformación de vehículos motorizados en uso de combustión interna a eléctricos y modifica decreto supremo N° 156, de 1990, del Ministerio de Transportes y Telecomunicaciones",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-15",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de Transportes",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "064ad7e6a627dd1dc233",
+      "title": "Aprueba Reglamento para la ejecución de la Ley N° 21.805, que establece las normas relativas a los comités regionales y la incorporación de la oferta regional y municipal al sistema",
+      "status": "Retirado por Ministerio",
+      "last_action": {
+        "date": "2026-12-16",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 3553, de 16/12/2026, de la Subsecretaría de Servicios Sociales.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797451629338_Oficioderetiro.pdf/58c9ed00-3045-0c84-ea6c-e70287feaacd"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    },
+    {
+      "id": "1012345bb86e67749b9e",
+      "title": "Modifica el decreto supremo N° 378, de 2019, del Ministerio de Defensa Nacional, que aprueba Reglamento sobre Servicios de Información Aeronáutica \"DAR-15\".",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-16",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría para las Fuerzas Armadas",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "71a7201eabc435c2fa92",
+      "title": "Modifica decreto supremo N° 132, de 2002, del Ministerio de Minería, que aprueba Reglamento de Seguridad Minera.",
+      "status": "Retirado por Ministerio",
+      "last_action": {
+        "date": "2026-12-17",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° 1012, de 16/12/26, de la Subsecretaría de Minería",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797535749819_Oficioderetiro.pdf/0a6ddb5b-6b26-13a3-4431-102e48c95e14"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    }
+  ],
   "baseline": false
 }
