@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T01:00:22Z",
-  "period_start": "2026-12-10T01:00:22Z",
-  "period_end": "2026-12-17T01:00:22Z",
+  "generated_at": "2026-12-17T05:44:05Z",
+  "period_start": "2026-12-10T05:44:05Z",
+  "period_end": "2026-12-17T05:44:05Z",
   "coverage": "parcial",
-  "item_count": 25,
+  "item_count": 26,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,6 +55,18 @@
       "regulatory_item": null
     },
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280627",
+      "title": "Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga",
+      "summary": "Lee la nota original en el siguiente link: Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga Algunos clientes de Entel están registrando velocidades de descarga superiores a 1 Gbps en la red móvil 5G del operador. Lee la nota original en el siguiente link: Así",
+      "url": "https://pisapapeles.net/asi-rinde-el-5g-de-entel-con-100-mhz-algunos-usuarios-reportan-mas-de-1-gbps-de-descarga/",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-17T02:27:01Z",
+      "last_change_at": "2026-12-17T05:42:44Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215172153.html",
       "title": "Paso atrás para AST SpaceMobile: Gobierno invalida su concesión en Chile por error de tramitación",
       "summary": "La cartera de Transporte y Telecomunicaciones dejó sin efecto el decreto de octubre que habilitaba a la compañía satelital a usar la banda S. Ahora, deberá publicar el extracto de",
@@ -86,18 +98,6 @@
       "organization": "Veredictum",
       "published_at": "2026-12-16T11:00:16Z",
       "last_change_at": "2026-12-16T13:37:55Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280574",
-      "title": "Huawei Pura 90s Series es compatible con el 5G de Chile y trae de regreso a la marca a los operadores móviles locales",
-      "summary": "Lee la nota original en el siguiente link: Huawei Pura 90s Series es compatible con el 5G de Chile y trae de regreso a la marca a los operadores móviles locales La nueva serie de Huawei que aterriza en Chile ahora es compatible con las redes 5G, incluyendo servicios agregados y más. Lee la nota orig",
-      "url": "https://pisapapeles.net/huawei-pura-90s-series-es-compatible-con-el-5g-de-chile-y-trae-de-regreso-a-la-marca-a-los-operadores-moviles-locales/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-16T01:55:06Z",
-      "last_change_at": "2026-12-16T03:49:58Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
