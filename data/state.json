@@ -3114,7 +3114,48 @@
     },
     "diario-oficial:v3:index:11-12-2026": {
       "last_modified": "Thu, 17 Dec 2026 09:54:01 -03"
-    }
+    },
+    "chilecompra-licitaciones:ocds-list:2026-12:20261217123726:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:5895-36-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:601-20-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:623-14-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:634-112-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:721-40-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:742-16-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:744-7-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:746-13-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:812261-84-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:85-32-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:867990-169-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:885-116-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1026727-19-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1057417-203-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1057500-101-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1058558-7-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1062018-37-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1080089-62-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1109692-11-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1172239-25-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1233616-76-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1274285-71-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1464-80-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:622-84-I226": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:4803-34-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:764-13-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:966539-38-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1057419-41-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:2258-200-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:3708-59-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:4594-38-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:2196-31-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:758-43-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1067778-6-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:3562-45-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1057509-461-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:3708-56-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1111089-29-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1004-78-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261217123726:1247197-133-LE26": {}
   },
   "sources": {
     "camara-open-data": {
@@ -3766,17 +3807,17 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-12-17T00:49:13Z",
+      "last_attempt_at": "2026-12-17T15:37:26Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-17T00:49:13Z",
+      "last_success_at": "2026-12-17T15:37:26Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 26,
+      "items_seen": 23,
       "rss_diagnostics": null,
-      "items_new": 6,
-      "items_updated": 0,
+      "items_new": 3,
+      "items_updated": 2,
       "error": null
     },
     "senado-agenda": {
@@ -4673,7 +4714,7 @@
       "refresh_cursor": 0
     },
     "2026-12": {
-      "total": 4467,
+      "total": 4601,
       "seen": [
         "1395-80-LE26",
         "1278-24-LE26",
@@ -6022,10 +6063,30 @@
         "4024-41-LP26",
         "4134-59-L126",
         "1057417-203-LR26",
-        "643-56-LE26"
+        "643-56-LE26",
+        "1233616-76-LR26",
+        "1274285-71-CO26",
+        "1464-80-LP26",
+        "622-84-I226",
+        "4803-34-LP26",
+        "764-13-LE26",
+        "966539-38-LP26",
+        "1057419-41-L126",
+        "2258-200-LR26",
+        "3708-59-LP26",
+        "4594-38-LE26",
+        "2196-31-LE26",
+        "758-43-LP26",
+        "1067778-6-LE26",
+        "3562-45-LP26",
+        "1057509-461-LP26",
+        "3708-56-LP26",
+        "1111089-29-LP26",
+        "1004-78-LE26",
+        "1247197-133-LE26"
       ],
       "pending": [],
-      "refresh_cursor": 72
+      "refresh_cursor": 8
     }
   },
   "official_channel_state": {
