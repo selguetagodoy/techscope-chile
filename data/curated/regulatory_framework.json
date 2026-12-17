@@ -1,6 +1,37 @@
 [
   {
     "sector": "ia-datos",
+    "kind": "Recomendaciones",
+    "id": "Guía de precompra de IA",
+    "title": "Gobierno Digital y ChileCompra presentan guía de precompra de IA para el Estado",
+    "authority": "Secretaría de Gobierno Digital · ChileCompra",
+    "status": "Orientación oficial; no vinculante",
+    "scope": "Preparación y verificación de mercado antes de iniciar procesos de contratación pública de IA",
+    "summary": "La ficha ayuda a determinar si se necesita IA y comparar alternativas antes de licitar. Para proveedores, anticipa preguntas sobre tratamiento y uso de datos para entrenamiento, supervisión humana, interoperabilidad, portabilidad y costos de salida. Complementa la Directiva 44/2026; no es una licitación ni crea obligaciones nuevas. El §2.2 conserva fechas desactualizadas: la Ley 21.855 fija la vigencia general de las modificaciones de la Ley 21.719 para el 15 de octubre de 2027.",
+    "url": "https://wikiguias.digital.gob.cl/guias/guia-precompra-ia",
+    "date": "2026-12-14",
+    "verified_on": "2026-12-17",
+    "instrument_type": "Guía técnica de precompra",
+    "source_date_basis": "Fecha del anuncio oficial de Gobierno Digital",
+    "related_instruments": [
+      "Directiva 44/2026",
+      "Ley 21.719",
+      "Ley 21.855"
+    ],
+    "subjects": [
+      "Compra pública de IA",
+      "Portabilidad y salida",
+      "Datos personales",
+      "Supervisión humana"
+    ],
+    "related_urls": [
+      "https://digital.gob.cl/media/noticias/gobierno-digital-y-chilecompra-presentan-guia-para-evaluar-soluciones-de-inteligencia-artificial-antes-de-comprarlas/",
+      "https://www.bcn.cl/leychile/Navegar?idNorma=1230520&idVersion=2026-11-23"
+    ],
+    "validation_status": "Anuncio, guía y fecha legal cotejados en fuentes oficiales."
+  },
+  {
+    "sector": "ia-datos",
     "kind": "Implementación",
     "id": "S 2778-05",
     "title": "Comisiones unidas aprueban la nómina para la Agencia de Protección de Datos Personales",
