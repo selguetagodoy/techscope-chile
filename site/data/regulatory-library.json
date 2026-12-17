@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-16T21:01-03:00",
-  "verified_on": "2026-12-06",
-  "item_count": 23,
+  "generated_at": "2026-12-16T21:58-03:00",
+  "verified_on": "2026-12-16",
+  "item_count": 24,
   "items": [
+    {
+      "id": "S 2778-05",
+      "instrument_id": "S 2778-05",
+      "title": "Comisiones unidas aprueban la nómina para la Agencia de Protección de Datos Personales",
+      "instrument_number": "S 2778-05",
+      "instrument_type": "Solicitud de acuerdo del Senado",
+      "authority": "Senado · Comisiones unidas de Constitución y Economía",
+      "publication_date": null,
+      "reference_date": "2026-12-16",
+      "effective_date": null,
+      "date_label": "Acuerdo registrado en sesión oficial del Senado",
+      "status": "Aprobado en comisiones; pasa a Sala",
+      "sector": "ia-datos",
+      "subjects": [
+        "Instalación de la Agencia",
+        "Consejo Directivo"
+      ],
+      "scope": "Instalación del primer Consejo Directivo de la Agencia",
+      "summary": "El 16 de diciembre las comisiones unidas aprobaron la propuesta presidencial de cinco integrantes y la despacharon a la Sala del Senado. El acuerdo de comisión no equivale a la designación definitiva.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.719",
+        "Ley 21.855"
+      ],
+      "related_urls": [
+        "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Constituci%C3%B3n%2C+Legislaci%C3%B3n%2C+Justicia+y+Reglamento+y+de+Econom%C3%ADa%2C+unidas&desde=0&fecha=16%2F12%2F2026&hasta=0&idcomision=264&idpunto=nada&idsesion=23305&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
+      "verified_on": "2026-12-16",
+      "validation_status": "Acuerdo de comisión verificado en el registro oficial; pendiente de decisión de Sala.",
+      "date_basis": "Acuerdo registrado en sesión oficial del Senado",
+      "calendar_event": null
+    },
     {
       "id": "Ley 21.663",
       "instrument_id": "Ley 21.663",

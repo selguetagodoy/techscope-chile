@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-16T12:01:34-03:00",
+    "captured_at": "2026-12-16T21:49:13-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -981,6 +981,34 @@
     }
   ],
   "ai_framework": [
+    {
+      "sector": "ia-datos",
+      "kind": "Implementación",
+      "id": "S 2778-05",
+      "title": "Comisiones unidas aprueban la nómina para la Agencia de Protección de Datos Personales",
+      "authority": "Senado · Comisiones unidas de Constitución y Economía",
+      "status": "Aprobado en comisiones; pasa a Sala",
+      "scope": "Instalación del primer Consejo Directivo de la Agencia",
+      "summary": "El 16 de diciembre las comisiones unidas aprobaron la propuesta presidencial de cinco integrantes y la despacharon a la Sala del Senado. El acuerdo de comisión no equivale a la designación definitiva.",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Constituci%C3%B3n%2C+Legislaci%C3%B3n%2C+Justicia+y+Reglamento+y+de+Econom%C3%ADa%2C+unidas&desde=0&fecha=16%2F12%2F2026&hasta=0&idcomision=264&idpunto=nada&idsesion=23305&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
+      "date": "2026-12-16",
+      "verified_on": "2026-12-16",
+      "instrument_number": "S 2778-05",
+      "instrument_type": "Solicitud de acuerdo del Senado",
+      "source_date_basis": "Acuerdo registrado en sesión oficial del Senado",
+      "related_instruments": [
+        "Ley 21.719",
+        "Ley 21.855"
+      ],
+      "subjects": [
+        "Instalación de la Agencia",
+        "Consejo Directivo"
+      ],
+      "related_urls": [
+        "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087"
+      ],
+      "validation_status": "Acuerdo de comisión verificado en el registro oficial; pendiente de decisión de Sala."
+    },
     {
       "sector": "ia-datos",
       "kind": "Marco legal",
@@ -7536,7 +7564,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-16T12:01:34-03:00",
+    "captured_at": "2026-12-16T21:49:13-03:00",
     "observations": [
       {
         "period": "2026-08",

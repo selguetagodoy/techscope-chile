@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-17T00:01:13Z",
-  "period_start": "2026-12-10T00:01:13Z",
-  "period_end": "2026-12-17T00:01:13Z",
+  "generated_at": "2026-12-17T00:58:55Z",
+  "period_start": "2026-12-10T00:58:55Z",
+  "period_end": "2026-12-17T00:58:55Z",
   "coverage": "parcial",
-  "item_count": 24,
+  "item_count": 25,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280622",
+      "title": "Subtel aprueba cambio de espectro de Entel que permitirá ampliar la cobertura 4G y 5G en Chile",
+      "summary": "Lee la nota original en el siguiente link: Subtel aprueba cambio de espectro de Entel que permitirá ampliar la cobertura 4G y 5G en Chile Subtel autorizó a Entel a modificar el uso de un bloque de espectro de 50 MHz para incorporar servicios de transmisión de datos móviles. Lee la nota original en e",
+      "url": "https://pisapapeles.net/subtel-aprueba-cambio-de-espectro-de-entel-que-permitira-ampliar-la-cobertura-4g-y-5g-en-chile/",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-17T00:26:13Z",
+      "last_change_at": "2026-12-17T00:49:13Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
     {
       "id": "diario-oficial:CVE-2917350",
       "title": "Resolución número 4100/600/87 Vrs., de 2026.- Delega en el Director de Telecomunicaciones e Informática de la Armada la facultad que indica",
@@ -85,18 +97,6 @@
       "url": "https://pisapapeles.net/huawei-pura-90s-series-es-compatible-con-el-5g-de-chile-y-trae-de-regreso-a-la-marca-a-los-operadores-moviles-locales/",
       "organization": "Pisapapeles",
       "published_at": "2026-12-16T01:55:06Z",
-      "last_change_at": "2026-12-16T03:49:58Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280570",
-      "title": "Starlink busca ampliar su infraestructura en Chile y podría potenciar la conexión satelital a celulares",
-      "summary": "Lee la nota original en el siguiente link: Starlink busca ampliar su infraestructura en Chile y podría potenciar la conexión satelital a celulares Starlink presentó un ambicioso plan de expansión en Chile que contempla la instalación de 183 antenas entre las regiones de Atacama y Magallanes. Lee la",
-      "url": "https://pisapapeles.net/starlink-busca-ampliar-su-infraestructura-en-chile-y-podria-potenciar-la-conexion-satelital-a-celulares/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-16T00:00:00Z",
       "last_change_at": "2026-12-16T03:49:58Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
