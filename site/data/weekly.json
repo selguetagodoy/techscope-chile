@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T17:10:19Z",
-  "period_start": "2026-12-10T17:10:19Z",
-  "period_end": "2026-12-17T17:10:19Z",
+  "generated_at": "2026-12-17T19:45:31Z",
+  "period_start": "2026-12-10T19:45:31Z",
+  "period_end": "2026-12-17T19:45:31Z",
   "coverage": "parcial",
-  "item_count": 27,
+  "item_count": 31,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -31,6 +31,18 @@
       "regulatory_item": null
     },
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=340767",
+      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
+      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
+      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
+      "organization": "DPL News",
+      "published_at": "2026-12-17T17:23:42Z",
+      "last_change_at": "2026-12-17T19:41:05Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "press-special-veredictum:https://veredictum.cl/academia-uv-reedita-obra-de-pescio-y-anuncia-centro-de-estudios-uv/",
       "title": "UV reedita obra de Pescio y anuncia centro de estudios",
       "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Facultad de Derecho de la Universidad de Valparaíso, a La entrada UV reedita obra de Pescio y anuncia centro de estudios se publicó primero en Vered",
@@ -43,6 +55,42 @@
       "regulatory_item": null
     },
     {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106887",
+      "title": "FNE participó en conversatorio internacional sobre inteligencia artificial",
+      "summary": "El Fiscal Nacional Económico, Jorge Grunberg, participó esta semana en el conversatorio “La Inteligencia Artificial como infraestructura pública. Implicancias para el derecho de la competencia, la regulación digital y la política industrial”, organizado por el Centro de Derecho, Economía y Sociedad de la Univesity College of London (UCL) y la Facultad de Derecho de la […]",
+      "url": "https://www.fne.gob.cl/fne-participo-en-conversatorio-internacional-sobre-inteligencia-artificial/",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-17T14:20:01Z",
+      "last_change_at": "2026-12-17T19:41:05Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:AVC26-00759",
+      "title": "PHP - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00759/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T14:05:00Z",
+      "last_change_at": "2026-12-17T19:41:05Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:AVC26-00758",
+      "title": "Cisco Secure Firewall - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00758/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T13:33:00Z",
+      "last_change_at": "2026-12-17T19:41:05Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
       "id": "csirt-alerts:AVC26-00757",
       "title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -52,54 +100,6 @@
       "last_change_at": "2026-12-17T12:53:31Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:ACF26-01241",
-      "title": "Banco de Chile - Campaña Fraudulenta",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01241/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-15T18:54:00Z",
-      "last_change_at": "2026-12-16T03:49:58Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280627",
-      "title": "Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga",
-      "summary": "Lee la nota original en el siguiente link: Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga Algunos clientes de Entel están registrando velocidades de descarga superiores a 1 Gbps en la red móvil 5G del operador. Lee la nota original en el siguiente link: Así",
-      "url": "https://pisapapeles.net/asi-rinde-el-5g-de-entel-con-100-mhz-algunos-usuarios-reportan-mas-de-1-gbps-de-descarga/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-17T02:27:01Z",
-      "last_change_at": "2026-12-17T05:42:44Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215172153.html",
-      "title": "Paso atrás para AST SpaceMobile: Gobierno invalida su concesión en Chile por error de tramitación",
-      "summary": "La cartera de Transporte y Telecomunicaciones dejó sin efecto el decreto de octubre que habilitaba a la compañía satelital a usar la banda S. Ahora, deberá publicar el extracto de",
-      "url": "http://www.df.cl/empresas/industria/paso-atras-para-ast-spacemobile-gobierno-invalida-su-concesion-en-chile",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-16T23:46:45Z",
-      "last_change_at": "2026-12-16T23:59:08Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-analiza-responsabilidad-penal-en-trafico-vial-uv/",
-      "title": "Derecho UV analiza responsabilidad penal en tráfico vial",
-      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Escuela de Derecho de la Universidad de Valparaíso llevó La entrada Derecho UV analiza responsabilidad penal en tráfico vial se publicó primero en V",
-      "url": "https://veredictum.cl/academia-derecho-uv-analiza-responsabilidad-penal-en-trafico-vial-uv/",
-      "organization": "Veredictum",
-      "published_at": "2026-12-16T19:00:07Z",
-      "last_change_at": "2026-12-16T19:01:50Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
       "regulatory_item": null
     }
   ]

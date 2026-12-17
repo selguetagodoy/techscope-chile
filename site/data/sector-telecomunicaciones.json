@@ -1,7 +1,40 @@
 {
   "sector": "telecomunicaciones",
-  "count": 206,
+  "count": 209,
   "items": [
+    {
+      "slug": "bfdc2c84e8bdf6226d445df3",
+      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
+      "official_title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
+      "type": "noticia",
+      "date": "2026-12-17",
+      "date_label": "Publicado: 17 dic 2026, 14:23 h de Chile",
+      "organization": "DPL News",
+      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
+      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/"
+    },
+    {
+      "slug": "d39095cd29da4d45bd0f6b18",
+      "title": "Servicio de Conectividad Seguridad LAN y WiFi",
+      "official_title": "Servicio de Conectividad Seguridad LAN y WiFi",
+      "type": "licitacion",
+      "date": "2026-12-17",
+      "date_label": "Publicado: 17 dic 2026, 13:34 h de Chile",
+      "organization": "Defensoría del Contribuyente",
+      "summary": "Contratar un servicio administrado de conectividad, seguridad perimetral, Red LAN y WiFi para la Defensoría del Contribuyente, mediante dos líneas de adjudicación independientes: Línea N°1, Plataforma de Seguridad Perimetral, Red LAN y WiFi; y Línea N°2, Provisión y Operación de Enlaces de Comunicaciones, considerando la implementación y 36 meses de operación, conforme a las Bases de Licitación.",
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1219102-8-LP26"
+    },
+    {
+      "slug": "4826c4a39de8acb8d31749b0",
+      "title": "Suministro de internet para el desamu de coihueco",
+      "official_title": "SUMINISTRO DE INTERNET PARA EL DESAMU DE COIHUECO",
+      "type": "licitacion",
+      "date": "2026-12-17",
+      "date_label": "Publicado: 17 dic 2026, 13:21 h de Chile",
+      "organization": "I MUNICIPALIDAD DE COIHUECO",
+      "summary": "Necesidad de contar con internet para los distintos establecimientos dependientes del DESAMU de Coihueco.",
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4594-36-LE26"
+    },
     {
       "slug": "de07fc40a81efde46a021b96",
       "title": "Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga",

@@ -1,18 +1,163 @@
 {
   "items": [
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=340767",
+      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
+      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
+      "organization": "DPL News",
+      "published_at": "2026-12-17T17:23:42Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
+      "detail_url": "registro/bfdc2c84e8bdf6226d445df3/"
+    },
+    {
+      "id": "chilecompra-licitaciones:1219102-8-LP26",
+      "title": "Servicio de Conectividad Seguridad LAN y WiFi",
+      "summary": "Contratar un servicio administrado de conectividad, seguridad perimetral, Red LAN y WiFi para la Defensoría del Contribuyente, mediante dos líneas de adjudicación independientes: Línea N°1, Plataforma de Seguridad Perimetral, Red LAN y WiFi; y Línea N°2, Provisión y Operación de Enlaces de Comunicaciones, considerando la implementación y 36 meses de operación, conforme a las Bases de Licitación.",
+      "organization": "Defensoría del Contribuyente",
+      "published_at": "2026-12-17T16:34:03Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "conectividad"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1219102-8-LP26",
+      "detail_url": "registro/d39095cd29da4d45bd0f6b18/"
+    },
+    {
+      "id": "chilecompra-licitaciones:4112-34-LE26",
+      "title": "SERVICIO DE CONTROL DE ASISTENCIA EN LA NUBE",
+      "summary": "La Ilustre Municipalidad de Curacautín requiere contratar el “SERVICIO DE CONTROL DE ASISTENCIA EN LA NUBE PARA LA MUNICIPALIDAD DE CURACAUTÍN”, con el propósito de modernizar y optimizar los procesos de registro, administración, supervisión y generación de reportes relacionados con la asistencia del personal municipal. La presente contratación tiene por objeto la provisión, implementación, configuración, soporte técnico y mantenimiento de una plataforma de control de asistencia laboral bajo la modalidad de Software como Servicio SaaS, alojada en la nube, que permita gestionar y centralizar los registros de ingreso y salida de los funcionarios municipales, facilitando el acceso a la informac",
+      "organization": "I MUNICIPALIDAD DE CURACAUTIN",
+      "published_at": "2026-12-17T16:26:18Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "nube",
+        "software"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4112-34-LE26",
+      "detail_url": "registro/779faf41438a7d9e9cb00d20/"
+    },
+    {
+      "id": "chilecompra-licitaciones:4594-36-LE26",
+      "title": "SUMINISTRO DE INTERNET PARA EL DESAMU DE COIHUECO",
+      "summary": "Necesidad de contar con internet para los distintos establecimientos dependientes del DESAMU de Coihueco.",
+      "organization": "I MUNICIPALIDAD DE COIHUECO",
+      "published_at": "2026-12-17T16:21:43Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "internet"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4594-36-LE26",
+      "detail_url": "registro/4826c4a39de8acb8d31749b0/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217124726.html",
+      "title": "La Unión Europea multa a TikTok con récord de US$ 2 mil millones por diseño adictivo",
+      "summary": "Corresponde a la mayor sanción aplicada hasta ahora a una empresa tecnológica bajo la Ley de Servicios Digitales, solo después de las multas antimonopolio contra Google.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-17T16:12:13Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "servicios digitales"
+      ],
+      "url": "http://www.df.cl/internacional/multinacionales/la-union-europea-multa-a-tiktok-con-record-de-us-2-mil-millones-por-diseno",
+      "detail_url": "registro/7d83dedb989ad546d7e86b29/"
+    },
+    {
+      "id": "fne-rss:https://www.fne.gob.cl/?p=106887",
+      "title": "FNE participó en conversatorio internacional sobre inteligencia artificial",
+      "summary": "El Fiscal Nacional Económico, Jorge Grunberg, participó esta semana en el conversatorio “La Inteligencia Artificial como infraestructura pública. Implicancias para el derecho de la competencia, la regulación digital y la política industrial”, organizado por el Centro de Derecho, Economía y Sociedad de la Univesity College of London (UCL) y la Facultad de Derecho de la […]",
+      "organization": "Fiscalía Nacional Económica",
+      "published_at": "2026-12-17T14:20:01Z",
+      "document_date": null,
+      "source_id": "fne-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.fne.gob.cl/fne-participo-en-conversatorio-internacional-sobre-inteligencia-artificial/",
+      "detail_url": "registro/c1bc4328fbd1ff3d167e5cb2/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00759",
+      "title": "PHP - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T14:05:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00759/",
+      "detail_url": "registro/5a67a683c00d3a9361e9d213/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217084303.html",
-      "title": "Senado aprueba prohibir las apuestas online y la industria acusa que se \"reserva el mercado a unos pocos\"",
+      "title": "Luego que el Senado aprobara prohibir las apuestas online, gremio lamenta una \"preocupante falta de conducción política del Gobierno\"",
       "summary": "Con 21 votos a favor, la sala aprobó prohibir que estas plataformas operen en el país, salvo las autorizadas como Polla y Lotería, e impedir que los bancos y medios de pago procese",
       "organization": "Diario Financiero Online",
-      "published_at": "2026-12-17T12:37:01Z",
+      "published_at": "2026-12-17T13:41:34Z",
       "document_date": null,
       "source_id": "press-general-df",
       "record_type": "noticia",
       "bulletin": null,
       "tags": [],
-      "url": "http://www.df.cl/empresas/industria/senado-aprueba-prohibir-las-apuestas-online-y-la-industria-acusa-que-se",
+      "url": "http://www.df.cl/empresas/industria/luego-que-el-senado-aprobara-prohibir-las-apuestas-online-gremio-sostiene",
       "detail_url": "registro/474e78d7cdde1c155059759e/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00758",
+      "title": "Cisco Secure Firewall - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T13:33:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00758/",
+      "detail_url": "registro/c4851e145e34460ac5fc5ac1/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=331641",
+      "title": "Khipu lanza conector para que la IA ordene las finanzas",
+      "summary": "Khipu More permite que ChatGPT, Claude o Grok usen, con permiso del usuario, datos de bancos, Previred y SII, antes de la llegada de Finanzas Abiertas",
+      "organization": "Chócale",
+      "published_at": "2026-12-17T13:21:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "finanzas abiertas"
+      ],
+      "url": "https://chocale.cl/2026/12/khipu-lanza-conector-para-que-la-ia-ordene-las-finanzas/",
+      "detail_url": "registro/eeabbd555a1e1b75f9794cb9/"
     },
     {
       "id": "csirt-alerts:AVC26-00757",
@@ -8561,7 +8706,7 @@
     {
       "id": "chilecompra-licitaciones:1425525-6-LR26",
       "title": "Servicios de un Centro de Operaciones de Seguridad",
-      "summary": "La Agencia Nacional de Ciberseguridad, requiere contratar los servicios de un Centro de Operaciones de Seguridad – SOC en modalidad on site para sus dependencias ubicadas en la comuna de Santiago.",
+      "summary": "La Agencia Nacional de Ciberseguridad, requiere contratar los servicios de un Centro de Operaciones de Seguridad – SOC en modalidad on site para sus dependencias ubicadas en la comuna de Santiago. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "AGENCIA NACIONAL DE CIBERSEGURIDAD",
       "published_at": "2026-11-16T09:50:46Z",
       "document_date": null,

@@ -281,7 +281,7 @@
       "name": "Banco Mundial API de indicadores WDI",
       "url": "https://api.worldbank.org/v2/country/CHL/indicator/IT.NET.USER.ZS?format=json&per_page=100",
       "category": "Internacional/Estadístico",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "CEPALSTAT · API abierta de indicadores",
@@ -569,7 +569,7 @@
       "name": "SEC · Consulta pública de protocolos",
       "url": "https://www.sec.cl/consulta-publica/",
       "category": "Homologaciones y certificaciones",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "FCC · Equipment Authorization",
