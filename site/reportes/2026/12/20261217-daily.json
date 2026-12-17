@@ -1,0 +1,33 @@
+{
+  "report_id": "20261217-daily",
+  "kind": "daily",
+  "title": "Corte del 17 de diciembre",
+  "generated_at": "2026-12-17T17:10:18Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-16T17:10:18Z",
+  "period_end": "2026-12-17T17:10:18Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "pisapapeles-rss:https://pisapapeles.net/?p=280622",
+    "csirt-alerts:AVC26-00757",
+    "pisapapeles-rss:https://pisapapeles.net/?p=280627",
+    "press-general-df:http://www.df.cl/noticias/site/artic/20261215/pags/20261215172153.html",
+    "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-analiza-responsabilidad-penal-en-trafico-vial-uv/"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 4,
+  "agenda_ids": [
+    "agenda-698fbbe4e214cb48",
+    "goblab-politicas-20261217",
+    "agenda-d4c32afb2c418f61",
+    "agenda-f11bed472185f895"
+  ],
+  "record_item_count": 5,
+  "regulatory_item_count": 0,
+  "item_count": 5,
+  "markdown_url": "reportes/2026/12/20261217-daily.md",
+  "text_url": "reportes/2026/12/20261217-daily.txt",
+  "html_url": "reportes/2026/12/20261217-daily.html",
+  "csv_url": "reportes/2026/12/20261217-daily.csv",
+  "pdf_url": "reportes/2026/12/20261217-daily.pdf"
+}
