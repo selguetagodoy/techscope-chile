@@ -424,27 +424,29 @@
     "authority": "Congreso Nacional",
     "status": "Segundo trámite · pendiente de votación general en Sala",
     "scope": "Proveedores y usuarios según texto en tramitación",
-    "summary": "Primer informe de la Comisión de Desafíos del Futuro fechado el 10 de noviembre, con cuenta el 11. La comisión propuso el 4 de diciembre para indicaciones una vez aprobada la idea de legislar en Sala. No se verificó que esa condición se cumpliera ni un cierre efectivo.",
+    "summary": "La Comisión de Desafíos del Futuro escuchó el 14 de diciembre a Pamela Gidi, del Ministerio de Ciencia, sobre la indicación sustitutiva 779-374. La presentación oficial expone el diseño propuesto, con fiscalización sectorial y reglas para compras públicas de IA. La sesión fue informativa: no hubo votación. Las diapositivas no equivalen al oficio firmado ni al articulado íntegro.",
     "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
-    "date": "2026-11-11",
+    "date": "2026-12-14",
     "deadline": null,
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-17",
     "instrument_number": "Boletines 16.821-19 y 15.869-19",
     "instrument_type": "Proyecto de ley",
-    "date_label": "Último hito legislativo verificado",
+    "date_label": "Fecha de exposición en comisión",
     "publication_date": null,
     "related_instruments": [
       "Política Nacional de IA"
     ],
-    "source_date_basis": "Fecha del último hito legislativo verificado; no es fecha de publicación",
+    "source_date_basis": "Sesión informativa del Senado del 14 de diciembre; no fue una votación",
     "effective_date": null,
     "subjects": [
       "Proveedores y usuarios según texto en tramitación"
     ],
     "related_urls": [
-      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=28382&tipodoc=info"
+      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=28382&tipodoc=info",
+      "https://www.senado.cl/actividad-legislativa/comisiones/941/23287",
+      "https://microservicio-documentos-lectura.senado.cl/v1/archivos/8659af4d-927d-44ac-beaf-c9e8af1b8ef5?includeContent=true"
     ],
-    "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
+    "validation_status": "Sesión y presentación oficial verificadas; articulado íntegro de la indicación no verificado."
   },
   {
     "sector": "ia-datos",
