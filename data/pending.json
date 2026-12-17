@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217084303.html",
+    "title": "Senado aprueba prohibir las apuestas online y la industria acusa que se \"reserva el mercado a unos pocos\"",
+    "url": "http://www.df.cl/empresas/industria/senado-aprueba-prohibir-las-apuestas-online-y-la-industria-acusa-que-se",
+    "content_hash": "36651538ebfd9b0dab4f595e0c0c3ce15953bd3637488510a42e6e53dec8fe65",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280559",
+    "title": "Estafadores usan datos reales de reservas de Booking para robar tarjetas por WhatsApp",
+    "url": "https://pisapapeles.net/estafadores-usan-datos-reales-de-reservas-de-booking-para-robar-tarjetas-por-whatsapp/",
+    "content_hash": "a4dc7ce58d01ccea91aaa0fd6e2d915057af31bee529512dc6a1be705e602eca",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217085413.html",
+    "title": "La transformación de Google de la mano de Sergey Brin",
+    "url": "http://www.df.cl/internacional/ft/la-transformacion-de-google-de-la-mano-de-sergey-brin",
+    "content_hash": "9a72b992040b13ff79c6bb6a0aacb1efcc56b9397d75e013b259fc13ee0c3501",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=334593",
+    "title": "9 de cada 10 personas respaldan mantener el efectivo",
+    "url": "https://chocale.cl/2026/12/9-de-cada-10-personas-respaldan-mantener-el-efectivo/",
+    "content_hash": "3ba8db60de9cddc971c95663c2f08df262035e8374f1171b9d54af038218c6f4",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=275053",
+    "title": "¿Cómo trabajan CPU y GPU en los agentes de IA?",
+    "url": "https://pisapapeles.net/como-trabajan-cpu-y-gpu-en-los-agentes-de-ia/",
+    "content_hash": "85bb53d175bead619126b17b62e4e785a37f665f29568c351165abc4d8999198",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=280625",
     "title": "Android 18 facilitaría el uso de asistentes de inteligencia artificial de terceros",
     "url": "https://pisapapeles.net/android-18-facilitaria-el-uso-de-asistentes-de-inteligencia-artificial-de-terceros/",

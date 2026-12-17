@@ -1,6 +1,52 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217084303.html",
+      "title": "Senado aprueba prohibir las apuestas online y la industria acusa que se \"reserva el mercado a unos pocos\"",
+      "summary": "Con 21 votos a favor, la sala aprobó prohibir que estas plataformas operen en el país, salvo las autorizadas como Polla y Lotería, e impedir que los bancos y medios de pago procese",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-17T12:37:01Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/empresas/industria/senado-aprueba-prohibir-las-apuestas-online-y-la-industria-acusa-que-se",
+      "detail_url": "registro/474e78d7cdde1c155059759e/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00757",
+      "title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T12:07:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00757/",
+      "detail_url": "registro/7a57c855312049b40c9fa154/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217085413.html",
+      "title": "La transformación de Google de la mano de Sergey Brin",
+      "summary": "El creciente protagonismo del cofundador en la estrategia de inteligencia artificial del gigante tecnológico ha marcado un giro desde la búsqueda del conocimiento hacia objetivos c",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-17T11:59:48Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/internacional/ft/la-transformacion-de-google-de-la-mano-de-sergey-brin",
+      "detail_url": "registro/ac43a41042c9b66c0b1e7013/"
+    },
+    {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=280627",
       "title": "Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga",
       "summary": "Lee la nota original en el siguiente link: Así rinde el 5G de Entel con 100 MHz: algunos usuarios reportan más de 1 Gbps de descarga Algunos clientes de Entel están registrando velocidades de descarga superiores a 1 Gbps en la red móvil 5G del operador. Lee la nota original en el siguiente link: Así",

@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 296,
+  "count": 297,
   "items": [
+    {
+      "slug": "7a57c855312049b40c9fa154",
+      "title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
+      "official_title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-17",
+      "date_label": "Publicado: 17 dic 2026, 09:07 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00757/"
+    },
     {
       "slug": "493385694f4d8bad15eee3bb",
       "title": "Banco de Chile - Campaña Fraudulenta",

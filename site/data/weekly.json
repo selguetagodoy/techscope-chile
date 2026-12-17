@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T05:44:05Z",
-  "period_start": "2026-12-10T05:44:05Z",
-  "period_end": "2026-12-17T05:44:05Z",
+  "generated_at": "2026-12-17T12:56:05Z",
+  "period_start": "2026-12-10T12:56:05Z",
+  "period_end": "2026-12-17T12:56:05Z",
   "coverage": "parcial",
-  "item_count": 26,
+  "item_count": 27,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -40,6 +40,18 @@
       "last_change_at": "2026-12-15T19:03:21Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:AVC26-00757",
+      "title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00757/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-17T12:07:00Z",
+      "last_change_at": "2026-12-17T12:53:31Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
       "regulatory_item": null
     },
     {
@@ -86,18 +98,6 @@
       "organization": "Veredictum",
       "published_at": "2026-12-16T19:00:07Z",
       "last_change_at": "2026-12-16T19:01:50Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-veredictum:https://veredictum.cl/empleo-analista-auditor-de-cumplimiento-y-proteccion-de-datos-randstad/",
-      "title": "Analista auditor de cumplimiento y protección de datos",
-      "summary": "Institución: Randstad Chile S.A. Ciudad: La Unión, Región de Los Ríos Modalidad: presencial Requisitos: Se requiere formación o La entrada Analista auditor de cumplimiento y protección de datos se publicó primero en Vere",
-      "url": "https://veredictum.cl/empleo-analista-auditor-de-cumplimiento-y-proteccion-de-datos-randstad/",
-      "organization": "Veredictum",
-      "published_at": "2026-12-16T11:00:16Z",
-      "last_change_at": "2026-12-16T13:37:55Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
