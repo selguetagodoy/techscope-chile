@@ -1,5 +1,29 @@
 [
   {
+    "id": "Oficio 31.459",
+    "title": "Cámara solicita antecedentes sobre el Plan Nacional de Data Centers y el consumo de agua y energía",
+    "sector": "data-centers",
+    "kind": "Fiscalización parlamentaria",
+    "instrument_number": "31.459",
+    "instrument_type": "Oficio de fiscalización de la Cámara de Diputadas y Diputados",
+    "authority": "Cámara de Diputadas y Diputados · Ministerio de Ciencia",
+    "status": "Solicitud de información; sin respuesta registrada al 18/12",
+    "scope": "Plan Nacional de Data Centers e información sobre ubicación y consumo de instalaciones",
+    "subjects": [
+      "Plan Nacional de Data Centers",
+      "Agua",
+      "Electricidad"
+    ],
+    "summary": "La Cámara pidió a MinCiencia informar si se ha actualizado el plan presentado en 2024, cuándo se prevén futuras revisiones y dónde se ubican los centros de datos y cuánto consumen en agua y energía. La ficha pública no registra respuesta al 18 de diciembre. El oficio no modifica permisos ni impone obligaciones a los operadores.",
+    "date": "2026-12-17",
+    "source_date_basis": "Fecha del oficio en el registro oficial de la Cámara",
+    "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=345944",
+    "related_urls": [
+      "https://www.camara.cl/verdoc.aspx?prmTIPO=OFICIO&prmID=345944&DESTINOID=302873"
+    ],
+    "verified_on": "2026-12-18"
+  },
+  {
     "sector": "ia-datos",
     "kind": "Recomendaciones",
     "id": "Guía de precompra de IA",
