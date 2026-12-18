@@ -1,11 +1,35 @@
 {
-  "generated_at": "2026-12-18T17:41:42Z",
-  "period_start": "2026-12-11T17:41:42Z",
-  "period_end": "2026-12-18T17:41:42Z",
+  "generated_at": "2026-12-18T19:38:50Z",
+  "period_start": "2026-12-11T19:38:50Z",
+  "period_end": "2026-12-18T19:38:50Z",
   "coverage": "parcial",
-  "item_count": 33,
+  "item_count": 41,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "camara-open-data:18985-13",
+      "title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
+      "summary": "Moción. Ingreso: 2026-12-18. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18985",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-18T00:00:00Z",
+      "last_change_at": "2026-12-18T19:34:35Z",
+      "editorial_status": "source_validated",
+      "record_type": "proyecto",
+      "regulatory_item": null
+    },
+    {
+      "id": "diario-oficial:CVE-2919483",
+      "title": "Decreto exento número 1.358, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa Inversiones del Suelo Chileno Limitada",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/02/2919483.pdf",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-18T12:00:00Z",
+      "last_change_at": "2026-12-18T19:34:35Z",
+      "editorial_status": "source_validated",
+      "record_type": "norma",
+      "regulatory_item": null
+    },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=280622",
       "title": "Subtel aprueba cambio de espectro de Entel que permitirá ampliar la cobertura 4G y 5G en Chile",
@@ -55,6 +79,18 @@
       "regulatory_item": null
     },
     {
+      "id": "csirt-alerts:AVC26-00760",
+      "title": "Drupal core - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00760/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T14:29:00Z",
+      "last_change_at": "2026-12-18T19:34:35Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
       "id": "csirt-alerts:ACF26-01244",
       "title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -64,42 +100,6 @@
       "last_change_at": "2026-12-18T17:41:02Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:ACF26-01243",
-      "title": "Suplantación de Microsoft para robo de datos - Campaña Fraudulenta",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01243/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-18T13:53:00Z",
-      "last_change_at": "2026-12-18T17:41:02Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:ACF26-01242",
-      "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/acf26-01242/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-18T12:01:00Z",
-      "last_change_at": "2026-12-18T17:41:02Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "fne-rss:https://www.fne.gob.cl/?p=106887",
-      "title": "FNE participó en conversatorio internacional sobre inteligencia artificial",
-      "summary": "El Fiscal Nacional Económico, Jorge Grunberg, participó esta semana en el conversatorio “La Inteligencia Artificial como infraestructura pública. Implicancias para el derecho de la competencia, la regulación digital y la política industrial”, organizado por el Centro de Derecho, Economía y Sociedad de la Univesity College of London (UCL) y la Facultad de Derecho de la […]",
-      "url": "https://www.fne.gob.cl/fne-participo-en-conversatorio-internacional-sobre-inteligencia-artificial/",
-      "organization": "Fiscalía Nacional Económica",
-      "published_at": "2026-12-17T14:20:01Z",
-      "last_change_at": "2026-12-17T19:41:05Z",
-      "editorial_status": "source_validated",
-      "record_type": "noticia",
       "regulatory_item": null
     }
   ]

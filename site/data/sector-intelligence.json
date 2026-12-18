@@ -1237,6 +1237,14 @@
   ],
   "business_records": [
     {
+      "title": "Decreto exento número 1.358, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa Inversiones del Suelo Chileno Limitada",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/02/2919483.pdf",
+      "published_at": "2026-12-18T12:00:00Z",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "record_type": "norma",
+      "editorial_status": "source_validated"
+    },
+    {
       "title": "\"Desfase\" entre conexiones de 24 meses y obras de hasta 8 años complica inversiones en data centers de Chile",
       "url": "https://energiaestrategica.com/energiaestrategica/es/notes/desfase-entre-conexiones-de-24-meses-y-obras-de-hasta-8-anos-complica-inversiones-en-data-centers-de-chile",
       "published_at": "2026-11-30T12:01:42Z",
@@ -7544,7 +7552,7 @@
       },
       {
         "period": "2026-12",
-        "value": 10
+        "value": 11
       }
     ],
     "ai_regulation": [
@@ -7592,14 +7600,14 @@
       },
       {
         "period": "2026-12",
-        "value": 4
+        "value": 5
       }
     ]
   },
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-18T08:32:47-03:00",
+    "captured_at": "2026-12-18T16:34:35-03:00",
     "observations": [
       {
         "period": "2026-08",

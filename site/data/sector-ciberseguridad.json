@@ -1,7 +1,29 @@
 {
   "sector": "ciberseguridad",
-  "count": 302,
+  "count": 304,
   "items": [
+    {
+      "slug": "cc477392e1cff2765cc7ebbd",
+      "title": "Las acciones de ciberseguridad se disparan ante creciente temor por la IA",
+      "official_title": "Las acciones de ciberseguridad se disparan ante creciente temor por la IA",
+      "type": "noticia",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 18 dic 2026, 14:41 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "Tres de los mayores actores del sector se ubican entre las 10 empresas que más han subido en el S&P 500 este año.",
+      "url": "http://www.df.cl/senal-df/senales-financieras/las-acciones-de-ciberseguridad-se-disparan-ante-creciente-temor-por-la-ia"
+    },
+    {
+      "slug": "f7d13523e27ed8fc924faf19",
+      "title": "Drupal core - Vulnerabilidad Crítica",
+      "official_title": "Drupal core - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 18 dic 2026, 11:29 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00760/"
+    },
     {
       "slug": "c3d7260728f811280b655470",
       "title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",

@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "cut": "2026-12-18T17:41:02Z",
-  "record_count": 1330,
+  "cut": "2026-12-18T19:34:35Z",
+  "record_count": 1358,
   "record_types": {
-    "noticia": 628,
-    "alerta": 110,
-    "norma": 219,
-    "licitacion": 195,
+    "noticia": 639,
+    "licitacion": 199,
+    "alerta": 111,
+    "norma": 230,
+    "proyecto": 54,
     "consulta": 40,
-    "proyecto": 53,
     "dictamen": 28,
     "evento": 9,
     "informe_legislativo": 14,
@@ -22,56 +22,56 @@
       "definition": "Identificador estable del registro",
       "type": "texto",
       "caution": "No es el número de ley ni de boletín.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "source_id",
       "definition": "Identificador del conector",
       "type": "texto",
       "caution": "Relaciona el registro con sources.json.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "external_id",
       "definition": "Identificador de la fuente original",
       "type": "texto",
       "caution": "Puede faltar; no se inventa.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "title",
       "definition": "Título original o editorial",
       "type": "texto",
       "caution": "Conservar el sentido del documento.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "summary",
       "definition": "Extracto o síntesis",
       "type": "texto",
       "caution": "No reemplaza el original.",
-      "present": 1269
+      "present": 1297
     },
     {
       "field": "record_type",
       "definition": "Tipo documental",
       "type": "texto",
       "caution": "Norma, proyecto, consulta, alerta, noticia, evento, licitación o dictamen.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "organization",
       "definition": "Organismo o entidad emisora",
       "type": "texto",
       "caution": "No necesariamente coincide con el medio de publicación.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "published_at",
       "definition": "Fecha de publicación confirmada",
       "type": "ISO 8601",
       "caution": "Nulo si no se acredita. No equivale a fecha de emisión.",
-      "present": 1235
+      "present": 1263
     },
     {
       "field": "document_date",
@@ -92,21 +92,21 @@
       "definition": "Primera detección por TechScope",
       "type": "ISO 8601",
       "caution": "Fecha de captura, no de publicación.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "last_seen_at",
       "definition": "Última detección",
       "type": "ISO 8601",
       "caution": "No confirma cambios materiales.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "last_change_at",
       "definition": "Último cambio detectado",
       "type": "ISO 8601",
       "caution": "No es una fecha legal.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "event_date",
@@ -120,7 +120,7 @@
       "definition": "Fecha de cierre",
       "type": "ISO 8601",
       "caution": "Confirmar hora y condiciones oficiales.",
-      "present": 195
+      "present": 199
     },
     {
       "field": "validity_start",
@@ -134,70 +134,70 @@
       "definition": "Enlace al original",
       "type": "URL",
       "caution": "Consultar el texto oficial.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "detail_url",
       "definition": "Ficha interna",
       "type": "URL relativa",
       "caution": "Ruta permanente del registro.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "editorial_status",
       "definition": "Estado de revisión",
       "type": "texto",
       "caution": "reviewed: revisión editorial; source_validated: validación documental automática; pending_review: revisión pendiente.",
-      "present": 1330
+      "present": 1358
     },
     {
       "field": "content_hash",
       "definition": "Huella del contenido",
       "type": "texto",
       "caution": "Permite detectar cambios; no certifica autenticidad.",
-      "present": 1314
+      "present": 1342
     },
     {
       "field": "capture_method",
       "definition": "Método de captura",
       "type": "texto",
       "caution": "Identifica el mecanismo cuando está informado.",
-      "present": 164
+      "present": 165
     },
     {
       "field": "bulletin",
       "definition": "Boletín legislativo",
       "type": "texto",
       "caution": "Referencias del mismo expediente pueden coexistir.",
-      "present": 104
+      "present": 105
     },
     {
       "field": "instrument_number",
       "definition": "Número de instrumento",
       "type": "texto",
       "caution": "Interpretar junto con tipo y organismo.",
-      "present": 178
+      "present": 189
     },
     {
       "field": "cve",
       "definition": "Código de verificación del Diario Oficial",
       "type": "texto",
       "caution": "Identificador documental cuando existe.",
-      "present": 155
+      "present": 166
     },
     {
       "field": "procurement_code",
       "definition": "Código de compra pública",
       "type": "texto",
       "caution": "Verificar etapa y vigencia en Mercado Público.",
-      "present": 195
+      "present": 199
     },
     {
       "field": "category_ids",
       "definition": "Categorías temáticas",
       "type": "lista",
       "caution": "Clasificación del observatorio, no oficial salvo indicación.",
-      "present": 944
+      "present": 959
     }
   ],
   "other_fields": [

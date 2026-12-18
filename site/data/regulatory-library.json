@@ -1,8 +1,39 @@
 {
-  "generated_at": "2026-12-18T14:41-03:00",
+  "generated_at": "2026-12-18T16:38-03:00",
   "verified_on": "2026-12-18",
-  "item_count": 25,
+  "item_count": 26,
   "items": [
+    {
+      "id": "Oficio 31.459",
+      "instrument_id": "Oficio 31.459",
+      "title": "Cámara solicita antecedentes sobre el Plan Nacional de Data Centers y el consumo de agua y energía",
+      "instrument_number": "31.459",
+      "instrument_type": "Oficio de fiscalización de la Cámara de Diputadas y Diputados",
+      "authority": "Cámara de Diputadas y Diputados · Ministerio de Ciencia",
+      "publication_date": null,
+      "reference_date": "2026-12-17",
+      "effective_date": null,
+      "date_label": "Fecha del oficio en el registro oficial de la Cámara",
+      "status": "Solicitud de información; sin respuesta registrada al 18/12",
+      "sector": "data-centers",
+      "subjects": [
+        "Plan Nacional de Data Centers",
+        "Agua",
+        "Electricidad"
+      ],
+      "scope": "Plan Nacional de Data Centers e información sobre ubicación y consumo de instalaciones",
+      "summary": "La Cámara pidió a MinCiencia informar si se ha actualizado el plan presentado en 2024, cuándo se prevén futuras revisiones y dónde se ubican los centros de datos y cuánto consumen en agua y energía. La ficha pública no registra respuesta al 18 de diciembre. El oficio no modifica permisos ni impone obligaciones a los operadores.",
+      "deadline": null,
+      "related_instruments": [],
+      "related_urls": [
+        "https://www.camara.cl/verdoc.aspx?prmTIPO=OFICIO&prmID=345944&DESTINOID=302873"
+      ],
+      "url": "https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=345944",
+      "verified_on": "2026-12-18",
+      "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
+      "date_basis": "Fecha del oficio en el registro oficial de la Cámara",
+      "calendar_event": null
+    },
     {
       "id": "Guía de precompra de IA",
       "instrument_id": "Guía de precompra de IA",

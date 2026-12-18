@@ -1,7 +1,18 @@
 {
   "sector": "economia-digital",
-  "count": 102,
+  "count": 103,
   "items": [
+    {
+      "slug": "6ac158ed2eaeb44feecaddc2",
+      "title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
+      "official_title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
+      "type": "proyecto",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 17 dic 2026, 21:00 h de Chile",
+      "organization": "Cámara de Diputadas y Diputados",
+      "summary": "Moción. Ingreso: 2026-12-18. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18985"
+    },
     {
       "slug": "8433856aee0754d5dae148af",
       "title": "Plataforma saas de firma electrónica avanzada unap",
