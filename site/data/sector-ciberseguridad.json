@@ -1,7 +1,40 @@
 {
   "sector": "ciberseguridad",
-  "count": 299,
+  "count": 302,
   "items": [
+    {
+      "slug": "c3d7260728f811280b655470",
+      "title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",
+      "official_title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 18 dic 2026, 11:02 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01244/"
+    },
+    {
+      "slug": "109cfae18dedd71c65f9610c",
+      "title": "Suplantación de Microsoft para robo de datos - Campaña Fraudulenta",
+      "official_title": "Suplantación de Microsoft para robo de datos - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 18 dic 2026, 10:53 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01243/"
+    },
+    {
+      "slug": "6bdea13a17d9f4e3b2eac67c",
+      "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+      "official_title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-18",
+      "date_label": "Publicado: 18 dic 2026, 09:01 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01242/"
+    },
     {
       "slug": "5a67a683c00d3a9361e9d213",
       "title": "PHP - Vulnerabilidad Crítica",

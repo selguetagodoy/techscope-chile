@@ -18,6 +18,54 @@
       "detail_url": "registro/ee857e89bad1aca04266ffb5/"
     },
     {
+      "id": "csirt-alerts:ACF26-01244",
+      "title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T14:02:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01244/",
+      "detail_url": "registro/c3d7260728f811280b655470/"
+    },
+    {
+      "id": "csirt-alerts:ACF26-01243",
+      "title": "Suplantación de Microsoft para robo de datos - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T13:53:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01243/",
+      "detail_url": "registro/109cfae18dedd71c65f9610c/"
+    },
+    {
+      "id": "csirt-alerts:ACF26-01242",
+      "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T12:01:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/acf26-01242/",
+      "detail_url": "registro/6bdea13a17d9f4e3b2eac67c/"
+    },
+    {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/18/artex-la-herramienta-que-convierte-chatbots-en-hackers-y-alimenta-una-ola-mundial-de-ciberataques.shtml",
       "title": "Artex: la herramienta que convierte chatbots en hackers y alimenta una ola mundial de ciberataques",
       "summary": "",

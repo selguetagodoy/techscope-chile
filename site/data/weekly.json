@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T16:40:51Z",
-  "period_start": "2026-12-11T16:40:51Z",
-  "period_end": "2026-12-18T16:40:51Z",
+  "generated_at": "2026-12-18T17:41:42Z",
+  "period_start": "2026-12-11T17:41:42Z",
+  "period_end": "2026-12-18T17:41:42Z",
   "coverage": "parcial",
-  "item_count": 30,
+  "item_count": 33,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,6 +55,42 @@
       "regulatory_item": null
     },
     {
+      "id": "csirt-alerts:ACF26-01244",
+      "title": "Suplantación de Roundcube para robo de datos - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01244/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T14:02:00Z",
+      "last_change_at": "2026-12-18T17:41:02Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:ACF26-01243",
+      "title": "Suplantación de Microsoft para robo de datos - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01243/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T13:53:00Z",
+      "last_change_at": "2026-12-18T17:41:02Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "csirt-alerts:ACF26-01242",
+      "title": "Suplantación del SII para difusión de malware - Campaña Fraudulenta",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01242/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-18T12:01:00Z",
+      "last_change_at": "2026-12-18T17:41:02Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
       "id": "fne-rss:https://www.fne.gob.cl/?p=106887",
       "title": "FNE participó en conversatorio internacional sobre inteligencia artificial",
       "summary": "El Fiscal Nacional Económico, Jorge Grunberg, participó esta semana en el conversatorio “La Inteligencia Artificial como infraestructura pública. Implicancias para el derecho de la competencia, la regulación digital y la política industrial”, organizado por el Centro de Derecho, Economía y Sociedad de la Univesity College of London (UCL) y la Facultad de Derecho de la […]",
@@ -64,42 +100,6 @@
       "last_change_at": "2026-12-17T19:41:05Z",
       "editorial_status": "source_validated",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00759",
-      "title": "PHP - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00759/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-17T14:05:00Z",
-      "last_change_at": "2026-12-17T19:41:05Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00758",
-      "title": "Cisco Secure Firewall - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00758/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-17T13:33:00Z",
-      "last_change_at": "2026-12-17T19:41:05Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00757",
-      "title": "\"Dirty Wrap\" (Linux) - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00757/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-17T12:07:00Z",
-      "last_change_at": "2026-12-17T12:53:31Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
       "regulatory_item": null
     }
   ]
