@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=340860",
+      "title": "Subtel invalida concesión móvil satelital a AST SpaceMobile en Chile",
+      "summary": "La Subtel dejó sin efecto el decreto mediante el que le había otorgado una concesión satelital a AST Spacemobile en Chile a causa de la omisión de un trámite por parte de la empresa.",
+      "organization": "DPL News",
+      "published_at": "2026-12-17T21:13:16Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "satelital"
+      ],
+      "url": "https://dplnews.com/subtel-invalida-concesion-ast-spacemobile/",
+      "detail_url": "registro/233f8702c3c6a492c4d160de/"
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=340767",
       "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
       "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
@@ -15,6 +31,22 @@
       ],
       "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
       "detail_url": "registro/bfdc2c84e8bdf6226d445df3/"
+    },
+    {
+      "id": "press-general-exante:https://www.ex-ante.cl/?p=395271",
+      "title": "Prevención de delitos en 2027: ¿Están los programas de cumplimiento preparados para la Inteligencia Artificial?",
+      "summary": "La tecnología puede automatizar procesos y asumir determinadas decisiones, pero la responsabilidad de prevenir, detectar y responder ante conductas indebidas sigue siendo de las organizaciones… Lee la nota completa en Ex-Ante | Las noticias",
+      "organization": "Ex-Ante",
+      "published_at": "2026-12-17T17:12:01Z",
+      "document_date": null,
+      "source_id": "press-general-exante",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.ex-ante.cl/afteroffice/prevencion-delitos-programas-ia/",
+      "detail_url": "registro/fc34135c8fc1b876d568e026/"
     },
     {
       "id": "chilecompra-licitaciones:1219102-8-LP26",
