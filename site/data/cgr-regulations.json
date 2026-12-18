@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-18T00:29:27.345307+00:00",
+  "generated_at": "2026-12-18T09:28:47.715988+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
-      "status": "ok",
-      "count": 39
+      "status": "error",
+      "error": "ReadTimeout"
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
-      "status": "ok",
-      "count": 46
+      "status": "error",
+      "error": "ReadTimeout"
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
-      "status": "ok",
-      "count": 56
+      "status": "error",
+      "error": "ReadTimeout"
     }
   ],
   "items": [

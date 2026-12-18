@@ -1,5 +1,47 @@
 [
   {
+    "id": "diario-oficial:CVE-2919513",
+    "title": "Decreto número 32, de 2026.- Nombra a don René Mauricio Barría Pailaquilen en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919513.pdf",
+    "content_hash": "6b6943551324ede48f6ca3a5729dca31695f012ebaee80a3886e70e91cd819b6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2919511",
+    "title": "Decreto número 29, de 2026.- Nombra a don Carlos Damián Olave Solar en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Magallanes y de la Antártica Chilena",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919511.pdf",
+    "content_hash": "3e273541bd99a49cf5898b6610cb6ec03dece92008348914cc5975f2c12ef90a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2919508",
+    "title": "Decreto número 26, de 2026.- Nombra a doña Ariane Pamela Luttecke Anders en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Valparaíso",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919508.pdf",
+    "content_hash": "cde9c1991bf33a0b6ca0d75682633ead2dd82e41060acf23600182018421fde8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2919506",
+    "title": "Decreto número 24, de 2026.- Nombra a don Juan Claudio Mancilla Gamboa en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Arica y Parinacota",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919506.pdf",
+    "content_hash": "b84ad25a22262b77e94350eda8f110f86228a08776113f12361468d91c11eeba",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217194710.html",
+    "title": "De la reflexión filosófica a la innovación legal: la nueva apuesta de Aste y Jaramillo",
+    "url": "http://www.df.cl/empresas/entre-codigos/de-la-reflexion-filosofica-a-la-innovacion-legal-la-nueva-apuesta-de-aste",
+    "content_hash": "21b031502c0a6664ec9a6f61f7818be2942d90ac641025a0ca595bcc96d26d4c",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217190438.html",
+    "title": "Expertos bajan el perfil al impacto de la IA en la crisis laboral, pero advierten que ya afecta al primer empleo",
+    "url": "http://www.df.cl/df-lab/tech-empresas/expertos-bajan-el-perfil-al-impacto-de-la-ia-en-la-crisis-laboral-pero",
+    "content_hash": "34d5e7da5fc84c2b5999dd14ca8f265570b0dbff0ec8b24faf3d1e4822e3d2ff",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=334699",
     "title": "Tenpo inició operaciones como el primer \"neobanco\" del país",
     "url": "https://chocale.cl/2026/12/tenpo-inicio-operaciones-como-el-primer-neobanco-del-pais/",
@@ -1053,7 +1095,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "10ac2da58d76daa5e98f35d903a410e21b79b89c7e93c45bcbe1cf56de3270c0",
+    "content_hash": "13e6fa0f974e9f49572952104d1f0e782862b20ba98b517cb7bbffb3e9c3759b",
     "reason": "editorial_review_required"
   },
   {
@@ -2621,7 +2663,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "90823273d76eaf7affd8f2515fb2ec2d5aeb89fdc1fd8fb5b0af96825b9d0c0f",
+    "content_hash": "ef391937e91163558a997e3660e6062b7fe0914ac8ae6d16a659333a20a0bfb8",
     "reason": "editorial_review_required"
   },
   {
@@ -5148,7 +5190,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "52ec64fec01481a281be0c58f054483812ebb70c35869e6ec605fdd63ebe8dc1",
+    "content_hash": "3bc16afc9ee78982f7e5261dce4a2174d341b3a13182bce6a264d2a2b59ece4a",
     "reason": "editorial_review_required"
   },
   {

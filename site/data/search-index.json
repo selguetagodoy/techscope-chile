@@ -1,6 +1,87 @@
 {
   "items": [
     {
+      "id": "diario-oficial:CVE-2919513",
+      "title": "Decreto número 32, de 2026.- Nombra a don René Mauricio Barría Pailaquilen en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-18T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919513.pdf",
+      "detail_url": "registro/a38997b9a195096329abacde/"
+    },
+    {
+      "id": "diario-oficial:CVE-2919511",
+      "title": "Decreto número 29, de 2026.- Nombra a don Carlos Damián Olave Solar en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Magallanes y de la Antártica Chilena",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-18T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919511.pdf",
+      "detail_url": "registro/3c8025000060e8ae9e65e4c7/"
+    },
+    {
+      "id": "diario-oficial:CVE-2919508",
+      "title": "Decreto número 26, de 2026.- Nombra a doña Ariane Pamela Luttecke Anders en el cargo de Secretaria Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Valparaíso",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-18T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919508.pdf",
+      "detail_url": "registro/5ec592d58c2b355a893bf7bf/"
+    },
+    {
+      "id": "diario-oficial:CVE-2919506",
+      "title": "Decreto número 24, de 2026.- Nombra a don Juan Claudio Mancilla Gamboa en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Arica y Parinacota",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-18T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919506.pdf",
+      "detail_url": "registro/b035ab91f4ec1326151b2519/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217194710.html",
+      "title": "De la reflexión filosófica a la innovación legal: la nueva apuesta de Aste y Jaramillo",
+      "summary": "Tras estudiar filosofía e inteligencia artificial en Londres, Juan Cristóbal Jaramillo apuesta por la renovación tecnológica del estudio.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-17T22:51:58Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "innovación",
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/empresas/entre-codigos/de-la-reflexion-filosofica-a-la-innovacion-legal-la-nueva-apuesta-de-aste",
+      "detail_url": "registro/cd1e3c397b647402c2db34b5/"
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=340860",
       "title": "Subtel invalida concesión móvil satelital a AST SpaceMobile en Chile",
       "summary": "La Subtel dejó sin efecto el decreto mediante el que le había otorgado una concesión satelital a AST Spacemobile en Chile a causa de la omisión de un trámite por parte de la empresa.",
