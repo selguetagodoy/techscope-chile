@@ -1,5 +1,12 @@
 [
   {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/18/artex-la-herramienta-que-convierte-chatbots-en-hackers-y-alimenta-una-ola-mundial-de-ciberataques.shtml",
+    "title": "Artex: la herramienta que convierte chatbots en hackers y alimenta una ola mundial de ciberataques",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/18/artex-la-herramienta-que-convierte-chatbots-en-hackers-y-alimenta-una-ola-mundial-de-ciberataques.shtml",
+    "content_hash": "904024f1990373d7140f36cd25b9c2cc6d9e7657fe4731e7ecda6a7abcdc9a9e",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "diario-oficial:CVE-2919513",
     "title": "Decreto número 32, de 2026.- Nombra a don René Mauricio Barría Pailaquilen en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos",
     "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/01/2919513.pdf",
@@ -28,6 +35,27 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-finis-terrae-firma-convenio-en-integridad-y-compliance-finis/",
+    "title": "Finis Terrae firma convenio en integridad y compliance",
+    "url": "https://veredictum.cl/academia-finis-terrae-firma-convenio-en-integridad-y-compliance-finis/",
+    "content_hash": "b3878b6de8b61c1a8a314297ae2ec8ffa9d3523c5a21ae4d80acb8510cf92054",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-dos-equipos-compiten-en-torneo-de-litigacion-uv/",
+    "title": "Derecho UV: dos equipos compiten en torneo de litigación",
+    "url": "https://veredictum.cl/academia-derecho-uv-dos-equipos-compiten-en-torneo-de-litigacion-uv/",
+    "content_hash": "e8751ff429fda27856889834935ef1eb80d505038bdecc371540d8683d0e122f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uach-puerto-montt-recolecta-regalos-navidenos-uach/",
+    "title": "Derecho UACh Puerto Montt recolecta regalos navideños",
+    "url": "https://veredictum.cl/academia-derecho-uach-puerto-montt-recolecta-regalos-navidenos-uach/",
+    "content_hash": "3e659a99846271e52a7e8d5286d31861927bac6d5adf96c8dfc35caacda87373",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261217/pags/20261217194710.html",
     "title": "De la reflexión filosófica a la innovación legal: la nueva apuesta de Aste y Jaramillo",
     "url": "http://www.df.cl/empresas/entre-codigos/de-la-reflexion-filosofica-a-la-innovacion-legal-la-nueva-apuesta-de-aste",
@@ -40,6 +68,13 @@
     "url": "http://www.df.cl/df-lab/tech-empresas/expertos-bajan-el-perfil-al-impacto-de-la-ia-en-la-crisis-laboral-pero",
     "content_hash": "34d5e7da5fc84c2b5999dd14ca8f265570b0dbff0ec8b24faf3d1e4822e3d2ff",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:2013-25-LE26",
+    "title": "PLATAFORMA SAAS DE FIRMA ELECTRÓNICA AVANZADA UNAP",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2013-25-LE26",
+    "content_hash": "daac7a6e96247ed14ce5ee01a3eee3023ac5eac4039f6a36a32b473d5f86ddf3",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=334699",
@@ -60,6 +95,20 @@
     "title": "Prevención de delitos en 2027: ¿Están los programas de cumplimiento preparados para la Inteligencia Artificial?",
     "url": "https://www.ex-ante.cl/afteroffice/prevencion-delitos-programas-ia/",
     "content_hash": "b68a64020c0c0d8e694dfe6218064c400151046c2190925e94c6afb9a3ee6ee3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:2450-138-LE26",
+    "title": "ADQUISICIÓN DE EQUIPAMIENTO TECNOLÓGICO AUDIOVISUAL Y ACCESORIOS",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2450-138-LE26",
+    "content_hash": "e09622b887891f1a8d078e4799442c0e8c9b79c68e46c1380ee0ec6fe8be82bc",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:593951-62-LP26",
+    "title": "SERVICIO DE CONTINUIDAD OPERATIVA SAP NETWEAVER.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=593951-62-LP26",
+    "content_hash": "fbe02da7757c75750b0e45e98759e575d6c567c54a32b759e8aa4514573fe1b4",
     "reason": "editorial_review_required"
   },
   {
@@ -1487,14 +1536,14 @@
     "id": "chilecompra-licitaciones:2585-172-LE26",
     "title": "ADQUISICIÓN DE LICENCIA PARA MONITOREO Y ADMINISTRACIÓN DE FLOTA DE RPAS DE ACUERDO A ORD. N°889 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-172-LE26",
-    "content_hash": "9882de93900a52df0e40f02676af1b56377648e73f5f16b70469c769a62cd9cc",
+    "content_hash": "7f3c091aa3f786ae700d2867ab4f4b46b849b7f2a0ae29f0870fc00758efbcbd",
     "reason": "editorial_review_required"
   },
   {
     "id": "chilecompra-licitaciones:2585-171-LE26",
     "title": "ADQUISICIÓN DE EQUIPOS INFORMATICOS DE ACUERDO A ORD. N°773 IT N°27 PARA DIRECCIÓN DE SEGURIDAD PÚBLICA CBA IMA",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2585-171-LE26",
-    "content_hash": "a9095b3939c2e527e64d5f2d7195a1f098ad02840dd2b1e6cc0cfa7083392a2d",
+    "content_hash": "ea43bb16732fa5d66dc5ebdf7423663c758e24de5dba056627aedf6e4eae0fad",
     "reason": "editorial_review_required"
   },
   {
