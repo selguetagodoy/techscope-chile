@@ -2,10 +2,10 @@
   "report_id": "20261219-daily",
   "kind": "daily",
   "title": "Corte del 19 de diciembre",
-  "generated_at": "2026-12-19T10:39:02Z",
+  "generated_at": "2026-12-19T11:34:25Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-18T10:39:02Z",
-  "period_end": "2026-12-19T10:39:02Z",
+  "period_start": "2026-12-18T11:34:25Z",
+  "period_end": "2026-12-19T11:34:25Z",
   "coverage": "cobertura parcial",
   "record_ids": [
     "diario-oficial:CVE-2919483",
@@ -21,19 +21,16 @@
     "press-special-veredictum:https://veredictum.cl/academia-derecho-finis-terrae-asesora-a-emprendedores-de-atacama-finis/",
     "press-special-veredictum:https://veredictum.cl/academia-uv-presenta-libro-sobre-procesal-penal-aleman-y-chileno-uv/",
     "press-special-dpl:https://dplnews.com/?p=340906",
-    "guild-acti:https://acti.cl/?p=4449",
-    "press-general-chocale:https://chocale.cl/?p=334737",
-    "press-special-veredictum:https://veredictum.cl/empleo-practica-en-cumplimiento-y-proteccion-de-datos-afp-planvital/",
-    "press-special-veredictum:https://veredictum.cl/academia-analizan-criticamente-normas-sobre-uso-de-la-fuerza-publica-u/"
+    "guild-acti:https://acti.cl/?p=4449"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 1,
   "agenda_ids": [
     "agenda-f11bed472185f895"
   ],
-  "record_item_count": 17,
+  "record_item_count": 14,
   "regulatory_item_count": 0,
-  "item_count": 17,
+  "item_count": 14,
   "markdown_url": "reportes/2026/12/20261219-daily.md",
   "text_url": "reportes/2026/12/20261219-daily.txt",
   "html_url": "reportes/2026/12/20261219-daily.html",
