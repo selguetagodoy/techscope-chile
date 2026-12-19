@@ -3458,7 +3458,28 @@
     "chilecompra-licitaciones:ocds-detail:2026-12:20261219083100:4127-78-LE26": {},
     "chilecompra-licitaciones:ocds-detail:2026-12:20261219083100:4134-59-L126": {},
     "chilecompra-licitaciones:ocds-detail:2026-12:20261219083100:4160-32-LE26": {},
-    "chilecompra-licitaciones:ocds-detail:2026-12:20261219083100:4291-80-LP26": {}
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219083100:4291-80-LP26": {},
+    "chilecompra-licitaciones:ocds-list:2026-12:20261219115315:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4406-32-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4414-88-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4469-279-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4589-28-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4594-36-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4686-39-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4686-42-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:4686-43-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:5067-224-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:5358-19-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:548874-102-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:5504-2-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:552010-13-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:577290-8-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:5895-36-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:593951-62-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:601-20-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:622-84-I226": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:623-14-CO26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261219115315:634-112-LE26": {}
   },
   "sources": {
     "camara-open-data": {
@@ -4099,17 +4120,17 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-12-19T11:31:00Z",
+      "last_attempt_at": "2026-12-19T14:53:15Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-19T11:31:00Z",
+      "last_success_at": "2026-12-19T14:53:15Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
       "items_seen": 20,
       "rss_diagnostics": null,
       "items_new": 0,
-      "items_updated": 3,
+      "items_updated": 1,
       "error": null
     },
     "senado-agenda": {
@@ -6481,7 +6502,7 @@
         "4401-70-LE26"
       ],
       "pending": [],
-      "refresh_cursor": 60
+      "refresh_cursor": 80
     }
   },
   "official_channel_state": {
