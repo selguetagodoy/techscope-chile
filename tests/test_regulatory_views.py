@@ -40,12 +40,30 @@ class RegulatoryViewsTests(unittest.TestCase):
         self.assertTrue(all(row["source_url"].startswith("https://www.bcn.cl/") for row in rows.values()))
 
     def test_calendar_includes_calculated_consultation_and_dated_events(self):
-        data = load_json("site/data/regulatory-calendar.json")
-        mfa = [row for row in data["items"] if "multifactor" in (row.get("title") or "").lower()]
-        self.assertTrue(mfa)
-        self.assertTrue(any(row["date"] == "2026-12-19" and row["date_basis"] == "calculated" for row in mfa))
+        active = load_json("site/data/regulatory-calendar.json")
+        history = load_json("site/data/regulatory-calendar-history.json")
+        deadline = "2026-12-19"
+
+        def mfa_items(calendar):
+            return [
+                row for row in calendar["items"]
+                if row["date"] == deadline and "multifactor" in (row.get("title") or "").lower()
+            ]
+
+        active_mfa, archived_mfa = mfa_items(active), mfa_items(history)
+        expected = archived_mfa if active["generated_at"][:10] > deadline else active_mfa
+        unexpected = active_mfa if expected is archived_mfa else archived_mfa
+        self.assertEqual(len(expected), 1)
+        self.assertFalse(unexpected)
+        self.assertEqual(expected[0]["date_basis"], "calculated")
         ics = (ROOT / "site/plazos.ics").read_text(encoding="utf-8")
-        self.assertIn("DTSTART;VALUE=DATE:20261219", ics)
+        events = ics.split("BEGIN:VEVENT\n")[1:]
+        mfa_events = [event for event in events if "multifactor" in event.lower()]
+        if active_mfa:
+            self.assertEqual(len(mfa_events), 1)
+            self.assertIn("DTSTART;VALUE=DATE:20261219", mfa_events[0])
+        else:
+            self.assertFalse(mfa_events)
         for page in ("biblioteca", "obligaciones", "oiv", "calendario"):
             self.assertTrue((ROOT / "site" / page / "index.html").is_file())
         sitemap = (ROOT / "site/sitemap.xml").read_text(encoding="utf-8")
