@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-19",
-  "item_count": 38,
+  "generated_at": "2026-12-20",
+  "item_count": 39,
   "items": [
+    {
+      "id": "anci-mfa-2026",
+      "organization": "ANCI",
+      "title": "Estándar obligatorio de autenticación multifactor (MFA)",
+      "kind": "Consulta pública",
+      "closing_date": "2026-12-19",
+      "date_basis": "calculated",
+      "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
+      "evidence": "La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada; confirmar cierre y hora en Portal de Reportes.",
+      "checked_on": "2026-11-28",
+      "history_reason": "Plazo vencido"
+    },
     {
       "id": "senado-apdp-observaciones-20261212",
       "organization": "Senado de Chile",

@@ -1,5 +1,54 @@
 [
   {
+    "id": "press-general-chocale:https://chocale.cl/?p=334725",
+    "title": "Perfect Choice acelera su expansión internacional y busca llegar a seis países de Centroamérica",
+    "url": "https://chocale.cl/2026/12/perfect-choice-acelera-su-expansion-internacional-y-busca-llegar-a-seis-paises-de-centroamerica/",
+    "content_hash": "bfc4a4df93428cc494a1728e18ecd5187f8a706eea4a1f886bca6d84202d9efe",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280740",
+    "title": "ChatGPT ahora puede ver, escuchar y hablar al mismo tiempo con GPT-Live-1.2",
+    "url": "https://pisapapeles.net/gpt-live-1-2-chatgpt-video-en-vivo/",
+    "content_hash": "ac82b8dae07ea25a57f7489709f074c457155288bc7ebd4a97675132c70ca6fb",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280718",
+    "title": "La Unión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo",
+    "url": "https://pisapapeles.net/la-union-europea-multa-a-tiktok-con-1-910-millones-de-euros-por-su-diseno-adictivo/",
+    "content_hash": "d93065d57d357eb4e0659c0489ad31509783b22a3714a28217e6c6ee9fe12d90",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280742",
+    "title": "La UIT aprueba los requisitos técnicos y los métodos de evaluación del 6G",
+    "url": "https://pisapapeles.net/estandar-6g-uit-requisitos-tecnicos-metodos-evaluacion/",
+    "content_hash": "de2b16d7731e00f6e29b2f9a62b4b36ff6a56e5c3ff1654f1ba7d71a63d70865",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=327945",
+    "title": "Se endeudó tras un viaje a Japón y decidió crear una app de finanzas",
+    "url": "https://chocale.cl/2026/12/kane-app-finanzas-personales-jorge-verdugo-y-javiera-vergara/",
+    "content_hash": "22039035310edcb0c438cdd1ce7c1f1775376ba42920e87f98da43665747a259",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-egresado-uai-destaca-su-formacion-para-ensenar-en-europa-uai/",
+    "title": "Egresado UAI destaca su formación para enseñar en Europa",
+    "url": "https://veredictum.cl/academia-egresado-uai-destaca-su-formacion-para-ensenar-en-europa-uai/",
+    "content_hash": "7a398140ec9ddbe52261bd00454e36bc9abd279b168d0f9648ddc9fa845a19a2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280744",
+    "title": "Google presenta Gemini Helium con mayor velocidad y menores costos que Gemini Hydrogen",
+    "url": "https://pisapapeles.net/gemini-helium-google/",
+    "content_hash": "707e5dfb76165f22a4d33b5be4a34aa29e3e4940997a4e991373dc6f5f445827",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/academia-pena-expone-en-el-senado-sobre-rebaja-de-condenas-udd/",
     "title": "Peña expone en el Senado sobre rebaja de condenas",
     "url": "https://veredictum.cl/academia-pena-expone-en-el-senado-sobre-rebaja-de-condenas-udd/",
@@ -11,6 +60,27 @@
     "title": "Nace la Cátedra de Derecho Comparado en la UAH",
     "url": "https://veredictum.cl/academia-nace-la-catedra-de-derecho-comparado-en-la-uah-uah/",
     "content_hash": "fd987820c1afe863d62b6ed61d7125483c490cdf963be5a2d4838642b774edad",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2920380",
+    "title": "Decreto exento número 1.354, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Calama",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/02/2920380.pdf",
+    "content_hash": "d31dd4ee97c16773b5cd9f5e7f91fef2b33e6152188c8a89b5a5b446d0b0571b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2920366",
+    "title": "Decreto exento número 1.392, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Buin",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/02/2920366.pdf",
+    "content_hash": "1a889df38a7ef8f8a99cdbada443de39c8832f34f08a46f892df5e892ab04a57",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2920306",
+    "title": "Decreto exento número 1.335, de 2026.- Modifica concesión de radiodifusión comunitaria ciudadana para la comuna de Peñalolén",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628/02/2920306.pdf",
+    "content_hash": "6130f30aa3777daafb9e91a439139086c8882575750cf3c3d86deb1239b17cf2",
     "reason": "editorial_review_required"
   },
   {
@@ -1361,7 +1431,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "5f9eec1d7e60a30fea95b1a11b7960db09ea4d754fbe2aed6a4afe40a2ab39ad",
+    "content_hash": "d7b9eb08d57a5962458104e80d9038f2d2c54c0ec9038394b417723b40f1d26e",
     "reason": "editorial_review_required"
   },
   {
@@ -2929,7 +2999,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "535e9f2fab3a4e15df2a8004b7d5cbf48ba4d5ddf8f7285eb2884b21c5081c81",
+    "content_hash": "0184550f02b01c3b888ed3e4a195c1c0f8cdfeeb6a350f9311c2cbdeaba53355",
     "reason": "editorial_review_required"
   },
   {
@@ -5456,7 +5526,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "930046a0d631e609702eaf7f92f32a52fd38c7a364865a6e0272aff7973f16d8",
+    "content_hash": "118307ceb9237581981ab0b9e4d23686026d94778f756b402c8e86a4045e0373",
     "reason": "editorial_review_required"
   },
   {

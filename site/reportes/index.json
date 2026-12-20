@@ -1,5 +1,31 @@
 [
   {
+    "report_id": "20261220-daily",
+    "kind": "daily",
+    "title": "Corte del 20 de diciembre",
+    "generated_at": "2026-12-20T19:39:15Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-19T19:39:15Z",
+    "period_end": "2026-12-20T19:39:15Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "press-special-veredictum:https://veredictum.cl/?p=93566"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 1,
+    "agenda_ids": [
+      "agenda-f11bed472185f895"
+    ],
+    "record_item_count": 1,
+    "regulatory_item_count": 0,
+    "item_count": 1,
+    "markdown_url": "reportes/2026/12/20261220-daily.md",
+    "text_url": "reportes/2026/12/20261220-daily.txt",
+    "html_url": "reportes/2026/12/20261220-daily.html",
+    "csv_url": "reportes/2026/12/20261220-daily.csv",
+    "pdf_url": "reportes/2026/12/20261220-daily.pdf"
+  },
+  {
     "report_id": "20261219-daily",
     "kind": "daily",
     "title": "Corte del 19 de diciembre",
