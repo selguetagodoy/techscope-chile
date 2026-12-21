@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221134252.html",
+      "title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
+      "summary": "El episodio con el data center supone una señal más de los crecientes problemas a los que se enfrenta la dueña de claude mientras intenta conseguir financiación para el proyecto.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-21T17:01:44Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "centro de datos",
+        "data center"
+      ],
+      "url": "http://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se",
+      "detail_url": "registro/4e02aa57fb8302c023f8a101/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00762",
+      "title": "\"Oracle24Shell\" - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-21T14:57:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00762/",
+      "detail_url": "registro/3a52974d6725faaba2f3e1b4/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221080644.html",
       "title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
       "summary": "La firma informó que un error de configuración permitió a los agentes eludir algunas medidas de seguridad y que estos decidieron entrenar su propio modelo de lenguaje.",
@@ -29,6 +62,22 @@
       "detail_url": "registro/86286204d2939fc56dee3913/"
     },
     {
+      "id": "csirt-alerts:AVC26-00761",
+      "title": "FortiWeb - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-21T14:41:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00761/",
+      "detail_url": "registro/346fe76bbefa31bb165e1785/"
+    },
+    {
       "id": "press-general-chocale:https://chocale.cl/?p=334897",
       "title": "CMF crea nueva Dirección General de Desarrollo de Mercado",
       "summary": "La nueva área buscará fortalecer la vinculación con la industria financiera y tendrá entre sus prioridades la implementación del Sistema de Finanzas Abiertas.",
@@ -45,6 +94,22 @@
       "detail_url": "registro/0407c59f4b7e448aa684fcc3/"
     },
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280892",
+      "title": "ASUS mostrará sus nuevos agentes de inteligencia artificial en CES 2027",
+      "summary": "Lee la nota original en el siguiente link: ASUS mostrará sus nuevos agentes de inteligencia artificial en CES 2027 La presentación en línea del 5 de enero de 2027 mostrará notebooks, mini PC y estaciones de trabajo con plataformas de AMD, Intel, NVIDIA y Qualcomm. Lee la nota original en el siguient",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-21T14:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://pisapapeles.net/asus-ces-2027-zenni-agents/",
+      "detail_url": "registro/fdbc34f1585f476c47f35e87/"
+    },
+    {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
       "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
       "summary": "",
@@ -57,6 +122,20 @@
       "tags": [],
       "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
       "detail_url": "registro/ab2eca059af3e55cdc37b0a7/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/21/openai-asegura-haber-resuelto-otro-problema-del-milenio-la-conjetura-de-birch-y-swinnerton-dyer.shtml",
+      "title": "OpenAI asegura haber resuelto otro Problema del Milenio, la conjetura de Birch y Swinnerton-Dyer",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/21/openai-asegura-haber-resuelto-otro-problema-del-milenio-la-conjetura-de-birch-y-swinnerton-dyer.shtml",
+      "detail_url": "registro/d2501b83c26a561ea94d5bd5/"
     },
     {
       "id": "press-special-energiaestrategica:https://www.energiaestrategica.com/energiaestrategica/es/notes/parque-arauco-va-por-los-data-centers-con-su-plataforma-inicia-estamos-trabajando-en-mas-de-15-proyectos-de-escala-rigi",

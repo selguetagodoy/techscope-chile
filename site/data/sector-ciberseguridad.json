@@ -1,7 +1,29 @@
 {
   "sector": "ciberseguridad",
-  "count": 304,
+  "count": 306,
   "items": [
+    {
+      "slug": "3a52974d6725faaba2f3e1b4",
+      "title": "\"Oracle24Shell\" - Vulnerabilidad Crítica",
+      "official_title": "\"Oracle24Shell\" - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-21",
+      "date_label": "Publicado: 21 dic 2026, 11:57 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00762/"
+    },
+    {
+      "slug": "346fe76bbefa31bb165e1785",
+      "title": "FortiWeb - Vulnerabilidad Crítica",
+      "official_title": "FortiWeb - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-21",
+      "date_label": "Publicado: 21 dic 2026, 11:41 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00761/"
+    },
     {
       "slug": "cc477392e1cff2765cc7ebbd",
       "title": "Las acciones de ciberseguridad se disparan ante creciente temor por la IA",

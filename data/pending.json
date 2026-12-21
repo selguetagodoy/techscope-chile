@@ -1,9 +1,23 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221134252.html",
+    "title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
+    "url": "http://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se",
+    "content_hash": "fa2645afc355ba43448a3979975c01d11d706a97a9fa9002774d13b87c8adfba",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221080644.html",
     "title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
     "url": "http://www.df.cl/df-lab/mundo/openai-desactiva-modelo-experimental-de-ia-tras-detectar-que-perseguia",
     "content_hash": "f3e3c3b52e9fdbd74268fec090e0dfaeebd38ec2c9ae0940785bf852740b33c1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280892",
+    "title": "ASUS mostrará sus nuevos agentes de inteligencia artificial en CES 2027",
+    "url": "https://pisapapeles.net/asus-ces-2027-zenni-agents/",
+    "content_hash": "f57c32f842f2090abf2ee3bafac934e44a8f1dc94340ee7310054620a5b98208",
     "reason": "editorial_review_required"
   },
   {
@@ -14,10 +28,24 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555564175",
+    "title": "América Latina y el Caribe actualiza su marco regulatorio ante avance de las baterías y la IA",
+    "url": "https://www.revistaei.cl/america-latina-y-el-caribe-actualiza-su-marco-regulatorio-ante-avance-de-las-baterias-y-la-ia/",
+    "content_hash": "08f66a0c1f44e029e52c6390c8766734a26a84063274b5a834e753d988d040d8",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
     "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
     "content_hash": "1db7cd9b63664d486913bce5d4f095cce34cb520f6d67819c2d7c779e2029911",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/21/openai-asegura-haber-resuelto-otro-problema-del-milenio-la-conjetura-de-birch-y-swinnerton-dyer.shtml",
+    "title": "OpenAI asegura haber resuelto otro Problema del Milenio, la conjetura de Birch y Swinnerton-Dyer",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/21/openai-asegura-haber-resuelto-otro-problema-del-milenio-la-conjetura-de-birch-y-swinnerton-dyer.shtml",
+    "content_hash": "48fe1f9663e4f772aa9bbff6dd1716f91544e740417fa88d00541f5d55f2257c",
     "reason": "editorial_review_required"
   },
   {
@@ -1487,7 +1515,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "683eb83359f956af363bf66fdf5c2bb03fa55fb084b676dd4fc2673c6ee04ef1",
+    "content_hash": "6706c800eab87f66b559d9282e7a6a90c9a35db4c2ddc7c23bb9c00d3a98cf16",
     "reason": "editorial_review_required"
   },
   {
@@ -3055,7 +3083,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "10664e26d4533ec99df79f3fb05fd91bd35faa6f0e8a0203f116081d86d83838",
+    "content_hash": "9438a8c2527de2e1ab83e86b316179281b9b668a81497aa080dd7c6cdb4e6155",
     "reason": "editorial_review_required"
   },
   {
@@ -5582,7 +5610,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "362aa5ce44db3d04132a5f7ed106e917f46c6f61f9af4824440b5a8b3ba51718",
+    "content_hash": "3c722777253da4308d8cee30e5f0d984f70ff0614558052d5918272c9cfd73c9",
     "reason": "editorial_review_required"
   },
   {

@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 44,
+  "count": 45,
   "items": [
+    {
+      "slug": "4e02aa57fb8302c023f8a101",
+      "title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
+      "official_title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
+      "type": "noticia",
+      "date": "2026-12-21",
+      "date_label": "Publicado: 21 dic 2026, 14:01 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "El episodio con el data center supone una señal más de los crecientes problemas a los que se enfrenta la dueña de claude mientras intenta conseguir financiación para el proyecto.",
+      "url": "http://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se"
+    },
     {
       "slug": "56b509f6b9cae242a6af98fa",
       "title": "Parque Arauco va por los data centers con su plataforma INICIA: \"Estamos trabajando en más de 15 proyectos de escala RIGI\"",
