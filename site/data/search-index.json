@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=341126",
+      "title": "Cable Humboldt: un proyecto que nace de un sueño",
+      "summary": "Pedro Huichalaf Roa | Abogado de la Universidad de Valparaíso Magíster (c) en Derecho y Nuevas Tecnologías de la Universidad de Chile. Especializado en Telecomunicaciones y TICs Este contenido se publicó originalmente en el sitio web del au",
+      "organization": "DPL News",
+      "published_at": "2026-12-21T19:20:16Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://dplnews.com/cable-humboldt-un-proyecto-que-nace-de-un-sueno/",
+      "detail_url": "registro/a2a395c53344005201916461/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221134252.html",
       "title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
       "summary": "El episodio con el data center supone una señal más de los crecientes problemas a los que se enfrenta la dueña de claude mientras intenta conseguir financiación para el proyecto.",
@@ -16,6 +32,38 @@
       ],
       "url": "http://www.df.cl/internacional/multinacionales/anthropic-registra-su-peor-caida-desde-su-salida-a-bolsa-mientras-se",
       "detail_url": "registro/4e02aa57fb8302c023f8a101/"
+    },
+    {
+      "id": "chilecompra-licitaciones:3469-74-LE26",
+      "title": "SERVICIO INTERNET TELEFONIA Y OTROS 2027 IMCH",
+      "summary": "CONTRATACIÓN DE SERVICIO DE INTERNET DEDICADO, TELEFONÍA IP EN LA NUBE, ENLACE HYPERFIBRA TEMPORAL Y SEGMENTACIÓN DE RED PARA LA ILUSTRE MUNICIPALIDAD DE CHANCO AÑO 2027, INFORMÁTICA .",
+      "organization": "I MUNICIPALIDAD DE CHANCO",
+      "published_at": "2026-12-21T16:21:02Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "fibra",
+        "internet",
+        "nube"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3469-74-LE26",
+      "detail_url": "registro/d216ebc4b3d09c156f939413/"
+    },
+    {
+      "id": "chilecompra-licitaciones:4735-29-L126",
+      "title": "CONVENIO DE SUMINISTRO PARA EL SERVICIO DE EMISIÓN Y GESTIÓN DE LICENCIAS MÉDICAS ELECTRÓNICAS AÑO 2027",
+      "summary": "El Convenio de suministro de para el servicio de emisión y fgestión de licencias médicas electrónicas tiene como finalidad asegurar la disponibilidad del servicio de emisión y gestión de licencias médicas electrónicas y la continuidad de la atención en los establecimientos de salud municipal de Cholchol.",
+      "organization": "MUNICIPALIDAD DE CHOLCHOL | Salud",
+      "published_at": "2026-12-21T15:42:12Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4735-29-L126",
+      "detail_url": "registro/0c938c9e4b4c3b7f3d7a39dc/"
     },
     {
       "id": "csirt-alerts:AVC26-00762",
@@ -2416,7 +2464,7 @@
     {
       "id": "chilecompra-licitaciones:721-40-LE26",
       "title": "Dominio adic. para Licencia Sitefinity Professiona",
-      "summary": "El objetivo de la presente licitación es la Adquisición de dominio adicional para Licencia Sitefinity Professional, con vigencia hasta el 28 de julio de 2027. Se requiere la adquisición de “Sitefinity DX Upgrade Professional Domain Add-on” a nombre de la Caja de Previsión de la Defensa Nacional CAPREDENA.",
+      "summary": "El objetivo de la presente licitación es la Adquisición de dominio adicional para Licencia Sitefinity Professional, con vigencia hasta el 28 de julio de 2027. Se requiere la adquisición de “Sitefinity DX Upgrade Professional Domain Add-on” a nombre de la Caja de Previsión de la Defensa Nacional CAPREDENA. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "CAJA DE PREVISION DE LA DEFENSA NACIONAL",
       "published_at": "2026-12-14T16:30:15Z",
       "document_date": null,
@@ -3170,7 +3218,7 @@
     {
       "id": "chilecompra-licitaciones:623-14-CO26",
       "title": "Servicio de telefonía móvil",
-      "summary": "La Subsecretaría del Interior y el Servicio de Gobierno Interior Administración de Complejos Fronterizos, requieren contratar el servicio de telefonía móvil voz, datos y SMS para mantener comunicación permanente con autoridades y funcionarios que por la naturaleza de sus funciones así lo requieren.",
+      "summary": "La Subsecretaría del Interior y el Servicio de Gobierno Interior Administración de Complejos Fronterizos, requieren contratar el servicio de telefonía móvil voz, datos y SMS para mantener comunicación permanente con autoridades y funcionarios que por la naturaleza de sus funciones así lo requieren. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SUBSECRETARIA DEL INTERIOR",
       "published_at": "2026-12-11T11:04:58Z",
       "document_date": null,
@@ -3395,7 +3443,7 @@
     {
       "id": "chilecompra-licitaciones:1026727-19-LE26",
       "title": "sistema de Video Vigilancia para Monte los Olivos",
-      "summary": "Se requiere la implementación de un sistema de circuito cerrado de televisión CCTV robusto y de última generación, es una necesidad crítica y prioritaria para mitigar riesgos, prevenir incidentes de seguridad y garantizar un entorno de aprendizaje seguro y protegido para toda la comunidad académica",
+      "summary": "Se requiere la implementación de un sistema de circuito cerrado de televisión CCTV robusto y de última generación, es una necesidad crítica y prioritaria para mitigar riesgos, prevenir incidentes de seguridad y garantizar un entorno de aprendizaje seguro y protegido para toda la comunidad académica El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "CENTRO DE FORMACION TECNICA DE LA REGION DE TARAPACA",
       "published_at": "2026-12-10T15:02:24Z",
       "document_date": null,
@@ -3605,7 +3653,7 @@
     {
       "id": "chilecompra-licitaciones:601-20-CO26",
       "title": "SERVICIO DE HOSTING INFRAESTRUCTURA Y OTROS",
-      "summary": "La Superintendencia de Salud, en adelante e indistintamente “la Superintendencia”, convoca a Licitación Privada a las personas naturales y jurídicas para que participen y presenten propuestas en el actual proceso de licitación de esta entidad, que administra a través del Portal de Mercado Público para la contratación de los servicios de hosting, infraestructura, almacenamiento, diseño, desarrollo, mantención, soporte y migración del contenido de su actual sitio web.",
+      "summary": "La Superintendencia de Salud, en adelante e indistintamente “la Superintendencia”, convoca a Licitación Privada a las personas naturales y jurídicas para que participen y presenten propuestas en el actual proceso de licitación de esta entidad, que administra a través del Portal de Mercado Público para la contratación de los servicios de hosting, infraestructura, almacenamiento, diseño, desarrollo, mantención, soporte y migración del contenido de su actual sitio web. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SUPERINTENDENCIA DE SALUD",
       "published_at": "2026-12-10T09:50:19Z",
       "document_date": null,
