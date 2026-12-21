@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T14:59:11.225751+00:00",
+  "generated_at": "2026-12-21T17:11:54.317745+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 39
+      "count": 38
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 46
+      "count": 47
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -1176,7 +1176,21 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "9a7e89d7a7d87534015f",
+      "title": "Modifica el decreto supremo N° 49, de 2023, del Ministerio de Hacienda, que aprueba Reglamento que Establece las Normas que Regulan la Operación del Fondo de Estabilización de Tarifas de la Ley N° 21.472.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-17",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false,
   "total_regulations": 142
 }

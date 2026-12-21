@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-21T14:59:11.225751+00:00",
+  "generated_at": "2026-12-21T17:11:54.317745+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 39
+      "count": 38
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 46
+      "count": 47
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -1474,8 +1474,8 @@
       "ministry": "Ministerio de Hacienda",
       "undersecretary": "Subsecretaría de Hacienda",
       "title": "Modifica el decreto supremo N° 49, de 2023, del Ministerio de Hacienda, que aprueba Reglamento que Establece las Normas que Regulan la Operación del Fondo de Estabilización de Tarifas de la Ley N° 21.472.",
-      "entry_date": "2026-11-11",
-      "status": "En trámite",
+      "entry_date": "2026-11-23",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-09-30",
@@ -1531,17 +1531,93 @@
           "unit": "División de Infraestructura y Regulación - Comité de Transportes",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-11-19",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 20, de 19/11/26, de la Subsecretaría de Hacienda",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1795112119012_1795106999724_GuadeRetiroN20+%281%29.pdf/e6e209f0-2198-a3bb-dcd2-32d31d6b7c9a"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "action": "3° Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica el decreto supremo N° 49, de 2023, del Ministerio de Hacienda, que aprueba Reglamento que Establece las Normas que Regulan la Operación del Fondo de Estabilización de Tarifas de la Ley N° 21.472",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/30841033/Dto_909-2026_Sub_Hacienda.pdf/45b31be7-0d67-286b-e5ec-97f3d00fe46b"
+          ]
+        },
+        {
+          "date": "2026-11-23",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación",
+          "observation": "Documento distribuido al Comité de Transportes",
+          "documents": []
+        },
+        {
+          "date": "2026-11-23",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-15",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1795202285613_E8379-2026-DECRETOTOMARAZN-20-11-2026-155558.pdf1797538150594.estampado+%281%29.pdf/8a2b7922-f393-9e24-5231-a61b23655cfe"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-11",
-        "action": "Análisis",
-        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-17",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
         "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "d3ec9961978c3e9517c2",
@@ -12181,6 +12257,20 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "9a7e89d7a7d87534015f",
+      "title": "Modifica el decreto supremo N° 49, de 2023, del Ministerio de Hacienda, que aprueba Reglamento que Establece las Normas que Regulan la Operación del Fondo de Estabilización de Tarifas de la Ley N° 21.472.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-17",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Hacienda.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false
 }
