@@ -1,7 +1,29 @@
 {
   "sector": "ia-datos",
-  "count": 95,
+  "count": 97,
   "items": [
+    {
+      "slug": "9b6054c64d9000b830099399",
+      "title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
+      "official_title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
+      "type": "noticia",
+      "date": "2026-12-21",
+      "date_label": "Publicado: 21 dic 2026, 11:55 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "La firma informó que un error de configuración permitió a los agentes eludir algunas medidas de seguridad y que estos decidieron entrenar su propio modelo de lenguaje.",
+      "url": "http://www.df.cl/df-lab/mundo/openai-desactiva-modelo-experimental-de-ia-tras-detectar-que-perseguia"
+    },
+    {
+      "slug": "ab2eca059af3e55cdc37b0a7",
+      "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
+      "official_title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
+      "type": "noticia",
+      "date": "2026-12-21",
+      "date_label": "Publicado: 21 dic 2026, 09:00 h de Chile",
+      "organization": "BioBioChile",
+      "summary": "",
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml"
+    },
     {
       "slug": "3ecc819319d71beb476485bc",
       "title": "Video-resumen profesional: TIC, Protección de Datos Personales",

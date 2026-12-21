@@ -1,6 +1,96 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221080644.html",
+      "title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
+      "summary": "La firma informó que un error de configuración permitió a los agentes eludir algunas medidas de seguridad y que estos decidieron entrenar su propio modelo de lenguaje.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-21T14:55:00Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/df-lab/mundo/openai-desactiva-modelo-experimental-de-ia-tras-detectar-que-perseguia",
+      "detail_url": "registro/9b6054c64d9000b830099399/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221100449.html",
+      "title": "DF Lab Opinión/ Soberanía digital y el «Pix chileno» para crecer sin gastar más",
+      "summary": "\"Creemos que la soberanía digital descansa en tres elementos: identidad, procesos críticos y pagos. La identidad ya la tenemos resuelta. Los procesos críticos requieren inversión y",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-21T14:44:41Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/df-lab/tech-empresas/df-lab-opinion-soberania-digital-y-el-pix-chileno-para-crecer-sin-gastar",
+      "detail_url": "registro/86286204d2939fc56dee3913/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=334897",
+      "title": "CMF crea nueva Dirección General de Desarrollo de Mercado",
+      "summary": "La nueva área buscará fortalecer la vinculación con la industria financiera y tendrá entre sus prioridades la implementación del Sistema de Finanzas Abiertas.",
+      "organization": "Chócale",
+      "published_at": "2026-12-21T14:13:28Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "finanzas abiertas"
+      ],
+      "url": "https://chocale.cl/2026/12/cmf-crea-nueva-direccion-general-de-desarrollo-de-mercado/",
+      "detail_url": "registro/0407c59f4b7e448aa684fcc3/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
+      "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-21T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
+      "detail_url": "registro/ab2eca059af3e55cdc37b0a7/"
+    },
+    {
+      "id": "press-special-energiaestrategica:https://www.energiaestrategica.com/energiaestrategica/es/notes/parque-arauco-va-por-los-data-centers-con-su-plataforma-inicia-estamos-trabajando-en-mas-de-15-proyectos-de-escala-rigi",
+      "title": "Parque Arauco va por los data centers con su plataforma INICIA: \"Estamos trabajando en más de 15 proyectos de escala RIGI\"",
+      "summary": "El presidente de la compañía, Ariel Parmigiani, reveló una estrategia que contempla un potencial solar y eólico de +7 GW y futuras instalaciones BESS, además que detalló cómo La Ri",
+      "organization": "Energía Estratégica",
+      "published_at": "2026-12-21T11:58:08Z",
+      "document_date": null,
+      "source_id": "press-special-energiaestrategica",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.energiaestrategica.com/energiaestrategica/es/notes/parque-arauco-va-por-los-data-centers-con-su-plataforma-inicia-estamos-trabajando-en-mas-de-15-proyectos-de-escala-rigi",
+      "detail_url": "registro/56b509f6b9cae242a6af98fa/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-uach-marshall-preside-tribunal-de-tesis-doctoral-uach/",
+      "title": "UACh: Marshall preside tribunal de tesis doctoral",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. El profesor asociado del Instituto de Derecho Público de la La entrada UACh: Marshall preside tribunal de tesis doctoral se publicó primero en Veredict",
+      "organization": "Veredictum",
+      "published_at": "2026-12-21T11:00:05Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-uach-marshall-preside-tribunal-de-tesis-doctoral-uach/",
+      "detail_url": "registro/7c02cdb868596a40500ebe04/"
+    },
+    {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=280718",
       "title": "La Unión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo",
       "summary": "Lee la nota original en el siguiente link: La Unión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo La Comisión Europea sancionó a TikTok por incumplir la Ley de Servicios Digitales y le exige desactivar funciones adictivas como el scroll infinito. La empresa apelará. Lee l",

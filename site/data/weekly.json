@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T10:38:20Z",
-  "period_start": "2026-12-14T10:38:20Z",
-  "period_end": "2026-12-21T10:38:20Z",
+  "generated_at": "2026-12-21T15:00:42Z",
+  "period_start": "2026-12-14T15:00:42Z",
+  "period_end": "2026-12-21T15:00:42Z",
   "coverage": "parcial",
-  "item_count": 44,
+  "item_count": 43,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -91,15 +91,15 @@
       "regulatory_item": null
     },
     {
-      "id": "csirt-alerts:AVC26-00760",
-      "title": "Drupal core - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00760/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-18T14:29:00Z",
-      "last_change_at": "2026-12-18T19:34:35Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221100449.html",
+      "title": "DF Lab Opinión/ Soberanía digital y el «Pix chileno» para crecer sin gastar más",
+      "summary": "\"Creemos que la soberanía digital descansa en tres elementos: identidad, procesos críticos y pagos. La identidad ya la tenemos resuelta. Los procesos críticos requieren inversión y",
+      "url": "http://www.df.cl/df-lab/tech-empresas/df-lab-opinion-soberania-digital-y-el-pix-chileno-para-crecer-sin-gastar",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-21T14:44:41Z",
+      "last_change_at": "2026-12-21T14:59:11Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     }
   ]

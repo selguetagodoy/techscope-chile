@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221080644.html",
+    "title": "OpenAI desactiva modelo experimental de IA tras detectar que perseguía objetivos propios",
+    "url": "http://www.df.cl/df-lab/mundo/openai-desactiva-modelo-experimental-de-ia-tras-detectar-que-perseguia",
+    "content_hash": "f3e3c3b52e9fdbd74268fec090e0dfaeebd38ec2c9ae0940785bf852740b33c1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159601",
+    "title": "Google cierra 2026 con el cable Humboldt en Chile, el primero que conecta directamente Sudamérica con Asia y Oceanía",
+    "url": "https://www.telesemana.com/blog/2026/12/21/google-cierra-2026-con-el-cable-humboldt-en-chile-el-primero-que-conecta-directamente-sudamerica-con-asia-y-oceania/",
+    "content_hash": "05538b6df0cba94dedaee03f40c802734d627f033b0632916e141c4bbb274f86",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
+    "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
+    "content_hash": "1db7cd9b63664d486913bce5d4f095cce34cb520f6d67819c2d7c779e2029911",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-energiaestrategica:https://www.energiaestrategica.com/energiaestrategica/es/notes/parque-arauco-va-por-los-data-centers-con-su-plataforma-inicia-estamos-trabajando-en-mas-de-15-proyectos-de-escala-rigi",
+    "title": "Parque Arauco va por los data centers con su plataforma INICIA: \"Estamos trabajando en más de 15 proyectos de escala RIGI\"",
+    "url": "https://www.energiaestrategica.com/energiaestrategica/es/notes/parque-arauco-va-por-los-data-centers-con-su-plataforma-inicia-estamos-trabajando-en-mas-de-15-proyectos-de-escala-rigi",
+    "content_hash": "11a979bf16d36387b154e02e771b18d0f7bcd55518cdde6d8f7b7a7683fa5711",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-uach-marshall-preside-tribunal-de-tesis-doctoral-uach/",
+    "title": "UACh: Marshall preside tribunal de tesis doctoral",
+    "url": "https://veredictum.cl/academia-uach-marshall-preside-tribunal-de-tesis-doctoral-uach/",
+    "content_hash": "2b957a7ee14d84b2d6ba8bdb0a51e81be817a99e76d99b6051c667a491be9081",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261220/pags/20261220163952.html",
     "title": "EEUU se blinda tras polémico caso del CEO de Nvidia: Senado aprueba controles a la exportación de chips para limitar el acceso de China",
     "url": "http://www.df.cl/internacional/politica/eeuu-se-blinda-tras-polemico-caso-del-ceo-de-nvidia-senado-aprueba",
