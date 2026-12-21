@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T02:27-03:00",
+  "generated_at": "2026-12-21T07:38-03:00",
   "items": [
     {
       "id": "agenda-93c56cb580118d05",
@@ -1949,6 +1949,58 @@
       "confidence": "pendiente"
     },
     {
+      "id": "agenda-d98f7f099069ad4f",
+      "date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "title": "Comisión de Futuro: discusión del proyecto sobre imitaciones digitales con IA (17.795-19)",
+      "original_title": "Comisión de Futuro: discusión del proyecto sobre imitaciones digitales con IA (17.795-19)",
+      "organization": "Cámara",
+      "category": "Legislativo",
+      "kind": "Legislativo",
+      "sector": "Inteligencia artificial",
+      "observatories": [
+        "Inteligencia artificial"
+      ],
+      "url": "https://www.camara.cl/legislacion/comisiones/reportes/verDocumento.aspx?prmSemana=2026-52&prmTipo=CITACIONESSEMANALES#page=4",
+      "start_time": "14:20",
+      "end_time": null,
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-12-21",
+      "evidence": "Discusión y votación en segundo trámite reglamentario. Citación oficial, no resultado.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "alta"
+    },
+    {
+      "id": "agenda-74400164eabe2344",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "title": "Sala: proyecto que regula los sistemas de inteligencia artificial (15.869-19 y 16.821-19)",
+      "original_title": "Sala: proyecto que regula los sistemas de inteligencia artificial (15.869-19 y 16.821-19)",
+      "organization": "Senado",
+      "category": "Legislativo",
+      "kind": "Legislativo",
+      "sector": "Inteligencia artificial",
+      "observatories": [
+        "Inteligencia artificial"
+      ],
+      "url": "https://portallegislativo.senado.cl/detalle-proyectos-ley/16416",
+      "start_time": "16:00",
+      "end_time": null,
+      "status": "Confirmado",
+      "date_basis": "explicit",
+      "verified_on": "2026-12-21",
+      "evidence": "Sesión ordinaria 101, segundo trámite constitucional. La hora corresponde al inicio de la sesión, no a la votación.",
+      "event_category": "agenda",
+      "timezone": "America/Santiago",
+      "priority": "alta",
+      "region": null,
+      "confidence": "alta"
+    },
+    {
       "id": "agenda-7c34debbcdec3d58",
       "date": "2026-12-22",
       "end_date": "2026-12-22",
@@ -2371,32 +2423,6 @@
       "confidence": "pendiente"
     },
     {
-      "id": "agenda-fac9b10cc671d085",
-      "date": null,
-      "end_date": null,
-      "title": "Ley Marco IA boletín 16.821-19",
-      "original_title": "Ley Marco IA boletín 16.821-19",
-      "organization": "Senado",
-      "category": "Legislativo",
-      "kind": "Legislativo",
-      "sector": "Inteligencia artificial",
-      "observatories": [
-        "Inteligencia artificial"
-      ],
-      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=16821-19",
-      "start_time": null,
-      "end_time": null,
-      "status": "Próximo hito sin fecha confirmada",
-      "date_basis": "candidate",
-      "verified_on": null,
-      "evidence": "Candidato de agenda; verificar en fuente original.",
-      "event_category": "agenda",
-      "timezone": "America/Santiago",
-      "priority": "alta",
-      "region": null,
-      "confidence": "pendiente"
-    },
-    {
       "id": "agenda-fb0fd13f42d4ba50",
       "date": null,
       "end_date": null,
@@ -2423,7 +2449,7 @@
       "confidence": "pendiente"
     }
   ],
-  "item_count": 92,
+  "item_count": 93,
   "duplicates_removed": 2,
   "method": "Agenda con estados diferenciados; los candidatos no acreditan fechas confirmadas."
 }
