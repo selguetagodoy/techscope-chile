@@ -1,5 +1,61 @@
 [
   {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159668",
+    "title": "América Latina adjudicó 560 MHz de espectro en 2026 y prepara más movimientos para 2027",
+    "url": "https://www.telesemana.com/blog/2026/12/22/america-latina-adjudico-560-mhz-de-espectro-en-2026-y-prepara-mas-movimientos-para-2027/",
+    "content_hash": "d96ddb89ff17a27f6cf6c17d0132d46b8d9cceb70723fccf877088290b5c1d1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261222/pags/20261222113931.html",
+    "title": "México aprueba con condiciones la fusión de las aerolíneas Volaris y Viva Aerobus",
+    "url": "http://www.df.cl/internacional/economia/mexico-aprueba-con-condiciones-la-fusion-de-las-aerolineas-volaris-y-viva",
+    "content_hash": "e33326b99735442f738038476c695cb4ba098e3118421c25b403d35567a5d98d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280897",
+    "title": "Red Hat e IBM corrigen más de 1000 vulnerabilidades en paquetes Java",
+    "url": "https://pisapapeles.net/red-hat-ibm-vulnerabilidades-paquetes-java/",
+    "content_hash": "c307140645fea43a9177fe06513b351c6f366835602cfa39b34095f470ea329c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/22/agentes-de-ia-crearon-un-mundo-virtual-para-boda-e-invitaron-a-un-empleado-de-openai.shtml",
+    "title": "Agentes de IA crearon un mundo virtual para \"boda\" e invitaron a un empleado de OpenAI",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/22/agentes-de-ia-crearon-un-mundo-virtual-para-boda-e-invitaron-a-un-empleado-de-openai.shtml",
+    "content_hash": "340b97895bcbc32c4578c3b12bad7b0d8d9868240773ef86eb6c228b14eb86c6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280879",
+    "title": "Gigabyte mostrará en el CES 2027 sus equipos para IA local y las placas madre Z990",
+    "url": "https://pisapapeles.net/gigabyte-ces-2027-ia-local-placas-z990/",
+    "content_hash": "0d2008f9ff8d9b0af7e105f08e31f3d9b8ce958c62ad80f7ca72549a88277cbe",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-esteban-pereira-profesor-visitante-en-bologna-uai/",
+    "title": "Esteban Pereira, profesor visitante en Bologna",
+    "url": "https://veredictum.cl/academia-esteban-pereira-profesor-visitante-en-bologna-uai/",
+    "content_hash": "6c7ba48c5a02b315c824578ea2100d6432fc13cc85b1ba07f697889ab73d412b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-academica-uv-coautora-de-libro-sobre-proteccion-de-datos-uv/",
+    "title": "Académica UV coautora de libro sobre protección de datos",
+    "url": "https://veredictum.cl/academia-academica-uv-coautora-de-libro-sobre-proteccion-de-datos-uv/",
+    "content_hash": "30e443687dfea79e68236272e623d0df14f7c9e465853a06c20ed0ed79042ed4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280888",
+    "title": "La Fórmula 1 permitirá combinar CPU y GPU en sus simulaciones desde 2028",
+    "url": "https://pisapapeles.net/gpu-formula-1-simulaciones-2028/",
+    "content_hash": "bbe2c432233790e7c6428a8bca9eaea680afd7388939bcf413d037819e14afc8",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=281045",
     "title": "LG Gram Pro 2027: notebook de 16 pulgadas que pesa menos de 1 kg",
     "url": "https://pisapapeles.net/lg-gram-pro-2027-notebook-de-16-pulgadas-que-pesa-menos-de-1-kg/",
@@ -84,6 +140,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "sii-resoluciones:https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso178.pdf",
+    "title": "Resolución Exenta SII N° 178 del 21 de Diciembre del 2026 — Autoriza a la entidad que indica para su habilitación en la plataforma de acceso único a la clave tributaria",
+    "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso178.pdf",
+    "content_hash": "6ffaffb51e95754e76311ad269adf2e36c75b3defe0982a53a0015871f1f5948",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
     "title": "OpenAI revela que tuvo que apagar una IA experimental tras notar que agentes actuaban por su cuenta",
     "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/21/openai-revela-que-tuvo-que-apagar-una-ia-experimental-tras-notar-que-agentes-actuaban-por-su-cuenta.shtml",
@@ -152,6 +215,13 @@
     "url": "https://pisapapeles.net/estandar-6g-uit-requisitos-tecnicos-metodos-evaluacion/",
     "content_hash": "de2b16d7731e00f6e29b2f9a62b4b36ff6a56e5c3ff1654f1ba7d71a63d70865",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-mostrador:https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/12/20/fotografia-con-ia-celulares-plegables-y-salud-digital-las-tendencias-que-marcan-el-mercado-movil/",
+    "title": "Fotografía con IA, celulares plegables y salud digital: las tendencias que marcan el mercado móvil",
+    "url": "https://www.elmostrador.cl/agenda-pais/agenda-digital/2026/12/20/fotografia-con-ia-celulares-plegables-y-salud-digital-las-tendencias-que-marcan-el-mercado-movil/",
+    "content_hash": "e62d97e7a4e6279787d12bc1816248eb96b64173e339d658b6f28698f8b6197c",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=327945",
@@ -1571,7 +1641,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "1124db261883792e0a1eaa92ab7be3fa8c32584a33ea692ec4c53bd477833973",
+    "content_hash": "d38d0bf4cac81ce8251e27a4111b2c70ba3eb01755a1f59526f1d12cf0d966d4",
     "reason": "editorial_review_required"
   },
   {
@@ -3139,7 +3209,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "c3f154fc21dc09e355d8ef4d2c53530d6d0461621e248074485898f1fa77dde8",
+    "content_hash": "77fdc22c45091059a0c005f03cf9700b6aa1541e7e4327cf6229898768d7f202",
     "reason": "editorial_review_required"
   },
   {
@@ -5666,7 +5736,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "68c46fbaf431c93e19b7653c1357fb0bf3bfd1d78989365bd2a3fe04df053314",
+    "content_hash": "fea4d589abe1ead52dd3db5b4d344b04c907571856e8e83cc0d2501cb0d7c16d",
     "reason": "editorial_review_required"
   },
   {
