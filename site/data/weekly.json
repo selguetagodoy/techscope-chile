@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T01:47:27Z",
-  "period_start": "2026-12-15T01:47:27Z",
-  "period_end": "2026-12-22T01:47:27Z",
+  "generated_at": "2026-12-22T06:39:59Z",
+  "period_start": "2026-12-15T06:39:59Z",
+  "period_end": "2026-12-22T06:39:59Z",
   "coverage": "parcial",
-  "item_count": 45,
+  "item_count": 46,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -79,24 +79,24 @@
       "regulatory_item": null
     },
     {
+      "id": "csirt-alerts:AVC26-00763",
+      "title": "VMware - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00763/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-21T19:53:00Z",
+      "last_change_at": "2026-12-22T06:38:05Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
       "id": "csirt-alerts:AVC26-00762",
       "title": "\"Oracle24Shell\" - Vulnerabilidad Crítica",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
       "url": "https://csirt.gob.cl/alertas/avc26-00762/",
       "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
       "published_at": "2026-12-21T14:57:00Z",
-      "last_change_at": "2026-12-21T18:00:32Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00761",
-      "title": "FortiWeb - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00761/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-21T14:41:00Z",
       "last_change_at": "2026-12-21T18:00:32Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
