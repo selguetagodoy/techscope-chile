@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T20:47:15.189762+00:00",
+  "generated_at": "2026-12-22T22:59:17.689715+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 37
+      "count": 34
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 47
+      "count": 50
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -929,7 +929,7 @@
       "undersecretary": "Subsecretaría de Educación",
       "title": "Modifica decreto N° 366, de 2016, del Ministerio de Educación, que aprueba Reglamento de la Ley N° 20.964, que otorga bonificación por retiro voluntario al personal asistente de la educación que indica.",
       "entry_date": "2026-11-17",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-07-23",
@@ -1063,17 +1063,33 @@
           "unit": "Gabinete de la Contralora General",
           "observation": "Revisión del documento",
           "documents": []
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1794929085213_DECRETO166DE2026.pdf1797890107216.estampado.pdf/16222d27-858b-eef9-770c-ca8cb14482a4"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Educación.",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-12-01",
-        "action": "Análisis",
-        "unit": "Gabinete de la Contralora General",
-        "observation": "Revisión del documento",
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Educación.",
         "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "270080072bed1afa45e0",
@@ -1627,7 +1643,7 @@
       "undersecretary": "Subsecretaría de la Presidencia",
       "title": "Modifica decreto supremo N° 8, de 2019, del Ministerio Secretaría General de la Presidencia que aprueba Reglamento Especial de Calificaciones para el Personal del Ministerio Secretaría General de la Presidencia",
       "entry_date": "2026-11-09",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-11-09",
@@ -1660,19 +1676,61 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto11presid.pdf/9585a9de-4add-2535-dae5-2381282b5423"
           ]
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-17",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-06",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón con alcances, oficio N° 243124 , de la CGR y enviado a la OGP CGR para su entrega al Ministerio.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1793988136000_DecretoN11ReglamentodeCalificacionesSSGP.pdf1797889673921.estampado.pdf/80986c66-744e-df73-0d4c-05ef2b8f1e5a"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica a la Subsecretaría de la Presidencia",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-26",
-        "action": "Prórroga",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Se extiende el plazo para la toma de razón del documento, mediante la resolución exenta N° 2743, de la CGR.",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Pr%C3%B3rroga+dto11presid.pdf/9585a9de-4add-2535-dae5-2381282b5423"
-        ]
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de la Presidencia",
+        "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "6cffeed07d073f6730a3",
@@ -12257,6 +12315,33 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "5e49fe9d4f6523e8407f",
+      "title": "Modifica decreto N° 366, de 2016, del Ministerio de Educación, que aprueba Reglamento de la Ley N° 20.964, que otorga bonificación por retiro voluntario al personal asistente de la educación que indica.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Educación.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "d3ec9961978c3e9517c2",
+      "title": "Modifica decreto supremo N° 8, de 2019, del Ministerio Secretaría General de la Presidencia que aprueba Reglamento Especial de Calificaciones para el Personal del Ministerio Secretaría General de la Presidencia",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de la Presidencia",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false
 }

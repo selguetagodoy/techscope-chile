@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T20:47:15.189762+00:00",
+  "generated_at": "2026-12-22T22:59:17.689715+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 37
+      "count": 34
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 47
+      "count": 50
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
@@ -1176,7 +1176,34 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "5e49fe9d4f6523e8407f",
+      "title": "Modifica decreto N° 366, de 2016, del Ministerio de Educación, que aprueba Reglamento de la Ley N° 20.964, que otorga bonificación por retiro voluntario al personal asistente de la educación que indica.",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Educación.",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "d3ec9961978c3e9517c2",
+      "title": "Modifica decreto supremo N° 8, de 2019, del Ministerio Secretaría General de la Presidencia que aprueba Reglamento Especial de Calificaciones para el Personal del Ministerio Secretaría General de la Presidencia",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-21",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica a la Subsecretaría de la Presidencia",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    }
+  ],
   "baseline": false,
   "total_regulations": 142
 }
