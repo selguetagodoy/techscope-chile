@@ -17,7 +17,7 @@
       "name": "BCN · Datos abiertos y LeyChile",
       "url": "https://datos.bcn.cl/sparql",
       "category": "Legislativo/Regulatorio",
-      "integration_status": "Parcial"
+      "integration_status": "Activa"
     },
     {
       "name": "Diario Oficial de la República de Chile",
@@ -455,7 +455,7 @@
       "name": "Chocale",
       "url": "https://chocale.cl/feed/",
       "category": "Prensa económica y política",
-      "integration_status": "Activa"
+      "integration_status": "Parcial"
     },
     {
       "name": "DPL News",

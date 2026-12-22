@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-22T17:55:17Z",
-  "period_start": "2026-12-15T17:55:17Z",
-  "period_end": "2026-12-22T17:55:17Z",
+  "generated_at": "2026-12-22T19:39:20Z",
+  "period_start": "2026-12-15T19:39:20Z",
+  "period_end": "2026-12-22T19:39:20Z",
   "coverage": "parcial",
-  "item_count": 48,
+  "item_count": 49,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "camara-open-data:18999-07",
+      "title": "Proyecto de ley que modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
+      "summary": "Moción. Ingreso: 2026-12-22. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18999",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-22T00:00:00Z",
+      "last_change_at": "2026-12-22T19:35:27Z",
+      "editorial_status": "source_validated",
+      "record_type": "proyecto",
+      "regulatory_item": null
+    },
     {
       "id": "camara-open-data:18985-13",
       "title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
@@ -16,6 +28,18 @@
       "last_change_at": "2026-12-18T19:34:35Z",
       "editorial_status": "source_validated",
       "record_type": "proyecto",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221155959.html",
+      "title": "A días del plazo final: Subtel se abre a que WOM presente un plan para completar su Proyecto 5G en 2027",
+      "summary": "La subsecretaria Romina Garrido dijo que mira con \"bastante optimismo\" el cierre del proyecto al 31 de diciembre, aunque admitió que hay situaciones de fuerza mayor en análisis. De",
+      "url": "http://www.df.cl/empresas/industria/a-dias-del-plazo-final-subtel-abre-la-puerta-a-un-plan-de-cumplimiento",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-22T16:47:13Z",
+      "last_change_at": "2026-12-22T19:35:27Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -76,30 +100,6 @@
       "last_change_at": "2026-12-17T19:41:05Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00763",
-      "title": "VMware - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00763/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-21T19:53:00Z",
-      "last_change_at": "2026-12-22T06:38:05Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00762",
-      "title": "\"Oracle24Shell\" - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00762/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-21T14:57:00Z",
-      "last_change_at": "2026-12-21T18:00:32Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
       "regulatory_item": null
     }
   ]

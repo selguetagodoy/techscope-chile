@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 45,
+  "count": 46,
   "items": [
+    {
+      "slug": "4efb6546daf226a8a01806b6",
+      "title": "Schneider Electric anticipa mayor densidad, refrigeración híbrida y microrredes para los data centers en 2027",
+      "official_title": "Schneider Electric anticipa mayor densidad, refrigeración híbrida y microrredes para los data centers en 2027",
+      "type": "noticia",
+      "date": "2026-12-22",
+      "date_label": "Publicado: 22 dic 2026, 14:30 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "El consumo eléctrico de los servidores optimizados para inteligencia artificial superará por primera vez al de los servidores convencionales en 2027, según una proyección de Gartner. De concretarse ese cruce, la expansión de la IA trasladar",
+      "url": "https://www.telesemana.com/blog/2026/12/22/schneider-electric-anticipa-mayor-densidad-refrigeracion-hibrida-y-microrredes-para-los-data-centers-en-2027/"
+    },
     {
       "slug": "4e02aa57fb8302c023f8a101",
       "title": "Anthropic registra su peor caída desde su salida a bolsa mientras se derrumba parte del centro de datos que Nscale construía para la firma",
