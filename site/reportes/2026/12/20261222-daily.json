@@ -1,0 +1,31 @@
+{
+  "report_id": "20261222-daily",
+  "kind": "daily",
+  "title": "Corte del 22 de diciembre",
+  "generated_at": "2026-12-22T17:55:16Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-21T17:55:16Z",
+  "period_end": "2026-12-22T17:55:16Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "press-special-dpl:https://dplnews.com/?p=341126",
+    "csirt-alerts:AVC26-00763",
+    "press-special-dpl:https://dplnews.com/?p=341182",
+    "press-special-veredictum:https://veredictum.cl/empleo-practica-en-cumplimiento-y-proteccion-de-datos-afp-planvital-2/",
+    "guild-acti:https://acti.cl/?p=4453"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 2,
+  "agenda_ids": [
+    "agenda-74400164eabe2344",
+    "agenda-f11bed472185f895"
+  ],
+  "record_item_count": 5,
+  "regulatory_item_count": 0,
+  "item_count": 5,
+  "markdown_url": "reportes/2026/12/20261222-daily.md",
+  "text_url": "reportes/2026/12/20261222-daily.txt",
+  "html_url": "reportes/2026/12/20261222-daily.html",
+  "csv_url": "reportes/2026/12/20261222-daily.csv",
+  "pdf_url": "reportes/2026/12/20261222-daily.pdf"
+}
