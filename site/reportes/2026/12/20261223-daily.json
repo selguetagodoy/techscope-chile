@@ -2,27 +2,25 @@
   "report_id": "20261223-daily",
   "kind": "daily",
   "title": "Corte del 23 de diciembre",
-  "generated_at": "2026-12-23T20:35:38Z",
+  "generated_at": "2026-12-23T23:50:25Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-22T20:35:38Z",
-  "period_end": "2026-12-23T20:35:38Z",
+  "period_start": "2026-12-22T23:50:25Z",
+  "period_end": "2026-12-23T23:50:25Z",
   "coverage": "cobertura parcial",
   "record_ids": [
     "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
     "diario-oficial:CVE-2919972",
-    "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221155959.html",
     "press-special-veredictum:https://veredictum.cl/academia-especialistas-analizan-gobernanza-del-tratado-antartico-uchil/",
-    "guild-acti:https://acti.cl/?p=4457",
-    "pisapapeles-rss:https://pisapapeles.net/?p=281104"
+    "guild-acti:https://acti.cl/?p=4457"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 1,
   "agenda_ids": [
     "agenda-f11bed472185f895"
   ],
-  "record_item_count": 6,
+  "record_item_count": 4,
   "regulatory_item_count": 0,
-  "item_count": 6,
+  "item_count": 4,
   "markdown_url": "reportes/2026/12/20261223-daily.md",
   "text_url": "reportes/2026/12/20261223-daily.txt",
   "html_url": "reportes/2026/12/20261223-daily.html",
