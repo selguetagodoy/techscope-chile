@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-general-chocale:https://chocale.cl/?p=335316",
+    "title": "Chile tiene el segundo internet fijo más rápido del mundo",
+    "url": "https://chocale.cl/2026/12/chile-tiene-el-segundo-internet-fijo-mas-rapido-del-mundo/",
+    "content_hash": "ed64e06933474cb3580e7f2b42f3087aaa60aacc8bc80356077f77eadea1e8ad",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281209",
+    "title": "ChatGPT retira hoy GPT-5.6 Sol: qué pasará y qué conviene respaldar",
+    "url": "https://pisapapeles.net/chatgpt-retira-hoy-gpt-5-6-sol-que-pasara-y-que-conviene-respaldar/",
+    "content_hash": "94b61a3bc8dbf4322e3dc60febc4a06f13e6fcc7500df55c8767848ecab29453",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281101",
+    "title": "Phishing en Chile alcanza los 33 millones de intentos en un año",
+    "url": "https://pisapapeles.net/phishing-en-chile-alcanza-los-33-millones-de-intentos-en-un-ano/",
+    "content_hash": "f74ef71453d5414bbefa6ad2e36cc3004d3cf708df78c6bba3cdcdec39b8f10c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159689",
+    "title": "Balance 2026: del D2D y SAT-Móvil, al RAN-E y 911 geolocalizado en la agenda de la conectividad de emergencia",
+    "url": "https://www.telesemana.com/blog/2026/12/23/balance-2026-del-d2d-y-sat-movil-al-ran-e-y-911-geolocalizado-en-la-balanza-regulatoria-de-la-conectividad-de-emergencia/",
+    "content_hash": "c25df93a391a678c48818049c4b9ca0a02f27e081f11a7f52abe764172644937",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=335160",
+    "title": "Coopeuch apuesta por las startups para desarrollar nuevas soluciones financieras",
+    "url": "https://chocale.cl/2026/12/coopeuch-apuesta-por-las-startups-para-desarrollar-nuevas-soluciones-financieras/",
+    "content_hash": "fa031abf7a3390aa8a6176af95b5f4e6148352b4884a26d67f30f7129fb396b1",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-lleva-a-sus-alumnos-al-juzgado-de-garantia-uv/",
     "title": "Derecho UV lleva a sus alumnos al Juzgado de Garantía",
     "url": "https://veredictum.cl/academia-derecho-uv-lleva-a-sus-alumnos-al-juzgado-de-garantia-uv/",
