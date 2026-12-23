@@ -1,0 +1,31 @@
+{
+  "report_id": "20261223-daily",
+  "kind": "daily",
+  "title": "Corte del 23 de diciembre",
+  "generated_at": "2026-12-23T11:11:50Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-22T11:11:50Z",
+  "period_end": "2026-12-23T11:11:50Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221155959.html",
+    "press-special-veredictum:https://veredictum.cl/academia-especialistas-analizan-gobernanza-del-tratado-antartico-uchil/",
+    "guild-acti:https://acti.cl/?p=4457",
+    "pisapapeles-rss:https://pisapapeles.net/?p=281104",
+    "press-special-veredictum:https://veredictum.cl/academia-derecho-uchile-y-academia-judicial-firman-convenio-uchile/",
+    "press-special-dpl:https://dplnews.com/?p=341182"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 1,
+  "agenda_ids": [
+    "agenda-f11bed472185f895"
+  ],
+  "record_item_count": 6,
+  "regulatory_item_count": 0,
+  "item_count": 6,
+  "markdown_url": "reportes/2026/12/20261223-daily.md",
+  "text_url": "reportes/2026/12/20261223-daily.txt",
+  "html_url": "reportes/2026/12/20261223-daily.html",
+  "csv_url": "reportes/2026/12/20261223-daily.csv",
+  "pdf_url": "reportes/2026/12/20261223-daily.pdf"
+}

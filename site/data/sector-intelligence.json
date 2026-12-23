@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-22T16:35:27-03:00",
+    "captured_at": "2026-12-23T08:08:23-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -981,6 +981,29 @@
     }
   ],
   "ai_framework": [
+    {
+      "id": "REX PDI 348/2026",
+      "title": "PDI designa delegada de protección de datos personales",
+      "sector": "ia-datos",
+      "kind": "Resolución exenta",
+      "instrument_number": "348",
+      "instrument_type": "Resolución exenta de la Policía de Investigaciones de Chile",
+      "authority": "Policía de Investigaciones de Chile",
+      "status": "Resolución publicada; implementación institucional",
+      "scope": "Dependencias de la Policía de Investigaciones de Chile",
+      "subjects": [
+        "Protección de datos personales",
+        "Gobernanza institucional",
+        "Delegado de protección de datos"
+      ],
+      "summary": "La resolución de 3 de diciembre, publicada el 23 de diciembre de 2026, designa a la comisario Erika Hormazábal Araya como delegada de protección de datos personales. Establece independencia técnica, colaboración institucional y facultad de informar riesgos críticos a la Inspectoría General y al Director General; prevé enlace con la Agencia y publicación de mecanismos de contacto para titulares. Es una medida de organización interna en el marco de las leyes 21.719 y 21.855, no la constitución del Consejo Directivo de la Agencia ni una nueva obligación general para empresas.",
+      "date": "2026-12-23",
+      "source_date_basis": "Publicación en el Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
+      "verified_on": "2026-12-23",
+      "publication_date": "2026-12-23",
+      "effective_date": null
+    },
     {
       "sector": "ia-datos",
       "kind": "Recomendaciones",
@@ -7609,7 +7632,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-22T16:35:27-03:00",
+    "captured_at": "2026-12-23T08:08:23-03:00",
     "observations": [
       {
         "period": "2026-08",

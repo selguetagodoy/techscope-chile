@@ -1,5 +1,40 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uv-lleva-a-sus-alumnos-al-juzgado-de-garantia-uv/",
+    "title": "Derecho UV lleva a sus alumnos al Juzgado de Garantía",
+    "url": "https://veredictum.cl/academia-derecho-uv-lleva-a-sus-alumnos-al-juzgado-de-garantia-uv/",
+    "content_hash": "05b027c8a29e4e1f5f1e58ea2a585264824239432b08d27cbff1c47ce9b69249",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-alumna-de-derecho-udp-relata-su-intercambio-en-girona-udp/",
+    "title": "Alumna de Derecho UDP relata su intercambio en Girona",
+    "url": "https://veredictum.cl/academia-alumna-de-derecho-udp-relata-su-intercambio-en-girona-udp/",
+    "content_hash": "adbc984fbaf9b2a4ec5a062d7eb4ebfd08cfd7e034f80785cc0009b2af1cd5f2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-academica-uach-expuso-sobre-ley-21-331-de-salud-mental-uach/",
+    "title": "Académica UACh expuso sobre Ley 21.331 de salud mental",
+    "url": "https://veredictum.cl/academia-academica-uach-expuso-sobre-ley-21-331-de-salud-mental-uach/",
+    "content_hash": "11a40c524c731b89bb370c60d955e719498ae90ddd58cf7f54cac21c6a29fd7d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-uai-presenta-en-la-corte-suprema-propuestas-para-mayores-uai/",
+    "title": "UAI presenta en la Corte Suprema propuestas para mayores",
+    "url": "https://veredictum.cl/academia-uai-presenta-en-la-corte-suprema-propuestas-para-mayores-uai/",
+    "content_hash": "c6d1716d2fe10291be9a469ecbabadc10e6b7775c0a8ab04cb787d5b4bfaed81",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261222/pags/20261222201411.html",
+    "title": "Alertan de los riesgos de las aplicaciones de IA duales para la seguridad nacional",
+    "url": "http://www.df.cl/df-lab/tech-empresas/alertan-de-los-riesgos-de-las-aplicaciones-de-ia-duales-para-la-seguridad",
+    "content_hash": "fabda197e1f55f0edea647b9f8a12adab5b96df0f62446319323e14096e23042",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261222/pags/20261222163143.html",
     "title": "Más allá de la caída del bitcoin: los riesgos de custodia que inquietan a los inversionistas chilenos",
     "url": "http://www.df.cl/mercados/bolsa-monedas/mas-alla-de-la-caida-del-bitcoin-los-riesgos-de-custodia-que-inquietan-a",
@@ -56,10 +91,24 @@
     "reason": "editorial_review_required"
   },
   {
+    "id": "chilecompra-licitaciones:885-121-LP26",
+    "title": "Servicios de implementación operación y administración de un Centro de Operaciones de Seguridad SOC con provisión de plataforma SIEM y SOAR para la CGR",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=885-121-LP26",
+    "content_hash": "bff8a19929b83fe3e9267fad21fa89c775eab6204f3fd71c22b38d74982755e0",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-telesemana:https://www.telesemana.com/?p=159673",
     "title": "Schneider Electric anticipa mayor densidad, refrigeración híbrida y microrredes para los data centers en 2027",
     "url": "https://www.telesemana.com/blog/2026/12/22/schneider-electric-anticipa-mayor-densidad-refrigeracion-hibrida-y-microrredes-para-los-data-centers-en-2027/",
     "content_hash": "6e3557f328a1d5c8f078b707e69938f2d434096eee701ad0a2b030305a23f957",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1300-70-CO26",
+    "title": "Licencia de Seguridad AntiSpam REQ 386",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1300-70-CO26",
+    "content_hash": "37bfac6959fc0e14fe9c29649f326881a5366780de9f59d23d66458ad8e2efff",
     "reason": "editorial_review_required"
   },
   {
@@ -1277,7 +1326,7 @@
     "id": "chilecompra-licitaciones:4469-279-L126",
     "title": "SC 41292 (JRA) - EQUIPAMIENTO LAB FAC DE ARTES AIUE 2355",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4469-279-L126",
-    "content_hash": "205253d8a38b0ff3c3176aaff26cd8327cb4f9fcf0df37edc4a7865ac41d184f",
+    "content_hash": "51e9989ca03098851f258e1453388a646dc7a2fe14bca5b425f7354403f8957d",
     "reason": "editorial_review_required"
   },
   {
@@ -1515,7 +1564,7 @@
     "id": "chilecompra-licitaciones:4127-78-LE26",
     "title": "[TICSRA] LICENCIAS PROTECCIÓN DE ACTIVOS 12 MESES",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4127-78-LE26",
-    "content_hash": "1c7dd3ad1edd3dc4fc3bb2c6b6f6da7a3acc4a9267bc579f6584e2d3f480d6c5",
+    "content_hash": "e18e75162d8cff52936288087ffa0244fc66056ba5e209a70a67d84aaf9ea043",
     "reason": "editorial_review_required"
   },
   {
@@ -1781,7 +1830,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "2841663fda78faeb94dc837af8313c947c50b0873cb5f4e923908ffc0580c660",
+    "content_hash": "7ce2a4b1641b854ce7b319e2565936cbb5a10faabeac538817ad71f39c8d55a3",
     "reason": "editorial_review_required"
   },
   {
@@ -1872,7 +1921,7 @@
     "id": "chilecompra-licitaciones:3959-25-LE26",
     "title": "EQUIPAMIENTO CLINICO LICTACION II",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3959-25-LE26",
-    "content_hash": "f0b11f2de77ce770627281cc0d5a1fa4483de73b6f3d9bbddf0b8cc5f208f75c",
+    "content_hash": "eeec14fe5dd51853586d8e286570a3f6f7ccf2bcbda618bf13c6d6e5994eb058",
     "reason": "editorial_review_required"
   },
   {
@@ -2264,7 +2313,7 @@
     "id": "chilecompra-licitaciones:4406-30-LE26",
     "title": "Serv. Plataforma Intranet Gestion Documental",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4406-30-LE26",
-    "content_hash": "adad0890b8be4b6a28a487078f7f0035f079616f07d964d1d908b7e1eb016438",
+    "content_hash": "ae247a248072b14ccb19c875de411e660272c45b03cb8a75cd38010fac47bbf3",
     "reason": "editorial_review_required"
   },
   {
@@ -3349,7 +3398,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "26faf0bb720e609d9272d35911316d2d7c1d1db3fc870646dca34313cc397061",
+    "content_hash": "221047d488f4b8329375494982216c79d6fc8fe593a66070270c11a69f6c8571",
     "reason": "editorial_review_required"
   },
   {
@@ -5876,7 +5925,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "832ccb7ba64ff14ede2660ddc7bbc828c7a6b56568f24373b724a309691cf166",
+    "content_hash": "6055c3ae04be15dc731c21b3ad0911e926c8a2223d06df6df285c17e42085752",
     "reason": "editorial_review_required"
   },
   {
