@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T13:37:40.227064+00:00",
+  "generated_at": "2026-12-23T15:12:00.129226+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 34
+      "count": 33
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -14,7 +14,7 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 56
+      "count": 57
     }
   ],
   "items": [
@@ -8693,7 +8693,7 @@
       "undersecretary": "Subsecretaría de Salud Pública",
       "title": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano.",
       "entry_date": "2026-12-07",
-      "status": "En trámite",
+      "status": "Retirado por Ministerio",
       "history": [
         {
           "date": "2026-05-27",
@@ -8808,17 +8808,37 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-21",
+          "action": "Reunión",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Acta de asistentes a la reunión realizada entre el Comité de Reglamentos y representantes del Ministerio de Salud.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Asistencia+reuni%C3%B3n+dto+45-26%2C+MinSalud.pdf/03b17879-0ab4-537d-b51c-c2ac405b1a17"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° A15, de 22/12/26, del Ministerio de Salud.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/1797963122479_Oficioderetiro.pdf/698d85eb-86a8-3c48-3aa6-255249656a47"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-12-07",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
+        "date": "2026-12-22",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° A15, de 22/12/26, del Ministerio de Salud.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797963122479_Oficioderetiro.pdf/698d85eb-86a8-3c48-3aa6-255249656a47"
+        ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "12e8e3fa4f20b7e6b064",
@@ -12315,6 +12335,22 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "129b73da4ef4bce56d36",
+      "title": "Modifica decreto supremo N° 735, de 1969, del Ministerio de Salud, Reglamento de los Servicios de Agua destinados al consumo humano.",
+      "status": "Retirado por Ministerio",
+      "last_action": {
+        "date": "2026-12-22",
+        "action": "Retiro",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento retirado sin tramitar por medio del oficio N° A15, de 22/12/26, del Ministerio de Salud.",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/1797963122479_Oficioderetiro.pdf/698d85eb-86a8-3c48-3aa6-255249656a47"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    }
+  ],
   "baseline": false
 }
