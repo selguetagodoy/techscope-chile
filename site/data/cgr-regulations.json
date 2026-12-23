@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T16:18:33.187006+00:00",
+  "generated_at": "2026-12-23T17:49:29.620439+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 34
+      "count": 35
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -1176,7 +1176,21 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "927c53c78f37d69abdff",
+      "title": "Aprueba reglamento para la fijación de precios de nudo promedio y de corto plazo y deroga decreto que indica.",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-22",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false,
   "total_regulations": 143
 }
