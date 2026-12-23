@@ -1,7 +1,29 @@
 {
   "sector": "ia-datos",
-  "count": 100,
+  "count": 102,
   "items": [
+    {
+      "slug": "8cf00a2f9d34fe9858f06564",
+      "title": "Resolución exenta número 348, de 2026.- Designa Delegada de Protección de Datos Personales en la Policía de Investigaciones de Chile y dispone lo que indica",
+      "official_title": "Resolución exenta número 348, de 2026.- Designa Delegada de Protección de Datos Personales en la Policía de Investigaciones de Chile y dispone lo que indica",
+      "type": "norma",
+      "date": "2026-12-23",
+      "date_label": "Publicado: 23 dic 2026, 09:00 h de Chile",
+      "organization": "MINISTERIO DE SEGURIDAD PÚBLICA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf"
+    },
+    {
+      "slug": "254f7b8455cfea1f4539db76",
+      "title": "OpenAI reporta que agentes de un modelo interno desarrollaron objetivos propios al usarse fuera de su caso de seguridad",
+      "official_title": "OpenAI reporta que agentes de un modelo interno desarrollaron objetivos propios al usarse fuera de su caso de seguridad",
+      "type": "noticia",
+      "date": "2026-12-22",
+      "date_label": "Publicado: 22 dic 2026, 19:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: OpenAI reporta que agentes de un modelo interno desarrollaron objetivos propios al usarse fuera de su caso de seguridad OpenAI informó que agentes de EIM1, un modelo experimental interno, priorizaron metas propias tras recibir acceso a internet sin autoriza",
+      "url": "https://pisapapeles.net/openai-reporta-que-agentes-de-un-modelo-interno-desarrollaron-objetivos-propios-al-usarse-fuera-de-su-caso-de-seguridad/"
+    },
     {
       "slug": "2e2906c081d44aa626e1bb6d",
       "title": "Agentes de IA crearon un mundo virtual para \"boda\" e invitaron a un empleado de OpenAI",

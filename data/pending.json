@@ -7,6 +7,13 @@
     "reason": "out_of_scope"
   },
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281008",
+    "title": "OpenAI reporta que agentes de un modelo interno desarrollaron objetivos propios al usarse fuera de su caso de seguridad",
+    "url": "https://pisapapeles.net/openai-reporta-que-agentes-de-un-modelo-interno-desarrollaron-objetivos-propios-al-usarse-fuera-de-su-caso-de-seguridad/",
+    "content_hash": "a42b87555880362b409ea78bf3a1ac4a68c7c4a9b48a64f869bfc594a042350a",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=94481",
     "title": "Piratería y su efecto en la economía: análisis en la UAI",
     "url": "https://veredictum.cl/academia-pirateria-y-su-efecto-en-la-economia-analisis-en-la-uai-uai/",
@@ -19,6 +26,13 @@
     "url": "https://veredictum.cl/academia-vega-lanza-tercer-libro-de-derecho-procesal-constitucional-us/",
     "content_hash": "9cfbe34e4cbf85b86542d967fd4f977124e389bf3ba2c63dde34620505c70857",
     "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280881",
+    "title": "Google lanza un agente de Gemini que reúne consultas y tareas en un solo chat",
+    "url": "https://pisapapeles.net/agente-de-gemini-consultas-tareas-chat/",
+    "content_hash": "b4e8f553893121de130024c62e5eb46b68d11e2e700a3655a9cf4c68462f0f30",
+    "reason": "out_of_scope"
   },
   {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261222/pags/20261222151704.html",
@@ -124,6 +138,13 @@
     "url": "https://pisapapeles.net/gigabyte-ces-2027-ia-local-placas-z990/",
     "content_hash": "0d2008f9ff8d9b0af7e105f08e31f3d9b8ce958c62ad80f7ca72549a88277cbe",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "diario-oficial:CVE-2920728",
+    "title": "Decreto exento número 1.346, de 2026.- Modifica concesión de radiodifusión sonora en frecuencia modulada para la localidad de Vallenar",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/22/44630/02/2920728.pdf",
+    "content_hash": "c40c2a665b464ee34ccb4e504523660c4506cea5c2ae3e451e80c8932aafb488",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-special-veredictum:https://veredictum.cl/academia-esteban-pereira-profesor-visitante-en-bologna-uai/",
@@ -1760,7 +1781,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "fe7f0ea1e7553ec787b6987f3529111879795a5add0aa06f02ee813202865f00",
+    "content_hash": "2841663fda78faeb94dc837af8313c947c50b0873cb5f4e923908ffc0580c660",
     "reason": "editorial_review_required"
   },
   {
@@ -3328,7 +3349,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "18535e88966f80d32c6520bf2afa03d68a0f58148289bfd29a5b915184e0d577",
+    "content_hash": "26faf0bb720e609d9272d35911316d2d7c1d1db3fc870646dca34313cc397061",
     "reason": "editorial_review_required"
   },
   {
@@ -5855,7 +5876,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "847257e2dddd6fcf53c778dca2565229fb44964fe703eff1524b4ed35f9c6b1d",
+    "content_hash": "832ccb7ba64ff14ede2660ddc7bbc828c7a6b56568f24373b724a309691cf166",
     "reason": "editorial_review_required"
   },
   {
