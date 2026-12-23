@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-23T11:11:51Z",
-  "period_start": "2026-12-16T11:11:51Z",
-  "period_end": "2026-12-23T11:11:51Z",
+  "generated_at": "2026-12-23T13:37:41Z",
+  "period_start": "2026-12-16T13:37:41Z",
+  "period_end": "2026-12-23T13:37:41Z",
   "coverage": "parcial",
   "item_count": 47,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "diario-oficial:CVE-2919972",
+      "title": "Resolución exenta número 348, de 2026.- Designa Delegada de Protección de Datos Personales en la Policía de Investigaciones de Chile y dispone lo que indica",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
+      "organization": "MINISTERIO DE SEGURIDAD PÚBLICA",
+      "published_at": "2026-12-23T12:00:00Z",
+      "last_change_at": "2026-12-23T05:52:13Z",
+      "editorial_status": "source_validated",
+      "record_type": "norma",
+      "regulatory_item": null
+    },
     {
       "id": "camara-open-data:18999-07",
       "title": "Modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
@@ -76,18 +88,6 @@
       "last_change_at": "2026-12-17T00:49:13Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "diario-oficial:CVE-2917350",
-      "title": "Resolución número 4100/600/87 Vrs., de 2026.- Delega en el Director de Telecomunicaciones e Informática de la Armada la facultad que indica",
-      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/16/44625/01/2917350.pdf",
-      "organization": "MINISTERIO DE DEFENSA NACIONAL",
-      "published_at": "2026-12-16T12:00:00Z",
-      "last_change_at": "2026-12-16T13:37:55Z",
-      "editorial_status": "source_validated",
-      "record_type": "norma",
       "regulatory_item": null
     },
     {
