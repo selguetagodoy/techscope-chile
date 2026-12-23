@@ -1,5 +1,56 @@
 [
   {
+    "id": "REX PDI 348/2026",
+    "title": "PDI designa delegada de protección de datos personales",
+    "sector": "ia-datos",
+    "kind": "Resolución exenta",
+    "instrument_number": "348",
+    "instrument_type": "Resolución exenta de la Policía de Investigaciones de Chile",
+    "authority": "Policía de Investigaciones de Chile",
+    "status": "Resolución publicada; implementación institucional",
+    "scope": "Dependencias de la Policía de Investigaciones de Chile",
+    "subjects": [
+      "Protección de datos personales",
+      "Gobernanza institucional",
+      "Delegado de protección de datos"
+    ],
+    "summary": "La resolución de 3 de diciembre, publicada el 23 de diciembre de 2026, designa a la comisario Erika Hormazábal Araya como delegada de protección de datos personales. Establece independencia técnica, colaboración institucional y facultad de informar riesgos críticos a la Inspectoría General y al Director General; prevé enlace con la Agencia y publicación de mecanismos de contacto para titulares. Es una medida de organización interna en el marco de las leyes 21.719 y 21.855, no la constitución del Consejo Directivo de la Agencia ni una nueva obligación general para empresas.",
+    "date": "2026-12-23",
+    "source_date_basis": "Publicación en el Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
+    "verified_on": "2026-12-23",
+    "publication_date": "2026-12-23",
+    "effective_date": null
+  },
+  {
+    "id": "Boletín 18.940-05 · apuestas en línea",
+    "title": "Congreso despacha el reajuste con disposiciones sobre plataformas de apuestas en línea",
+    "sector": "economia-digital",
+    "kind": "Proyecto de ley",
+    "instrument_number": "18.940-05",
+    "instrument_type": "Proyecto de ley de reajuste del sector público despachado por ambas cámaras",
+    "authority": "Congreso Nacional",
+    "status": "Tramitación parlamentaria concluida; publicación y vigencia pendientes de verificar",
+    "scope": "Plataformas de apuestas en línea, publicidad deportiva y servicios de pago comprendidos en el texto aprobado",
+    "subjects": [
+      "Plataformas digitales",
+      "Apuestas en línea",
+      "Pagos electrónicos",
+      "Publicidad"
+    ],
+    "summary": "El 21 de diciembre la Cámara respaldó las modificaciones del Senado relativas a apuestas en línea, incluidas restricciones a la operación comercial no autorizada y publicidad deportiva. El 22 ambas cámaras aprobaron el informe de Mixta sobre otras diferencias y concluyeron el trámite parlamentario. No es el proyecto separado de regulación de apuestas (14.838-03). El Senado informó una reserva de constitucionalidad sobre las disposiciones de apuestas; no equivale a una impugnación admitida ni suspende por sí sola la tramitación. Los plazos y el alcance definitivo deberán cotejarse con el texto promulgado y publicado; no se afirma vigencia.",
+    "date": "2026-12-22",
+    "source_date_basis": "Aprobación del informe de Mixta en ambas cámaras",
+    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18940-05&prmID=19610",
+    "related_urls": [
+      "https://www.camara.cl/cms/2026/12/21/reajuste-para-el-sector-publico-paso-a-comision-mixta/",
+      "https://www.senado.cl/comunicaciones/noticias/ley-reajuste-para-el-sector-publico"
+    ],
+    "verified_on": "2026-12-23",
+    "effective_date": null,
+    "publication_date": null
+  },
+  {
     "id": "Boletín 18.643-05",
     "title": "Congreso despacha reforma al mercado de capitales: cambios en la Ley de Fraudes y la cadena de pagos",
     "sector": "economia-digital",
