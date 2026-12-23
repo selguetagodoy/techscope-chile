@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-23T17:49:30Z",
-  "period_start": "2026-12-16T17:49:30Z",
-  "period_end": "2026-12-23T17:49:30Z",
+  "generated_at": "2026-12-23T19:39:28Z",
+  "period_start": "2026-12-16T19:39:28Z",
+  "period_end": "2026-12-23T19:39:28Z",
   "coverage": "parcial",
   "item_count": 47,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
+      "title": "Proyecto de ley de Inteligencia Artificial avanza en el Senado: parlamentarios aprueban la idea de legislar",
+      "summary": "La iniciativa del Ministerio de Ciencia obtuvo 34 votos a favor y cuatro abstenciones. La propuesta busca promover la innovación y establecer reglas para el desarrollo y uso responsable de sistemas de La iniciativa del Ministerio de Ciencia obtuvo 34 votos a favor y cuatro abstenciones. La propuesta busca promover la innovación y establecer reglas para el desarrollo y uso responsable de sistemas de",
+      "url": "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
+      "organization": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
+      "published_at": "2026-12-23T15:39:26Z",
+      "last_change_at": "2026-12-23T19:34:50Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
     {
       "id": "diario-oficial:CVE-2919972",
       "title": "Resolución exenta número 348, de 2026.- Designa Delegada de Protección de Datos Personales en la Policía de Investigaciones de Chile y dispone lo que indica",
@@ -86,18 +98,6 @@
       "organization": "Pisapapeles",
       "published_at": "2026-12-17T00:26:13Z",
       "last_change_at": "2026-12-17T00:49:13Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-special-dpl:https://dplnews.com/?p=340767",
-      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
-      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
-      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
-      "organization": "DPL News",
-      "published_at": "2026-12-17T17:23:42Z",
-      "last_change_at": "2026-12-17T19:41:05Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

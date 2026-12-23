@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-23T14:49-03:00",
+  "generated_at": "2026-12-23T16:39-03:00",
   "verified_on": "2026-12-23",
-  "item_count": 31,
+  "item_count": 32,
   "items": [
+    {
+      "id": "Consulta NCG 514 · 2026-12-22",
+      "instrument_id": "Consulta NCG 514 · 2026-12-22",
+      "title": "CMF consulta ajustes normativos y técnicos al Sistema de Finanzas Abiertas",
+      "instrument_number": "NCG 514",
+      "instrument_type": "Consulta pública de modificación normativa",
+      "authority": "CMF",
+      "publication_date": null,
+      "reference_date": "2026-12-22",
+      "effective_date": null,
+      "date_label": "Comunicado oficial CMF del 22/12/2026",
+      "status": "Consulta pública; propuesta no vigente",
+      "sector": "economia-digital",
+      "subjects": [
+        "Participantes del Sistema de Finanzas Abiertas"
+      ],
+      "scope": "Participantes del Sistema de Finanzas Abiertas",
+      "summary": "La CMF abrió el 22 de diciembre una consulta por cuatro semanas sobre cambios a NCG 514 y componentes técnicos, manteniendo el inicio previsto del sistema el 3 de julio de 2027. Incluye implementación gradual para personas jurídicas, simplificación de campos API, disponibilidad y calidad de información, consentimiento y precisiones de cobros en iniciación de pagos. Los estudios técnicos del Anexo 4 se reciben hasta el 31 de marzo de 2027; los cuestionarios dirigidos a entidades mantienen el 11 de enero. Son propuestas, no nuevas reglas vigentes.",
+      "deadline": "2027-01-19",
+      "related_instruments": [
+        "Ley 21.521",
+        "NCG 569"
+      ],
+      "related_urls": [
+        "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite_ver_archivo.php?id=2026122295&seq=1"
+      ],
+      "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800:CMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+      "verified_on": "2026-12-23",
+      "validation_status": "Comunicado oficial verificado; consulta abierta, no norma definitiva.",
+      "date_basis": "Comunicado oficial CMF del 22/12/2026",
+      "calendar_event": null
+    },
     {
       "id": "REX PDI 348/2026",
       "instrument_id": "REX PDI 348/2026",
@@ -637,17 +669,17 @@
       "instrument_type": "Proyecto de ley",
       "authority": "Congreso Nacional",
       "publication_date": null,
-      "reference_date": "2026-12-14",
+      "reference_date": "2026-12-22",
       "effective_date": null,
-      "date_label": "Sesión informativa del Senado del 14 de diciembre; no fue una votación",
-      "status": "Segundo trámite · pendiente de votación general en Sala",
+      "date_label": "Sesión de Sala del 22 de diciembre; comunicado oficial del Senado del 23 de diciembre",
+      "status": "Segundo trámite · aprobado en general por Sala; indicaciones hasta 08/01/2027",
       "sector": "ia-datos",
       "subjects": [
         "Proveedores y usuarios según texto en tramitación"
       ],
       "scope": "Proveedores y usuarios según texto en tramitación",
-      "summary": "La Comisión de Desafíos del Futuro escuchó el 14 de diciembre a Pamela Gidi, del Ministerio de Ciencia, sobre la indicación sustitutiva 779-374. La presentación oficial expone el diseño propuesto, con fiscalización sectorial y reglas para compras públicas de IA. La sesión fue informativa: no hubo votación. Las diapositivas no equivalen al oficio firmado ni al articulado íntegro. El 17 de diciembre, el Senado realizó un seminario informativo sobre el alcance de la misma indicación. Participaron, entre otros, MinCiencia, CENIA, ANCI, ACTI e IFPI Chile. La ficha oficial y la grabación en dos partes se incluyen como antecedentes; no hubo votación. El oficio íntegro N.º 779-374, del 4 de diciembre, fue publicado por MinCiencia. Su artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para la migración al término del contrato, sin perjuicio de la propiedad intelectual y los secretos comerciales. La tabla del Senado ubica el proyecto primero en el Orden del Día de la sesión del 22 de diciembre, que comienza a las 16:00 hora de Chile, con discusión inmediata. Es agenda, no resultado ni aprobación de la indicación.",
-      "deadline": null,
+      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes.",
+      "deadline": "2027-01-08",
       "related_instruments": [
         "Política Nacional de IA"
       ],
@@ -658,12 +690,13 @@
         "https://www.senado.cl/actividad-legislativa/comisiones/941/23311",
         "https://tv.senado.cl/tvsenado/comisiones/permanentes/desafios-del-futuro-ciencia-tecnologia-e-innovacion/comision-de-desafios-del-futuro-ciencia-tecnologia-e/2026-12-17/141025.html",
         "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
-        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal"
+        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
+        "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
       ],
       "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
-      "verified_on": "2026-12-19",
-      "validation_status": "Verificados el oficio firmado, las sesiones informativas del 14 y 17 de diciembre y la tabla de Sala del 22 de diciembre. No se ha verificado votación de Sala.",
-      "date_basis": "Sesión informativa del Senado del 14 de diciembre; no fue una votación",
+      "verified_on": "2026-12-23",
+      "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado.",
+      "date_basis": "Sesión de Sala del 22 de diciembre; comunicado oficial del Senado del 23 de diciembre",
       "calendar_event": null
     },
     {

@@ -3,18 +3,18 @@
     "report_id": "20261223-daily",
     "kind": "daily",
     "title": "Corte del 23 de diciembre",
-    "generated_at": "2026-12-23T17:49:29Z",
+    "generated_at": "2026-12-23T19:39:27Z",
     "timezone": "America/Santiago",
-    "period_start": "2026-12-22T17:49:29Z",
-    "period_end": "2026-12-23T17:49:29Z",
+    "period_start": "2026-12-22T19:39:27Z",
+    "period_end": "2026-12-23T19:39:27Z",
     "coverage": "cobertura parcial",
     "record_ids": [
+      "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
       "diario-oficial:CVE-2919972",
       "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221155959.html",
       "press-special-veredictum:https://veredictum.cl/academia-especialistas-analizan-gobernanza-del-tratado-antartico-uchil/",
       "guild-acti:https://acti.cl/?p=4457",
-      "pisapapeles-rss:https://pisapapeles.net/?p=281104",
-      "press-special-veredictum:https://veredictum.cl/academia-derecho-uchile-y-academia-judicial-firman-convenio-uchile/"
+      "pisapapeles-rss:https://pisapapeles.net/?p=281104"
     ],
     "regulatory_item_ids": [],
     "agenda_item_count": 1,

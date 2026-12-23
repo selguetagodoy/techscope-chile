@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-23T08:08:23-03:00",
+    "captured_at": "2026-12-23T16:34:50-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1181,21 +1181,21 @@
       "id": "16821-19 / 15869-19",
       "title": "Regula los sistemas de inteligencia artificial",
       "authority": "Congreso Nacional",
-      "status": "Segundo trámite · pendiente de votación general en Sala",
+      "status": "Segundo trámite · aprobado en general por Sala; indicaciones hasta 08/01/2027",
       "scope": "Proveedores y usuarios según texto en tramitación",
-      "summary": "La Comisión de Desafíos del Futuro escuchó el 14 de diciembre a Pamela Gidi, del Ministerio de Ciencia, sobre la indicación sustitutiva 779-374. La presentación oficial expone el diseño propuesto, con fiscalización sectorial y reglas para compras públicas de IA. La sesión fue informativa: no hubo votación. Las diapositivas no equivalen al oficio firmado ni al articulado íntegro. El 17 de diciembre, el Senado realizó un seminario informativo sobre el alcance de la misma indicación. Participaron, entre otros, MinCiencia, CENIA, ANCI, ACTI e IFPI Chile. La ficha oficial y la grabación en dos partes se incluyen como antecedentes; no hubo votación. El oficio íntegro N.º 779-374, del 4 de diciembre, fue publicado por MinCiencia. Su artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para la migración al término del contrato, sin perjuicio de la propiedad intelectual y los secretos comerciales. La tabla del Senado ubica el proyecto primero en el Orden del Día de la sesión del 22 de diciembre, que comienza a las 16:00 hora de Chile, con discusión inmediata. Es agenda, no resultado ni aprobación de la indicación.",
+      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes.",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
-      "date": "2026-12-14",
-      "deadline": null,
-      "verified_on": "2026-12-19",
+      "date": "2026-12-22",
+      "deadline": "2027-01-08",
+      "verified_on": "2026-12-23",
       "instrument_number": "Boletines 16.821-19 y 15.869-19",
       "instrument_type": "Proyecto de ley",
-      "date_label": "Fecha de exposición en comisión",
+      "date_label": "Aprobación general en Sala",
       "publication_date": null,
       "related_instruments": [
         "Política Nacional de IA"
       ],
-      "source_date_basis": "Sesión informativa del Senado del 14 de diciembre; no fue una votación",
+      "source_date_basis": "Sesión de Sala del 22 de diciembre; comunicado oficial del Senado del 23 de diciembre",
       "effective_date": null,
       "subjects": [
         "Proveedores y usuarios según texto en tramitación"
@@ -1207,9 +1207,10 @@
         "https://www.senado.cl/actividad-legislativa/comisiones/941/23311",
         "https://tv.senado.cl/tvsenado/comisiones/permanentes/desafios-del-futuro-ciencia-tecnologia-e-innovacion/comision-de-desafios-del-futuro-ciencia-tecnologia-e/2026-12-17/141025.html",
         "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
-        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal"
+        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
+        "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
       ],
-      "validation_status": "Verificados el oficio firmado, las sesiones informativas del 14 y 17 de diciembre y la tabla de Sala del 22 de diciembre. No se ha verificado votación de Sala."
+      "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado."
     },
     {
       "sector": "ia-datos",
@@ -7632,7 +7633,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-23T08:08:23-03:00",
+    "captured_at": "2026-12-23T16:34:50-03:00",
     "observations": [
       {
         "period": "2026-08",
