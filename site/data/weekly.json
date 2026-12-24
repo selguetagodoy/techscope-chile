@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T23:50:26Z",
-  "period_start": "2026-12-16T23:50:26Z",
-  "period_end": "2026-12-23T23:50:26Z",
+  "generated_at": "2026-12-24T01:25:37Z",
+  "period_start": "2026-12-17T01:25:37Z",
+  "period_end": "2026-12-24T01:25:37Z",
   "coverage": "parcial",
-  "item_count": 46,
+  "item_count": 45,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -91,13 +91,13 @@
       "regulatory_item": null
     },
     {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=280622",
-      "title": "Subtel aprueba cambio de espectro de Entel que permitirá ampliar la cobertura 4G y 5G en Chile",
-      "summary": "Lee la nota original en el siguiente link: Subtel aprueba cambio de espectro de Entel que permitirá ampliar la cobertura 4G y 5G en Chile Subtel autorizó a Entel a modificar el uso de un bloque de espectro de 50 MHz para incorporar servicios de transmisión de datos móviles. Lee la nota original en e",
-      "url": "https://pisapapeles.net/subtel-aprueba-cambio-de-espectro-de-entel-que-permitira-ampliar-la-cobertura-4g-y-5g-en-chile/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-17T00:26:13Z",
-      "last_change_at": "2026-12-17T00:49:13Z",
+      "id": "press-special-dpl:https://dplnews.com/?p=340767",
+      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
+      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
+      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
+      "organization": "DPL News",
+      "published_at": "2026-12-17T17:23:42Z",
+      "last_change_at": "2026-12-17T19:41:05Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

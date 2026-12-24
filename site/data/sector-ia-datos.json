@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 103,
+  "count": 104,
   "items": [
+    {
+      "slug": "efe68a4780a0fa75fd059185",
+      "title": "OpenAI creó dos videojuegos en dos semanas con GPT-Ada",
+      "official_title": "OpenAI creó dos videojuegos en dos semanas con GPT-Ada",
+      "type": "noticia",
+      "date": "2026-12-23",
+      "date_label": "Publicado: 23 dic 2026, 19:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: OpenAI creó dos videojuegos en dos semanas con GPT-Ada El modelo de inteligencia artificial puede generar mundos 3D editables, animar personajes y crear objetos que se rompen en fragmentos dentro del juego Lee la nota original en el siguiente link: OpenAI c",
+      "url": "https://pisapapeles.net/gpt-ada-openai-videojuegos-unreal-engine/"
+    },
     {
       "slug": "855171579ce9108b1b977eba",
       "title": "Proyecto de ley de Inteligencia Artificial avanza en el Senado: parlamentarios aprueban la idea de legislar",
