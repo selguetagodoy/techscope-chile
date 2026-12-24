@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T17:38:09Z",
-  "period_start": "2026-12-17T17:38:09Z",
-  "period_end": "2026-12-24T17:38:09Z",
+  "generated_at": "2026-12-24T18:41:47Z",
+  "period_start": "2026-12-17T18:41:47Z",
+  "period_end": "2026-12-24T18:41:47Z",
   "coverage": "parcial",
-  "item_count": 41,
+  "item_count": 42,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -40,6 +40,18 @@
       "last_change_at": "2026-12-23T11:08:23Z",
       "editorial_status": "source_validated",
       "record_type": "proyecto",
+      "regulatory_item": null
+    },
+    {
+      "id": "tdlc-news:https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/",
+      "title": "24/12/2026 Causa Rol NC N° 556-26: TDLC fija nueva fecha de audiencia pública en causa caratulada “Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la Resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico” para el 15 de enero de 2027 En los autos Rol NC N° 556-26 caratulados “Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la Resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico”, el Tribunal de Defensa de L",
+      "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
+      "url": "https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "published_at": "2026-12-24T12:00:00Z",
+      "last_change_at": "2026-12-24T18:41:02Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
       "regulatory_item": null
     },
     {
@@ -88,18 +100,6 @@
       "last_change_at": "2026-12-18T19:34:35Z",
       "editorial_status": "source_validated",
       "record_type": "norma",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00764",
-      "title": "Node.js - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00764/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-23T20:00:00Z",
-      "last_change_at": "2026-12-24T10:11:02Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
       "regulatory_item": null
     }
   ]
