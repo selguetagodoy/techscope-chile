@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 105,
+  "count": 106,
   "items": [
+    {
+      "slug": "b930c5b19aad167173c7470f",
+      "title": "OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente",
+      "official_title": "OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente",
+      "type": "noticia",
+      "date": "2026-12-24",
+      "date_label": "Publicado: 24 dic 2026, 14:00 h de Chile",
+      "organization": "Pisapapeles",
+      "summary": "Lee la nota original en el siguiente link: OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente El modelo logró ejecutar código arbitrario en el 82.7% de los casos de ExploitBench Plus y OpenAI ya lo ofrece a determinados clientes de Daybreak Red Lee",
+      "url": "https://pisapapeles.net/gpt-6-2-cyber-openai-ciberseguridad/"
+    },
     {
       "slug": "be90715f00a27ed0fd7b1f7f",
       "title": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",

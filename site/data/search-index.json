@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281035",
+      "title": "OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente",
+      "summary": "Lee la nota original en el siguiente link: OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente El modelo logró ejecutar código arbitrario en el 82.7% de los casos de ExploitBench Plus y OpenAI ya lo ofrece a determinados clientes de Daybreak Red Lee",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-24T17:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://pisapapeles.net/gpt-6-2-cyber-openai-ciberseguridad/",
+      "detail_url": "registro/b930c5b19aad167173c7470f/"
+    },
+    {
       "id": "chilecompra-licitaciones:3960-108-LE26",
       "title": "SERVICIO DE LICENCIAS OFFICE 365 EMPRESA ESTÁNDAR",
       "summary": "SERVICIO DE 200 LICENCIAS OFFICE 365 EMPRESA ESTÁNDAR PARA LA MUNICIPALIDAD DE HUALAÑÉ",
@@ -46,6 +60,50 @@
       ],
       "url": "https://pisapapeles.net/gigantes-de-china-cambiarian-a-nvidia-por-chips-de-ia-de-intel/",
       "detail_url": "registro/a5f90b765aefe389ca72a536/"
+    },
+    {
+      "id": "diario-oficial:CVE-2922240",
+      "title": "Decreto exento número 1.421, de 2026.- Modifica concesión de servicio público de transmisión de datos a la empresa Ingbell Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-24T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/02/2922240.pdf",
+      "detail_url": "registro/a4b873279180d0a87f7cf22d/"
+    },
+    {
+      "id": "diario-oficial:CVE-2922090",
+      "title": "Decreto exento número 1.325, de 2026.- Modifica concesión de servicio intermedio de telecomunicaciones que únicamente provea infraestructura física para telecomunicaciones a la empresa Telefónica Empresas Chile S.A.",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-24T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/02/2922090.pdf",
+      "detail_url": "registro/4608aee5bcc66e1f90bdf19a/"
+    },
+    {
+      "id": "diario-oficial:CVE-2921731",
+      "title": "Decreto exento número 1.285, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Puerto Natales",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-24T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/02/2921731.pdf",
+      "detail_url": "registro/6b27aaeaa06ab2d048ea03ef/"
     },
     {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261224/pags/20261224084121.html",
@@ -3728,7 +3786,7 @@
     {
       "id": "chilecompra-licitaciones:1641-501-LE26",
       "title": "NRB - SERVICIO DE ENLACES PARA EDIFICIO MAIPÚ 525",
-      "summary": "La contratación de \"SERVICIO DE ENLACES PARA EDIFICIO MAIPÚ 525”, tiene por objeto, cumplir de manera continua la labor asistencial que ha sido encomendada a nuestra Institución, estableciendo las condiciones que permitan alcanzar la combinación más ventajosa entre todos los beneficios del bien o servicio adquirir, y todos sus costos asociados, presentes y futuros",
+      "summary": "La contratación de \"SERVICIO DE ENLACES PARA EDIFICIO MAIPÚ 525”, tiene por objeto, cumplir de manera continua la labor asistencial que ha sido encomendada a nuestra Institución, estableciendo las condiciones que permitan alcanzar la combinación más ventajosa entre todos los beneficios del bien o servicio adquirir, y todos sus costos asociados, presentes y futuros El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SERVICIO DE SALUD OCCIDENTE HOSPITAL SAN JUAN DE DIOS | SERVICIO DE SALUD OCCIDENTE HOSPITAL SAN JUAN DE D",
       "published_at": "2026-12-14T10:32:00Z",
       "document_date": null,
@@ -4435,7 +4493,7 @@
     {
       "id": "chilecompra-licitaciones:1080089-62-LE26",
       "title": "SERVICIO ARRIENDO DE ESCÁNER",
-      "summary": "La presente tiene por objeto la contratación por servicio de arriendo de 2 escáneres para la Dirección del Servicio de Salud Magallanes por el periodo de 36 meses.",
+      "summary": "La presente tiene por objeto la contratación por servicio de arriendo de 2 escáneres para la Dirección del Servicio de Salud Magallanes por el periodo de 36 meses. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SERVICIO DE SALUD MAGALLANES",
       "published_at": "2026-12-10T16:26:18Z",
       "document_date": null,

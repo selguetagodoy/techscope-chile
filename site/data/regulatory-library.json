@@ -1,8 +1,109 @@
 {
-  "generated_at": "2026-12-24T15:41-03:00",
+  "generated_at": "2026-12-24T16:43-03:00",
   "verified_on": "2026-12-24",
-  "item_count": 35,
+  "item_count": 38,
   "items": [
+    {
+      "id": "Ley 21.866 · arts. 41–42",
+      "instrument_id": "Ley 21.866 · arts. 41–42",
+      "title": "Subsecretaría de Turismo asumirá la función estadística sectorial de Sernatur",
+      "instrument_number": "21.866 · arts. 41–42",
+      "instrument_type": "Ley de reajuste del sector público",
+      "authority": "Congreso Nacional · Ministerio de Hacienda",
+      "publication_date": null,
+      "reference_date": "2026-12-24",
+      "effective_date": "2027-03-01",
+      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "status": "Publicada; traspaso legal desde 01/03/2027",
+      "sector": "ia-datos",
+      "subjects": [
+        "Gobierno digital",
+        "Estadísticas",
+        "Datos",
+        "Turismo"
+      ],
+      "scope": "Gobernanza de estadísticas turísticas, datos y plataformas públicas",
+      "summary": "Desde el 1 de marzo de 2027 se traspasan las funciones estadísticas de Sernatur a la Subsecretaría de Turismo, incluidos derechos, obligaciones, licencias, plataformas, sistemas y contratos continuados. La Subsecretaría elaborará y publicará estadísticas sectoriales, sin perjuicio de atribuciones del INE, y podrá requerir antecedentes conforme al art. 12 numeral 8 de la Ley 20.423, resguardando secreto estadístico y protección de datos. Sernatur mantiene el registro de prestadores y transmitirá la información para estadísticas. Se exige inventario conjunto dentro de treinta días del traspaso. No crea automáticamente una obligación general de reporte para plataformas privadas de reservas.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 20.423"
+      ],
+      "related_urls": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=12",
+      "verified_on": "2026-12-24",
+      "validation_status": "Texto publicado cotejado; implementación futura.",
+      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "calendar_event": null
+    },
+    {
+      "id": "Ley 21.866 · arts. 94–96",
+      "instrument_id": "Ley 21.866 · arts. 94–96",
+      "title": "Juzgados de Policía Local se incorporan a la transformación digital del Estado",
+      "instrument_number": "21.866 · arts. 94–96",
+      "instrument_type": "Ley de reajuste del sector público",
+      "authority": "Congreso Nacional · Ministerio de Hacienda",
+      "publication_date": null,
+      "reference_date": "2026-12-24",
+      "effective_date": null,
+      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "status": "Publicada; implementación gradual 2027–2029",
+      "sector": "ia-datos",
+      "subjects": [
+        "Gobierno digital",
+        "Domicilio digital",
+        "Firma electrónica",
+        "Interoperabilidad"
+      ],
+      "scope": "Juzgados de Policía Local, notificaciones y tramitación de expedientes",
+      "summary": "La ley integra a los Juzgados de Policía Local al marco de la Ley 21.180. La Corte Suprema deberá regular su tramitación electrónica mediante auto acordado. En 2027 corresponde diagnóstico y plan; en 2028 deben estar operativos domicilio digital único, autenticación, firma electrónica, protocolos y contingencias; desde el 1 de enero de 2029, notificación electrónica con excepciones, expediente electrónico e interoperabilidad. Las modificaciones específicas a los arts. 43 bis y 43 ter de la Ley 18.287 rigen desde el 1 de enero de 2028. Se preservan excepciones de notificación y carta certificada para mayores de 65 años y quienes gozan de privilegio de pobreza salvo elección expresa. No acredita licitación ni implementación efectiva.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.180",
+        "Ley 18.287",
+        "Ley 19.880"
+      ],
+      "related_urls": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=32",
+      "verified_on": "2026-12-24",
+      "validation_status": "Texto publicado cotejado; implementación futura.",
+      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "calendar_event": null
+    },
+    {
+      "id": "Ley 21.866 · arts. 115–117",
+      "instrument_id": "Ley 21.866 · arts. 115–117",
+      "title": "Ley de reajuste establece recaudación centralizada y estándares de intercambio electrónico de datos de deuda pública",
+      "instrument_number": "21.866 · arts. 115–117",
+      "instrument_type": "Ley de reajuste del sector público",
+      "authority": "Ministerio de Hacienda · Servicio de Tesorerías",
+      "publication_date": null,
+      "reference_date": "2026-12-24",
+      "effective_date": null,
+      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+      "status": "Publicada; artículos 115 y 116 con vigencia diferida seis meses",
+      "sector": "ia-datos",
+      "subjects": [
+        "Gobierno digital",
+        "Interoperabilidad",
+        "Seguridad de la información",
+        "Cobranza pública"
+      ],
+      "scope": "Órganos y servicios públicos que generan créditos y deudas; Servicio de Tesorerías",
+      "summary": "Los artículos 115 y 116 modifican el DL 1.263 y el estatuto orgánico de Tesorerías. La recaudación y cobranza judicial o administrativa de ingresos y créditos del sector público pasan a Tesorerías, salvo Poder Judicial y Ministerio Público. Entidades emisoras deben remitir información electrónica y Tesorerías queda facultada para fijar estándares de seguridad, interoperabilidad y transferencia de datos de deuda. El artículo 117 difiere la vigencia de las disposiciones seis meses desde la publicación. Aún deben dictarse las instrucciones aplicables; no es una obligación general para cualquier proveedor privado de software.",
+      "deadline": null,
+      "related_instruments": [
+        "DL 1.263/1975",
+        "DFL 1/1994 Hacienda"
+      ],
+      "related_urls": [
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=41"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=40",
+      "verified_on": "2026-12-24",
+      "validation_status": "Texto publicado cotejado; instrucciones de Tesorerías pendientes.",
+      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+      "calendar_event": null
+    },
     {
       "id": "REX SII 174/2026",
       "instrument_id": "REX SII 174/2026",
@@ -176,15 +277,15 @@
     {
       "id": "Boletín 18.940-05 · apuestas en línea",
       "instrument_id": "Boletín 18.940-05 · apuestas en línea",
-      "title": "Congreso despacha el reajuste con disposiciones sobre plataformas de apuestas en línea",
-      "instrument_number": "18.940-05",
-      "instrument_type": "Proyecto de ley de reajuste del sector público despachado por ambas cámaras",
+      "title": "Ley 21.866 prohíbe la explotación de apuestas en línea no autorizadas y su financiamiento por servicios de pago",
+      "instrument_number": "21.866 · arts. 100 y 101",
+      "instrument_type": "Ley de reajuste del sector público",
       "authority": "Congreso Nacional",
       "publication_date": null,
-      "reference_date": "2026-12-22",
-      "effective_date": null,
-      "date_label": "Aprobación del informe de Mixta en ambas cámaras",
-      "status": "Tramitación parlamentaria concluida; publicación y vigencia pendientes de verificar",
+      "reference_date": "2026-12-24",
+      "effective_date": "2026-12-24",
+      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
+      "status": "Publicada; artículo 101 vigente desde 24/12/2026; publicidad con vigencia diferida tres meses",
       "sector": "economia-digital",
       "subjects": [
         "Plataformas digitales",
@@ -193,17 +294,17 @@
         "Publicidad"
       ],
       "scope": "Plataformas de apuestas en línea, publicidad deportiva y servicios de pago comprendidos en el texto aprobado",
-      "summary": "El 21 de diciembre la Cámara respaldó las modificaciones del Senado relativas a apuestas en línea, incluidas restricciones a la operación comercial no autorizada y publicidad deportiva. El 22 ambas cámaras aprobaron el informe de Mixta sobre otras diferencias y concluyeron el trámite parlamentario. No es el proyecto separado de regulación de apuestas (14.838-03). El Senado informó una reserva de constitucionalidad sobre las disposiciones de apuestas; no equivale a una impugnación admitida ni suspende por sí sola la tramitación. Los plazos y el alcance definitivo deberán cotejarse con el texto promulgado y publicado; no se afirma vigencia.",
+      "summary": "La Ley 21.866 se publicó en la edición extraordinaria 44.632-B del Diario Oficial el 24 de diciembre (CVE 2924757). Su artículo 101 prohíbe la explotación comercial de plataformas de apuestas en línea en Chile sin habilitación legal chilena, cualquiera sea el domicilio del operador; la licencia extranjera no basta. Bancos, emisores y operadores de medios de pago y otros proveedores de servicios de pago que operen en Chile no pueden tramitar operaciones para financiar apuestas en plataformas prohibidas. Rige desde la publicación. El artículo 100 prohíbe publicidad en recintos deportivos públicos o fiscales y en vestimenta e implementos de deportistas al transcurrir tres meses desde la publicación. No es el proyecto separado 14.838-03 de regulación de apuestas.",
       "deadline": null,
       "related_instruments": [],
       "related_urls": [
-        "https://www.camara.cl/cms/2026/12/21/reajuste-para-el-sector-publico-paso-a-comision-mixta/",
-        "https://www.senado.cl/comunicaciones/noticias/ley-reajuste-para-el-sector-publico"
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18940-05&prmID=19610",
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=34"
       ],
-      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18940-05&prmID=19610",
-      "verified_on": "2026-12-23",
-      "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
-      "date_basis": "Aprobación del informe de Mixta en ambas cámaras",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=33",
+      "verified_on": "2026-12-24",
+      "validation_status": "Texto publicado cotejado, incluida vigencia diferenciada de ambos artículos.",
+      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
       "calendar_event": null
     },
     {
@@ -734,14 +835,14 @@
       "publication_date": null,
       "reference_date": "2026-11-23",
       "effective_date": null,
-      "date_label": "Fecha de publicación de la ley; plazo de 10 días calculado y pendiente de verificación de cumplimiento",
-      "status": "Nómina ingresada al Senado; nombramientos pendientes",
+      "date_label": "Fecha de publicación de ley y plazo transitorio de 10 días; ingreso de la propuesta verificado el 1 de diciembre",
+      "status": "Nómina ingresada; comisiones aprobaron el 16/12; pendiente acuerdo de Sala",
       "sector": "ia-datos",
       "subjects": [
         "Instalación institucional"
       ],
       "scope": "Instalación institucional",
-      "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. La propuesta requiere el pronunciamiento del Senado y no equivale a nombramientos confirmados. El Senado abrió la recepción de observaciones ciudadanas hasta el 12 de diciembre a las 12:00. Constitución y Economía, unidas, están citadas el 16 de diciembre a las 09:30 en Valparaíso. No hay fecha oficial de votación en Sala.",
+      "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. El plazo de recepción de observaciones ciudadanas terminó el 12 de diciembre. Las comisiones unidas de Constitución y Economía aprobaron la propuesta el 16 de diciembre y la despacharon a Sala. No se ha acreditado aún acuerdo de Sala ni nombramiento definitivo.",
       "deadline": "2026-12-03",
       "related_instruments": [
         "Ley 21.719",
@@ -753,9 +854,9 @@
         "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
       ],
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
-      "verified_on": "2026-12-06",
+      "verified_on": "2026-12-24",
       "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
-      "date_basis": "Fecha de publicación de la ley; plazo de 10 días calculado y pendiente de verificación de cumplimiento",
+      "date_basis": "Fecha de publicación de ley y plazo transitorio de 10 días; ingreso de la propuesta verificado el 1 de diciembre",
       "calendar_event": {
         "id": "primera-propuesta-consejeros-datos-2026",
         "date": "2026-12-03",
@@ -800,7 +901,8 @@
         "https://tv.senado.cl/tvsenado/comisiones/permanentes/desafios-del-futuro-ciencia-tecnologia-e-innovacion/comision-de-desafios-del-futuro-ciencia-tecnologia-e/2026-12-17/141025.html",
         "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
         "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
-        "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
+        "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
+        "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar"
       ],
       "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
       "verified_on": "2026-12-23",

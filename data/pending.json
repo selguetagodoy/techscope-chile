@@ -1,5 +1,12 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281035",
+    "title": "OpenAI presenta GPT-6.2 Cyber, una IA capaz de detectar y corregir vulnerabilidades sin código fuente",
+    "url": "https://pisapapeles.net/gpt-6-2-cyber-openai-ciberseguridad/",
+    "content_hash": "53cc32314e27206f133d7c6af2d549181739c86a9a5e7b83d49300574c4308a3",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-telesemana:https://www.telesemana.com/?p=159710",
     "title": "Balance 2026: Millicom consolida su segunda posición en América Latina con 14 mercados y más de 66 millones de clientes",
     "url": "https://www.telesemana.com/blog/2026/12/24/balance-2026-millicom-consolida-su-segunda-posicion-en-america-latina-con-14-mercados-y-mas-de-66-millones-de-clientes/",
@@ -25,6 +32,20 @@
     "title": "Gigantes de China cambiarían a Nvidia por chips de IA de Intel",
     "url": "https://pisapapeles.net/gigantes-de-china-cambiarian-a-nvidia-por-chips-de-ia-de-intel/",
     "content_hash": "109fd901ad9f84414fc772fa97ab030b3c4e023431629f110d7693f058289a1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2922240",
+    "title": "Decreto exento número 1.421, de 2026.- Modifica concesión de servicio público de transmisión de datos a la empresa Ingbell Chile SpA",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/02/2922240.pdf",
+    "content_hash": "0af7c329a2ac7a12ebeae217daa725dc3b11a6637d4c7891dc30ac90ec12d1ca",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2921731",
+    "title": "Decreto exento número 1.285, de 2026.- Renueva concesión de radiodifusión sonora en frecuencia modulada para la localidad de Puerto Natales",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/02/2921731.pdf",
+    "content_hash": "dd6c18562f5307906aa49a7e1a139f52cf62c017eb1e8342ed272a102773fceb",
     "reason": "editorial_review_required"
   },
   {
@@ -1536,7 +1557,7 @@
     "id": "chilecompra-licitaciones:1641-501-LE26",
     "title": "NRB - SERVICIO DE ENLACES PARA EDIFICIO MAIPÚ 525",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1641-501-LE26",
-    "content_hash": "d80ee044c79cefd731aaff4ffb8cebc4c1966cd0e447d38394d4f5f2688c1613",
+    "content_hash": "4d292eb72e2c7fab4859b996040a98900af9bbed96767d5601b985e608564caa",
     "reason": "editorial_review_required"
   },
   {
@@ -1914,7 +1935,7 @@
     "id": "chilecompra-licitaciones:1080089-62-LE26",
     "title": "SERVICIO ARRIENDO DE ESCÁNER",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1080089-62-LE26",
-    "content_hash": "4dd75d4701cd6898d0317b0d357360014991d6cdf54771d40c936080296e5425",
+    "content_hash": "94686b7b4387cd9b6f593b271adc1dea01d36c135d2ccccc11c60a0a2c91b7d6",
     "reason": "editorial_review_required"
   },
   {
@@ -2012,7 +2033,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "eb1454cab9a6c0a031f0756ba7f19c203769d5b4c596ba33a095b2884447e694",
+    "content_hash": "ec1e0d36fcbcde467c030457267cf2148637ed89876af29c670694b3adc8e66e",
     "reason": "editorial_review_required"
   },
   {
@@ -3580,7 +3601,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "d31b759cc87d00097a26bb39b32de8a54c478069f1fdaf244840b088f5c32c8d",
+    "content_hash": "5598347f29d77a24512fe699f26e240e98d8478c1e1eb50850e65920fce12c60",
     "reason": "editorial_review_required"
   },
   {
@@ -6107,7 +6128,7 @@
     "id": "cmf-recent-normative:NCG-583-2026-11-27",
     "title": "NCG N° 583 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA NORMA DE CARÁCTER GENERAL QUE AJUSTA LAS DISPOSICIONES TRANSITORIAS DEL CAPÍTULO 8-41 DE LA RAN, Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA POR INNECESARIO",
     "url": "https://www.cmfchile.cl/normativa/ncg_583_2026.pdf",
-    "content_hash": "6445c0586248c877ea6e4da756fc98a87404fdac88c3174faf117d74e2bfe934",
+    "content_hash": "253fadaec60ee8e7b5a45decffc719fc1a87a4b833350a44d2c425ae46882fe5",
     "reason": "editorial_review_required"
   },
   {

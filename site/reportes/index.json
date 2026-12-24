@@ -3,12 +3,14 @@
     "report_id": "20261224-daily",
     "kind": "daily",
     "title": "Corte del 24 de diciembre",
-    "generated_at": "2026-12-24T17:38:08Z",
+    "generated_at": "2026-12-24T19:43:19Z",
     "timezone": "America/Santiago",
-    "period_start": "2026-12-23T17:38:08Z",
-    "period_end": "2026-12-24T17:38:08Z",
+    "period_start": "2026-12-23T19:43:19Z",
+    "period_end": "2026-12-24T19:43:19Z",
     "coverage": "cobertura parcial",
     "record_ids": [
+      "tdlc-news:https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/",
+      "diario-oficial:CVE-2922090",
       "csirt-alerts:AVC26-00764",
       "press-special-veredictum:https://veredictum.cl/academia-egresados-de-derecho-usach-reciben-asesoria-para-titularse-us/"
     ],
@@ -17,9 +19,9 @@
     "agenda_ids": [
       "agenda-0de7c615de333340"
     ],
-    "record_item_count": 2,
+    "record_item_count": 4,
     "regulatory_item_count": 0,
-    "item_count": 2,
+    "item_count": 4,
     "markdown_url": "reportes/2026/12/20261224-daily.md",
     "text_url": "reportes/2026/12/20261224-daily.txt",
     "html_url": "reportes/2026/12/20261224-daily.html",
