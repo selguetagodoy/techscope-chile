@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T01:25:37Z",
-  "period_start": "2026-12-17T01:25:37Z",
-  "period_end": "2026-12-24T01:25:37Z",
+  "generated_at": "2026-12-24T10:13:44Z",
+  "period_start": "2026-12-17T10:13:44Z",
+  "period_end": "2026-12-24T10:13:44Z",
   "coverage": "parcial",
   "item_count": 45,
   "message": "Selección de documentos publicados durante los últimos siete días.",
@@ -91,15 +91,15 @@
       "regulatory_item": null
     },
     {
-      "id": "press-special-dpl:https://dplnews.com/?p=340767",
-      "title": "Subtel Chile abre consulta pública para establecer norma sobre tráfico malicioso de mensajes SMS",
-      "summary": "Valor Futuro La Subsecretaría de Telecomunicaciones (Subtel) abrió una consulta pública sobre una nueva norma técnica destinada a establecer mecanismos de trazabilidad y mitigación del tráfico malicioso de mensajes de texto (SMS) en las red",
-      "url": "https://dplnews.com/subtel-chile-abre-consulta-publica-para-establecer-norma-sobre-trafico-malicioso-de-mensajes-sms/",
-      "organization": "DPL News",
-      "published_at": "2026-12-17T17:23:42Z",
-      "last_change_at": "2026-12-17T19:41:05Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
+      "id": "csirt-alerts:AVC26-00764",
+      "title": "Node.js - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00764/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-23T20:00:00Z",
+      "last_change_at": "2026-12-24T10:11:02Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
       "regulatory_item": null
     }
   ]

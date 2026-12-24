@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=94938",
+      "title": "Nueva citación de la SMA a ejecutivos de Los Bronces",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La SMA citó nuevamente a ejecutivos de Los Bronces, en La entrada Nueva citación de la SMA a ejecutivos de Los Bronces se publicó primero en Veredictum",
+      "organization": "Veredictum",
+      "published_at": "2026-12-24T00:25:58Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-nueva-citacion-de-la-sma-a-ejecutivos-de-los-bronces-udp/",
+      "detail_url": "registro/1dcb69dbb0c9b7b574e2dba3/"
+    },
+    {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281039",
       "title": "OpenAI creó dos videojuegos en dos semanas con GPT-Ada",
       "summary": "Lee la nota original en el siguiente link: OpenAI creó dos videojuegos en dos semanas con GPT-Ada El modelo de inteligencia artificial puede generar mundos 3D editables, animar personajes y crear objetos que se rompen en fragmentos dentro del juego Lee la nota original en el siguiente link: OpenAI c",
@@ -15,6 +31,22 @@
       ],
       "url": "https://pisapapeles.net/gpt-ada-openai-videojuegos-unreal-engine/",
       "detail_url": "registro/efe68a4780a0fa75fd059185/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00764",
+      "title": "Node.js - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-23T20:00:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00764/",
+      "detail_url": "registro/84c060fe8a301d7b4d7409ff/"
     },
     {
       "id": "chilecompra-licitaciones:622-86-LE26",
@@ -2580,6 +2612,22 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4134-59-L126",
       "detail_url": "registro/e19114ff7296eba109d47691/"
+    },
+    {
+      "id": "investchile-blog:https://blog.investchile.gob.cl/donde-invertir-agtech-chile",
+      "title": "AgTech en Chile: Dónde invertir para mejorar el margen del productor",
+      "summary": "Del riego a la poscosecha, las oportunidades más concretas para las empresas de tecnología agrícola están donde la innovación ayuda al productor a gastar menos o a vender una mayor parte de su cosecha en las condiciones pactadas.",
+      "organization": "InvestChile",
+      "published_at": "2026-12-16T16:30:00Z",
+      "document_date": null,
+      "source_id": "investchile-blog",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://blog.investchile.gob.cl/donde-invertir-agtech-chile",
+      "detail_url": "registro/baf678c86a3a8cc65d1a6c7e/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/?p=92978",

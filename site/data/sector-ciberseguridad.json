@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 307,
+  "count": 308,
   "items": [
+    {
+      "slug": "84c060fe8a301d7b4d7409ff",
+      "title": "Node.js - Vulnerabilidad Crítica",
+      "official_title": "Node.js - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-23",
+      "date_label": "Publicado: 23 dic 2026, 17:00 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00764/"
+    },
     {
       "slug": "fb2fcc0104c9331e35eff683",
       "title": "VMware - Vulnerabilidad Crítica",
