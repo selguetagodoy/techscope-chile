@@ -2,6 +2,66 @@
   {
     "sector": "ia-datos",
     "kind": "Ley",
+    "id": "Ley 21.866 · arts. 41–42",
+    "title": "Subsecretaría de Turismo asumirá la función estadística sectorial de Sernatur",
+    "authority": "Congreso Nacional · Ministerio de Hacienda",
+    "status": "Publicada; traspaso legal desde 01/03/2027",
+    "scope": "Gobernanza de estadísticas turísticas, datos y plataformas públicas",
+    "summary": "Desde el 1 de marzo de 2027 se traspasan las funciones estadísticas de Sernatur a la Subsecretaría de Turismo, incluidos derechos, obligaciones, licencias, plataformas, sistemas y contratos continuados. La Subsecretaría elaborará y publicará estadísticas sectoriales, sin perjuicio de atribuciones del INE, y podrá requerir antecedentes conforme al art. 12 numeral 8 de la Ley 20.423, resguardando secreto estadístico y protección de datos. Sernatur mantiene el registro de prestadores y transmitirá la información para estadísticas. Se exige inventario conjunto dentro de treinta días del traspaso. No crea automáticamente una obligación general de reporte para plataformas privadas de reservas.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=12",
+    "date": "2026-12-24",
+    "publication_date": "2026-12-24",
+    "effective_date": "2027-03-01",
+    "verified_on": "2026-12-24",
+    "instrument_number": "21.866 · arts. 41–42",
+    "instrument_type": "Ley de reajuste del sector público",
+    "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+    "subjects": [
+      "Gobierno digital",
+      "Estadísticas",
+      "Datos",
+      "Turismo"
+    ],
+    "related_instruments": [
+      "Ley 20.423"
+    ],
+    "related_urls": [],
+    "validation_status": "Texto publicado cotejado; implementación futura."
+  },
+  {
+    "sector": "ia-datos",
+    "kind": "Ley",
+    "id": "Ley 21.866 · arts. 94–96",
+    "title": "Juzgados de Policía Local se incorporan a la transformación digital del Estado",
+    "authority": "Congreso Nacional · Ministerio de Hacienda",
+    "status": "Publicada; implementación gradual 2027–2029",
+    "scope": "Juzgados de Policía Local, notificaciones y tramitación de expedientes",
+    "summary": "La ley integra a los Juzgados de Policía Local al marco de la Ley 21.180. La Corte Suprema deberá regular su tramitación electrónica mediante auto acordado. En 2027 corresponde diagnóstico y plan; en 2028 deben estar operativos domicilio digital único, autenticación, firma electrónica, protocolos y contingencias; desde el 1 de enero de 2029, notificación electrónica con excepciones, expediente electrónico e interoperabilidad. Las modificaciones específicas a los arts. 43 bis y 43 ter de la Ley 18.287 rigen desde el 1 de enero de 2028. Se preservan excepciones de notificación y carta certificada para mayores de 65 años y quienes gozan de privilegio de pobreza salvo elección expresa. No acredita licitación ni implementación efectiva.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=32",
+    "date": "2026-12-24",
+    "publication_date": "2026-12-24",
+    "effective_date": null,
+    "verified_on": "2026-12-24",
+    "instrument_number": "21.866 · arts. 94–96",
+    "instrument_type": "Ley de reajuste del sector público",
+    "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+    "subjects": [
+      "Gobierno digital",
+      "Domicilio digital",
+      "Firma electrónica",
+      "Interoperabilidad"
+    ],
+    "related_instruments": [
+      "Ley 21.180",
+      "Ley 18.287",
+      "Ley 19.880"
+    ],
+    "related_urls": [],
+    "validation_status": "Texto publicado cotejado; implementación futura."
+  },
+  {
+    "sector": "ia-datos",
+    "kind": "Ley",
     "id": "Ley 21.866 · arts. 115–117",
     "title": "Ley de reajuste establece recaudación centralizada y estándares de intercambio electrónico de datos de deuda pública",
     "authority": "Ministerio de Hacienda · Servicio de Tesorerías",
