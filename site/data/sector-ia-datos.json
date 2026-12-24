@@ -1,7 +1,18 @@
 {
   "sector": "ia-datos",
-  "count": 104,
+  "count": 105,
   "items": [
+    {
+      "slug": "be90715f00a27ed0fd7b1f7f",
+      "title": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
+      "official_title": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
+      "type": "noticia",
+      "date": "2026-12-24",
+      "date_label": "Publicado: 24 dic 2026, 08:46 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "El incidente de la semana pasada fue la más reciente acción indebida de agentes de IA de la que se ha informado este año y ha avivado la preocupación sobre la capacidad de los desa",
+      "url": "http://www.df.cl/df-lab/mundo/openai-reanudara-el-uso-interno-del-modelo-de-ia-cuyos-agentes-planificaron"
+    },
     {
       "slug": "efe68a4780a0fa75fd059185",
       "title": "OpenAI creó dos videojuegos en dos semanas con GPT-Ada",

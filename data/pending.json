@@ -1,5 +1,61 @@
 [
   {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159710",
+    "title": "Balance 2026: Millicom consolida su segunda posición en América Latina con 14 mercados y más de 66 millones de clientes",
+    "url": "https://www.telesemana.com/blog/2026/12/24/balance-2026-millicom-consolida-su-segunda-posicion-en-america-latina-con-14-mercados-y-mas-de-66-millones-de-clientes/",
+    "content_hash": "6952c6ac38bf8f0eee2e78293f0cc03e6dea97e598e58b22fd3e66839a4cbdf1",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=280943",
+    "title": "Probamos Claude Duet durante diez días y terminamos supervisando al agente que debía ahorrarnos trabajo",
+    "url": "https://pisapapeles.net/claude-duet-prueba-diez-dias/",
+    "content_hash": "aaa1d77ce6f9a9ef20dd234fb8bcf467e6ab5b4d3328afa93b94b95a0c176b60",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281181",
+    "title": "Gigantes de China cambiarían a Nvidia por chips de IA de Intel",
+    "url": "https://pisapapeles.net/gigantes-de-china-cambiarian-a-nvidia-por-chips-de-ia-de-intel/",
+    "content_hash": "109fd901ad9f84414fc772fa97ab030b3c4e023431629f110d7693f058289a1e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261224/pags/20261224084121.html",
+    "title": "OpenAI reanudará el uso interno del modelo de IA cuyos agentes planificaron una boda",
+    "url": "http://www.df.cl/df-lab/mundo/openai-reanudara-el-uso-interno-del-modelo-de-ia-cuyos-agentes-planificaron",
+    "content_hash": "32f70af8941333ccab60f3721b367c299ff54ac2d73274f7832a3318be103ed3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-profesor-gonzalez-publica-libro-sobre-dialogo-judicial-uchile/",
+    "title": "Profesor González publica libro sobre diálogo judicial",
+    "url": "https://veredictum.cl/academia-profesor-gonzalez-publica-libro-sobre-dialogo-judicial-uchile/",
+    "content_hash": "72f4b1e6130e012bb4f7a3f1d3d92c9ea3fc1868997392afbdb114d62557bade",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-guzman-expone-en-brasil-sobre-policia-y-populismo-penal-uv/",
+    "title": "Guzmán expone en Brasil sobre policía y populismo penal",
+    "url": "https://veredictum.cl/academia-guzman-expone-en-brasil-sobre-policia-y-populismo-penal-uv/",
+    "content_hash": "b2596951054265a04a61636c6e3faca42aa32da268ee26873f5f1a11c91562d0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-casacion-civil-un-tercio-se-ve-fuera-de-la-primera-sala-uach/",
+    "title": "Casación civil: un tercio se ve fuera de la Primera Sala",
+    "url": "https://veredictum.cl/academia-casacion-civil-un-tercio-se-ve-fuera-de-la-primera-sala-uach/",
+    "content_hash": "8f56222ff9954f57503399e11f2debf01c67823562df6f8cadf6f3f5bc37f46b",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-indh-expone-en-valdivia-brechas-en-acceso-a-medicamentos-uach/",
+    "title": "INDH expone en Valdivia brechas en acceso a medicamentos",
+    "url": "https://veredictum.cl/academia-indh-expone-en-valdivia-brechas-en-acceso-a-medicamentos-uach/",
+    "content_hash": "26c9c650cef2af7bb203c8ae40232606864359096ea4cd2675110436365d93d7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=94938",
     "title": "Nueva citación de la SMA a ejecutivos de Los Bronces",
     "url": "https://veredictum.cl/academia-nueva-citacion-de-la-sma-a-ejecutivos-de-los-bronces-udp/",
