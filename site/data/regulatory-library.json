@@ -1,8 +1,117 @@
 {
-  "generated_at": "2026-12-24T07:13-03:00",
-  "verified_on": "2026-12-23",
-  "item_count": 32,
+  "generated_at": "2026-12-24T07:40-03:00",
+  "verified_on": "2026-12-24",
+  "item_count": 35,
   "items": [
+    {
+      "id": "REX SII 174/2026",
+      "instrument_id": "REX SII 174/2026",
+      "title": "SII publica nómina 2027 de prestadores extranjeros sujetos a retención del IVA digital",
+      "instrument_number": "174/2026",
+      "instrument_type": "Resolución exenta SII; nómina anual",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-24",
+      "effective_date": "2027-01-01",
+      "date_label": "Extracto en Diario Oficial edición 44.632 CVE 2920982; acto de 15/12/2026",
+      "status": "Extracto publicado; nómina rige desde el 1 de enero de 2027",
+      "sector": "economia-digital",
+      "subjects": [
+        "IVA digital",
+        "Servicios digitales",
+        "Medios de pago"
+      ],
+      "scope": "Emisores de medios de pago comprendidos en REX SII 46/2022 y servicios digitales de prestadores extranjeros incluidos en la nómina",
+      "summary": "La resolución del 15 de diciembre fija la lista aplicable del 1 de enero al 31 de diciembre de 2027, sujeta a ajustes posteriores. Los emisores comprendidos deben recargar IVA a tarjetahabientes que no sean contribuyentes de ese impuesto cuando adquieren los servicios listados. El anexo identifica comercios mediante nombre e identificador; no equivale a un impuesto nuevo, ni a una habilitación comercial para los operadores de apuestas incluidos.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SII 46/2022",
+        "Ley 21.713"
+      ],
+      "related_urls": [
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632/01/2920982.pdf"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso174.pdf",
+      "verified_on": "2026-12-24",
+      "validation_status": "Extracto y texto íntegro con anexo cotejados.",
+      "date_basis": "Extracto en Diario Oficial edición 44.632 CVE 2920982; acto de 15/12/2026",
+      "calendar_event": null
+    },
+    {
+      "id": "CPLT-RE-E607-2026",
+      "instrument_id": "CPLT-RE-E607-2026",
+      "title": "CPLT aprueba instrucción de transparencia activa sobre decisiones automatizadas",
+      "instrument_number": "E607/2026",
+      "instrument_type": "Resolución exenta que aprueba instrucción general",
+      "authority": "Consejo para la Transparencia",
+      "publication_date": null,
+      "reference_date": "2026-12-22",
+      "effective_date": null,
+      "date_label": "Fecha del acto firmado; publicación en Diario Oficial pendiente de cotejo",
+      "status": "Instrucción aprobada; vigencia diferida a un año desde publicación en Diario Oficial",
+      "sector": "ia-datos",
+      "subjects": [
+        "Transparencia algorítmica",
+        "Gobierno digital",
+        "Contratación pública",
+        "Sistemas automatizados de decisión"
+      ],
+      "scope": "Sujetos obligados por transparencia activa que usan sistemas automatizados o semiautomatizados de decisión",
+      "summary": "La resolución E607 del 22 de diciembre regula la divulgación de sistemas propios, de terceros y pilotos en uso que intervienen en actos con efectos jurídicos. Requiere publicar contratación, funcionamiento en trámites y uso en programas y beneficios sociales, incluida la revisión humana cuando corresponda. Las plantillas PP0778, PP0779 y PP0780 son obligatorias desde la vigencia; PP0781 es buena práctica. Las adquisiciones pueden incluir sistemas en desarrollo. Actualización mensual en los primeros diez días hábiles, sin divulgar datos personales de afectados. No crea un deber general de publicación directa para proveedores privados ni cambia el proyecto de ley sobre IA. La fecha de publicación en Diario Oficial no ha sido verificada.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 20.285",
+        "REX E80/2026",
+        "REX 372/2024"
+      ],
+      "related_urls": [
+        "https://www.consejotransparencia.cl/docs/sda-decisiones-automatizadas-plantillas/",
+        "https://www.consejotransparencia.cl/docs/instrucciones-generales/"
+      ],
+      "url": "https://www.consejotransparencia.cl/wp-content/uploads/2026/12/Instruccion-General-TA-Sistemas-Decisiones-Automatizadas.Res_.Ex_.E607-DIC-2026.pdf",
+      "verified_on": "2026-12-24",
+      "validation_status": "Resolución firmada y guía oficial cotejadas; no vigente.",
+      "date_basis": "Fecha del acto firmado; publicación en Diario Oficial pendiente de cotejo",
+      "calendar_event": null
+    },
+    {
+      "id": "CPLT-RE-E599-2026",
+      "instrument_id": "CPLT-RE-E599-2026",
+      "title": "CPLT actualiza acceso a información pública, incluidos sistemas de decisión automatizada",
+      "instrument_number": "E599/2026",
+      "instrument_type": "Resolución exenta que aprueba texto refundido de instrucción general",
+      "authority": "Consejo para la Transparencia",
+      "publication_date": null,
+      "reference_date": "2026-12-12",
+      "effective_date": null,
+      "date_label": "Fecha del acto; publicación en Diario Oficial pendiente de cotejo",
+      "status": "Instrucción aprobada; vigencia general diferida a seis meses desde publicación en Diario Oficial",
+      "sector": "ia-datos",
+      "subjects": [
+        "Acceso a información pública",
+        "Inteligencia artificial",
+        "Sistemas de decisión",
+        "Protección de datos"
+      ],
+      "scope": "Sujetos obligados por el derecho de acceso a información pública",
+      "summary": "La resolución E599 del 12 de diciembre reúne las reglas de tramitación, derivación, entrega y reserva. Su artículo 81 precisa que se puede solicitar información pública sobre sistemas automatizados o semiautomatizados, incluidos los que emplean IA. Cuando se solicite y obre en poder del organismo, la respuesta debe identificar el sistema, finalidad, unidad responsable, intervención y actos que regulan su uso; aplican las causales legales de reserva y divisibilidad. La vigencia general será seis meses después de publicación en Diario Oficial, con plazos especiales en otras materias. No crea obligación de divulgar código fuente ni datos personales de manera indiscriminada.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 20.285",
+        "Ley 21.180",
+        "Ley 21.719",
+        "Ley 21.855"
+      ],
+      "related_urls": [
+        "https://www.consejotransparencia.cl/docs/nueva-instruccion-general-procedimiento-acceso-informacion/",
+        "https://www.consejotransparencia.cl/docs/instrucciones-generales/"
+      ],
+      "url": "https://www.consejotransparencia.cl/wp-content/uploads/2026/12/Instruccion-General-Procedimiento-Acceso-Info.Res_.Ex_.E599-DIC-2026.pdf#page=41",
+      "verified_on": "2026-12-24",
+      "validation_status": "Artículo 81, disposiciones transitorias y guía oficial cotejados.",
+      "date_basis": "Fecha del acto; publicación en Diario Oficial pendiente de cotejo",
+      "calendar_event": null
+    },
     {
       "id": "Consulta NCG 514 · 2026-12-22",
       "instrument_id": "Consulta NCG 514 · 2026-12-22",
@@ -995,20 +1104,21 @@
       "reference_date": "2024-08-30",
       "effective_date": null,
       "date_label": "Publicación en Diario Oficial informada por CPLT",
-      "status": "Recomendaciones publicadas; no equivalen a obligación legal general",
+      "status": "Recomendaciones publicadas; derogación diferida hasta vigencia de E607/2026",
       "sector": "ia-datos",
       "subjects": [
         "Organismos públicos"
       ],
       "scope": "Organismos públicos que utilizan sistemas automatizados o semiautomatizados de decisión",
-      "summary": "Recomendaciones sobre información de sistemas de decisión, servicios afectados, lógica y categorías de datos, con protección de datos personales.",
+      "summary": "Recomendaciones sobre información de sistemas de decisión, servicios afectados, lógica y categorías de datos, con protección de datos personales. La resolución E607/2026 dispone su derogación cuando entre en vigencia la nueva instrucción; hasta entonces siguen siendo recomendaciones.",
       "deadline": null,
       "related_instruments": [],
       "related_urls": [
-        "https://www.consejotransparencia.cl/portal-de-transparencia/material-transparencia-algoritmica/"
+        "https://www.consejotransparencia.cl/portal-de-transparencia/material-transparencia-algoritmica/",
+        "https://www.consejotransparencia.cl/docs/instrucciones-generales/"
       ],
       "url": "https://www.consejotransparencia.cl/cplt-lanza-recomendaciones-de-transparencia-algoritmica-en-servicios-publicos/",
-      "verified_on": "2026-11-29",
+      "verified_on": "2026-12-24",
       "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
       "date_basis": "Publicación en Diario Oficial informada por CPLT",
       "calendar_event": null
