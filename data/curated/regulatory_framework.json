@@ -1,5 +1,37 @@
 [
   {
+    "sector": "ia-datos",
+    "kind": "Ley",
+    "id": "Ley 21.866 · arts. 115–117",
+    "title": "Ley de reajuste establece recaudación centralizada y estándares de intercambio electrónico de datos de deuda pública",
+    "authority": "Ministerio de Hacienda · Servicio de Tesorerías",
+    "status": "Publicada; artículos 115 y 116 con vigencia diferida seis meses",
+    "scope": "Órganos y servicios públicos que generan créditos y deudas; Servicio de Tesorerías",
+    "summary": "Los artículos 115 y 116 modifican el DL 1.263 y el estatuto orgánico de Tesorerías. La recaudación y cobranza judicial o administrativa de ingresos y créditos del sector público pasan a Tesorerías, salvo Poder Judicial y Ministerio Público. Entidades emisoras deben remitir información electrónica y Tesorerías queda facultada para fijar estándares de seguridad, interoperabilidad y transferencia de datos de deuda. El artículo 117 difiere la vigencia de las disposiciones seis meses desde la publicación. Aún deben dictarse las instrucciones aplicables; no es una obligación general para cualquier proveedor privado de software.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=40",
+    "date": "2026-12-24",
+    "publication_date": "2026-12-24",
+    "effective_date": null,
+    "verified_on": "2026-12-24",
+    "instrument_number": "21.866 · arts. 115–117",
+    "instrument_type": "Ley de reajuste del sector público",
+    "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+    "subjects": [
+      "Gobierno digital",
+      "Interoperabilidad",
+      "Seguridad de la información",
+      "Cobranza pública"
+    ],
+    "related_instruments": [
+      "DL 1.263/1975",
+      "DFL 1/1994 Hacienda"
+    ],
+    "related_urls": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=41"
+    ],
+    "validation_status": "Texto publicado cotejado; instrucciones de Tesorerías pendientes."
+  },
+  {
     "sector": "economia-digital",
     "kind": "Resolución exenta",
     "id": "REX SII 174/2026",
@@ -154,13 +186,13 @@
   },
   {
     "id": "Boletín 18.940-05 · apuestas en línea",
-    "title": "Congreso despacha el reajuste con disposiciones sobre plataformas de apuestas en línea",
+    "title": "Ley 21.866 prohíbe la explotación de apuestas en línea no autorizadas y su financiamiento por servicios de pago",
     "sector": "economia-digital",
-    "kind": "Proyecto de ley",
-    "instrument_number": "18.940-05",
-    "instrument_type": "Proyecto de ley de reajuste del sector público despachado por ambas cámaras",
+    "kind": "Ley",
+    "instrument_number": "21.866 · arts. 100 y 101",
+    "instrument_type": "Ley de reajuste del sector público",
     "authority": "Congreso Nacional",
-    "status": "Tramitación parlamentaria concluida; publicación y vigencia pendientes de verificar",
+    "status": "Publicada; artículo 101 vigente desde 24/12/2026; publicidad con vigencia diferida tres meses",
     "scope": "Plataformas de apuestas en línea, publicidad deportiva y servicios de pago comprendidos en el texto aprobado",
     "subjects": [
       "Plataformas digitales",
@@ -168,17 +200,18 @@
       "Pagos electrónicos",
       "Publicidad"
     ],
-    "summary": "El 21 de diciembre la Cámara respaldó las modificaciones del Senado relativas a apuestas en línea, incluidas restricciones a la operación comercial no autorizada y publicidad deportiva. El 22 ambas cámaras aprobaron el informe de Mixta sobre otras diferencias y concluyeron el trámite parlamentario. No es el proyecto separado de regulación de apuestas (14.838-03). El Senado informó una reserva de constitucionalidad sobre las disposiciones de apuestas; no equivale a una impugnación admitida ni suspende por sí sola la tramitación. Los plazos y el alcance definitivo deberán cotejarse con el texto promulgado y publicado; no se afirma vigencia.",
-    "date": "2026-12-22",
-    "source_date_basis": "Aprobación del informe de Mixta en ambas cámaras",
-    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18940-05&prmID=19610",
+    "summary": "La Ley 21.866 se publicó en la edición extraordinaria 44.632-B del Diario Oficial el 24 de diciembre (CVE 2924757). Su artículo 101 prohíbe la explotación comercial de plataformas de apuestas en línea en Chile sin habilitación legal chilena, cualquiera sea el domicilio del operador; la licencia extranjera no basta. Bancos, emisores y operadores de medios de pago y otros proveedores de servicios de pago que operen en Chile no pueden tramitar operaciones para financiar apuestas en plataformas prohibidas. Rige desde la publicación. El artículo 100 prohíbe publicidad en recintos deportivos públicos o fiscales y en vestimenta e implementos de deportistas al transcurrir tres meses desde la publicación. No es el proyecto separado 14.838-03 de regulación de apuestas.",
+    "date": "2026-12-24",
+    "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=33",
     "related_urls": [
-      "https://www.camara.cl/cms/2026/12/21/reajuste-para-el-sector-publico-paso-a-comision-mixta/",
-      "https://www.senado.cl/comunicaciones/noticias/ley-reajuste-para-el-sector-publico"
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18940-05&prmID=19610",
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=34"
     ],
-    "verified_on": "2026-12-23",
-    "effective_date": null,
-    "publication_date": null
+    "verified_on": "2026-12-24",
+    "effective_date": "2026-12-24",
+    "publication_date": "2026-12-24",
+    "validation_status": "Texto publicado cotejado, incluida vigencia diferenciada de ambos artículos."
   },
   {
     "id": "Boletín 18.643-05",
@@ -656,17 +689,17 @@
     "id": "Art. 2 · Ley 21.855",
     "title": "Primera propuesta de consejeros al Senado",
     "authority": "Presidencia / Senado",
-    "status": "Nómina ingresada al Senado; nombramientos pendientes",
+    "status": "Nómina ingresada; comisiones aprobaron el 16/12; pendiente acuerdo de Sala",
     "scope": "Instalación institucional",
-    "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. La propuesta requiere el pronunciamiento del Senado y no equivale a nombramientos confirmados. El Senado abrió la recepción de observaciones ciudadanas hasta el 12 de diciembre a las 12:00. Constitución y Economía, unidas, están citadas el 16 de diciembre a las 09:30 en Valparaíso. No hay fecha oficial de votación en Sala.",
+    "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. El plazo de recepción de observaciones ciudadanas terminó el 12 de diciembre. Las comisiones unidas de Constitución y Economía aprobaron la propuesta el 16 de diciembre y la despacharon a Sala. No se ha acreditado aún acuerdo de Sala ni nombramiento definitivo.",
     "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
     "date": "2026-11-23",
     "deadline": "2026-12-03",
-    "verified_on": "2026-12-06",
+    "verified_on": "2026-12-24",
     "publication_date": "2026-11-23",
     "instrument_number": "Art. 2 / Ley 21.855",
     "instrument_type": "Plazo transitorio",
-    "source_date_basis": "Fecha de publicación de la ley; plazo de 10 días calculado y pendiente de verificación de cumplimiento",
+    "source_date_basis": "Fecha de publicación de ley y plazo transitorio de 10 días; ingreso de la propuesta verificado el 1 de diciembre",
     "related_instruments": [
       "Ley 21.719",
       "Ley 21.855"
@@ -728,7 +761,8 @@
       "https://tv.senado.cl/tvsenado/comisiones/permanentes/desafios-del-futuro-ciencia-tecnologia-e-innovacion/comision-de-desafios-del-futuro-ciencia-tecnologia-e/2026-12-17/141025.html",
       "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
       "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
-      "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
+      "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
+      "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar"
     ],
     "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado."
   },
