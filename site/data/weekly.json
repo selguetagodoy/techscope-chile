@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T01:18:00Z",
-  "period_start": "2026-12-18T01:18:00Z",
-  "period_end": "2026-12-25T01:18:00Z",
+  "generated_at": "2026-12-25T10:22:24Z",
+  "period_start": "2026-12-18T10:22:24Z",
+  "period_end": "2026-12-25T10:22:24Z",
   "coverage": "parcial",
-  "item_count": 43,
+  "item_count": 42,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,18 +67,6 @@
       "regulatory_item": null
     },
     {
-      "id": "camara-open-data:18985-13",
-      "title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
-      "summary": "Moción. Ingreso: 2026-12-18. Cámara de origen: Senado.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18985",
-      "organization": "Cámara de Diputadas y Diputados",
-      "published_at": "2026-12-18T00:00:00Z",
-      "last_change_at": "2026-12-18T19:34:35Z",
-      "editorial_status": "source_validated",
-      "record_type": "proyecto",
-      "regulatory_item": null
-    },
-    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261221/pags/20261221155959.html",
       "title": "A días del plazo final: Subtel se abre a que WOM presente un plan para completar su Proyecto 5G en 2027",
       "summary": "La subsecretaria Romina Garrido dijo que mira con \"bastante optimismo\" el cierre del proyecto al 31 de diciembre, aunque admitió que hay situaciones de fuerza mayor en análisis. De",
@@ -100,6 +88,18 @@
       "last_change_at": "2026-12-21T19:34:40Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "diario-oficial:CVE-2919483",
+      "title": "Decreto exento número 1.358, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa Inversiones del Suelo Chileno Limitada",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/02/2919483.pdf",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-18T12:00:00Z",
+      "last_change_at": "2026-12-18T19:34:35Z",
+      "editorial_status": "source_validated",
+      "record_type": "norma",
       "regulatory_item": null
     }
   ]
