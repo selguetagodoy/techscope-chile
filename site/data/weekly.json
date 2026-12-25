@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T23:43:32Z",
-  "period_start": "2026-12-17T23:43:32Z",
-  "period_end": "2026-12-24T23:43:32Z",
+  "generated_at": "2026-12-25T01:18:00Z",
+  "period_start": "2026-12-18T01:18:00Z",
+  "period_end": "2026-12-25T01:18:00Z",
   "coverage": "parcial",
-  "item_count": 42,
+  "item_count": 43,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,6 +55,18 @@
       "regulatory_item": null
     },
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281324",
+      "title": "WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas",
+      "summary": "Lee la nota original en el siguiente link: WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas El acuerdo contempla seis meses de internet de fibra óptica gratuito para mipymes, conexión Wi-Fi en las casetas de seguri",
+      "url": "https://pisapapeles.net/wom-y-municipalidad-de-santiago-firman-acuerdo-para-llevar-wi-fi-gratuito-a-casetas-de-seguridad-e-internet-movil-sin-costo-a-turistas/",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-25T01:01:07Z",
+      "last_change_at": "2026-12-25T01:16:33Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "camara-open-data:18985-13",
       "title": "Proyecto de ley que modifica el Código del Trabajo en materia de transparencia de los precios, comisiones y pagos de los servicios prestados mediante plataformas digitales",
       "summary": "Moción. Ingreso: 2026-12-18. Cámara de origen: Senado.",
@@ -88,18 +100,6 @@
       "last_change_at": "2026-12-21T19:34:40Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "diario-oficial:CVE-2919483",
-      "title": "Decreto exento número 1.358, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa Inversiones del Suelo Chileno Limitada",
-      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/02/2919483.pdf",
-      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
-      "published_at": "2026-12-18T12:00:00Z",
-      "last_change_at": "2026-12-18T19:34:35Z",
-      "editorial_status": "source_validated",
-      "record_type": "norma",
       "regulatory_item": null
     }
   ]
