@@ -1,5 +1,33 @@
 [
   {
+    "id": "Boletín 18.990-15",
+    "title": "Moción propone alertas individualizadas sobre reservas aéreas y seguridad digital aeroportuaria",
+    "sector": "ia-datos",
+    "kind": "Proyecto de ley",
+    "instrument_number": "18.990-15",
+    "instrument_type": "Moción parlamentaria",
+    "authority": "Congreso Nacional · Senado",
+    "status": "Primer trámite constitucional; no es una exigencia vigente",
+    "scope": "Empresas de transporte aéreo y concesionarias de aeropuertos; datos de reservas y seguridad operacional",
+    "subjects": [
+      "Protección de datos personales",
+      "Interoperabilidad",
+      "Transporte aéreo",
+      "Reservas digitales"
+    ],
+    "summary": "Propone modificar el art. 90 ter del Código Aeronáutico para que las empresas aéreas informen, ante requerimiento legal individualizado de persona y vuelo o período, los eventos de reserva o pasaje registrados por ellas o sus agentes en 15 minutos, para itinerarios que incluyan un aeropuerto chileno. Excluye datos de pagos, facturación y contacto; no permite consultas masivas ni restricciones de viaje por sí sola. La obligación y sanciones se dirigen a empresas de transporte aéreo; no establece un deber general directo para plataformas de reservas. Incluye gemelos digitales de concesionarias con resguardos de datos y sin perfilamiento automatizado de pasajeros. Vigencia propuesta de seis meses desde eventual publicación para alertas aéreas y doce meses para las obligaciones concesionarias señaladas.",
+    "date": "2026-12-21",
+    "source_date_basis": "Ingreso de moción en Senado",
+    "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18990-15&prmID=19673",
+    "related_urls": [
+      "https://www.camara.cl/verDoc.aspx?prmID=19220&prmTIPO=INICIATIVA"
+    ],
+    "verified_on": "2026-12-25",
+    "publication_date": null,
+    "effective_date": null,
+    "validation_status": "Moción íntegra cotejada; primer trámite constitucional."
+  },
+  {
     "sector": "ia-datos",
     "kind": "Ley",
     "id": "Ley 21.866 · arts. 41–42",
@@ -310,20 +338,22 @@
     "instrument_type": "Moción parlamentaria que modifica la Ley N.º 19.300",
     "authority": "Congreso Nacional",
     "status": "En tramitación; no es una exigencia vigente",
-    "scope": "Proyectos de centros de procesamiento y almacenamiento de datos que cumplan los requisitos de la iniciativa",
+    "scope": "Centros con potencia eléctrica instalada o capacidad máxima de conexión a red igual o superior a 3 MW, incluidas obras anexas",
     "subjects": [
       "Centros de datos",
       "Evaluación ambiental",
       "Ley N.º 19.300"
     ],
-    "summary": "El registro legislativo del Senado consigna el ingreso de una moción que propone someter al Sistema de Evaluación de Impacto Ambiental (SEIA) a los proyectos de centros de procesamiento y almacenamiento de datos que cumplan los requisitos que indica. El ingreso de la moción no modifica los permisos ni las reglas ambientales vigentes. Esta ficha no atribuye umbrales ni efectos sobre proyectos específicos sin verificar el articulado.",
+    "summary": "La moción, ingresada el 18 de diciembre al Senado, propone incorporar un literal t) al artículo 10 de la Ley 19.300: centros de datos con potencia instalada o capacidad máxima de conexión a red de al menos 3 MW, incluidos respaldo energético, combustibles, refrigeración, subestaciones y conexiones. La vía de evaluación seguiría determinada conforme al artículo 11; no supone automáticamente un estudio de impacto ambiental ni modifica actualmente permisos o RCA. No es una exigencia vigente.",
     "date": "2026-12-18",
     "source_date_basis": "Fecha de ingreso en el registro legislativo del Senado",
     "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18983-12",
     "related_urls": [
-      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19662&prmBOLETIN=18983-12"
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19662&prmBOLETIN=18983-12",
+      "https://www.camara.cl/verDoc.aspx?prmID=19209&prmTIPO=INICIATIVA#page=9"
     ],
-    "verified_on": "2026-12-21"
+    "verified_on": "2026-12-25",
+    "validation_status": "Texto de la moción cotejado; primer trámite constitucional."
   },
   {
     "sector": "economia-digital",
