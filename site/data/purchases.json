@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:53:13Z",
+  "generated_at": "2026-12-25T16:14:54Z",
   "items": [
     {
       "id": "chilecompra-licitaciones:867990-204-L126",
@@ -17,7 +17,7 @@
         "data center"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=867990-204-L126",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "867990-204-L126",
       "ocid": "ocds-70d2nz-867990-204-L126",
@@ -38,7 +38,7 @@
       "content_hash": "399d82302b2756d57921b1ce17e3ee0584ef96e2e8d3c7a747d12a4d929a139c",
       "editorial_status": "pending_review",
       "detail_url": "registro/8daa4a4f92a8d9d58e07d0fa/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:3960-108-LE26",
@@ -52,7 +52,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3960-108-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "3960-108-LE26",
       "ocid": "ocds-70d2nz-3960-108-LE26",
@@ -73,7 +73,7 @@
       "content_hash": "994edf3e416dbf40596008946b059293a0587b69be3e474e2ab60d9cfdd16ed5",
       "editorial_status": "pending_review",
       "detail_url": "registro/1196661ebabcd90383b84633/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:2502-11-LE26",
@@ -87,7 +87,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2502-11-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2502-11-LE26",
       "ocid": "ocds-70d2nz-2502-11-LE26",
@@ -108,7 +108,7 @@
       "content_hash": "9f24f1cd9d9e26e07890d8b39818c4c3caeef8734fe14e77dc39f78864f79e24",
       "editorial_status": "pending_review",
       "detail_url": "registro/e0005780eb786a4abf654260/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:584264-80-LP26",
@@ -127,7 +127,7 @@
         "telecom"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=584264-80-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "584264-80-LP26",
       "ocid": "ocds-70d2nz-584264-80-LP26",
@@ -142,13 +142,13 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-24T16:09:11Z",
       "last_change_at": "2026-12-24T16:09:11Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
       "content_hash": "a45ea05c44ecfe45b61556161945f52744e3bf65a0c9a9afdedab4ca8373ec77",
       "editorial_status": "pending_review",
       "detail_url": "registro/29caf64065e9bcc32aebfb30/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:2658-394-E226",
@@ -166,7 +166,7 @@
         "software"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2658-394-E226",
       "ocid": "ocds-70d2nz-2658-394-E226",
@@ -187,7 +187,7 @@
       "content_hash": "04b982df5cc337dfc18550a059bb9f5ded6fbbda8cdb609cdefd5bd56b374b43",
       "editorial_status": "pending_review",
       "detail_url": "registro/5a46db2d84632527b57ec4a3/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:5048-97-O126",
@@ -205,7 +205,7 @@
         "conectividad"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5048-97-O126",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "5048-97-O126",
       "ocid": "ocds-70d2nz-5048-97-O126",
@@ -220,13 +220,13 @@
       "purchase_type": "Licitación Pública MOP (O1)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-24T16:09:11Z",
       "last_change_at": "2026-12-24T16:09:11Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
       "content_hash": "72ff4c43b981a406648c0d5f8b4d304cad7dbaa98994b6029587178d1d739ebd",
       "editorial_status": "pending_review",
       "detail_url": "registro/f09590fda6d591f58f484ea0/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:622-86-LE26",
@@ -255,7 +255,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-23T19:34:50Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-23T19:34:50Z",
       "last_change_at": "2026-12-23T19:34:50Z",
       "content_hash": "9d254f8100430add8aa97fa430e2f1952e2ba1e4309418108c594892be435275",
@@ -281,7 +281,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2360-105-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2360-105-LE26",
       "ocid": "ocds-70d2nz-2360-105-LE26",
@@ -308,7 +308,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/28a6213bfe73f770c9420ff7/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1057402-203-LR26",
@@ -631,7 +631,7 @@
         "internet"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2408-307-LR26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2408-307-LR26",
       "ocid": "ocds-70d2nz-2408-307-LR26",
@@ -658,7 +658,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/86700c9e4116ab68f2313384/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1057438-27-LR26",
@@ -717,7 +717,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2295-133-LP26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2295-133-LP26",
       "ocid": "ocds-70d2nz-2295-133-LP26",
@@ -744,7 +744,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/e9101005f00fb270b2666880/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:3084-37-LE26",
@@ -762,7 +762,7 @@
         "telecom"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3084-37-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "3084-37-LE26",
       "ocid": "ocds-70d2nz-3084-37-LE26",
@@ -789,7 +789,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/d00ea9fd91c926c6b8ef4fff/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1230848-87-LP26",
@@ -850,7 +850,7 @@
         "nube"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3469-74-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "3469-74-LE26",
       "ocid": "ocds-70d2nz-3469-74-LE26",
@@ -877,7 +877,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/d216ebc4b3d09c156f939413/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:4735-29-L126",
@@ -891,7 +891,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4735-29-L126",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4735-29-L126",
       "ocid": "ocds-70d2nz-4735-29-L126",
@@ -906,7 +906,7 @@
       "purchase_type": "Licitación Pública Menor a 100 UTM (L1)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-21T19:34:40Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-21T19:34:40Z",
       "last_change_at": "2026-12-21T19:34:40Z",
       "content_hash": "077626e8bec34291d06f6410a6e0ca21e1e440f6b20b2e0e1a57f78b884a73f8",
@@ -918,7 +918,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/0c938c9e4b4c3b7f3d7a39dc/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:1638-127-LE26",
@@ -1022,7 +1022,7 @@
         "software"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=587-48-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "587-48-LP26",
       "ocid": "ocds-70d2nz-587-48-LP26",
@@ -1037,7 +1037,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-21T18:37:37Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-21T18:37:37Z",
       "last_change_at": "2026-12-21T18:37:37Z",
       "content_hash": "886053c14da1b484028b4186cb5fa87dd0ff3727e3dc2c9470c4b87de69bbd2c",
@@ -1049,7 +1049,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/cd12f9ad832c5cb3b87d2140/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:2467-153-LE26",
@@ -1145,7 +1145,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4686-43-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4686-43-LE26",
       "ocid": "ocds-70d2nz-4686-43-LE26",
@@ -1160,7 +1160,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-18T19:34:35Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-18T19:34:35Z",
       "last_change_at": "2026-12-18T19:34:35Z",
       "content_hash": "251d207783f013c8691f45fe2f2667f18cbea15238808121c4ce01fd3e0f67ce",
@@ -1172,7 +1172,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/fac95d80be1090a3c631b36d/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:4686-42-LP26",
@@ -1186,7 +1186,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4686-42-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4686-42-LP26",
       "ocid": "ocds-70d2nz-4686-42-LP26",
@@ -1201,7 +1201,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-18T19:34:35Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-18T19:34:35Z",
       "last_change_at": "2026-12-18T19:34:35Z",
       "content_hash": "6eea215b188b4cf68a6c1b20fc3ef03b23df1061b281345dfd1bc60323e6612e",
@@ -1213,7 +1213,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/dfefa126f619a5a3c63beb4a/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:316-76-LE26",
@@ -1227,7 +1227,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=316-76-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "316-76-LE26",
       "ocid": "ocds-70d2nz-316-76-LE26",
@@ -1254,7 +1254,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/980fc0e4a3ec9daa81630bf7/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:948354-195-LE26",
@@ -1396,7 +1396,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2450-138-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2450-138-LE26",
       "ocid": "ocds-70d2nz-2450-138-LE26",
@@ -1423,7 +1423,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/add8a520ad00a86fecb3021f/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:593951-62-LP26",
@@ -1437,7 +1437,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=593951-62-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "593951-62-LP26",
       "ocid": "ocds-70d2nz-593951-62-LP26",
@@ -1452,7 +1452,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-18T11:32:47Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-18T11:32:47Z",
       "last_change_at": "2026-12-18T11:32:47Z",
       "content_hash": "fbe02da7757c75750b0e45e98759e575d6c567c54a32b759e8aa4514573fe1b4",
@@ -1464,7 +1464,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/674760ebc8ebee622016daba/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:1219102-8-LP26",
@@ -1574,7 +1574,7 @@
         "internet"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4594-36-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4594-36-LE26",
       "ocid": "ocds-70d2nz-4594-36-LE26",
@@ -1589,7 +1589,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-17T19:41:05Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-17T19:41:05Z",
       "last_change_at": "2026-12-17T19:41:05Z",
       "content_hash": "c172648398678467029b7921c6d5562482ce0694f21a8a92376dd71ff237d685",
@@ -1601,7 +1601,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/4826c4a39de8acb8d31749b0/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:622-84-I226",
@@ -1619,7 +1619,7 @@
         "cloud"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=622-84-I226",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "622-84-I226",
       "ocid": "ocds-70d2nz-622-84-I226",
@@ -1634,7 +1634,7 @@
       "purchase_type": "Licitación Privada Mayor a 5000 (I2)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-17T15:37:26Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-17T15:37:26Z",
       "last_change_at": "2026-12-17T15:37:26Z",
       "content_hash": "c094b0d5d5658b77e54e9d045406446def8c248b3d615b6d3ae5ca4f561c3f3e",
@@ -1646,7 +1646,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/20c0b70830c1b206f4e5db25/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:1067778-6-LE26",
@@ -1705,7 +1705,7 @@
         "satelital"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=758-43-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "758-43-LP26",
       "ocid": "ocds-70d2nz-758-43-LP26",
@@ -1720,7 +1720,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-17T15:37:26Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-17T15:37:26Z",
       "last_change_at": "2026-12-17T15:37:26Z",
       "content_hash": "ec584190730dbc769f5368be6df635e9b05ec76b337f140cc32ea628ce8ffc93",
@@ -1732,7 +1732,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/dc4c5978a26ee810bbb1143f/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:4075-36-LE26",
@@ -1914,7 +1914,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3777-9-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "3777-9-LE26",
       "ocid": "ocds-70d2nz-3777-9-LE26",
@@ -1941,7 +1941,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/0b1b479d19cf245a99a2f8a2/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:4134-59-L126",
@@ -2006,7 +2006,7 @@
         "software"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=577290-8-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "577290-8-LP26",
       "ocid": "ocds-70d2nz-577290-8-LP26",
@@ -2021,7 +2021,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-16T19:17:43Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-16T19:17:43Z",
       "last_change_at": "2026-12-16T19:17:43Z",
       "content_hash": "a0af2c008e1f579c1520ef7999b5c81c5f1de28a611989437cbfa78ac88f1afb",
@@ -2033,7 +2033,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/0999953f18dcd5502517ff7e/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:1202333-132-LP26",
@@ -2137,7 +2137,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2793-168-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2793-168-LE26",
       "ocid": "ocds-70d2nz-2793-168-LE26",
@@ -2164,7 +2164,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/bb8ffa0a101d4a00ac7c3154/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1274565-23-LE26",
@@ -2565,7 +2565,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4414-88-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4414-88-LE26",
       "ocid": "ocds-70d2nz-4414-88-LE26",
@@ -2580,7 +2580,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-15T06:09:22Z",
-      "last_seen_at": "2026-12-23T11:08:23Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-15T06:09:22Z",
       "last_change_at": "2026-12-15T06:09:22Z",
       "content_hash": "3896485f95d0a2cbbf1963c5aef609cbefc62f5851d4097222f054f65ae4b0e7",
@@ -2592,7 +2592,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/8ce78fcbe50a97ac9d10528c/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:3801-37-LE26",
@@ -2774,7 +2774,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=438-64-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "438-64-LE26",
       "ocid": "ocds-70d2nz-438-64-LE26",
@@ -2782,17 +2782,17 @@
       "buyer": "I MUNICIPALIDAD DE SAN RAMON",
       "amount": null,
       "currency": null,
-      "closing_at": "2026-12-24T09:00:00Z",
+      "closing_at": "2026-12-29T09:00:00Z",
       "awarded_at": null,
       "territory": "Región Metropolitana de Santiago",
       "commune": null,
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-15T06:09:22Z",
-      "last_seen_at": "2026-12-23T11:08:23Z",
-      "updated_at": "2026-12-15T06:09:22Z",
-      "last_change_at": "2026-12-15T06:09:22Z",
-      "content_hash": "778bec7a51361b1f5c327c7312eb413c52f09dfe2b0bf2a46e070d553df02aee",
+      "last_seen_at": "2026-12-25T16:14:46Z",
+      "updated_at": "2026-12-25T16:14:46Z",
+      "last_change_at": "2026-12-25T16:14:46Z",
+      "content_hash": "016844d206a05d8539b995e40e1772db521db1966c5ccfe9b97ab57ddaccdb2f",
       "link_check": {
         "checked_at": "2026-12-25T15:11:33Z",
         "status_code": 200,
@@ -2801,7 +2801,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/4da98b0bb22ebb9ba3ec6bd4/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:1641-501-LE26",
@@ -3151,7 +3151,7 @@
         "internet"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4686-39-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4686-39-LE26",
       "ocid": "ocds-70d2nz-4686-39-LE26",
@@ -3166,7 +3166,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-12T02:09:57Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-12T02:09:57Z",
       "last_change_at": "2026-12-12T02:09:57Z",
       "content_hash": "25c59531c51c86e56797b33eb0a3bf0044f8ef235d708b99feffd0f44c5f5278",
@@ -3178,7 +3178,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/9800c985fd00b2a1bdce6867/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:867990-169-LP26",
@@ -3241,7 +3241,7 @@
         "telecom"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2785-102-LE26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2785-102-LE26",
       "ocid": "ocds-70d2nz-2785-102-LE26",
@@ -3268,7 +3268,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/643b8d65cc5b474957897e49/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1057500-101-LE26",
@@ -3710,7 +3710,7 @@
         "satelital"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4406-32-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "4406-32-LP26",
       "ocid": "ocds-70d2nz-4406-32-LP26",
@@ -3725,7 +3725,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-11T02:21:12Z",
-      "last_seen_at": "2026-12-23T11:08:23Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-11T02:21:12Z",
       "last_change_at": "2026-12-11T02:21:12Z",
       "content_hash": "cbcd91fc968e607f173e390ff4cf72e13aa7216c695d8d2ee1c92edfb7ac0a77",
@@ -3737,7 +3737,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/cb71b85fc5f4d8eb509f4325/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:85-32-LR26",
@@ -4054,7 +4054,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5358-19-LE26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "5358-19-LE26",
       "ocid": "ocds-70d2nz-5358-19-LE26",
@@ -4069,7 +4069,7 @@
       "purchase_type": "Licitación Pública Entre 100 y 1000 UTM (LE)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-11T02:21:12Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-11T02:21:12Z",
       "last_change_at": "2026-12-11T02:21:12Z",
       "content_hash": "246b1378e3d4a53022e4354118e34c1962ae5db82423f5df683902b4c751dba9",
@@ -4081,7 +4081,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/998b56f69f0a5ae1b44aa4a9/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:2328-75-LP26",
@@ -4566,7 +4566,7 @@
         "nube"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2831-52-LP26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2831-52-LP26",
       "ocid": "ocds-70d2nz-2831-52-LP26",
@@ -4593,7 +4593,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/e95214464d115b17b2d13bd6/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:2711-60-LE26",
@@ -4648,7 +4648,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2711-59-LP26",
-      "status": "Publicada",
+      "status": "Estado por actualizar",
       "source_state": "ok",
       "procurement_code": "2711-59-LP26",
       "ocid": "ocds-70d2nz-2711-59-LP26",
@@ -4675,7 +4675,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/574ec5d69162742f1161ddb7/",
-      "active_at_last_cut": true
+      "active_at_last_cut": false
     },
     {
       "id": "chilecompra-licitaciones:1057543-85-L126",
@@ -5392,13 +5392,13 @@
       "external_id": "4291-81-LP26",
       "record_type": "licitacion",
       "title": "Adquisición Red Hat OpenShift Platform Plus",
-      "summary": "Adquirir 3 suscripciones 12 meses Red Hat OpenShift Platform Plus Bare Metal Node, Standard 1 Physical Node, incluyendo entrega, activación y asociación a la cuenta institucional en el portal del fabricante, acceso a su soporte y soporte postventa nivel 1 del partner, para asegurar la continuidad, seguridad, actualizaciones y operación de la plataforma de contenedores institucional.",
+      "summary": "Adquirir 3 suscripciones 12 meses Red Hat OpenShift Platform Plus Bare Metal Node, Standard 1 Physical Node, incluyendo entrega, activación y asociación a la cuenta institucional en el portal del fabricante, acceso a su soporte y soporte postventa nivel 1 del partner, para asegurar la continuidad, seguridad, actualizaciones y operación de la plataforma de contenedores institucional. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "published_at": "2026-12-04T18:40:30Z",
       "organization": "UNIVERSIDAD DE ANTOFAGASTA",
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4291-81-LP26",
-      "status": "Estado por actualizar",
+      "status": "Cierre transcurrido; verificar ficha",
       "source_state": "ok",
       "procurement_code": "4291-81-LP26",
       "ocid": "ocds-70d2nz-4291-81-LP26",
@@ -5413,10 +5413,10 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-16T15:01:34Z",
-      "last_seen_at": "2026-12-23T11:08:23Z",
-      "updated_at": "2026-12-16T15:01:34Z",
-      "last_change_at": "2026-12-16T15:01:34Z",
-      "content_hash": "4a1074a86197d2c23e440e4688f5b03672b7b91e52cbf49eb8847a6359515d3d",
+      "last_seen_at": "2026-12-25T16:14:46Z",
+      "updated_at": "2026-12-25T16:14:46Z",
+      "last_change_at": "2026-12-25T16:14:46Z",
+      "content_hash": "2958f9d4524ae50631650300108961ed961643c21fdff314324c21c530795720",
       "link_check": {
         "checked_at": "2026-12-16T18:22:52Z",
         "status_code": 200,
@@ -5820,7 +5820,7 @@
         "conectividad"
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=5895-36-O126",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "5895-36-O126",
       "ocid": "ocds-70d2nz-5895-36-O126",
@@ -5835,7 +5835,7 @@
       "purchase_type": "Licitación Pública MOP (O1)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-14T00:32:28Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-14T00:32:28Z",
       "last_change_at": "2026-12-14T00:32:28Z",
       "content_hash": "9714ece6e46d1337ee077b5ab27403505e201f202bdf8eb9e61ef2e8e6e6c6ce",
@@ -5847,7 +5847,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/3ffa58be7e7e4900393092ae/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:867990-180-L126",
@@ -6759,7 +6759,7 @@
       "category_ids": [],
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=548874-102-LP26",
-      "status": "Estado por actualizar",
+      "status": "Publicada",
       "source_state": "ok",
       "procurement_code": "548874-102-LP26",
       "ocid": "ocds-70d2nz-548874-102-LP26",
@@ -6774,7 +6774,7 @@
       "purchase_type": "Licitación Pública Mayor 1000 UTM (LP)",
       "data_format": "OCDS público",
       "first_seen_at": "2026-12-16T15:01:34Z",
-      "last_seen_at": "2026-12-24T16:09:11Z",
+      "last_seen_at": "2026-12-25T16:14:46Z",
       "updated_at": "2026-12-16T15:01:34Z",
       "last_change_at": "2026-12-16T15:01:34Z",
       "content_hash": "b06ce8e15ad75b735679b214fdf7bb2b80fd9994cc78ce30fac6d4c4043cc1ce",
@@ -6786,7 +6786,7 @@
       },
       "editorial_status": "pending_review",
       "detail_url": "registro/bd31b0b6994b1a58ca55e879/",
-      "active_at_last_cut": false
+      "active_at_last_cut": true
     },
     {
       "id": "chilecompra-licitaciones:2785-112-LE26",

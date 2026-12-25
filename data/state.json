@@ -4090,7 +4090,28 @@
     },
     "diario-oficial:v3:index:19-12-2026": {
       "last_modified": "Fri, 25 Dec 2026 12:52:18 -03"
-    }
+    },
+    "chilecompra-licitaciones:ocds-list:2026-12:20261225131446:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4291-81-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:438-64-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4406-32-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4414-88-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4594-36-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4686-39-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4686-42-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4686-43-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:4735-29-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:5048-97-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:5358-19-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:548874-102-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:577290-8-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:584264-80-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:587-48-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:5895-36-O126": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:593951-62-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:622-84-I226": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:622-86-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2026-12:20261225131446:758-43-LP26": {}
   },
   "sources": {
     "camara-open-data": {
@@ -4735,17 +4756,17 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2026-12-25T10:39:24Z",
+      "last_attempt_at": "2026-12-25T16:14:46Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-25T10:39:24Z",
+      "last_success_at": "2026-12-25T16:14:46Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
-      "items_seen": 21,
+      "items_seen": 20,
       "rss_diagnostics": null,
-      "items_new": 1,
-      "items_updated": 5,
+      "items_new": 0,
+      "items_updated": 2,
       "error": null
     },
     "senado-agenda": {
@@ -5649,7 +5670,7 @@
       "refresh_cursor": 0
     },
     "2026-12": {
-      "total": 6506,
+      "total": 6507,
       "seen": [
         "1395-80-LE26",
         "1278-24-LE26",
@@ -7371,7 +7392,7 @@
         "4023-42-LE26"
       ],
       "pending": [],
-      "refresh_cursor": 41
+      "refresh_cursor": 61
     }
   },
   "official_channel_state": {
