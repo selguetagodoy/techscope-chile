@@ -3,10 +3,10 @@
     "report_id": "20261225-daily",
     "kind": "daily",
     "title": "Corte del 25 de diciembre",
-    "generated_at": "2026-12-25T17:36:18Z",
+    "generated_at": "2026-12-25T19:45:00Z",
     "timezone": "America/Santiago",
-    "period_start": "2026-12-24T17:36:18Z",
-    "period_end": "2026-12-25T17:36:18Z",
+    "period_start": "2026-12-24T19:45:00Z",
+    "period_end": "2026-12-25T19:45:00Z",
     "coverage": "cobertura parcial",
     "record_ids": [
       "pisapapeles-rss:https://pisapapeles.net/?p=281324"
@@ -18,10 +18,8 @@
       "Ley 21.866 · arts. 94–96",
       "REX SII 174/2026"
     ],
-    "agenda_item_count": 1,
-    "agenda_ids": [
-      "agenda-0de7c615de333340"
-    ],
+    "agenda_item_count": 0,
+    "agenda_ids": [],
     "record_item_count": 1,
     "regulatory_item_count": 5,
     "item_count": 6,

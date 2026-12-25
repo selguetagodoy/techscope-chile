@@ -13,16 +13,40 @@
       "checked_on": "2026-12-04"
     },
     {
-      "id": "tdlc-nc-556-25-audiencia",
+      "id": "tdlc-nc-556-26-escritos-20270104",
       "organization": "TDLC",
-      "title": "Audiencia pública · Rol NC 556-25 · límites de tenencia de espectro",
-      "kind": "Audiencia pública",
-      "closing_date": "2026-12-30",
+      "title": "Plazo escritos sobre antecedentes ya ofrecidos · NC 556-26",
+      "kind": "Plazo procesal",
+      "closing_date": "2027-01-04",
       "date_basis": "explicit",
-      "url": "https://www.tdlc.cl/causa-rol-nc-n-556-25-tdlc-fija-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019-sobre/",
-      "evidence": "Aviso TDLC del 12/11/2026: audiencia fijada para el 30 de diciembre.",
+      "url": "https://www.tdlc.cl/wp-content/uploads/2026/12/NC_556-26.pdf",
+      "evidence": "Resolución firmada 23/12: no admite nuevos antecedentes; permite escritos sobre antecedentes ya ofrecidos hasta el 4 de enero inclusive.",
       "sector": "telecomunicaciones",
-      "checked_on": "2026-11-29"
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "senado-ia-indicaciones-20270108",
+      "organization": "Senado",
+      "title": "Cierre indicaciones · proyecto de ley sobre inteligencia artificial",
+      "kind": "Plazo legislativo",
+      "closing_date": "2027-01-08",
+      "date_basis": "explicit",
+      "url": "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
+      "evidence": "Sala aprobó la idea de legislar y fijó plazo para indicaciones al 8 de enero. No implica aprobación particular.",
+      "sector": "ia-datos",
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "cmf-sfa-cuestionarios-20270111",
+      "organization": "CMF",
+      "title": "Entrega cuestionarios solicitados a entidades · SFA",
+      "kind": "Plazo informado",
+      "closing_date": "2027-01-11",
+      "date_basis": "explicit",
+      "url": "https://www.cmfchile.cl/cmf/prensa/Comunicados/115800:CMF-inicia-consulta-publica-sobre-ajustes-normativos-y-tecnicos-al-Sistema-de-Finanzas-Abiertas",
+      "evidence": "Comunicado 22/12 mantiene fecha de cuestionarios dirigidos a entidades; no es el plazo general de consulta ni estudios Anexo 4.",
+      "sector": "economia-digital",
+      "checked_on": "2026-12-25"
     },
     {
       "id": "subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc",
@@ -33,6 +57,18 @@
       "date_basis": "extracted",
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/",
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original."
+    },
+    {
+      "id": "cmf-ncg514-consulta-cierre-20270119",
+      "organization": "CMF",
+      "title": "Cierre consulta pública · modificación NCG 514 y Anexo Técnico 3",
+      "kind": "Consulta pública",
+      "closing_date": "2027-01-19",
+      "date_basis": "explicit",
+      "url": "https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramite.php",
+      "evidence": "Portal de normativa en consulta: publicación 22/12/2026; plazo recepción comentarios 19/01/2027. Propuesta, no norma definitiva.",
+      "sector": "economia-digital",
+      "checked_on": "2026-12-25"
     },
     {
       "id": "proteccion-datos-vigencia-2027",

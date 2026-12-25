@@ -1,8 +1,117 @@
 {
-  "generated_at": "2026-12-25T15:41-03:00",
+  "generated_at": "2026-12-25T16:45-03:00",
   "verified_on": "2026-12-25",
-  "item_count": 39,
+  "item_count": 42,
   "items": [
+    {
+      "id": "REX SII 180/2026",
+      "instrument_id": "REX SII 180/2026",
+      "title": "SII deniega acceso automatizado a la API de Inicio de Actividades de una plataforma en prelanzamiento",
+      "instrument_number": "180/2026",
+      "instrument_type": "Resolución exenta SII; decisión particular",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-22",
+      "effective_date": null,
+      "date_label": "Fecha del acto según índice oficial SII; resolución publicada en portal institucional",
+      "status": "Resolución particular; nueva solicitud posible tras acreditar actividad efectiva",
+      "sector": "economia-digital",
+      "subjects": [
+        "Intermediación digital",
+        "Formalización tributaria",
+        "API",
+        "Comercio electrónico"
+      ],
+      "scope": "Operadores de intermediación digital que solicitan acceso a la API de Inicio de Actividades",
+      "summary": "El SII denegó la solicitud de Experio SpA porque sus reservas pagadas seguían cerradas y no acreditó explotación comercial efectiva. La resolución 164 del 23 de noviembre aplicó un criterio similar a PriviRooms. No constituye prohibición de operar ni crea una exigencia universal. La REX 99/2025 permite verificar individualmente el RUT o por API previa autorización u otros medios disponibles. La REX 117/2025 restringe el uso de la API a las finalidades tributarias previstas en los artículos 68 y 89.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SII 164/2026",
+        "REX SII 99/2025",
+        "REX SII 117/2025",
+        "Circular 38/2025"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso164.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso99.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso117.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/res_ind2026.htm"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso180.pdf",
+      "verified_on": "2026-12-25",
+      "validation_status": "Texto de las cuatro resoluciones cotejado; decisión particular, no norma de alcance general.",
+      "date_basis": "Fecha del acto según índice oficial SII; resolución publicada en portal institucional",
+      "calendar_event": null
+    },
+    {
+      "id": "REX SII 181/2026",
+      "instrument_id": "REX SII 181/2026",
+      "title": "SII amplía dispensa municipal de acreditación de inicio de actividades para ferias libres",
+      "instrument_number": "181/2026",
+      "instrument_type": "Resolución exenta SII",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-22",
+      "effective_date": null,
+      "date_label": "Fecha del acto firmado; extracto en Diario Oficial pendiente de cotejo",
+      "status": "Firmada; vigencia desde publicación en Diario Oficial aún no verificada",
+      "sector": "economia-digital",
+      "subjects": [
+        "Medios de pago",
+        "Formalización tributaria",
+        "Ferias libres"
+      ],
+      "scope": "Municipios y comerciantes personas naturales de ferias libres; continuidad del régimen especial",
+      "summary": "La REX 181 del 22 de diciembre amplía hasta el 30 de junio de 2027 la dispensa municipal de exigir inicio de actividades para otorgar permisos o patentes a personas naturales comprendidas en el régimen de ferias libres. Sustituye la REX 79/2026 y mantiene lo no modificado de REX 179/2025. El acto no modifica el impuesto sustitutivo de 1,5% ni las obligaciones de retención de los medios de pago autorizados. La entrada en vigor está condicionada a publicación en el Diario Oficial.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.745",
+        "REX SII 179/2025",
+        "REX SII 79/2026"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/destacados/ferias_libres/index_ferias.html"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso181.pdf",
+      "verified_on": "2026-12-25",
+      "validation_status": "Resolución firmada y régimen vigente cotejados; publicación DO no acreditada.",
+      "date_basis": "Fecha del acto firmado; extracto en Diario Oficial pendiente de cotejo",
+      "calendar_event": null
+    },
+    {
+      "id": "TDLC NC 556-26",
+      "instrument_id": "TDLC NC 556-26",
+      "title": "TDLC reprograma audiencia sobre límites de tenencia de espectro radioeléctrico",
+      "instrument_number": "NC 556-26",
+      "instrument_type": "Resolución judicial de reprogramación",
+      "authority": "Tribunal de Defensa de la Libre Competencia",
+      "publication_date": null,
+      "reference_date": "2026-12-23",
+      "effective_date": null,
+      "date_label": "Fecha de la resolución firmada; aviso institucional del 24/12",
+      "status": "Procedimiento no contencioso; audiencia 15/01/2027 a las 09:30",
+      "sector": "telecomunicaciones",
+      "subjects": [
+        "Espectro radioeléctrico",
+        "Telecomunicaciones",
+        "Libre competencia"
+      ],
+      "scope": "Solicitud de Entel de modificación de la Resolución N.º 59/2019",
+      "summary": "La resolución del 23 de diciembre (Rol NC 556-26) suspende la audiencia prevista para el 30 de diciembre y fija el 15 de enero de 2027 a las 09:30. No admite nuevos antecedentes; admite escritos sobre los ya ofrecidos hasta el 4 de enero inclusive. Quienes hayan aportado antecedentes oportunamente y deseen intervenir deberán anunciarse por escrito con 24 horas de anticipación. Ordena a FNE publicar extracto en el Diario Oficial hasta el 28 de diciembre. No resuelve el fondo ni modifica límites de tenencia de espectro.",
+      "deadline": null,
+      "related_instruments": [
+        "Resolución TDLC 59/2019",
+        "DL 211 art. 31"
+      ],
+      "related_urls": [
+        "https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/"
+      ],
+      "url": "https://www.tdlc.cl/wp-content/uploads/2026/12/NC_556-26.pdf",
+      "verified_on": "2026-12-25",
+      "validation_status": "Resolución firmada cotejada; su resuelvo distingue escritos de antecedentes nuevos. Sin fallo de fondo.",
+      "date_basis": "Fecha de la resolución firmada; aviso institucional del 24/12",
+      "calendar_event": null
+    },
     {
       "id": "Boletín 18.990-15",
       "instrument_id": "Boletín 18.990-15",
@@ -504,34 +613,38 @@
     {
       "id": "S 2778-05",
       "instrument_id": "S 2778-05",
-      "title": "Comisiones unidas aprueban la nómina para la Agencia de Protección de Datos Personales",
+      "title": "Nómina para la Agencia de Protección de Datos Personales queda a la espera de decisión de Sala",
       "instrument_number": "S 2778-05",
       "instrument_type": "Solicitud de acuerdo del Senado",
       "authority": "Senado · Comisiones unidas de Constitución y Economía",
       "publication_date": null,
-      "reference_date": "2026-12-16",
+      "reference_date": "2026-12-22",
       "effective_date": null,
-      "date_label": "Acuerdo registrado en sesión oficial del Senado",
-      "status": "Aprobado en comisiones; pasa a Sala",
+      "date_label": "Último trámite registrado en Cuenta del Senado",
+      "status": "Discusión única; informe en Cuenta y actualización de urgencia; acuerdo de Sala pendiente",
       "sector": "ia-datos",
       "subjects": [
         "Instalación de la Agencia",
         "Consejo Directivo"
       ],
       "scope": "Instalación del primer Consejo Directivo de la Agencia",
-      "summary": "El 16 de diciembre las comisiones unidas aprobaron la propuesta presidencial de cinco integrantes y la despacharon a la Sala del Senado. El acuerdo de comisión no equivale a la designación definitiva.",
+      "summary": "Las comisiones unidas aprobaron la propuesta presidencial de cinco integrantes el 16 de diciembre. El informe se recibió y se dio cuenta el 21; el 22 se dio cuenta de un oficio que retira y hace presente urgencia. La ficha oficial mantiene discusión única, sin votación de Sala registrada al 25. La Ley 21.855 exige aprobar la nómina como unidad por dos tercios de los senadores en ejercicio; el nombramiento se entiende adoptado desde el acuerdo del Senado, con decreto formalizador posterior. No hay nombramiento acreditado.",
       "deadline": null,
       "related_instruments": [
         "Ley 21.719",
         "Ley 21.855"
       ],
       "related_urls": [
-        "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087"
+        "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Constituci%C3%B3n%2C+Legislaci%C3%B3n%2C+Justicia+y+Reglamento+y+de+Econom%C3%ADa%2C+unidas&desde=0&fecha=16%2F12%2F2026&hasta=0&idcomision=264&idpunto=nada&idsesion=23305&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
+        "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087",
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf",
+        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/sesiones-de-sala/10361",
+        "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/sesiones-de-sala/10363"
       ],
-      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=sesiones_celebradas&ano=2026&comi_nombre=de+Constituci%C3%B3n%2C+Legislaci%C3%B3n%2C+Justicia+y+Reglamento+y+de+Econom%C3%ADa%2C+unidas&desde=0&fecha=16%2F12%2F2026&hasta=0&idcomision=264&idpunto=nada&idsesion=23305&inicio=09%3A30&legi=0&listado=2&lugar=&mo=comisiones&termino=&tipo=3",
-      "verified_on": "2026-12-16",
-      "validation_status": "Acuerdo de comisión verificado en el registro oficial; pendiente de decisión de Sala.",
-      "date_basis": "Acuerdo registrado en sesión oficial del Senado",
+      "url": "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087",
+      "verified_on": "2026-12-25",
+      "validation_status": "Ficha oficial consultada el 25/12; sin registro de votación de Sala; contenido del oficio no recuperado.",
+      "date_basis": "Último trámite registrado en Cuenta del Senado",
       "calendar_event": null
     },
     {
@@ -846,15 +959,17 @@
         "Instalación de la Agencia y sujetos del régimen de datos"
       ],
       "scope": "Instalación de la Agencia y sujetos del régimen de datos",
-      "summary": "Posterga la vigencia al 15 de octubre de 2027; amplía el Consejo Directivo a cinco integrantes.",
+      "summary": "Fija la entrada en vigencia general del régimen de datos al 15 de octubre de 2027 y amplía el Consejo Directivo a cinco integrantes. Para su primera designación la nómina presidencial se vota conjuntamente por dos tercios de los senadores en ejercicio. Si se rechaza, debe presentarse una nueva propuesta dentro de 15 días desde la remisión del oficio del Senado. Los nombramientos se entienden adoptados desde el acuerdo del Senado; se suprime la cláusula previa de aprobación por omisión del pronunciamiento.",
       "deadline": "2027-10-15",
       "related_instruments": [
         "Ley 21.719"
       ],
-      "related_urls": [],
+      "related_urls": [
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"
+      ],
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
-      "verified_on": "2026-11-28",
-      "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+      "verified_on": "2026-12-25",
+      "validation_status": "Texto promulgado cotejado en Diario Oficial CVE 2907953.",
       "date_basis": "Publicación en Diario Oficial",
       "calendar_event": null
     },
@@ -869,13 +984,13 @@
       "reference_date": "2026-11-23",
       "effective_date": null,
       "date_label": "Fecha de publicación de ley y plazo transitorio de 10 días; ingreso de la propuesta verificado el 1 de diciembre",
-      "status": "Nómina ingresada; comisiones aprobaron el 16/12; pendiente acuerdo de Sala",
+      "status": "Nómina ingresada; informe en Cuenta; pendiente discusión única de Sala",
       "sector": "ia-datos",
       "subjects": [
         "Instalación institucional"
       ],
       "scope": "Instalación institucional",
-      "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. El plazo de recepción de observaciones ciudadanas terminó el 12 de diciembre. Las comisiones unidas de Constitución y Economía aprobaron la propuesta el 16 de diciembre y la despacharon a Sala. No se ha acreditado aún acuerdo de Sala ni nombramiento definitivo.",
+      "summary": "El Ejecutivo ingresó cinco nombres el 1 de diciembre (S 2.778-05); el Senado dio cuenta el día 2. El plazo de recepción de observaciones ciudadanas terminó el 12 de diciembre. Las comisiones unidas de Constitución y Economía aprobaron la propuesta el 16 de diciembre y la despacharon a Sala. No se ha acreditado aún acuerdo de Sala ni nombramiento definitivo. El informe se dio cuenta el 21/12 y el 22/12 se registró oficio de urgencia; sigue en discusión única sin votación de Sala al 25/12.",
       "deadline": "2026-12-03",
       "related_instruments": [
         "Ley 21.719",
@@ -884,11 +999,12 @@
       "related_urls": [
         "https://www.senado.cl/actividad-legislativa/informacion-legislativa/asuntos-exclusivos-del-senado/3087",
         "https://www.senado.cl/nombramientos",
-        "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+        "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1",
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/23/44606/01/2907953.pdf"
       ],
       "url": "https://www.bcn.cl/leychile/navegar?idNorma=1230520",
-      "verified_on": "2026-12-24",
-      "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
+      "verified_on": "2026-12-25",
+      "validation_status": "Ley y ficha oficial del Senado cotejadas; no consta acuerdo de Sala.",
       "date_basis": "Fecha de publicación de ley y plazo transitorio de 10 días; ingreso de la propuesta verificado el 1 de diciembre",
       "calendar_event": {
         "id": "primera-propuesta-consejeros-datos-2026",
