@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-24T16:40:08-03:00",
+    "captured_at": "2026-12-25T07:39:24-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -982,6 +982,34 @@
   ],
   "ai_framework": [
     {
+      "id": "Boletín 18.990-15",
+      "title": "Moción propone alertas individualizadas sobre reservas aéreas y seguridad digital aeroportuaria",
+      "sector": "ia-datos",
+      "kind": "Proyecto de ley",
+      "instrument_number": "18.990-15",
+      "instrument_type": "Moción parlamentaria",
+      "authority": "Congreso Nacional · Senado",
+      "status": "Primer trámite constitucional; no es una exigencia vigente",
+      "scope": "Empresas de transporte aéreo y concesionarias de aeropuertos; datos de reservas y seguridad operacional",
+      "subjects": [
+        "Protección de datos personales",
+        "Interoperabilidad",
+        "Transporte aéreo",
+        "Reservas digitales"
+      ],
+      "summary": "Propone modificar el art. 90 ter del Código Aeronáutico para que las empresas aéreas informen, ante requerimiento legal individualizado de persona y vuelo o período, los eventos de reserva o pasaje registrados por ellas o sus agentes en 15 minutos, para itinerarios que incluyan un aeropuerto chileno. Excluye datos de pagos, facturación y contacto; no permite consultas masivas ni restricciones de viaje por sí sola. La obligación y sanciones se dirigen a empresas de transporte aéreo; no establece un deber general directo para plataformas de reservas. Incluye gemelos digitales de concesionarias con resguardos de datos y sin perfilamiento automatizado de pasajeros. Vigencia propuesta de seis meses desde eventual publicación para alertas aéreas y doce meses para las obligaciones concesionarias señaladas.",
+      "date": "2026-12-21",
+      "source_date_basis": "Ingreso de moción en Senado",
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18990-15&prmID=19673",
+      "related_urls": [
+        "https://www.camara.cl/verDoc.aspx?prmID=19220&prmTIPO=INICIATIVA"
+      ],
+      "verified_on": "2026-12-25",
+      "publication_date": null,
+      "effective_date": null,
+      "validation_status": "Moción íntegra cotejada; primer trámite constitucional."
+    },
+    {
       "sector": "ia-datos",
       "kind": "Ley",
       "id": "Ley 21.866 · arts. 41–42",
@@ -997,7 +1025,7 @@
       "verified_on": "2026-12-24",
       "instrument_number": "21.866 · arts. 41–42",
       "instrument_type": "Ley de reajuste del sector público",
-      "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "source_date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "subjects": [
         "Gobierno digital",
         "Estadísticas",
@@ -1026,7 +1054,7 @@
       "verified_on": "2026-12-24",
       "instrument_number": "21.866 · arts. 94–96",
       "instrument_type": "Ley de reajuste del sector público",
-      "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "source_date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "subjects": [
         "Gobierno digital",
         "Domicilio digital",
@@ -1057,7 +1085,7 @@
       "verified_on": "2026-12-24",
       "instrument_number": "21.866 · arts. 115–117",
       "instrument_type": "Ley de reajuste del sector público",
-      "source_date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+      "source_date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
       "subjects": [
         "Gobierno digital",
         "Interoperabilidad",
@@ -1159,7 +1187,7 @@
       ],
       "summary": "La resolución de 3 de diciembre, publicada el 23 de diciembre de 2026, designa a la comisario Erika Hormazábal Araya como delegada de protección de datos personales. Establece independencia técnica, colaboración institucional y facultad de informar riesgos críticos a la Inspectoría General y al Director General; prevé enlace con la Agencia y publicación de mecanismos de contacto para titulares. Es una medida de organización interna en el marco de las leyes 21.719 y 21.855, no la constitución del Consejo Directivo de la Agencia ni una nueva obligación general para empresas.",
       "date": "2026-12-23",
-      "source_date_basis": "Publicación en el Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
+      "source_date_basis": "Publicación en Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
       "verified_on": "2026-12-23",
       "publication_date": "2026-12-23",
@@ -7796,7 +7824,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-24T16:40:08-03:00",
+    "captured_at": "2026-12-25T07:39:24-03:00",
     "observations": [
       {
         "period": "2026-08",

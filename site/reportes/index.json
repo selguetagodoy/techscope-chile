@@ -1,5 +1,40 @@
 [
   {
+    "report_id": "20261225-daily",
+    "kind": "daily",
+    "title": "Corte del 25 de diciembre",
+    "generated_at": "2026-12-25T10:42:35Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-24T10:42:35Z",
+    "period_end": "2026-12-25T10:42:35Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "tdlc-news:https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/",
+      "pisapapeles-rss:https://pisapapeles.net/?p=281324",
+      "diario-oficial:CVE-2922090",
+      "press-special-veredictum:https://veredictum.cl/academia-egresados-de-derecho-usach-reciben-asesoria-para-titularse-us/"
+    ],
+    "regulatory_item_ids": [
+      "Boletín 18.940-05 · apuestas en línea",
+      "Ley 21.866 · arts. 115–117",
+      "Ley 21.866 · arts. 41–42",
+      "Ley 21.866 · arts. 94–96",
+      "REX SII 174/2026"
+    ],
+    "agenda_item_count": 1,
+    "agenda_ids": [
+      "agenda-0de7c615de333340"
+    ],
+    "record_item_count": 4,
+    "regulatory_item_count": 5,
+    "item_count": 9,
+    "markdown_url": "reportes/2026/12/20261225-daily.md",
+    "text_url": "reportes/2026/12/20261225-daily.txt",
+    "html_url": "reportes/2026/12/20261225-daily.html",
+    "csv_url": "reportes/2026/12/20261225-daily.csv",
+    "pdf_url": "reportes/2026/12/20261225-daily.pdf"
+  },
+  {
     "report_id": "20261224-daily",
     "kind": "daily",
     "title": "Corte del 24 de diciembre",

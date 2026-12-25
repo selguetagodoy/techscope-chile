@@ -1,8 +1,40 @@
 {
-  "generated_at": "2026-12-25T07:22-03:00",
-  "verified_on": "2026-12-24",
-  "item_count": 38,
+  "generated_at": "2026-12-25T07:42-03:00",
+  "verified_on": "2026-12-25",
+  "item_count": 39,
   "items": [
+    {
+      "id": "Boletín 18.990-15",
+      "instrument_id": "Boletín 18.990-15",
+      "title": "Moción propone alertas individualizadas sobre reservas aéreas y seguridad digital aeroportuaria",
+      "instrument_number": "18.990-15",
+      "instrument_type": "Moción parlamentaria",
+      "authority": "Congreso Nacional · Senado",
+      "publication_date": null,
+      "reference_date": "2026-12-21",
+      "effective_date": null,
+      "date_label": "Ingreso de moción en Senado",
+      "status": "Primer trámite constitucional; no es una exigencia vigente",
+      "sector": "ia-datos",
+      "subjects": [
+        "Protección de datos personales",
+        "Interoperabilidad",
+        "Transporte aéreo",
+        "Reservas digitales"
+      ],
+      "scope": "Empresas de transporte aéreo y concesionarias de aeropuertos; datos de reservas y seguridad operacional",
+      "summary": "Propone modificar el art. 90 ter del Código Aeronáutico para que las empresas aéreas informen, ante requerimiento legal individualizado de persona y vuelo o período, los eventos de reserva o pasaje registrados por ellas o sus agentes en 15 minutos, para itinerarios que incluyan un aeropuerto chileno. Excluye datos de pagos, facturación y contacto; no permite consultas masivas ni restricciones de viaje por sí sola. La obligación y sanciones se dirigen a empresas de transporte aéreo; no establece un deber general directo para plataformas de reservas. Incluye gemelos digitales de concesionarias con resguardos de datos y sin perfilamiento automatizado de pasajeros. Vigencia propuesta de seis meses desde eventual publicación para alertas aéreas y doce meses para las obligaciones concesionarias señaladas.",
+      "deadline": null,
+      "related_instruments": [],
+      "related_urls": [
+        "https://www.camara.cl/verDoc.aspx?prmID=19220&prmTIPO=INICIATIVA"
+      ],
+      "url": "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=18990-15&prmID=19673",
+      "verified_on": "2026-12-25",
+      "validation_status": "Moción íntegra cotejada; primer trámite constitucional.",
+      "date_basis": "Ingreso de moción en Senado",
+      "calendar_event": null
+    },
     {
       "id": "Ley 21.866 · arts. 41–42",
       "instrument_id": "Ley 21.866 · arts. 41–42",
@@ -10,10 +42,10 @@
       "instrument_number": "21.866 · arts. 41–42",
       "instrument_type": "Ley de reajuste del sector público",
       "authority": "Congreso Nacional · Ministerio de Hacienda",
-      "publication_date": null,
+      "publication_date": "2026-12-24",
       "reference_date": "2026-12-24",
       "effective_date": "2027-03-01",
-      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "date_label": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "status": "Publicada; traspaso legal desde 01/03/2027",
       "sector": "ia-datos",
       "subjects": [
@@ -32,7 +64,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=12",
       "verified_on": "2026-12-24",
       "validation_status": "Texto publicado cotejado; implementación futura.",
-      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "calendar_event": null
     },
     {
@@ -42,10 +74,10 @@
       "instrument_number": "21.866 · arts. 94–96",
       "instrument_type": "Ley de reajuste del sector público",
       "authority": "Congreso Nacional · Ministerio de Hacienda",
-      "publication_date": null,
+      "publication_date": "2026-12-24",
       "reference_date": "2026-12-24",
       "effective_date": null,
-      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "date_label": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "status": "Publicada; implementación gradual 2027–2029",
       "sector": "ia-datos",
       "subjects": [
@@ -66,7 +98,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=32",
       "verified_on": "2026-12-24",
       "validation_status": "Texto publicado cotejado; implementación futura.",
-      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
+      "date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757",
       "calendar_event": null
     },
     {
@@ -76,10 +108,10 @@
       "instrument_number": "21.866 · arts. 115–117",
       "instrument_type": "Ley de reajuste del sector público",
       "authority": "Ministerio de Hacienda · Servicio de Tesorerías",
-      "publication_date": null,
+      "publication_date": "2026-12-24",
       "reference_date": "2026-12-24",
       "effective_date": null,
-      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+      "date_label": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
       "status": "Publicada; artículos 115 y 116 con vigencia diferida seis meses",
       "sector": "ia-datos",
       "subjects": [
@@ -101,7 +133,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=40",
       "verified_on": "2026-12-24",
       "validation_status": "Texto publicado cotejado; instrucciones de Tesorerías pendientes.",
-      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
+      "date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 40–41",
       "calendar_event": null
     },
     {
@@ -111,10 +143,10 @@
       "instrument_number": "174/2026",
       "instrument_type": "Resolución exenta SII; nómina anual",
       "authority": "Servicio de Impuestos Internos",
-      "publication_date": null,
+      "publication_date": "2026-12-24",
       "reference_date": "2026-12-24",
       "effective_date": "2027-01-01",
-      "date_label": "Extracto en Diario Oficial edición 44.632 CVE 2920982; acto de 15/12/2026",
+      "date_label": "Publicación en Diario Oficial (extracto), edición 44.632 CVE 2920982; acto de 15/12/2026",
       "status": "Extracto publicado; nómina rige desde el 1 de enero de 2027",
       "sector": "economia-digital",
       "subjects": [
@@ -135,7 +167,7 @@
       "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso174.pdf",
       "verified_on": "2026-12-24",
       "validation_status": "Extracto y texto íntegro con anexo cotejados.",
-      "date_basis": "Extracto en Diario Oficial edición 44.632 CVE 2920982; acto de 15/12/2026",
+      "date_basis": "Publicación en Diario Oficial (extracto), edición 44.632 CVE 2920982; acto de 15/12/2026",
       "calendar_event": null
     },
     {
@@ -252,10 +284,10 @@
       "instrument_number": "348",
       "instrument_type": "Resolución exenta de la Policía de Investigaciones de Chile",
       "authority": "Policía de Investigaciones de Chile",
-      "publication_date": null,
+      "publication_date": "2026-12-23",
       "reference_date": "2026-12-23",
       "effective_date": null,
-      "date_label": "Publicación en el Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
+      "date_label": "Publicación en Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
       "status": "Resolución publicada; implementación institucional",
       "sector": "ia-datos",
       "subjects": [
@@ -271,7 +303,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
       "verified_on": "2026-12-23",
       "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
-      "date_basis": "Publicación en el Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
+      "date_basis": "Publicación en Diario Oficial, edición 44.631, CVE 2919972; acto dictado 03/12/2026",
       "calendar_event": null
     },
     {
@@ -281,10 +313,10 @@
       "instrument_number": "21.866 · arts. 100 y 101",
       "instrument_type": "Ley de reajuste del sector público",
       "authority": "Congreso Nacional",
-      "publication_date": null,
+      "publication_date": "2026-12-24",
       "reference_date": "2026-12-24",
       "effective_date": "2026-12-24",
-      "date_label": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
+      "date_label": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
       "status": "Publicada; artículo 101 vigente desde 24/12/2026; publicidad con vigencia diferida tres meses",
       "sector": "economia-digital",
       "subjects": [
@@ -304,7 +336,7 @@
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=33",
       "verified_on": "2026-12-24",
       "validation_status": "Texto publicado cotejado, incluida vigencia diferenciada de ambos artículos.",
-      "date_basis": "Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
+      "date_basis": "Publicación en Diario Oficial edición extraordinaria 44.632-B, CVE 2924757, pp. 33–34",
       "calendar_event": null
     },
     {
@@ -358,16 +390,17 @@
         "Evaluación ambiental",
         "Ley N.º 19.300"
       ],
-      "scope": "Proyectos de centros de procesamiento y almacenamiento de datos que cumplan los requisitos de la iniciativa",
-      "summary": "El registro legislativo del Senado consigna el ingreso de una moción que propone someter al Sistema de Evaluación de Impacto Ambiental (SEIA) a los proyectos de centros de procesamiento y almacenamiento de datos que cumplan los requisitos que indica. El ingreso de la moción no modifica los permisos ni las reglas ambientales vigentes. Esta ficha no atribuye umbrales ni efectos sobre proyectos específicos sin verificar el articulado.",
+      "scope": "Centros con potencia eléctrica instalada o capacidad máxima de conexión a red igual o superior a 3 MW, incluidas obras anexas",
+      "summary": "La moción, ingresada el 18 de diciembre al Senado, propone incorporar un literal t) al artículo 10 de la Ley 19.300: centros de datos con potencia instalada o capacidad máxima de conexión a red de al menos 3 MW, incluidos respaldo energético, combustibles, refrigeración, subestaciones y conexiones. La vía de evaluación seguiría determinada conforme al artículo 11; no supone automáticamente un estudio de impacto ambiental ni modifica actualmente permisos o RCA. No es una exigencia vigente.",
       "deadline": null,
       "related_instruments": [],
       "related_urls": [
-        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19662&prmBOLETIN=18983-12"
+        "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=19662&prmBOLETIN=18983-12",
+        "https://www.camara.cl/verDoc.aspx?prmID=19209&prmTIPO=INICIATIVA#page=9"
       ],
       "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18983-12",
-      "verified_on": "2026-12-21",
-      "validation_status": "Referencia oficial; revisar vigencia y aplicabilidad en la fuente.",
+      "verified_on": "2026-12-25",
+      "validation_status": "Texto de la moción cotejado; primer trámite constitucional.",
       "date_basis": "Fecha de ingreso en el registro legislativo del Senado",
       "calendar_event": null
     },

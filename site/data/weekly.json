@@ -1,11 +1,23 @@
 {
-  "generated_at": "2026-12-25T10:22:24Z",
-  "period_start": "2026-12-18T10:22:24Z",
-  "period_end": "2026-12-25T10:22:24Z",
+  "generated_at": "2026-12-25T10:42:36Z",
+  "period_start": "2026-12-18T10:42:36Z",
+  "period_end": "2026-12-25T10:42:36Z",
   "coverage": "parcial",
-  "item_count": 42,
+  "item_count": 44,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
+    {
+      "id": "regulatory-Ley 21.866 · arts. 41–42",
+      "title": "Ley 21.866 · arts. 41–42 · Subsecretaría de Turismo asumirá la función estadística sectorial de Sernatur",
+      "summary": "Desde el 1 de marzo de 2027 se traspasan las funciones estadísticas de Sernatur a la Subsecretaría de Turismo, incluidos derechos, obligaciones, licencias, plataformas, sistemas y contratos continuados. La Subsecretaría elaborará y publicará estadísticas sectoriales, sin perjuicio de atribuciones del INE, y podrá requerir antecedentes conforme al art. 12 numeral 8 de la Ley 20.423, resguardando secreto estadístico y protección de datos. Sernatur mantiene el registro de prestadores y transmitirá la información para estadísticas. Se exige inventario conjunto dentro de treinta días del traspaso. No crea automáticamente una obligación general de reporte para plataformas privadas de reservas.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=12",
+      "organization": "Congreso Nacional · Ministerio de Hacienda",
+      "published_at": "2026-12-24",
+      "last_change_at": null,
+      "editorial_status": null,
+      "record_type": "norma",
+      "regulatory_item": true
+    },
     {
       "id": "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
       "title": "Proyecto de ley de Inteligencia Artificial avanza en el Senado: parlamentarios aprueban la idea de legislar",
@@ -88,18 +100,6 @@
       "last_change_at": "2026-12-21T19:34:40Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "diario-oficial:CVE-2919483",
-      "title": "Decreto exento número 1.358, de 2026.- Otorga concesión de servicio intermedio de telecomunicaciones a la empresa Inversiones del Suelo Chileno Limitada",
-      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/18/44627/02/2919483.pdf",
-      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
-      "published_at": "2026-12-18T12:00:00Z",
-      "last_change_at": "2026-12-18T19:34:35Z",
-      "editorial_status": "source_validated",
-      "record_type": "norma",
       "regulatory_item": null
     }
   ]
