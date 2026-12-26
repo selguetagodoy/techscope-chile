@@ -4,7 +4,7 @@ PRODID:-//TechScope Chile//Plazos regulatorios//ES
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:subtel-caf-gobernanza-cierre-20261229@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20261229
 SUMMARY:Estudio de gobernanza digital · Cierre de ofertas (23:59)
 DESCRIPTION:Resolución Exenta N.º 2.263: cierre el martes 29 de diciembre a las 23:59\, hora de Chile.
@@ -12,7 +12,7 @@ URL:https://www.subtel.gob.cl/estudio-gobernanza-digital/
 END:VEVENT
 BEGIN:VEVENT
 UID:tdlc-nc-556-26-escritos-20270104@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:Plazo escritos sobre antecedentes ya ofrecidos · NC 556-26
 DESCRIPTION:Resolución firmada 23/12: no admite nuevos antecedentes\; permite escritos sobre antecedentes ya ofrecidos hasta el 4 de enero inclusive.
@@ -20,7 +20,7 @@ URL:https://www.tdlc.cl/wp-content/uploads/2026/12/NC_556-26.pdf
 END:VEVENT
 BEGIN:VEVENT
 UID:senado-ia-indicaciones-20270108@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:Cierre indicaciones · proyecto de ley sobre inteligencia artificial
 DESCRIPTION:Sala aprobó la idea de legislar y fijó plazo para indicaciones al 8 de enero. No implica aprobación particular.
@@ -28,7 +28,7 @@ URL:https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-i
 END:VEVENT
 BEGIN:VEVENT
 UID:cmf-sfa-cuestionarios-20270111@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20270111
 SUMMARY:Entrega cuestionarios solicitados a entidades · SFA
 DESCRIPTION:Comunicado 22/12 mantiene fecha de cuestionarios dirigidos a entidades\; no es el plazo general de consulta ni estudios Anexo 4.
@@ -36,7 +36,7 @@ URL:https://www.cmfchile.cl/cmf/prensa/Comunicados/115800:CMF-inicia-consulta-pu
 END:VEVENT
 BEGIN:VEVENT
 UID:subtel-consultations:consulta-2e5c0a7f47c10e244c9818cc@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20270112
 SUMMARY:Norma Técnica sobre trazabilidad y mitigación de tráfico malicioso de mensajería de texto (SMS) en redes de servicios públicos de telecomunicaciones (14 de diciembre 2026)
 DESCRIPTION:Fecha de cierre extraída del aviso institucional\; confirmar hora en el original.
@@ -44,7 +44,7 @@ URL:https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/
 END:VEVENT
 BEGIN:VEVENT
 UID:cmf-ncg514-consulta-cierre-20270119@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20270119
 SUMMARY:Cierre consulta pública · modificación NCG 514 y Anexo Técnico 3
 DESCRIPTION:Portal de normativa en consulta: publicación 22/12/2026\; plazo recepción comentarios 19/01/2027. Propuesta\, no norma definitiva.
@@ -52,7 +52,7 @@ URL:https://www.cmfchile.cl/institucional/legislacion_normativa/normativa_tramit
 END:VEVENT
 BEGIN:VEVENT
 UID:proteccion-datos-vigencia-2027@techscope-chile
-DTSTAMP:20261225T233111Z
+DTSTAMP:20261226T010750Z
 DTSTART;VALUE=DATE:20271015
 SUMMARY:Entrada en vigencia del nuevo régimen de protección de datos personales
 DESCRIPTION:La Ley 21.855 fija expresamente el 15 de octubre de 2027 como nueva fecha de entrada en vigencia de la Ley 21.719.
