@@ -1,5 +1,68 @@
 [
   {
+    "sector": "ia-datos",
+    "kind": "Proyecto de ley",
+    "id": "Boletín 18.999-07",
+    "title": "Moción propone ampliar la responsabilidad penal de proveedores tecnológicos y de telecomunicaciones en materia de protección de menores",
+    "authority": "Congreso Nacional · Senado",
+    "status": "Primer trámite constitucional; Comisión de Constitución, sin urgencia",
+    "scope": "Proveedores de telecomunicaciones, acceso a internet, aplicaciones, plataformas digitales, redes sociales y entretenimiento en línea",
+    "summary": "La moción ingresada el 22 de diciembre propone agregar un numeral 3 al artículo 1 de la Ley 20.393 para incorporar delitos de connotación sexual contra menores de edad al catálogo aplicable a las personas jurídicas proveedoras de servicios tecnológicos y de telecomunicaciones. Los fundamentos plantean identificación de riesgos, protocolos de prevención y canales de denuncia bajo el régimen de responsabilidad penal corporativa. El artículo único modifica el catálogo; no fija un estándar técnico específico de monitoreo ni una nueva obligación vigente. La iniciativa pasó a la Comisión de Constitución del Senado el mismo día.",
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18999-07",
+    "date": "2026-12-22",
+    "publication_date": null,
+    "effective_date": null,
+    "verified_on": "2026-12-26",
+    "instrument_number": "18.999-07",
+    "instrument_type": "Moción parlamentaria",
+    "source_date_basis": "Ingreso y cuenta del proyecto en el Senado el 22/12/2026",
+    "subjects": [
+      "Responsabilidad penal de personas jurídicas",
+      "Protección de menores",
+      "Plataformas digitales",
+      "Telecomunicaciones"
+    ],
+    "related_instruments": [
+      "Ley 20.393",
+      "Ley 21.430"
+    ],
+    "related_urls": [
+      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19682&tipodoc=mensaje_mocion"
+    ],
+    "validation_status": "Texto del artículo único y etapa legislativa cotejados; propuesta no vigente."
+  },
+  {
+    "sector": "economia-digital",
+    "kind": "Proyecto de ley",
+    "id": "Boletín 18.985-13",
+    "title": "Proyecto propone transparencia por operación en plataformas digitales de trabajo",
+    "authority": "Congreso Nacional · Senado",
+    "status": "Primer trámite constitucional; Comisión de Trabajo y Previsión Social, sin urgencia",
+    "scope": "Empresas y trabajadores de plataformas digitales comprendidos en el régimen laboral del Código del Trabajo",
+    "summary": "La moción propone añadir al artículo 152 quinquies C el desglose previo a la aceptación del servicio: precio total, comisión en pesos y porcentaje, cargos, descuentos, promociones, propina y monto estimado del trabajador. Prevé comprobantes definitivos para trabajador y usuario, prohíbe cobros no informados y exige aceptación expresa de cambios que alteren el servicio o pago. Establece respuesta fundada a reclamos en cinco días hábiles, disponibilidad de información por dos años y entrega íntegra de propinas. Modifica también el artículo 152 quinquies I. No regula de manera general todas las plataformas de intermediación comercial ni establece obligaciones vigentes.",
+    "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18985-13",
+    "date": "2026-12-18",
+    "publication_date": null,
+    "effective_date": null,
+    "verified_on": "2026-12-26",
+    "instrument_number": "18.985-13",
+    "instrument_type": "Moción parlamentaria",
+    "source_date_basis": "Ingreso en el Senado el 18/12/2026; cuenta y remisión a comisión el 21/12",
+    "subjects": [
+      "Trabajo en plataformas digitales",
+      "Transparencia de tarifas",
+      "Comisiones",
+      "Economía digital"
+    ],
+    "related_instruments": [
+      "Código del Trabajo"
+    ],
+    "related_urls": [
+      "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19664&tipodoc=mensaje_mocion"
+    ],
+    "validation_status": "Texto íntegro y etapa legislativa cotejados; propuesta no vigente."
+  },
+  {
     "sector": "telecomunicaciones",
     "kind": "Resolución exenta",
     "id": "REX SUBTEL 2395/2026",
