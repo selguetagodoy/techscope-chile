@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-26T06:50-03:00",
-  "verified_on": "2026-12-25",
-  "item_count": 42,
+  "generated_at": "2026-12-26T07:44-03:00",
+  "verified_on": "2026-12-26",
+  "item_count": 43,
   "items": [
+    {
+      "id": "REX SUBTEL 2395/2026",
+      "instrument_id": "REX SUBTEL 2395/2026",
+      "title": "SUBTEL amplía a 3,70 GHz el rango regulado para servicios públicos de telecomunicaciones",
+      "instrument_number": "2395/2026",
+      "instrument_type": "Resolución exenta SUBTEL",
+      "authority": "Subsecretaría de Telecomunicaciones",
+      "publication_date": "2026-12-26",
+      "reference_date": "2026-12-26",
+      "effective_date": "2026-12-26",
+      "date_label": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026",
+      "status": "Publicada en Diario Oficial; migración sujeta a futuras bases concursales",
+      "sector": "telecomunicaciones",
+      "subjects": [
+        "Espectro radioeléctrico",
+        "Banda 3,5 GHz",
+        "Redes de alta capacidad",
+        "Concesiones"
+      ],
+      "scope": "Banda 3,30–3,70 GHz; titulares de concesiones y permisos existentes en 3,65–3,70 GHz",
+      "summary": "La resolución 2.395 del 17 de diciembre modifica la REX 547/2020: amplía de 3,30–3,65 a 3,30–3,70 GHz y reserva el régimen para servicios públicos, dejando sin efecto la REX 4.596/2015. Las autorizaciones vigentes mantienen sus condiciones y tipo de servicio; quienes utilizan 3,65–3,70 GHz deberán migrar a otras bandas según plazos y condiciones de futuras bases de concurso, con actos administrativos y coordinación para continuidad del servicio. Pueden seguir operando hasta la migración. Incorpora 50 MHz al marco técnico para una futura asignación; no constituye concurso convocado, asignación ni desalojo inmediato.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SUBTEL 547/2020",
+        "REX SUBTEL 4596/2015",
+        "Ley 18.168"
+      ],
+      "related_urls": [
+        "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=26-12-2026&edition=44633"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633/01/2922326.pdf",
+      "verified_on": "2026-12-26",
+      "validation_status": "Texto íntegro de dos páginas cotejado; bases de concurso y plazos de migración pendientes.",
+      "date_basis": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026",
+      "calendar_event": null
+    },
     {
       "id": "REX SII 180/2026",
       "instrument_id": "REX SII 180/2026",
