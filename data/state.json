@@ -1093,16 +1093,16 @@
     "senado-documentos:18765-07": {},
     "senado-documentos:18820-19": {},
     "press-general-latercera:index": {
-      "etag": "W/\"14c47f-v98XRFclq1Pcg4O5nLvCIupLXI8\"",
-      "last_modified": "Sat, 26 Dec 2026 10:43:29 GMT"
+      "etag": "W/\"14b8e8-CvU4Bkaa64iWErvItsTQVH82imE\"",
+      "last_modified": "Sat, 26 Dec 2026 17:38:09 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-que-son-los-ataques-a-la-cadena-de-suministro-y-que-pueden-hacer-las-empresas-para-evitarlos/": {
-      "etag": "W/\"7673a-NTvd8HUPWA7Unp8zcpne+6J8Zi0\"",
-      "last_modified": "Sat, 26 Dec 2026 10:38:28 GMT"
+      "etag": "W/\"73878-02bK7v86ZPYTqrFIQa2g9r+fXQE\"",
+      "last_modified": "Sat, 26 Dec 2026 17:36:41 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tendencias/noticia/guia-para-detectar-una-imagen-falsa-hecha-con-inteligencia-artificial/": {
-      "etag": "W/\"74880-eFIRgVUkcuVthmGC1EKXdeXY9ug\"",
-      "last_modified": "Sat, 26 Dec 2026 10:38:25 GMT"
+      "etag": "W/\"71138-3/NfWzn0OfJaZF8m6E6pSfEwOb4\"",
+      "last_modified": "Sat, 26 Dec 2026 17:31:18 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-escuchas-exingeniero-ia/": {
       "etag": "W/\"6e368-Tj6cYPQQtLTpXZndt0v/Uu+1Q8M\"",
@@ -1388,8 +1388,8 @@
       "last_modified": "Mon, 07 Dec 2026 19:00:58 -03"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/openai-y-anthropic-restringen-acceso-a-sus-hallazgos-tras-descubrir-debilidades-en-la-seguridad-de-internet/": {
-      "etag": "W/\"7191b-7UvueihfRnDNfJjlMY/1M6JOezQ\"",
-      "last_modified": "Sat, 26 Dec 2026 10:38:27 GMT"
+      "etag": "W/\"6ea62-7f18D8vVSU9iX9Q4S8ByQ8xbmUo\"",
+      "last_modified": "Sat, 26 Dec 2026 17:37:17 GMT"
     },
     "diario-oficial:v3:normas_particulares.php:08-12-2026:default": {
       "last_modified": "Mon, 14 Dec 2026 10:56:46 -03"
@@ -2175,12 +2175,12 @@
       "last_modified": "Mon, 14 Dec 2026 10:56:46 -03"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/huawei-pura-90s-llega-a-chile-es-el-primer-huawei-con-5g-desde-2020/": {
-      "etag": "W/\"73974-RAKwuoCKNC90E6nu7Sv+V0j5aAo\"",
-      "last_modified": "Sat, 26 Dec 2026 10:36:58 GMT"
+      "etag": "W/\"70ab3-NhNngdcKHflPpBCDyy7Pn/V46BA\"",
+      "last_modified": "Sat, 26 Dec 2026 17:38:21 GMT"
     },
     "press-general-latercera:https://www.latercera.com/tecnologia/noticia/ciberseguridad-en-2027-la-ia-comprime-los-ataques-de-semanas-a-dias/": {
-      "etag": "W/\"7031e-XhDLI3aJlyKxwx/0vN5f3LS4G4s\"",
-      "last_modified": "Sat, 26 Dec 2026 10:38:26 GMT"
+      "etag": "W/\"6d462-4+akn6Pkaj6gJesBLW89fCPlJ2M\"",
+      "last_modified": "Sat, 26 Dec 2026 17:31:18 GMT"
     },
     "diario-oficial:v3:normas_particulares.php:15-12-2026:default": {
       "last_modified": "Mon, 21 Dec 2026 19:35:27 -03"
@@ -4391,10 +4391,10 @@
       "error": null
     },
     "minciencia-news": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4470,10 +4470,10 @@
       "error": null
     },
     "tdlc-news": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4598,7 +4598,7 @@
       "error": null
     },
     "cmf-comunicados": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-12-10T09:30:33Z",
@@ -4611,10 +4611,10 @@
       "error": "FetchError: No se reconocieron entradas oficiales fechadas; se conserva el snapshot anterior."
     },
     "sernac-noticias": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4639,10 +4639,10 @@
       "error": null
     },
     "csirt-alerts": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4769,10 +4769,10 @@
       "error": null
     },
     "cmf-open-consultations": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4783,10 +4783,10 @@
       "error": null
     },
     "cmf-recent-normative": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4797,10 +4797,10 @@
       "error": null
     },
     "contraloria-noticias": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4954,10 +4954,10 @@
       "error": null
     },
     "guild-sofofa": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -4987,27 +4987,20 @@
       "error": "FetchError: GET https://msgg.gob.cl/wp/feed/: HTTPSConnectionPool(host='msgg.gob.cl', port=443): Max retries exceeded with url: /wp/feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='msgg.gob.cl', port=443) at 0x7fe8fd293e90>, 'Connection to msgg.gob.cl timed out. (connect timeout=8)'))"
     },
     "press-special-itsitio": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-12-26T10:40:16Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
-      "status": "ok",
+      "status": "error",
       "items_seen": 0,
-      "rss_diagnostics": {
-        "received": 10,
-        "topic_discarded": 6,
-        "country_discarded": 4,
-        "invalid": 0,
-        "accepted": 0
-      },
       "items_new": 0,
       "items_updated": 0,
-      "error": null
+      "error": "FetchError: GET https://www.itsitio.com/feed/: HTTP 403; no se reintenta"
     },
     "hacienda-noticias": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-12-26T09:47:37Z",
@@ -5034,10 +5027,10 @@
       "error": null
     },
     "camara-votaciones": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -5075,7 +5068,7 @@
       "error": "FetchError: GET https://www.gob.cl/noticias/: HTTP 403; no se reintenta"
     },
     "senado-documentos": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
       "last_success_at": "2026-11-30T19:05:33Z",
@@ -5088,10 +5081,10 @@
       "error": "FetchError: Senado: expedientes no verificables: 13928-07, 14838-03, 16821-19, 16858-15, 17153-08, 17795-19, 18582-07, 18669-06, 18704-19, 18765-07, 18820-19"
     },
     "press-general-latercera": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -5102,10 +5095,10 @@
       "error": null
     },
     "press-general-df-index": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -5116,7 +5109,7 @@
       "error": null
     },
     "segpres-noticias": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "local_manual",
       "last_success_at": "2026-11-30T18:40:14Z",
@@ -5129,10 +5122,10 @@
       "error": "FetchError: GET https://www.minsegpres.gob.cl/noticias: HTTP 403; no se reintenta"
     },
     "press-general-cnn": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -5197,10 +5190,10 @@
       "error": null
     },
     "press-special-revistaei": {
-      "last_attempt_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T17:38:45Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_success_at": "2026-12-26T17:38:45Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
