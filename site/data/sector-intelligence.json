@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-26T07:40:16-03:00",
+    "captured_at": "2026-12-26T16:35:37-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -981,6 +981,38 @@
     }
   ],
   "ai_framework": [
+    {
+      "sector": "ia-datos",
+      "kind": "Proyecto de ley",
+      "id": "Boletín 18.999-07",
+      "title": "Moción propone ampliar la responsabilidad penal de proveedores tecnológicos y de telecomunicaciones en materia de protección de menores",
+      "authority": "Congreso Nacional · Senado",
+      "status": "Primer trámite constitucional; Comisión de Constitución, sin urgencia",
+      "scope": "Proveedores de telecomunicaciones, acceso a internet, aplicaciones, plataformas digitales, redes sociales y entretenimiento en línea",
+      "summary": "La moción ingresada el 22 de diciembre propone agregar un numeral 3 al artículo 1 de la Ley 20.393 para incorporar delitos de connotación sexual contra menores de edad al catálogo aplicable a las personas jurídicas proveedoras de servicios tecnológicos y de telecomunicaciones. Los fundamentos plantean identificación de riesgos, protocolos de prevención y canales de denuncia bajo el régimen de responsabilidad penal corporativa. El artículo único modifica el catálogo; no fija un estándar técnico específico de monitoreo ni una nueva obligación vigente. La iniciativa pasó a la Comisión de Constitución del Senado el mismo día.",
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18999-07",
+      "date": "2026-12-22",
+      "publication_date": null,
+      "effective_date": null,
+      "verified_on": "2026-12-26",
+      "instrument_number": "18.999-07",
+      "instrument_type": "Moción parlamentaria",
+      "source_date_basis": "Ingreso y cuenta del proyecto en el Senado el 22/12/2026",
+      "subjects": [
+        "Responsabilidad penal de personas jurídicas",
+        "Protección de menores",
+        "Plataformas digitales",
+        "Telecomunicaciones"
+      ],
+      "related_instruments": [
+        "Ley 20.393",
+        "Ley 21.430"
+      ],
+      "related_urls": [
+        "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19682&tipodoc=mensaje_mocion"
+      ],
+      "validation_status": "Texto del artículo único y etapa legislativa cotejados; propuesta no vigente."
+    },
     {
       "id": "Boletín 18.990-15",
       "title": "Moción propone alertas individualizadas sobre reservas aéreas y seguridad digital aeroportuaria",
@@ -7831,7 +7863,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-26T07:40:16-03:00",
+    "captured_at": "2026-12-26T16:35:37-03:00",
     "observations": [
       {
         "period": "2026-08",
