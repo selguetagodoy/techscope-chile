@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:00:46Z",
+  "generated_at": "2026-12-26T15:31:57Z",
   "timezone": "America/Santiago",
   "overall": "partial",
   "sources": [
@@ -218,12 +218,12 @@
       "priority": "A",
       "frequency_hours": 6,
       "status": "ok",
-      "last_attempt_at": "2026-12-26T10:40:16Z",
-      "last_success_at": "2026-12-26T10:40:16Z",
+      "last_attempt_at": "2026-12-26T15:31:57Z",
+      "last_success_at": "2026-12-26T15:31:57Z",
       "items_seen": 20,
       "rss_diagnostics": null,
       "items_new": 0,
-      "items_updated": 0,
+      "items_updated": 2,
       "error": null,
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
