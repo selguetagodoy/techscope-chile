@@ -1,13 +1,21 @@
 {
-    "generated_at": "2026-12-26T15:32:22Z",
+    "generated_at": "2026-12-26T16:49:56Z",
     "runs": [
         {
             "conclusion": null,
+            "created_at": "2026-12-26T16:49:06Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/51977890920",
+            "id": 51977890920,
+            "status": "in_progress",
+            "updated_at": "2026-12-26T16:49:10Z"
+        },
+        {
+            "conclusion": "success",
             "created_at": "2026-12-26T15:31:26Z",
             "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/51968590059",
             "id": 51968590059,
-            "status": "in_progress",
-            "updated_at": "2026-12-26T15:31:30Z"
+            "status": "completed",
+            "updated_at": "2026-12-26T15:32:28Z"
         },
         {
             "conclusion": "success",
@@ -32,14 +40,6 @@
             "id": 51935509102,
             "status": "completed",
             "updated_at": "2026-12-26T10:44:17Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-26T10:33:55Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/51935331401",
-            "id": 51935331401,
-            "status": "completed",
-            "updated_at": "2026-12-26T10:39:03Z"
         }
     ]
 }
