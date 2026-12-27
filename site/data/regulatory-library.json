@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-27T02:36-03:00",
-  "verified_on": "2026-12-26",
-  "item_count": 45,
+  "generated_at": "2026-12-27T07:39-03:00",
+  "verified_on": "2026-12-27",
+  "item_count": 48,
   "items": [
+    {
+      "id": "Boletín 15.905-25",
+      "instrument_id": "Boletín 15.905-25",
+      "title": "Comisión del Senado despacha proyecto que prioriza el domicilio digital único en notificaciones judiciales",
+      "instrument_number": "15.905-25",
+      "instrument_type": "Moción parlamentaria con indicación sustitutiva",
+      "authority": "Congreso Nacional · Senado",
+      "publication_date": null,
+      "reference_date": "2026-12-24",
+      "effective_date": null,
+      "date_label": "Comunicado y acuerdo de sesión de Comisión del Senado del 24/12/2026",
+      "status": "Segundo trámite constitucional; despachado por Comisión de Constitución a Sala el 24/12, urgencia simple",
+      "sector": "ia-datos",
+      "subjects": [
+        "Gobierno digital",
+        "Domicilio digital único",
+        "Notificaciones judiciales",
+        "Accesibilidad"
+      ],
+      "scope": "Tribunales, notificaciones judiciales civiles, infraccionales y de familia; municipios y Carabineros",
+      "summary": "La Comisión aprobó con cambios la indicación sustitutiva del Ejecutivo al proyecto ingresado en 2023. Según su comunicado del 24 de diciembre, propone suprimir la facultad de encomendar determinadas notificaciones a Carabineros y priorizar el domicilio digital único (Casilla Única), con vías físicas alternativas; para infracciones de tránsito, carta certificada como alternativa. La estimación del Ejecutivo de tener las casillas operativas a fines de 2027 no constituye una fecha legal confirmada. Pendiente de Sala; no es una ley vigente. Distinto de la Ley 21.866, arts. 94–96, que regula la digitalización de los Juzgados de Policía Local.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.180",
+        "Ley 21.866 · arts. 94–96"
+      ],
+      "related_urls": [
+        "https://www.senado.cl/actividad-legislativa/comisiones/186/23335",
+        "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=15905-25"
+      ],
+      "url": "https://www.senado.cl/comunicaciones/noticias/carabineros-quedaran-liberados-de-notificar-resoluciones-judiciales",
+      "verified_on": "2026-12-27",
+      "validation_status": "Acuerdo y comunicado oficiales cotejados; informe consolidado del articulado despachado pendiente de disponibilidad.",
+      "date_basis": "Comunicado y acuerdo de sesión de Comisión del Senado del 24/12/2026",
+      "calendar_event": null
+    },
     {
       "id": "Boletín 18.999-07",
       "instrument_id": "Boletín 18.999-07",
@@ -750,6 +786,76 @@
       "verified_on": "2026-12-25",
       "validation_status": "Ficha oficial consultada el 25/12; sin registro de votación de Sala; contenido del oficio no recuperado.",
       "date_basis": "Último trámite registrado en Cuenta del Senado",
+      "calendar_event": null
+    },
+    {
+      "id": "Boletín 18.932-07",
+      "instrument_id": "Boletín 18.932-07",
+      "title": "Moción propone sancionar el uso penalmente relevante de IA y regular retiro judicial de contenidos íntimos sintéticos no consentidos",
+      "instrument_number": "18.932-07",
+      "instrument_type": "Moción parlamentaria",
+      "authority": "Congreso Nacional · Senado",
+      "publication_date": null,
+      "reference_date": "2026-12-01",
+      "effective_date": null,
+      "date_label": "Ingreso y cuenta en Senado el 01/12/2026; recuperación histórica",
+      "status": "Primer trámite constitucional; Comisión de Constitución; sin urgencia",
+      "sector": "ia-datos",
+      "subjects": [
+        "Inteligencia artificial",
+        "Responsabilidad penal",
+        "Protección de derechos",
+        "Plataformas digitales"
+      ],
+      "scope": "Uso de IA en delitos; proveedores de internet, plataformas digitales, alojamiento de datos y buscadores ante órdenes judiciales",
+      "summary": "La moción incorpora una agravante cuando la IA facilite de manera relevante un delito, dificulte la defensa, identificación o persecución, o aumente el daño. Propone figuras penales para contenidos íntimos sintéticos no consentidos y sistemas específicamente diseñados o adaptados con ese fin; excluye sistemas de propósito general por su mera posibilidad de uso ilícito. El art. 78 quáter propuesto del Código Procesal Penal faculta al juez para ordenar retiro, bloqueo o inhabilitación de acceso, a cumplir en 48 horas desde notificación, preservando datos necesarios para investigar. No crea plazo general de retiro vigente ni penaliza el uso trivial de IA.",
+      "deadline": null,
+      "related_instruments": [
+        "Código Penal",
+        "Código Procesal Penal"
+      ],
+      "related_urls": [
+        "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19615&tipodoc=mensaje_mocion"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18932-07",
+      "verified_on": "2026-12-27",
+      "validation_status": "Articulado completo y tramitación cotejados; propuesta no vigente.",
+      "date_basis": "Ingreso y cuenta en Senado el 01/12/2026; recuperación histórica",
+      "calendar_event": null
+    },
+    {
+      "id": "Boletín 18.820-19",
+      "instrument_id": "Boletín 18.820-19",
+      "title": "Moción propone identificación, autorización, trazabilidad y control de agentes de IA en servicios esenciales privados",
+      "instrument_number": "18.820-19",
+      "instrument_type": "Moción parlamentaria",
+      "authority": "Congreso Nacional · Senado",
+      "publication_date": null,
+      "reference_date": "2026-10-28",
+      "effective_date": null,
+      "date_label": "Ingreso y cuenta en Senado el 28/10/2026; recuperación histórica",
+      "status": "Primer trámite constitucional; Comisión de Desafíos del Futuro, Ciencia, Tecnología e Innovación; sin urgencia",
+      "sector": "ciberseguridad",
+      "subjects": [
+        "Agentes de inteligencia artificial",
+        "Ciberseguridad",
+        "Trazabilidad",
+        "Control de accesos",
+        "Operadores de importancia vital"
+      ],
+      "scope": "Instituciones privadas del art. 4 de la Ley 21.663, con exclusiones de entidades estatales, Coordinador Eléctrico Nacional y empresas con participación o control estatal; deberes adicionales para OIV privados",
+      "summary": "El art. 7 bis propuesto exige identidad digital de cada agente, autorización previa y permisos mínimos, control de delegaciones, registros de actuaciones y supervisión independiente del modelo con revocación segura, también cuando intervienen terceros. Para OIV privados añade inventario de agentes con acceso a producción y pruebas antes de operar, tras cambios relevantes y según riesgo. Prevé registro de cuasi incidentes sin sustituir reporte de incidentes, calificación de determinados incidentes de pérdida de control como significativos y ajustes sancionatorios. Un incidente por sí solo no acredita infracción. Propone vigencia 12 meses desde publicación de eventual ley; no impone obligaciones vigentes.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.663"
+      ],
+      "related_urls": [
+        "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=getDocto&iddocto=19502&tipodoc=mensaje_mocion"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18820-19",
+      "verified_on": "2026-12-27",
+      "validation_status": "Articulado completo y tramitación cotejados; propuesta no vigente.",
+      "date_basis": "Ingreso y cuenta en Senado el 28/10/2026; recuperación histórica",
       "calendar_event": null
     },
     {
