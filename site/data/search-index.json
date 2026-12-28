@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261228/pags/20261228134931.html",
+      "title": "Entel retiene el grado de inversión de Moody's, Fitch y S&P tras vender su filial en Perú",
+      "summary": "Las tres clasificadoras mantuvieron la perspectiva estable luego de la operación con Millicom por US$ 1.714 millones. Además, prevén un menor endeudamiento, que la firma chilena co",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-28T17:02:57Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+      "detail_url": "registro/816ec23269a869751c9dcb78/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/?p=94638",
+      "title": "Derecho UAI presenta caso chileno en foro latinoamericano",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La carrera de Derecho de la Universidad Adolfo Ibáñez dio La entrada Derecho UAI presenta caso chileno en foro latinoamericano se publicó primero en Ve",
+      "organization": "Veredictum",
+      "published_at": "2026-12-28T17:01:30Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-derecho-uai-presenta-caso-chileno-en-foro-latinoamericano-uai/",
+      "detail_url": "registro/95a4175c7ce1347536f8c3ea/"
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+      "title": "Entel retiene el grado de inversión de Moody's, Fitch y S&P tras vender su filial en Perú",
+      "summary": "Las tres clasificadoras mantuvieron la perspectiva estable luego de la operación con Millicom por US$ 1.714 millones. Además, prevén un menor endeudamiento, que la firma chilena co",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-28T16:49:31Z",
+      "document_date": null,
+      "source_id": "press-general-df-index",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+      "detail_url": "registro/b1956accaf01fbb5546e8e97/"
+    },
+    {
+      "id": "press-special-dpl:https://dplnews.com/?p=341450",
+      "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
+      "summary": "GTD mantendrá su inversión en 100 millones de dólares y prepara nuevos proyectos de fibra óptica y Centros de Datos en Chile, Perú y Colombia.",
+      "organization": "DPL News",
+      "published_at": "2026-12-28T16:26:09Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "fibra"
+      ],
+      "url": "https://dplnews.com/gtd-mantendra-inversiones-por-100-mdd/",
+      "detail_url": "registro/f32dcc983a84cc7344d5d75b/"
+    },
+    {
       "id": "press-special-veredictum:https://veredictum.cl/?p=95426",
       "title": "Venta de armas: analizan proyecto para plataformas digitales",
       "summary": "La Comisión de Seguridad Ciudadana de la Cámara de Diputados abrió la discusión del proyecto de ley que La entrada Venta de armas: analizan proyecto para plataformas digitales se publicó primero en Veredictum .",
@@ -13,6 +73,22 @@
       "tags": [],
       "url": "https://veredictum.cl/venta-de-armas-analizan-proyecto-para-plataformas-digitales/",
       "detail_url": "registro/67c47616b5bfde788f94be13/"
+    },
+    {
+      "id": "chilecompra-licitaciones:647431-10-LE26",
+      "title": "Plataforma digital de Gestión de Licencias Médicas y Recuperación del Subsidio de Incapacidad Laboral.",
+      "summary": "contratación de un servicio que permita la automatización del seguimiento, control y gestión centralizada, mediante una plataforma digital, de la recuperación del Subsidio de Incapacidad Laboral del personal civil de la Institución afecto al D.L. N.º 3.500, así como la recuperación histórica de los últimos cinco años de los posibles montos no reembolsados por las entidades pagadoras, para el período comprendido entre la aceptación de la orden de compra que se genere al efecto y el 31 de diciembre de 2027.",
+      "organization": "DIVISION LOGISTICA DEL EJERCITO | División de Personal - Secc Coord Adm y Log",
+      "published_at": "2026-12-28T14:00:27Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "plataforma digital"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=647431-10-LE26",
+      "detail_url": "registro/c8e97b0f0bac543c4bc0cefb/"
     },
     {
       "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/28/revista-nature-esta-fuera-de-servicio-tras-incidente-de-ciberseguridad-no-hay-acceso-a-sus-articulos.shtml",
@@ -4462,7 +4538,7 @@
     {
       "id": "chilecompra-licitaciones:1057500-101-LE26",
       "title": "RENOVACION LICENCIAMIENTOS ANTIVIRUS SSMSO",
-      "summary": "Se requiere asegurar la protección de su infraestructura tecnológica mediante la adquisición, implementación y gestión de licenciamiento de antivirus corporativo, con el propósito de resguardar los dispositivos institucionales frente a amenazas informáticas, garantizando la continuidad operativa de los servicios asistenciales y administrativos de carácter crítico.",
+      "summary": "Se requiere asegurar la protección de su infraestructura tecnológica mediante la adquisición, implementación y gestión de licenciamiento de antivirus corporativo, con el propósito de resguardar los dispositivos institucionales frente a amenazas informáticas, garantizando la continuidad operativa de los servicios asistenciales y administrativos de carácter crítico. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SERVICIO DE SALUD METROPOLITANO SUR ORIENTE",
       "published_at": "2026-12-11T15:48:13Z",
       "document_date": null,
@@ -5717,7 +5793,7 @@
     {
       "id": "chilecompra-licitaciones:885-116-LP26",
       "title": "Renovación de suscripcion licencia Liferay DXP para la CGR",
-      "summary": "Renovación anual de suscripciones licencias Liferay DXP, por un periodo de 12 meses",
+      "summary": "Renovación anual de suscripciones licencias Liferay DXP, por un periodo de 12 meses El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "CONTRALORIA GENERAL DE LA REPUBLICA",
       "published_at": "2026-12-07T15:56:46Z",
       "document_date": null,
