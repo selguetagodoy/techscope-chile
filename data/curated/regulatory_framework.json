@@ -1,5 +1,83 @@
 [
   {
+    "sector": "economia-digital",
+    "kind": "Licitación",
+    "id": "Mercado Público 2239-2-LR26",
+    "instrument_number": "2239-2-LR26",
+    "instrument_type": "Convenio Marco · seguimiento de adjudicación",
+    "title": "ChileCompra mantiene pendiente la adjudicación del nuevo Convenio Marco de desarrollo de software",
+    "authority": "Dirección ChileCompra",
+    "date": "2026-12-07",
+    "publication_date": null,
+    "verified_on": "2026-12-28",
+    "status": "Pendiente según Centro de Ayuda consultado el 28/12; fecha indicada 07/12 ya transcurrida",
+    "scope": "Desarrollo y mantención de software, servicios profesionales TI, cloud computing",
+    "summary": "El Centro de Ayuda oficial muestra 2239-2-LR26 como pendiente de adjudicación, con fecha indicada 07/12/2026; la ficha disponible muestra estado Cerrada. Bases incluyen IA, QA, ciberseguridad, datos y servicios cloud. La fecha estimada no acredita adjudicación; no se verificó en fuentes oficiales catálogo activo, adjudicatarios ni acta de resolución. El Convenio Marco anterior 2239-19-LR23 aparece en Centro de Ayuda hasta 12/01/2027; verificar prórrogas por resolución separada.",
+    "url": "https://ayuda.mercadopublico.cl/preguntasfrecuentes/article/KA-02097",
+    "related_urls": [
+      "https://mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
+    ],
+    "related_instruments": [
+      "Convenio Marco 2239-19-LR23"
+    ],
+    "subjects": [
+      "Convenio Marco",
+      "Software",
+      "Cloud",
+      "Compras públicas"
+    ],
+    "source_date_basis": "Fecha de adjudicación indicada (referencial) 07/12; estado pendiente verificado en Centro de Ayuda el 28/12, no una nueva adjudicación.",
+    "validation_status": "Centro de Ayuda oficial y ficha de licitación consultados; sin acta de adjudicación."
+  },
+  {
+    "sector": "telecomunicaciones",
+    "kind": "Resolución",
+    "id": "REX SUBTEL 2242/2026",
+    "instrument_number": "2.242/2026",
+    "instrument_type": "Resolución exenta · autorización de cambios en espectro",
+    "title": "SUBTEL autoriza a Entel ampliar uso de bloque concesionado e informa compromisos de inversión y conectividad",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-11-27",
+    "publication_date": null,
+    "verified_on": "2026-12-28",
+    "status": "Resolución dictada 27/11; comunicado 03/12; compromisos de despliegue, no ejecución acreditada",
+    "scope": "Uso de espectro, expansión 5G y 4G, conectividad rural",
+    "summary": "SUBTEL informó el 03/12 que REX 2242 del 27/11 autoriza a Entel a sumar transmisión de datos móviles a su bloque ya concesionado de 50 MHz, con visto bueno de FNE y compromisos por más de CLP18.000 millones: 45 localidades aisladas, 5 rutas, 60 estaciones base 4G, extensión 5G y 5 carros móviles de emergencia. No es nuevo concurso ni espectro adicional, y no acredita ejecución completa.",
+    "url": "https://www.subtel.gob.cl/subtel-autoriza-cambio-de-uso-de-espectro-que-impulsa-inversion-superior-a-18-mil-millones-conectara-con-alta-velocidad-45-localidades-aisladas-5-rutas-y-5-carros-moviles-de-emergencia",
+    "subjects": [
+      "Espectro",
+      "Entel",
+      "Inversión",
+      "Conectividad"
+    ],
+    "source_date_basis": "Acto 27/11; comunicado de autoridad 03/12. No se atribuye fecha de publicación DO.",
+    "validation_status": "Comunicado oficial SUBTEL, no texto de resolución íntegro."
+  },
+  {
+    "sector": "telecomunicaciones",
+    "kind": "Informe",
+    "id": "SUBTEL informe sector telecom 3T 2026",
+    "instrument_number": "Sector Telecomunicaciones 3T 2026",
+    "instrument_type": "Informe estadístico sectorial",
+    "title": "Informe sectorial SUBTEL registra 11,32 millones de conexiones 5G al tercer trimestre de 2026",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-11-01",
+    "publication_date": null,
+    "verified_on": "2026-12-28",
+    "status": "Informe identificado como noviembre de 2026, estadísticas al tercer trimestre",
+    "scope": "Internet fija, móvil, 4G y 5G, tráfico de datos",
+    "summary": "Informe oficial de sector a septiembre 2026, carátula noviembre 2026: 4,936 millones internet fija (+3,4% anual), 22,886 millones internet móvil (+2,3%), 11,323 millones 5G (+28,8%) y 11,261 millones 4G (−14,5%). Se trata de conexiones y no personas, ni nueva cobertura nacional acreditada. El día 1 es referencia del mes documental, no día exacto de publicación.",
+    "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-del-Sector-Telecomunicaciones-Sep26-VF.pdf",
+    "subjects": [
+      "Estadísticas",
+      "5G",
+      "Internet",
+      "Informe sectorial"
+    ],
+    "source_date_basis": "Carátula noviembre 2026, día exacto de publicación no confirmado; date label representa mes documental.",
+    "validation_status": "Informe oficial cotejado, datos de corte septiembre."
+  },
+  {
     "verified_on": "2026-12-28",
     "publication_date": "2026-12-28",
     "effective_date": null,
