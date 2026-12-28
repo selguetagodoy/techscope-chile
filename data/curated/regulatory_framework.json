@@ -240,17 +240,17 @@
     "id": "TDLC NC 556-26",
     "title": "TDLC reprograma audiencia sobre límites de tenencia de espectro radioeléctrico",
     "authority": "Tribunal de Defensa de la Libre Competencia",
-    "status": "Procedimiento no contencioso; audiencia 15/01/2027 a las 09:30",
+    "status": "Extracto publicado el 28/12; audiencia 15/01/2027 a las 09:30; sin nuevos antecedentes",
     "scope": "Solicitud de Entel de modificación de la Resolución N.º 59/2019",
-    "summary": "La resolución del 23 de diciembre (Rol NC 556-26) suspende la audiencia prevista para el 30 de diciembre y fija el 15 de enero de 2027 a las 09:30. No admite nuevos antecedentes; admite escritos sobre los ya ofrecidos hasta el 4 de enero inclusive. Quienes hayan aportado antecedentes oportunamente y deseen intervenir deberán anunciarse por escrito con 24 horas de anticipación. Ordena a FNE publicar extracto en el Diario Oficial hasta el 28 de diciembre. No resuelve el fondo ni modifica límites de tenencia de espectro.",
+    "summary": "La resolución firmada del 23 de diciembre (Rol NC 556-26) suspende la audiencia del 30 de diciembre y fija el 15 de enero de 2027 a las 09:30. El extracto publicado el 28 de diciembre (CVE 2925494) confirma fecha y condiciones, aunque imprime NC 556-25 para la misma carátula. Ambos documentos excluyen nuevos antecedentes y permiten escritos sobre los ya ofrecidos hasta el 4 de enero inclusive. Quienes hubieran aportado antecedentes oportunamente y quieran intervenir deben anunciarse por escrito con al menos 24 horas de anticipación. La publicación no reabre plazos ni modifica límites de tenencia de espectro. No consta fallo de fondo.",
     "url": "https://www.tdlc.cl/wp-content/uploads/2026/12/NC_556-26.pdf",
     "date": "2026-12-23",
-    "publication_date": null,
+    "publication_date": "2026-12-28",
     "effective_date": null,
-    "verified_on": "2026-12-25",
+    "verified_on": "2026-12-28",
     "instrument_number": "NC 556-26",
     "instrument_type": "Resolución judicial de reprogramación",
-    "source_date_basis": "Fecha de la resolución firmada; aviso institucional del 24/12",
+    "source_date_basis": "Fecha de resolución firmada 23/12; extracto Diario Oficial 28/12, CVE 2925494",
     "subjects": [
       "Espectro radioeléctrico",
       "Telecomunicaciones",
@@ -261,9 +261,23 @@
       "DL 211 art. 31"
     ],
     "related_urls": [
+      "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf",
       "https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/"
     ],
-    "validation_status": "Resolución firmada cotejada; su resuelvo distingue escritos de antecedentes nuevos. Sin fallo de fondo."
+    "validation_status": "Resolución firmada y extracto oficial cotejados; discrepancia de sufijo de rol y texto del comunicado web. Prevalecen los documentos firmados: no admite antecedentes nuevos. Una sola causa, sin fallo de fondo.",
+    "calendar_event": {
+      "id": "tdlc-nc-556-26-audiencia-20270115",
+      "date": "2027-01-15",
+      "title": "Audiencia pública Entel sobre límites de espectro (09:30)",
+      "kind": "Audiencia pública",
+      "date_basis": "explicit",
+      "evidence": "Extracto DO 28/12 CVE 2925494 y resolución firmada 23/12 confirman 15/01/2027 09:30 hora de Chile; sin reapertura para nuevos antecedentes.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf",
+      "related_instruments": [
+        "Resolución TDLC 59/2019",
+        "DL 211 art. 31"
+      ]
+    }
   },
   {
     "id": "Boletín 18.990-15",
