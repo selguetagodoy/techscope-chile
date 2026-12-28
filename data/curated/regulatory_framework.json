@@ -1,5 +1,69 @@
 [
   {
+    "sector": "telecomunicaciones",
+    "kind": "Resolución exenta",
+    "id": "REX SUBTEL 2171/2026",
+    "instrument_number": "2171/2026",
+    "instrument_type": "Resolución exenta SUBTEL",
+    "title": "SUBTEL regula publicación y resguardo de información del Registro Nacional de Conectividad",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-11-23",
+    "publication_date": "2026-11-27",
+    "verified_on": "2026-12-28",
+    "status": "Publicada; instrucciones operativas mediante oficio circular pendientes de verificación",
+    "scope": "Concesionarios de acceso a Internet y servicios intermedios; portal ciudadano del RNC",
+    "summary": "Añade artículos 6–8 a REX 2012/2024. El portal publica oferta de internet fijo y cobertura comprometida móvil por concesionario y tecnología, sin revelar proveedor de red, y con desagregación no identificable. Los operadores pueden fundamentar preventivamente reservas comerciales por campos o archivos y advertir riesgos de seguridad, sin sustituir la oposición prevista en Ley 20.285 ni eximir la entrega completa y oportuna. SUBTEL debe impartir instrucciones operativas por oficio circular dentro de 30 días desde publicación; no se localizó dicho oficio al 28/12. No se acredita actualización de la base ni una reserva automática.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/11/27/44610/01/2909017.pdf",
+    "related_urls": [
+      "https://www.bcn.cl/leychile/navegar?idNorma=1230717",
+      "https://rnc.subtel.gob.cl/"
+    ],
+    "related_instruments": [
+      "REX SUBTEL 2012/2024",
+      "REX SUBTEL 1046/2025",
+      "Ley 20.285",
+      "Ley 19.628"
+    ],
+    "subjects": [
+      "Registro Nacional de Conectividad",
+      "Conectividad",
+      "Protección de datos",
+      "Transparencia"
+    ],
+    "source_date_basis": "Dictada 23/11; Diario Oficial 27/11, CVE 2909017.",
+    "validation_status": "Texto íntegro de tres páginas cotejado; oficio circular de aplicación no localizado."
+  },
+  {
+    "sector": "ciberseguridad",
+    "kind": "Hito institucional",
+    "id": "ANCI CICS · 2026-12-03",
+    "instrument_number": "Comité Interministerial sobre Ciberseguridad",
+    "instrument_type": "Acuerdo institucional comunicado",
+    "title": "Comité Interministerial acuerda avanzar en autenticación multifactor en subsecretarías",
+    "authority": "Agencia Nacional de Ciberseguridad",
+    "date": "2026-12-03",
+    "publication_date": "2026-12-04",
+    "verified_on": "2026-12-28",
+    "status": "Acuerdo comunicado; estándar obligatorio definitivo no verificado",
+    "scope": "Subsecretarías y servicios dependientes de carteras",
+    "summary": "ANCI informó el 4/12 que el Comité del 3/12 acordó avanzar en implementación MFA para asegurar activos digitales estatales, anticipando el estándar obligatorio en consulta. También revisó la implementación y actualización del Plan de Acción de la Política Nacional de Ciberseguridad. Es un acuerdo de coordinación pública, no un acto normativo general ni confirmación de implementación en cada organismo.",
+    "url": "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/",
+    "related_urls": [
+      "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/"
+    ],
+    "related_instruments": [
+      "Ley 21.663",
+      "Consulta pública MFA 2026"
+    ],
+    "subjects": [
+      "Autenticación multifactor",
+      "Ciberseguridad pública",
+      "Gobernanza"
+    ],
+    "source_date_basis": "Comunicado ANCI de 4/12 refiere sesión del jueves anterior, 3/12.",
+    "validation_status": "Comunicado institucional oficial; no texto de acta ni resolución definitiva del estándar."
+  },
+  {
     "sector": "economia-digital",
     "kind": "Licitación",
     "id": "Mercado Público 2239-2-LR26",
@@ -84,7 +148,7 @@
     "sector": "economia-digital",
     "kind": "Consulta pública",
     "id": "Consulta BCCh SPI · 2026-12-28",
-    "instrument_number": "SPI · III.H / III.H.6",
+    "instrument_number": "Acuerdo 2841-04-261223 · SPI",
     "instrument_type": "Consulta pública y nota técnica",
     "title": "Banco Central consulta regulación para facilitar pagos inmediatos cuenta a cuenta a comercios",
     "authority": "Banco Central de Chile",
@@ -105,10 +169,11 @@
     ],
     "related_urls": [
       "https://www.bcentral.cl/documents/33528/8969401/Nota+T%C3%A9cnica.+Propuesta+de+nuevo+marco+de+regulaci%C3%B3n+del+BCCh+para+fortalecer+el+Sistema+de+Pagos+Inmediatos.pdf/cc5fe346-b9f5-ad42-dd81-6dcbaee59cf6?t=1798472229940",
-      "https://www.bcentral.cl/documents/33528/8969401/Preguntas+y+respuestas.+Propuesta+regulatoria+para+el+fortalecimiento+del+Sistema+de+Pagos+Inmediatos.pdf/27800e0f-3363-205e-2094-beadb3beba76?t=1798472245406"
+      "https://www.bcentral.cl/documents/33528/8969401/Preguntas+y+respuestas.+Propuesta+regulatoria+para+el+fortalecimiento+del+Sistema+de+Pagos+Inmediatos.pdf/27800e0f-3363-205e-2094-beadb3beba76?t=1798472245406",
+      "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/prensa/nota-de-prensa/banco-central-publica-en-consulta-propuesta-de-regulacion-para-sistema-de-pagos-inmediatos"
     ],
     "deadline": "2027-04-30",
-    "source_date_basis": "Comunicado y nota técnica del Banco Central, 28/12/2026",
+    "source_date_basis": "Comunicado y nota técnica del Banco Central, 28/12/2026; acuerdo 2841-04-261223 listado por BCCh el 28/12, no fecha de vigencia.",
     "validation_status": "Comunicado y nota técnica oficiales cotejados; propuesta, no regulación vigente.",
     "calendar_event": {
       "id": "bcch-spi-consulta-20270430",
@@ -1583,20 +1648,21 @@
     "id": "MFA · 2026",
     "title": "Estándar obligatorio de autenticación multifactor",
     "authority": "ANCI",
-    "status": "Propuesta en consulta; no es obligación vigente",
+    "status": "Plazo original de consulta transcurrido; sin norma definitiva verificada al 28/12",
     "scope": "Sujetos definidos en la propuesta",
-    "summary": "Consulta anunciada desde el 19 de noviembre por 30 días corridos. Verificar cierre exacto en fuente.",
+    "summary": "ANCI anunció el 19/11 una consulta de 30 días corridos; plazo original calculado al 19/12. No se localizó prórroga, acta de cierre, informe de resultados ni norma definitiva al 28/12. La propuesta alcanza a servicios esenciales y operadores de importancia vital definidos por Ley 21.663; el acuerdo del Comité del 3/12 sobre MFA en el Estado no equivale a norma general.",
     "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
     "date": "2026-11-19",
     "deadline": "2026-12-19",
-    "verified_on": "2026-11-28",
+    "verified_on": "2026-12-28",
     "publication_date": "2026-11-19",
     "instrument_number": "Consulta pública MFA 2026",
     "instrument_type": "Consulta pública / propuesta",
     "source_url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/",
     "related_urls": [
       "https://anci.gob.cl/documents/5200/Estandar_1_20261105.pdf",
-      "https://portal.anci.gob.cl/"
+      "https://portal.anci.gob.cl/",
+      "https://anci.gob.cl/noticias/anci-primer-comite-interministerial-gobierno-2026/"
     ],
     "deadline_basis": "calculated",
     "deadline_note": "La ANCI indicó una consulta de 30 días corridos desde el 19-11-2026. El cierre del 19-12-2026 es calculado y debe confirmarse en el Portal ANCI.",
