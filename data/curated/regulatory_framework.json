@@ -1,5 +1,325 @@
 [
   {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-28",
+    "effective_date": null,
+    "sector": "economia-digital",
+    "kind": "Consulta pública",
+    "id": "Consulta BCCh SPI · 2026-12-28",
+    "instrument_number": "SPI · III.H / III.H.6",
+    "instrument_type": "Consulta pública y nota técnica",
+    "title": "Banco Central consulta regulación para facilitar pagos inmediatos cuenta a cuenta a comercios",
+    "authority": "Banco Central de Chile",
+    "date": "2026-12-28",
+    "status": "Consulta abierta hasta el 30/04/2027; propuesta, no obligación vigente",
+    "scope": "Proveedores de cuentas, adquirentes, iniciadores de pago, cámaras y comercios",
+    "summary": "La propuesta reconoce esquemas de pago de bajo valor (EPBV), directorios interoperables de códigos y alias a cargo de los esquemas, y transferencias digitales de fondos (TDF). Códigos/alias obligatorios para pagos a comercios salvo los procesados mediante iniciadores; voluntarios entre personas. Adquirentes de tarjetas y nuevos operadores podrían incorporarse al SPI; se proponen exigencias prudenciales para iniciadores que acumulen fondos. Las cámaras ya operativas tendrían 12 meses desde vigencia eventual para integrarse a un esquema. Se abordan fraude, reclamos, contracargos y devoluciones. Consulta hasta 30/04/2027, aún no está vigente.",
+    "url": "https://www.bcentral.cl/documents/33528/8969401/Banco+Central+publica+en+consulta+propuesta+de+regulaci%C3%B3n+para+sistema+de+pagos+inmediatos.pdf/d14a4d39-1a06-4dfc-3479-038c0ea5273e?t=1798471692324",
+    "subjects": [
+      "Pagos inmediatos",
+      "Acquiring",
+      "Fintech",
+      "Interoperabilidad"
+    ],
+    "related_instruments": [
+      "Ley 21.521",
+      "Compendio de Normas Financieras"
+    ],
+    "related_urls": [
+      "https://www.bcentral.cl/documents/33528/8969401/Nota+T%C3%A9cnica.+Propuesta+de+nuevo+marco+de+regulaci%C3%B3n+del+BCCh+para+fortalecer+el+Sistema+de+Pagos+Inmediatos.pdf/cc5fe346-b9f5-ad42-dd81-6dcbaee59cf6?t=1798472229940",
+      "https://www.bcentral.cl/documents/33528/8969401/Preguntas+y+respuestas.+Propuesta+regulatoria+para+el+fortalecimiento+del+Sistema+de+Pagos+Inmediatos.pdf/27800e0f-3363-205e-2094-beadb3beba76?t=1798472245406"
+    ],
+    "deadline": "2027-04-30",
+    "source_date_basis": "Comunicado y nota técnica del Banco Central, 28/12/2026",
+    "validation_status": "Comunicado y nota técnica oficiales cotejados; propuesta, no regulación vigente.",
+    "calendar_event": {
+      "id": "bcch-spi-consulta-20270430",
+      "date": "2027-04-30",
+      "title": "Cierre de consulta BCCh sobre Sistema de Pagos Inmediatos",
+      "kind": "Consulta pública",
+      "date_basis": "explicit",
+      "evidence": "Comunicado del Banco Central de 28/12/2026 fija cierre 30/04/2027.",
+      "url": "https://www.bcentral.cl/documents/33528/8969401/Banco+Central+publica+en+consulta+propuesta+de+regulaci%C3%B3n+para+sistema+de+pagos+inmediatos.pdf/d14a4d39-1a06-4dfc-3479-038c0ea5273e?t=1798471692324"
+    }
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": null,
+    "effective_date": null,
+    "sector": "telecomunicaciones",
+    "kind": "Resolución",
+    "id": "REX SUBTEL 2403/2026",
+    "instrument_number": "2.403/2026",
+    "instrument_type": "Resolución exenta · modificación de bases",
+    "title": "SUBTEL modifica bases del concurso de radiocomunicaciones de 400 MHz",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-12-23",
+    "status": "Bases modificadas; postulaciones 20–25/01/2027; no adjudicación",
+    "scope": "Permisos de servicio limitado de radiocomunicaciones multi-frecuencias",
+    "summary": "La resolución aprueba las respuestas a consultas y eleva de 30 a 48 el máximo de canales por permiso, ajusta grupos y reglas para regiones aledañas, y fija recepción desde las 00:00 del 20/01 hasta 23:59 del 25/01/2027. No asigna permisos ni espectro por sí sola.",
+    "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/RE-2403-Respuestas-y-Mod-Bases-Concurso-400.pdf",
+    "related_urls": [
+      "https://www.subtel.gob.cl/inicio-concesionario/llamados-a-concurso/400-mhz"
+    ],
+    "related_instruments": [
+      "REX 2162/2026",
+      "REX 1425/2008"
+    ],
+    "deadline": "2027-01-25",
+    "subjects": [
+      "Espectro",
+      "Radiocomunicaciones",
+      "Concurso público"
+    ],
+    "source_date_basis": "Calendario modificado art. 8: 23/12; número confirmado en portal del concurso; no fecha de publicación Diario Oficial atribuida",
+    "validation_status": "Resolución y portal del concurso cotejados.",
+    "calendar_event": {
+      "id": "subtel-400-mhz-20270125",
+      "date": "2027-01-25",
+      "title": "Cierre postulaciones concurso 400 MHz",
+      "kind": "Concurso público",
+      "date_basis": "explicit",
+      "evidence": "Artículo segundo N.º 6 de REX 2403 fija 25/01 23:59.",
+      "url": "https://www.subtel.gob.cl/inicio-concesionario/llamados-a-concurso/400-mhz"
+    }
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": null,
+    "effective_date": null,
+    "sector": "telecomunicaciones",
+    "kind": "Proyecto de ley",
+    "id": "Boletín 16.858-15",
+    "instrument_number": "16.858-15",
+    "instrument_type": "Proyecto de ley · segundo trámite reglamentario",
+    "title": "Comisión de Transportes aprueba en segundo trámite reglamentario proyecto sobre direcciones IP y deber de información de ISP",
+    "authority": "Cámara de Diputadas y Diputados",
+    "date": "2026-12-23",
+    "status": "Comisión aprobó segundo trámite reglamentario en semana 21–23/12; falta Sala",
+    "scope": "Proveedores de acceso a Internet y requerimientos de información",
+    "summary": "Tras aprobación general de octubre y nueva urgencia simple de 21/12, la tabla de resultados de la Cámara informa aprobación en segundo trámite reglamentario. El comparado de comisión distingue texto original, texto previo aprobado e indicaciones de Sala. No corresponde atribuir la redacción original de IP única a un texto final ni afirmar una obligación vigente.",
+    "url": "https://www.camara.cl/legislacion/comisiones/resultados_semana.aspx?prmSemana=2026-52",
+    "related_urls": [
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=17466&prmBOLETIN=16858-15",
+      "https://www.camara.cl/verDoc.aspx?prmID=38107&prmTipo=DOCUMENTO_COMISIONDOCUMENTO"
+    ],
+    "subjects": [
+      "ISP",
+      "Direcciones IP",
+      "Investigación penal"
+    ],
+    "source_date_basis": "Resultados oficiales de la semana 21–23/12, corte al 23/12; no fecha individual inferida",
+    "validation_status": "Ficha de tramitación y resultados semanales oficiales cotejados."
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": null,
+    "effective_date": null,
+    "sector": "ia-datos",
+    "kind": "Oficio",
+    "id": "Oficio Cámara 31826/2026",
+    "instrument_number": "31.826",
+    "instrument_type": "Oficio de fiscalización y antecedente licitatorio",
+    "title": "Cámara pide información sobre implementación de autenticación biométrica aérea tras quedar desierta licitación ABIS en Magallanes",
+    "authority": "Cámara de Diputadas y Diputados · Secretaría de Gobierno Digital",
+    "date": "2026-12-22",
+    "status": "Oficio de solicitud, no respuesta; licitación ABIS desierta",
+    "scope": "Implementación Ley 21.734, protección de datos y contratación pública",
+    "summary": "Oficio 31.826 solicita a Hacienda antecedentes de Gobierno Digital y preguntas sobre normas técnicas, marcha blanca y coordinación con PDI. El escrito adjunto informa que licitación ABIS 1285325-3-LR26 fue declarada desierta el 30/11 sin ofertas; Mercado Público confirma estado desierto. No hay adjudicación, ejecución ni nuevo deber para aerolíneas acreditado.",
+    "url": "https://www.camara.cl/verdoc.aspx?DESTINOID=303240&prmID=346311&prmTIPO=OFICIO",
+    "related_urls": [
+      "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1285325-3-LR26"
+    ],
+    "related_instruments": [
+      "Ley 21.734"
+    ],
+    "subjects": [
+      "Biometría",
+      "Datos personales",
+      "Fiscalización",
+      "Compra pública"
+    ],
+    "source_date_basis": "Fecha de oficio 22/12/2026; antecedente desierto 30/11",
+    "validation_status": "Oficio firmado y ficha oficial con estado desierto cotejados."
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-21",
+    "effective_date": null,
+    "sector": "ia-datos",
+    "kind": "Informe",
+    "id": "CEI 13 · acta 9/2026",
+    "instrument_number": "CEI 13 / acta 9",
+    "instrument_type": "Acta Comisión Especial Investigadora",
+    "title": "Comisión investigadora sobre desinformación digital rechaza todas las propuestas de conclusiones y recomendaciones",
+    "authority": "Cámara de Diputadas y Diputados",
+    "date": "2026-12-14",
+    "status": "Acta firmada 21/12; propuestas rechazadas, no recomendaciones aprobadas",
+    "scope": "Plataformas digitales, IA en procesos electorales y fiscalización",
+    "summary": "El acta de la sesión del 14/12, firmada el 21/12, registra que todas las propuestas de conclusiones y recomendaciones fueron rechazadas. Los documentos individuales de diputados siguen siendo antecedentes, no posiciones formales de la comisión ni normas sobre plataformas.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=288733&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
+    "related_urls": [
+      "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=5062",
+      "https://www.camara.cl/legislacion/comisiones/documentos.aspx?prmID=5062"
+    ],
+    "subjects": [
+      "Desinformación",
+      "Plataformas digitales",
+      "Inteligencia artificial",
+      "Congreso"
+    ],
+    "source_date_basis": "Sesión 14/12; firma del acta 21/12 (no fecha de votación 21/12)",
+    "validation_status": "Acta oficial y resultados coincidentes."
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-21",
+    "effective_date": null,
+    "sector": "economia-digital",
+    "kind": "Consulta pública",
+    "id": "ChileCompra 1122317-2-RFIPUBSF26",
+    "instrument_number": "1122317-2-RFIPUBSF26",
+    "instrument_type": "Consulta al mercado previa a compra coordinada",
+    "title": "ChileCompra consulta al mercado para primera compra coordinada de infraestructura cloud 2027",
+    "authority": "Dirección ChileCompra",
+    "date": "2026-12-21",
+    "status": "Consulta hasta el 31/12/2026; no licitación adjudicada",
+    "scope": "Nube pública, privada e híbrida, data centers, integradores y organismos públicos",
+    "summary": "ChileCompra recoge referencias técnicas y comerciales para una primera compra coordinada cloud que se ejecutaría en 2027, abierta a organismos públicos. Incluye cómputo, almacenamiento, redes y plataforma, migración, monitoreo, seguridad y soporte. Las respuestas no comprometen a participantes ni compradores; no hay monto o proveedor adjudicado.",
+    "url": "https://www.chilecompra.gob.cl/2026/12/aporta-tu-experiencia-en-la-consulta-al-mercado-sobre-servicios-de-infraestructura-cloud",
+    "subjects": [
+      "Cloud",
+      "Compras públicas",
+      "Data centers"
+    ],
+    "deadline": "2026-12-31",
+    "source_date_basis": "Comunicado público 21/12/2026",
+    "validation_status": "Consulta al mercado oficial con ID y fecha de cierre.",
+    "calendar_event": {
+      "id": "chilecompra-cloud-rfi-20261231",
+      "date": "2026-12-31",
+      "title": "Cierre consulta al mercado servicios cloud 2027",
+      "kind": "Consulta pública",
+      "date_basis": "explicit",
+      "evidence": "ChileCompra fija cierre 31/12/2026.",
+      "url": "https://www.chilecompra.gob.cl/2026/12/aporta-tu-experiencia-en-la-consulta-al-mercado-sobre-servicios-de-infraestructura-cloud"
+    }
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-16",
+    "effective_date": null,
+    "sector": "economia-digital",
+    "kind": "Licitación",
+    "id": "Mercado Público 3760-1-LR126",
+    "instrument_number": "3760-1-LR126",
+    "instrument_type": "Licitación pública · sistemas municipales",
+    "title": "ChileCompra difunde licitación para sistemas informáticos de gestión municipal por 48 meses",
+    "authority": "Dirección ChileCompra",
+    "date": "2026-12-16",
+    "status": "Publicada; cierre 15/01/2027 09:00, adjudicación prevista 09/02/2027",
+    "scope": "Software de gestión y procesos municipales",
+    "summary": "El proceso 3760-1-LR126 ofrece contratación de sistemas de gestión municipal por 48 meses. Foro 16–26/12, respuestas previstas el 31/12, cierre 15/01/2027 y adjudicación prevista 09/02/2027. Fechas informadas en aviso oficial, no proveedor ni contrato confirmado.",
+    "url": "https://www.chilecompra.gob.cl/2026/12/participa-en-la-licitacion-para-contratar-sistemas-informaticos-de-gestion-y-procesos-municipales",
+    "subjects": [
+      "Software",
+      "Gobierno digital",
+      "Compras públicas"
+    ],
+    "deadline": "2027-01-15",
+    "source_date_basis": "Aviso de ChileCompra 16/12/2026",
+    "validation_status": "Comunicado ChileCompra con ID y calendario.",
+    "calendar_event": {
+      "id": "municipal-it-20270115",
+      "date": "2027-01-15",
+      "title": "Cierre licitación sistemas informáticos municipales",
+      "kind": "Licitación",
+      "date_basis": "explicit",
+      "evidence": "ChileCompra: 15/01/2027, 09:00.",
+      "url": "https://www.chilecompra.gob.cl/2026/12/participa-en-la-licitacion-para-contratar-sistemas-informaticos-de-gestion-y-procesos-municipales"
+    }
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-23",
+    "effective_date": null,
+    "sector": "economia-digital",
+    "kind": "Licitación",
+    "id": "Mercado Público 2026-109-LR26",
+    "instrument_number": "2026-109-LR26",
+    "instrument_type": "Licitación pública LR",
+    "title": "Servicio Salud Viña del Mar–Quillota abre licitación de sistema informático de laboratorio clínico",
+    "authority": "Servicio de Salud Viña del Mar–Quillota",
+    "date": "2026-12-23",
+    "status": "Publicada; cierre 25/01/2027 18:00; adjudicación referencial 12/04/2027",
+    "scope": "Sistema LIS para Hospital Dr. Gustavo Fricke; transformación digital sanitaria",
+    "summary": "Ficha Mercado Público clasifica licitación igual o superior a 5.000 UTM. Visita obligatoria 30/12 o 05/01; cierre 25/01/2027, 18:00; fecha de adjudicación indicada 12/04/2027, 20:00. No existe proveedor adjudicado ni monto efectivo publicado.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2026-109-LR26",
+    "subjects": [
+      "Salud digital",
+      "Software",
+      "Compras públicas"
+    ],
+    "deadline": "2027-01-25",
+    "source_date_basis": "Fecha de publicación de la ficha 23/12/2026",
+    "validation_status": "Ficha oficial de Mercado Público cotejada."
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-12-22",
+    "effective_date": null,
+    "sector": "ciberseguridad",
+    "kind": "Adjudicación",
+    "id": "Mercado Público 598-31-LE26",
+    "instrument_number": "598-31-LE26 · REX 2041",
+    "instrument_type": "Acta de adjudicación",
+    "title": "DIPRECA adjudica licencias de respaldo y protección de datos por CLP 49,55 millones netos",
+    "authority": "Dirección de Previsión de Carabineros de Chile",
+    "date": "2026-12-22",
+    "status": "Adjudicación informada 22/12; sin emisión de OC en el acta",
+    "scope": "Respaldo, recuperación y protección de datos para 100 estaciones, 36 meses",
+    "summary": "Acta de adjudicación y REX 2041 informan a Ingeniería Servicios y Comunicaciones SpA como adjudicataria por CLP 49.546.024 netos. Proceso LE 100–1.000 UTM; no es una gran licitación LR ni acredita firma de contrato o implementación.",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/StepsProcessAward/PreviewAwardAct.aspx?qs=79/JDW3zdcpEerirD0X4eQ==",
+    "subjects": [
+      "Ciberseguridad",
+      "Respaldo",
+      "Compras públicas"
+    ],
+    "source_date_basis": "Acta informada en portal el 22/12/2026 a 12:23",
+    "validation_status": "Acta oficial, REX y monto neto adjudicado cotejados."
+  },
+  {
+    "verified_on": "2026-12-28",
+    "publication_date": "2026-10-07",
+    "effective_date": null,
+    "sector": "telecomunicaciones",
+    "kind": "Política pública",
+    "id": "Plan Nacional Digital 2026–2036",
+    "instrument_number": "Plan Nacional Digital 2026–2036",
+    "instrument_type": "Lineamientos de política pública en preparación",
+    "title": "SUBTEL presenta ejes del Plan Nacional Digital 2026–2036",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-10-07",
+    "status": "Ejes presentados 07/10; no se verifica plan final adoptado o nueva consulta formal",
+    "scope": "Política nacional digital, infraestructura, conectividad, inversión, habilidades",
+    "summary": "Primer diálogo público de siete ejes del plan mandatado por Ley 21.678, con infraestructura y espectro, inversión, cobertura, desarrollo y talento digital. Se incorporan documentos oficiales de diagnóstico de institucionalidad de diciembre de 2025 y cierre de brecha de octubre de 2025 como antecedentes, no nuevas políticas ni estudios publicados en diciembre de 2026 sin fecha confirmada. No se verifica aprobación de un plan definitivo.",
+    "url": "https://www.subtel.gob.cl/subtel-presenta-ejes-del-plan-nacional-digital-para-fomentar-la-inversion-apagar-el-3g-y-preparar-el-camino-al-6g",
+    "related_urls": [
+      "https://www.subtel.gob.cl/wp-content/uploads/2026/12/20251230-Analisis-de-Mejores-Practicas-en-Temas-de-Gobernanza-e-Institucionalidad_VF.pdf",
+      "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe-3-PMDS-Consorcio-Brecha-v3-limpio.pdf"
+    ],
+    "related_instruments": [
+      "Ley 21.678"
+    ],
+    "subjects": [
+      "Política digital",
+      "Gobernanza",
+      "Brecha digital"
+    ],
+    "source_date_basis": "Anuncio público 07/10/2026; estudios de 2025 consignados como antecedentes históricos.",
+    "validation_status": "Comunicado SUBTEL y estudios completos oficiales cotejados."
+  },
+  {
     "sector": "ia-datos",
     "kind": "Proyecto de ley",
     "id": "Boletín 17.795-19",
