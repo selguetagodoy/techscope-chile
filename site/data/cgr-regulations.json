@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-28T21:26:28.837678+00:00",
+  "generated_at": "2026-12-28T22:21:42.147694+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
-      "status": "ok",
-      "count": 36
+      "status": "error",
+      "error": "ReadTimeout"
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -1176,34 +1176,7 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [
-    {
-      "id": "73da1c3296fb37da7b67",
-      "title": "Modifica decreto supremo N° 339, de 2018, del Ministerio de Educación, que aprueba Reglamento sobre Sistema de Desarrollo Profesional Docente",
-      "status": "En trámite",
-      "last_action": {
-        "date": "2026-11-21",
-        "action": "Análisis",
-        "unit": "Subcontralor General",
-        "observation": "Revisión del documento",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    },
-    {
-      "id": "ebd708d9df6ae7522db9",
-      "title": "Modifica decreto supremo N° 64, de 2017, del Ministerio del Trabajo y Previsión Social, que aprueba Reglamento del Capítulo II \"De la inclusión laboral de las personas con discapacidad\", del Título III del Libro I del Código del Trabajo, incorporado por la Ley N° 21.015, que incentiva la inclusión de personas con discapacidad al mundo laboral",
-      "status": "En Trámite",
-      "last_action": {
-        "date": "2026-12-11",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
-        "documents": []
-      },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
-    }
-  ],
+  "changes": [],
   "baseline": false,
   "total_regulations": 145
 }
