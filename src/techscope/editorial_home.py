@@ -113,6 +113,7 @@ def highlight_event(row):
     # Explicit conservative event signatures: never merge unrelated legal milestones.
     if "apple" in title and ("posicion dominante" in title or "requerimiento" in title) and ("fne" in title or "tdlc" in title):return "apple-competition"
     if "liucura" in title and "5g" in title:return "liucura-5g"
+    if "wom" in title and "santiago" in title and any(t in title for t in ("mipymes","casetas","municipalidad","turistas")):return "wom-santiago-convenio"
     return None
 
 
@@ -200,6 +201,76 @@ def verified_home(site, today):
         cards.append(f'<article class="ts-editorial-item"><p class="ts-meta">{e(meta)}</p><h3><a href="{href(row.get("url"))}" target="_blank" rel="noopener noreferrer">{e(row.get("title"))}</a></h3><p>{e(status)}</p><p class="ts-follow-source"><a href="{href(row.get("url"))}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a></p></article>')
     return f'<div class="section-heading"><div><h2>Actualización regulatoria verificada</h2><p>{len(unique)} fichas verificadas en el marco regulatorio. Fecha de revisión distinta de la del acto.</p></div><a href="radar/">Ver radar</a></div><div class="ts-home-items">{"".join(cards)}</div>'
 
+def monthly_home(records, local):
+    """Monthly editorial view, grouped by actual event/publication date, never review date."""
+    from .storage import DATA, read_json
+    curated = read_json(DATA / "curated/regulatory_framework.json", []) or []
+    today = local.date()
+    names = ("enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre")
+    months = []
+    anchor = today.replace(day=1)
+    for _ in range(6):
+        months.append(anchor)
+        anchor = (anchor - timedelta(days=1)).replace(day=1)
+    eligible = []
+    for row in records:
+        stamp = publication_time(row)
+        if stamp and stamp <= local and editorial_eligible(row) and href(row.get("url")):
+            eligible.append((stamp.astimezone(local.tzinfo).date(), row))
+    verified = {}
+    for row in curated:
+        key = str(row.get("id") or "")
+        raw = str(row.get("publication_date") or row.get("date") or "")[:10]
+        try:
+            day = date.fromisoformat(raw)
+        except ValueError:
+            continue
+        if key and day <= today and href(row.get("url")):
+            verified.setdefault(key, (day, row))
+    options = []
+    panels = []
+    for start in months:
+        end = (start.replace(day=28) + timedelta(days=4)).replace(day=1) - timedelta(days=1)
+        cutoff = min(end, today)
+        key = start.strftime("%Y-%m")
+        label = f"{names[start.month-1].capitalize()} {start.year}"
+        options.append(f'<option value="{key}">{e(label)}</option>')
+        official = sorted([(day,row) for day,row in verified.values() if start <= day <= cutoff], key=lambda x:x[0], reverse=True)
+        cards = []
+        urls = set()
+        for day,row in official:
+            url = href(row.get("url"))
+            urls.add(str(row.get("url")))
+            stamp = "Publicación" if row.get("publication_date") else "Acto / antecedente"
+            cards.append(f'<article class="ts-editorial-item"><p class="ts-meta">{stamp} {day:%d/%m/%Y} · {e(row.get("authority"))}</p><h3><a href="{url}" target="_blank" rel="noopener noreferrer">{e(row.get("title"))}</a></h3><p>{e(row.get("status"))}</p><p class="ts-follow-source"><a href="{url}" target="_blank" rel="noopener noreferrer">Fuente original ↗</a></p></article>')
+        month_rows = [r for day,r in eligible if start <= day <= cutoff and r.get("url") not in urls]
+        ranked = ranked_editorial(month_rows, local)
+        chosen = weekly_highlights(ranked, 18, local)
+        chosen.sort(key=lambda r: publication_time(r).astimezone(local.tzinfo), reverse=True)
+        extra = "".join(card(r) for r in chosen)
+        official_html = "".join(cards) or '<p class="empty-state">No hay fichas verificadas en este mes.</p>'
+        extra = extra or '<p class="empty-state">No hay destaques adicionales identificados para este mes.</p>'
+        panels.append(f'<section data-month-panel="{key}" aria-label="{e(label)}"><p class="footnote">Del {start:%d/%m/%Y} al {cutoff:%d/%m/%Y} · {len(official)} fichas verificadas por fecha del acto o publicación. Cobertura según fuentes disponibles.</p><h3>Marco regulatorio del mes</h3><div class="ts-home-items">{official_html}</div><h3>Destaques adicionales del mes</h3><div class="ts-home-items">{extra}</div><p class="ts-home-links"><a href="radar/?from={start.isoformat()}&amp;to={cutoff.isoformat()}">Consultar todos los registros del período ↗</a></p></section>')
+    return f'<div id="editorial-month" data-period-panel="month"><label for="editorial-month-select">Seleccionar mes</label> <select id="editorial-month-select">{"".join(options)}</select>{"".join(panels)}</div>'
+
+
+def period_tabs():
+    return '<nav class="regulatory-shortcuts" aria-label="Período de actualidad"><button type="button" class="quiet-button" data-period="week" aria-controls="editorial-week" aria-pressed="true">Semana</button> <button type="button" class="quiet-button" data-period="month" aria-controls="editorial-month" aria-pressed="false">Mes</button></nav>'
+
+
+def period_script():
+    return """<script>(function(){
+const buttons=[...document.querySelectorAll('[data-period]')], week=document.getElementById('editorial-week'), month=document.getElementById('editorial-month'), select=document.getElementById('editorial-month-select');
+if(!week||!month||!select)return;
+const panels=[...month.querySelectorAll('[data-month-panel]')], title=document.getElementById('editorial-today-title'), intro=title?.nextElementSibling, weeklyIntro=intro?.textContent;
+function chooseMonth(){panels.forEach(p=>{p.hidden=p.dataset.monthPanel!==select.value;});}
+function choosePeriod(which){week.hidden=which!=='week';month.hidden=which!=='month';buttons.forEach(b=>{const active=b.dataset.period===which;b.setAttribute('aria-pressed',String(active));b.classList.toggle('button',active);b.classList.toggle('quiet-button',!active);});if(title)title.textContent=which==='month'?'Lo destacado del mes':'Lo destacado de la semana';if(intro)intro.textContent=which==='month'?'Marco regulatorio, actividad legislativa y novedades del ecosistema digital por mes calendario.':weeklyIntro;chooseMonth();}
+buttons.forEach(b=>b.addEventListener('click',()=>{choosePeriod(b.dataset.period);history.replaceState(history.state,'',b.dataset.period==='month'?'#mes':'#editorial-home');}));
+select.addEventListener('change',chooseMonth);
+choosePeriod(location.hash==='#mes'?'month':'week');
+})();</script>"""
+
+
 def update_home(site,records,weekly,events,calendar,local):
     today=local.date()
     monday=today-timedelta(days=today.weekday())
@@ -216,6 +287,7 @@ def update_home(site,records,weekly,events,calendar,local):
     # Highlights are always a rolling seven-day selection, even on busy days.
     # Important policy decisions may lead the edition, including official laws.
     remaining=exclude_covered(recent,[r for r in official_rows if not political_relevance(r)])
+    month_view=monthly_home(records,local)
     chosen=weekly_highlights(remaining,12,local)
     chosen.sort(key=lambda r: publication_time(r).astimezone(local.tzinfo).date() if publication_time(r) else date.min, reverse=True)
     official_rows=exclude_covered(official_rows,chosen)
@@ -239,7 +311,7 @@ def update_home(site,records,weekly,events,calendar,local):
     updated=f"{today:%d/%m/%Y}, {local:%H:%M} h de Chile"
     explore="<nav class=\"premium-explore\" aria-label=\"Explorar TechScope\"><h2>Explorar observatorios</h2><div class=\"premium-explore-grid\"><a href=\"radar/\" class=\"premium-explore-item\" style=\"--item-accent:#087F80\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"m12 12 7-7\"/></svg></span><span><strong>Radar regulatorio</strong><small>Normas y proyectos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"calendario/\" class=\"premium-explore-item\" style=\"--item-accent:#A07B43\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"/><path d=\"M7 3v4m10-4v4M3 10h18\"/></svg></span><span><strong>Agenda</strong><small>Sesiones y plazos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"ciberseguridad/\" class=\"premium-explore-item\" style=\"--item-accent:#315CA8\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z\"/><path d=\"m9 12 2 2 4-4\"/></svg></span><span><strong>Ciberseguridad</strong><small>Seguridad digital</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"ia-datos/\" class=\"premium-explore-item\" style=\"--item-accent:#7956AC\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"6\" y=\"6\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3\"/></svg></span><span><strong>IA y datos</strong><small>Gobernanza y privacidad</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"economia-digital/\" class=\"premium-explore-item\" style=\"--item-accent:#278267\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M3 3v18h18M7 16l4-5 4 3 6-8\"/></svg></span><span><strong>Economía digital</strong><small>Mercados y plataformas</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"telecomunicaciones/\" class=\"premium-explore-item\" style=\"--item-accent:#087F80\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 8v13m-5 0h10M8 14a6 6 0 0 1 0-8m8 0a6 6 0 0 1 0 8\"/><circle cx=\"12\" cy=\"10\" r=\"2\"/></svg></span><span><strong>Telecomunicaciones</strong><small>Conectividad y espectro</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"inteligencia-empresarial/\" class=\"premium-explore-item\" style=\"--item-accent:#A07B43\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"7\" width=\"18\" height=\"14\" rx=\"2\"/><path d=\"M8 7V3h8v4M3 12h18\"/></svg></span><span><strong>Inteligencia empresarial</strong><small>Capital y movimientos corporativos</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"data-centers/\" class=\"premium-explore-item\" style=\"--item-accent:#416480\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"3\" width=\"18\" height=\"8\" rx=\"2\"/><rect x=\"3\" y=\"13\" width=\"18\" height=\"8\" rx=\"2\"/><path d=\"M7 7h.01M7 17h.01M11 7h6m-6 10h6\"/></svg></span><span><strong>Data Centers</strong><small>Infraestructura digital</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a><a href=\"datos/\" class=\"premium-explore-item\" style=\"--item-accent:#407F79\"><span class=\"premium-icon\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15\"/></svg></span><span><strong>Datos y atlas</strong><small>Estadísticas y territorio</small></span><svg class=\"premium-arrow\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 18l6-6-6-6\"/></svg></a></div></nav>"
     explore=explore.replace('</div></nav>',"<a href=\"homologaciones/\" class=\"premium-explore-item\" style=\"--item-accent:#89602C\"><span><strong>Homologaciones</strong><small>Normas técnicas y equipos</small></span></a><a href=\"boletin-oficial/\" class=\"premium-explore-item\" style=\"--item-accent:#A07B43\"><span><strong>Boletín Oficial</strong><small>Publicaciones verificables</small></span></a><a href=\"voces/\" class=\"premium-explore-item\" style=\"--item-accent:#7956AC\"><span><strong>Voces del ecosistema</strong><small>Declaraciones y comunicados</small></span></a><a href=\"reportes/\" class=\"premium-explore-item\" style=\"--item-accent:#416480\"><span><strong>Reportes</strong><small>Ediciones y archivo</small></span></a>"+'</div></nav>')
-    body=f'''<!-- editorial-home:start --><section id="editorial-home" data-view="resumen" class="section" aria-labelledby="editorial-today-title"><div class="premium-editorial-grid"><div class="premium-news"><div class="ts-daily-head"><div><p class="ts-kicker">CORTE · {e(updated)}</p><h2 id="editorial-today-title">{e(title)}</h2><p>{e(period)}</p></div></div>{verified_home(site,today)}<div class="ts-home-items weekly-highlights">{daily}</div><p class="ts-home-links"><a href="radar/">Ver radar completo ↗</a></p></div><aside class="premium-agenda" aria-label="Agenda legislativa"><div class="section-heading"><div><h2>Agenda digital de la semana</h2><p>Congreso, consultas y plazos</p></div><a href="calendario/">Calendario completo</a></div><div class="weekly-list">{agenda_html(events,calendar,monday,today)}</div><details><summary>Semana siguiente</summary><div class="weekly-list">{agenda_html(events,calendar,monday+timedelta(days=7),today)}</div></details><p class="ts-home-links"><a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Cámara</a><a href="https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&amp;mo=comisiones&amp;tipo_consulta=1">Senado</a></p></aside></div>{explore}<div class="section-heading"><div><h2>Boletín Oficial</h2><p>{e(coverage)}</p></div><a href="boletin-oficial/">Ver publicaciones</a></div><div class="ts-home-items">{official}</div><div class="section-heading"><div><h2>Otras novedades regulatorias</h2><p>Selección documental adicional</p></div><a href="radar/">Ver histórico</a></div><div class="ts-home-items">{weekly_cards or '<p class="empty-state">Las claves disponibles se muestran en actualidad y Boletín Oficial.</p>'}</div><div class="section-heading"><div><h2>Prensa y mercado</h2><p>Información atribuida a medios, distinta de los actos oficiales.</p></div><a href="radar/?scope=media">Ver prensa</a></div><div class="ts-home-items">{media}</div><div class="section-heading"><div><h2>Declaraciones y agenda pública</h2><p>Comunicados y posiciones institucionales.</p></div><a href="voces/">Voces del ecosistema</a></div><div class="ts-home-items">{statements}</div><div class="section-heading"><h2>Datos e inteligencia territorial</h2></div><div class="premium-explore-grid"><a class="premium-explore-item" href="dashboard/"><strong>Dashboard ejecutivo</strong></a><a class="premium-explore-item" href="datos/"><strong>Series y atlas digital</strong></a><a class="premium-explore-item" href="territorio/"><strong>Fichas territoriales</strong></a><a class="premium-explore-item" href="comparador/"><strong>Comparador histórico</strong></a><a class="premium-explore-item" href="licitaciones/"><strong>Compras públicas</strong></a></div></section><!-- editorial-home:end -->'''
+    body=f'''<!-- editorial-home:start --><section id="editorial-home" data-view="resumen" class="section" aria-labelledby="editorial-today-title"><div class="premium-editorial-grid"><div class="premium-news"><div class="ts-daily-head"><div><p class="ts-kicker">CORTE · {e(updated)}</p><h2 id="editorial-today-title">{e(title)}</h2><p>{e(period)}</p></div></div>{period_tabs()}<div id="editorial-week" data-period-panel="week">{verified_home(site,today)}<div class="ts-home-items weekly-highlights">{daily}</div><p class="ts-home-links"><a href="radar/">Ver radar completo ↗</a></p></div>{month_view}{period_script()}</div><aside class="premium-agenda" aria-label="Agenda legislativa"><div class="section-heading"><div><h2>Agenda digital de la semana</h2><p>Congreso, consultas y plazos</p></div><a href="calendario/">Calendario completo</a></div><div class="weekly-list">{agenda_html(events,calendar,monday,today)}</div><details><summary>Semana siguiente</summary><div class="weekly-list">{agenda_html(events,calendar,monday+timedelta(days=7),today)}</div></details><p class="ts-home-links"><a href="https://www.camara.cl/legislacion/comisiones/citaciones_todas.aspx">Cámara</a><a href="https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&amp;mo=comisiones&amp;tipo_consulta=1">Senado</a></p></aside></div>{explore}<div class="section-heading"><div><h2>Boletín Oficial</h2><p>{e(coverage)}</p></div><a href="boletin-oficial/">Ver publicaciones</a></div><div class="ts-home-items">{official}</div><div class="section-heading"><div><h2>Otras novedades regulatorias</h2><p>Selección documental adicional</p></div><a href="radar/">Ver histórico</a></div><div class="ts-home-items">{weekly_cards or '<p class="empty-state">Las claves disponibles se muestran en actualidad y Boletín Oficial.</p>'}</div><div class="section-heading"><div><h2>Prensa y mercado</h2><p>Información atribuida a medios, distinta de los actos oficiales.</p></div><a href="radar/?scope=media">Ver prensa</a></div><div class="ts-home-items">{media}</div><div class="section-heading"><div><h2>Declaraciones y agenda pública</h2><p>Comunicados y posiciones institucionales.</p></div><a href="voces/">Voces del ecosistema</a></div><div class="ts-home-items">{statements}</div><div class="section-heading"><h2>Datos e inteligencia territorial</h2></div><div class="premium-explore-grid"><a class="premium-explore-item" href="dashboard/"><strong>Dashboard ejecutivo</strong></a><a class="premium-explore-item" href="datos/"><strong>Series y atlas digital</strong></a><a class="premium-explore-item" href="territorio/"><strong>Fichas territoriales</strong></a><a class="premium-explore-item" href="comparador/"><strong>Comparador histórico</strong></a><a class="premium-explore-item" href="licitaciones/"><strong>Compras públicas</strong></a></div></section><!-- editorial-home:end -->'''
     from .dark_signal import enrich_home
     body=enrich_home(body, site)
     page=site/"index.html"
