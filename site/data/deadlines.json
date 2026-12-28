@@ -59,6 +59,22 @@
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original."
     },
     {
+      "id": "tdlc-nc-556-26-audiencia-20270115",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "title": "Audiencia pública Entel sobre límites de espectro (09:30)",
+      "kind": "Audiencia pública",
+      "closing_date": "2027-01-15",
+      "date_basis": "explicit",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf",
+      "evidence": "Extracto DO 28/12 CVE 2925494 y resolución firmada 23/12 confirman 15/01/2027 09:30 hora de Chile; sin reapertura para nuevos antecedentes.",
+      "sector": "telecomunicaciones",
+      "status": null,
+      "related_instruments": [
+        "Resolución TDLC 59/2019",
+        "DL 211 art. 31"
+      ]
+    },
+    {
       "id": "cmf-ncg514-consulta-cierre-20270119",
       "organization": "CMF",
       "title": "Cierre consulta pública · modificación NCG 514 y Anexo Técnico 3",

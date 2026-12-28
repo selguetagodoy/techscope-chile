@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "diario-oficial:CVE-2925494",
+      "title": "Extracto Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA",
+      "published_at": "2026-12-28T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "espectro",
+        "telecom"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf",
+      "detail_url": "registro/51cf1873cdf3c53cb5645115/"
+    },
+    {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281294",
       "title": "¿Qué esperar de los celulares plegables y los agentes de IA en el CES 2027?",
       "summary": "Lee la nota original en el siguiente link: ¿Qué esperar de los celulares plegables y los agentes de IA en el CES 2027? Motorola presentará un nuevo Razr el 6 de enero, mientras que Qualcomm abordará el papel de la inteligencia artificial en los dispositivos personales. Lee la nota original en el sig",
@@ -32,6 +49,22 @@
       ],
       "url": "https://chocale.cl/2026/12/wom-ofrecera-internet-gratis-a-mipymes-de-la-comuna-de-santiago/",
       "detail_url": "registro/367770e576e6009dfede63cc/"
+    },
+    {
+      "id": "press-special-revistaei:https://www.revistaei.cl/?p=5555564145",
+      "title": "Data Centers: Chile apunta a liderar el desarrollo digital en América Latina",
+      "summary": "Con una cartera de proyectos que podría sumar 669,3 MW hacia 2031, dicha industria abre nuevas oportunidades de inversión y avanza en un modelo que incorpora criterios de sostenibilidad y tecnologías para optimizar el us",
+      "organization": "Revista Electricidad",
+      "published_at": "2026-12-27T17:13:31Z",
+      "document_date": null,
+      "source_id": "press-special-revistaei",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.revistaei.cl/data-centers-chile-apunta-a-liderar-el-desarrollo-digital-en-america-latina/",
+      "detail_url": "registro/f0dcb63818f1374e263b66b4/"
     },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281406",
@@ -192,6 +225,22 @@
       ],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=867990-204-L126",
       "detail_url": "registro/8daa4a4f92a8d9d58e07d0fa/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261224/pags/20261224163343.html",
+      "title": "IA generativa y agentes: aumentan la productividad, pero podrían afectar las contrataciones de jóvenes profesionales",
+      "summary": "La inteligencia artificial en las empresas ha generado ahorro de costos y de tiempo para ejecutar tareas. La tendencia en empleo apunta a mantener la dotación y reasignar tareas, p",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-24T19:39:10Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/ia-generativa-y-agentes-aumentan-la-productividad-pero-podrian-afectar",
+      "detail_url": "registro/29ecc09c848c6247f99989bb/"
     },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281035",

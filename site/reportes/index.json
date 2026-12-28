@@ -1,5 +1,30 @@
 [
   {
+    "report_id": "20261228-daily",
+    "kind": "daily",
+    "title": "Corte del 28 de diciembre",
+    "generated_at": "2026-12-28T10:39:50Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-27T10:39:50Z",
+    "period_end": "2026-12-28T10:39:50Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "press-general-chocale:https://chocale.cl/?p=336044",
+      "press-special-revistaei:https://www.revistaei.cl/?p=5555564145"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 0,
+    "agenda_ids": [],
+    "record_item_count": 2,
+    "regulatory_item_count": 0,
+    "item_count": 2,
+    "markdown_url": "reportes/2026/12/20261228-daily.md",
+    "text_url": "reportes/2026/12/20261228-daily.txt",
+    "html_url": "reportes/2026/12/20261228-daily.html",
+    "csv_url": "reportes/2026/12/20261228-daily.csv",
+    "pdf_url": "reportes/2026/12/20261228-daily.pdf"
+  },
+  {
     "report_id": "2026-W52-weekly",
     "kind": "weekly",
     "title": "Destaques semanales",

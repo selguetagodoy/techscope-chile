@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T23:44-03:00",
-  "item_count": 7,
+  "generated_at": "2026-12-28T07:39-03:00",
+  "item_count": 8,
   "items": [
     {
       "id": "subtel-caf-gobernanza-cierre-20261229",
@@ -66,6 +66,22 @@
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original.",
       "related_instruments": [],
       "url": "https://www.subtel.gob.cl/participacion-ciudadana/consultas-ciudadanas/"
+    },
+    {
+      "id": "tdlc-nc-556-26-audiencia-20270115",
+      "date": "2027-01-15",
+      "title": "Audiencia pública Entel sobre límites de espectro (09:30)",
+      "organization": "Tribunal de Defensa de la Libre Competencia",
+      "kind": "Audiencia pública",
+      "sector": "telecomunicaciones",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Extracto DO 28/12 CVE 2925494 y resolución firmada 23/12 confirman 15/01/2027 09:30 hora de Chile; sin reapertura para nuevos antecedentes.",
+      "related_instruments": [
+        "Resolución TDLC 59/2019",
+        "DL 211 art. 31"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/28/44634/01/2925494.pdf"
     },
     {
       "id": "cmf-ncg514-consulta-cierre-20270119",
