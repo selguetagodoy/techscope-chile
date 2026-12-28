@@ -13,6 +13,21 @@
       "checked_on": "2026-12-04"
     },
     {
+      "id": "chilecompra-cloud-rfi-20261231",
+      "organization": "Dirección ChileCompra",
+      "title": "Cierre consulta al mercado servicios cloud 2027",
+      "kind": "Consulta pública",
+      "closing_date": "2026-12-31",
+      "date_basis": "explicit",
+      "url": "https://www.chilecompra.gob.cl/2026/12/aporta-tu-experiencia-en-la-consulta-al-mercado-sobre-servicios-de-infraestructura-cloud",
+      "evidence": "ChileCompra fija cierre 31/12/2026.",
+      "sector": "economia-digital",
+      "status": null,
+      "related_instruments": [
+        "ChileCompra 1122317-2-RFIPUBSF26"
+      ]
+    },
+    {
       "id": "tdlc-nc-556-26-escritos-20270104",
       "organization": "TDLC",
       "title": "Plazo escritos sobre antecedentes ya ofrecidos · NC 556-26",
@@ -89,6 +104,21 @@
       "evidence": "Fecha de cierre extraída del aviso institucional; confirmar hora en el original."
     },
     {
+      "id": "municipal-it-20270115",
+      "organization": "Dirección ChileCompra",
+      "title": "Cierre licitación sistemas informáticos municipales",
+      "kind": "Licitación",
+      "closing_date": "2027-01-15",
+      "date_basis": "explicit",
+      "url": "https://www.chilecompra.gob.cl/2026/12/participa-en-la-licitacion-para-contratar-sistemas-informaticos-de-gestion-y-procesos-municipales",
+      "evidence": "ChileCompra: 15/01/2027, 09:00.",
+      "sector": "economia-digital",
+      "status": null,
+      "related_instruments": [
+        "Mercado Público 3760-1-LR126"
+      ]
+    },
+    {
       "id": "tdlc-nc-556-26-audiencia-20270115",
       "organization": "Tribunal de Defensa de la Libre Competencia",
       "title": "Audiencia pública Entel sobre límites de espectro (09:30)",
@@ -115,6 +145,36 @@
       "evidence": "Portal de normativa en consulta: publicación 22/12/2026; plazo recepción comentarios 19/01/2027. Propuesta, no norma definitiva.",
       "sector": "economia-digital",
       "checked_on": "2026-12-25"
+    },
+    {
+      "id": "subtel-400-mhz-20270125",
+      "organization": "Subsecretaría de Telecomunicaciones",
+      "title": "Cierre postulaciones concurso 400 MHz",
+      "kind": "Concurso público",
+      "closing_date": "2027-01-25",
+      "date_basis": "explicit",
+      "url": "https://www.subtel.gob.cl/inicio-concesionario/llamados-a-concurso/400-mhz",
+      "evidence": "Artículo segundo N.º 6 de REX 2403 fija 25/01 23:59.",
+      "sector": "telecomunicaciones",
+      "status": null,
+      "related_instruments": [
+        "REX SUBTEL 2403/2026"
+      ]
+    },
+    {
+      "id": "bcch-spi-consulta-20270430",
+      "organization": "Banco Central de Chile",
+      "title": "Cierre de consulta BCCh sobre Sistema de Pagos Inmediatos",
+      "kind": "Consulta pública",
+      "closing_date": "2027-04-30",
+      "date_basis": "explicit",
+      "url": "https://www.bcentral.cl/documents/33528/8969401/Banco+Central+publica+en+consulta+propuesta+de+regulaci%C3%B3n+para+sistema+de+pagos+inmediatos.pdf/d14a4d39-1a06-4dfc-3479-038c0ea5273e?t=1798471692324",
+      "evidence": "Comunicado del Banco Central de 28/12/2026 fija cierre 30/04/2027.",
+      "sector": "economia-digital",
+      "status": null,
+      "related_instruments": [
+        "Consulta BCCh SPI · 2026-12-28"
+      ]
     },
     {
       "id": "proteccion-datos-vigencia-2027",

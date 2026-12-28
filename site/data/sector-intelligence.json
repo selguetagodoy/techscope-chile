@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-28T14:47:14-03:00",
+    "captured_at": "2026-12-28T15:00:06-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -981,6 +981,66 @@
     }
   ],
   "ai_framework": [
+    {
+      "verified_on": "2026-12-28",
+      "publication_date": null,
+      "effective_date": null,
+      "sector": "ia-datos",
+      "kind": "Oficio",
+      "id": "Oficio Cámara 31826/2026",
+      "instrument_number": "31.826",
+      "instrument_type": "Oficio de fiscalización y antecedente licitatorio",
+      "title": "Cámara pide información sobre implementación de autenticación biométrica aérea tras quedar desierta licitación ABIS en Magallanes",
+      "authority": "Cámara de Diputadas y Diputados · Secretaría de Gobierno Digital",
+      "date": "2026-12-22",
+      "status": "Oficio de solicitud, no respuesta; licitación ABIS desierta",
+      "scope": "Implementación Ley 21.734, protección de datos y contratación pública",
+      "summary": "Oficio 31.826 solicita a Hacienda antecedentes de Gobierno Digital y preguntas sobre normas técnicas, marcha blanca y coordinación con PDI. El escrito adjunto informa que licitación ABIS 1285325-3-LR26 fue declarada desierta el 30/11 sin ofertas; Mercado Público confirma estado desierto. No hay adjudicación, ejecución ni nuevo deber para aerolíneas acreditado.",
+      "url": "https://www.camara.cl/verdoc.aspx?DESTINOID=303240&prmID=346311&prmTIPO=OFICIO",
+      "related_urls": [
+        "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1285325-3-LR26"
+      ],
+      "related_instruments": [
+        "Ley 21.734"
+      ],
+      "subjects": [
+        "Biometría",
+        "Datos personales",
+        "Fiscalización",
+        "Compra pública"
+      ],
+      "source_date_basis": "Fecha de oficio 22/12/2026; antecedente desierto 30/11",
+      "validation_status": "Oficio firmado y ficha oficial con estado desierto cotejados."
+    },
+    {
+      "verified_on": "2026-12-28",
+      "publication_date": null,
+      "effective_date": null,
+      "sector": "ia-datos",
+      "kind": "Informe",
+      "id": "CEI 13 · acta 9/2026",
+      "instrument_number": "CEI 13 / acta 9",
+      "instrument_type": "Acta Comisión Especial Investigadora",
+      "title": "Comisión investigadora sobre desinformación digital rechaza todas las propuestas de conclusiones y recomendaciones",
+      "authority": "Cámara de Diputadas y Diputados",
+      "date": "2026-12-14",
+      "status": "Acta firmada 21/12; propuestas rechazadas, no recomendaciones aprobadas",
+      "scope": "Plataformas digitales, IA en procesos electorales y fiscalización",
+      "summary": "El acta de la sesión del 14/12, firmada el 21/12, registra que todas las propuestas de conclusiones y recomendaciones fueron rechazadas. Los documentos individuales de diputados siguen siendo antecedentes, no posiciones formales de la comisión ni normas sobre plataformas.",
+      "url": "https://www.camara.cl/verDoc.aspx?prmID=288733&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
+      "related_urls": [
+        "https://www.camara.cl/legislacion/comisiones/resultados.aspx?prmID=5062",
+        "https://www.camara.cl/legislacion/comisiones/documentos.aspx?prmID=5062"
+      ],
+      "subjects": [
+        "Desinformación",
+        "Plataformas digitales",
+        "Inteligencia artificial",
+        "Congreso"
+      ],
+      "source_date_basis": "Sesión 14/12; firma del acta 21/12, fecha de publicación web no confirmada.",
+      "validation_status": "Acta oficial y resultados coincidentes."
+    },
     {
       "sector": "ia-datos",
       "kind": "Proyecto de ley",
@@ -8021,7 +8081,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-28T14:47:14-03:00",
+    "captured_at": "2026-12-28T15:00:06-03:00",
     "observations": [
       {
         "period": "2026-08",
