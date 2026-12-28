@@ -1,13 +1,29 @@
 {
-    "generated_at": "2026-12-28T11:14:55Z",
+    "generated_at": "2026-12-28T16:14:39Z",
     "runs": [
         {
             "conclusion": null,
+            "created_at": "2026-12-28T16:07:28Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52333148520",
+            "id": 52333148520,
+            "status": "in_progress",
+            "updated_at": "2026-12-28T16:10:10Z"
+        },
+        {
+            "conclusion": "success",
+            "created_at": "2026-12-28T16:05:00Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52332684178",
+            "id": 52332684178,
+            "status": "completed",
+            "updated_at": "2026-12-28T16:10:08Z"
+        },
+        {
+            "conclusion": "success",
             "created_at": "2026-12-28T11:13:57Z",
             "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52283141532",
             "id": 52283141532,
-            "status": "in_progress",
-            "updated_at": "2026-12-28T11:14:00Z"
+            "status": "completed",
+            "updated_at": "2026-12-28T11:15:01Z"
         },
         {
             "conclusion": "success",
@@ -24,22 +40,6 @@
             "id": 52211562408,
             "status": "completed",
             "updated_at": "2026-12-28T02:44:26Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-28T00:57:48Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52198694787",
-            "id": 52198694787,
-            "status": "completed",
-            "updated_at": "2026-12-28T01:00:22Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-27T23:10:26Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52186119821",
-            "id": 52186119821,
-            "status": "completed",
-            "updated_at": "2026-12-27T23:11:07Z"
         }
     ]
 }

@@ -25,6 +25,36 @@
       "checked_on": "2026-12-25"
     },
     {
+      "id": "camara-deepfakes-20270105",
+      "organization": "Cámara de Diputadas y Diputados",
+      "title": "Cámara: proyecto de imitaciones digitales realistas",
+      "kind": "Tabla de Sala",
+      "closing_date": "2027-01-05",
+      "date_basis": "explicit",
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1",
+      "evidence": "Tabla semanal 4–6 de enero: martes 5, sesión 10:00–14:00; sujeto a cambios.",
+      "sector": "ia-datos",
+      "status": null,
+      "related_instruments": [
+        "Boletín 17.795-19"
+      ]
+    },
+    {
+      "id": "camara-neuroderechos-20270106",
+      "organization": "Cámara de Diputadas y Diputados",
+      "title": "Cámara: discusión pendiente sobre neuroderechos",
+      "kind": "Tabla de Sala",
+      "closing_date": "2027-01-06",
+      "date_basis": "explicit",
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1",
+      "evidence": "Tabla semanal 4–6 de enero: miércoles 6, sesión 10:00–14:00; sujeto a cambios.",
+      "sector": "ia-datos",
+      "status": null,
+      "related_instruments": [
+        "Boletín 13.828-19"
+      ]
+    },
+    {
       "id": "senado-ia-indicaciones-20270108",
       "organization": "Senado",
       "title": "Cierre indicaciones · proyecto de ley sobre inteligencia artificial",

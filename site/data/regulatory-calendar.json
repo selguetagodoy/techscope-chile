@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T08:14-03:00",
-  "item_count": 8,
+  "generated_at": "2026-12-28T13:14-03:00",
+  "item_count": 10,
   "items": [
     {
       "id": "subtel-caf-gobernanza-cierre-20261229",
@@ -27,6 +27,36 @@
       "evidence": "Resolución firmada 23/12: no admite nuevos antecedentes; permite escritos sobre antecedentes ya ofrecidos hasta el 4 de enero inclusive.",
       "related_instruments": [],
       "url": "https://www.tdlc.cl/wp-content/uploads/2026/12/NC_556-26.pdf"
+    },
+    {
+      "id": "camara-deepfakes-20270105",
+      "date": "2027-01-05",
+      "title": "Cámara: proyecto de imitaciones digitales realistas",
+      "organization": "Cámara de Diputadas y Diputados",
+      "kind": "Tabla de Sala",
+      "sector": "ia-datos",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Tabla semanal 4–6 de enero: martes 5, sesión 10:00–14:00; sujeto a cambios.",
+      "related_instruments": [
+        "Boletín 17.795-19"
+      ],
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1"
+    },
+    {
+      "id": "camara-neuroderechos-20270106",
+      "date": "2027-01-06",
+      "title": "Cámara: discusión pendiente sobre neuroderechos",
+      "organization": "Cámara de Diputadas y Diputados",
+      "kind": "Tabla de Sala",
+      "sector": "ia-datos",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Tabla semanal 4–6 de enero: miércoles 6, sesión 10:00–14:00; sujeto a cambios.",
+      "related_instruments": [
+        "Boletín 13.828-19"
+      ],
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1"
     },
     {
       "id": "senado-ia-indicaciones-20270108",

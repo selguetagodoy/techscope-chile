@@ -1,5 +1,61 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/?p=95426",
+    "title": "Venta de armas: analizan proyecto para plataformas digitales",
+    "url": "https://veredictum.cl/venta-de-armas-analizan-proyecto-para-plataformas-digitales/",
+    "content_hash": "8aab066014697d3ce91ef5d4183f9edfac828851eed1e2bde1e275c005d029a2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "fne-rss:https://www.fne.gob.cl/?p=106904",
+    "title": "FNE aprueba operación de concentración entre Saria y Fiordo Austral",
+    "url": "https://www.fne.gob.cl/fne-aprueba-operacion-de-concentracion-entre-saria-y-fiordo-austral/",
+    "content_hash": "071f5d36a53fe0a0915ab4c9c9ae8e3906c22932ff5dd0880a18c6ccb5938ba1",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159695",
+    "title": "Balance 2026: ecosistemas digitales, soberanía y geopolítica en disputa y debate",
+    "url": "https://www.telesemana.com/blog/2026/12/28/balance-2026-ecosistemas-digitales-soberania-y-geopolitica-en-disputa-y-debate/",
+    "content_hash": "e29495c974d6ae583f33aa046efa9b7c8191227d9a00ee9353b72f4bd8298b14",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/28/revista-nature-esta-fuera-de-servicio-tras-incidente-de-ciberseguridad-no-hay-acceso-a-sus-articulos.shtml",
+    "title": "Revista Nature está fuera de servicio tras incidente de ciberseguridad: no hay acceso a sus artículos",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/ciencia/2026/12/28/revista-nature-esta-fuera-de-servicio-tras-incidente-de-ciberseguridad-no-hay-acceso-a-sus-articulos.shtml",
+    "content_hash": "e72edec4f4c52e32db563b46ca8dba6573a94f094259ea6454552b0025c952b1",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281290",
+    "title": "Del celular al servidor: ¿Qué esperar de los chips de IA en CES 2027?",
+    "url": "https://pisapapeles.net/chips-de-ia-ces-2027-celular-servidor/",
+    "content_hash": "97786bf82d948c430bce8758052dcc27ac48e68dc5f049bd53cc612da19ed43f",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:542343-16-L126",
+    "title": "Adquisición de un Notebook",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=542343-16-L126",
+    "content_hash": "6df8f2081fd387bc29710dd6ec96f23da3d7d5786656b40169a53851755e88df",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:1488-53-LR26",
+    "title": "PPTA 393-26 CONT SERV MANT PREV REP EQ ESTERILIZA",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1488-53-LR26",
+    "content_hash": "1ffc7733908f836c49c6de61a364674d25480166ce26027fab6882969186e96f",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3134-122-LE26",
+    "title": "SERVICIO DE TRANSPORTE DE SEÑAL TERRESTRE PARA CONECTAR A LA CAPITANÍA DE PUERTO DE QUINTERO CON LA WAN DIRECTEMAR POR UN PERÍODO DE 36 MESES",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3134-122-LE26",
+    "content_hash": "5b0198655e4f2c329a6b54020ae9bf8b3fd9bb40cd942a14abfb5b35cd22292f",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=281294",
     "title": "¿Qué esperar de los celulares plegables y los agentes de IA en el CES 2027?",
     "url": "https://pisapapeles.net/celulares-plegables-agentes-ia-ces-2027/",
@@ -619,7 +675,7 @@
     "id": "chilecompra-licitaciones:4735-29-L126",
     "title": "CONVENIO DE SUMINISTRO PARA EL SERVICIO DE EMISIÓN Y GESTIÓN DE LICENCIAS MÉDICAS ELECTRÓNICAS AÑO 2027",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4735-29-L126",
-    "content_hash": "077626e8bec34291d06f6410a6e0ca21e1e440f6b20b2e0e1a57f78b884a73f8",
+    "content_hash": "78dee03f6f008533bb7b1a52ee492a395af0821ab02d7abb1466c6362e1f996f",
     "reason": "editorial_review_required"
   },
   {
@@ -1249,7 +1305,7 @@
     "id": "chilecompra-licitaciones:4075-36-LE26",
     "title": "COMPRA DE IMPLEMENTOS INFORMATICOS PARA CESFAM EST",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4075-36-LE26",
-    "content_hash": "b08413e344b919ad171de46ffe8a163708b2be2c98b5010000ada5ec447d03f7",
+    "content_hash": "6b2ca98da32b1cc8839aab34434a8310f642dcf809a66803b659531577aede8f",
     "reason": "editorial_review_required"
   },
   {
@@ -1627,7 +1683,7 @@
     "id": "chilecompra-licitaciones:4414-88-LE26",
     "title": "ADQUISICIÓN DE EQUIPOS COMPUTACIONALES PARA DISTINTAS UNIDADADES MUNICIPALES.",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4414-88-LE26",
-    "content_hash": "3896485f95d0a2cbbf1963c5aef609cbefc62f5851d4097222f054f65ae4b0e7",
+    "content_hash": "2ea8bddf05c61e440ea5fe8b0839ce8186a02c5e4f04701671041bc56b9364f4",
     "reason": "editorial_review_required"
   },
   {
@@ -1879,7 +1935,7 @@
     "id": "chilecompra-licitaciones:4686-39-LE26",
     "title": "Servicio de Streaming Multimedia por dos años",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4686-39-LE26",
-    "content_hash": "25c59531c51c86e56797b33eb0a3bf0044f8ef235d708b99feffd0f44c5f5278",
+    "content_hash": "54a363b2d910bd2bfa47549709bfe5a61066c0386ffbabf0a2c445c03924f7bf",
     "reason": "editorial_review_required"
   },
   {
@@ -2173,7 +2229,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "e5c0e5c248fd51c274d52a68e7e99ceafb49e238d1e640ddf76e70ca33588676",
+    "content_hash": "48304e8a4893574308aa0fb2f82ea21b88e1bcbe99a277e65bd9221de718deaf",
     "reason": "editorial_review_required"
   },
   {
@@ -3741,7 +3797,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "8b169f4f0066920c0e03c57ae8c4375300af347e7be590999117206576ac9911",
+    "content_hash": "cd259cb27e809bb67091d5fa2ccd32f1219f9900387318bf20633c64bf8e0d8e",
     "reason": "editorial_review_required"
   },
   {
