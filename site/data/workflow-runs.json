@@ -1,13 +1,29 @@
 {
-    "generated_at": "2026-12-28T18:19:39Z",
+    "generated_at": "2026-12-28T19:40:09Z",
     "runs": [
         {
             "conclusion": null,
+            "created_at": "2026-12-28T19:34:43Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52369863700",
+            "id": 52369863700,
+            "status": "in_progress",
+            "updated_at": "2026-12-28T19:34:46Z"
+        },
+        {
+            "conclusion": "cancelled",
+            "created_at": "2026-12-28T19:16:05Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52366625369",
+            "id": 52366625369,
+            "status": "completed",
+            "updated_at": "2026-12-28T19:34:24Z"
+        },
+        {
+            "conclusion": "success",
             "created_at": "2026-12-28T18:09:50Z",
             "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52354949021",
             "id": 52354949021,
-            "status": "in_progress",
-            "updated_at": "2026-12-28T18:09:54Z"
+            "status": "completed",
+            "updated_at": "2026-12-28T18:19:46Z"
         },
         {
             "conclusion": "success",
@@ -24,22 +40,6 @@
             "id": 52352954005,
             "status": "completed",
             "updated_at": "2026-12-28T17:58:53Z"
-        },
-        {
-            "conclusion": "cancelled",
-            "created_at": "2026-12-28T17:56:12Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52352557248",
-            "id": 52352557248,
-            "status": "completed",
-            "updated_at": "2026-12-28T17:58:36Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2026-12-28T17:54:42Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/52352293096",
-            "id": 52352293096,
-            "status": "completed",
-            "updated_at": "2026-12-28T17:59:13Z"
         }
     ]
 }

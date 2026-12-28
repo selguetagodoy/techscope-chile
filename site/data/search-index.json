@@ -1,11 +1,45 @@
 {
   "items": [
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=341489",
+      "title": "Chile suma 50 MHz a la banda de 3.5 GHz rumbo a una nueva subasta 5G",
+      "summary": "La nueva normativa establece un bloque continuo de 400 MHz y fija las condiciones para migrar a los actuales usuarios de estas frecuencias en Chile.",
+      "organization": "DPL News",
+      "published_at": "2026-12-28T18:32:25Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://dplnews.com/chile-suma-50-mhz-a-banda-3-5-ghz-subasta-5g/",
+      "detail_url": "registro/ceb118eba862ec819b6613fe/"
+    },
+    {
+      "id": "guild-acti:https://acti.cl/?p=4468",
+      "title": "Ministros Schalper y Lincolao acuerdan trabajo conjunto para avanzar en más y mejores empleos en el sector tecnológico",
+      "summary": "Tras una reunión con representantes de ACTI, Chiletec, FinteChile, Chile Data Centers y Fundación País Digital, los ministros del Trabajo y Previsión Social, Diego Schalper, y de Ciencia, Tecnología, Conocimiento e Innovación, Ximena Lincol",
+      "organization": "ACTI",
+      "published_at": "2026-12-28T18:26:53Z",
+      "document_date": null,
+      "source_id": "guild-acti",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center",
+        "fintech",
+        "innovación"
+      ],
+      "url": "https://acti.cl/ministros-schalper-y-lincolao-acuerdan-trabajo-conjunto-para-avanzar-en-mas-y-mejores-empleos-en-el-sector-tecnologico/",
+      "detail_url": "registro/ed38c3b0a7c4162de857592d/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261228/pags/20261228134931.html",
       "title": "Entel retiene el grado de inversión de Moody's, Fitch y S&P tras vender su filial en Perú",
       "summary": "Las tres clasificadoras mantuvieron la perspectiva estable luego de la operación con Millicom por US$ 1.714 millones. Además, prevén un menor endeudamiento, que la firma chilena co",
       "organization": "Diario Financiero Online",
-      "published_at": "2026-12-28T17:02:57Z",
+      "published_at": "2026-12-28T18:06:21Z",
       "document_date": null,
       "source_id": "press-general-df",
       "record_type": "noticia",
@@ -59,6 +93,20 @@
       ],
       "url": "https://dplnews.com/gtd-mantendra-inversiones-por-100-mdd/",
       "detail_url": "registro/f32dcc983a84cc7344d5d75b/"
+    },
+    {
+      "id": "chilecompra-licitaciones:1180919-47-LP26",
+      "title": "EQUIPOS MEDICOS – HOSP CHAITEN",
+      "summary": "Se requiere adquirir equipos médicos destinados al proyecto MEJORAMIENTO HOSPITAL DE CHAITEN, CHAITEN, código BIP 30060589-0.",
+      "organization": "SERVICIO SALUD DEL RELONCAVI",
+      "published_at": "2026-12-28T15:17:42Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1180919-47-LP26",
+      "detail_url": "registro/22084a395422314400efb7b6/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/?p=95426",
@@ -2812,7 +2860,7 @@
     {
       "id": "chilecompra-licitaciones:4112-34-LE26",
       "title": "SERVICIO DE CONTROL DE ASISTENCIA EN LA NUBE",
-      "summary": "La Ilustre Municipalidad de Curacautín requiere contratar el “SERVICIO DE CONTROL DE ASISTENCIA EN LA NUBE PARA LA MUNICIPALIDAD DE CURACAUTÍN”, con el propósito de modernizar y optimizar los procesos de registro, administración, supervisión y generación de reportes relacionados con la asistencia del personal municipal. La presente contratación tiene por objeto la provisión, implementación, configuración, soporte técnico y mantenimiento de una plataforma de control de asistencia laboral bajo la modalidad de Software como Servicio SaaS, alojada en la nube, que permita gestionar y centralizar los registros de ingreso y salida de los funcionarios municipales, facilitando el acceso a la informac",
+      "summary": "La Ilustre Municipalidad de Curacautín requiere contratar el “SERVICIO DE CONTROL DE ASISTENCIA EN LA NUBE PARA LA MUNICIPALIDAD DE CURACAUTÍN”, con el propósito de modernizar y optimizar los procesos de registro, administración, supervisión y generación de reportes relacionados con la asistencia del personal municipal. La presente contratación tiene por objeto la provisión, implementación, configuración, soporte técnico y mantenimiento de una plataforma de control de asistencia laboral bajo la modalidad de Software como Servicio SaaS, alojada en la nube, que permita gestionar y centralizar los regi El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "I MUNICIPALIDAD DE CURACAUTIN",
       "published_at": "2026-12-17T16:26:18Z",
       "document_date": null,
@@ -3333,7 +3381,7 @@
     {
       "id": "chilecompra-licitaciones:577290-8-LP26",
       "title": "ADQUISICIÓN DE LICENCIAS DE SOFTWARE DTPR",
-      "summary": "La Subsecretaría de Transportes llama a participar en esta licitación a personas naturales y jurídicas, chilenas o extranjeras, con el objeto de adquirir las licencias de software Toad o equivalentes, Adobe o equivalentes, Devexpress o equivalentes y PowerDesigner o equivalentes, para la División de Transporte Público Regional.",
+      "summary": "La Subsecretaría de Transportes llama a participar en esta licitación a personas naturales y jurídicas, chilenas o extranjeras, con el objeto de adquirir las licencias de software Toad o equivalentes, Adobe o equivalentes, Devexpress o equivalentes y PowerDesigner o equivalentes, para la División de Transporte Público Regional. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "SUBSECRETARIA DE TRANSPORTES",
       "published_at": "2026-12-16T14:14:07Z",
       "document_date": null,
