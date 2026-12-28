@@ -1,5 +1,159 @@
 [
   {
+    "sector": "ia-datos",
+    "kind": "Proyecto de ley",
+    "id": "Boletín 17.795-19",
+    "title": "Proyecto sobre imitaciones digitales realistas (deepfakes) vuelve a la Sala de la Cámara",
+    "authority": "Cámara de Diputadas y Diputados",
+    "status": "Primer trámite constitucional; segundo informe reglamentario del 21/12; tabla del 05/01/2027",
+    "scope": "Plataformas de contenido de terceros, redes sociales y personas afectadas por simulaciones digitales",
+    "summary": "El texto aprobado por la Comisión de Futuro el 21 de diciembre distingue simulaciones denigrantes, defraudatorias y material íntimo sintético. Propone representante domiciliado en Chile para proveedores extranjeros con más de 200.000 usuarios activos mensuales en Chile o ingresos locales superiores a 5.000 UTM anuales; los demás mantendrían un contacto electrónico. Ante una solicitud fundada prevé suspensión de acceso a determinados contenidos dentro de 48 horas (24 horas para material íntimo sintético que afecte a menores). La responsabilidad civil de plataformas se vincula al conocimiento efectivo y al incumplimiento de deberes de actuación; la Agencia de Datos tendría potestades de retiro y sanción. El 5 de enero figura en tabla de Sala de 10:00 a 14:00, no implica votación efectuada. No es ley vigente.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=28465&prmTIPO=INFORMEPLEY#page=69",
+    "date": "2026-12-21",
+    "publication_date": null,
+    "effective_date": null,
+    "verified_on": "2026-12-28",
+    "instrument_number": "17.795-19",
+    "instrument_type": "Proyecto de ley; segundo informe de comisión",
+    "source_date_basis": "Fecha del segundo informe firmado; tabla semanal 4–6 de enero de 2027",
+    "subjects": [
+      "Inteligencia artificial",
+      "Deepfakes",
+      "Integridad digital",
+      "Plataformas",
+      "Datos personales"
+    ],
+    "related_instruments": [
+      "Ley 19.628",
+      "Ley 21.719"
+    ],
+    "related_urls": [
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=17795-19&prmID=18447",
+      "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1"
+    ],
+    "validation_status": "Informe firmado y tabla de Sala cotejados. Distinguir texto de comisión de ley vigente.",
+    "calendar_event": {
+      "id": "camara-deepfakes-20270105",
+      "date": "2027-01-05",
+      "title": "Cámara: proyecto de imitaciones digitales realistas",
+      "kind": "Tabla de Sala",
+      "date_basis": "explicit",
+      "evidence": "Tabla semanal 4–6 de enero: martes 5, sesión 10:00–14:00; sujeto a cambios.",
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1",
+      "related_instruments": [
+        "Boletín 17.795-19"
+      ]
+    }
+  },
+  {
+    "sector": "ia-datos",
+    "kind": "Proyecto de ley",
+    "id": "Boletín 13.828-19",
+    "title": "Cámara agenda debate pendiente sobre neuroderechos y neurotecnologías",
+    "authority": "Cámara de Diputadas y Diputados",
+    "status": "Segundo trámite constitucional; discusión pendiente; tabla de Sala del 06/01/2027",
+    "scope": "Investigación, datos neuronales, neurotecnologías y protección de la integridad mental",
+    "summary": "El proyecto ingresó en octubre de 2020 y pasó a la Cámara revisora en diciembre de 2021. La Comisión de Futuro de la Cámara despachó el estudio el 4 de mayo de 2026; su acta registra rechazo de disposiciones sustantivas, entre ellas las relativas a registro ISP, tratamiento de datos neuronales y responsabilidad, generalmente por 6 votos a favor y 7 en contra. La discusión en Sala quedó pendiente y la nueva tabla incluye el proyecto para el miércoles 6 de enero de 10:00 a 14:00. No constituye aprobación ni nuevas atribuciones regulatorias del ISP.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=267174&prmTipo=DOCUMENTO_COMISIONSESIONACTA",
+    "date": "2026-05-04",
+    "publication_date": null,
+    "effective_date": null,
+    "verified_on": "2026-12-28",
+    "instrument_number": "13.828-19",
+    "instrument_type": "Proyecto de ley; discusión en segundo trámite constitucional",
+    "source_date_basis": "Acta de comisión 04/05/2026; tabla semanal 4–6 enero 2027",
+    "subjects": [
+      "Neurotecnologías",
+      "Neuroderechos",
+      "Datos neuronales",
+      "Integridad mental"
+    ],
+    "related_instruments": [
+      "Ley 19.628",
+      "Ley 20.120"
+    ],
+    "related_urls": [
+      "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmBOLETIN=13828-19&prmID=14385",
+      "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1"
+    ],
+    "validation_status": "Acta de votaciones y tabla oficial cotejadas; ningún resultado nuevo de Sala verificado.",
+    "calendar_event": {
+      "id": "camara-neuroderechos-20270106",
+      "date": "2027-01-06",
+      "title": "Cámara: discusión pendiente sobre neuroderechos",
+      "kind": "Tabla de Sala",
+      "date_basis": "explicit",
+      "evidence": "Tabla semanal 4–6 de enero: miércoles 6, sesión 10:00–14:00; sujeto a cambios.",
+      "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1",
+      "related_instruments": [
+        "Boletín 13.828-19"
+      ]
+    }
+  },
+  {
+    "sector": "economia-digital",
+    "kind": "Fiscalización parlamentaria",
+    "id": "Oficio CMF 179624/2026",
+    "title": "CMF precisa alcance de su supervisión sobre pagos transfronterizos y titulares de marcas de tarjetas",
+    "authority": "Comisión para el Mercado Financiero",
+    "status": "Respuesta a oficio de fiscalización del 09/12; no modifica normativa",
+    "scope": "Emisores, operadores de tarjetas, adquirencia transfronteriza y titulares de marcas de tarjetas",
+    "summary": "En respuesta a la Comisión de Hacienda de la Cámara por los cambios anunciados por Mastercard, la CMF explicó que fiscaliza emisores y operadores sujetos al artículo 2 de la Ley General de Bancos y que la adquirencia transfronteriza requiere autorización conforme al capítulo III.J.2 del Banco Central. Bajo ese marco, los titulares de marca de tarjetas no están sometidos a su supervisión; no le corresponde pronunciarse sobre las tarifas comerciales de programas PIFO o Global Reach. Mantiene sus atribuciones sobre entidades fiscalizadas. El oficio no autoriza tarifas, no altera la regulación y es anterior al despacho legislativo de MK4.",
+    "url": "https://www.camara.cl/verDoc.aspx?prmID=44074&prmTipo=DOCUMENTORESPUESTAOFICIOCOMISION",
+    "date": "2026-12-09",
+    "publication_date": null,
+    "effective_date": null,
+    "verified_on": "2026-12-28",
+    "instrument_number": "Of. Ord. 179624",
+    "instrument_type": "Respuesta de fiscalización parlamentaria",
+    "source_date_basis": "Fecha impresa en el oficio; recuperado y cotejado el 28/12",
+    "subjects": [
+      "Medios de pago",
+      "Adquirencia transfronteriza",
+      "Titulares de marcas de tarjetas",
+      "Fiscalización"
+    ],
+    "related_instruments": [
+      "Ley General de Bancos art. 2",
+      "BCCh Compendio de Normas Financieras cap. III.J.2"
+    ],
+    "related_urls": [
+      "https://www.cmfchile.cl/validar_oficio/"
+    ],
+    "validation_status": "Oficio oficial completo cotejado; antecedente interpretativo, no regla nueva."
+  },
+  {
+    "sector": "economia-digital",
+    "kind": "Ley",
+    "id": "Ley 21.866 · art. 87 N.º 1",
+    "title": "Reajuste incorpora reglas de retención para intermediarios de determinadas rentas de viviendas económicas",
+    "authority": "Congreso Nacional · Ministerio de Hacienda",
+    "status": "Ley publicada el 24/12; instrucciones de aplicación del SII pendientes de verificación",
+    "scope": "Contribuyentes que optan por régimen de viviendas económicas y administradores, mandatarios o intermediarios domiciliados o residentes en Chile que canalicen rentas",
+    "summary": "El artículo 87 N.º 1 modifica el régimen de viviendas económicas contenido en la Ley 21.850. Los contribuyentes sin domicilio ni residencia y sin establecimiento permanente que opten por este régimen deben obtener RUT y designar un representante local. Los intermediarios, administradores o mandatarios domiciliados o residentes en Chile que paguen, abonen, remesen o pongan las rentas cubiertas a disposición del contribuyente deben efectuar la retención mensual; sin retención, responde el representante. Usuarios temporales y arrendatarios están exceptuados. La aplicación a una plataforma de reservas depende de su rol, domicilio y flujo concreto de pagos; no impone una retención universal a plataformas ni regula por sí sola el alojamiento de corta estadía.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=26",
+    "date": "2026-12-24",
+    "publication_date": "2026-12-24",
+    "effective_date": null,
+    "verified_on": "2026-12-28",
+    "instrument_number": "Ley 21.866, art. 87 N.º 1",
+    "instrument_type": "Ley modificatoria; régimen tributario",
+    "source_date_basis": "Diario Oficial CVE 2924757, páginas 25–26",
+    "subjects": [
+      "Intermediación digital",
+      "Tributación",
+      "Rentas de inmuebles",
+      "Plataformas"
+    ],
+    "related_instruments": [
+      "Ley 21.850",
+      "DFL 2/1959",
+      "Ley sobre Impuesto a la Renta"
+    ],
+    "related_urls": [],
+    "validation_status": "Texto publicado cotejado; no generalizar a toda plataforma ni anticipar instrucciones del SII."
+  },
+  {
     "sector": "telecomunicaciones",
     "kind": "Consulta pública",
     "id": "Consulta SUBTEL SMS · 2026-12-14",
