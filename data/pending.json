@@ -1,5 +1,19 @@
 [
   {
+    "id": "press-special-dpl:https://dplnews.com/?p=341674",
+    "title": "Banco Central de Chile propone nuevas reglas para desarrollar su propio Pix",
+    "url": "https://dplnews.com/banco-central-de-chile-propone-reglas-para-su-pix/",
+    "content_hash": "135ddbce5b81e2302308c9fb55181e4b37238a2c7626b4981cfaf26f46029014",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229160035.html",
+    "title": "Viaje a la Luna: SpaceX pide autorización en EEUU para desplegar Lunarlink",
+    "url": "http://www.df.cl/internacional/multinacionales/viaje-a-la-luna-spacex-pide-autorizacion-en-eeuu-para-desplegar-lunarlink",
+    "content_hash": "648e35b3d0bf33c7805cd3ae1410e653379500d1b31fbb62c79fedb6a7fd54b3",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=281700",
     "title": "Google informa que un atacante copió código de Gemini 4 Hydrogen y Gemini 4 Carbon",
     "url": "https://pisapapeles.net/codigo-de-gemini-4-intrusion-google/",
