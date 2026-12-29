@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 309,
+  "count": 310,
   "items": [
+    {
+      "slug": "8c13cc38e6cb56d867de55db",
+      "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
+      "official_title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
+      "type": "alerta",
+      "date": "2026-12-29",
+      "date_label": "Publicado: 29 dic 2026, 11:06 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00765/"
+    },
     {
       "slug": "4da4cbece162b0b60efb035a",
       "title": "Revista Nature está fuera de servicio tras incidente de ciberseguridad: no hay acceso a sus artículos",

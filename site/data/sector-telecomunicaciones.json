@@ -1,7 +1,40 @@
 {
   "sector": "telecomunicaciones",
-  "count": 234,
+  "count": 238,
   "items": [
+    {
+      "slug": "7767cc18a93b12e86271b53d",
+      "title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
+      "official_title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
+      "type": "noticia",
+      "date": "2026-12-29",
+      "date_label": "Publicado: 29 dic 2026, 13:13 h de Chile",
+      "organization": "DPL News",
+      "summary": "WOM desplegó 160 sitios 5G en Ñuble, con cobertura asociada de más de 5,163 km².",
+      "url": "https://dplnews.com/wom-completa-5g-en-region-nuble/"
+    },
+    {
+      "slug": "103245c56084e54415d71226",
+      "title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+      "official_title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+      "type": "noticia",
+      "date": "2026-12-29",
+      "date_label": "Publicado: 29 dic 2026, 11:42 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "GTD cerró 2026 con más de 6.500 kilómetros de fibra óptica propia en Perú, el inicio de los preparativos para una segunda fase de su data center de Lurín y mejoras en la red que interconecta sus instalaciones en Chile. Según el balance anua",
+      "url": "https://www.telesemana.com/blog/2026/12/29/gtd-amplio-su-fibra-en-peru-y-reforzo-la-interconexion-de-data-centers-en-chile-durante-2026/"
+    },
+    {
+      "slug": "232b0021d902b697d13099d9",
+      "title": "Gobierno presenta plan preventivo de telecomunicaciones: destacan medidas de resiliencia digital para prolongar autonomía de antenas y desplegar nuevos carros móviles de emergencia",
+      "official_title": "Gobierno presenta plan preventivo de telecomunicaciones: destacan medidas de resiliencia digital para prolongar autonomía de antenas y desplegar nuevos carros móviles de emergencia",
+      "type": "noticia",
+      "date": "2026-12-29",
+      "date_label": "Publicado: 29 dic 2026, 10:54 h de Chile",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "summary": "Ante incendios forestales y emergencias, las redes se monitorearán las 24 horas y el plazo para reportar fallas graves se […]",
+      "url": "https://www.subtel.gob.cl/gobierno-presenta-plan-preventivo-de-telecomunicaciones-destacan-medidas-de-resiliencia-digital-para-prolongar-autonomia-de-antenas-y-desplegar-nuevos-carros-moviles-de-emergencia/"
+    },
     {
       "slug": "ceb118eba862ec819b6613fe",
       "title": "Chile suma 50 MHz a la banda de 3.5 GHz rumbo a una nueva subasta 5G",
@@ -122,6 +155,17 @@
       "organization": "Diario Financiero Online",
       "summary": "La subsecretaria Romina Garrido dijo que mira con \"bastante optimismo\" el cierre del proyecto al 31 de diciembre, aunque admitió que hay situaciones de fuerza mayor en análisis. De",
       "url": "http://www.df.cl/empresas/industria/a-dias-del-plazo-final-subtel-abre-la-puerta-a-un-plan-de-cumplimiento"
+    },
+    {
+      "slug": "e9cb63d3abbcce50fd0aa043",
+      "title": "Empresas de telecomunicaciones, energía e ingeniería se suman a Chile Data Centers",
+      "official_title": "Empresas de telecomunicaciones, energía e ingeniería se suman a Chile Data Centers",
+      "type": "noticia",
+      "date": "2026-12-22",
+      "date_label": "Publicado: 22 dic 2026, 16:53 h de Chile",
+      "organization": "Chile Data Centers",
+      "summary": "Las nuevas compañías aportan experiencia para las distintas etapas del desarrollo de un centro de datos, abarcando desde la evaluación ambiental de los proyectos hasta la continuidad de sus operaciones.",
+      "url": "https://www.chiledatacenters.com/empresas-de-telecomunicaciones-energia-e-ingenieria-se-suman-a-chile-data-centers/"
     },
     {
       "slug": "1fc56244b7c455b43500cab8",

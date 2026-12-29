@@ -1,7 +1,18 @@
 {
   "sector": "data-centers",
-  "count": 48,
+  "count": 50,
   "items": [
+    {
+      "slug": "103245c56084e54415d71226",
+      "title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+      "official_title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+      "type": "noticia",
+      "date": "2026-12-29",
+      "date_label": "Publicado: 29 dic 2026, 11:42 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "GTD cerró 2026 con más de 6.500 kilómetros de fibra óptica propia en Perú, el inicio de los preparativos para una segunda fase de su data center de Lurín y mejoras en la red que interconecta sus instalaciones en Chile. Según el balance anua",
+      "url": "https://www.telesemana.com/blog/2026/12/29/gtd-amplio-su-fibra-en-peru-y-reforzo-la-interconexion-de-data-centers-en-chile-durante-2026/"
+    },
     {
       "slug": "f32dcc983a84cc7344d5d75b",
       "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
@@ -23,6 +34,17 @@
       "organization": "Revista Electricidad",
       "summary": "Con una cartera de proyectos que podría sumar 669,3 MW hacia 2031, dicha industria abre nuevas oportunidades de inversión y avanza en un modelo que incorpora criterios de sostenibilidad y tecnologías para optimizar el us",
       "url": "https://www.revistaei.cl/data-centers-chile-apunta-a-liderar-el-desarrollo-digital-en-america-latina/"
+    },
+    {
+      "slug": "e9cb63d3abbcce50fd0aa043",
+      "title": "Empresas de telecomunicaciones, energía e ingeniería se suman a Chile Data Centers",
+      "official_title": "Empresas de telecomunicaciones, energía e ingeniería se suman a Chile Data Centers",
+      "type": "noticia",
+      "date": "2026-12-22",
+      "date_label": "Publicado: 22 dic 2026, 16:53 h de Chile",
+      "organization": "Chile Data Centers",
+      "summary": "Las nuevas compañías aportan experiencia para las distintas etapas del desarrollo de un centro de datos, abarcando desde la evaluación ambiental de los proyectos hasta la continuidad de sus operaciones.",
+      "url": "https://www.chiledatacenters.com/empresas-de-telecomunicaciones-energia-e-ingenieria-se-suman-a-chile-data-centers/"
     },
     {
       "slug": "4efb6546daf226a8a01806b6",

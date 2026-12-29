@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T16:02:42Z",
-  "period_start": "2026-12-22T16:02:42Z",
-  "period_end": "2026-12-29T16:02:42Z",
+  "generated_at": "2026-12-29T16:42:16Z",
+  "period_start": "2026-12-22T16:42:16Z",
+  "period_end": "2026-12-29T16:42:16Z",
   "coverage": "parcial",
-  "item_count": 24,
+  "item_count": 32,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -29,6 +29,18 @@
       "editorial_status": null,
       "record_type": "norma",
       "regulatory_item": true
+    },
+    {
+      "id": "press-special-dpl:https://dplnews.com/?p=341605",
+      "title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
+      "summary": "WOM desplegó 160 sitios 5G en Ñuble, con cobertura asociada de más de 5,163 km².",
+      "url": "https://dplnews.com/wom-completa-5g-en-region-nuble/",
+      "organization": "DPL News",
+      "published_at": "2026-12-29T16:13:26Z",
+      "last_change_at": "2026-12-29T16:39:48Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
     },
     {
       "id": "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
@@ -86,18 +98,6 @@
       "organization": "Pisapapeles",
       "published_at": "2026-12-25T01:01:07Z",
       "last_change_at": "2026-12-25T01:16:33Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "press-general-df-index:https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
-      "title": "Entel retiene el grado de inversión de Moody's, Fitch y S&P tras vender su filial en Perú",
-      "summary": "Las tres clasificadoras mantuvieron la perspectiva estable luego de la operación con Millicom por US$ 1.714 millones. Además, prevén un menor endeudamiento, que la firma chilena co",
-      "url": "https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
-      "organization": "Diario Financiero",
-      "published_at": "2026-12-28T16:49:31Z",
-      "last_change_at": "2026-12-28T17:47:14Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null

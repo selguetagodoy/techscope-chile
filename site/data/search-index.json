@@ -1,6 +1,104 @@
 {
   "items": [
     {
+      "id": "press-special-dpl:https://dplnews.com/?p=341605",
+      "title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
+      "summary": "WOM desplegó 160 sitios 5G en Ñuble, con cobertura asociada de más de 5,163 km².",
+      "organization": "DPL News",
+      "published_at": "2026-12-29T16:13:26Z",
+      "document_date": null,
+      "source_id": "press-special-dpl",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://dplnews.com/wom-completa-5g-en-region-nuble/",
+      "detail_url": "registro/7767cc18a93b12e86271b53d/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159772",
+      "title": "GTD amplió su fibra en Perú y reforzó la interconexión de data centers en Chile durante 2026",
+      "summary": "GTD cerró 2026 con más de 6.500 kilómetros de fibra óptica propia en Perú, el inicio de los preparativos para una segunda fase de su data center de Lurín y mejoras en la red que interconecta sus instalaciones en Chile. Según el balance anua",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-29T14:42:04Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center",
+        "fibra"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/29/gtd-amplio-su-fibra-en-peru-y-reforzo-la-interconexion-de-data-centers-en-chile-durante-2026/",
+      "detail_url": "registro/103245c56084e54415d71226/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159768",
+      "title": "Chile prepara sus redes ante emergencias con gestión de tráfico y 24 estaciones móviles",
+      "summary": "El Gobierno de Chile presentó este 29 de diciembre un plan preventivo para mantener las telecomunicaciones operativas durante incendios forestales y otras emergencias. La estrategia contempla monitoreo permanente de las redes, un plazo máxi",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-29T14:17:46Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/29/chile-prepara-sus-redes-ante-emergencias-con-gestion-de-trafico-y-24-estaciones-moviles/",
+      "detail_url": "registro/d03b076ef51b4aa33e88ce44/"
+    },
+    {
+      "id": "csirt-alerts:AVC26-00765",
+      "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-29T14:06:00Z",
+      "document_date": null,
+      "source_id": "csirt-alerts",
+      "record_type": "alerta",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://csirt.gob.cl/alertas/avc26-00765/",
+      "detail_url": "registro/8c13cc38e6cb56d867de55db/"
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=50352",
+      "title": "Gobierno presenta plan preventivo de telecomunicaciones: destacan medidas de resiliencia digital para prolongar autonomía de antenas y desplegar nuevos carros móviles de emergencia",
+      "summary": "Ante incendios forestales y emergencias, las redes se monitorearán las 24 horas y el plazo para reportar fallas graves se […]",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-12-29T13:54:34Z",
+      "document_date": null,
+      "source_id": "subtel-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "antena",
+        "telecom"
+      ],
+      "url": "https://www.subtel.gob.cl/gobierno-presenta-plan-preventivo-de-telecomunicaciones-destacan-medidas-de-resiliencia-digital-para-prolongar-autonomia-de-antenas-y-desplegar-nuevos-carros-moviles-de-emergencia/",
+      "detail_url": "registro/232b0021d902b697d13099d9/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159757",
+      "title": "Balance 2026: Las telcos de América Latina brindan por un año de recuperación y más de US$ 80.000 millones en ingresos",
+      "summary": "Las operadoras de telecomunicaciones de América Latina tienen sobrados motivos para levantar sus copas bien alto y brindar por un gran cierre de 2026. El crecimiento de los ingresos fue una constante en los balances dados a conocer hasta el",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-29T13:24:29Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/29/balance-2026-las-telcos-de-america-latina-brindan-por-un-ano-de-recuperacion-y-mas-de-us-80-000-millones-en-ingresos/",
+      "detail_url": "registro/a1533c1f56ba32010683e3cc/"
+    },
+    {
       "id": "diario-oficial:CVE-2922396",
       "title": "Decreto exento número 75, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío",
       "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
@@ -63,6 +161,55 @@
       ],
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922386.pdf",
       "detail_url": "registro/b752ac8d3cbc85a04859643a/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=336216",
+      "title": "“Restringe la competencia”: Bernardita Piedrabuena, exvicepresidenta de la CMF, por los cambios propuestos al SFA",
+      "summary": "La exvicepresidenta de la CMF cuestionó los cambios propuestos al Sistema de Finanzas Abiertas y advirtió que podrían debilitar la competencia en el mercado financiero.",
+      "organization": "Chócale",
+      "published_at": "2026-12-29T11:28:22Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "finanzas abiertas"
+      ],
+      "url": "https://chocale.cl/2026/12/bernardita-piedrabuena-ex-vicepresidenta-cmf-cambios-propuestos-finanzas-abiertas/",
+      "detail_url": "registro/d516d8929eda8765eb1c456b/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-ramirez-vincula-el-derecho-a-la-salud-con-otras-areas-usach/",
+      "title": "Ramírez vincula el derecho a la salud con otras áreas",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La profesora Patricia Ramírez, académica de la Facultad de Derecho La entrada Ramírez vincula el derecho a la salud con otras áreas se publicó primero",
+      "organization": "Veredictum",
+      "published_at": "2026-12-29T11:00:10Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-ramirez-vincula-el-derecho-a-la-salud-con-otras-areas-usach/",
+      "detail_url": "registro/4acc0d6d0acd110b36438de1/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=336345",
+      "title": "Sistema de pagos inmediatos: Las reacciones de la industria ante la propuesta del Banco Central",
+      "summary": "Diversos actores de la industria financiera valoraron la propuesta del Banco Central y plantearon desafíos en materia de interoperabilidad, competencia y seguridad.",
+      "organization": "Chócale",
+      "published_at": "2026-12-29T11:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "interoperabilidad",
+        "sistema de pago"
+      ],
+      "url": "https://chocale.cl/2026/12/sistema-de-pagos-inmediatos-reacciones-de-la-industria-propuesta-del-banco-central/",
+      "detail_url": "registro/5071ae70aa3939c752811212/"
     },
     {
       "id": "press-general-chocale:https://chocale.cl/?p=336219",
@@ -1143,6 +1290,40 @@
       ],
       "url": "https://veredictum.cl/academia-vega-lanza-tercer-libro-de-derecho-procesal-constitucional-us/",
       "detail_url": "registro/02cdbffcf1ada6a0e1793483/"
+    },
+    {
+      "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22139",
+      "title": "Chile proyecta su potencial para liderar el desarrollo digital en América Latina",
+      "summary": "Con una cartera de proyectos que podría sumar 669,3 MW hacia 2031, la industria de data centers abre nuevas oportunidades de inversión y avanza en un desarrollo que incorpora criterios de sostenibilidad y tecnologías para optimizar el uso d",
+      "organization": "Chile Data Centers",
+      "published_at": "2026-12-22T19:59:10Z",
+      "document_date": null,
+      "source_id": "guild-chiledata",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "data center"
+      ],
+      "url": "https://www.chiledatacenters.com/chile-proyecta-su-potencial-para-liderar-el-desarrollo-digital-en-america-latina/",
+      "detail_url": "registro/414b31ed49f76d7ffa49d567/"
+    },
+    {
+      "id": "guild-chiledata:https://www.chiledatacenters.com/?p=22142",
+      "title": "Empresas de telecomunicaciones, energía e ingeniería se suman a Chile Data Centers",
+      "summary": "Las nuevas compañías aportan experiencia para las distintas etapas del desarrollo de un centro de datos, abarcando desde la evaluación ambiental de los proyectos hasta la continuidad de sus operaciones.",
+      "organization": "Chile Data Centers",
+      "published_at": "2026-12-22T19:53:00Z",
+      "document_date": null,
+      "source_id": "guild-chiledata",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "centro de datos",
+        "data center",
+        "telecom"
+      ],
+      "url": "https://www.chiledatacenters.com/empresas-de-telecomunicaciones-energia-e-ingenieria-se-suman-a-chile-data-centers/",
+      "detail_url": "registro/e9cb63d3abbcce50fd0aa043/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/academia-profesora-finis-terrae-expuso-en-congreso-de-consumo-finis/",
