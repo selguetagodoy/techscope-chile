@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:36:26.457093+00:00",
+  "generated_at": "2026-12-29T21:47:55.674497+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -9,15 +9,91 @@
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 51
+      "count": 53
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 58
+      "count": 56
     }
   ],
   "items": [
+    {
+      "id": "7a0effe2877dac958a93",
+      "number": "N° 42",
+      "year": "2026",
+      "ministry": "Ministerio de Transportes y Telecomunicaciones",
+      "undersecretary": "Subsecretaría de Telecomunicaciones",
+      "title": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos",
+      "entry_date": "2026-12-28",
+      "status": "En trámite",
+      "history": [
+        {
+          "date": "2026-09-24",
+          "action": "Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/30313178/Dto+42-2026+Sub+Telecom..pdf/a059226d-9d04-66fb-2d36-30aca0687632"
+          ]
+        },
+        {
+          "date": "2026-09-24",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación",
+          "observation": "Documento distribuido al Comité de Transportes",
+          "documents": []
+        },
+        {
+          "date": "2026-09-24",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        },
+        {
+          "date": "2026-11-05",
+          "action": "Retiro",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento retirado sin tramitar por medio del oficio N° 15700, de 5/11/26, de la Subsecretaría de Telecomunicaciones",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31144092/Retiro+N%C2%B0+15700+dto42telecom.pdf/ce9740a0-2ad6-eaa0-8d4b-e2615403ffec"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "action": "2° Ingreso CGR",
+          "unit": "Oficina General de Partes",
+          "observation": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos.",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Dto+42-2026+Sub+Telecom+2%C2%B0+ingreso.pdf/bcc62ff8-6850-c355-c4a3-2e179ba4af9f"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación",
+          "observation": "Documento distribuido al Comité de Transportes",
+          "documents": []
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Análisis",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
+        }
+      ],
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "relevant": true,
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
     {
       "id": "51d5d9b88480b33f8b44",
       "number": "N° 95",
@@ -609,61 +685,6 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
-      "id": "7a0effe2877dac958a93",
-      "number": "N° 42",
-      "year": "2026",
-      "ministry": "Ministerio de Transportes y Telecomunicaciones",
-      "undersecretary": "Subsecretaría de Telecomunicaciones",
-      "title": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos",
-      "entry_date": "2026-09-24",
-      "status": "Retirado por Ministerio",
-      "history": [
-        {
-          "date": "2026-09-24",
-          "action": "Ingreso CGR",
-          "unit": "Oficina General de Partes",
-          "observation": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos",
-          "documents": [
-            "https://www.contraloria.cl/documents/451102/30313178/Dto+42-2026+Sub+Telecom..pdf/a059226d-9d04-66fb-2d36-30aca0687632"
-          ]
-        },
-        {
-          "date": "2026-09-24",
-          "action": "Distribución",
-          "unit": "División de Infraestructura y Regulación",
-          "observation": "Documento distribuido al Comité de Transportes",
-          "documents": []
-        },
-        {
-          "date": "2026-09-24",
-          "action": "Análisis",
-          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
-          "observation": "Estudio del documento en la unidad",
-          "documents": []
-        },
-        {
-          "date": "2026-11-05",
-          "action": "Retiro",
-          "unit": "Oficina General de Partes",
-          "observation": "Documento retirado sin tramitar por medio del oficio N° 15700, de 5/11/26, de la Subsecretaría de Telecomunicaciones",
-          "documents": [
-            "https://www.contraloria.cl/documents/451102/31144092/Retiro+N%C2%B0+15700+dto42telecom.pdf/ce9740a0-2ad6-eaa0-8d4b-e2615403ffec"
-          ]
-        }
-      ],
-      "last_action": {
-        "date": "2026-11-05",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 15700, de 5/11/26, de la Subsecretaría de Telecomunicaciones",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/31144092/Retiro+N%C2%B0+15700+dto42telecom.pdf/ce9740a0-2ad6-eaa0-8d4b-e2615403ffec"
-        ]
-      },
-      "relevant": true,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
-    },
-    {
       "id": "2c90510ba781fb3a1cb9",
       "number": "N° 1",
       "year": "2026",
@@ -1176,7 +1197,60 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "d224a32e02b1fb2c5d0c",
+      "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de las Regiones Tarapacá y Antofagasta y de la Corporación de Asistencia Judicial de la Región de Valparaíso al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "b03a0c46de6fbf17749a",
+      "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de la Región Metropolitana de Santiago al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "7a0effe2877dac958a93",
+      "title": "Modifica decreto N° 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, Reglamento que establece las obligaciones para el adecuado funcionamiento del Sistema de Portabilidad de Números Telefónicos",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Análisis",
+        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "001e6c6afbf87d122f87",
+      "title": "Modifica decreto supremo N° 171, de 2016, que aprueba Reglamento de Ceremonial Público y Protocolo de Estado.",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-29",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false,
   "total_regulations": 145
 }
