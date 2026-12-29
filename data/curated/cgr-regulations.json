@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T10:34:53.473827+00:00",
+  "generated_at": "2026-12-29T15:57:17.350011+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
       "status": "ok",
-      "count": 36
+      "count": 33
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
       "status": "ok",
-      "count": 50
+      "count": 51
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026",
       "status": "ok",
-      "count": 57
+      "count": 58
     }
   ],
   "items": [
@@ -1304,7 +1304,7 @@
       "undersecretary": "Subsecretaría de Justicia",
       "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de la Región del Biobío al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
       "entry_date": "2026-11-11",
-      "status": "En trámite",
+      "status": "Tramitado",
       "history": [
         {
           "date": "2026-11-11",
@@ -1328,17 +1328,61 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-24",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/TR+DFL+3-2026+Sub+Justicia.pdf/da366233-5efd-f76e-5e4e-a6c697c06bc1"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-11",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
         "documents": []
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
     },
     {
       "id": "d224a32e02b1fb2c5d0c",
@@ -1372,13 +1416,57 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-24",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/TR+DFL+4-2026+Sub+Justicia.pdf/625be6ad-79c7-09ed-d22d-64d080749b44"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-11",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
         "documents": []
       },
       "relevant": false,
@@ -1416,13 +1504,57 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-16",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-24",
+          "action": "Toma de Razón",
+          "unit": "Contralora General de la República",
+          "observation": "Documento tomado de razón y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/TR+DFL+5-2026+Sub+Justicia.pdf/8f0969ce-f27c-37e4-f708-df9db9bcd361"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Remisión",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-11",
-        "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
         "documents": []
       },
       "relevant": false,
@@ -1436,7 +1568,7 @@
       "undersecretary": "Subsecretaría de Justicia",
       "title": "Dispone el traspaso de funcionarios de la Subsecretaría de Justicia al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas, y regula otras materias a que se refiere el artículo décimo transitorio de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas.",
       "entry_date": "2026-11-11",
-      "status": "En trámite",
+      "status": "Representado",
       "history": [
         {
           "date": "2026-11-11",
@@ -1469,19 +1601,63 @@
           "documents": [
             "https://www.contraloria.cl/documents/451102/31689178/Pr%C3%B3rroga+dfl6just.pdf/753c3ba0-ec18-dc20-69c3-2c4b6a32695f"
           ]
+        },
+        {
+          "date": "2026-12-22",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-22",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-23",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Distribución",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Documento representado sin tramitar por medio del oficio N° 249631, de la CGR, y enviado a la OGP CGR para su entrega al Ministerio",
+          "documents": []
+        },
+        {
+          "date": "2026-12-28",
+          "action": "Representación",
+          "unit": "Oficina General de Partes",
+          "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+          "documents": [
+            "https://www.contraloria.cl/documents/451102/31689178/Rep+dfl6just.pdf/bd56524c-7cf9-c5d9-460a-007d0ab0a69d"
+          ]
         }
       ],
       "last_action": {
-        "date": "2026-11-27",
-        "action": "Prórroga",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Se prorroga el plazo para la toma de razón mediante la resolución exenta N° 2773, de la CGR.",
+        "date": "2026-12-28",
+        "action": "Representación",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
         "documents": [
-          "https://www.contraloria.cl/documents/451102/31689178/Pr%C3%B3rroga+dfl6just.pdf/753c3ba0-ec18-dc20-69c3-2c4b6a32695f"
+          "https://www.contraloria.cl/documents/451102/31689178/Rep+dfl6just.pdf/bd56524c-7cf9-c5d9-460a-007d0ab0a69d"
         ]
       },
       "relevant": false,
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
     },
     {
       "id": "9a7e89d7a7d87534015f",
@@ -12595,6 +12771,61 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "25134209ba0ea67c6714",
+      "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de la Región del Biobío al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+      "status": "Tramitado",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026"
+    },
+    {
+      "id": "d224a32e02b1fb2c5d0c",
+      "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de las Regiones Tarapacá y Antofagasta y de la Corporación de Asistencia Judicial de la Región de Valparaíso al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "b03a0c46de6fbf17749a",
+      "title": "Establece la forma y época del traspaso de los trabajadores de la Corporación de Asistencia Judicial de la Región Metropolitana de Santiago al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas y regula otras materias a que se refieren los artículos octavo y noveno transitorios de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Remisión",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "d402bf633aabbc6d8541",
+      "title": "Dispone el traspaso de funcionarios de la Subsecretaría de Justicia al Servicio Nacional de Acceso a la Justicia y Defensoría de Víctimas, y regula otras materias a que se refiere el artículo décimo transitorio de la Ley N° 21.780, que crea el Servicio Nacional de Acceso a la Justicia y la Defensoría de Víctimas.",
+      "status": "Representado",
+      "last_action": {
+        "date": "2026-12-28",
+        "action": "Representación",
+        "unit": "Oficina General de Partes",
+        "observation": "Documento entregado por vía electrónica al Ministerio de Justicia y Derechos Humanos",
+        "documents": [
+          "https://www.contraloria.cl/documents/451102/31689178/Rep+dfl6just.pdf/bd56524c-7cf9-c5d9-460a-007d0ab0a69d"
+        ]
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+    }
+  ],
   "baseline": false
 }

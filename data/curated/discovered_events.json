@@ -50,5 +50,30 @@
     "priority": "normal",
     "history": [],
     "last_observed_on": "2026-12-17"
+  },
+  {
+    "id": "discover-1330f5ec392dfa2d",
+    "date": "2027-01-11",
+    "title": "6-CIAB: 6° Congreso Iberoamericano sobre Biorrefinerías",
+    "original_title": "6-CIAB: 6° Congreso Iberoamericano sobre Biorrefinerías",
+    "organization": "UDT – Universidad de Concepción",
+    "kind": "Evento",
+    "category": "Eventos empresariales y gremiales",
+    "sector": "Energía",
+    "observatories": [
+      "Energía"
+    ],
+    "url": "https://ecosistemabiobio.cl/eventos/6-ciab-6-congreso-iberoamericano-sobre-biorrefinerias-90b87d80-1c3",
+    "start_time": "08:00",
+    "status": "Pendiente de confirmación",
+    "date_basis": "structured",
+    "verified_on": null,
+    "discovered_on": "2026-12-29",
+    "evidence": "Convocatoria detectada en datos estructurados públicos; requiere revisión editorial.",
+    "event_category": "sectorial",
+    "timezone": "America/Santiago",
+    "confidence": "pendiente",
+    "priority": "normal",
+    "last_observed_on": "2026-12-29"
   }
 ]
