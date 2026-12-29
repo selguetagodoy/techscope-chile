@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T02:35:06Z",
-  "period_start": "2026-12-22T02:35:06Z",
-  "period_end": "2026-12-29T02:35:06Z",
+  "generated_at": "2026-12-29T07:00:20Z",
+  "period_start": "2026-12-22T07:00:20Z",
+  "period_end": "2026-12-29T07:00:20Z",
   "coverage": "parcial",
-  "item_count": 26,
+  "item_count": 25,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,18 +67,6 @@
       "regulatory_item": null
     },
     {
-      "id": "camara-open-data:18999-07",
-      "title": "Modifica la ley N° 20.393 para incorporar determinados delitos de connotación sexual contra menores de edad al catálogo de delitos por los cuales pueden responder penalmente las empresas proveedoras de servicios tecnológicos y de telecomunicaciones",
-      "summary": "Moción. Ingreso: 2026-12-22. Cámara de origen: Senado.",
-      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=18999",
-      "organization": "Cámara de Diputadas y Diputados",
-      "published_at": "2026-12-22T00:00:00Z",
-      "last_change_at": "2026-12-23T11:08:23Z",
-      "editorial_status": "source_validated",
-      "record_type": "proyecto",
-      "regulatory_item": null
-    },
-    {
       "id": "tdlc-news:https://www.tdlc.cl/causa-rol-nc-n-556-26-tdlc-fija-nueva-fecha-de-audiencia-publica-en-causa-caratulada-solicitud-de-empresa-nacional-de-telecomunicaciones-s-a-de-modificar-la-resolucion-n-59-2019/",
       "title": "24/12/2026 Causa Rol NC N° 556-26: TDLC fija nueva fecha de audiencia pública en causa caratulada “Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la Resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico” para el 15 de enero de 2027 En los autos Rol NC N° 556-26 caratulados “Solicitud de Empresa Nacional de Telecomunicaciones S.A. de modificar la Resolución N° 59/2019 sobre límites a la tenencia de espectro radioeléctrico”, el Tribunal de Defensa de L",
       "summary": "Actuación o noticia publicada por el TDLC. Consulte el expediente o documento original.",
@@ -98,6 +86,18 @@
       "organization": "Pisapapeles",
       "published_at": "2026-12-25T01:01:07Z",
       "last_change_at": "2026-12-25T01:16:33Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "press-general-df-index:https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+      "title": "Entel retiene el grado de inversión de Moody's, Fitch y S&P tras vender su filial en Perú",
+      "summary": "Las tres clasificadoras mantuvieron la perspectiva estable luego de la operación con Millicom por US$ 1.714 millones. Además, prevén un menor endeudamiento, que la firma chilena co",
+      "url": "https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+      "organization": "Diario Financiero",
+      "published_at": "2026-12-28T16:49:31Z",
+      "last_change_at": "2026-12-28T17:47:14Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
