@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:00-03:00",
-  "item_count": 14,
+  "generated_at": "2026-12-29T07:38-03:00",
+  "item_count": 15,
   "items": [
     {
       "id": "subtel-caf-gobernanza-cierre-20261229",
@@ -170,6 +170,21 @@
         "REX SUBTEL 2403/2026"
       ],
       "url": "https://www.subtel.gob.cl/inicio-concesionario/llamados-a-concurso/400-mhz"
+    },
+    {
+      "id": "subtel-gobernanza-adjudicacion-20270128",
+      "date": "2027-01-28",
+      "title": "Adjudicación prevista del estudio de gobernanza digital",
+      "organization": "Subsecretaría de Telecomunicaciones",
+      "kind": "Licitación",
+      "sector": "telecomunicaciones",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Calendario de licitación publicado por SUBTEL, fecha programada y sujeta a cambios.",
+      "related_instruments": [
+        "REX SUBTEL 2152/2026"
+      ],
+      "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/"
     },
     {
       "id": "bcch-spi-consulta-20270430",

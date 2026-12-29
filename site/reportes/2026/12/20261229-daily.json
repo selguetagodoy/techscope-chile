@@ -1,0 +1,32 @@
+{
+  "report_id": "20261229-daily",
+  "kind": "daily",
+  "title": "Corte del 29 de diciembre",
+  "generated_at": "2026-12-29T10:38:42Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-28T10:38:42Z",
+  "period_end": "2026-12-29T10:38:42Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "diario-oficial:CVE-2925494",
+    "press-special-dpl:https://dplnews.com/?p=341450",
+    "press-general-df-index:https://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
+    "press-general-chocale:https://chocale.cl/?p=336219",
+    "press-special-dpl:https://dplnews.com/?p=341489",
+    "guild-acti:https://acti.cl/?p=4468",
+    "press-special-veredictum:https://veredictum.cl/?p=94638"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 1,
+  "agenda_ids": [
+    "agenda-b115503eefccddaa"
+  ],
+  "record_item_count": 7,
+  "regulatory_item_count": 0,
+  "item_count": 7,
+  "markdown_url": "reportes/2026/12/20261229-daily.md",
+  "text_url": "reportes/2026/12/20261229-daily.txt",
+  "html_url": "reportes/2026/12/20261229-daily.html",
+  "csv_url": "reportes/2026/12/20261229-daily.csv",
+  "pdf_url": "reportes/2026/12/20261229-daily.pdf"
+}

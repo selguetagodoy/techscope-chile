@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "diario-oficial:CVE-2922396",
+      "title": "Decreto exento número 75, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-29T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922396.pdf",
+      "detail_url": "registro/554e13b9885d7d3a172a1750/"
+    },
+    {
+      "id": "diario-oficial:CVE-2922395",
+      "title": "Decreto exento número 74, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-29T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922395.pdf",
+      "detail_url": "registro/57d5b8ae9f3cca9712156cb8/"
+    },
+    {
+      "id": "diario-oficial:CVE-2922387",
+      "title": "Decreto exento número 71, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Aysén del General Carlos Ibáñez del Campo",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-29T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922387.pdf",
+      "detail_url": "registro/9b096e174d00f24ef48195f0/"
+    },
+    {
+      "id": "diario-oficial:CVE-2922386",
+      "title": "Decreto número 49, de 2026.- Designa en comisión de servicio a doña Ximena Lincolao Pilquian, Ministra de Ciencia, Tecnología, Conocimiento e Innovación, a la ciudad de Montevideo, Uruguay",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "organization": "MINISTERIO DE CIENCIA, TECNOLOGÍA, CONOCIMIENTO E INNOVACIÓN",
+      "published_at": "2026-12-29T12:00:00Z",
+      "document_date": null,
+      "source_id": "diario-oficial",
+      "record_type": "norma",
+      "bulletin": null,
+      "tags": [
+        "innovación"
+      ],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922386.pdf",
+      "detail_url": "registro/b752ac8d3cbc85a04859643a/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=336219",
+      "title": "CMF propone cambios a las Finanzas Abiertas y desata preocupación por eventual freno a sus beneficios",
+      "summary": "La CMF propone reducir el tiempo que incluye el historial al momento de compartirlo y aplazar datos de empresas, cambios que podrían afectar el acceso a créditos y servicios para personas y pymes.",
+      "organization": "Chócale",
+      "published_at": "2026-12-29T09:39:07Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "finanzas abiertas"
+      ],
+      "url": "https://chocale.cl/2026/12/cmf-propone-cambios-implementacion-finanzas-abiertas/",
+      "detail_url": "registro/695966e334860f4d4fa22800/"
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=341489",
       "title": "Chile suma 50 MHz a la banda de 3.5 GHz rumbo a una nueva subasta 5G",
       "summary": "La nueva normativa establece un bloque continuo de 400 MHz y fija las condiciones para migrar a los actuales usuarios de estas frecuencias en Chile.",
@@ -47,6 +127,22 @@
       "tags": [],
       "url": "http://www.df.cl/empresas/industria/entel-retiene-el-grado-de-inversion-de-moody-s-fitch-y-s-p-tras-vender-su",
       "detail_url": "registro/816ec23269a869751c9dcb78/"
+    },
+    {
+      "id": "chilecompra-licitaciones:3888-89-LE26",
+      "title": "SERVICIO INTERNET DEDICADO TELEFONIA IP Y FIREWALL",
+      "summary": "Se requiere contratar el servicio de internet dedicado simétrico de 60 Mbps, telefonía IP con central y 40 anexos, y seguridad perimetral firewall administrado por 36 meses para la Ilustre Municipalidad de San Juan de la Costa, asegurando la continuidad operativa.",
+      "organization": "Ilustre Municipalidad de San Juan de la Costa",
+      "published_at": "2026-12-28T17:11:13Z",
+      "document_date": null,
+      "source_id": "chilecompra-licitaciones",
+      "record_type": "licitacion",
+      "bulletin": null,
+      "tags": [
+        "internet"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3888-89-LE26",
+      "detail_url": "registro/330607c5b40c208e28be879a/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/?p=94638",
@@ -3685,7 +3781,7 @@
     {
       "id": "chilecompra-licitaciones:2793-168-LE26",
       "title": "ARRIENDO OFICINAS MÓVILES CAMPAÑA DE APOYO EN LA GESTIÓN Y ATENCIÓN DE PERMISOS DE CIRCULACIÓN MARZO 2027",
-      "summary": "La presente propuesta tiene como objetivo arrendar y habilitar dos (2) oficinas móviles, en vehículos utilitarios con conductor, acondicionadas para la atención de público en la Campaña de Renovación y Pago de Permisos de Circulación año 2027. Estas oficinas actuarán como módulos móviles que se desplazarán de manera itinerante por distintos puntos de la comuna, con el fin de acercar el trámite a aquellos sectores donde no exista un stand o módulo próximo. El adjudicatario deberá encargarse de los aspectos técnicos indicados en las Bases Técnicas y de todas aquellas acciones necesarias para el óptimo funcionamiento del servicio. La entrega del servicio será coordinada previamente con la Direc",
+      "summary": "La presente propuesta tiene como objetivo arrendar y habilitar dos (2) oficinas móviles, en vehículos utilitarios con conductor, acondicionadas para la atención de público en la Campaña de Renovación y Pago de Permisos de Circulación año 2027. Estas oficinas actuarán como módulos móviles que se desplazarán de manera itinerante por distintos puntos de la comuna, con el fin de acercar el trámite a aquellos sectores donde no exista un stand o módulo próximo. El adjudicatario deberá encargarse de los aspectos técnicos indicados en las Bases Técnicas y de todas aquellas acciones necesarias para el óptimo fu El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "Municipalidad de Huechuraba",
       "published_at": "2026-12-15T17:45:10Z",
       "document_date": null,
@@ -5506,7 +5602,7 @@
     {
       "id": "chilecompra-licitaciones:2711-59-LP26",
       "title": "Equipamiento Audiovisual Interactivo",
-      "summary": "Adquisición de equipamiento audiovisual e interactivo, tales como pizarras interactivas, proyectores interactivos, carteleras digitales y dispositivos Paperlux Portable, destinadas a fortalecer los procesos de enseñanza-aprendizaje en los establecimientos educacionales, promoviendo metodologías pedagógicas innovadoras, participativas y colaborativas, junto con el uso de herramientas tecnológicas.",
+      "summary": "Adquisición de equipamiento audiovisual e interactivo, tales como pizarras interactivas, proyectores interactivos, carteleras digitales y dispositivos Paperlux Portable, destinadas a fortalecer los procesos de enseñanza-aprendizaje en los establecimientos educacionales, promoviendo metodologías pedagógicas innovadoras, participativas y colaborativas, junto con el uso de herramientas tecnológicas. El plazo publicado ya transcurrió; confirma en la ficha oficial si hubo prórroga o cambio.",
       "organization": "MUNICIPALIDAD DE OVALLE",
       "published_at": "2026-12-09T12:55:00Z",
       "document_date": null,

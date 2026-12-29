@@ -1,9 +1,51 @@
 [
   {
+    "id": "diario-oficial:CVE-2922396",
+    "title": "Decreto exento número 75, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región del Biobío",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922396.pdf",
+    "content_hash": "3fcbceaf5f74fa041c4010ca707e7a34e6c1ed1d5c869e12f7dfca3fe8d0766e",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2922395",
+    "title": "Decreto exento número 74, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Los Ríos",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922395.pdf",
+    "content_hash": "ea587fa859e65079f5efc0a58707dc7f2c51398364440cafe8fafb25d5a46a19",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2922387",
+    "title": "Decreto exento número 71, de 2026.- Establece orden de subrogación en el cargo de Secretario Regional Ministerial de Ciencia, Tecnología, Conocimiento e Innovación de la Región de Aysén del General Carlos Ibáñez del Campo",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922387.pdf",
+    "content_hash": "53a4ce03336ed865593a198546fa2954840c005d29dcc45b7af3d34144ab7860",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "diario-oficial:CVE-2922386",
+    "title": "Decreto número 49, de 2026.- Designa en comisión de servicio a doña Ximena Lincolao Pilquian, Ministra de Ciencia, Tecnología, Conocimiento e Innovación, a la ciudad de Montevideo, Uruguay",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922386.pdf",
+    "content_hash": "dc3356cbda2beda7884ad6ea6576085709a9df463c4ff482c4d20487d4546026",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=281578",
     "title": "ChatGPT podría permitir reproducir canciones completas de Spotify sin salir de la aplicación",
     "url": "https://pisapapeles.net/chatgpt-podria-permitir-reproducir-canciones-completas-de-spotify-sin-salir-de-la-aplicacion/",
     "content_hash": "8d31cc585a5fa4689522dda2752432ba3dcb9cdea12c84aadef84ef1c7a9bc23",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261228/pags/20261228202655.html",
+    "title": "Lo que nos dejó 2026 en política comercial y lo que viene",
+    "url": "http://www.df.cl/opinion/columnistas/matias-pinto/lo-que-nos-dejo-2026-en-politica-comercial-y-lo-que-viene",
+    "content_hash": "b16a242d6f7a059f55348cfa755eb967c9c99466c62e303e949b1aa48c6b1c32",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261228/pags/20261228183114.html",
+    "title": "Kauel, tecnológica chilena que vigila oleoductos con IA, cierra ronda para crecer en Estados Unidos",
+    "url": "http://www.df.cl/df-lab/tech-empresas/kauel-tecnologica-chilena-que-vigila-oleoductos-con-ia-cierra-ronda-para",
+    "content_hash": "2dcfd1d0018fa9797e484796a723b745e2cfb4e1f5477c276ed3b67a14925d1c",
     "reason": "out_of_scope"
   },
   {
@@ -19,6 +61,13 @@
     "url": "https://chocale.cl/2026/12/mercado-pago-obtiene-luz-verde-de-la-cmf-para-emitir-tarjetas-de-credito/",
     "content_hash": "4aa8facfcbfc56bfabeb292f43ca53b52d7e2899494dec2a1e24fcf1586d7cd1",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "chilecompra-licitaciones:3888-89-LE26",
+    "title": "SERVICIO INTERNET DEDICADO TELEFONIA IP Y FIREWALL",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3888-89-LE26",
+    "content_hash": "ad58d089b9f1d5113a3013b3c6ac3c5ff02c1c2b405c5c31f64734f548f18df9",
+    "reason": "editorial_review_required"
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=336248",
@@ -1557,7 +1606,7 @@
     "id": "chilecompra-licitaciones:2793-168-LE26",
     "title": "ARRIENDO OFICINAS MÓVILES CAMPAÑA DE APOYO EN LA GESTIÓN Y ATENCIÓN DE PERMISOS DE CIRCULACIÓN MARZO 2027",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2793-168-LE26",
-    "content_hash": "05057a24261c9ee72b490a04b5f123c04d898f35cd9b95736ecd75da8f7d8256",
+    "content_hash": "fe773cbd4e92dd1c45e1186c85f1f0928456b95b2b78a5f33265883cedce25c6",
     "reason": "editorial_review_required"
   },
   {
@@ -2278,7 +2327,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "2d971860e01c65442edb0fcc181315354e8b549f12c1cc982da9b7b05f814272",
+    "content_hash": "905fac0eea9f4d745128226a20fd5f5b7511aed4a4d81ec6df4918917315e893",
     "reason": "editorial_review_required"
   },
   {
@@ -2502,7 +2551,7 @@
     "id": "chilecompra-licitaciones:2711-59-LP26",
     "title": "Equipamiento Audiovisual Interactivo",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2711-59-LP26",
-    "content_hash": "def383f4a518d85c7330495e63637d4396771f86988d810224471d984e33b78c",
+    "content_hash": "d8de50239fae9f2ecb4aec35e4e044029187defbb0211eda010c52f7f8650f56",
     "reason": "editorial_review_required"
   },
   {
@@ -3846,7 +3895,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "7582c3b460bb822fccfec67fab5803f35bbf03b1dc70e6310a8fae17d6d90ff5",
+    "content_hash": "3c7ab2a1953d525f7eb9502e47c10244441e6d6727bbc0afc677d0a12fce1df0",
     "reason": "editorial_review_required"
   },
   {

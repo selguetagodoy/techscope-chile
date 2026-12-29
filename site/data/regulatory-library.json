@@ -1,8 +1,52 @@
 {
-  "generated_at": "2026-12-29T04:00-03:00",
-  "verified_on": "2026-12-28",
-  "item_count": 68,
+  "generated_at": "2026-12-29T07:38-03:00",
+  "verified_on": "2026-12-29",
+  "item_count": 69,
   "items": [
+    {
+      "id": "REX SUBTEL 2152/2026",
+      "instrument_id": "REX SUBTEL 2152/2026",
+      "title": "SUBTEL y CAF preparan estudio de fortalecimiento institucional para la gobernanza digital",
+      "instrument_number": "2152/2026 y 2263/2026",
+      "instrument_type": "Licitación pública de estudio institucional",
+      "authority": "Subsecretaría de Telecomunicaciones",
+      "publication_date": null,
+      "reference_date": "2026-11-17",
+      "effective_date": null,
+      "date_label": "Resolución original de 11/11, publicación de bases 17/11 según portal; calendario modificado confirmado al 29/12; no se atribuye fecha de publicación del acto modificatorio sin comprobación.",
+      "status": "Bases modificadas; recepción de ofertas hasta 29/12/2026 23:59; sin adjudicación verificada",
+      "sector": "telecomunicaciones",
+      "subjects": [
+        "Gobernanza digital",
+        "Institucionalidad",
+        "Política digital",
+        "Compras públicas"
+      ],
+      "scope": "Gobernanza digital, regulación y coordinación institucional; telecomunicaciones, infraestructura digital, datos, IA y ciberseguridad",
+      "summary": "Licitación pública en el marco de cooperación técnica SUBTEL–CAF para una propuesta integral de fortalecimiento institucional y coordinación de la gobernanza digital: diagnóstico, comparación internacional, escenarios y hoja de ruta. El presupuesto disponible es USD 174.270 con impuestos incluidos; no constituye monto adjudicado. REX 2263 modifica las bases y fija cierre 29/12 a las 23:59, apertura 30/12 a las 10:00; el portal prevé adjudicación 28/01/2027 y firma 26/02/2027. Son fechas programadas, no resultados ni cambios de competencias vigentes.",
+      "deadline": "2026-12-29",
+      "related_instruments": [
+        "REX SUBTEL 2263/2026",
+        "REX SUBTEL 2261/2026",
+        "Plan Nacional Digital 2026–2036"
+      ],
+      "related_urls": [
+        "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Re-2263-Modifica-Bases-Estudio-Gobernanza.pdf"
+      ],
+      "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/",
+      "verified_on": "2026-12-29",
+      "validation_status": "Portal y REX 2263 cotejados; no hay resultado de adjudicación.",
+      "date_basis": "Resolución original de 11/11, publicación de bases 17/11 según portal; calendario modificado confirmado al 29/12; no se atribuye fecha de publicación del acto modificatorio sin comprobación.",
+      "calendar_event": {
+        "id": "subtel-gobernanza-adjudicacion-20270128",
+        "date": "2027-01-28",
+        "title": "Adjudicación prevista del estudio de gobernanza digital",
+        "kind": "Licitación",
+        "date_basis": "explicit",
+        "evidence": "Calendario de licitación publicado por SUBTEL, fecha programada y sujeta a cambios.",
+        "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/"
+      }
+    },
     {
       "id": "REX SUBTEL 2171/2026",
       "instrument_id": "REX SUBTEL 2171/2026",
