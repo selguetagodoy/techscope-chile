@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-29T18:41:43Z",
-  "period_start": "2026-12-22T18:41:43Z",
-  "period_end": "2026-12-29T18:41:43Z",
+  "generated_at": "2026-12-29T19:40:22Z",
+  "period_start": "2026-12-22T19:40:22Z",
+  "period_end": "2026-12-29T19:40:22Z",
   "coverage": "parcial",
-  "item_count": 32,
+  "item_count": 33,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,6 +67,18 @@
       "regulatory_item": null
     },
     {
+      "id": "camara-open-data:19013-07",
+      "title": "Modifica el código penal para sancionar la violencia sexual digital",
+      "summary": "Mensaje. Ingreso: 2026-12-28. Cámara de origen: Senado.",
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=19013",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-28T00:00:00Z",
+      "last_change_at": "2026-12-29T19:36:26Z",
+      "editorial_status": "source_validated",
+      "record_type": "proyecto",
+      "regulatory_item": null
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=341450",
       "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
       "summary": "GTD mantendrá su inversión en 100 millones de dólares y prepara nuevos proyectos de fibra óptica y Centros de Datos en Chile, Perú y Colombia.",
@@ -87,18 +99,6 @@
       "published_at": "2026-12-24T12:00:00Z",
       "last_change_at": "2026-12-24T18:41:02Z",
       "editorial_status": "source_validated",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281324",
-      "title": "WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas",
-      "summary": "Lee la nota original en el siguiente link: WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas El acuerdo contempla seis meses de internet de fibra óptica gratuito para mipymes, conexión Wi-Fi en las casetas de seguri",
-      "url": "https://pisapapeles.net/wom-y-municipalidad-de-santiago-firman-acuerdo-para-llevar-wi-fi-gratuito-a-casetas-de-seguridad-e-internet-movil-sin-costo-a-turistas/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-25T01:01:07Z",
-      "last_change_at": "2026-12-25T01:16:33Z",
-      "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
     }

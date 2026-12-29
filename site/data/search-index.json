@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229152655.html",
+      "title": "Entel Perú pierde más de 12.800 líneas netas por portabilidad en los dos meses previos a su venta a Millicom",
+      "summary": "En su último mes bajo control chileno, la operadora más que quintuplicó su pérdida neta mensual, mientras que Claro fue la única de las cuatro grandes del mercado local que cerró n",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-29T19:37:56Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "http://www.df.cl/df-sud/entel-peru-pierde-mas-de-12-800-lineas-netas-por-portabilidad-en-los-dos",
+      "detail_url": "registro/e4e0c7e845f19d9473408f47/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229132804.html",
+      "title": "Shopify repunta y alcanza un nuevo máximo histórico gracias al optimismo generado por la IA",
+      "summary": "La firma de comercio electrónico superó su récord de octubre, impulsada por las sólidas ventas de sus comerciantes y la apuesta de que los agentes de compra con IA serán un aliado,",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-29T18:23:03Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "comercio electrónico"
+      ],
+      "url": "http://www.df.cl/internacional/multinacionales/shopify-repunta-y-alcanza-un-nuevo-maximo-historico-gracias-al-optimismo",
+      "detail_url": "registro/eacdbabc0b5d3c05b8486861/"
+    },
+    {
       "id": "press-special-dpl:https://dplnews.com/?p=341605",
       "title": "WOM Chile completa su proyecto 5G en la Región Ñuble",
       "summary": "WOM desplegó 160 sitios 5G en Ñuble, con cobertura asociada de más de 5,163 km².",
@@ -472,6 +502,20 @@
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3134-122-LE26",
       "detail_url": "registro/6b3faade6a4ca631648671cd/"
+    },
+    {
+      "id": "camara-open-data:19013-07",
+      "title": "Modifica el código penal para sancionar la violencia sexual digital",
+      "summary": "Mensaje. Ingreso: 2026-12-28. Cámara de origen: Senado.",
+      "organization": "Cámara de Diputadas y Diputados",
+      "published_at": "2026-12-28T00:00:00Z",
+      "document_date": null,
+      "source_id": "camara-open-data",
+      "record_type": "proyecto",
+      "bulletin": "19013-07",
+      "tags": [],
+      "url": "https://opendata.camara.cl/camaradiputados/WServices/WSLegislativo.asmx/retornarProyectoLey?prmNumeroBoletin=19013",
+      "detail_url": "registro/d6d350fcbde38351403c35c5/"
     },
     {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281294",
@@ -3520,7 +3564,7 @@
       "title": "Arriendo de equipamiento y software para gestión de tratamiento HD y HDF con convenio de suministro insumos para HD y HDF",
       "summary": "Contratar para el Complejo Asistencial \"Dr. Víctor Ríos Ruiz\" el arriendo de equipamiento para tratamiento de Hemodálisis y Hemodiafiltración, software para el suministro de tratamiento, además del suministro de insumos compatibles con el equipamiento, por un periodo de 60 meses.",
       "organization": "COMPLEJO ASISTENCIAL DR.VICTOR RIOS RUIZ | Bienes y Servicios",
-      "published_at": "2026-12-16T18:55:54Z",
+      "published_at": "2026-12-16T18:55:00Z",
       "document_date": null,
       "source_id": "chilecompra-licitaciones",
       "record_type": "licitacion",

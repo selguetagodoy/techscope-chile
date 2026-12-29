@@ -1,8 +1,111 @@
 {
-  "generated_at": "2026-12-29T15:41-03:00",
+  "generated_at": "2026-12-29T16:40-03:00",
   "verified_on": "2026-12-29",
-  "item_count": 69,
+  "item_count": 72,
   "items": [
+    {
+      "id": "REX SES 197/2026",
+      "instrument_id": "REX SES 197/2026",
+      "title": "Registro Social de Hogares: nuevo protocolo de verificación y suspensión temporal de uso de datos de localización",
+      "instrument_number": "197/2026",
+      "instrument_type": "Resolución exenta · protocolo de calidad de datos",
+      "authority": "Subsecretaría de Evaluación Social",
+      "publication_date": null,
+      "reference_date": "2026-12-29",
+      "effective_date": null,
+      "date_label": "Acto 17/12; publicación Diario Oficial 29/12 edición 44.635 CVE 2922295.",
+      "status": "Protocolo publicado; suspensión mediante procedimiento fundado, no automática",
+      "sector": "ia-datos",
+      "subjects": [
+        "Gobernanza de datos",
+        "Calidad y rectificación de datos",
+        "Gobierno digital",
+        "Registro Social de Hogares"
+      ],
+      "scope": "Calidad de datos y resolución de inconsistencias en localización autorreportada del Registro Social de Hogares",
+      "summary": "La REX 197 requiere contrastar datos con otros registros administrativos, documentar las fuentes y ofrecer 60 días hábiles para rectificación voluntaria mediante Ventanilla Única Social, correo y mensajería. Una discrepancia aislada no basta. Excluye del examen determinadas direcciones referenciales o imprecisas (situación de calle, instituciones, campamentos y ruralidad). Luego de la etapa previa, la Subsecretaría podrá iniciar un procedimiento fundado y notificado, con recursos administrativos; no suspenderá el uso de información de hogares con menores, dependencia funcional severa o discapacidad al menos moderada, ni de hogares integrados únicamente por personas de 60 años o más. Es una medida temporal sobre el uso de datos en selección de beneficios, no una eliminación del registro ni una sanción general.",
+      "deadline": null,
+      "related_instruments": [
+        "DS 22/2015 Desarrollo Social",
+        "Ley 19.880",
+        "Ley 19.628"
+      ],
+      "related_urls": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922295.pdf",
+      "verified_on": "2026-12-29",
+      "validation_status": "Texto íntegro de diez páginas cotejado, apartados II.A y II.B.",
+      "date_basis": "Acto 17/12; publicación Diario Oficial 29/12 edición 44.635 CVE 2922295.",
+      "calendar_event": null
+    },
+    {
+      "id": "Circular SII 56/2026",
+      "instrument_id": "Circular SII 56/2026",
+      "title": "SII precisa reglas de interoperabilidad de datos tributarios entre organismos del Estado",
+      "instrument_number": "56/2026",
+      "instrument_type": "Circular interpretativa del Código Tributario",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-28",
+      "effective_date": "2026-11-01",
+      "date_label": "Circular oficial fechada 28/12; indexada por SII; vigencia de los cambios legales desde 01/11, no desde circular.",
+      "status": "Circular dictada; modificaciones legales vigentes desde 01/11/2026",
+      "sector": "ia-datos",
+      "subjects": [
+        "Interoperabilidad",
+        "Protección de datos",
+        "Fiscalización tributaria",
+        "Reserva"
+      ],
+      "scope": "SII, organismos de la Administración del Estado y Dirección de Presupuestos; información nominada y reserva tributaria",
+      "summary": "La Circular 56 instruye sobre el nuevo inciso final del artículo 59 del Código Tributario, que faculta al SII a requerir, recibir y cruzar datos nominados de órganos públicos cuando sean necesarios para sus competencias de fiscalización. El artículo 85 quáter prevé intercambio reservado para focalización y eficiencia del gasto público; el SII entregará a Dipres solo información tributaria necesaria para validar ingresos declarados por beneficiarios. El requerimiento debe identificar finalidad, universo y justificación de necesidad. Se mantienen la reserva, seguridad y confidencialidad. No crea una obligación directa nueva para plataformas o proveedores privados ni regula Finanzas Abiertas.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.850 art. 18",
+        "Código Tributario arts. 59 y 85 quáter",
+        "Circular SII 35/2022"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/circulares/2026/indcir2026.htm",
+        "https://www.sii.cl/destacados/ley_reconstruccion/medidas_tributarias/codigo_tributario/"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/circulares/2026/circu56.pdf",
+      "verified_on": "2026-12-29",
+      "validation_status": "Texto íntegro de cuatro páginas cotejado.",
+      "date_basis": "Circular oficial fechada 28/12; indexada por SII; vigencia de los cambios legales desde 01/11, no desde circular.",
+      "calendar_event": null
+    },
+    {
+      "id": "REX CMF 14361/2026",
+      "instrument_id": "REX CMF 14361/2026",
+      "title": "CMF sustituye integrantes del Comité de Tasas de Intercambio",
+      "instrument_number": "14.361/2026",
+      "instrument_type": "Resolución exenta · designación institucional",
+      "authority": "Comisión para el Mercado Financiero",
+      "publication_date": null,
+      "reference_date": "2026-12-29",
+      "effective_date": "2026-12-18",
+      "date_label": "Acto de 18/12; publicación DO 29/12, edición 44.635 CVE 2923182.",
+      "status": "Designaciones vigentes desde 18/12; no cambia límites aplicables",
+      "sector": "economia-digital",
+      "subjects": [
+        "Medios de pago",
+        "Tasas de intercambio",
+        "Gobernanza regulatoria"
+      ],
+      "scope": "Gobernanza del Comité para la Fijación de Límites a las Tasas de Intercambio (Ley 21.365)",
+      "summary": "La resolución ejecuta el acuerdo del Consejo de la CMF del 17 de diciembre (sesión 527): designa a Cristian Rojas Olmedo como titular y a Carolina Flores Tapia como subrogante, en reemplazo de Daniel Calvo Castañeda y Claudia Sotelo Videla. Asumen desde la fecha del acto, sin esperar su total tramitación. Es una modificación de composición del órgano técnico; no fija, revisa ni modifica los límites de tasas de intercambio por sí misma.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 21.365",
+        "REX CMF 6643/2024"
+      ],
+      "related_urls": [],
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2923182.pdf",
+      "verified_on": "2026-12-29",
+      "validation_status": "Texto íntegro de dos páginas cotejado, resuelvos 1–3.",
+      "date_basis": "Acto de 18/12; publicación DO 29/12, edición 44.635 CVE 2923182.",
+      "calendar_event": null
+    },
     {
       "id": "REX SUBTEL 2152/2026",
       "instrument_id": "REX SUBTEL 2152/2026",
@@ -883,7 +986,7 @@
       "publication_date": "2026-12-26",
       "reference_date": "2026-12-26",
       "effective_date": "2026-12-26",
-      "date_label": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026",
+      "date_label": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026; nueva publicación del mismo acto 29/12 CVE 2922380",
       "status": "Publicada en Diario Oficial; migración sujeta a futuras bases concursales",
       "sector": "telecomunicaciones",
       "subjects": [
@@ -901,12 +1004,13 @@
         "Ley 18.168"
       ],
       "related_urls": [
-        "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=26-12-2026&edition=44633"
+        "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=26-12-2026&edition=44633",
+        "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922380.pdf"
       ],
       "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633/01/2922326.pdf",
-      "verified_on": "2026-12-26",
-      "validation_status": "Texto íntegro de dos páginas cotejado; bases de concurso y plazos de migración pendientes.",
-      "date_basis": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026",
+      "verified_on": "2026-12-29",
+      "validation_status": "Ambos textos íntegros cotejados 29/12: parte dispositiva idéntica, no nueva asignación ni modificación adicional. Bases y plazos de migración pendientes.",
+      "date_basis": "Publicación en Diario Oficial de 26/12/2026, CVE 2922326; dictada el 17/12/2026; nueva publicación del mismo acto 29/12 CVE 2922380",
       "calendar_event": null
     },
     {
@@ -2023,13 +2127,13 @@
       "reference_date": "2026-12-22",
       "effective_date": null,
       "date_label": "Sesión de Sala del 22 de diciembre; comunicado oficial del Senado del 23 de diciembre",
-      "status": "Segundo trámite · aprobado en general por Sala; indicaciones hasta 08/01/2027",
+      "status": "Segundo trámite · aprobado en general; indicaciones hasta 08/01/2027 a las 12:00; estudio citado 11/01",
       "sector": "ia-datos",
       "subjects": [
         "Proveedores y usuarios según texto en tramitación"
       ],
       "scope": "Proveedores y usuarios según texto en tramitación",
-      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes.",
+      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes. La Comisión de Desafíos del Futuro fue citada para iniciar el estudio de las indicaciones el 11 de enero de 2027, de 15:30 a 18:00 en Santiago; el plazo para ingresarlas vence el 8 de enero a las 12:00. La citación no equivale a aprobación en particular.",
       "deadline": "2027-01-08",
       "related_instruments": [
         "Política Nacional de IA"
@@ -2043,13 +2147,22 @@
         "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
         "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
         "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
-        "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar"
+        "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
+        "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
       ],
       "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-29",
       "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado.",
       "date_basis": "Sesión de Sala del 22 de diciembre; comunicado oficial del Senado del 23 de diciembre",
-      "calendar_event": null
+      "calendar_event": {
+        "id": "senado-ia-estudio-indicaciones-20270111",
+        "date": "2027-01-11",
+        "title": "Comisión de Desafíos del Futuro: inicio del estudio de indicaciones al proyecto de IA",
+        "kind": "Sesión de comisión",
+        "date_basis": "explicit",
+        "evidence": "Citación oficial 11/01, 15:30–18:00, Ex Congreso Nacional Santiago; plazo de indicaciones 08/01 a las 12:00.",
+        "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+      }
     },
     {
       "id": "Política Nacional de IA",

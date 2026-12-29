@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-29T07:34:53-03:00",
+    "captured_at": "2026-12-29T16:36:26-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -982,6 +982,71 @@
   ],
   "ai_framework": [
     {
+      "sector": "ia-datos",
+      "kind": "Resolución exenta",
+      "id": "REX SES 197/2026",
+      "instrument_number": "197/2026",
+      "instrument_type": "Resolución exenta · protocolo de calidad de datos",
+      "title": "Registro Social de Hogares: nuevo protocolo de verificación y suspensión temporal de uso de datos de localización",
+      "authority": "Subsecretaría de Evaluación Social",
+      "date": "2026-12-17",
+      "publication_date": "2026-12-29",
+      "effective_date": null,
+      "verified_on": "2026-12-29",
+      "status": "Protocolo publicado; suspensión mediante procedimiento fundado, no automática",
+      "scope": "Calidad de datos y resolución de inconsistencias en localización autorreportada del Registro Social de Hogares",
+      "summary": "La REX 197 requiere contrastar datos con otros registros administrativos, documentar las fuentes y ofrecer 60 días hábiles para rectificación voluntaria mediante Ventanilla Única Social, correo y mensajería. Una discrepancia aislada no basta. Excluye del examen determinadas direcciones referenciales o imprecisas (situación de calle, instituciones, campamentos y ruralidad). Luego de la etapa previa, la Subsecretaría podrá iniciar un procedimiento fundado y notificado, con recursos administrativos; no suspenderá el uso de información de hogares con menores, dependencia funcional severa o discapacidad al menos moderada, ni de hogares integrados únicamente por personas de 60 años o más. Es una medida temporal sobre el uso de datos en selección de beneficios, no una eliminación del registro ni una sanción general.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/29/44635/01/2922295.pdf",
+      "subjects": [
+        "Gobernanza de datos",
+        "Calidad y rectificación de datos",
+        "Gobierno digital",
+        "Registro Social de Hogares"
+      ],
+      "related_instruments": [
+        "DS 22/2015 Desarrollo Social",
+        "Ley 19.880",
+        "Ley 19.628"
+      ],
+      "related_urls": [],
+      "source_date_basis": "Acto 17/12; publicación Diario Oficial 29/12 edición 44.635 CVE 2922295.",
+      "validation_status": "Texto íntegro de diez páginas cotejado, apartados II.A y II.B."
+    },
+    {
+      "sector": "ia-datos",
+      "kind": "Circular",
+      "id": "Circular SII 56/2026",
+      "instrument_number": "56/2026",
+      "instrument_type": "Circular interpretativa del Código Tributario",
+      "title": "SII precisa reglas de interoperabilidad de datos tributarios entre organismos del Estado",
+      "authority": "Servicio de Impuestos Internos",
+      "date": "2026-12-28",
+      "publication_date": "2026-12-28",
+      "effective_date": "2026-11-01",
+      "verified_on": "2026-12-29",
+      "status": "Circular dictada; modificaciones legales vigentes desde 01/11/2026",
+      "scope": "SII, organismos de la Administración del Estado y Dirección de Presupuestos; información nominada y reserva tributaria",
+      "summary": "La Circular 56 instruye sobre el nuevo inciso final del artículo 59 del Código Tributario, que faculta al SII a requerir, recibir y cruzar datos nominados de órganos públicos cuando sean necesarios para sus competencias de fiscalización. El artículo 85 quáter prevé intercambio reservado para focalización y eficiencia del gasto público; el SII entregará a Dipres solo información tributaria necesaria para validar ingresos declarados por beneficiarios. El requerimiento debe identificar finalidad, universo y justificación de necesidad. Se mantienen la reserva, seguridad y confidencialidad. No crea una obligación directa nueva para plataformas o proveedores privados ni regula Finanzas Abiertas.",
+      "url": "https://www.sii.cl/normativa_legislacion/circulares/2026/circu56.pdf",
+      "subjects": [
+        "Interoperabilidad",
+        "Protección de datos",
+        "Fiscalización tributaria",
+        "Reserva"
+      ],
+      "related_instruments": [
+        "Ley 21.850 art. 18",
+        "Código Tributario arts. 59 y 85 quáter",
+        "Circular SII 35/2022"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/circulares/2026/indcir2026.htm",
+        "https://www.sii.cl/destacados/ley_reconstruccion/medidas_tributarias/codigo_tributario/"
+      ],
+      "source_date_basis": "Circular oficial fechada 28/12; indexada por SII; vigencia de los cambios legales desde 01/11, no desde circular.",
+      "validation_status": "Texto íntegro de cuatro páginas cotejado."
+    },
+    {
       "verified_on": "2026-12-28",
       "publication_date": null,
       "effective_date": null,
@@ -1627,13 +1692,13 @@
       "id": "16821-19 / 15869-19",
       "title": "Regula los sistemas de inteligencia artificial",
       "authority": "Congreso Nacional",
-      "status": "Segundo trámite · aprobado en general por Sala; indicaciones hasta 08/01/2027",
+      "status": "Segundo trámite · aprobado en general; indicaciones hasta 08/01/2027 a las 12:00; estudio citado 11/01",
       "scope": "Proveedores y usuarios según texto en tramitación",
-      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes.",
+      "summary": "El Senado aprobó en general el proyecto refundido el 22 de diciembre por 34 votos a favor y 4 abstenciones. Fijó plazo de indicaciones hasta el 8 de enero de 2027. La indicación sustitutiva 779-374 del Ejecutivo, publicada por MinCiencia, propone fiscalización sectorial, deberes para proveedores y reglas para compras públicas de IA. El artículo 14 propone conservar el régimen de la Ley 19.886 y prever, cuando corresponda, devolución o eliminación verificable de información y antecedentes técnicos para migración al término del contrato, sin perjuicio de propiedad intelectual y secretos comerciales. El texto particular de la indicación aún debe discutirse: la votación general no aprueba cada artículo ni crea por sí sola obligaciones vigentes. La Comisión de Desafíos del Futuro fue citada para iniciar el estudio de las indicaciones el 11 de enero de 2027, de 15:30 a 18:00 en Santiago; el plazo para ingresarlas vence el 8 de enero a las 12:00. La citación no equivale a aprobación en particular.",
       "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=tramitacion&ac=tramites&proyid=16416",
       "date": "2026-12-22",
       "deadline": "2027-01-08",
-      "verified_on": "2026-12-23",
+      "verified_on": "2026-12-29",
       "instrument_number": "Boletines 16.821-19 y 15.869-19",
       "instrument_type": "Proyecto de ley",
       "date_label": "Aprobación general en Sala",
@@ -1655,9 +1720,19 @@
         "https://minctci.gob.cl/wp-content/uploads/2026/12/779-374-Indicacion-sustitutiva-PL-IA.pdf",
         "https://www.senado.cl/actividad-legislativa/sala-de-sesiones/tabla-semanal",
         "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en",
-        "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar"
+        "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
+        "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
       ],
-      "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado."
+      "validation_status": "Resultado en general y plazo de indicaciones verificados en comunicado oficial del Senado.",
+      "calendar_event": {
+        "id": "senado-ia-estudio-indicaciones-20270111",
+        "date": "2027-01-11",
+        "title": "Comisión de Desafíos del Futuro: inicio del estudio de indicaciones al proyecto de IA",
+        "kind": "Sesión de comisión",
+        "date_basis": "explicit",
+        "evidence": "Citación oficial 11/01, 15:30–18:00, Ex Congreso Nacional Santiago; plazo de indicaciones 08/01 a las 12:00.",
+        "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
+      }
     },
     {
       "sector": "ia-datos",
@@ -8081,7 +8156,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-29T07:34:53-03:00",
+    "captured_at": "2026-12-29T16:36:26-03:00",
     "observations": [
       {
         "period": "2026-08",

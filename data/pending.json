@@ -1,5 +1,19 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281700",
+    "title": "Google informa que un atacante copió código de Gemini 4 Hydrogen y Gemini 4 Carbon",
+    "url": "https://pisapapeles.net/codigo-de-gemini-4-intrusion-google/",
+    "content_hash": "8deebf8a251487554d623bae7353b5afed2a8dcbdc745e24f7b2b1ab5e1e8a80",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229132804.html",
+    "title": "Shopify repunta y alcanza un nuevo máximo histórico gracias al optimismo generado por la IA",
+    "url": "http://www.df.cl/internacional/multinacionales/shopify-repunta-y-alcanza-un-nuevo-maximo-historico-gracias-al-optimismo",
+    "content_hash": "91daa7feb92cb5fc6391d2f959f292a847298a7bed5319f9e148f607f52ae373",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-chocale:https://chocale.cl/?p=335944",
     "title": "Lanzan app que reúne beneficios, farmacias y trámites para adultos mayores",
     "url": "https://chocale.cl/2026/12/lanzan-app-que-reune-beneficios-farmacias-y-tramites-para-adultos-mayores/",
@@ -1494,7 +1508,7 @@
     "id": "chilecompra-licitaciones:1057417-203-LR26",
     "title": "Arriendo de equipamiento y software para gestión de tratamiento HD y HDF con convenio de suministro insumos para HD y HDF",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1057417-203-LR26",
-    "content_hash": "b63a63ab9fa002b116ca6ef1840b17fc08502395946760b4d7cccbc763926dca",
+    "content_hash": "5450b46286fc4be7c4a910000cad956fa93df752125de4c4649f493e0045c939",
     "reason": "editorial_review_required"
   },
   {
@@ -2383,7 +2397,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "8f3a6df9cf71d97f4dc2e84d6195657880b3321aabb60666d7497637b550ac79",
+    "content_hash": "d182cd57aed03f9810b06653f60f95bf0d7cf8b0254bf6fe62bcf8d8716c1a4e",
     "reason": "editorial_review_required"
   },
   {
@@ -3951,7 +3965,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "262843d65992021a52f7ed9cf359753f2ac3ef124022bd365298936e83b1964e",
+    "content_hash": "d7f5b625c0b999c27f678889f465b0fbc49d1004472a7702063b4ec9298ef4ba",
     "reason": "editorial_review_required"
   },
   {

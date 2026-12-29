@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:41-03:00",
-  "item_count": 15,
+  "generated_at": "2026-12-29T16:40-03:00",
+  "item_count": 16,
   "items": [
     {
       "id": "subtel-caf-gobernanza-cierre-20261229",
@@ -85,6 +85,21 @@
       "evidence": "Sala aprobó la idea de legislar y fijó plazo para indicaciones al 8 de enero. No implica aprobación particular.",
       "related_instruments": [],
       "url": "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
+    },
+    {
+      "id": "senado-ia-estudio-indicaciones-20270111",
+      "date": "2027-01-11",
+      "title": "Comisión de Desafíos del Futuro: inicio del estudio de indicaciones al proyecto de IA",
+      "organization": "Congreso Nacional",
+      "kind": "Sesión de comisión",
+      "sector": "ia-datos",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Citación oficial 11/01, 15:30–18:00, Ex Congreso Nacional Santiago; plazo de indicaciones 08/01 a las 12:00.",
+      "related_instruments": [
+        "16821-19 / 15869-19"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=1"
     },
     {
       "id": "cmf-sfa-cuestionarios-20270111",
