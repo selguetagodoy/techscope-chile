@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T21:56-03:00",
-  "item_count": 39,
+  "generated_at": "2026-12-30T03:10-03:00",
+  "item_count": 40,
   "items": [
     {
       "id": "subtel-consultations:consulta-5d0a6a4a686b3e566bc971e0",
@@ -511,6 +511,19 @@
       "evidence": "La consulta estará disponible desde el 19 de noviembre por 30 días corridos. Fecha calculada; confirmar cierre y hora en Portal de Reportes.",
       "related_instruments": [],
       "url": "https://anci.gob.cl/noticias/consulta-publica-normativa-mfa/"
+    },
+    {
+      "id": "subtel-caf-gobernanza-cierre-20261229",
+      "date": "2026-12-29",
+      "title": "Estudio de gobernanza digital · Cierre de ofertas (23:59)",
+      "organization": "SUBTEL",
+      "kind": "Licitación pública",
+      "sector": "telecomunicaciones",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Resolución Exenta N.º 2.263: cierre el martes 29 de diciembre a las 23:59, hora de Chile.",
+      "related_instruments": [],
+      "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/"
     }
   ]
 }

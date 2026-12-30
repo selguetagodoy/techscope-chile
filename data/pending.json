@@ -1,5 +1,26 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281716",
+    "title": "Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias",
+    "url": "https://pisapapeles.net/gobierno-anuncia-plan-para-reforzar-las-telecomunicaciones-ante-incendios-forestales-y-emergencias/",
+    "content_hash": "84d919205ac32d6abaa1b6432a0fb61bfe829c33dc15212726cc278f847980b5",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=336447",
+    "title": "Gobierno anuncia plan para mantener la conectividad durante incendios y emergencias",
+    "url": "https://chocale.cl/2026/12/gobierno-anuncia-plan-para-mantener-la-conectividad-durante-incendios-y-emergencias/",
+    "content_hash": "3b0483e228c2912f6a2a15b946dded0446204a73854d6d78bb4026cb5240dbf7",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-cnn:https://www.cnnchile.com/negocios/productores-avellanas-denuncia-fne-agrichile-ferrero-contratos/",
+    "title": "Productores de avellanas denuncian ante la FNE a filial de Ferrero por presunto abuso de posición dominante",
+    "url": "https://www.cnnchile.com/negocios/productores-avellanas-denuncia-fne-agrichile-ferrero-contratos/",
+    "content_hash": "a2cd3189c5f36cb3797b5230d35ddae455586b0224aa31e77ec7af81ffa2d06b",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-special-dpl:https://dplnews.com/?p=341674",
     "title": "Banco Central de Chile propone nuevas reglas para desarrollar su propio Pix",
     "url": "https://dplnews.com/banco-central-de-chile-propone-reglas-para-su-pix/",
@@ -61,6 +82,13 @@
     "url": "https://pisapapeles.net/patente-verde-chile-vehiculos-cambio/",
     "content_hash": "4e16a3c0772ac5f82ff711219e9b012df9544badf3af7799c162a1aff57e475e",
     "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/29/director-de-ia-de-meta-trata-de-retrasados-a-trabajadores-que-reemplazara-la-inteligencia-artificial.shtml",
+    "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/29/director-de-ia-de-meta-trata-de-retrasados-a-trabajadores-que-reemplazara-la-inteligencia-artificial.shtml",
+    "content_hash": "5bf76fecdb2906032b6763bda0dd99a5ff4b1411810f4d89bd334a12caf6f774",
+    "reason": "editorial_review_required"
   },
   {
     "id": "diario-oficial:CVE-2922396",
@@ -2411,7 +2439,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "d182cd57aed03f9810b06653f60f95bf0d7cf8b0254bf6fe62bcf8d8716c1a4e",
+    "content_hash": "79e941376a25f3fe98465203c52878464ec087068d509cb97b76310cd4e3fd09",
     "reason": "editorial_review_required"
   },
   {
@@ -3979,7 +4007,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "d7f5b625c0b999c27f678889f465b0fbc49d1004472a7702063b4ec9298ef4ba",
+    "content_hash": "6c3b586c36231761204920d2d5f5a8b8117ff44921c99e079d62915303b4dbfd",
     "reason": "editorial_review_required"
   },
   {

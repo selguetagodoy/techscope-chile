@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281716",
+      "title": "Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias",
+      "summary": "Lee la nota original en el siguiente link: Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias Entre las medidas destacan el monitoreo permanente de las redes, la priorización de comunicaciones esenciales y la incorporación de nuevos carros móviles para",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-30T00:05:38Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "telecom"
+      ],
+      "url": "https://pisapapeles.net/gobierno-anuncia-plan-para-reforzar-las-telecomunicaciones-ante-incendios-forestales-y-emergencias/",
+      "detail_url": "registro/67b04e41de144678b278a9f4/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281712",
+      "title": "WOM completa su despliegue 5G en Ñuble con 160 sitios y más de 494 mil beneficiados",
+      "summary": "Lee la nota original en el siguiente link: WOM completa su despliegue 5G en Ñuble con 160 sitios y más de 494 mil beneficiados La infraestructura suma más de 5.163 km² de cobertura asociada al proyecto y beneficia a más de 494 mil habitantes, incluyendo sectores rurales y localidades alejadas de los",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-29T23:35:04Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g"
+      ],
+      "url": "https://pisapapeles.net/wom-completa-su-despliegue-5g-en-nuble-con-160-sitios-y-mas-de-494-mil-beneficiados/",
+      "detail_url": "registro/5aec0ca8771d2fde1b157b35/"
+    },
+    {
+      "id": "press-general-chocale:https://chocale.cl/?p=336447",
+      "title": "Gobierno anuncia plan para mantener la conectividad durante incendios y emergencias",
+      "summary": "Las medidas incluyen priorizar llamadas y mensajes de emergencia, prolongar la autonomía de las antenas y disponer de 24 carros móviles de telecomunicaciones.",
+      "organization": "Chócale",
+      "published_at": "2026-12-29T23:33:00Z",
+      "document_date": null,
+      "source_id": "press-general-chocale",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "antena",
+        "conectividad",
+        "telecom"
+      ],
+      "url": "https://chocale.cl/2026/12/gobierno-anuncia-plan-para-mantener-la-conectividad-durante-incendios-y-emergencias/",
+      "detail_url": "registro/0359c0f70e6ff470d29d6118/"
+    },
+    {
       "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229152655.html",
       "title": "Entel Perú pierde más de 12.800 líneas netas por portabilidad en los dos meses previos a su venta a Millicom",
       "summary": "En su último mes bajo control chileno, la operadora más que quintuplicó su pérdida neta mensual, mientras que Claro fue la única de las cuatro grandes del mercado local que cerró n",
@@ -143,6 +193,22 @@
       ],
       "url": "https://www.telesemana.com/blog/2026/12/29/balance-2026-las-telcos-de-america-latina-brindan-por-un-ano-de-recuperacion-y-mas-de-us-80-000-millones-en-ingresos/",
       "detail_url": "registro/a1533c1f56ba32010683e3cc/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/29/director-de-ia-de-meta-trata-de-retrasados-a-trabajadores-que-reemplazara-la-inteligencia-artificial.shtml",
+      "title": "Director de IA de Meta trata de \"retrasados\" a trabajadores que reemplazará la inteligencia artificial",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-29T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/29/director-de-ia-de-meta-trata-de-retrasados-a-trabajadores-que-reemplazara-la-inteligencia-artificial.shtml",
+      "detail_url": "registro/3af716a269a079ee0dc7923b/"
     },
     {
       "id": "diario-oficial:CVE-2922396",
