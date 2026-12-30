@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T15:35:26Z",
-  "period_start": "2026-12-23T15:35:26Z",
-  "period_end": "2026-12-30T15:35:26Z",
+  "generated_at": "2026-12-30T16:20:21Z",
+  "period_start": "2026-12-23T16:20:21Z",
+  "period_end": "2026-12-30T16:20:21Z",
   "coverage": "parcial",
-  "item_count": 30,
+  "item_count": 29,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -39,18 +39,6 @@
       "published_at": "2026-12-29T16:13:26Z",
       "last_change_at": "2026-12-29T16:39:48Z",
       "editorial_status": "attributed_media",
-      "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "minciencia-news:https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
-      "title": "Proyecto de ley de Inteligencia Artificial avanza en el Senado: parlamentarios aprueban la idea de legislar",
-      "summary": "La iniciativa del Ministerio de Ciencia obtuvo 34 votos a favor y cuatro abstenciones. La propuesta busca promover la innovación y establecer reglas para el desarrollo y uso responsable de sistemas de La iniciativa del Ministerio de Ciencia obtuvo 34 votos a favor y cuatro abstenciones. La propuesta busca promover la innovación y establecer reglas para el desarrollo y uso responsable de sistemas de",
-      "url": "https://minctci.gob.cl/noticias/proyecto-de-ley-de-inteligencia-artificial-avanza-en-el-senado-parlamentarios-aprueban-la-idea-de-legislar",
-      "organization": "Ministerio de Ciencia, Tecnología, Conocimiento e Innovación",
-      "published_at": "2026-12-23T15:39:26Z",
-      "last_change_at": "2026-12-23T19:34:50Z",
-      "editorial_status": "source_validated",
       "record_type": "noticia",
       "regulatory_item": null
     },
@@ -99,6 +87,18 @@
       "published_at": "2026-12-24T12:00:00Z",
       "last_change_at": "2026-12-24T18:41:02Z",
       "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281324",
+      "title": "WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas",
+      "summary": "Lee la nota original en el siguiente link: WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas El acuerdo contempla seis meses de internet de fibra óptica gratuito para mipymes, conexión Wi-Fi en las casetas de seguri",
+      "url": "https://pisapapeles.net/wom-y-municipalidad-de-santiago-firman-acuerdo-para-llevar-wi-fi-gratuito-a-casetas-de-seguridad-e-internet-movil-sin-costo-a-turistas/",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-25T01:01:07Z",
+      "last_change_at": "2026-12-25T01:16:33Z",
+      "editorial_status": "attributed_media",
       "record_type": "noticia",
       "regulatory_item": null
     }
