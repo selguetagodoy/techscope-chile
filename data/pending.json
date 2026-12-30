@@ -1,5 +1,75 @@
 [
   {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-academico-uv-expone-criterios-de-sana-critica-laboral-uv/",
+    "title": "Académico UV expone criterios de sana crítica laboral",
+    "url": "https://veredictum.cl/academia-academico-uv-expone-criterios-de-sana-critica-laboral-uv/",
+    "content_hash": "0e545b26bf38a5be578688e8ac64e70a379df25a28896d6bc0f5d4c6baf3f8fa",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-rajevic-urge-precisar-incompatibilidades-en-directorios-uah/",
+    "title": "Rajevic: urge precisar incompatibilidades en directorios",
+    "url": "https://veredictum.cl/academia-rajevic-urge-precisar-incompatibilidades-en-directorios-uah/",
+    "content_hash": "54e569341a51490ac774a394cf92be6019d27cce480317f89ebe5e292c267c4a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-debida-diligencia-empresarial-frente-a-un-rio-contaminado-udp/",
+    "title": "Debida diligencia empresarial frente a un río contaminado",
+    "url": "https://veredictum.cl/academia-debida-diligencia-empresarial-frente-a-un-rio-contaminado-udp/",
+    "content_hash": "ec38a9eb7e13323231b9eeb46d1d2c3561d4a968adc4782263831a51f5cd1276",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-cnn:https://www.cnnchile.com/negocios/ine-actualiza-parametros-para-medir-la-informalidad-laboral-clasificacion-de-contratistas-edad-de-jubilacion-y-plataformas-digitales/",
+    "title": "INE actualiza parámetros para medir la informalidad laboral: Clasificación de contratistas, edad de jubilación y plataformas digitales",
+    "url": "https://www.cnnchile.com/negocios/ine-actualiza-parametros-para-medir-la-informalidad-laboral-clasificacion-de-contratistas-edad-de-jubilacion-y-plataformas-digitales/",
+    "content_hash": "5c44bfc8d52b206a90b0db62fcbec2954290eb6dc1322e8effb871cc71d2eb0a",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=336274",
+    "title": "Gobierno y gremios tecnológicos acuerdan agenda para impulsar el empleo digital",
+    "url": "https://chocale.cl/2026/12/gobierno-y-gremios-tecnologicos-acuerdan-agenda-para-impulsar-el-empleo-digital/",
+    "content_hash": "25bcd766479853f281dd222f3016e15c80aafad1764a8bf8aabc495112cd3a11",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229204513.html",
+    "title": "La agenda del científico Alexis Kalergis para impulsar el uso de IA en el desarrollo de vacunas en red de la OEA",
+    "url": "http://www.df.cl/df-lab/innovacion-y-startups/la-agenda-del-cientifico-alexis-kalergis-para-impulsar-el-uso-de-ia-en-el",
+    "content_hash": "3abf94ebccdc91263d19f6e7cec3da0bb510e1e11b78c50b8e2ece99d2571d4b",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281638",
+    "title": "CES 2027 y el desafío de ejecutar la IA en los propios wearables sin perder autonomía",
+    "url": "https://pisapapeles.net/ia-en-wearables-ces-2027/",
+    "content_hash": "8fa494d214bad8ff2de61ca529976d8e48914f6eb6b40abfda9e128337a62c83",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281858",
+    "title": "Google confirma robo de código de Gemini 4 en ciberataque navideño",
+    "url": "https://pisapapeles.net/google-confirma-robo-de-codigo-de-gemini-4-en-ciberataque-navideno/",
+    "content_hash": "94b5d47a223cacfa30d51d5e19a4ab8bbacc3b08d3149a3c9f6ce5dd17836b52",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230092123.html",
+    "title": "Jefe de IA de Meta se disculpa tras calificar a los humanos de “retardados”",
+    "url": "http://www.df.cl/internacional/multinacionales/jefe-de-ia-de-meta-se-disculpa-tras-calificar-a-los-humanos-de-retardados",
+    "content_hash": "ce6bbfd27e8f92f91ee264f93007e17d3577699c9d0b931d8e4a062798e9a7fd",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "chilecompra-licitaciones:3623-54-LE26",
+    "title": "SERVICIO DE AMPLIFICACIÓN ILUMINACIÓN Y ANIMACIÓN",
+    "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3623-54-LE26",
+    "content_hash": "8f3e17f06be31bb74e31c0b31e62a70439b4aa261fa82df5cc38f14153d0822a",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230093419.html",
     "title": "Diputado Cozzi confirma continuidad de Bancada Startup tras llegada de Schalper al gobierno",
     "url": "http://www.df.cl/df-lab/innovacion-y-startups/diputado-cozzi-confirma-continuidad-de-bancada-startup-tras-llegada-de",
@@ -32,13 +102,6 @@
     "title": "Memoria FDT 2025",
     "url": "https://www.subtel.gob.cl/memoria-fdt-2025/",
     "content_hash": "989ded35070e228a95f52ab45e7846c59fd078db956b635697b2ae892d06bfff",
-    "reason": "editorial_review_required"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230092123.html",
-    "title": "Jefe de IA de Meta se disculpa tras calificar a los humanos de “retardados”",
-    "url": "http://www.df.cl/internacional/economia/jefe-de-ia-de-meta-se-disculpa-tras-afirmar-que-los-humanos-son-muy",
-    "content_hash": "7a377bc81cac7641928a11dbe054af68591d180622c68bde162038d4f2c78a94",
     "reason": "editorial_review_required"
   },
   {
@@ -82,13 +145,6 @@
     "url": "https://pisapapeles.net/gobierno-anuncia-plan-para-reforzar-las-telecomunicaciones-ante-incendios-forestales-y-emergencias/",
     "content_hash": "84d919205ac32d6abaa1b6432a0fb61bfe829c33dc15212726cc278f847980b5",
     "reason": "editorial_review_required"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229204513.html",
-    "title": "La agenda del científico Alexis Kalergis para impulsar el uso de IA en el desarrollo de vacunas en red de la OEA",
-    "url": "http://www.df.cl/df-lab/tech-empresas/la-agenda-del-cientifico-alexis-kalergis-para-impulsar-el-uso-de-ia-en-el",
-    "content_hash": "e0866d01ae4d39e0f6316918b20be6879f5392c2aed55473096536af0615c147",
-    "reason": "out_of_scope"
   },
   {
     "id": "press-general-chocale:https://chocale.cl/?p=336447",
@@ -619,7 +675,7 @@
     "id": "chilecompra-licitaciones:2658-394-E226",
     "title": "SUSCRIPCIÓN LICENCIA SOFTWARE",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2658-394-E226",
-    "content_hash": "04b982df5cc337dfc18550a059bb9f5ded6fbbda8cdb609cdefd5bd56b374b43",
+    "content_hash": "6dffce4800de415428c98f9a271590b4120ecaa54a2e78de3c5f22fa142c7c43",
     "reason": "editorial_review_required"
   },
   {
@@ -822,7 +878,7 @@
     "id": "chilecompra-licitaciones:1300-70-CO26",
     "title": "Licencia de Seguridad AntiSpam REQ 386",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1300-70-CO26",
-    "content_hash": "37bfac6959fc0e14fe9c29649f326881a5366780de9f59d23d66458ad8e2efff",
+    "content_hash": "8694b18d67f8a1d9f37ae71408459a2e88e77c8e865e44515f296544def15861",
     "reason": "editorial_review_required"
   },
   {
@@ -843,7 +899,7 @@
     "id": "chilecompra-licitaciones:1641-455-LE26",
     "title": "MOR - SUMINISTRO DE LICENCIAS DE SOFTWARE CAD",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1641-455-LE26",
-    "content_hash": "ca4bc56f8edc307f394cf666bab0ed1806be6f5d24e00f69438ed534f3efe507",
+    "content_hash": "b878a9241b3d32ba35bb27be6d1c818142ee50230da6d9073736d7e76499b037",
     "reason": "editorial_review_required"
   },
   {
@@ -1011,7 +1067,7 @@
     "id": "chilecompra-licitaciones:1638-127-LE26",
     "title": "Adquisición servicio de arriendo portal de pagos en línea para Permisos de Circulación - SM N°08170 Y N°08169",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=1638-127-LE26",
-    "content_hash": "c8797ab78edf4804c8e9a03b492e068e8b1450e5484d948688adf108ed6ee29c",
+    "content_hash": "dca490ad8ab339b1dc41b872af3d04663e14b9aa44da7af5aa333f318e75af98",
     "reason": "editorial_review_required"
   },
   {
@@ -2551,7 +2607,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "5aa15f0f13fd91a5c330e9a5a8a797f4f78679820e1a185725e9fbbfd7ad101f",
+    "content_hash": "1c393b4b255af8af7335d740a905abd5558e0d2fe9c5de3c6634f820388dcb3c",
     "reason": "editorial_review_required"
   },
   {
@@ -4119,7 +4175,7 @@
     "id": "cmf-recent-normative:NCG-584-2026-11-30",
     "title": "NCG N° 584 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA MODIFICACIÓN DEL CAPÍTULO 1-8 DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS DE BANCOS Y DE LA NORMA DE CARÁCTER GENERAL N°543, Y EXCLUYE DICHA MODIFICACIÓN DE LOS TRÁMITES DEL INCISO PRIMERO DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/ncg_584_2026.pdf",
-    "content_hash": "577e64675e65ded14f2c7173d926863b28139c9e24dd4a4bce48e923a9cf03f0",
+    "content_hash": "afa2c1144a7382d30c94a8b1819f874507510a084e69b33ca24dadeb46f27090",
     "reason": "editorial_review_required"
   },
   {

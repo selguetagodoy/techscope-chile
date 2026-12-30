@@ -28,6 +28,21 @@
       "checked_on": "2026-12-25"
     },
     {
+      "id": "senado-boletin-18286-03-votacion-general-20270105",
+      "organization": "Senado · Comisión de Economía",
+      "title": "Firma electrónica: votación general anunciada en Comisión de Economía",
+      "kind": "Sesión legislativa",
+      "closing_date": "2027-01-05",
+      "date_basis": "explicit",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
+      "evidence": "Citación oficial para 09:30–11:00; votación anunciada tras exposiciones.",
+      "sector": "economia-digital",
+      "status": null,
+      "related_instruments": [
+        "Boletín 18.286-03"
+      ]
+    },
+    {
       "id": "camara-deepfakes-20270105",
       "organization": "Cámara de Diputadas y Diputados",
       "title": "Cámara: proyecto de imitaciones digitales realistas",

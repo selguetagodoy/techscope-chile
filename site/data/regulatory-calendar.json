@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T15:22-03:00",
-  "item_count": 16,
+  "generated_at": "2026-12-30T16:38-03:00",
+  "item_count": 17,
   "items": [
     {
       "id": "chilecompra-cloud-rfi-20261231",
@@ -44,6 +44,21 @@
         "Boletín 17.795-19"
       ],
       "url": "https://www.camara.cl/verDoc.aspx?prmId=0&prmTipo=TABLASEMANAL#page=1"
+    },
+    {
+      "id": "senado-boletin-18286-03-votacion-general-20270105",
+      "date": "2027-01-05",
+      "title": "Firma electrónica: votación general anunciada en Comisión de Economía",
+      "organization": "Senado · Comisión de Economía",
+      "kind": "Sesión legislativa",
+      "sector": "economia-digital",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Citación oficial para 09:30–11:00; votación anunciada tras exposiciones.",
+      "related_instruments": [
+        "Boletín 18.286-03"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2"
     },
     {
       "id": "camara-neuroderechos-20270106",

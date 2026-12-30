@@ -1,7 +1,18 @@
 {
   "sector": "ciberseguridad",
-  "count": 312,
+  "count": 313,
   "items": [
+    {
+      "slug": "1256162b3c7ee368a3875802",
+      "title": "Email fraudulento que suplanta a Fonasa - Campaña Fraudulenta",
+      "official_title": "Email fraudulento que suplanta a Fonasa - Campaña Fraudulenta",
+      "type": "alerta",
+      "date": "2026-12-30",
+      "date_label": "Publicado: 30 dic 2026, 10:56 h de Chile",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/acf26-01245/"
+    },
     {
       "slug": "386351fe51cc59996c63f73e",
       "title": "Balance 2026: ¿Ciberseguridad o resiliencia? Las infraestructuras críticas y el temor a una pandemia digital",

@@ -1,8 +1,115 @@
 {
-  "generated_at": "2026-12-30T15:22-03:00",
+  "generated_at": "2026-12-30T16:38-03:00",
   "verified_on": "2026-12-30",
-  "item_count": 72,
+  "item_count": 75,
   "items": [
+    {
+      "id": "Acta Corte Suprema 366-2026",
+      "instrument_id": "Acta Corte Suprema 366-2026",
+      "title": "Corte Suprema establece reglas y gobernanza para el uso de inteligencia artificial en el Poder Judicial",
+      "instrument_number": "366-2026",
+      "instrument_type": "Autoacordado · política institucional de IA",
+      "authority": "Corte Suprema",
+      "publication_date": null,
+      "reference_date": "2026-12-30",
+      "effective_date": null,
+      "date_label": "Firma del Acta el 11/12, comunicado institucional el 30/12.",
+      "status": "Acta firmada 11/12 y divulgada 30/12; vigencia específica no corroborada",
+      "sector": "ia-datos",
+      "subjects": [
+        "IA",
+        "Gobierno digital",
+        "Datos personales",
+        "Compras públicas"
+      ],
+      "scope": "Uso institucional de sistemas de IA en Poder Judicial",
+      "summary": "La política exige autorizar usos por finalidad y riesgo, definir datos admitidos, acceso, almacenamiento, conservación y eliminación; cuando se exige anonimización, debe validarse su eficacia. Prohíbe delegar valoración de prueba y decisión jurisdiccional, y establece gobernanza y capacitación. El Reglamento de Contratación Pública PJUD/CAPJ de agosto 2026 ya dispone en el art. 87 que usar IA sin autorización, cuando se exige confidencialidad, constituye incumplimiento grave; el art. 11 prevé control humano en compras propias. No es una obligación nueva general para proveedores ni aplica automáticamente a juzgados de policía local.",
+      "deadline": null,
+      "related_instruments": [
+        "Reglamento de Contratación Pública PJUD/CAPJ, arts. 11 y 87, agosto 2026"
+      ],
+      "related_urls": [
+        "https://www.pjud.cl/docs/download/135449#page=41"
+      ],
+      "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/151424",
+      "verified_on": "2026-12-30",
+      "validation_status": "Comunicado oficial del Poder Judicial y texto del reglamento de contratación cotejados; no se atribuye vigencia desde la firma.",
+      "date_basis": "Firma del Acta el 11/12, comunicado institucional el 30/12.",
+      "calendar_event": null
+    },
+    {
+      "id": "Boletín 18.286-03",
+      "instrument_id": "Boletín 18.286-03",
+      "title": "Senado anuncia votación general de la reforma sobre firma electrónica y pagarés electrónicos",
+      "instrument_number": "18.286-03",
+      "instrument_type": "Proyecto de ley · segundo trámite constitucional",
+      "authority": "Senado · Comisión de Economía",
+      "publication_date": null,
+      "reference_date": "2026-12-30",
+      "effective_date": null,
+      "date_label": "Citación oficial constatada 30/12; fecha futura de sesión 05/01, no fecha de aprobación.",
+      "status": "Segundo trámite, suma urgencia; votación general anunciada para 05/01/2027",
+      "sector": "economia-digital",
+      "subjects": [
+        "Firma electrónica",
+        "Pagarés electrónicos",
+        "Servicios financieros"
+      ],
+      "scope": "Documentos electrónicos y servicios de certificación de firmas; instrumentos financieros electrónicos",
+      "summary": "La Comisión de Economía fue citada para el 05/01 de 09:30 a 11:00, escuchará a la Asociación de Notarios y prevé votar en general al término de las presentaciones. La iniciativa modifica la Ley 19.799 y cuerpos legales relacionados; la citación no es aprobación, texto definitivo ni obligación vigente. Se deberá cotejar redacción y etapas posteriores antes de atribuir efectos a entidades o proveedores concretos.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 19.799"
+      ],
+      "related_urls": [
+        "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2"
+      ],
+      "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18286-03",
+      "verified_on": "2026-12-30",
+      "validation_status": "Agenda oficial consultada; resultado pendiente.",
+      "date_basis": "Citación oficial constatada 30/12; fecha futura de sesión 05/01, no fecha de aprobación.",
+      "calendar_event": {
+        "id": "senado-boletin-18286-03-votacion-general-20270105",
+        "date": "2027-01-05",
+        "title": "Firma electrónica: votación general anunciada en Comisión de Economía",
+        "kind": "Sesión legislativa",
+        "date_basis": "explicit",
+        "evidence": "Citación oficial para 09:30–11:00; votación anunciada tras exposiciones.",
+        "url": "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2"
+      }
+    },
+    {
+      "id": "Mercado Público 2268-26-LR26",
+      "instrument_id": "Mercado Público 2268-26-LR26",
+      "title": "Cenabast emite orden por soporte y mejora de ERP institucional",
+      "instrument_number": "2268-26-LR26 · OC 2268-187-SE26",
+      "instrument_type": "Licitación pública y orden de compra",
+      "authority": "Central de Abastecimiento del SNSS",
+      "publication_date": null,
+      "reference_date": "2026-12-04",
+      "effective_date": null,
+      "date_label": "Orden de compra emitida 04/12; adjudicación del procedimiento el 28/10. Registro histórico verificado 30/12, no nueva adjudicación.",
+      "status": "Adjudicada el 28/10; orden enviada al proveedor el 04/12, no recepción ni pago acreditados",
+      "sector": "economia-digital",
+      "subjects": [
+        "Compras públicas",
+        "ERP",
+        "Software",
+        "Transformación digital"
+      ],
+      "scope": "Continuidad operativa y mejora del ERP SAP de Cenabast",
+      "summary": "La ficha oficial de 2268-26-LR26 indica adjudicación el 28/10; la orden 2268-187-SE26, enviada el 04/12, identifica a Novis S.A. y CLP 495.000.000 netos (CLP 589.050.000 con IVA). Plazo previsto 36 meses. Criterios de las bases: experiencia 50%, precio 40%, Huella Chile 4%, integridad 4%, requisitos formales 2%. La orden aparece enviada al proveedor; no prueba aceptación, ejecución, recepción, pago ni el resultado de evaluación de cada oferente. No se obtuvo el acta firmada.",
+      "deadline": null,
+      "related_instruments": [],
+      "related_urls": [
+        "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?qs=u61r7FFu8TIQNvZTqY691w%3D%3D"
+      ],
+      "url": "https://www.mercadopublico.cl/PurchaseOrder/Modules/PO/DetailsPurchaseOrder.aspx?codigoOC=2268-187-SE26",
+      "verified_on": "2026-12-30",
+      "validation_status": "Ficha Mercado Público y orden oficial consultadas directamente; acta firmada no recuperada.",
+      "date_basis": "Orden de compra emitida 04/12; adjudicación del procedimiento el 28/10. Registro histórico verificado 30/12, no nueva adjudicación.",
+      "calendar_event": null
+    },
     {
       "id": "REX SES 197/2026",
       "instrument_id": "REX SES 197/2026",

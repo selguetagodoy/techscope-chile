@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2026-12-30T07:34:39-03:00",
+    "captured_at": "2026-12-30T16:34:51-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -981,6 +981,37 @@
     }
   ],
   "ai_framework": [
+    {
+      "sector": "ia-datos",
+      "kind": "Autoacordado",
+      "id": "Acta Corte Suprema 366-2026",
+      "instrument_number": "366-2026",
+      "instrument_type": "Autoacordado · política institucional de IA",
+      "title": "Corte Suprema establece reglas y gobernanza para el uso de inteligencia artificial en el Poder Judicial",
+      "authority": "Corte Suprema",
+      "date": "2026-12-11",
+      "publication_date": "2026-12-30",
+      "effective_date": null,
+      "verified_on": "2026-12-30",
+      "status": "Acta firmada 11/12 y divulgada 30/12; vigencia específica no corroborada",
+      "scope": "Uso institucional de sistemas de IA en Poder Judicial",
+      "summary": "La política exige autorizar usos por finalidad y riesgo, definir datos admitidos, acceso, almacenamiento, conservación y eliminación; cuando se exige anonimización, debe validarse su eficacia. Prohíbe delegar valoración de prueba y decisión jurisdiccional, y establece gobernanza y capacitación. El Reglamento de Contratación Pública PJUD/CAPJ de agosto 2026 ya dispone en el art. 87 que usar IA sin autorización, cuando se exige confidencialidad, constituye incumplimiento grave; el art. 11 prevé control humano en compras propias. No es una obligación nueva general para proveedores ni aplica automáticamente a juzgados de policía local.",
+      "url": "https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/151424",
+      "related_urls": [
+        "https://www.pjud.cl/docs/download/135449#page=41"
+      ],
+      "related_instruments": [
+        "Reglamento de Contratación Pública PJUD/CAPJ, arts. 11 y 87, agosto 2026"
+      ],
+      "subjects": [
+        "IA",
+        "Gobierno digital",
+        "Datos personales",
+        "Compras públicas"
+      ],
+      "source_date_basis": "Firma del Acta el 11/12, comunicado institucional el 30/12.",
+      "validation_status": "Comunicado oficial del Poder Judicial y texto del reglamento de contratación cotejados; no se atribuye vigencia desde la firma."
+    },
     {
       "sector": "ia-datos",
       "kind": "Resolución exenta",
@@ -8101,7 +8132,7 @@
       },
       {
         "period": "2026-12",
-        "value": 16
+        "value": 17
       }
     ],
     "ai_regulation": [
@@ -8156,7 +8187,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2026-12-30T07:34:39-03:00",
+    "captured_at": "2026-12-30T16:34:51-03:00",
     "observations": [
       {
         "period": "2026-08",
