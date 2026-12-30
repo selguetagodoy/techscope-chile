@@ -1,0 +1,33 @@
+{
+  "report_id": "20261230-daily",
+  "kind": "daily",
+  "title": "Corte del 30 de diciembre",
+  "generated_at": "2026-12-30T10:37:57Z",
+  "timezone": "America/Santiago",
+  "period_start": "2026-12-29T10:37:57Z",
+  "period_end": "2026-12-30T10:37:57Z",
+  "coverage": "cobertura parcial",
+  "record_ids": [
+    "press-special-dpl:https://dplnews.com/?p=341605",
+    "csirt-alerts:AVC26-00765",
+    "subtel-rss:https://www.subtel.gob.cl/?p=50352",
+    "pisapapeles-rss:https://pisapapeles.net/?p=281712",
+    "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229152655.html",
+    "press-special-telesemana:https://www.telesemana.com/?p=159772",
+    "press-special-telesemana:https://www.telesemana.com/?p=159768",
+    "press-general-chocale:https://chocale.cl/?p=336216"
+  ],
+  "regulatory_item_ids": [],
+  "agenda_item_count": 1,
+  "agenda_ids": [
+    "agenda-b115503eefccddaa"
+  ],
+  "record_item_count": 8,
+  "regulatory_item_count": 0,
+  "item_count": 8,
+  "markdown_url": "reportes/2026/12/20261230-daily.md",
+  "text_url": "reportes/2026/12/20261230-daily.txt",
+  "html_url": "reportes/2026/12/20261230-daily.html",
+  "csv_url": "reportes/2026/12/20261230-daily.csv",
+  "pdf_url": "reportes/2026/12/20261230-daily.pdf"
+}

@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "cut": "2026-12-30T06:07:47Z",
-  "record_count": 1516,
+  "cut": "2026-12-30T10:34:39Z",
+  "record_count": 1520,
   "record_types": {
-    "noticia": 740,
+    "noticia": 742,
+    "licitacion": 234,
     "alerta": 116,
     "norma": 247,
-    "licitacion": 232,
     "proyecto": 56,
     "consulta": 40,
     "dictamen": 28,
@@ -22,56 +22,56 @@
       "definition": "Identificador estable del registro",
       "type": "texto",
       "caution": "No es el número de ley ni de boletín.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "source_id",
       "definition": "Identificador del conector",
       "type": "texto",
       "caution": "Relaciona el registro con sources.json.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "external_id",
       "definition": "Identificador de la fuente original",
       "type": "texto",
       "caution": "Puede faltar; no se inventa.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "title",
       "definition": "Título original o editorial",
       "type": "texto",
       "caution": "Conservar el sentido del documento.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "summary",
       "definition": "Extracto o síntesis",
       "type": "texto",
       "caution": "No reemplaza el original.",
-      "present": 1450
+      "present": 1454
     },
     {
       "field": "record_type",
       "definition": "Tipo documental",
       "type": "texto",
       "caution": "Norma, proyecto, consulta, alerta, noticia, evento, licitación o dictamen.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "organization",
       "definition": "Organismo o entidad emisora",
       "type": "texto",
       "caution": "No necesariamente coincide con el medio de publicación.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "published_at",
       "definition": "Fecha de publicación confirmada",
       "type": "ISO 8601",
       "caution": "Nulo si no se acredita. No equivale a fecha de emisión.",
-      "present": 1421
+      "present": 1425
     },
     {
       "field": "document_date",
@@ -92,21 +92,21 @@
       "definition": "Primera detección por TechScope",
       "type": "ISO 8601",
       "caution": "Fecha de captura, no de publicación.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "last_seen_at",
       "definition": "Última detección",
       "type": "ISO 8601",
       "caution": "No confirma cambios materiales.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "last_change_at",
       "definition": "Último cambio detectado",
       "type": "ISO 8601",
       "caution": "No es una fecha legal.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "event_date",
@@ -120,7 +120,7 @@
       "definition": "Fecha de cierre",
       "type": "ISO 8601",
       "caution": "Confirmar hora y condiciones oficiales.",
-      "present": 232
+      "present": 234
     },
     {
       "field": "validity_start",
@@ -134,28 +134,28 @@
       "definition": "Enlace al original",
       "type": "URL",
       "caution": "Consultar el texto oficial.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "detail_url",
       "definition": "Ficha interna",
       "type": "URL relativa",
       "caution": "Ruta permanente del registro.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "editorial_status",
       "definition": "Estado de revisión",
       "type": "texto",
       "caution": "reviewed: revisión editorial; source_validated: validación documental automática; pending_review: revisión pendiente.",
-      "present": 1516
+      "present": 1520
     },
     {
       "field": "content_hash",
       "definition": "Huella del contenido",
       "type": "texto",
       "caution": "Permite detectar cambios; no certifica autenticidad.",
-      "present": 1500
+      "present": 1504
     },
     {
       "field": "capture_method",
@@ -190,14 +190,14 @@
       "definition": "Código de compra pública",
       "type": "texto",
       "caution": "Verificar etapa y vigencia en Mercado Público.",
-      "present": 232
+      "present": 234
     },
     {
       "field": "category_ids",
       "definition": "Categorías temáticas",
       "type": "lista",
       "caution": "Clasificación del observatorio, no oficial salvo indicación.",
-      "present": 1076
+      "present": 1077
     }
   ],
   "other_fields": [

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T03:10-03:00",
-  "verified_on": "2026-12-29",
+  "generated_at": "2026-12-30T07:38-03:00",
+  "verified_on": "2026-12-30",
   "item_count": 72,
   "items": [
     {
@@ -232,8 +232,8 @@
       "publication_date": null,
       "reference_date": "2026-12-07",
       "effective_date": null,
-      "date_label": "Fecha de adjudicación indicada (referencial) 07/12; estado pendiente verificado en Centro de Ayuda el 28/12, no una nueva adjudicación.",
-      "status": "Pendiente según Centro de Ayuda consultado el 28/12; fecha indicada 07/12 ya transcurrida",
+      "date_label": "Fecha referencial anterior 07/12 según Centro de Ayuda. Ficha del procedimiento revisada 30/12 indica 08/01/2027 a las 23:59; no equivale a adjudicación.",
+      "status": "Cerrada; ficha de Mercado Público fija adjudicación referencial al 08/01/2027 23:59",
       "sector": "economia-digital",
       "subjects": [
         "Convenio Marco",
@@ -242,19 +242,28 @@
         "Compras públicas"
       ],
       "scope": "Desarrollo y mantención de software, servicios profesionales TI, cloud computing",
-      "summary": "El Centro de Ayuda oficial muestra 2239-2-LR26 como pendiente de adjudicación, con fecha indicada 07/12/2026; la ficha disponible muestra estado Cerrada. Bases incluyen IA, QA, ciberseguridad, datos y servicios cloud. La fecha estimada no acredita adjudicación; no se verificó en fuentes oficiales catálogo activo, adjudicatarios ni acta de resolución. El Convenio Marco anterior 2239-19-LR23 aparece en Centro de Ayuda hasta 12/01/2027; verificar prórrogas por resolución separada.",
+      "summary": "La ficha oficial de Mercado Público, consultada el 30/12, mantiene el estado Cerrada y muestra fecha referencial de adjudicación 08/01/2027 a las 23:59. El Centro de Ayuda todavía informa 07/12/2026 como fecha indicada en su apartado pendiente. Se privilegia la ficha del procedimiento para el calendario; no se verificó catálogo activo, adjudicatarios ni acta de resolución. Las bases contemplan IA, QA, ciberseguridad, datos y servicios cloud. El convenio anterior 2239-19-LR23 aparece en el Centro de Ayuda con término 12/01/2027; no consta prórroga.",
       "deadline": null,
       "related_instruments": [
         "Convenio Marco 2239-19-LR23"
       ],
       "related_urls": [
-        "https://mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
+        "https://ayuda.mercadopublico.cl/preguntasfrecuentes/article/KA-02097",
+        "https://www.mercadopublico.cl/TiendaHome/"
       ],
-      "url": "https://ayuda.mercadopublico.cl/preguntasfrecuentes/article/KA-02097",
-      "verified_on": "2026-12-28",
-      "validation_status": "Centro de Ayuda oficial y ficha de licitación consultados; sin acta de adjudicación.",
-      "date_basis": "Fecha de adjudicación indicada (referencial) 07/12; estado pendiente verificado en Centro de Ayuda el 28/12, no una nueva adjudicación.",
-      "calendar_event": null
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26",
+      "verified_on": "2026-12-30",
+      "validation_status": "Ficha oficial vigente consultada 30/12 en estado Cerrada; sin acta de adjudicación.",
+      "date_basis": "Fecha referencial anterior 07/12 según Centro de Ayuda. Ficha del procedimiento revisada 30/12 indica 08/01/2027 a las 23:59; no equivale a adjudicación.",
+      "calendar_event": {
+        "id": "mercadopublico-2239-2-lr26-adjudicacion-referencial",
+        "date": "2027-01-08",
+        "title": "Convenio Marco de software y cloud: fecha referencial de adjudicación",
+        "kind": "Fecha referencial",
+        "date_basis": "explicit",
+        "evidence": "Ficha oficial del 30/12 indica 08/01/2027 23:59; procedimiento Cerrada, sin acto de adjudicación verificado.",
+        "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
+      }
     },
     {
       "id": "REX SUBTEL 2242/2026",
