@@ -1,7 +1,29 @@
 {
   "sector": "ciberseguridad",
-  "count": 310,
+  "count": 312,
   "items": [
+    {
+      "slug": "386351fe51cc59996c63f73e",
+      "title": "Balance 2026: ¿Ciberseguridad o resiliencia? Las infraestructuras críticas y el temor a una pandemia digital",
+      "official_title": "Balance 2026: ¿Ciberseguridad o resiliencia? Las infraestructuras críticas y el temor a una pandemia digital",
+      "type": "noticia",
+      "date": "2026-12-30",
+      "date_label": "Publicado: 30 dic 2026, 09:05 h de Chile",
+      "organization": "TeleSemana.com",
+      "summary": "El fenómeno climatológico que ya se presenta como grave y que se propone como catastrófico de El Niño, producto del cambio climático y cuyas estrategias ya merecieron un balance específico, en conjunto con las demandas regulatorias y de cap",
+      "url": "https://www.telesemana.com/blog/2026/12/30/balance-2026-ciberseguridad-o-resiliencia-las-infraestructuras-criticas-y-el-temor-de-una-pandemia-digital/"
+    },
+    {
+      "slug": "7e96ad11386ad4d4d96feb78",
+      "title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
+      "official_title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
+      "type": "noticia",
+      "date": "2026-12-30",
+      "date_label": "Publicado: 30 dic 2026, 08:28 h de Chile",
+      "organization": "Diario Financiero Online",
+      "summary": "La Secretaría de Gobierno Digital informó que contuvo el acceso no autorizado y descartó una filtración de datos personales. El organismo dijo que los usuarios no necesitan cambiar",
+      "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y"
+    },
     {
       "slug": "8c13cc38e6cb56d867de55db",
       "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",

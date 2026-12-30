@@ -1,6 +1,150 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230093419.html",
+      "title": "Diputado Cozzi confirma continuidad de Bancada Startup tras llegada de Schalper al gobierno",
+      "summary": "El parlamentario RN ya se reunió con FinteChile, Bitlaw y Shinkansen, confirmó que se realizará un nuevo Startup Day en el Congreso y manifestó reparos por los retrasos en la imple",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-30T14:05:13Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "fintech"
+      ],
+      "url": "http://www.df.cl/df-lab/innovacion-y-startups/diputado-cozzi-confirma-continuidad-de-bancada-startup-tras-llegada-de",
+      "detail_url": "registro/9509db77a5a69eb5ce1cf68c/"
+    },
+    {
+      "id": "subtel-rss:https://www.subtel.gob.cl/?p=50393",
+      "title": "Memoria FDT 2025",
+      "summary": "Memoria FDT 2025",
+      "organization": "Subsecretaría de Telecomunicaciones de Chile",
+      "published_at": "2026-12-30T12:29:28Z",
+      "document_date": null,
+      "source_id": "subtel-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.subtel.gob.cl/memoria-fdt-2025/",
+      "detail_url": "registro/201a7db1a9d1c1631fbba1e8/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230092123.html",
+      "title": "Jefe de IA de Meta se disculpa tras calificar a los humanos de “retardados”",
+      "summary": "Alexandr Wang aseguró en un encuentro privado con emprendedores tecnológicos que la inteligencia artificial superará a las personas en la creación de empresas. Tras la divulgación",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-30T12:27:38Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "http://www.df.cl/internacional/economia/jefe-de-ia-de-meta-se-disculpa-tras-afirmar-que-los-humanos-son-muy",
+      "detail_url": "registro/23b442ebd54c764e33f9ba44/"
+    },
+    {
+      "id": "press-special-telesemana:https://www.telesemana.com/?p=159706",
+      "title": "Balance 2026: ¿Ciberseguridad o resiliencia? Las infraestructuras críticas y el temor a una pandemia digital",
+      "summary": "El fenómeno climatológico que ya se presenta como grave y que se propone como catastrófico de El Niño, producto del cambio climático y cuyas estrategias ya merecieron un balance específico, en conjunto con las demandas regulatorias y de cap",
+      "organization": "TeleSemana.com",
+      "published_at": "2026-12-30T12:05:38Z",
+      "document_date": null,
+      "source_id": "press-special-telesemana",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad"
+      ],
+      "url": "https://www.telesemana.com/blog/2026/12/30/balance-2026-ciberseguridad-o-resiliencia-las-infraestructuras-criticas-y-el-temor-de-una-pandemia-digital/",
+      "detail_url": "registro/386351fe51cc59996c63f73e/"
+    },
+    {
+      "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml",
+      "title": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA",
+      "summary": "",
+      "organization": "BioBioChile",
+      "published_at": "2026-12-30T12:00:00Z",
+      "document_date": null,
+      "source_id": "press-general-biobio",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [],
+      "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml",
+      "detail_url": "registro/a4d61be4a4ff426ba4c2781c/"
+    },
+    {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
+      "title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
+      "summary": "La Secretaría de Gobierno Digital informó que contuvo el acceso no autorizado y descartó una filtración de datos personales. El organismo dijo que los usuarios no necesitan cambiar",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-30T11:28:32Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad",
+        "claveúnica",
+        "datos personales",
+        "gobierno digital",
+        "incidente de ciberseguridad"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
+      "detail_url": "registro/7e96ad11386ad4d4d96feb78/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-seminario-uv-analiza-el-acceso-a-la-justicia-en-chile-uv/",
+      "title": "Seminario UV analiza el acceso a la justicia en Chile",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Escuela de Derecho de la Universidad de Valparaíso albergó La entrada Seminario UV analiza el acceso a la justicia en Chile se publicó primero en Ve",
+      "organization": "Veredictum",
+      "published_at": "2026-12-30T11:00:09Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-seminario-uv-analiza-el-acceso-a-la-justicia-en-chile-uv/",
+      "detail_url": "registro/b989bdafcaf476b860af182e/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-uai-coorganiza-congreso-unidroit-en-chile-uai/",
+      "title": "Derecho UAI coorganiza congreso UNIDROIT en Chile",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. La Facultad de Derecho de la Universidad Adolfo Ibáñez actuó La entrada Derecho UAI coorganiza congreso UNIDROIT en Chile se publicó primero en Veredic",
+      "organization": "Veredictum",
+      "published_at": "2026-12-30T11:00:05Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-derecho-uai-coorganiza-congreso-unidroit-en-chile-uai/",
+      "detail_url": "registro/db26d441bb5b23f928504fdf/"
+    },
+    {
+      "id": "press-special-veredictum:https://veredictum.cl/academia-egresados-uah-logran-segundo-lugar-en-concurso-ambiental-uah/",
+      "title": "Egresados UAH logran segundo lugar en concurso ambiental",
+      "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. Dos egresados de la carrera de Derecho de la Universidad La entrada Egresados UAH logran segundo lugar en concurso ambiental se publicó primero en Vere",
+      "organization": "Veredictum",
+      "published_at": "2026-12-30T11:00:04Z",
+      "document_date": null,
+      "source_id": "press-special-veredictum",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "inteligencia artificial"
+      ],
+      "url": "https://veredictum.cl/academia-egresados-uah-logran-segundo-lugar-en-concurso-ambiental-uah/",
+      "detail_url": "registro/9e5aabe03fddd602a38c31bc/"
+    },
+    {
       "id": "pisapapeles-rss:https://pisapapeles.net/?p=281716",
       "title": "Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias",
       "summary": "Lee la nota original en el siguiente link: Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias Entre las medidas destacan el monitoreo permanente de las redes, la priorización de comunicaciones esenciales y la incorporación de nuevos carros móviles para",

@@ -1,5 +1,68 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230093419.html",
+    "title": "Diputado Cozzi confirma continuidad de Bancada Startup tras llegada de Schalper al gobierno",
+    "url": "http://www.df.cl/df-lab/innovacion-y-startups/diputado-cozzi-confirma-continuidad-de-bancada-startup-tras-llegada-de",
+    "content_hash": "d02a914ba31d7062c5b1780330d503658b345ae01e4e471112da096378b47f91",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=336555",
+    "title": "Feriado bancario: ¿Cuándo es y qué implica?",
+    "url": "https://chocale.cl/2026/12/feriado-bancario-cuando-es-y-que-implica/",
+    "content_hash": "bf5a4013c085fc635c135dac60fa988ee70e1ec9cd09dc0b19076c8e77e1a9f4",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281607",
+    "title": "LG anuncia el gram Pro de 17 pulgadas con GeForce RTX 5060 y un peso de 1570 gramos",
+    "url": "https://pisapapeles.net/lg-gram-pro-2027-17-pulgadas-rtx-5060/",
+    "content_hash": "a00aa0bb4b51850925e7ae1f58807a431c51172e9bde0def8832c0f7c2875dbe",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "subtel-rss:https://www.subtel.gob.cl/?p=50393",
+    "title": "Memoria FDT 2025",
+    "url": "https://www.subtel.gob.cl/memoria-fdt-2025/",
+    "content_hash": "989ded35070e228a95f52ab45e7846c59fd078db956b635697b2ae892d06bfff",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230092123.html",
+    "title": "Jefe de IA de Meta se disculpa tras calificar a los humanos de “retardados”",
+    "url": "http://www.df.cl/internacional/economia/jefe-de-ia-de-meta-se-disculpa-tras-afirmar-que-los-humanos-son-muy",
+    "content_hash": "7a377bc81cac7641928a11dbe054af68591d180622c68bde162038d4f2c78a94",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-telesemana:https://www.telesemana.com/?p=159706",
+    "title": "Balance 2026: ¿Ciberseguridad o resiliencia? Las infraestructuras críticas y el temor a una pandemia digital",
+    "url": "https://www.telesemana.com/blog/2026/12/30/balance-2026-ciberseguridad-o-resiliencia-las-infraestructuras-criticas-y-el-temor-de-una-pandemia-digital/",
+    "content_hash": "3be512f73b7a399233932ccc92afea6de3d6f7dde62a9e34af1859b70470460d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-biobio:https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml",
+    "title": "Google revela que sufrió un ciberataque en Navidad: robaron códigos de dos de sus modelos de IA",
+    "url": "https://www.biobiochile.cl/noticias/ciencia-y-tecnologia/pc-e-internet/2026/12/30/google-revela-que-sufrio-un-ciberataque-en-navidad-robaron-codigos-de-dos-de-sus-modelos-de-ia.shtml",
+    "content_hash": "89127c1ecf40362650f56767444266844a87812cb370caf87be80dc553ed80e2",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
+    "title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
+    "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
+    "content_hash": "83efa4521f732181a61f058bfc26a3bf438e7c265dbdf2f88ff8e26f6d8d3dd3",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-egresados-uah-logran-segundo-lugar-en-concurso-ambiental-uah/",
+    "title": "Egresados UAH logran segundo lugar en concurso ambiental",
+    "url": "https://veredictum.cl/academia-egresados-uah-logran-segundo-lugar-en-concurso-ambiental-uah/",
+    "content_hash": "b992ff20bc0d9d611283958abe7ae2b334f3b5ccb326d1a11e0a9f621c8b4cc7",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "pisapapeles-rss:https://pisapapeles.net/?p=281716",
     "title": "Gobierno anuncia plan para reforzar las telecomunicaciones ante incendios forestales y emergencias",
     "url": "https://pisapapeles.net/gobierno-anuncia-plan-para-reforzar-las-telecomunicaciones-ante-incendios-forestales-y-emergencias/",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:34:39.241425+00:00",
+  "generated_at": "2026-12-30T14:08:38.823529+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
@@ -590,12 +590,26 @@
           "unit": "División de Infraestructura y Regulación - Comité de Transportes",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Distribución",
+          "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+          "observation": "Documento distribuido al Comité de Reglamentos, División Jurídica",
+          "documents": []
+        },
+        {
+          "date": "2026-12-14",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Transportes",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-18",
+        "date": "2026-12-14",
         "action": "Análisis",
-        "unit": "División de Infraestructura y Regulación - Comité de Transportes",
+        "unit": "División Jurídica - Comité de Transportes",
         "observation": "Estudio del documento en la unidad",
         "documents": []
       },
@@ -12813,6 +12827,20 @@
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
-  "changes": [],
+  "changes": [
+    {
+      "id": "8136b345373b11624846",
+      "title": "Aprueba Reglamento de la Ley N° 21.499, que regula los Biocombustibles Sólidos",
+      "status": "En Trámite",
+      "last_action": {
+        "date": "2026-12-14",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Transportes",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    }
+  ],
   "baseline": false
 }
