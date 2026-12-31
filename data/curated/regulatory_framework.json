@@ -112,13 +112,15 @@
     "date": "2026-12-30",
     "publication_date": null,
     "effective_date": null,
-    "verified_on": "2026-12-30",
+    "verified_on": "2026-12-31",
     "status": "Segundo trámite, suma urgencia; votación general anunciada para 05/01/2027",
     "scope": "Documentos electrónicos y servicios de certificación de firmas; instrumentos financieros electrónicos",
-    "summary": "La Comisión de Economía fue citada para el 05/01 de 09:30 a 11:00, escuchará a la Asociación de Notarios y prevé votar en general al término de las presentaciones. La iniciativa modifica la Ley 19.799 y cuerpos legales relacionados; la citación no es aprobación, texto definitivo ni obligación vigente. Se deberá cotejar redacción y etapas posteriores antes de atribuir efectos a entidades o proveedores concretos.",
+    "summary": "La Comisión de Economía prevé votar en general el 5 de enero tras escuchar a la Asociación de Notarios. En su minuta, ACTI propone verificar en línea con el SII el pago de Timbres y Estampillas en documentos gravados con firma electrónica avanzada, limitar el informe del prestador a hechos técnicos sin pronunciarse sobre consentimiento o fraude, y regular la custodia de un pagaré electrónico único. Son propuestas gremiales, no obligaciones vigentes.",
     "url": "https://tramitacion.senado.cl/appsenado/templates/tramitacion/index.php?boletin_ini=18286-03",
     "related_urls": [
-      "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2"
+      "https://tramitacion.senado.cl/appsenado/index.php?ac=citacionesComision&mo=comisiones&tipo_consulta=2",
+      "https://www.senado.cl/comunicaciones/noticias/firma-electronica-inician-estudio-de-proyecto-que-moderniza-normas-de-los",
+      "https://microservicio-documentos-lectura.senado.cl/v1/archivos/6a1a31fa-398d-4a2d-a678-f6e77ae45f1d?includeContent=true#page=1"
     ],
     "related_instruments": [
       "Ley 19.799"
@@ -379,10 +381,10 @@
     "authority": "Dirección ChileCompra",
     "date": "2026-12-07",
     "publication_date": null,
-    "verified_on": "2026-12-30",
-    "status": "Cerrada; ficha de Mercado Público fija adjudicación referencial al 08/01/2027 23:59",
+    "verified_on": "2026-12-31",
+    "status": "Cerrada; adjudicación referencial el 22/02/2027 a las 23:59",
     "scope": "Desarrollo y mantención de software, servicios profesionales TI, cloud computing",
-    "summary": "La ficha oficial de Mercado Público, consultada el 30/12, mantiene el estado Cerrada y muestra fecha referencial de adjudicación 08/01/2027 a las 23:59. El Centro de Ayuda todavía informa 07/12/2026 como fecha indicada en su apartado pendiente. Se privilegia la ficha del procedimiento para el calendario; no se verificó catálogo activo, adjudicatarios ni acta de resolución. Las bases contemplan IA, QA, ciberseguridad, datos y servicios cloud. El convenio anterior 2239-19-LR23 aparece en el Centro de Ayuda con término 12/01/2027; no consta prórroga.",
+    "summary": "Mercado Público trasladó del 8 de enero al 22 de febrero de 2027 la fecha estimada de adjudicación del convenio de software y servicios de nube. El procedimiento sigue cerrado, sin adjudicatarios confirmados. El Centro de Ayuda aún consigna el 12 de enero como término del convenio anterior (2239-19-LR23). La nueva fecha no implica por sí sola una prórroga del anterior.",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26",
     "related_urls": [
       "https://ayuda.mercadopublico.cl/preguntasfrecuentes/article/KA-02097",
@@ -397,15 +399,15 @@
       "Cloud",
       "Compras públicas"
     ],
-    "source_date_basis": "Fecha referencial anterior 07/12 según Centro de Ayuda. Ficha del procedimiento revisada 30/12 indica 08/01/2027 a las 23:59; no equivale a adjudicación.",
-    "validation_status": "Ficha oficial vigente consultada 30/12 en estado Cerrada; sin acta de adjudicación.",
+    "source_date_basis": "La ficha del proceso consultada el 31/12 por la tarde reemplaza la previsión del 08/01. Se conserva la fecha referencial inicial como antecedente histórico.",
+    "validation_status": "Estado y fecha contrastados en la ficha oficial de Mercado Público el 31/12/2026.",
     "calendar_event": {
       "id": "mercadopublico-2239-2-lr26-adjudicacion-referencial",
-      "date": "2027-01-08",
+      "date": "2027-02-22",
       "title": "Convenio Marco de software y cloud: fecha referencial de adjudicación",
       "kind": "Fecha referencial",
       "date_basis": "explicit",
-      "evidence": "Ficha oficial del 30/12 indica 08/01/2027 23:59; procedimiento Cerrada, sin acto de adjudicación verificado.",
+      "evidence": "Mercado Público, sección 3, consultada el 31/12: 22/02/2027 23:59. Fecha referencial, no adjudicación.",
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
     }
   },
