@@ -1,5 +1,76 @@
 [
   {
+    "sector": "telecomunicaciones",
+    "kind": "Resolución exenta",
+    "id": "SUBTEL REX 2399/2026",
+    "instrument_number": "2.399/2026",
+    "instrument_type": "Resolución exenta",
+    "title": "Subtel fija las participaciones de los proveedores de internet para financiar la medición de velocidad",
+    "authority": "Subsecretaría de Telecomunicaciones",
+    "date": "2026-12-21",
+    "publication_date": "2026-12-31",
+    "effective_date": null,
+    "status": "Publicada en el Diario Oficial · CVE 2925110",
+    "scope": "Proveedores de acceso a internet y Organismo Técnico Independiente (OTI)",
+    "summary": "Subtel actualizó las participaciones que sirven para calcular los aportes al OTI, encargado de medir la velocidad de acceso a internet. Se utiliza el promedio simple de los últimos doce meses hasta que se publique la siguiente resolución. El DS 150 exceptúa del aporte a los proveedores con participación igual o inferior al 2 %. La tabla no fija tarifas para los usuarios ni modifica la velocidad mínima garantizada.",
+    "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/01/2925110.pdf",
+    "subjects": [
+      "Internet",
+      "Velocidad mínima garantizada",
+      "Financiamiento OTI"
+    ],
+    "related_instruments": [
+      "Ley 21.046",
+      "DS 150/2019"
+    ],
+    "related_urls": [],
+    "verified_on": "2026-12-31",
+    "source_date_basis": "Dictada el 21/12 y publicada el 31/12/2026.",
+    "validation_status": "Texto oficial cotejado."
+  },
+  {
+    "sector": "economia-digital",
+    "kind": "Norma de carácter general",
+    "id": "CMF NCG 579/2026",
+    "instrument_number": "579",
+    "instrument_type": "Norma de carácter general",
+    "title": "CMF fija tres entregas para completar la inscripción de operadores de tarjetas en régimen transitorio",
+    "authority": "Comisión para el Mercado Financiero",
+    "date": "2026-11-03",
+    "publication_date": "2026-11-04",
+    "effective_date": null,
+    "status": "Calendario de regularización para entidades acogidas al régimen transitorio",
+    "scope": "Entidades comprendidas en los numerales 4.1 y 4.2 de la sección VI de la Circular 1 de operadores de tarjetas",
+    "summary": "Los operadores acogidos deben presentar antecedentes para la autorización de existencia hasta el 31 de enero de 2027, el informe del plan de pruebas y sus respaldos hasta el 31 de marzo y los antecedentes de funcionamiento hasta el 31 de mayo. Incumplir un hito implica perder la habilitación transitoria en los términos que determine la CMF: cesan las nuevas operaciones y se debe informar a los clientes. Los plazos de revisión de la CMF no perjudican a quien entregue a tiempo antecedentes completos y suficientes.",
+    "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf",
+    "subjects": [
+      "Medios de pago",
+      "Adquirencia",
+      "Fintech"
+    ],
+    "related_instruments": [
+      "Circular 1 de operadores",
+      "Capítulo III.J.2, título XI"
+    ],
+    "related_urls": [
+      "https://www.cmfchile.cl/portal/prensa/625/w4-article-114719.html",
+      "https://www.bcentral.cl/documents/d/banco-central/capiiij2?download=true#page=18"
+    ],
+    "verified_on": "2026-12-31",
+    "source_date_basis": "Norma del 3 de noviembre, comunicada por la CMF el 4 de noviembre de 2026.",
+    "validation_status": "Texto oficial cotejado.",
+    "deadline": "2027-01-31",
+    "calendar_event": {
+      "id": "cmf-ncg579-existencia-20270131",
+      "date": "2027-01-31",
+      "title": "Operadores en transición: antecedentes para autorización de existencia",
+      "kind": "Plazo",
+      "date_basis": "explicit",
+      "evidence": "NCG 579, numeral 4.3 letra a).",
+      "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf"
+    }
+  },
+  {
     "sector": "ia-datos",
     "kind": "Autoacordado",
     "id": "Acta Corte Suprema 366-2026",
