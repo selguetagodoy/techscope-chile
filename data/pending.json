@@ -1,5 +1,82 @@
 [
   {
+    "id": "cgr-dictamenes:OF234176N26",
+    "title": "Dictamen OF234176N26 · Cursa con alcances el decreto N° 95, de 2026, del Ministerio de Transportes y Telecomunicaciones",
+    "url": "https://www.contraloria.cl/buscadorpdf/dictamenes/OF234176N26/html",
+    "content_hash": "0268e2f4eb68e1a51370fa7e70c09ea07b79c00e7aa7f4d3a019de4a37852eab",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261231/pags/20261231132332.html",
+    "title": "Alemana, Las Condes y MEDS, los gerentes que ganan la otra competencia de las clínicas",
+    "url": "http://www.df.cl/senal-df/datos-de-sobremesa/alemana-las-condes-y-meds-los-gerentes-que-ganan-la-otra-competencia-de",
+    "content_hash": "00b6bf8a367c57740c7d16d0740b7938f8cedcbd02072fff06241ac6ec484cd0",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-viera-cerro-estancia-de-investigacion-en-la-ucu-uv/",
+    "title": "Viera cerró estancia de investigación en la UCU",
+    "url": "https://veredictum.cl/academia-viera-cerro-estancia-de-investigacion-en-la-ucu-uv/",
+    "content_hash": "c9bdde8dae3020fb533e30192b6adb0a31a1e280bf906137f9d9a844d5824c10",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-pagina-no-disponible-sobre-convenio-de-la-finis-terrae-finis/",
+    "title": "Página no disponible sobre convenio de la Finis Terrae",
+    "url": "https://veredictum.cl/academia-pagina-no-disponible-sobre-convenio-de-la-finis-terrae-finis/",
+    "content_hash": "a854cd7ed619ea3293caf535794e24be4af71e27d31bfb6722269330f0e32d5d",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-revista-de-derecho-uach-publica-nuevo-volumen-uach/",
+    "title": "Revista de Derecho UACh publica nuevo volumen",
+    "url": "https://veredictum.cl/academia-revista-de-derecho-uach-publica-nuevo-volumen-uach/",
+    "content_hash": "4be08625bc34bc9dde8c2182245a4876982f1f99caf1fe7b6280e73b137b70d6",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-el-costo-de-ridiculizar-la-regulacion-ambiental-udp/",
+    "title": "El costo de ridiculizar la regulación ambiental",
+    "url": "https://veredictum.cl/academia-el-costo-de-ridiculizar-la-regulacion-ambiental-udp/",
+    "content_hash": "1a24e7d010cbd380088cba06860db006e6a2b445aad28af6c93f4c21b1fa7ab4",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-derecho-udp-entre-los-ocho-mejores-en-moot-de-mediacion-udp/",
+    "title": "Derecho UDP entre los ocho mejores en Moot de Mediación",
+    "url": "https://veredictum.cl/academia-derecho-udp-entre-los-ocho-mejores-en-moot-de-mediacion-udp/",
+    "content_hash": "562df012a9152d01dd012999632aaa6894be3ddaba5725d45c84a1dc64d3fdc8",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-special-veredictum:https://veredictum.cl/academia-articulo-analiza-discriminacion-arbitraria-del-consumidor-udp/",
+    "title": "Artículo analiza discriminación arbitraria del consumidor",
+    "url": "https://veredictum.cl/academia-articulo-analiza-discriminacion-arbitraria-del-consumidor-udp/",
+    "content_hash": "099cd3351e5977ca1dfcdbe2c5f7a7b07db77a37d3efcc38411b6118ebd64677",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "press-general-chocale:https://chocale.cl/?p=336750",
+    "title": "Estos son los 10 lanzamientos que marcaron el 2026",
+    "url": "https://chocale.cl/2026/12/los-10-lanzamientos-que-marcaron-el-2026/",
+    "content_hash": "07d9a40bac2a40fa80ad78122fa6556dc05b33022683cd9ee71e1dd2e39cc463",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261231/pags/20261231102602.html",
+    "title": "MOP publica licitación para nueva ruta a aeropuerto El Tepual de Puerto Montt, con $ 16 mil millones para primera etapa de 2,7 kilómetros",
+    "url": "http://www.df.cl/regiones/los-lagos/mop-publica-licitacion-para-nueva-ruta-a-aeropuerto-el-tepual-16-mil",
+    "content_hash": "b5f800d814e780399cbf8d7c9a6e4e7ba3afbf1a55fae11f4af8e58203f59f34",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281754",
+    "title": "Moore Threads presenta la MTT S180, una tarjeta gráfica con 96 GB de memoria de video",
+    "url": "https://pisapapeles.net/mtt-s180-moore-threads-96-gb/",
+    "content_hash": "a86e34b06e33c493be7b6b3dbe82d601a28a4171a0b04f8a410ff9f4a882b754",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "chilecompra-licitaciones:2324-160-LE26",
     "title": "LICITACION PÚBLICA N° 180 2026 SERVICIO ARRIENDO BAÑOS QUÍMICOS Y AMPLIFICACIÓN PARA EJECUCIÓN DE ACTIVIDAD DENOMINADA RUTA DEL RELONCAVÍ 2027 EN SECTORES RURALES DE LA COMUNA DIDECO MUNICIPALIDAD DE PUERTO MONTT",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2324-160-LE26",
@@ -1165,7 +1242,7 @@
     "id": "chilecompra-licitaciones:3469-74-LE26",
     "title": "SERVICIO INTERNET TELEFONIA Y OTROS 2027 IMCH",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=3469-74-LE26",
-    "content_hash": "037ff37c7bb10090992f31b86c372b9b90c37aa8d93eae552543490e7714f9db",
+    "content_hash": "a208cdb3fc42faaefa9516ba3513b831e1043bd5d28db81d5abf0922efea10cd",
     "reason": "editorial_review_required"
   },
   {
@@ -2726,7 +2803,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "75a51fd4739e367a9ee7127b676aed3dbdf7643b5a478f2684bee60d3fb85b9f",
+    "content_hash": "720beb1a5cd71bcedd9d8813eab53d30384747e1a2b8701f8f4cd74f6ed7182d",
     "reason": "editorial_review_required"
   },
   {

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:35-03:00",
+  "generated_at": "2026-12-31T16:38-03:00",
   "item_count": 18,
   "items": [
     {
@@ -87,21 +87,6 @@
       "evidence": "Sala aprobó la idea de legislar y fijó plazo para indicaciones al 8 de enero. No implica aprobación particular.",
       "related_instruments": [],
       "url": "https://www.senado.cl/comunicaciones/noticias/regulacion-de-la-ia-aprueban-idea-de-legislar-anticipando-el-debate-en"
-    },
-    {
-      "id": "mercadopublico-2239-2-lr26-adjudicacion-referencial",
-      "date": "2027-01-08",
-      "title": "Convenio Marco de software y cloud: fecha referencial de adjudicación",
-      "organization": "Dirección ChileCompra",
-      "kind": "Fecha referencial",
-      "sector": "economia-digital",
-      "date_basis": "explicit",
-      "status": "Fecha identificada",
-      "evidence": "Ficha oficial del 30/12 indica 08/01/2027 23:59; procedimiento Cerrada, sin acto de adjudicación verificado.",
-      "related_instruments": [
-        "Mercado Público 2239-2-LR26"
-      ],
-      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
     },
     {
       "id": "senado-ia-estudio-indicaciones-20270111",
@@ -232,6 +217,21 @@
         "CMF NCG 579/2026"
       ],
       "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf"
+    },
+    {
+      "id": "mercadopublico-2239-2-lr26-adjudicacion-referencial",
+      "date": "2027-02-22",
+      "title": "Convenio Marco de software y cloud: fecha referencial de adjudicación",
+      "organization": "Dirección ChileCompra",
+      "kind": "Fecha referencial",
+      "sector": "economia-digital",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "Mercado Público, sección 3, consultada el 31/12: 22/02/2027 23:59. Fecha referencial, no adjudicación.",
+      "related_instruments": [
+        "Mercado Público 2239-2-LR26"
+      ],
+      "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=2239-2-LR26"
     },
     {
       "id": "bcch-spi-consulta-20270430",

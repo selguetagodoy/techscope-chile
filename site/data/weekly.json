@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T18:35:05Z",
-  "period_start": "2026-12-24T18:35:05Z",
-  "period_end": "2026-12-31T18:35:05Z",
+  "generated_at": "2026-12-31T19:38:51Z",
+  "period_start": "2026-12-24T19:38:51Z",
+  "period_end": "2026-12-31T19:38:51Z",
   "coverage": "parcial",
-  "item_count": 26,
+  "item_count": 29,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -67,6 +67,18 @@
       "regulatory_item": null
     },
     {
+      "id": "investchile-blog:https://blog.investchile.gob.cl/ai-factories",
+      "title": "Más allá de la nube tradicional: Cómo se posiciona Chile para atraer las AI Factories",
+      "summary": "Los centros de datos actualmente consumen entre 1,5%a 2% de la electricidad a nivel mundial, y se proyecta que esa demanda se duplicará hacia 2030. Este salto exige energía a niveles récord y plantea un dilema estratégico para los inversion",
+      "url": "https://blog.investchile.gob.cl/ai-factories",
+      "organization": "InvestChile",
+      "published_at": "2026-12-31T14:53:29Z",
+      "last_change_at": "2026-12-31T19:35:08Z",
+      "editorial_status": "source_validated",
+      "record_type": "noticia",
+      "regulatory_item": null
+    },
+    {
       "id": "csirt-alerts:ACF26-01245",
       "title": "Email fraudulento que suplanta a Fonasa - Campaña Fraudulenta",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -88,18 +100,6 @@
       "last_change_at": "2026-12-25T01:16:33Z",
       "editorial_status": "attributed_media",
       "record_type": "noticia",
-      "regulatory_item": null
-    },
-    {
-      "id": "csirt-alerts:AVC26-00765",
-      "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00765/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-29T14:06:00Z",
-      "last_change_at": "2026-12-29T16:39:48Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
       "regulatory_item": null
     }
   ]
