@@ -1,5 +1,33 @@
 [
   {
+    "report_id": "20261231-daily",
+    "kind": "daily",
+    "title": "Corte del 31 de diciembre",
+    "generated_at": "2026-12-31T10:39:55Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-30T10:39:55Z",
+    "period_end": "2026-12-31T10:39:55Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "csirt-alerts:ACF26-01245",
+      "press-special-veredictum:https://veredictum.cl/academia-seminario-uv-analiza-el-acceso-a-la-justicia-en-chile-uv/",
+      "press-special-veredictum:https://veredictum.cl/academia-derecho-uai-coorganiza-congreso-unidroit-en-chile-uai/"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 1,
+    "agenda_ids": [
+      "agenda-b115503eefccddaa"
+    ],
+    "record_item_count": 3,
+    "regulatory_item_count": 0,
+    "item_count": 3,
+    "markdown_url": "reportes/2026/12/20261231-daily.md",
+    "text_url": "reportes/2026/12/20261231-daily.txt",
+    "html_url": "reportes/2026/12/20261231-daily.html",
+    "csv_url": "reportes/2026/12/20261231-daily.csv",
+    "pdf_url": "reportes/2026/12/20261231-daily.pdf"
+  },
+  {
     "report_id": "20261230-daily",
     "kind": "daily",
     "title": "Corte del 30 de diciembre",

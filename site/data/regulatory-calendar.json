@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T03:08-03:00",
-  "item_count": 17,
+  "generated_at": "2026-12-31T07:39-03:00",
+  "item_count": 18,
   "items": [
     {
       "id": "chilecompra-cloud-rfi-20261231",
@@ -217,6 +217,21 @@
         "REX SUBTEL 2152/2026"
       ],
       "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/"
+    },
+    {
+      "id": "cmf-ncg579-existencia-20270131",
+      "date": "2027-01-31",
+      "title": "Operadores en transición: antecedentes para autorización de existencia",
+      "organization": "Comisión para el Mercado Financiero",
+      "kind": "Plazo",
+      "sector": "economia-digital",
+      "date_basis": "explicit",
+      "status": "Fecha identificada",
+      "evidence": "NCG 579, numeral 4.3 letra a).",
+      "related_instruments": [
+        "CMF NCG 579/2026"
+      ],
+      "url": "https://www.cmfchile.cl/normativa/ncg_579_2026.pdf"
     },
     {
       "id": "bcch-spi-consulta-20270430",
