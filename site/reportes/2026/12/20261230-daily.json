@@ -2,26 +2,24 @@
   "report_id": "20261230-daily",
   "kind": "daily",
   "title": "Corte del 30 de diciembre",
-  "generated_at": "2026-12-30T21:14:46Z",
+  "generated_at": "2026-12-31T00:37:20Z",
   "timezone": "America/Santiago",
-  "period_start": "2026-12-29T21:14:46Z",
-  "period_end": "2026-12-30T21:14:46Z",
+  "period_start": "2026-12-30T00:37:20Z",
+  "period_end": "2026-12-31T00:37:20Z",
   "coverage": "cobertura parcial",
   "record_ids": [
     "csirt-alerts:ACF26-01245",
     "press-special-veredictum:https://veredictum.cl/academia-seminario-uv-analiza-el-acceso-a-la-justicia-en-chile-uv/",
-    "press-special-veredictum:https://veredictum.cl/academia-derecho-uai-coorganiza-congreso-unidroit-en-chile-uai/",
-    "pisapapeles-rss:https://pisapapeles.net/?p=281712",
-    "press-general-df:http://www.df.cl/noticias/site/artic/20261229/pags/20261229152655.html"
+    "press-special-veredictum:https://veredictum.cl/academia-derecho-uai-coorganiza-congreso-unidroit-en-chile-uai/"
   ],
   "regulatory_item_ids": [],
   "agenda_item_count": 1,
   "agenda_ids": [
     "agenda-b115503eefccddaa"
   ],
-  "record_item_count": 5,
+  "record_item_count": 3,
   "regulatory_item_count": 0,
-  "item_count": 5,
+  "item_count": 3,
   "markdown_url": "reportes/2026/12/20261230-daily.md",
   "text_url": "reportes/2026/12/20261230-daily.txt",
   "html_url": "reportes/2026/12/20261230-daily.html",
