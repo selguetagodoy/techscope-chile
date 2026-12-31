@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
+      "title": "Incidente que afectó a plataformas públicas releva el rol de la ciberseguridad y la protección de datos en el Estado",
+      "summary": "Gobierno Digital enfatizó que no hubo filtración de datos de personas y que continuarán con las pruebas de la plataforma de interoperabilidad según lo previsto.",
+      "organization": "Diario Financiero Online",
+      "published_at": "2026-12-30T22:45:57Z",
+      "document_date": null,
+      "source_id": "press-general-df",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "ciberseguridad",
+        "gobierno digital",
+        "interoperabilidad",
+        "protección de datos"
+      ],
+      "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
+      "detail_url": "registro/7e96ad11386ad4d4d96feb78/"
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281676",
+      "title": "Galaxy A18 5G tendría conectividad satelital en más mercados",
+      "summary": "Lee la nota original en el siguiente link: Galaxy A18 5G tendría conectividad satelital en más mercados Las certificaciones del Galaxy A18 5G anticipan soporte para señal satelital, mayor autonomía y resistencia IP64 en el próximo equipo económico de Samsung. Lee la nota original en el siguiente lin",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-30T22:00:00Z",
+      "document_date": null,
+      "source_id": "pisapapeles-rss",
+      "record_type": "noticia",
+      "bulletin": null,
+      "tags": [
+        "5g",
+        "conectividad",
+        "satelital"
+      ],
+      "url": "https://pisapapeles.net/galaxy-a18-5g-tendria-conectividad-satelital-en-mas-mercados/",
+      "detail_url": "registro/db392951c8cdbe514b12e5dc/"
+    },
+    {
       "id": "press-special-veredictum:https://veredictum.cl/academia-academico-uv-expone-criterios-de-sana-critica-laboral-uv/",
       "title": "Académico UV expone criterios de sana crítica laboral",
       "summary": "Imagen generada con inteligencia artificial, con fines ilustrativos. El académico del Departamento de Derecho Procesal de la Escuela La entrada Académico UV expone criterios de sana crítica laboral se publicó primero en",
@@ -209,26 +246,6 @@
       "tags": [],
       "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4192-86-LE26",
       "detail_url": "registro/bf138f13689eb669cefa6478/"
-    },
-    {
-      "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
-      "title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
-      "summary": "La Secretaría de Gobierno Digital informó que contuvo el acceso no autorizado y descartó una filtración de datos personales. El organismo dijo que los usuarios no necesitan cambiar",
-      "organization": "Diario Financiero Online",
-      "published_at": "2026-12-30T11:28:32Z",
-      "document_date": null,
-      "source_id": "press-general-df",
-      "record_type": "noticia",
-      "bulletin": null,
-      "tags": [
-        "ciberseguridad",
-        "claveúnica",
-        "datos personales",
-        "gobierno digital",
-        "incidente de ciberseguridad"
-      ],
-      "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
-      "detail_url": "registro/7e96ad11386ad4d4d96feb78/"
     },
     {
       "id": "press-special-veredictum:https://veredictum.cl/academia-seminario-uv-analiza-el-acceso-a-la-justicia-en-chile-uv/",

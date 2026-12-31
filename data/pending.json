@@ -1,5 +1,26 @@
 [
   {
+    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
+    "title": "Incidente que afectó a plataformas públicas releva el rol de la ciberseguridad y la protección de datos en el Estado",
+    "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
+    "content_hash": "47da8c74a9ccd45f2d99a4137274bfd5680499f4c2e89dcacb990736c3232f73",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281676",
+    "title": "Galaxy A18 5G tendría conectividad satelital en más mercados",
+    "url": "https://pisapapeles.net/galaxy-a18-5g-tendria-conectividad-satelital-en-mas-mercados/",
+    "content_hash": "01025a035ea95c735503affcdc78dafdb640b5499f3b42c32a244fea2b4f7204",
+    "reason": "editorial_review_required"
+  },
+  {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281871",
+    "title": "Descubren vulnerabilidad de MediaTek con más de 10 años que expone routers Wi-Fi",
+    "url": "https://pisapapeles.net/descubren-vulnerabilidad-de-mediatek-con-mas-de-10-anos-que-expone-routers-wi-fi/",
+    "content_hash": "a6ad63a0c168bb139b4fa14b7657609c8305c4d0dc50f9a1931e2c54fc48d4a1",
+    "reason": "out_of_scope"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/academia-academico-uv-expone-criterios-de-sana-critica-laboral-uv/",
     "title": "Académico UV expone criterios de sana crítica laboral",
     "url": "https://veredictum.cl/academia-academico-uv-expone-criterios-de-sana-critica-laboral-uv/",
@@ -123,13 +144,6 @@
     "title": "ADQUISICIÓN DE EQUIPAMIENTO INFORMÁTICO",
     "url": "https://www.mercadopublico.cl/Procurement/Modules/RFB/DetailsAcquisition.aspx?idlicitacion=4192-86-LE26",
     "content_hash": "6130fccd7f19d34a8bd0ace6425b95ff2ae07a1933fc9a26e5ecc4e1ac4389ad",
-    "reason": "editorial_review_required"
-  },
-  {
-    "id": "press-general-df:http://www.df.cl/noticias/site/artic/20261230/pags/20261230082420.html",
-    "title": "Incidente de ciberseguridad: sustraen archivos de código de ClaveÚnica y otras tres plataformas del Estado desde un entorno de pruebas",
-    "url": "http://www.df.cl/df-lab/tech-empresas/incidente-de-ciberseguridad-sustraen-archivos-de-codigo-de-claveunica-y",
-    "content_hash": "83efa4521f732181a61f058bfc26a3bf438e7c265dbdf2f88ff8e26f6d8d3dd3",
     "reason": "editorial_review_required"
   },
   {
@@ -2607,7 +2621,7 @@
     "id": "cmf-recent-normative:CIR-2381-2026-12-10",
     "title": "CIR N° 2381 — EJECUTA ACUERDO DEL CONSEJO DE LA COMISIÓN PARA EL MERCADO FINANCIERO QUE APRUEBA LA PUBLICACIÓN DE LA CIRCULAR QUE MODIFICA DIVERSOS CAPÍTULOS DE LA RECOPILACIÓN ACTUALIZADA DE NORMAS PARA BANCOS CON EL FIN DE ADECUARLOS A LA INSTITUCIONALIDAD VIGENTE, ELIMINAR DISPOSICIONES TRANSITORIAS REFERIDAS A PLAZOS EXPIRADOS Y EFECTUAR OTROS AJUSTES FORMALES; Y EXCLUYE DICHA MODIFICACIÓN DEL TRÁMITE DE CONSULTA PÚBLICA DEL N°3 DEL ARTÍCULO 20 DEL D.L. N°3.538 DE 1980",
     "url": "https://www.cmfchile.cl/normativa/cir_2381_2026.pdf",
-    "content_hash": "1c393b4b255af8af7335d740a905abd5558e0d2fe9c5de3c6634f820388dcb3c",
+    "content_hash": "b25c9f12ca0bf2085f18996278d74ca05459f74557d47d954b9fe37e87ca2ecc",
     "reason": "editorial_review_required"
   },
   {

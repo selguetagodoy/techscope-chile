@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T00:37:21Z",
-  "period_start": "2026-12-24T00:37:21Z",
-  "period_end": "2026-12-31T00:37:21Z",
+  "generated_at": "2026-12-31T06:08:33Z",
+  "period_start": "2026-12-24T06:08:33Z",
+  "period_end": "2026-12-31T06:08:33Z",
   "coverage": "parcial",
-  "item_count": 29,
+  "item_count": 28,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -55,18 +55,6 @@
       "regulatory_item": null
     },
     {
-      "id": "regulatory-REX PDI 348/2026",
-      "title": "REX PDI 348/2026 · PDI designa delegada de protección de datos personales",
-      "summary": "La resolución de 3 de diciembre, publicada el 23 de diciembre de 2026, designa a la comisario Erika Hormazábal Araya como delegada de protección de datos personales. Establece independencia técnica, colaboración institucional y facultad de informar riesgos críticos a la Inspectoría General y al Director General; prevé enlace con la Agencia y publicación de mecanismos de contacto para titulares. Es una medida de organización interna en el marco de las leyes 21.719 y 21.855, no la constitución del Consejo Directivo de la Agencia ni una nueva obligación general para empresas.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/23/44631/01/2919972.pdf",
-      "organization": "Policía de Investigaciones de Chile",
-      "published_at": "2026-12-23",
-      "last_change_at": null,
-      "editorial_status": null,
-      "record_type": "norma",
-      "regulatory_item": true
-    },
-    {
       "id": "press-special-dpl:https://dplnews.com/?p=341450",
       "title": "GTD mantendrá inversiones por 100 mdd y prepara más Centros de Datos",
       "summary": "GTD mantendrá su inversión en 100 millones de dólares y prepara nuevos proyectos de fibra óptica y Centros de Datos en Chile, Perú y Colombia.",
@@ -100,6 +88,18 @@
       "last_change_at": "2026-12-30T19:34:51Z",
       "editorial_status": "source_validated",
       "record_type": "alerta",
+      "regulatory_item": null
+    },
+    {
+      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281324",
+      "title": "WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas",
+      "summary": "Lee la nota original en el siguiente link: WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas El acuerdo contempla seis meses de internet de fibra óptica gratuito para mipymes, conexión Wi-Fi en las casetas de seguri",
+      "url": "https://pisapapeles.net/wom-y-municipalidad-de-santiago-firman-acuerdo-para-llevar-wi-fi-gratuito-a-casetas-de-seguridad-e-internet-movil-sin-costo-a-turistas/",
+      "organization": "Pisapapeles",
+      "published_at": "2026-12-25T01:01:07Z",
+      "last_change_at": "2026-12-25T01:16:33Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     }
   ]
