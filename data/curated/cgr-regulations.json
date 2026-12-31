@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T21:20:01.628086+00:00",
+  "generated_at": "2026-12-31T21:21:37.537224+00:00",
   "sources": [
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos",
-      "status": "error",
-      "error": "ReadTimeout"
+      "status": "ok",
+      "count": 32
     },
     {
       "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-2026",
@@ -135,13 +135,41 @@
           "unit": "División Jurídica - Comité de Reglamentos",
           "observation": "Estudio del documento en la unidad",
           "documents": []
+        },
+        {
+          "date": "2026-12-30",
+          "action": "Distribución",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Documento distribuido a la Jefatura de la División",
+          "documents": []
+        },
+        {
+          "date": "2026-12-30",
+          "action": "Análisis",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Revisión del documento",
+          "documents": []
+        },
+        {
+          "date": "2026-12-30",
+          "action": "Distribución",
+          "unit": "División Jurídica - Jefatura",
+          "observation": "Documento distribuido al Gabinete de la Contralora General",
+          "documents": []
+        },
+        {
+          "date": "2026-12-30",
+          "action": "Análisis",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Revisión del documento",
+          "documents": []
         }
       ],
       "last_action": {
-        "date": "2026-11-24",
+        "date": "2026-12-30",
         "action": "Análisis",
-        "unit": "División Jurídica - Comité de Reglamentos",
-        "observation": "Estudio del documento en la unidad",
+        "unit": "Gabinete de la Contralora General",
+        "observation": "Revisión del documento",
         "documents": []
       },
       "relevant": false,
@@ -923,13 +951,27 @@
           "unit": "Gabinete de la Contralora General",
           "observation": "Revisión del documento",
           "documents": []
+        },
+        {
+          "date": "2026-12-02",
+          "action": "Distribución",
+          "unit": "Gabinete de la Contralora General",
+          "observation": "Documento distribuido al Comité de Reglamentos, División Jurídica",
+          "documents": []
+        },
+        {
+          "date": "2026-12-02",
+          "action": "Análisis",
+          "unit": "División Jurídica - Comité de Reglamentos",
+          "observation": "Estudio del documento en la unidad",
+          "documents": []
         }
       ],
       "last_action": {
         "date": "2026-12-02",
         "action": "Análisis",
-        "unit": "Gabinete de la Contralora General",
-        "observation": "Revisión del documento",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
         "documents": []
       },
       "relevant": false,
@@ -12840,19 +12882,30 @@
   ],
   "changes": [
     {
-      "id": "532fa75ee15abd08073f",
-      "title": "Modifica el decreto supremo N° 3, de 2010, del Ministerio de Salud, que aprueba Reglamento del Sistema Nacional de Control de los Productos Farmacéuticos de Uso Humano",
-      "status": "Retirado por Ministerio",
+      "id": "d4217be37d7c3ce63e67",
+      "title": "Aprueba Reglamento sobre la nómina de casos prioritarios de búsqueda de personas del Registro Nacional de Prófugos de la Justicia a que se refiere el inciso cuarto del artículo 7° de la Ley N° 20.593",
+      "status": "En trámite",
       "last_action": {
-        "date": "2026-12-31",
-        "action": "Retiro",
-        "unit": "Oficina General de Partes",
-        "observation": "Documento retirado sin tramitar por medio del oficio N° 3924, de 30/12/26, de la Subsecretaría de Salud Pública",
-        "documents": [
-          "https://www.contraloria.cl/documents/451102/3103767/Retiro+N%C2%B0+3924+dto76salud.pdf/1e9f21da-83e5-6e8e-4122-05cdbef5a6c1"
-        ]
+        "date": "2026-12-30",
+        "action": "Análisis",
+        "unit": "Gabinete de la Contralora General",
+        "observation": "Revisión del documento",
+        "documents": []
       },
-      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos-retirados-2026"
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
+    },
+    {
+      "id": "91705999df7eda614d95",
+      "title": "Aprueba Reglamento de Acreditación de los Colaboradores del Servicio Nacional de Protección Especializada a la Niñez y Adolescencia, y deroga el decreto N° 13, de 2021, del Ministerio de Desarrollo Social y Familia",
+      "status": "En trámite",
+      "last_action": {
+        "date": "2026-12-02",
+        "action": "Análisis",
+        "unit": "División Jurídica - Comité de Reglamentos",
+        "observation": "Estudio del documento en la unidad",
+        "documents": []
+      },
+      "url": "https://www.contraloria.cl/web/cgr/tramitacion-de-reglamentos"
     }
   ],
   "baseline": false
