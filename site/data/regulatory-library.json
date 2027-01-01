@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T15:57-03:00",
+  "generated_at": "2027-01-01T16:38-03:00",
   "verified_on": "2027-01-01",
-  "item_count": 78,
+  "item_count": 81,
   "items": [
     {
       "id": "SUBTEL REX 2399/2026",
@@ -67,6 +67,106 @@
       "verified_on": "2027-01-01",
       "validation_status": "Texto oficial cotejado.",
       "date_basis": "Dictado el 03/12 y publicado el 18/12/2026.",
+      "calendar_event": null
+    },
+    {
+      "id": "REX SII 193/2026",
+      "instrument_id": "REX SII 193/2026",
+      "title": "El SII autoriza a XFLOWD a verificar el inicio de actividades de comercios por API",
+      "instrument_number": "193/2026",
+      "instrument_type": "Resolución exenta SII; decisión particular",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-29",
+      "effective_date": null,
+      "date_label": "Fecha de la resolución del SII.",
+      "status": "Resolución particular del 29 de diciembre de 2026",
+      "sector": "economia-digital",
+      "subjects": [
+        "Pagos electrónicos",
+        "Inicio de actividades",
+        "API"
+      ],
+      "scope": "Pagos electrónicos y verificación tributaria de comercios",
+      "summary": "XFLOWD procesa pagos en línea y en terminales de venta y figura en la nómina del SII de administradores u operadores de medios de pago electrónicos. La autorización permite verificar el inicio de actividades para el fin previsto en el artículo 68, inciso duodécimo, letra b) del Código Tributario. No incluye el detalle de los giros ni permite compartir los datos con terceros.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SII 117/2025",
+        "REX SII 194/2026"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso117.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso194.pdf"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso193.pdf",
+      "verified_on": "2027-01-01",
+      "validation_status": "Resolución particular cotejada con el texto del SII.",
+      "date_basis": "Fecha de la resolución del SII.",
+      "calendar_event": null
+    },
+    {
+      "id": "REX SII 194/2026",
+      "instrument_id": "REX SII 194/2026",
+      "title": "El SII rechaza la solicitud de Pomelo Tech Chile para consultar el inicio de actividades por API",
+      "instrument_number": "194/2026",
+      "instrument_type": "Resolución exenta SII; decisión particular",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-29",
+      "effective_date": null,
+      "date_label": "Fecha de la resolución del SII.",
+      "status": "Resolución particular del 29 de diciembre de 2026",
+      "sector": "economia-digital",
+      "subjects": [
+        "Pagos electrónicos",
+        "Inicio de actividades",
+        "API"
+      ],
+      "scope": "Pagos electrónicos y verificación tributaria de comercios",
+      "summary": "El SII mantuvo la resolución 125 y rechazó una nueva solicitud. La autorización de la CMF para emitir tarjetas y los servicios informáticos por cuenta de otros operadores no acreditaron la calidad exigida para acceder a la API. Pomelo tampoco figuraba en la nómina del SII de administradores u operadores de medios de pago electrónicos. La decisión no revoca la autorización para emitir tarjetas.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SII 117/2025",
+        "REX SII 193/2026"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso117.pdf",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso193.pdf"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso194.pdf",
+      "verified_on": "2027-01-01",
+      "validation_status": "Resolución particular cotejada con el texto del SII.",
+      "date_basis": "Fecha de la resolución del SII.",
+      "calendar_event": null
+    },
+    {
+      "id": "SUBTEL FDT CpE 2011 4T 2026",
+      "instrument_id": "SUBTEL FDT CpE 2011 4T 2026",
+      "title": "Conectividad escolar: 66 establecimientos seguían en el programa de 2011 al cierre previsto para diciembre",
+      "instrument_number": "FDT 4T 2026",
+      "instrument_type": "Informe de avance",
+      "authority": "Subsecretaría de Telecomunicaciones",
+      "publication_date": null,
+      "reference_date": "2026-12-31",
+      "effective_date": null,
+      "date_label": "31/12 corresponde al término previsto del programa, no a la publicación del informe ni a un corte comprobado.",
+      "status": "Término previsto al 31/12/2026 sin nueva prórroga contemplada",
+      "sector": "telecomunicaciones",
+      "subjects": [
+        "Conectividad escolar",
+        "Fondo de Desarrollo de las Telecomunicaciones"
+      ],
+      "scope": "Conectividad para la Educación 2011 y continuidad del servicio",
+      "summary": "En diciembre, Subtel registró 66 establecimientos con 9.738 estudiantes en 13 regiones. El informe señala que corresponde al Ministerio de Educación evaluar alternativas de continuidad. En Valparaíso, ninguno de los siete códigos de establecimiento del programa de 2011 (1.445 estudiantes) aparece en la nómina regional del programa 2030 del mismo informe. Esta comparación no acredita interrupciones ni descarta otras soluciones de acceso a internet.",
+      "deadline": null,
+      "related_instruments": [],
+      "related_urls": [
+        "https://www.subtel.gob.cl/wp-content/uploads/2026/12/5_Informe_Region_de_Valparaiso_4to_T.pdf"
+      ],
+      "url": "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Informe_Nacional_4to_Trim_2026.pdf#page=15",
+      "verified_on": "2027-01-01",
+      "validation_status": "Tabla 7 nacional y cruce por RBD de las tablas 3 y 4 de Valparaíso.",
+      "date_basis": "31/12 corresponde al término previsto del programa, no a la publicación del informe ni a un corte comprobado.",
       "calendar_event": null
     },
     {
@@ -1260,22 +1360,24 @@
         "Comercio electrónico"
       ],
       "scope": "Operadores de intermediación digital que solicitan acceso a la API de Inicio de Actividades",
-      "summary": "El SII denegó la solicitud de Experio SpA porque sus reservas pagadas seguían cerradas y no acreditó explotación comercial efectiva. La resolución 164 del 23 de noviembre aplicó un criterio similar a PriviRooms. No constituye prohibición de operar ni crea una exigencia universal. La REX 99/2025 permite verificar individualmente el RUT o por API previa autorización u otros medios disponibles. La REX 117/2025 restringe el uso de la API a las finalidades tributarias previstas en los artículos 68 y 89.",
+      "summary": "El SII denegó la solicitud de Experio SpA porque sus reservas pagadas seguían cerradas y no acreditó explotación comercial efectiva. La resolución 164 del 23 de noviembre aplicó un criterio similar a PriviRooms. No constituye prohibición de operar ni crea una exigencia universal. La REX 99/2025 permite verificar individualmente el RUT o por API previa autorización u otros medios disponibles. La REX 117/2025 restringe el uso de la API a las finalidades tributarias previstas en los artículos 68 y 89. El 29 de diciembre, la REX 192 volvió a denegar el acceso a Experio. Para una nueva solicitud, el SII pide acreditar la explotación actual de la plataforma y documentar cómo se publica, reserva y paga.",
       "deadline": null,
       "related_instruments": [
         "REX SII 164/2026",
         "REX SII 99/2025",
         "REX SII 117/2025",
-        "Circular 38/2025"
+        "Circular 38/2025",
+        "REX SII 192/2026"
       ],
       "related_urls": [
         "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso164.pdf",
         "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso99.pdf",
         "https://www.sii.cl/normativa_legislacion/resoluciones/2025/reso117.pdf",
-        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/res_ind2026.htm"
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/res_ind2026.htm",
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso192.pdf"
       ],
       "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso180.pdf",
-      "verified_on": "2026-12-25",
+      "verified_on": "2027-01-01",
       "validation_status": "Texto de las cuatro resoluciones cotejado; decisión particular, no norma de alcance general.",
       "date_basis": "Fecha del acto según índice oficial SII; resolución publicada en portal institucional",
       "calendar_event": null
