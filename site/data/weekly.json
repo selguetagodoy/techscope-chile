@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T16:04:03Z",
-  "period_start": "2026-12-25T16:04:03Z",
-  "period_end": "2027-01-01T16:04:03Z",
+  "generated_at": "2027-01-01T16:52:56Z",
+  "period_start": "2026-12-25T16:52:56Z",
+  "period_end": "2027-01-01T16:52:56Z",
   "coverage": "parcial",
-  "item_count": 27,
+  "item_count": 28,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -91,15 +91,15 @@
       "regulatory_item": null
     },
     {
-      "id": "csirt-alerts:AVC26-00765",
-      "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
-      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
-      "url": "https://csirt.gob.cl/alertas/avc26-00765/",
-      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
-      "published_at": "2026-12-29T14:06:00Z",
-      "last_change_at": "2026-12-29T16:39:48Z",
-      "editorial_status": "source_validated",
-      "record_type": "alerta",
+      "id": "press-general-chocale:https://chocale.cl/?p=336421",
+      "title": "WOM completa despliegue de su red 5G en Ñuble",
+      "summary": "La red ya cuenta con 160 sitios operativos en la región y entrega cobertura a más de 494 mil personas, incluidas 38 localidades rurales.",
+      "url": "https://chocale.cl/2027/01/wom-completa-despliegue-de-su-red-5g-en-nuble/",
+      "organization": "Chócale",
+      "published_at": "2027-01-01T14:03:59Z",
+      "last_change_at": "2027-01-01T16:50:51Z",
+      "editorial_status": "attributed_media",
+      "record_type": "noticia",
       "regulatory_item": null
     }
   ]
