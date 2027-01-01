@@ -29,6 +29,37 @@
     "validation_status": "Texto oficial cotejado."
   },
   {
+    "sector": "telecomunicaciones",
+    "kind": "Decreto exento",
+    "id": "MTT Decreto exento 1358/2026",
+    "instrument_number": "1.358/2026",
+    "instrument_type": "Decreto exento",
+    "title": "El MTT otorga la concesión de infraestructura para los cables submarinos Humboldt y Alisios",
+    "authority": "Ministerio de Transportes y Telecomunicaciones",
+    "date": "2026-12-03",
+    "publication_date": "2026-12-18",
+    "effective_date": "2026-12-18",
+    "status": "Concesión otorgada por 30 años desde la publicación",
+    "scope": "Infraestructura física de telecomunicaciones y conectividad internacional",
+    "summary": "El decreto autoriza a Inversiones del Suelo Chileno Limitada a instalar, operar y explotar dos sistemas de fibra óptica desde Santo Domingo: Halaihai (tramo Humboldt) y Alisios. Terceros autorizados proveerán el enlace terrestre hasta Quilicura. Para Humboldt, Subtel informa plazos máximos de 30, 180 y 240 días hábiles desde la publicación para iniciar las obras, terminarlas e iniciar el servicio, respectivamente. La concesión no acredita que las obras hayan comenzado.",
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1231869",
+    "subjects": [
+      "Cable Humboldt",
+      "Alisios",
+      "Fibra óptica submarina"
+    ],
+    "related_instruments": [
+      "Ley 18.168",
+      "DS 99/2012"
+    ],
+    "related_urls": [
+      "https://www.subtel.gob.cl/gobierno-anuncia-llegada-del-cable-humboldt-a-chile-de-la-mano-de-google-y-desarrollo-pais/"
+    ],
+    "verified_on": "2027-01-01",
+    "source_date_basis": "Dictado el 03/12 y publicado el 18/12/2026.",
+    "validation_status": "Texto oficial cotejado."
+  },
+  {
     "sector": "economia-digital",
     "kind": "Norma de carácter general",
     "id": "CMF NCG 579/2026",
