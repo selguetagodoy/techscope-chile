@@ -1,5 +1,35 @@
 [
   {
+    "report_id": "20270101-daily",
+    "kind": "daily",
+    "title": "Corte del 1 de enero",
+    "generated_at": "2027-01-01T10:37:56Z",
+    "timezone": "America/Santiago",
+    "period_start": "2026-12-31T10:37:56Z",
+    "period_end": "2027-01-01T10:37:56Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "investchile-blog:https://blog.investchile.gob.cl/ai-factories",
+      "diario-oficial:CVE-2924655",
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261231/pags/20261231132638.html",
+      "press-general-df:http://www.df.cl/noticias/site/artic/20261231/pags/20261231120313.html",
+      "press-special-veredictum:https://veredictum.cl/empleo-abogado-delegado-de-proteccion-de-datos-universidad-mayor-2/"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 1,
+    "agenda_ids": [
+      "agenda-b115503eefccddaa"
+    ],
+    "record_item_count": 5,
+    "regulatory_item_count": 0,
+    "item_count": 5,
+    "markdown_url": "reportes/2027/01/20270101-daily.md",
+    "text_url": "reportes/2027/01/20270101-daily.txt",
+    "html_url": "reportes/2027/01/20270101-daily.html",
+    "csv_url": "reportes/2027/01/20270101-daily.csv",
+    "pdf_url": "reportes/2027/01/20270101-daily.pdf"
+  },
+  {
     "report_id": "20261231-daily",
     "kind": "daily",
     "title": "Corte del 31 de diciembre",

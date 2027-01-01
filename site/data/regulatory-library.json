@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T03:45-03:00",
-  "verified_on": "2026-12-31",
-  "item_count": 77,
+  "generated_at": "2027-01-01T07:37-03:00",
+  "verified_on": "2027-01-01",
+  "item_count": 78,
   "items": [
     {
       "id": "SUBTEL REX 2399/2026",
@@ -33,6 +33,40 @@
       "verified_on": "2026-12-31",
       "validation_status": "Texto oficial cotejado.",
       "date_basis": "Dictada el 21/12 y publicada el 31/12/2026.",
+      "calendar_event": null
+    },
+    {
+      "id": "MTT Decreto exento 1358/2026",
+      "instrument_id": "MTT Decreto exento 1358/2026",
+      "title": "El MTT otorga la concesión de infraestructura para los cables submarinos Humboldt y Alisios",
+      "instrument_number": "1.358/2026",
+      "instrument_type": "Decreto exento",
+      "authority": "Ministerio de Transportes y Telecomunicaciones",
+      "publication_date": null,
+      "reference_date": "2026-12-18",
+      "effective_date": "2026-12-18",
+      "date_label": "Dictado el 03/12 y publicado el 18/12/2026.",
+      "status": "Concesión otorgada por 30 años desde la publicación",
+      "sector": "telecomunicaciones",
+      "subjects": [
+        "Cable Humboldt",
+        "Alisios",
+        "Fibra óptica submarina"
+      ],
+      "scope": "Infraestructura física de telecomunicaciones y conectividad internacional",
+      "summary": "El decreto autoriza a Inversiones del Suelo Chileno Limitada a instalar, operar y explotar dos sistemas de fibra óptica desde Santo Domingo: Halaihai (tramo Humboldt) y Alisios. Terceros autorizados proveerán el enlace terrestre hasta Quilicura. Para Humboldt, Subtel informa plazos máximos de 30, 180 y 240 días hábiles desde la publicación para iniciar las obras, terminarlas e iniciar el servicio, respectivamente. La concesión no acredita que las obras hayan comenzado.",
+      "deadline": null,
+      "related_instruments": [
+        "Ley 18.168",
+        "DS 99/2012"
+      ],
+      "related_urls": [
+        "https://www.subtel.gob.cl/gobierno-anuncia-llegada-del-cable-humboldt-a-chile-de-la-mano-de-google-y-desarrollo-pais/"
+      ],
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1231869",
+      "verified_on": "2027-01-01",
+      "validation_status": "Texto oficial cotejado.",
+      "date_basis": "Dictado el 03/12 y publicado el 18/12/2026.",
       "calendar_event": null
     },
     {
