@@ -4934,7 +4934,28 @@
     },
     "diario-oficial:v3:index:26-12-2026": {
       "last_modified": "Fri, 01 Jan 2027 13:51:18 -03"
-    }
+    },
+    "chilecompra-licitaciones:ocds-list:2027-01:20270101140655:incremental": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:218-70-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2274-78-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2295-133-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2324-160-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2360-105-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2408-307-LR26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2483-328-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2502-11-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2785-102-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:2831-52-LP26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3084-37-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3134-122-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3253-136-L126": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3347-11-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3623-54-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3838-116-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3888-89-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:3960-108-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:4160-32-LE26": {},
+    "chilecompra-licitaciones:ocds-detail:2027-01:20270101140655:4192-86-LE26": {}
   },
   "sources": {
     "camara-open-data": {
@@ -5576,10 +5597,10 @@
       "error": null
     },
     "chilecompra-licitaciones": {
-      "last_attempt_at": "2027-01-01T10:34:48Z",
+      "last_attempt_at": "2027-01-01T17:06:55Z",
       "capture_environment": "github_actions",
       "last_success_environment": "github_actions",
-      "last_success_at": "2027-01-01T10:34:48Z",
+      "last_success_at": "2027-01-01T17:06:55Z",
       "last_success_method": "institutional_connector",
       "last_browser_capture_at": null,
       "status": "ok",
@@ -7965,7 +7986,7 @@
         "3686-39-LP26"
       ],
       "pending": [],
-      "refresh_cursor": 20
+      "refresh_cursor": 40
     }
   },
   "official_channel_state": {
