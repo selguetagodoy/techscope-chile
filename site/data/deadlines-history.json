@@ -1,7 +1,23 @@
 {
-  "generated_at": "2026-12-31",
-  "item_count": 40,
+  "generated_at": "2027-01-01",
+  "item_count": 41,
   "items": [
+    {
+      "id": "chilecompra-cloud-rfi-20261231",
+      "organization": "Dirección ChileCompra",
+      "title": "Cierre consulta al mercado servicios cloud 2027",
+      "kind": "Consulta pública",
+      "closing_date": "2026-12-31",
+      "date_basis": "explicit",
+      "url": "https://www.chilecompra.gob.cl/2026/12/aporta-tu-experiencia-en-la-consulta-al-mercado-sobre-servicios-de-infraestructura-cloud",
+      "evidence": "ChileCompra fija cierre 31/12/2026.",
+      "sector": "economia-digital",
+      "status": null,
+      "related_instruments": [
+        "ChileCompra 1122317-2-RFIPUBSF26"
+      ],
+      "history_reason": "Plazo vencido"
+    },
     {
       "id": "subtel-caf-gobernanza-cierre-20261229",
       "organization": "SUBTEL",

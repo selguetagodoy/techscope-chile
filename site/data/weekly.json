@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T00:54:21Z",
-  "period_start": "2026-12-25T00:54:21Z",
-  "period_end": "2027-01-01T00:54:21Z",
+  "generated_at": "2027-01-01T06:45:52Z",
+  "period_start": "2026-12-25T06:45:52Z",
+  "period_end": "2027-01-01T06:45:52Z",
   "coverage": "parcial",
-  "item_count": 29,
+  "item_count": 27,
   "message": "Selección de documentos publicados durante los últimos siete días.",
   "items": [
     {
@@ -17,18 +17,6 @@
       "editorial_status": "source_validated",
       "record_type": "norma",
       "regulatory_item": null
-    },
-    {
-      "id": "regulatory-Ley 21.866 · arts. 41–42",
-      "title": "Ley 21.866 · arts. 41–42 · Subsecretaría de Turismo asumirá la función estadística sectorial de Sernatur",
-      "summary": "Desde el 1 de marzo de 2027 se traspasan las funciones estadísticas de Sernatur a la Subsecretaría de Turismo, incluidos derechos, obligaciones, licencias, plataformas, sistemas y contratos continuados. La Subsecretaría elaborará y publicará estadísticas sectoriales, sin perjuicio de atribuciones del INE, y podrá requerir antecedentes conforme al art. 12 numeral 8 de la Ley 20.423, resguardando secreto estadístico y protección de datos. Sernatur mantiene el registro de prestadores y transmitirá la información para estadísticas. Se exige inventario conjunto dentro de treinta días del traspaso. No crea automáticamente una obligación general de reporte para plataformas privadas de reservas.",
-      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/24/44632-B/01/2924757.pdf#page=12",
-      "organization": "Congreso Nacional · Ministerio de Hacienda",
-      "published_at": "2026-12-24",
-      "last_change_at": null,
-      "editorial_status": null,
-      "record_type": "norma",
-      "regulatory_item": true
     },
     {
       "id": "press-special-dpl:https://dplnews.com/?p=341605",
@@ -79,6 +67,18 @@
       "regulatory_item": null
     },
     {
+      "id": "diario-oficial:CVE-2924655",
+      "title": "Decreto exento número 1.410, de 2026.- Rectifica concesión de servicio intermedio de telecomunicaciones a Satelio IOT Services Chile SpA",
+      "summary": "Acto publicado en el Diario Oficial. Consultar texto y vigencia en el PDF oficial.",
+      "url": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/31/44637/02/2924655.pdf",
+      "organization": "MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES",
+      "published_at": "2026-12-31T12:00:00Z",
+      "last_change_at": "2027-01-01T06:41:17Z",
+      "editorial_status": "source_validated",
+      "record_type": "norma",
+      "regulatory_item": null
+    },
+    {
       "id": "csirt-alerts:ACF26-01245",
       "title": "Email fraudulento que suplanta a Fonasa - Campaña Fraudulenta",
       "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
@@ -91,15 +91,15 @@
       "regulatory_item": null
     },
     {
-      "id": "pisapapeles-rss:https://pisapapeles.net/?p=281324",
-      "title": "WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas",
-      "summary": "Lee la nota original en el siguiente link: WOM y Municipalidad de Santiago firman acuerdo para llevar Wi-Fi gratuito a casetas de seguridad e internet móvil sin costo a turistas El acuerdo contempla seis meses de internet de fibra óptica gratuito para mipymes, conexión Wi-Fi en las casetas de seguri",
-      "url": "https://pisapapeles.net/wom-y-municipalidad-de-santiago-firman-acuerdo-para-llevar-wi-fi-gratuito-a-casetas-de-seguridad-e-internet-movil-sin-costo-a-turistas/",
-      "organization": "Pisapapeles",
-      "published_at": "2026-12-25T01:01:07Z",
-      "last_change_at": "2026-12-25T01:16:33Z",
-      "editorial_status": "attributed_media",
-      "record_type": "noticia",
+      "id": "csirt-alerts:AVC26-00765",
+      "title": "\"BunkerBuster\" - Vulnerabilidad Crítica",
+      "summary": "Alerta pública de ciberseguridad. Consulte la ficha oficial para conocer las medidas recomendadas.",
+      "url": "https://csirt.gob.cl/alertas/avc26-00765/",
+      "organization": "CSIRT Nacional / Agencia Nacional de Ciberseguridad",
+      "published_at": "2026-12-29T14:06:00Z",
+      "last_change_at": "2026-12-29T16:39:48Z",
+      "editorial_status": "source_validated",
+      "record_type": "alerta",
       "regulatory_item": null
     }
   ]
