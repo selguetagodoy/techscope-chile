@@ -80,7 +80,7 @@
     }
   ],
   "seia": {
-    "captured_at": "2027-01-01T16:35:15-03:00",
+    "captured_at": "2027-01-02T07:34:25-03:00",
     "source_url": "https://arcgisv11.sea.gob.cl/server/rest/services/WEBServices/ProyectosSEIA/MapServer",
     "items": [
       {
@@ -1610,11 +1610,11 @@
       "authority": "Agencia de Protección de Datos Personales",
       "status": "Entrada en vigencia diferida",
       "scope": "Responsables y encargados de tratamiento, según ley",
-      "summary": "Nuevo régimen de derechos, obligaciones y fiscalización; consultar texto consolidado.",
+      "summary": "La Ley 21.719 crea la Agencia de Protección de Datos Personales. El presupuesto 2027 de Economía (partida 07/01/01, asignación 24.03.625, glosa 08) destina $2.107.467.000 a sus funciones, incluidos personal y operación. Entre los proyectos previstos figura la plataforma del Registro Nacional de Sanciones. La asignación no corresponde exclusivamente a esa plataforma ni implica una adjudicación.",
       "url": "https://www.bcn.cl/leychile/navegar?i=1209272",
       "date": "2024-12-13",
       "deadline": "2027-10-15",
-      "verified_on": "2026-11-28",
+      "verified_on": "2027-01-02",
       "publication_date": "2024-12-13",
       "instrument_number": "21.719",
       "instrument_type": "Ley",
@@ -1639,7 +1639,10 @@
       "subjects": [
         "Responsables y encargados de tratamiento, según ley"
       ],
-      "related_urls": [],
+      "related_urls": [
+        "https://www.dipres.gob.cl/597/articles-440706_doc_pdf.pdf?ts=1797951839#page=1",
+        "https://microservicio-documentos-lectura.senado.cl/v1/archivos/c35b6894-8cec-482c-a7bb-83886815081b?includeContent=true#page=8"
+      ],
       "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada."
     },
     {
@@ -8187,7 +8190,7 @@
   "employment_series": {
     "source_id": "ine-employment-ict",
     "source_url": "https://www.ine.gob.cl/sala-de-prensa/prensa-sociales/mercado-laboral",
-    "captured_at": "2027-01-01T16:35:15-03:00",
+    "captured_at": "2027-01-02T07:34:25-03:00",
     "observations": [
       {
         "period": "2026-08",

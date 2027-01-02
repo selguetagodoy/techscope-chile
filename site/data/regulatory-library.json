@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T02:59-03:00",
-  "verified_on": "2027-01-01",
-  "item_count": 81,
+  "generated_at": "2027-01-02T07:38-03:00",
+  "verified_on": "2027-01-02",
+  "item_count": 82,
   "items": [
     {
       "id": "SUBTEL REX 2399/2026",
@@ -137,6 +137,40 @@
       "verified_on": "2027-01-01",
       "validation_status": "Resolución particular cotejada con el texto del SII.",
       "date_basis": "Fecha de la resolución del SII.",
+      "calendar_event": null
+    },
+    {
+      "id": "REX SII 188/2026",
+      "instrument_id": "REX SII 188/2026",
+      "title": "El SII posterga hasta 2028 la exigencia del certificado de actividades de subsistencia",
+      "instrument_number": "188/2026",
+      "instrument_type": "Resolución exenta SII",
+      "authority": "Servicio de Impuestos Internos",
+      "publication_date": null,
+      "reference_date": "2026-12-28",
+      "effective_date": "2027-01-01",
+      "date_label": "Fecha del acto del SII; vigencia según su texto.",
+      "status": "Vigente desde el 1 de enero de 2027",
+      "sector": "economia-digital",
+      "subjects": [
+        "Pagos electrónicos",
+        "Intermediación digital",
+        "Actividades de subsistencia"
+      ],
+      "scope": "Pagos electrónicos, plataformas de intermediación y organismos públicos",
+      "summary": "Los administradores, operadores y proveedores de medios de pago electrónicos, las plataformas digitales de intermediación y los organismos públicos, incluidos gobiernos regionales y municipios, deberán exigir el certificado del Registro de Actividades de Subsistencia a partir del 1 de enero de 2028. Podrán verificar su vigencia mediante la Consulta Tributaria de Terceros. El cambio no posterga la verificación ordinaria de inicio de actividades.",
+      "deadline": null,
+      "related_instruments": [
+        "REX SII 193/2025",
+        "REX SII 87/2026"
+      ],
+      "related_urls": [
+        "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso87.pdf"
+      ],
+      "url": "https://www.sii.cl/normativa_legislacion/resoluciones/2026/reso188.pdf",
+      "verified_on": "2027-01-02",
+      "validation_status": "Modifica el resolutivo 9 de la Resolución 193/2025 y deja sin efecto la Resolución 87/2026.",
+      "date_basis": "Fecha del acto del SII; vigencia según su texto.",
       "calendar_event": null
     },
     {
@@ -427,7 +461,7 @@
     {
       "id": "REX SUBTEL 2152/2026",
       "instrument_id": "REX SUBTEL 2152/2026",
-      "title": "SUBTEL y CAF preparan estudio de fortalecimiento institucional para la gobernanza digital",
+      "title": "Siete ofertas pasan a evaluación en el estudio de gobernanza digital de SUBTEL y CAF",
       "instrument_number": "2152/2026 y 2263/2026",
       "instrument_type": "Licitación pública de estudio institucional",
       "authority": "Subsecretaría de Telecomunicaciones",
@@ -435,7 +469,7 @@
       "reference_date": "2026-11-17",
       "effective_date": null,
       "date_label": "Resolución original de 11/11, publicación de bases 17/11 según portal; calendario modificado confirmado al 29/12; no se atribuye fecha de publicación del acto modificatorio sin comprobación.",
-      "status": "Bases modificadas; recepción de ofertas hasta 29/12/2026 23:59; sin adjudicación verificada",
+      "status": "Apertura de ofertas del 30/12/2026 · En evaluación",
       "sector": "telecomunicaciones",
       "subjects": [
         "Gobernanza digital",
@@ -444,7 +478,7 @@
         "Compras públicas"
       ],
       "scope": "Gobernanza digital, regulación y coordinación institucional; telecomunicaciones, infraestructura digital, datos, IA y ciberseguridad",
-      "summary": "Licitación pública en el marco de cooperación técnica SUBTEL–CAF para una propuesta integral de fortalecimiento institucional y coordinación de la gobernanza digital: diagnóstico, comparación internacional, escenarios y hoja de ruta. El presupuesto disponible es USD 174.270 con impuestos incluidos; no constituye monto adjudicado. REX 2263 modifica las bases y fija cierre 29/12 a las 23:59, apertura 30/12 a las 10:00; el portal prevé adjudicación 28/01/2027 y firma 26/02/2027. Son fechas programadas, no resultados ni cambios de competencias vigentes.",
+      "summary": "SUBTEL recibió ocho ofertas y consideró que siete reunían los antecedentes suficientes para evaluarlas, incluida la de Fundación País Digital. El estudio contempla diagnóstico, comparación internacional, escenarios y hoja de ruta. El presupuesto disponible es de USD 174.270, impuestos incluidos. El calendario prevé concluir la evaluación el 14 de enero y adjudicar el 28 de enero de 2027. El acta no selecciona un proveedor.",
       "deadline": "2026-12-29",
       "related_instruments": [
         "REX SUBTEL 2263/2026",
@@ -452,11 +486,12 @@
         "Plan Nacional Digital 2026–2036"
       ],
       "related_urls": [
-        "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Re-2263-Modifica-Bases-Estudio-Gobernanza.pdf"
+        "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Re-2263-Modifica-Bases-Estudio-Gobernanza.pdf",
+        "https://www.subtel.gob.cl/wp-content/uploads/2026/12/Acta-de-Apertura-de-Ofertas.pdf#page=2"
       ],
       "url": "https://www.subtel.gob.cl/estudio-gobernanza-digital/",
-      "verified_on": "2026-12-29",
-      "validation_status": "Portal y REX 2263 cotejados; no hay resultado de adjudicación.",
+      "verified_on": "2027-01-02",
+      "validation_status": "Acta de apertura y calendario de SUBTEL.",
       "date_basis": "Resolución original de 11/11, publicación de bases 17/11 según portal; calendario modificado confirmado al 29/12; no se atribuye fecha de publicación del acto modificatorio sin comprobación.",
       "calendar_event": {
         "id": "subtel-gobernanza-adjudicacion-20270128",
@@ -2343,14 +2378,17 @@
         "Responsables y encargados de tratamiento, según ley"
       ],
       "scope": "Responsables y encargados de tratamiento, según ley",
-      "summary": "Nuevo régimen de derechos, obligaciones y fiscalización; consultar texto consolidado.",
+      "summary": "La Ley 21.719 crea la Agencia de Protección de Datos Personales. El presupuesto 2027 de Economía (partida 07/01/01, asignación 24.03.625, glosa 08) destina $2.107.467.000 a sus funciones, incluidos personal y operación. Entre los proyectos previstos figura la plataforma del Registro Nacional de Sanciones. La asignación no corresponde exclusivamente a esa plataforma ni implica una adjudicación.",
       "deadline": "2027-10-15",
       "related_instruments": [
         "Ley 21.855"
       ],
-      "related_urls": [],
+      "related_urls": [
+        "https://www.dipres.gob.cl/597/articles-440706_doc_pdf.pdf?ts=1797951839#page=1",
+        "https://microservicio-documentos-lectura.senado.cl/v1/archivos/c35b6894-8cec-482c-a7bb-83886815081b?includeContent=true#page=8"
+      ],
       "url": "https://www.bcn.cl/leychile/navegar?i=1209272",
-      "verified_on": "2026-11-28",
+      "verified_on": "2027-01-02",
       "validation_status": "Fuente oficial enlazada; referencia revisada en la fecha indicada.",
       "date_basis": "Publicación en Diario Oficial; fecha de vigencia fijada por Ley 21.855",
       "calendar_event": {

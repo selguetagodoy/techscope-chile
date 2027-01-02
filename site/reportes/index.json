@@ -1,5 +1,31 @@
 [
   {
+    "report_id": "20270102-daily",
+    "kind": "daily",
+    "title": "Corte del 2 de enero",
+    "generated_at": "2027-01-02T10:38:53Z",
+    "timezone": "America/Santiago",
+    "period_start": "2027-01-01T10:38:53Z",
+    "period_end": "2027-01-02T10:38:53Z",
+    "coverage": "cobertura parcial",
+    "record_ids": [
+      "press-general-chocale:https://chocale.cl/?p=336421"
+    ],
+    "regulatory_item_ids": [],
+    "agenda_item_count": 1,
+    "agenda_ids": [
+      "agenda-b115503eefccddaa"
+    ],
+    "record_item_count": 1,
+    "regulatory_item_count": 0,
+    "item_count": 1,
+    "markdown_url": "reportes/2027/01/20270102-daily.md",
+    "text_url": "reportes/2027/01/20270102-daily.txt",
+    "html_url": "reportes/2027/01/20270102-daily.html",
+    "csv_url": "reportes/2027/01/20270102-daily.csv",
+    "pdf_url": "reportes/2027/01/20270102-daily.pdf"
+  },
+  {
     "report_id": "20270101-daily",
     "kind": "daily",
     "title": "Corte del 1 de enero",
