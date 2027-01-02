@@ -1,5 +1,19 @@
 [
   {
+    "id": "pisapapeles-rss:https://pisapapeles.net/?p=281972",
+    "title": "Tesla perdió el acceso a Claude luego de que SpaceX lo usara para entrenar a Grok",
+    "url": "https://pisapapeles.net/tesla-sin-acceso-a-claude-grok/",
+    "content_hash": "128154d6a2f5b718134df2f673595bedb8d7988c5fb06a63dcb9837f3e233c8c",
+    "reason": "out_of_scope"
+  },
+  {
+    "id": "economia-noticias:https://www.economia.gob.cl/?p=93058",
+    "title": "Corfo apoyará nueva generación de emprendimientos para acelerar su crecimiento",
+    "url": "https://www.economia.gob.cl/2027/01/02/corfo-apoyara-nueva-generacion-de-emprendimientos-para-acelerar-su-crecimiento.htm",
+    "content_hash": "2f3a140fa927f38e08ba227b6aec8b0c412067d68e573efde9f8010a21ccc434",
+    "reason": "editorial_review_required"
+  },
+  {
     "id": "press-special-veredictum:https://veredictum.cl/?p=97948",
     "title": "Leyes de IA 2027: nuevas normas en cuatro estados",
     "url": "https://veredictum.cl/leyes-de-ia-2027-nuevas-normas-en-cuatro-estados/",
