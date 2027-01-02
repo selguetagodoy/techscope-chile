@@ -1,13 +1,29 @@
 {
-    "generated_at": "2027-01-02T17:21:08Z",
+    "generated_at": "2027-01-02T19:57:26Z",
     "runs": [
         {
             "conclusion": null,
+            "created_at": "2027-01-02T19:57:24Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/53349979727",
+            "id": 53349979727,
+            "status": "pending",
+            "updated_at": "2027-01-02T19:57:25Z"
+        },
+        {
+            "conclusion": null,
+            "created_at": "2027-01-02T19:56:51Z",
+            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/53349916623",
+            "id": 53349916623,
+            "status": "in_progress",
+            "updated_at": "2027-01-02T19:56:54Z"
+        },
+        {
+            "conclusion": "success",
             "created_at": "2027-01-02T17:20:39Z",
             "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/53331099027",
             "id": 53331099027,
-            "status": "in_progress",
-            "updated_at": "2027-01-02T17:20:42Z"
+            "status": "completed",
+            "updated_at": "2027-01-02T17:21:14Z"
         },
         {
             "conclusion": "success",
@@ -24,22 +40,6 @@
             "id": 53318295783,
             "status": "completed",
             "updated_at": "2027-01-02T15:36:24Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2027-01-02T14:48:07Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/53312888732",
-            "id": 53312888732,
-            "status": "completed",
-            "updated_at": "2027-01-02T14:49:36Z"
-        },
-        {
-            "conclusion": "success",
-            "created_at": "2027-01-02T13:31:24Z",
-            "html_url": "https://github.com/selguetagodoy/techscope-chile/actions/runs/53304229467",
-            "id": 53304229467,
-            "status": "completed",
-            "updated_at": "2027-01-02T13:32:30Z"
         }
     ]
 }
